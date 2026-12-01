@@ -1,0 +1,414 @@
+{
+ "state": "ready",
+ "updated": "2026-12-01T16:15:36Z",
+ "updatedLabel": "Tue, Dec 1, 2026 · 11:15 AM ET",
+ "team": {
+  "abbr": "SEA",
+  "name": "Seattle Seahawks",
+  "short": "Seahawks",
+  "division": "NFC West",
+  "league": "NFL"
+ },
+ "season": "2026",
+ "record": "6-5",
+ "divisionPlace": "3rd in NFC West (4 games back)",
+ "streak": "L1",
+ "nextGame": {
+  "week": "Week 13",
+  "opponent": "Cowboys",
+  "opponentRecord": "5-7",
+  "home": true,
+  "kickoffISO": "2026-12-08T01:15:00Z",
+  "dateLabel": "Mon, Dec 7",
+  "timeLabel": "8:15 PM ET",
+  "venue": "Lumen Field",
+  "line": "SEA -6.5 · O/U 51.5",
+  "moneyline": "DAL +248 · SEA -306"
+ },
+ "briefing": [
+  {
+   "category": "Games",
+   "items": [
+    {
+     "tag": "new",
+     "title": "Loss, 17-20 at 49ers",
+     "body": "The Seahawks lost to the 49ers 17-20 on the road in Week 12 (Sun, Nov 29). That puts them at 6-5, 3rd in NFC West (4 games back).",
+     "sources": [
+      {
+       "name": "Pro Football Reference box score",
+       "url": "https://www.pro-football-reference.com/boxscores/202611290sfo.htm"
+      },
+      {
+       "name": "nflverse (CC BY 4.0)",
+       "url": "https://github.com/nflverse/nflverse-data"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Cowboys",
+     "body": "Week 13: vs. the Dallas Cowboys (5-7), Mon, Dec 7 at 8:15 PM ET, Lumen Field. Line: SEA -6.5 · O/U 51.5.",
+     "sources": [
+      {
+       "name": "nflverse (CC BY 4.0)",
+       "url": "https://github.com/nflverse/nflverse-data"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Injuries",
+   "items": [
+    {
+     "tag": "out",
+     "tagText": "3 OUT",
+     "title": "Week 12 injury report",
+     "body": "Out: Abraham Lucas (T), Jarran Reed (DT), Quenton Nelson (G). Questionable or limited: Drew Lock (QB).",
+     "sources": [
+      {
+       "name": "nflverse (CC BY 4.0)",
+       "url": "https://github.com/nflverse/nflverse-data"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "injuries": [
+  {
+   "player": "Abraham Lucas",
+   "pos": "T",
+   "injury": "Ankle",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 12 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Jarran Reed",
+   "pos": "DT",
+   "injury": "Toe",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 12 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Quenton Nelson",
+   "pos": "G",
+   "injury": "Knee",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 12 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Drew Lock",
+   "pos": "QB",
+   "injury": "Elbow",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 12 report · practice: Limited Participation in Practice"
+  }
+ ],
+ "injuryNote": "From the official Week 12 injury report (via nflverse). The Week 13 report starts with Wednesday's practice.",
+ "standings": [
+  {
+   "team": "San Francisco 49ers",
+   "abbr": "SF",
+   "w": 10,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Los Angeles Rams",
+   "abbr": "LAR",
+   "w": 7,
+   "l": 4,
+   "me": false
+  },
+  {
+   "team": "Seattle Seahawks",
+   "abbr": "SEA",
+   "w": 6,
+   "l": 5,
+   "me": true
+  },
+  {
+   "team": "Arizona Cardinals",
+   "abbr": "ARI",
+   "w": 3,
+   "l": 9,
+   "me": false
+  }
+ ],
+ "schedule": [
+  {
+   "wk": "1",
+   "opp": "New England Patriots",
+   "home": true,
+   "date": "Wed, Sep 9",
+   "result": "W",
+   "score": "13-10"
+  },
+  {
+   "wk": "2",
+   "opp": "Arizona Cardinals",
+   "home": false,
+   "date": "Sun, Sep 20",
+   "result": "W",
+   "score": "31-7"
+  },
+  {
+   "wk": "3",
+   "opp": "Washington Commanders",
+   "home": false,
+   "date": "Sun, Sep 27",
+   "result": "L",
+   "score": "31-33"
+  },
+  {
+   "wk": "4",
+   "opp": "Los Angeles Chargers",
+   "home": true,
+   "date": "Sun, Oct 4",
+   "result": "W",
+   "score": "30-23"
+  },
+  {
+   "wk": "5",
+   "opp": "San Francisco 49ers",
+   "home": true,
+   "date": "Sun, Oct 11",
+   "result": "L",
+   "score": "29-32"
+  },
+  {
+   "wk": "6",
+   "opp": "Denver Broncos",
+   "home": false,
+   "date": "Thu, Oct 15",
+   "result": "L",
+   "score": "14-17"
+  },
+  {
+   "wk": "7",
+   "opp": "Kansas City Chiefs",
+   "home": true,
+   "date": "Sun, Oct 25",
+   "result": "W",
+   "score": "20-3"
+  },
+  {
+   "wk": "8",
+   "opp": "Chicago Bears",
+   "home": true,
+   "date": "Mon, Nov 2",
+   "result": "L",
+   "score": "17-34"
+  },
+  {
+   "wk": "9",
+   "opp": "Arizona Cardinals",
+   "home": true,
+   "date": "Sun, Nov 8",
+   "result": "W",
+   "score": "17-3"
+  },
+  {
+   "wk": "10",
+   "opp": "Las Vegas Raiders",
+   "home": false,
+   "date": "Sun, Nov 15",
+   "result": "W",
+   "score": "21-13"
+  },
+  {
+   "wk": "11",
+   "bye": true
+  },
+  {
+   "wk": "12",
+   "opp": "San Francisco 49ers",
+   "home": false,
+   "date": "Sun, Nov 29",
+   "result": "L",
+   "score": "17-20"
+  },
+  {
+   "wk": "13",
+   "opp": "Dallas Cowboys",
+   "home": true,
+   "date": "Mon, Dec 7",
+   "time": "8:15 PM ET",
+   "next": true
+  },
+  {
+   "wk": "14",
+   "opp": "New York Giants",
+   "home": true,
+   "date": "Sun, Dec 13",
+   "time": "4:25 PM ET"
+  },
+  {
+   "wk": "15",
+   "opp": "Philadelphia Eagles",
+   "home": false,
+   "date": "Sat, Dec 19",
+   "time": "5:00 PM ET"
+  },
+  {
+   "wk": "16",
+   "opp": "Los Angeles Rams",
+   "home": true,
+   "date": "Fri, Dec 25",
+   "time": "8:15 PM ET"
+  },
+  {
+   "wk": "17",
+   "opp": "Carolina Panthers",
+   "home": false,
+   "date": "Sun, Jan 3",
+   "time": "1:00 PM ET"
+  },
+  {
+   "wk": "18",
+   "opp": "Los Angeles Rams",
+   "home": false,
+   "date": "Sun, Jan 10",
+   "time": "1:00 PM ET"
+  }
+ ],
+ "scouting": {
+  "title": "Dallas Cowboys",
+  "facts": [
+   [
+    "Game",
+    "Mon, Dec 7 · 8:15 PM ET · Lumen Field"
+   ],
+   [
+    "Record",
+    "5-7 · 3rd in NFC East (3 games back)"
+   ],
+   [
+    "Line",
+    "SEA -6.5 · O/U 51.5 · DAL +248 · SEA -306"
+   ],
+   [
+    "Last game",
+    "L 38-39 vs. Eagles"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "31.2 points per game (1st of 32)"
+   ],
+   [
+    "Defense",
+    "29.2 points allowed per game (31st of 32)"
+   ],
+   [
+    "Injuries",
+    "Week 12: 4 ruled out (P.J. Locke, Jake Ferguson, Jonathan Mingo…)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "nflverse (CC BY 4.0)",
+    "url": "https://github.com/nflverse/nflverse-data"
+   },
+   {
+    "name": "Dallas Cowboys official site",
+    "url": "https://www.dallascowboys.com"
+   }
+  ]
+ },
+ "teamStats": [
+  {
+   "v": "21.8",
+   "k": "Points per game",
+   "rank": 20,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false,
+   "d": "240 points in 11 games"
+  },
+  {
+   "v": "17.7",
+   "k": "Points allowed per game",
+   "rank": 4,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "195 allowed"
+  },
+  {
+   "v": "+45",
+   "k": "Point differential",
+   "rank": 9,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false
+  },
+  {
+   "v": "230.9",
+   "k": "Passing yards per game",
+   "rank": 19,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false
+  },
+  {
+   "v": "114.4",
+   "k": "Rushing yards per game",
+   "rank": 14,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false
+  }
+ ],
+ "playerStats": [
+  {
+   "v": "1,689",
+   "k": "Darnold pass yds",
+   "d": "Sam Darnold · 12 TD · 11 INT",
+   "rankNote": "Outside top 10"
+  },
+  {
+   "v": "403",
+   "k": "Wilson rush yds",
+   "d": "Emanuel Wilson · 111 car · 3 TD",
+   "rankNote": "Outside top 10"
+  },
+  {
+   "v": "1,345",
+   "k": "Smith-Njigba rec yds",
+   "d": "Jaxon Smith-Njigba · 86 rec · 11 TD",
+   "rank": 1,
+   "tie": false
+  },
+  {
+   "v": "5",
+   "k": "Hall sacks",
+   "d": "Derick Hall · 18 solo tackles",
+   "rankNote": "Outside top 10"
+  }
+ ],
+ "statsNote": "Regular season stats and ranks through Week 12.",
+ "sources": [
+  {
+   "name": "nflverse (CC BY 4.0)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "name": "Seattle Seahawks official site",
+   "url": "https://www.seahawks.com"
+  },
+  {
+   "name": "Pro Football Reference",
+   "url": "https://www.pro-football-reference.com"
+  }
+ ]
+}

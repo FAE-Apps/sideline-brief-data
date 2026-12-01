@@ -1,0 +1,548 @@
+#!/usr/bin/env python3
+"""Builds one Sideline Brief briefing per NFL team from free, openly licensed data.
+
+Data: nflverse (https://github.com/nflverse/nflverse-data), CC BY 4.0.
+Headlines: each team's public news feed (title + link only; no article text is copied).
+
+Output: docs/v1/teams/NFL/<ABBR>/briefing.json, served by GitHub Pages.
+Standard library only, so the GitHub Actions job needs no installs.
+"""
+import csv
+import io
+import json
+import os
+import sys
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from zoneinfo import ZoneInfo
+
+ET_TZ = ZoneInfo("America/New_York")
+NOW = datetime.now(timezone.utc)
+SEASON = NOW.year if NOW.month >= 3 else NOW.year - 1
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", "v1", "teams", "NFL")
+REL = "https://github.com/nflverse/nflverse-data/releases/download"
+UA = {"User-Agent": "SidelineBrief-data/1.0 (+https://github.com/FAE-Apps/sideline-brief-data)"}
+
+NFLVERSE = {"name": "nflverse (CC BY 4.0)", "url": "https://github.com/nflverse/nflverse-data"}
+
+# nflverse code -> app code (the app uses LAR for the Rams).
+CODE = {"LA": "LAR"}
+
+# Official team sites (for source links and the news feed).
+SITES = {
+    "ARI": "azcardinals.com", "ATL": "atlantafalcons.com", "BAL": "baltimoreravens.com",
+    "BUF": "buffalobills.com", "CAR": "panthers.com", "CHI": "chicagobears.com",
+    "CIN": "bengals.com", "CLE": "clevelandbrowns.com", "DAL": "dallascowboys.com",
+    "DEN": "denverbroncos.com", "DET": "detroitlions.com", "GB": "packers.com",
+    "HOU": "houstontexans.com", "IND": "colts.com", "JAX": "jaguars.com",
+    "KC": "chiefs.com", "LV": "raiders.com", "LAC": "chargers.com", "LAR": "therams.com",
+    "MIA": "miamidolphins.com", "MIN": "vikings.com", "NE": "patriots.com",
+    "NO": "neworleanssaints.com", "NYG": "giants.com", "NYJ": "newyorkjets.com",
+    "PHI": "philadelphiaeagles.com", "PIT": "steelers.com", "SF": "49ers.com",
+    "SEA": "seahawks.com", "TB": "buccaneers.com", "TEN": "tennesseetitans.com",
+    "WAS": "commanders.com",
+}
+FEED_PATHS = ["/rss/news", "/rss/article"]
+
+POST_WEEK = {"WC": "Wild Card", "DIV": "Divisional Round", "CON": "Conference Championship", "SB": "Super Bowl"}
+
+
+def get(url, timeout=60):
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+def csv_rows(url):
+    # NFL_CACHE=<dir> reads already-downloaded copies (same file names) for local testing.
+    cache = os.environ.get("NFL_CACHE")
+    if cache:
+        with open(os.path.join(cache, url.rsplit("/", 1)[-1]), encoding="utf-8") as f:
+            return list(csv.DictReader(f))
+    return list(csv.DictReader(io.StringIO(get(url).decode("utf-8"))))
+
+
+def code(c):
+    return CODE.get(c, c)
+
+
+def num(x):
+    try:
+        return float(x)
+    except (TypeError, ValueError):
+        return None
+
+
+def ordinal(n):
+    return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
+
+
+def kickoff(g):
+    """Kickoff as an aware UTC datetime. nflverse gameday/gametime are US Eastern."""
+    if not g["gameday"]:
+        return None
+    t = g["gametime"] or "13:00"
+    local = datetime.strptime(f"{g['gameday']} {t}", "%Y-%m-%d %H:%M").replace(tzinfo=ET_TZ)
+    return local.astimezone(timezone.utc)
+
+
+def time_label(dt):
+    return dt.astimezone(ET_TZ).strftime("%-I:%M %p ET")
+
+
+def date_label(dt):
+    return dt.astimezone(ET_TZ).strftime("%a, %b %-d")
+
+
+def week_label(g):
+    return POST_WEEK.get(g["game_type"], f"Week {g['week']}")
+
+
+def rank(values, key, low_is_good=False):
+    """values: {team: number}. Returns (rank, tie) for key, 1 = best."""
+    v = values[key]
+    better = sum(1 for x in values.values() if (x < v if low_is_good else x > v))
+    tie = sum(1 for x in values.values() if x == v) > 1
+    return better + 1, tie
+
+
+class Season:
+    def __init__(self, games, teams):
+        self.teams = teams  # app code -> teams.csv row
+        self.games = [g for g in games if g["season"] == str(SEASON)]
+        for g in self.games:
+            g["away"], g["home"] = code(g["away_team"]), code(g["home_team"])
+            g["done"] = g["home_score"] != "" and g["away_score"] != ""
+            g["ko"] = kickoff(g)
+        self.games.sort(key=lambda g: (g["ko"] or NOW, g["game_id"]))
+        self.reg_done = [g for g in self.games if g["done"] and g["game_type"] == "REG"]
+
+    def team_games(self, t):
+        return [g for g in self.games if t in (g["home"], g["away"])]
+
+    def result(self, g, t):
+        mine = int(g["home_score"] if g["home"] == t else g["away_score"])
+        theirs = int(g["away_score"] if g["home"] == t else g["home_score"])
+        r = "W" if mine > theirs else "L" if mine < theirs else "T"
+        return r, mine, theirs
+
+    def record(self, t):
+        w = l = ti = 0
+        for g in self.reg_done:
+            if t in (g["home"], g["away"]):
+                r = self.result(g, t)[0]
+                w, l, ti = w + (r == "W"), l + (r == "L"), ti + (r == "T")
+        return w, l, ti
+
+    def record_text(self, t):
+        w, l, ti = self.record(t)
+        return f"{w}-{l}-{ti}" if ti else f"{w}-{l}"
+
+    def pct(self, t):
+        w, l, ti = self.record(t)
+        n = w + l + ti
+        return (w + 0.5 * ti) / n if n else 0.0
+
+    def division(self, t):
+        div = self.teams[t]["team_division"]
+        rows = [x for x in self.teams if self.teams[x]["team_division"] == div]
+        return div, sorted(rows, key=lambda x: (-self.pct(x), -self.record(x)[0], x))
+
+    def division_place(self, t):
+        div, rows = self.division(t)
+        if not any(sum(self.record(x)) for x in rows):
+            return f"{div}"
+        p = self.pct(t)
+        place = 1 + sum(1 for x in rows if self.pct(x) > p)
+        tied = sum(1 for x in rows if self.pct(x) == p) > 1
+        w, l, _ = self.record(t)
+        leader = rows[0] if rows[0] != t else (rows[1] if len(rows) > 1 else t)
+        lw, ll, _ = self.record(leader)
+        gb = ((lw - w) + (l - ll)) / 2
+        pre = "T-" if tied else ""
+        if place == 1:
+            if gb < 0:
+                return f"{pre}1st in {div} (leads by {fmt_games(-gb)})"
+            return f"{pre}1st in {div}"
+        return f"{pre}{ordinal(place)} in {div} ({fmt_games(gb)} back)"
+
+    def streak(self, t):
+        res = [self.result(g, t)[0] for g in self.reg_done if t in (g["home"], g["away"])]
+        if not res:
+            return ""
+        last, n = res[-1], 0
+        for r in reversed(res):
+            if r != last:
+                break
+            n += 1
+        return f"{last}{n}"
+
+    def points(self):
+        pf, pa, gp = {}, {}, {}
+        for t in self.teams:
+            pf[t] = pa[t] = gp[t] = 0
+        for g in self.reg_done:
+            h, a, hs, as_ = g["home"], g["away"], int(g["home_score"]), int(g["away_score"])
+            pf[h] += hs; pa[h] += as_; gp[h] += 1
+            pf[a] += as_; pa[a] += hs; gp[a] += 1
+        return pf, pa, gp
+
+
+def fmt_games(x):
+    return f"{int(x)} game{'s' if x != 1 else ''}" if x == int(x) else f"{x:g} games"
+
+
+def pfr_link(g):
+    if g.get("pfr"):
+        return {"name": "Pro Football Reference box score",
+                "url": f"https://www.pro-football-reference.com/boxscores/{g['pfr']}.htm"}
+    return None
+
+
+def fetch_headlines(t):
+    """Title + link + date from the team's public feed. Returns (items, feed_url or None)."""
+    site = SITES.get(t)
+    if not site:
+        return [], None
+    for path in FEED_PATHS:
+        url = f"https://www.{site}{path}"
+        try:
+            root = ET.fromstring(get(url, timeout=20))
+        except Exception:
+            continue
+        out = []
+        for it in root.iter("item"):
+            title = (it.findtext("title") or "").strip()
+            link = (it.findtext("link") or "").strip()
+            pub = it.findtext("pubDate")
+            try:
+                when = parsedate_to_datetime(pub) if pub else None
+            except Exception:
+                when = None
+            if title and link.startswith("http"):
+                out.append((title, link, when))
+        if out:
+            return out, url
+    return [], None
+
+
+def build_team(s, t, inj, pstats, tstats, headlines):
+    row = s.teams[t]
+    nick, name = row["team_nick"], row["team_name"]
+    games = s.team_games(t)
+    upcoming = [g for g in games if not g["done"]]
+    nxt = upcoming[0] if upcoming else None
+    done = [g for g in games if g["done"]]
+    last = done[-1] if done else None
+    site = SITES[t]
+    team_src = {"name": f"{name} official site", "url": f"https://www.{site}"}
+
+    def opp_of(g):
+        return g["away"] if g["home"] == t else g["home"]
+
+    # Next game
+    next_game = None
+    if nxt:
+        o = opp_of(nxt)
+        home = nxt["home"] == t
+        ko = nxt["ko"]
+        line = mline = None
+        sp, tot = num(nxt["spread_line"]), num(nxt["total_line"])
+        if sp is not None:
+            fav = nxt["home"] if sp > 0 else nxt["away"]
+            line = "Pick'em" if sp == 0 else f"{fav} -{abs(sp):g}"
+            if tot is not None:
+                line += f" · O/U {tot:g}"
+        hm, am = num(nxt["home_moneyline"]), num(nxt["away_moneyline"])
+        if hm is not None and am is not None:
+            f = lambda v: f"+{v:g}" if v > 0 else f"{v:g}"
+            mline = f"{nxt['away']} {f(am)} · {nxt['home']} {f(hm)}"
+        next_game = {
+            "week": week_label(nxt),
+            "opponent": s.teams[o]["team_nick"],
+            "opponentRecord": s.record_text(o),
+            "home": home,
+            "kickoffISO": ko.strftime("%Y-%m-%dT%H:%M:%SZ") if ko else None,
+            "dateLabel": date_label(ko) if ko else "TBD",
+            "timeLabel": time_label(ko) if ko and nxt["gametime"] else "TBD",
+            "venue": nxt["stadium"] or None,
+            "line": line,
+            "moneyline": mline,
+        }
+
+    # Schedule (byes filled in for regular-season weeks with no game)
+    sched = []
+    reg_weeks = {int(g["week"]) for g in games if g["game_type"] == "REG"}
+    max_reg = max((int(g["week"]) for g in s.games if g["game_type"] == "REG"), default=18)
+    for wk in range(1, max_reg + 1):
+        if wk not in reg_weeks:
+            sched.append({"wk": str(wk), "bye": True})
+    for g in games:
+        o = opp_of(g)
+        e = {"wk": g["week"] if g["game_type"] == "REG" else week_label(g),
+             "opp": s.teams[o]["team_name"], "home": g["home"] == t}
+        if g["ko"]:
+            e["date"] = date_label(g["ko"])
+        if g["done"]:
+            r, a, b = s.result(g, t)
+            e["result"], e["score"] = r, f"{a}-{b}"
+        else:
+            if g["gametime"] and g["ko"]:
+                e["time"] = time_label(g["ko"])
+            if g is nxt:
+                e["next"] = True
+        sched.append(e)
+    sched.sort(key=lambda e: int(e["wk"]) if e["wk"].isdigit() else 100)
+
+    # Standings
+    div, rows = s.division(t)
+    standings = []
+    for x in rows:
+        w, l, ti = s.record(x)
+        r = {"team": s.teams[x]["team_name"], "abbr": x, "w": w, "l": l, "me": x == t}
+        if ti:
+            r["t"] = ti
+        standings.append(r)
+
+    # Injuries: latest report week for this team
+    mine = [r for r in inj if code(r["team"]) == t]
+    injuries, inj_note, inj_week = [], None, None
+    if mine:
+        inj_week = max(int(r["week"]) for r in mine)
+        for r in mine:
+            if int(r["week"]) != inj_week:
+                continue
+            status = r["report_status"].strip()
+            practice = r["practice_status"].strip()
+            injury = r["report_primary_injury"] or r["practice_primary_injury"] or ""
+            if "not injury related" in injury.lower():
+                continue
+            if status in ("Out",):
+                cls = "out"
+            elif status in ("Doubtful", "Questionable"):
+                cls = "q"
+            elif "Did Not" in practice or "Limited" in practice:
+                cls, status = "q", status or practice.replace(" in Practice", "").replace(" Participation", "")
+            else:
+                continue
+            injuries.append({"player": r["full_name"], "pos": r["position"], "injury": injury or "Not listed",
+                             "status": status or "Listed", "cls": cls,
+                             "note": f"Week {inj_week} report" + (f" · practice: {practice}" if practice and status != practice else "")})
+        order = {"out": 0, "q": 1, "ir": 2, "ok": 3}
+        injuries.sort(key=lambda i: (order[i["cls"]], i["player"]))
+        inj_note = f"From the official Week {inj_week} injury report (via nflverse)."
+        if nxt and nxt["game_type"] == "REG" and int(nxt["week"]) > inj_week:
+            inj_note += f" The Week {nxt['week']} report starts with Wednesday's practice."
+
+    # Team stats with league ranks
+    pf, pa, gp = s.points()
+    team_stats = []
+    if gp[t]:
+        ppg = {x: pf[x] / gp[x] for x in gp if gp[x]}
+        papg = {x: pa[x] / gp[x] for x in gp if gp[x]}
+        diff = {x: pf[x] - pa[x] for x in gp if gp[x]}
+        for k, vals, low, d in (
+            ("Points per game", ppg, False, f"{pf[t]} points in {gp[t]} games"),
+            ("Points allowed per game", papg, True, f"{pa[t]} allowed"),
+            ("Point differential", diff, False, None),
+        ):
+            rk, tie = rank(vals, t, low)
+            v = vals[t]
+            item = {"v": f"{v:+d}" if k == "Point differential" else f"{v:.1f}", "k": k,
+                    "rank": rk, "of": len(vals), "tie": tie, "lowIsGood": low}
+            if d:
+                item["d"] = d
+            team_stats.append(item)
+    ts = {code(r["team"]): r for r in tstats}
+    if t in ts and num(ts[t]["games"]):
+        for k, f in (("Passing yards per game", "passing_yards"), ("Rushing yards per game", "rushing_yards")):
+            vals = {x: num(r[f]) / num(r["games"]) for x, r in ts.items() if num(r.get(f)) is not None and num(r["games"])}
+            if t in vals:
+                rk, tie = rank(vals, t)
+                team_stats.append({"v": f"{vals[t]:.1f}", "k": k, "rank": rk, "of": len(vals), "tie": tie, "lowIsGood": False})
+
+    # Player leaders with league rank among all players
+    player_stats = []
+    for label, f, fmt, detail in (
+        ("pass yds", "passing_yards", "{:,.0f}", lambda r: f"{int(num(r['passing_tds']) or 0)} TD · {int(num(r['passing_interceptions']) or 0)} INT"),
+        ("rush yds", "rushing_yards", "{:,.0f}", lambda r: f"{int(num(r['carries']) or 0)} car · {int(num(r['rushing_tds']) or 0)} TD"),
+        ("rec yds", "receiving_yards", "{:,.0f}", lambda r: f"{int(num(r['receptions']) or 0)} rec · {int(num(r['receiving_tds']) or 0)} TD"),
+        ("sacks", "def_sacks", "{:g}", lambda r: f"{int(num(r['def_tackles_solo']) or 0)} solo tackles"),
+    ):
+        pool = [r for r in pstats if num(r.get(f))]
+        if not pool:
+            continue
+        mine_p = [r for r in pool if code(r["recent_team"]) == t]
+        if not mine_p:
+            continue
+        top = max(mine_p, key=lambda r: num(r[f]))
+        v = num(top[f])
+        better = sum(1 for r in pool if num(r[f]) > v)
+        tie = sum(1 for r in pool if num(r[f]) == v) > 1
+        item = {"v": fmt.format(v), "k": f"{top['player_display_name'].split(' ')[-1]} {label}", "d": f"{top['player_display_name']} · {detail(top)}"}
+        if better < 10:
+            item["rank"], item["tie"] = better + 1, tie
+        else:
+            item["rankNote"] = "Outside top 10"
+        player_stats.append(item)
+
+    # Scouting (facts only)
+    scouting = None
+    if nxt:
+        o = opp_of(nxt)
+        orow = s.teams[o]
+        facts = [["Game", " · ".join(x for x in (next_game["dateLabel"], next_game["timeLabel"], nxt["stadium"]) if x)],
+                 ["Record", f"{s.record_text(o)} · {s.division_place(o)}"]]
+        if next_game["line"]:
+            facts.append(["Line", next_game["line"] + (f" · {next_game['moneyline']}" if next_game["moneyline"] else "")])
+        olast = [g for g in s.team_games(o) if g["done"]]
+        if olast:
+            g = olast[-1]
+            r, a, b = s.result(g, o)
+            other = g["away"] if g["home"] == o else g["home"]
+            facts.append(["Last game", f"{r} {a}-{b} {'vs.' if g['home'] == o else 'at'} {s.teams[other]['team_nick']}"])
+        if s.streak(o):
+            facts.append(["Streak", s.streak(o)])
+        if gp.get(o):
+            rk1, _ = rank({x: pf[x] / gp[x] for x in gp if gp[x]}, o)
+            rk2, _ = rank({x: pa[x] / gp[x] for x in gp if gp[x]}, o, True)
+            facts.append(["Offense", f"{pf[o] / gp[o]:.1f} points per game ({ordinal(rk1)} of 32)"])
+            facts.append(["Defense", f"{pa[o] / gp[o]:.1f} points allowed per game ({ordinal(rk2)} of 32)"])
+        oinj = [r for r in inj if code(r["team"]) == o]
+        if oinj:
+            wk = max(int(r["week"]) for r in oinj)
+            outs = [r["full_name"] for r in oinj if int(r["week"]) == wk and r["report_status"] == "Out"]
+            facts.append(["Injuries", f"Week {wk}: {len(outs)} ruled out" + (f" ({', '.join(outs[:3])}{'…' if len(outs) > 3 else ''})" if outs else "")])
+        scouting = {"title": orow["team_name"], "facts": facts, "keys": [],
+                    "sources": [NFLVERSE, {"name": f"{orow['team_name']} official site", "url": f"https://www.{SITES[o]}"}]}
+
+    # Briefing (facts and headlines only, no AI)
+    briefing = []
+    game_items = []
+    if last:
+        r, a, b = s.result(last, t)
+        o = opp_of(last)
+        verb = {"W": "beat", "L": "lost to", "T": "tied"}[r]
+        where = "at home" if last["home"] == t else "on the road"
+        body = (f"The {nick} {verb} the {s.teams[o]['team_nick']} {a}-{b} {where} in {week_label(last)}"
+                f" ({date_label(last['ko']) if last['ko'] else ''}). That puts them at {s.record_text(t)}, "
+                f"{s.division_place(t)}.")
+        src = [x for x in (pfr_link(last), NFLVERSE) if x]
+        game_items.append({"tag": "new" if last["ko"] and NOW - last["ko"] < timedelta(days=3) else "",
+                           "title": f"{'Win' if r == 'W' else 'Loss' if r == 'L' else 'Tie'}, {a}-{b} {'vs.' if last['home'] == t else 'at'} {s.teams[o]['team_nick']}",
+                           "body": body, "sources": src})
+    if nxt:
+        o = opp_of(nxt)
+        body = (f"{week_label(nxt)}: {'vs.' if nxt['home'] == t else 'at'} the {s.teams[o]['team_name']} "
+                f"({s.record_text(o)}), {next_game['dateLabel']} at {next_game['timeLabel']}"
+                f"{', ' + nxt['stadium'] if nxt['stadium'] else ''}.")
+        if next_game["line"]:
+            body += f" Line: {next_game['line']}."
+        game_items.append({"tag": "", "title": f"Up next: {'vs.' if nxt['home'] == t else 'at'} {s.teams[o]['team_nick']}",
+                           "body": body, "sources": [NFLVERSE]})
+    if game_items:
+        briefing.append({"category": "Games", "items": game_items})
+    if injuries:
+        outs = [i for i in injuries if i["cls"] == "out"]
+        qs = [i for i in injuries if i["cls"] == "q"]
+        parts = []
+        if outs:
+            parts.append(f"Out: {', '.join(i['player'] + ' (' + i['pos'] + ')' for i in outs[:6])}{'…' if len(outs) > 6 else ''}.")
+        if qs:
+            parts.append(f"Questionable or limited: {', '.join(i['player'] + ' (' + i['pos'] + ')' for i in qs[:6])}{'…' if len(qs) > 6 else ''}.")
+        briefing.append({"category": "Injuries", "items": [{
+            "tag": "out" if outs else "q", "tagText": f"{len(outs)} OUT" if outs else f"{len(qs)} Q",
+            "title": f"Week {inj_week} injury report", "body": " ".join(parts), "sources": [NFLVERSE]}]})
+    news = []
+    seen_titles = set()
+    for title, link, when in headlines:
+        if when and NOW - when > timedelta(days=7):
+            continue
+        if title in seen_titles:
+            continue
+        seen_titles.add(title)
+        when_txt = when.astimezone(ET_TZ).strftime("%a, %b %-d") if when else ""
+        news.append({"tag": "new" if when and NOW - when < timedelta(hours=24) else "", "title": title,
+                     "body": f"From the {name} official site{(' · ' + when_txt) if when_txt else ''}. Tap the source to read it there.",
+                     "sources": [{"name": f"{name} official site", "url": link}]})
+        if len(news) >= 8:
+            break
+    if news:
+        briefing.append({"category": "Team News", "items": news})
+
+    weeks_done = max((int(g["week"]) for g in s.reg_done), default=0)
+    upd = NOW.astimezone(ET_TZ)
+    return {
+        "state": "ready",
+        "updated": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "updatedLabel": upd.strftime("%a, %b %-d, %Y · %-I:%M %p ET"),
+        "team": {"abbr": t, "name": name, "short": nick, "division": div, "league": "NFL"},
+        "season": str(SEASON),
+        "record": s.record_text(t),
+        "divisionPlace": s.division_place(t),
+        "streak": s.streak(t),
+        "nextGame": next_game,
+        "briefing": briefing,
+        "injuries": injuries,
+        "injuryNote": inj_note,
+        "standings": standings,
+        "schedule": sched,
+        "scouting": scouting,
+        "teamStats": team_stats,
+        "playerStats": player_stats,
+        "statsNote": f"Regular season stats and ranks through Week {weeks_done}." if weeks_done else None,
+        "sources": [NFLVERSE, team_src,
+                    {"name": "Pro Football Reference", "url": "https://www.pro-football-reference.com"}],
+    }
+
+
+def main():
+    games = csv_rows(f"{REL}/schedules/games.csv")
+    teams_rows = csv_rows(f"{REL}/teams/teams_colors_logos.csv")
+    teams = {}
+    for r in teams_rows:
+        c = code(r["team_abbr"])
+        if c in SITES and c not in teams:
+            teams[c] = r
+    assert len(teams) == 32, f"expected 32 teams, got {len(teams)}"
+
+    def optional(url):
+        try:
+            return csv_rows(url)
+        except Exception as e:
+            print(f"warning: {url}: {e}", file=sys.stderr)
+            return []
+
+    inj = optional(f"{REL}/injuries/injuries_{SEASON}.csv")
+    pstats = optional(f"{REL}/stats_player/stats_player_reg_{SEASON}.csv")
+    tstats = optional(f"{REL}/stats_team/stats_team_reg_{SEASON}.csv")
+    s = Season(games, teams)
+    if not s.games:
+        sys.exit(f"no {SEASON} games in schedule")
+
+    skip_news = os.environ.get("SKIP_NEWS") == "1"
+    feeds = {}
+    for t in sorted(teams):
+        heads, feed = ([], None) if skip_news else fetch_headlines(t)
+        feeds[t] = feed
+        doc = build_team(s, t, inj, pstats, tstats, heads)
+        d = os.path.join(OUT, t)
+        os.makedirs(d, exist_ok=True)
+        new = json.dumps(doc, ensure_ascii=False, indent=1)
+        path = os.path.join(d, "briefing.json")
+        # Keep the old file (and its "updated" time) when nothing but the timestamp changed.
+        if os.path.exists(path):
+            old = json.load(open(path))
+            strip = lambda x: {k: v for k, v in x.items() if k not in ("updated", "updatedLabel")}
+            if strip(old) == strip(json.loads(new)):
+                continue
+        with open(path, "w") as f:
+            f.write(new + "\n")
+    print("feeds:", json.dumps(feeds, indent=0))
+    print(f"built {len(teams)} teams for {SEASON}; feeds found for {sum(1 for v in feeds.values() if v)}")
+
+
+if __name__ == "__main__":
+    main()

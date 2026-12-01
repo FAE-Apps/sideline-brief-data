@@ -1,0 +1,415 @@
+{
+ "state": "ready",
+ "updated": "2026-12-01T16:15:36Z",
+ "updatedLabel": "Tue, Dec 1, 2026 · 11:15 AM ET",
+ "team": {
+  "abbr": "NYG",
+  "name": "New York Giants",
+  "short": "Giants",
+  "division": "NFC East",
+  "league": "NFL"
+ },
+ "season": "2026",
+ "record": "7-3-1",
+ "divisionPlace": "1st in NFC East (leads by 2 games)",
+ "streak": "W2",
+ "nextGame": {
+  "week": "Week 13",
+  "opponent": "49ers",
+  "opponentRecord": "10-1",
+  "home": true,
+  "kickoffISO": "2026-12-06T18:00:00Z",
+  "dateLabel": "Sun, Dec 6",
+  "timeLabel": "1:00 PM ET",
+  "venue": "MetLife Stadium",
+  "line": "SF -6.5 · O/U 46.5",
+  "moneyline": "SF -271 · NYG +222"
+ },
+ "briefing": [
+  {
+   "category": "Games",
+   "items": [
+    {
+     "tag": "new",
+     "title": "Win, 34-30 at Colts",
+     "body": "The Giants beat the Colts 34-30 on the road in Week 12 (Sun, Nov 29). That puts them at 7-3-1, 1st in NFC East (leads by 2 games).",
+     "sources": [
+      {
+       "name": "Pro Football Reference box score",
+       "url": "https://www.pro-football-reference.com/boxscores/202611290clt.htm"
+      },
+      {
+       "name": "nflverse (CC BY 4.0)",
+       "url": "https://github.com/nflverse/nflverse-data"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. 49ers",
+     "body": "Week 13: vs. the San Francisco 49ers (10-1), Sun, Dec 6 at 1:00 PM ET, MetLife Stadium. Line: SF -6.5 · O/U 46.5.",
+     "sources": [
+      {
+       "name": "nflverse (CC BY 4.0)",
+       "url": "https://github.com/nflverse/nflverse-data"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Injuries",
+   "items": [
+    {
+     "tag": "out",
+     "tagText": "2 OUT",
+     "title": "Week 12 injury report",
+     "body": "Out: Elijah Campbell (S), Shelby Harris (DT). Questionable or limited: Abdul Carter (LB), Andru Phillips (CB).",
+     "sources": [
+      {
+       "name": "nflverse (CC BY 4.0)",
+       "url": "https://github.com/nflverse/nflverse-data"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "injuries": [
+  {
+   "player": "Elijah Campbell",
+   "pos": "S",
+   "injury": "Hamstring",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 12 report"
+  },
+  {
+   "player": "Shelby Harris",
+   "pos": "DT",
+   "injury": "Illness",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 12 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Abdul Carter",
+   "pos": "LB",
+   "injury": "Calf",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 12 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Andru Phillips",
+   "pos": "CB",
+   "injury": "Neck",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 12 report · practice: Limited Participation in Practice"
+  }
+ ],
+ "injuryNote": "From the official Week 12 injury report (via nflverse). The Week 13 report starts with Wednesday's practice.",
+ "standings": [
+  {
+   "team": "New York Giants",
+   "abbr": "NYG",
+   "w": 7,
+   "l": 3,
+   "me": true,
+   "t": 1
+  },
+  {
+   "team": "Washington Commanders",
+   "abbr": "WAS",
+   "w": 5,
+   "l": 5,
+   "me": false,
+   "t": 1
+  },
+  {
+   "team": "Dallas Cowboys",
+   "abbr": "DAL",
+   "w": 5,
+   "l": 7,
+   "me": false
+  },
+  {
+   "team": "Philadelphia Eagles",
+   "abbr": "PHI",
+   "w": 4,
+   "l": 7,
+   "me": false
+  }
+ ],
+ "schedule": [
+  {
+   "wk": "1",
+   "opp": "Dallas Cowboys",
+   "home": true,
+   "date": "Sun, Sep 13",
+   "result": "W",
+   "score": "28-20"
+  },
+  {
+   "wk": "2",
+   "opp": "Los Angeles Rams",
+   "home": false,
+   "date": "Mon, Sep 21",
+   "result": "L",
+   "score": "6-28"
+  },
+  {
+   "wk": "3",
+   "opp": "Tennessee Titans",
+   "home": true,
+   "date": "Sun, Sep 27",
+   "result": "W",
+   "score": "12-7"
+  },
+  {
+   "wk": "4",
+   "opp": "Arizona Cardinals",
+   "home": true,
+   "date": "Sun, Oct 4",
+   "result": "W",
+   "score": "36-24"
+  },
+  {
+   "wk": "5",
+   "opp": "Washington Commanders",
+   "home": false,
+   "date": "Sun, Oct 11",
+   "result": "T",
+   "score": "27-27"
+  },
+  {
+   "wk": "6",
+   "opp": "New Orleans Saints",
+   "home": true,
+   "date": "Sun, Oct 18",
+   "result": "L",
+   "score": "27-34"
+  },
+  {
+   "wk": "7",
+   "opp": "Houston Texans",
+   "home": false,
+   "date": "Sun, Oct 25",
+   "result": "W",
+   "score": "27-21"
+  },
+  {
+   "wk": "8",
+   "bye": true
+  },
+  {
+   "wk": "9",
+   "opp": "Philadelphia Eagles",
+   "home": false,
+   "date": "Sun, Nov 8",
+   "result": "W",
+   "score": "19-11"
+  },
+  {
+   "wk": "10",
+   "opp": "Washington Commanders",
+   "home": true,
+   "date": "Thu, Nov 12",
+   "result": "L",
+   "score": "21-24"
+  },
+  {
+   "wk": "11",
+   "opp": "Jacksonville Jaguars",
+   "home": true,
+   "date": "Sun, Nov 22",
+   "result": "W",
+   "score": "23-18"
+  },
+  {
+   "wk": "12",
+   "opp": "Indianapolis Colts",
+   "home": false,
+   "date": "Sun, Nov 29",
+   "result": "W",
+   "score": "34-30"
+  },
+  {
+   "wk": "13",
+   "opp": "San Francisco 49ers",
+   "home": true,
+   "date": "Sun, Dec 6",
+   "time": "1:00 PM ET",
+   "next": true
+  },
+  {
+   "wk": "14",
+   "opp": "Seattle Seahawks",
+   "home": false,
+   "date": "Sun, Dec 13",
+   "time": "4:25 PM ET"
+  },
+  {
+   "wk": "15",
+   "opp": "Cleveland Browns",
+   "home": true,
+   "date": "Sun, Dec 20",
+   "time": "1:00 PM ET"
+  },
+  {
+   "wk": "16",
+   "opp": "Detroit Lions",
+   "home": false,
+   "date": "Mon, Dec 28",
+   "time": "8:15 PM ET"
+  },
+  {
+   "wk": "17",
+   "opp": "Dallas Cowboys",
+   "home": false,
+   "date": "Sun, Jan 3",
+   "time": "1:00 PM ET"
+  },
+  {
+   "wk": "18",
+   "opp": "Philadelphia Eagles",
+   "home": true,
+   "date": "Sun, Jan 10",
+   "time": "1:00 PM ET"
+  }
+ ],
+ "scouting": {
+  "title": "San Francisco 49ers",
+  "facts": [
+   [
+    "Game",
+    "Sun, Dec 6 · 1:00 PM ET · MetLife Stadium"
+   ],
+   [
+    "Record",
+    "10-1 · 1st in NFC West (leads by 3 games)"
+   ],
+   [
+    "Line",
+    "SF -6.5 · O/U 46.5 · SF -271 · NYG +222"
+   ],
+   [
+    "Last game",
+    "W 20-17 vs. Seahawks"
+   ],
+   [
+    "Streak",
+    "W4"
+   ],
+   [
+    "Offense",
+    "30.5 points per game (2nd of 32)"
+   ],
+   [
+    "Defense",
+    "20.3 points allowed per game (8th of 32)"
+   ],
+   [
+    "Injuries",
+    "Week 12: 2 ruled out (Brock Purdy, Jordan Watkins)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "nflverse (CC BY 4.0)",
+    "url": "https://github.com/nflverse/nflverse-data"
+   },
+   {
+    "name": "San Francisco 49ers official site",
+    "url": "https://www.49ers.com"
+   }
+  ]
+ },
+ "teamStats": [
+  {
+   "v": "23.6",
+   "k": "Points per game",
+   "rank": 13,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false,
+   "d": "260 points in 11 games"
+  },
+  {
+   "v": "22.2",
+   "k": "Points allowed per game",
+   "rank": 13,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "244 allowed"
+  },
+  {
+   "v": "+16",
+   "k": "Point differential",
+   "rank": 14,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false
+  },
+  {
+   "v": "239.5",
+   "k": "Passing yards per game",
+   "rank": 16,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false
+  },
+  {
+   "v": "111.5",
+   "k": "Rushing yards per game",
+   "rank": 18,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false
+  }
+ ],
+ "playerStats": [
+  {
+   "v": "1,356",
+   "k": "McCarthy pass yds",
+   "d": "J.J. McCarthy · 4 TD · 3 INT",
+   "rankNote": "Outside top 10"
+  },
+  {
+   "v": "583",
+   "k": "Skattebo rush yds",
+   "d": "Cam Skattebo · 143 car · 4 TD",
+   "rankNote": "Outside top 10"
+  },
+  {
+   "v": "824",
+   "k": "Nabers rec yds",
+   "d": "Malik Nabers · 69 rec · 3 TD",
+   "rankNote": "Outside top 10"
+  },
+  {
+   "v": "4.5",
+   "k": "Reese sacks",
+   "d": "Arvell Reese · 56 solo tackles",
+   "rankNote": "Outside top 10"
+  }
+ ],
+ "statsNote": "Regular season stats and ranks through Week 12.",
+ "sources": [
+  {
+   "name": "nflverse (CC BY 4.0)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "name": "New York Giants official site",
+   "url": "https://www.giants.com"
+  },
+  {
+   "name": "Pro Football Reference",
+   "url": "https://www.pro-football-reference.com"
+  }
+ ]
+}

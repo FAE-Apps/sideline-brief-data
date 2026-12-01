@@ -1,0 +1,416 @@
+{
+ "state": "ready",
+ "updated": "2026-12-01T16:15:36Z",
+ "updatedLabel": "Tue, Dec 1, 2026 · 11:15 AM ET",
+ "team": {
+  "abbr": "CIN",
+  "name": "Cincinnati Bengals",
+  "short": "Bengals",
+  "division": "AFC North",
+  "league": "NFL"
+ },
+ "season": "2026",
+ "record": "8-3",
+ "divisionPlace": "1st in AFC North (leads by 1 game)",
+ "streak": "W1",
+ "nextGame": {
+  "week": "Week 13",
+  "opponent": "Browns",
+  "opponentRecord": "6-5",
+  "home": false,
+  "kickoffISO": "2026-12-06T18:00:00Z",
+  "dateLabel": "Sun, Dec 6",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Huntington Bank Field",
+  "line": "CIN -7 · O/U 43.5",
+  "moneyline": "CIN -356 · CLE +285"
+ },
+ "briefing": [
+  {
+   "category": "Games",
+   "items": [
+    {
+     "tag": "new",
+     "title": "Win, 19-9 vs. Saints",
+     "body": "The Bengals beat the Saints 19-9 at home in Week 12 (Sun, Nov 29). That puts them at 8-3, 1st in AFC North (leads by 1 game).",
+     "sources": [
+      {
+       "name": "Pro Football Reference box score",
+       "url": "https://www.pro-football-reference.com/boxscores/202611290cin.htm"
+      },
+      {
+       "name": "nflverse (CC BY 4.0)",
+       "url": "https://github.com/nflverse/nflverse-data"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: at Browns",
+     "body": "Week 13: at the Cleveland Browns (6-5), Sun, Dec 6 at 1:00 PM ET, Huntington Bank Field. Line: CIN -7 · O/U 43.5.",
+     "sources": [
+      {
+       "name": "nflverse (CC BY 4.0)",
+       "url": "https://github.com/nflverse/nflverse-data"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Injuries",
+   "items": [
+    {
+     "tag": "out",
+     "tagText": "1 OUT",
+     "title": "Week 12 injury report",
+     "body": "Out: Dalton Risner (G). Questionable or limited: Andrei Iosivas (WR), Jalen Davis (CB), Tee Higgins (WR).",
+     "sources": [
+      {
+       "name": "nflverse (CC BY 4.0)",
+       "url": "https://github.com/nflverse/nflverse-data"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "injuries": [
+  {
+   "player": "Dalton Risner",
+   "pos": "G",
+   "injury": "Knee",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 12 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Andrei Iosivas",
+   "pos": "WR",
+   "injury": "Thumb",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 12 report · practice: Full Participation in Practice"
+  },
+  {
+   "player": "Jalen Davis",
+   "pos": "CB",
+   "injury": "Hamstring",
+   "status": "Doubtful",
+   "cls": "q",
+   "note": "Week 12 report · practice: Full Participation in Practice"
+  },
+  {
+   "player": "Tee Higgins",
+   "pos": "WR",
+   "injury": "Hamstring",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 12 report · practice: Did Not Participate In Practice"
+  }
+ ],
+ "injuryNote": "From the official Week 12 injury report (via nflverse). The Week 13 report starts with Wednesday's practice.",
+ "standings": [
+  {
+   "team": "Cincinnati Bengals",
+   "abbr": "CIN",
+   "w": 8,
+   "l": 3,
+   "me": true
+  },
+  {
+   "team": "Pittsburgh Steelers",
+   "abbr": "PIT",
+   "w": 7,
+   "l": 4,
+   "me": false
+  },
+  {
+   "team": "Cleveland Browns",
+   "abbr": "CLE",
+   "w": 6,
+   "l": 5,
+   "me": false
+  },
+  {
+   "team": "Baltimore Ravens",
+   "abbr": "BAL",
+   "w": 4,
+   "l": 8,
+   "me": false
+  }
+ ],
+ "schedule": [
+  {
+   "wk": "1",
+   "opp": "Tampa Bay Buccaneers",
+   "home": true,
+   "date": "Sun, Sep 13",
+   "result": "W",
+   "score": "33-27"
+  },
+  {
+   "wk": "2",
+   "opp": "Houston Texans",
+   "home": false,
+   "date": "Sun, Sep 20",
+   "result": "W",
+   "score": "20-6"
+  },
+  {
+   "wk": "3",
+   "opp": "Pittsburgh Steelers",
+   "home": false,
+   "date": "Sun, Sep 27",
+   "result": "L",
+   "score": "27-30"
+  },
+  {
+   "wk": "4",
+   "opp": "Jacksonville Jaguars",
+   "home": true,
+   "date": "Sun, Oct 4",
+   "result": "L",
+   "score": "17-22"
+  },
+  {
+   "wk": "5",
+   "opp": "Miami Dolphins",
+   "home": false,
+   "date": "Sun, Oct 11",
+   "result": "W",
+   "score": "31-24"
+  },
+  {
+   "wk": "6",
+   "bye": true
+  },
+  {
+   "wk": "7",
+   "opp": "Baltimore Ravens",
+   "home": false,
+   "date": "Sun, Oct 25",
+   "result": "W",
+   "score": "35-13"
+  },
+  {
+   "wk": "8",
+   "opp": "Tennessee Titans",
+   "home": true,
+   "date": "Sun, Nov 1",
+   "result": "W",
+   "score": "43-36"
+  },
+  {
+   "wk": "9",
+   "opp": "Atlanta Falcons",
+   "home": false,
+   "date": "Sun, Nov 8",
+   "result": "W",
+   "score": "34-17"
+  },
+  {
+   "wk": "10",
+   "opp": "Pittsburgh Steelers",
+   "home": true,
+   "date": "Sun, Nov 15",
+   "result": "W",
+   "score": "38-18"
+  },
+  {
+   "wk": "11",
+   "opp": "Washington Commanders",
+   "home": false,
+   "date": "Mon, Nov 23",
+   "result": "L",
+   "score": "20-22"
+  },
+  {
+   "wk": "12",
+   "opp": "New Orleans Saints",
+   "home": true,
+   "date": "Sun, Nov 29",
+   "result": "W",
+   "score": "19-9"
+  },
+  {
+   "wk": "13",
+   "opp": "Cleveland Browns",
+   "home": false,
+   "date": "Sun, Dec 6",
+   "time": "1:00 PM ET",
+   "next": true
+  },
+  {
+   "wk": "14",
+   "opp": "Kansas City Chiefs",
+   "home": true,
+   "date": "Sun, Dec 13",
+   "time": "4:25 PM ET"
+  },
+  {
+   "wk": "15",
+   "opp": "Carolina Panthers",
+   "home": false,
+   "date": "Sun, Dec 20",
+   "time": "1:00 PM ET"
+  },
+  {
+   "wk": "16",
+   "opp": "Indianapolis Colts",
+   "home": false,
+   "date": "Sun, Dec 27",
+   "time": "1:00 PM ET"
+  },
+  {
+   "wk": "17",
+   "opp": "Baltimore Ravens",
+   "home": true,
+   "date": "Thu, Dec 31",
+   "time": "8:15 PM ET"
+  },
+  {
+   "wk": "18",
+   "opp": "Cleveland Browns",
+   "home": true,
+   "date": "Sun, Jan 10",
+   "time": "1:00 PM ET"
+  }
+ ],
+ "scouting": {
+  "title": "Cleveland Browns",
+  "facts": [
+   [
+    "Game",
+    "Sun, Dec 6 · 1:00 PM ET · Huntington Bank Field"
+   ],
+   [
+    "Record",
+    "6-5 · 3rd in AFC North (2 games back)"
+   ],
+   [
+    "Line",
+    "CIN -7 · O/U 43.5 · CIN -356 · CLE +285"
+   ],
+   [
+    "Last game",
+    "L 13-16 vs. Raiders"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "18.3 points per game (29th of 32)"
+   ],
+   [
+    "Defense",
+    "21.5 points allowed per game (11th of 32)"
+   ],
+   [
+    "Injuries",
+    "Week 12: 1 ruled out (Derek Barnett)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "nflverse (CC BY 4.0)",
+    "url": "https://github.com/nflverse/nflverse-data"
+   },
+   {
+    "name": "Cleveland Browns official site",
+    "url": "https://www.clevelandbrowns.com"
+   }
+  ]
+ },
+ "teamStats": [
+  {
+   "v": "28.8",
+   "k": "Points per game",
+   "rank": 6,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false,
+   "d": "317 points in 11 games"
+  },
+  {
+   "v": "20.4",
+   "k": "Points allowed per game",
+   "rank": 9,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "224 allowed"
+  },
+  {
+   "v": "+93",
+   "k": "Point differential",
+   "rank": 5,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false
+  },
+  {
+   "v": "294.2",
+   "k": "Passing yards per game",
+   "rank": 1,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false
+  },
+  {
+   "v": "83.6",
+   "k": "Rushing yards per game",
+   "rank": 30,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false
+  }
+ ],
+ "playerStats": [
+  {
+   "v": "3,236",
+   "k": "Burrow pass yds",
+   "d": "Joe Burrow · 30 TD · 6 INT",
+   "rank": 2,
+   "tie": false
+  },
+  {
+   "v": "474",
+   "k": "Brown rush yds",
+   "d": "Chase Brown · 131 car · 1 TD",
+   "rankNote": "Outside top 10"
+  },
+  {
+   "v": "924",
+   "k": "Chase rec yds",
+   "d": "Ja'Marr Chase · 70 rec · 7 TD",
+   "rank": 6,
+   "tie": false
+  },
+  {
+   "v": "11.5",
+   "k": "Mafe sacks",
+   "d": "Boye Mafe · 20 solo tackles",
+   "rank": 1,
+   "tie": true
+  }
+ ],
+ "statsNote": "Regular season stats and ranks through Week 12.",
+ "sources": [
+  {
+   "name": "nflverse (CC BY 4.0)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "name": "Cincinnati Bengals official site",
+   "url": "https://www.bengals.com"
+  },
+  {
+   "name": "Pro Football Reference",
+   "url": "https://www.pro-football-reference.com"
+  }
+ ]
+}

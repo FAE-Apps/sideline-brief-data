@@ -1,0 +1,415 @@
+{
+ "state": "ready",
+ "updated": "2026-12-01T16:15:36Z",
+ "updatedLabel": "Tue, Dec 1, 2026 · 11:15 AM ET",
+ "team": {
+  "abbr": "PHI",
+  "name": "Philadelphia Eagles",
+  "short": "Eagles",
+  "division": "NFC East",
+  "league": "NFL"
+ },
+ "season": "2026",
+ "record": "4-7",
+ "divisionPlace": "4th in NFC East (3.5 games back)",
+ "streak": "W2",
+ "nextGame": {
+  "week": "Week 13",
+  "opponent": "Cardinals",
+  "opponentRecord": "3-9",
+  "home": false,
+  "kickoffISO": "2026-12-06T21:05:00Z",
+  "dateLabel": "Sun, Dec 6",
+  "timeLabel": "4:05 PM ET",
+  "venue": "State Farm Stadium",
+  "line": "PHI -4.5 · O/U 37.5",
+  "moneyline": "PHI -224 · ARI +187"
+ },
+ "briefing": [
+  {
+   "category": "Games",
+   "items": [
+    {
+     "tag": "",
+     "title": "Win, 39-38 at Cowboys",
+     "body": "The Eagles beat the Cowboys 39-38 on the road in Week 12 (Thu, Nov 26). That puts them at 4-7, 4th in NFC East (3.5 games back).",
+     "sources": [
+      {
+       "name": "Pro Football Reference box score",
+       "url": "https://www.pro-football-reference.com/boxscores/202611260dal.htm"
+      },
+      {
+       "name": "nflverse (CC BY 4.0)",
+       "url": "https://github.com/nflverse/nflverse-data"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: at Cardinals",
+     "body": "Week 13: at the Arizona Cardinals (3-9), Sun, Dec 6 at 4:05 PM ET, State Farm Stadium. Line: PHI -4.5 · O/U 37.5.",
+     "sources": [
+      {
+       "name": "nflverse (CC BY 4.0)",
+       "url": "https://github.com/nflverse/nflverse-data"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Injuries",
+   "items": [
+    {
+     "tag": "out",
+     "tagText": "2 OUT",
+     "title": "Week 12 injury report",
+     "body": "Out: Arnold Ebiketie (LB), Jonathan Jones (CB). Questionable or limited: Smael Mondon Jr. (LB), Will Shipley (RB).",
+     "sources": [
+      {
+       "name": "nflverse (CC BY 4.0)",
+       "url": "https://github.com/nflverse/nflverse-data"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "injuries": [
+  {
+   "player": "Arnold Ebiketie",
+   "pos": "LB",
+   "injury": "Oblique",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 12 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Jonathan Jones",
+   "pos": "CB",
+   "injury": "Ankle",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 12 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Smael Mondon Jr.",
+   "pos": "LB",
+   "injury": "Ankle",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 12 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Will Shipley",
+   "pos": "RB",
+   "injury": "Foot",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 12 report · practice: Limited Participation in Practice"
+  }
+ ],
+ "injuryNote": "From the official Week 12 injury report (via nflverse). The Week 13 report starts with Wednesday's practice.",
+ "standings": [
+  {
+   "team": "New York Giants",
+   "abbr": "NYG",
+   "w": 7,
+   "l": 3,
+   "me": false,
+   "t": 1
+  },
+  {
+   "team": "Washington Commanders",
+   "abbr": "WAS",
+   "w": 5,
+   "l": 5,
+   "me": false,
+   "t": 1
+  },
+  {
+   "team": "Dallas Cowboys",
+   "abbr": "DAL",
+   "w": 5,
+   "l": 7,
+   "me": false
+  },
+  {
+   "team": "Philadelphia Eagles",
+   "abbr": "PHI",
+   "w": 4,
+   "l": 7,
+   "me": true
+  }
+ ],
+ "schedule": [
+  {
+   "wk": "1",
+   "opp": "Washington Commanders",
+   "home": true,
+   "date": "Sun, Sep 13",
+   "result": "W",
+   "score": "24-22"
+  },
+  {
+   "wk": "2",
+   "opp": "Tennessee Titans",
+   "home": false,
+   "date": "Sun, Sep 20",
+   "result": "W",
+   "score": "24-20"
+  },
+  {
+   "wk": "3",
+   "opp": "Chicago Bears",
+   "home": false,
+   "date": "Mon, Sep 28",
+   "result": "L",
+   "score": "7-27"
+  },
+  {
+   "wk": "4",
+   "opp": "Los Angeles Rams",
+   "home": true,
+   "date": "Sun, Oct 4",
+   "result": "L",
+   "score": "20-24"
+  },
+  {
+   "wk": "5",
+   "opp": "Jacksonville Jaguars",
+   "home": false,
+   "date": "Sun, Oct 11",
+   "result": "L",
+   "score": "17-19"
+  },
+  {
+   "wk": "6",
+   "opp": "Carolina Panthers",
+   "home": true,
+   "date": "Sun, Oct 18",
+   "result": "L",
+   "score": "14-25"
+  },
+  {
+   "wk": "7",
+   "opp": "Dallas Cowboys",
+   "home": true,
+   "date": "Mon, Oct 26",
+   "result": "L",
+   "score": "21-38"
+  },
+  {
+   "wk": "8",
+   "opp": "Washington Commanders",
+   "home": false,
+   "date": "Sun, Nov 1",
+   "result": "L",
+   "score": "10-27"
+  },
+  {
+   "wk": "9",
+   "opp": "New York Giants",
+   "home": true,
+   "date": "Sun, Nov 8",
+   "result": "L",
+   "score": "11-19"
+  },
+  {
+   "wk": "10",
+   "bye": true
+  },
+  {
+   "wk": "11",
+   "opp": "Pittsburgh Steelers",
+   "home": true,
+   "date": "Sun, Nov 22",
+   "result": "W",
+   "score": "19-16"
+  },
+  {
+   "wk": "12",
+   "opp": "Dallas Cowboys",
+   "home": false,
+   "date": "Thu, Nov 26",
+   "result": "W",
+   "score": "39-38"
+  },
+  {
+   "wk": "13",
+   "opp": "Arizona Cardinals",
+   "home": false,
+   "date": "Sun, Dec 6",
+   "time": "4:05 PM ET",
+   "next": true
+  },
+  {
+   "wk": "14",
+   "opp": "Indianapolis Colts",
+   "home": true,
+   "date": "Sun, Dec 13",
+   "time": "1:00 PM ET"
+  },
+  {
+   "wk": "15",
+   "opp": "Seattle Seahawks",
+   "home": true,
+   "date": "Sat, Dec 19",
+   "time": "5:00 PM ET"
+  },
+  {
+   "wk": "16",
+   "opp": "Houston Texans",
+   "home": true,
+   "date": "Thu, Dec 24",
+   "time": "8:15 PM ET"
+  },
+  {
+   "wk": "17",
+   "opp": "San Francisco 49ers",
+   "home": false,
+   "date": "Sun, Jan 3",
+   "time": "8:20 PM ET"
+  },
+  {
+   "wk": "18",
+   "opp": "New York Giants",
+   "home": false,
+   "date": "Sun, Jan 10",
+   "time": "1:00 PM ET"
+  }
+ ],
+ "scouting": {
+  "title": "Arizona Cardinals",
+  "facts": [
+   [
+    "Game",
+    "Sun, Dec 6 · 4:05 PM ET · State Farm Stadium"
+   ],
+   [
+    "Record",
+    "3-9 · 4th in NFC West (7.5 games back)"
+   ],
+   [
+    "Line",
+    "PHI -4.5 · O/U 37.5 · PHI -224 · ARI +187"
+   ],
+   [
+    "Last game",
+    "L 17-27 vs. Commanders"
+   ],
+   [
+    "Streak",
+    "L4"
+   ],
+   [
+    "Offense",
+    "17.3 points per game (30th of 32)"
+   ],
+   [
+    "Defense",
+    "29.2 points allowed per game (30th of 32)"
+   ],
+   [
+    "Injuries",
+    "Week 12: 3 ruled out (Zachary Carter, Jon Gaines II, Carson Beck)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "nflverse (CC BY 4.0)",
+    "url": "https://github.com/nflverse/nflverse-data"
+   },
+   {
+    "name": "Arizona Cardinals official site",
+    "url": "https://www.azcardinals.com"
+   }
+  ]
+ },
+ "teamStats": [
+  {
+   "v": "18.7",
+   "k": "Points per game",
+   "rank": 28,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false,
+   "d": "206 points in 11 games"
+  },
+  {
+   "v": "25.0",
+   "k": "Points allowed per game",
+   "rank": 22,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "275 allowed"
+  },
+  {
+   "v": "-69",
+   "k": "Point differential",
+   "rank": 26,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false
+  },
+  {
+   "v": "201.1",
+   "k": "Passing yards per game",
+   "rank": 26,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false
+  },
+  {
+   "v": "86.9",
+   "k": "Rushing yards per game",
+   "rank": 29,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false
+  }
+ ],
+ "playerStats": [
+  {
+   "v": "933",
+   "k": "Hurts pass yds",
+   "d": "Jalen Hurts · 8 TD · 3 INT",
+   "rankNote": "Outside top 10"
+  },
+  {
+   "v": "378",
+   "k": "Barkley rush yds",
+   "d": "Saquon Barkley · 91 car · 4 TD",
+   "rankNote": "Outside top 10"
+  },
+  {
+   "v": "551",
+   "k": "Smith rec yds",
+   "d": "DeVonta Smith · 42 rec · 4 TD",
+   "rankNote": "Outside top 10"
+  },
+  {
+   "v": "6",
+   "k": "Carter sacks",
+   "d": "Jalen Carter · 14 solo tackles",
+   "rankNote": "Outside top 10"
+  }
+ ],
+ "statsNote": "Regular season stats and ranks through Week 12.",
+ "sources": [
+  {
+   "name": "nflverse (CC BY 4.0)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "name": "Philadelphia Eagles official site",
+   "url": "https://www.philadelphiaeagles.com"
+  },
+  {
+   "name": "Pro Football Reference",
+   "url": "https://www.pro-football-reference.com"
+  }
+ ]
+}

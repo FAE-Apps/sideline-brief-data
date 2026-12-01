@@ -1,0 +1,411 @@
+{
+ "state": "ready",
+ "updated": "2026-12-01T16:15:36Z",
+ "updatedLabel": "Tue, Dec 1, 2026 · 11:15 AM ET",
+ "team": {
+  "abbr": "NYJ",
+  "name": "New York Jets",
+  "short": "Jets",
+  "division": "AFC East",
+  "league": "NFL"
+ },
+ "season": "2026",
+ "record": "4-8",
+ "divisionPlace": "3rd in AFC East (6.5 games back)",
+ "streak": "W2",
+ "nextGame": {
+  "week": "Week 14",
+  "opponent": "Broncos",
+  "opponentRecord": "8-3",
+  "home": true,
+  "kickoffISO": "2026-12-13T18:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "1:00 PM ET",
+  "venue": "MetLife Stadium",
+  "line": null,
+  "moneyline": null
+ },
+ "briefing": [
+  {
+   "category": "Games",
+   "items": [
+    {
+     "tag": "new",
+     "title": "Win, 23-12 at Dolphins",
+     "body": "The Jets beat the Dolphins 23-12 on the road in Week 12 (Sun, Nov 29). That puts them at 4-8, 3rd in AFC East (6.5 games back).",
+     "sources": [
+      {
+       "name": "Pro Football Reference box score",
+       "url": "https://www.pro-football-reference.com/boxscores/202611290mia.htm"
+      },
+      {
+       "name": "nflverse (CC BY 4.0)",
+       "url": "https://github.com/nflverse/nflverse-data"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Broncos",
+     "body": "Week 14: vs. the Denver Broncos (8-3), Sun, Dec 13 at 1:00 PM ET, MetLife Stadium.",
+     "sources": [
+      {
+       "name": "nflverse (CC BY 4.0)",
+       "url": "https://github.com/nflverse/nflverse-data"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Injuries",
+   "items": [
+    {
+     "tag": "out",
+     "tagText": "2 OUT",
+     "title": "Week 12 injury report",
+     "body": "Out: David Onyemata (DT), Omar Cooper Jr. (WR). Questionable or limited: Harrison Phillips (DT), T'Vondre Sweat (DT).",
+     "sources": [
+      {
+       "name": "nflverse (CC BY 4.0)",
+       "url": "https://github.com/nflverse/nflverse-data"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "injuries": [
+  {
+   "player": "David Onyemata",
+   "pos": "DT",
+   "injury": "Abdomen",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 12 report · practice: Full Participation in Practice"
+  },
+  {
+   "player": "Omar Cooper Jr.",
+   "pos": "WR",
+   "injury": "Ankle",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 12 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Harrison Phillips",
+   "pos": "DT",
+   "injury": "Ankle",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 12 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "T'Vondre Sweat",
+   "pos": "DT",
+   "injury": "Knee",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 12 report · practice: Full Participation in Practice"
+  }
+ ],
+ "injuryNote": "From the official Week 12 injury report (via nflverse). The Week 14 report starts with Wednesday's practice.",
+ "standings": [
+  {
+   "team": "Buffalo Bills",
+   "abbr": "BUF",
+   "w": 10,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "New England Patriots",
+   "abbr": "NE",
+   "w": 6,
+   "l": 5,
+   "me": false
+  },
+  {
+   "team": "New York Jets",
+   "abbr": "NYJ",
+   "w": 4,
+   "l": 8,
+   "me": true
+  },
+  {
+   "team": "Miami Dolphins",
+   "abbr": "MIA",
+   "w": 1,
+   "l": 10,
+   "me": false
+  }
+ ],
+ "schedule": [
+  {
+   "wk": "1",
+   "opp": "Tennessee Titans",
+   "home": false,
+   "date": "Sun, Sep 13",
+   "result": "W",
+   "score": "23-10"
+  },
+  {
+   "wk": "2",
+   "opp": "Green Bay Packers",
+   "home": true,
+   "date": "Sun, Sep 20",
+   "result": "L",
+   "score": "17-20"
+  },
+  {
+   "wk": "3",
+   "opp": "Detroit Lions",
+   "home": false,
+   "date": "Sun, Sep 27",
+   "result": "L",
+   "score": "24-31"
+  },
+  {
+   "wk": "4",
+   "opp": "Chicago Bears",
+   "home": false,
+   "date": "Sun, Oct 4",
+   "result": "L",
+   "score": "12-23"
+  },
+  {
+   "wk": "5",
+   "opp": "Cleveland Browns",
+   "home": true,
+   "date": "Sun, Oct 11",
+   "result": "W",
+   "score": "17-12"
+  },
+  {
+   "wk": "6",
+   "opp": "New England Patriots",
+   "home": false,
+   "date": "Sun, Oct 18",
+   "result": "L",
+   "score": "19-26"
+  },
+  {
+   "wk": "7",
+   "opp": "Miami Dolphins",
+   "home": true,
+   "date": "Sun, Oct 25",
+   "result": "L",
+   "score": "25-28"
+  },
+  {
+   "wk": "8",
+   "opp": "Las Vegas Raiders",
+   "home": true,
+   "date": "Sun, Nov 1",
+   "result": "L",
+   "score": "33-38"
+  },
+  {
+   "wk": "9",
+   "opp": "Kansas City Chiefs",
+   "home": false,
+   "date": "Sun, Nov 8",
+   "result": "L",
+   "score": "12-35"
+  },
+  {
+   "wk": "10",
+   "opp": "Buffalo Bills",
+   "home": true,
+   "date": "Sun, Nov 15",
+   "result": "L",
+   "score": "12-31"
+  },
+  {
+   "wk": "11",
+   "opp": "Los Angeles Chargers",
+   "home": false,
+   "date": "Sun, Nov 22",
+   "result": "W",
+   "score": "27-24"
+  },
+  {
+   "wk": "12",
+   "opp": "Miami Dolphins",
+   "home": false,
+   "date": "Sun, Nov 29",
+   "result": "W",
+   "score": "23-12"
+  },
+  {
+   "wk": "13",
+   "bye": true
+  },
+  {
+   "wk": "14",
+   "opp": "Denver Broncos",
+   "home": true,
+   "date": "Sun, Dec 13",
+   "time": "1:00 PM ET",
+   "next": true
+  },
+  {
+   "wk": "15",
+   "opp": "Arizona Cardinals",
+   "home": false,
+   "date": "Sun, Dec 20",
+   "time": "4:05 PM ET"
+  },
+  {
+   "wk": "16",
+   "opp": "New England Patriots",
+   "home": true,
+   "date": "Sun, Dec 27",
+   "time": "1:00 PM ET"
+  },
+  {
+   "wk": "17",
+   "opp": "Minnesota Vikings",
+   "home": true,
+   "date": "Sun, Jan 3",
+   "time": "1:00 PM ET"
+  },
+  {
+   "wk": "18",
+   "opp": "Buffalo Bills",
+   "home": false,
+   "date": "Sun, Jan 10",
+   "time": "1:00 PM ET"
+  }
+ ],
+ "scouting": {
+  "title": "Denver Broncos",
+  "facts": [
+   [
+    "Game",
+    "Sun, Dec 13 · 1:00 PM ET · MetLife Stadium"
+   ],
+   [
+    "Record",
+    "8-3 · T-1st in AFC West"
+   ],
+   [
+    "Last game",
+    "L 5-27 at Steelers"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "21.9 points per game (18th of 32)"
+   ],
+   [
+    "Defense",
+    "21.5 points allowed per game (12th of 32)"
+   ],
+   [
+    "Injuries",
+    "Week 12: 3 ruled out (Taylor Rapp, Sai'vion Jones, Caleb Lohner)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "nflverse (CC BY 4.0)",
+    "url": "https://github.com/nflverse/nflverse-data"
+   },
+   {
+    "name": "Denver Broncos official site",
+    "url": "https://www.denverbroncos.com"
+   }
+  ]
+ },
+ "teamStats": [
+  {
+   "v": "20.3",
+   "k": "Points per game",
+   "rank": 23,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false,
+   "d": "244 points in 12 games"
+  },
+  {
+   "v": "24.2",
+   "k": "Points allowed per game",
+   "rank": 20,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "290 allowed"
+  },
+  {
+   "v": "-46",
+   "k": "Point differential",
+   "rank": 22,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false
+  },
+  {
+   "v": "231.8",
+   "k": "Passing yards per game",
+   "rank": 18,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false
+  },
+  {
+   "v": "108.0",
+   "k": "Rushing yards per game",
+   "rank": 21,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false
+  }
+ ],
+ "playerStats": [
+  {
+   "v": "2,645",
+   "k": "Smith pass yds",
+   "d": "Geno Smith · 16 TD · 3 INT",
+   "rankNote": "Outside top 10"
+  },
+  {
+   "v": "767",
+   "k": "Allen rush yds",
+   "d": "Braelon Allen · 157 car · 3 TD",
+   "rankNote": "Outside top 10"
+  },
+  {
+   "v": "766",
+   "k": "Wilson rec yds",
+   "d": "Garrett Wilson · 57 rec · 3 TD",
+   "rankNote": "Outside top 10"
+  },
+  {
+   "v": "11.5",
+   "k": "Bailey sacks",
+   "d": "David Bailey · 31 solo tackles",
+   "rank": 1,
+   "tie": true
+  }
+ ],
+ "statsNote": "Regular season stats and ranks through Week 12.",
+ "sources": [
+  {
+   "name": "nflverse (CC BY 4.0)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "name": "New York Jets official site",
+   "url": "https://www.newyorkjets.com"
+  },
+  {
+   "name": "Pro Football Reference",
+   "url": "https://www.pro-football-reference.com"
+  }
+ ]
+}

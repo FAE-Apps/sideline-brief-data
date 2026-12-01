@@ -1,0 +1,415 @@
+{
+ "state": "ready",
+ "updated": "2026-12-01T16:15:36Z",
+ "updatedLabel": "Tue, Dec 1, 2026 · 11:15 AM ET",
+ "team": {
+  "abbr": "MIN",
+  "name": "Minnesota Vikings",
+  "short": "Vikings",
+  "division": "NFC North",
+  "league": "NFL"
+ },
+ "season": "2026",
+ "record": "8-3",
+ "divisionPlace": "T-2nd in NFC North (1 game back)",
+ "streak": "W1",
+ "nextGame": {
+  "week": "Week 13",
+  "opponent": "Panthers",
+  "opponentRecord": "6-5",
+  "home": true,
+  "kickoffISO": "2026-12-06T21:25:00Z",
+  "dateLabel": "Sun, Dec 6",
+  "timeLabel": "4:25 PM ET",
+  "venue": "U.S. Bank Stadium",
+  "line": "MIN -6.5 · O/U 43.5",
+  "moneyline": "CAR +240 · MIN -295"
+ },
+ "briefing": [
+  {
+   "category": "Games",
+   "items": [
+    {
+     "tag": "new",
+     "title": "Win, 28-14 vs. Falcons",
+     "body": "The Vikings beat the Falcons 28-14 at home in Week 12 (Sun, Nov 29). That puts them at 8-3, T-2nd in NFC North (1 game back).",
+     "sources": [
+      {
+       "name": "Pro Football Reference box score",
+       "url": "https://www.pro-football-reference.com/boxscores/202611290min.htm"
+      },
+      {
+       "name": "nflverse (CC BY 4.0)",
+       "url": "https://github.com/nflverse/nflverse-data"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Panthers",
+     "body": "Week 13: vs. the Carolina Panthers (6-5), Sun, Dec 6 at 4:25 PM ET, U.S. Bank Stadium. Line: MIN -6.5 · O/U 43.5.",
+     "sources": [
+      {
+       "name": "nflverse (CC BY 4.0)",
+       "url": "https://github.com/nflverse/nflverse-data"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Injuries",
+   "items": [
+    {
+     "tag": "out",
+     "tagText": "3 OUT",
+     "title": "Week 12 injury report",
+     "body": "Out: Christian Darrisaw (T), Isaiah Rodgers (CB), Jordan Addison (WR). Questionable or limited: Harrison Smith (S).",
+     "sources": [
+      {
+       "name": "nflverse (CC BY 4.0)",
+       "url": "https://github.com/nflverse/nflverse-data"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "injuries": [
+  {
+   "player": "Christian Darrisaw",
+   "pos": "T",
+   "injury": "Shoulder",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 12 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Isaiah Rodgers",
+   "pos": "CB",
+   "injury": "Thigh",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 12 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Jordan Addison",
+   "pos": "WR",
+   "injury": "Thumb",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 12 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Harrison Smith",
+   "pos": "S",
+   "injury": "Thigh",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 12 report · practice: Limited Participation in Practice"
+  }
+ ],
+ "injuryNote": "From the official Week 12 injury report (via nflverse). The Week 13 report starts with Wednesday's practice.",
+ "standings": [
+  {
+   "team": "Chicago Bears",
+   "abbr": "CHI",
+   "w": 9,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Detroit Lions",
+   "abbr": "DET",
+   "w": 8,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "Minnesota Vikings",
+   "abbr": "MIN",
+   "w": 8,
+   "l": 3,
+   "me": true
+  },
+  {
+   "team": "Green Bay Packers",
+   "abbr": "GB",
+   "w": 6,
+   "l": 5,
+   "me": false
+  }
+ ],
+ "schedule": [
+  {
+   "wk": "1",
+   "opp": "Green Bay Packers",
+   "home": true,
+   "date": "Sun, Sep 13",
+   "result": "W",
+   "score": "39-22"
+  },
+  {
+   "wk": "2",
+   "opp": "Chicago Bears",
+   "home": false,
+   "date": "Sun, Sep 20",
+   "result": "W",
+   "score": "9-3"
+  },
+  {
+   "wk": "3",
+   "opp": "Tampa Bay Buccaneers",
+   "home": false,
+   "date": "Sun, Sep 27",
+   "result": "W",
+   "score": "23-16"
+  },
+  {
+   "wk": "4",
+   "opp": "Miami Dolphins",
+   "home": true,
+   "date": "Sun, Oct 4",
+   "result": "W",
+   "score": "15-10"
+  },
+  {
+   "wk": "5",
+   "opp": "New Orleans Saints",
+   "home": false,
+   "date": "Sun, Oct 11",
+   "result": "W",
+   "score": "23-13"
+  },
+  {
+   "wk": "6",
+   "bye": true
+  },
+  {
+   "wk": "7",
+   "opp": "Indianapolis Colts",
+   "home": true,
+   "date": "Sun, Oct 25",
+   "result": "W",
+   "score": "16-10"
+  },
+  {
+   "wk": "8",
+   "opp": "Detroit Lions",
+   "home": false,
+   "date": "Sun, Nov 1",
+   "result": "L",
+   "score": "15-19"
+  },
+  {
+   "wk": "9",
+   "opp": "Buffalo Bills",
+   "home": true,
+   "date": "Mon, Nov 9",
+   "result": "L",
+   "score": "6-23"
+  },
+  {
+   "wk": "10",
+   "opp": "Green Bay Packers",
+   "home": false,
+   "date": "Sun, Nov 15",
+   "result": "W",
+   "score": "30-10"
+  },
+  {
+   "wk": "11",
+   "opp": "San Francisco 49ers",
+   "home": false,
+   "date": "Sun, Nov 22",
+   "result": "L",
+   "score": "10-35"
+  },
+  {
+   "wk": "12",
+   "opp": "Atlanta Falcons",
+   "home": true,
+   "date": "Sun, Nov 29",
+   "result": "W",
+   "score": "28-14"
+  },
+  {
+   "wk": "13",
+   "opp": "Carolina Panthers",
+   "home": true,
+   "date": "Sun, Dec 6",
+   "time": "4:25 PM ET",
+   "next": true
+  },
+  {
+   "wk": "14",
+   "opp": "New England Patriots",
+   "home": false,
+   "date": "Thu, Dec 10",
+   "time": "8:15 PM ET"
+  },
+  {
+   "wk": "15",
+   "opp": "Detroit Lions",
+   "home": true,
+   "date": "Sun, Dec 20",
+   "time": "8:20 PM ET"
+  },
+  {
+   "wk": "16",
+   "opp": "Washington Commanders",
+   "home": true,
+   "date": "Sun, Dec 27",
+   "time": "1:00 PM ET"
+  },
+  {
+   "wk": "17",
+   "opp": "New York Jets",
+   "home": false,
+   "date": "Sun, Jan 3",
+   "time": "1:00 PM ET"
+  },
+  {
+   "wk": "18",
+   "opp": "Chicago Bears",
+   "home": true,
+   "date": "Sun, Jan 10",
+   "time": "1:00 PM ET"
+  }
+ ],
+ "scouting": {
+  "title": "Carolina Panthers",
+  "facts": [
+   [
+    "Game",
+    "Sun, Dec 6 · 4:25 PM ET · U.S. Bank Stadium"
+   ],
+   [
+    "Record",
+    "6-5 · 1st in NFC South (leads by 3 games)"
+   ],
+   [
+    "Line",
+    "MIN -6.5 · O/U 43.5 · CAR +240 · MIN -295"
+   ],
+   [
+    "Last game",
+    "W 38-20 at Buccaneers"
+   ],
+   [
+    "Streak",
+    "W3"
+   ],
+   [
+    "Offense",
+    "26.5 points per game (8th of 32)"
+   ],
+   [
+    "Defense",
+    "26.3 points allowed per game (25th of 32)"
+   ],
+   [
+    "Injuries",
+    "Week 12: 2 ruled out (Bobby Okereke, Patrick Jones II)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "nflverse (CC BY 4.0)",
+    "url": "https://github.com/nflverse/nflverse-data"
+   },
+   {
+    "name": "Carolina Panthers official site",
+    "url": "https://www.panthers.com"
+   }
+  ]
+ },
+ "teamStats": [
+  {
+   "v": "19.5",
+   "k": "Points per game",
+   "rank": 27,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false,
+   "d": "214 points in 11 games"
+  },
+  {
+   "v": "15.9",
+   "k": "Points allowed per game",
+   "rank": 1,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "175 allowed"
+  },
+  {
+   "v": "+39",
+   "k": "Point differential",
+   "rank": 11,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false
+  },
+  {
+   "v": "190.4",
+   "k": "Passing yards per game",
+   "rank": 28,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false
+  },
+  {
+   "v": "104.8",
+   "k": "Rushing yards per game",
+   "rank": 22,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": false
+  }
+ ],
+ "playerStats": [
+  {
+   "v": "2,968",
+   "k": "Cousins pass yds",
+   "d": "Kirk Cousins · 23 TD · 11 INT",
+   "rank": 6,
+   "tie": false
+  },
+  {
+   "v": "591",
+   "k": "Jones rush yds",
+   "d": "Aaron Jones · 143 car · 5 TD",
+   "rankNote": "Outside top 10"
+  },
+  {
+   "v": "627",
+   "k": "Jefferson rec yds",
+   "d": "Justin Jefferson · 55 rec · 4 TD",
+   "rankNote": "Outside top 10"
+  },
+  {
+   "v": "10",
+   "k": "Ginkel sacks",
+   "d": "Andrew Van Ginkel · 18 solo tackles",
+   "rank": 5,
+   "tie": true
+  }
+ ],
+ "statsNote": "Regular season stats and ranks through Week 12.",
+ "sources": [
+  {
+   "name": "nflverse (CC BY 4.0)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "name": "Minnesota Vikings official site",
+   "url": "https://www.vikings.com"
+  },
+  {
+   "name": "Pro Football Reference",
+   "url": "https://www.pro-football-reference.com"
+  }
+ ]
+}
