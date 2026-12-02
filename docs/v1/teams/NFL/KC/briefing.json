@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-02T05:20:47Z",
- "updatedLabel": "Wed, Dec 2, 2026 · 12:20 AM ET",
+ "updated": "2026-12-02T08:41:06Z",
+ "updatedLabel": "Wed, Dec 2, 2026 · 3:41 AM ET",
  "team": {
   "abbr": "KC",
   "name": "Kansas City Chiefs",
@@ -23,7 +23,7 @@
   "timeLabel": "8:15 PM ET",
   "venue": "SoFi Stadium",
   "line": "KC -2.5 · O/U 42.5",
-  "moneyline": "KC -128 · LAR +109"
+  "moneyline": "KC -130 · LAR +110"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "3 OUT",
-     "title": "Week 12 injury report",
-     "body": "Out: Jaylon Moore (T), Kenneth Walker III (RB), Omarr Norman-Lott (DT). Questionable or limited: Ben VanSumeren (FB), Noah Gray (TE), Peter Woods (DT).",
+     "tag": "q",
+     "tagText": "5 Q",
+     "title": "Week 13 injury report",
+     "body": "Questionable or limited: Jalen Royals (WR), Jaylon Moore (T), Joshua Ezeudu (G), Peter Woods (DT), Trey Smith (G).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -170,55 +170,47 @@
  ],
  "injuries": [
   {
+   "player": "Jalen Royals",
+   "pos": "WR",
+   "injury": "Ankle",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 13 report"
+  },
+  {
    "player": "Jaylon Moore",
    "pos": "T",
    "injury": "Ankle",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 12 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Kenneth Walker III",
-   "pos": "RB",
-   "injury": "Groin",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 12 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Omarr Norman-Lott",
-   "pos": "DT",
-   "injury": "Knee",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 12 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Ben VanSumeren",
-   "pos": "FB",
-   "injury": "Knee",
-   "status": "Did Not Participate In Practice",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 12 report"
+   "note": "Week 13 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Noah Gray",
-   "pos": "TE",
-   "injury": "Rib",
-   "status": "Questionable",
+   "player": "Joshua Ezeudu",
+   "pos": "G",
+   "injury": "Foot",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 12 report · practice: Full Participation in Practice"
+   "note": "Week 13 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Peter Woods",
    "pos": "DT",
    "injury": "Neck",
-   "status": "Questionable",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 12 report · practice: Full Participation in Practice"
+   "note": "Week 13 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Trey Smith",
+   "pos": "G",
+   "injury": "Ankle",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 13 report"
   }
  ],
- "injuryNote": "From the official Week 12 injury report (via nflverse). The Week 13 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 13 injury report (via nflverse).",
  "standings": [
   {
    "team": "Denver Broncos",
@@ -399,7 +391,7 @@
    ],
    [
     "Line",
-    "KC -2.5 · O/U 42.5 · KC -128 · LAR +109"
+    "KC -2.5 · O/U 42.5 · KC -130 · LAR +110"
    ],
    [
     "Last game",
@@ -419,7 +411,7 @@
    ],
    [
     "Injuries",
-    "Week 12: 3 ruled out (Coleman Shelton, Steve Avila, Terrance Ferguson)"
+    "Week 13: 0 ruled out"
    ]
   ],
   "keys": [],
