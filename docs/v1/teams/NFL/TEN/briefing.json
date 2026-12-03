@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-03T05:24:53Z",
- "updatedLabel": "Thu, Dec 3, 2026 · 12:24 AM ET",
+ "updated": "2026-12-03T08:46:35Z",
+ "updatedLabel": "Thu, Dec 3, 2026 · 3:46 AM ET",
  "team": {
   "abbr": "TEN",
   "name": "Tennessee Titans",
@@ -23,7 +23,7 @@
   "timeLabel": "1:00 PM ET",
   "venue": "Nissan Stadium",
   "line": "WAS -3.5 · O/U 44.5",
-  "moneyline": "WAS -209 · TEN +174"
+  "moneyline": "WAS -210 · TEN +175"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "2 OUT",
-     "title": "Week 12 injury report",
-     "body": "Out: Cordale Flott (CB), Terrell Burgess (S). Questionable or limited: Dan Moore Jr. (T), Fernando Carmona (G).",
+     "tag": "q",
+     "tagText": "8 Q",
+     "title": "Week 13 injury report",
+     "body": "Questionable or limited: Alontae Taylor (CB), Carnell Tate (WR), Chandler Zavala (G), Chimere Dike (WR), Dan Moore Jr. (T), Jackson Slater (G)….",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -170,39 +170,71 @@
  ],
  "injuries": [
   {
-   "player": "Cordale Flott",
+   "player": "Alontae Taylor",
    "pos": "CB",
    "injury": "Neck",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 12 report · practice: Did Not Participate In Practice"
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 13 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Carnell Tate",
+   "pos": "WR",
+   "injury": "Shoulder",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 13 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Chandler Zavala",
+   "pos": "G",
+   "injury": "Hamstring",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 13 report"
+  },
+  {
+   "player": "Chimere Dike",
+   "pos": "WR",
+   "injury": "Shoulder",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 13 report"
+  },
+  {
+   "player": "Dan Moore Jr.",
+   "pos": "T",
+   "injury": "Biceps",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 13 report"
+  },
+  {
+   "player": "Jackson Slater",
+   "pos": "G",
+   "injury": "Foot",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 13 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "John Franklin-Myers",
+   "pos": "DE",
+   "injury": "Back",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 13 report"
   },
   {
    "player": "Terrell Burgess",
    "pos": "S",
    "injury": "Knee",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 12 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Dan Moore Jr.",
-   "pos": "T",
-   "injury": "Knee",
-   "status": "Questionable",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 12 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Fernando Carmona",
-   "pos": "G",
-   "injury": "Ankle",
-   "status": "Questionable",
-   "cls": "q",
-   "note": "Week 12 report · practice: Full Participation in Practice"
+   "note": "Week 13 report"
   }
  ],
- "injuryNote": "From the official Week 12 injury report (via nflverse). The Week 13 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 13 injury report (via nflverse).",
  "standings": [
   {
    "team": "Jacksonville Jaguars",
@@ -383,7 +415,7 @@
    ],
    [
     "Line",
-    "WAS -3.5 · O/U 44.5 · WAS -209 · TEN +174"
+    "WAS -3.5 · O/U 44.5 · WAS -210 · TEN +175"
    ],
    [
     "Last game",
@@ -403,7 +435,7 @@
    ],
    [
     "Injuries",
-    "Week 12: 1 ruled out (Amik Robertson)"
+    "Week 13: 0 ruled out"
    ]
   ],
   "keys": [],

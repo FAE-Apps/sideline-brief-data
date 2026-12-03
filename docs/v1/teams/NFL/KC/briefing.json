@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-03T05:24:53Z",
- "updatedLabel": "Thu, Dec 3, 2026 · 12:24 AM ET",
+ "updated": "2026-12-03T08:46:35Z",
+ "updatedLabel": "Thu, Dec 3, 2026 · 3:46 AM ET",
  "team": {
   "abbr": "KC",
   "name": "Kansas City Chiefs",
@@ -23,7 +23,7 @@
   "timeLabel": "8:15 PM ET",
   "venue": "SoFi Stadium",
   "line": "KC -1.5 · O/U 42.5",
-  "moneyline": "KC -121 · LAR +102"
+  "moneyline": "KC -120 · LAR +102"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "5 Q",
+     "tag": "out",
+     "tagText": "3 OUT",
      "title": "Week 13 injury report",
-     "body": "Questionable or limited: Jalen Royals (WR), Jaylon Moore (T), Joshua Ezeudu (G), Peter Woods (DT), Trey Smith (G).",
+     "body": "Out: Jalen Royals (WR), Jaylon Moore (T), Trey Smith (G). Questionable or limited: Joshua Ezeudu (G), Peter Woods (DT).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -173,23 +173,31 @@
    "player": "Jalen Royals",
    "pos": "WR",
    "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 13 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Jaylon Moore",
    "pos": "T",
    "injury": "Ankle",
-   "status": "Limited",
-   "cls": "q",
+   "status": "Out",
+   "cls": "out",
    "note": "Week 13 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Trey Smith",
+   "pos": "G",
+   "injury": "Ankle",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Joshua Ezeudu",
    "pos": "G",
    "injury": "Foot",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 13 report · practice: Limited Participation in Practice"
   },
@@ -197,17 +205,9 @@
    "player": "Peter Woods",
    "pos": "DT",
    "injury": "Neck",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 13 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Trey Smith",
-   "pos": "G",
-   "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 13 report"
   }
  ],
  "injuryNote": "From the official Week 13 injury report (via nflverse).",
@@ -391,7 +391,7 @@
    ],
    [
     "Line",
-    "KC -1.5 · O/U 42.5 · KC -121 · LAR +102"
+    "KC -1.5 · O/U 42.5 · KC -120 · LAR +102"
    ],
    [
     "Last game",
@@ -411,7 +411,7 @@
    ],
    [
     "Injuries",
-    "Week 13: 0 ruled out"
+    "Week 13: 1 ruled out (Coleman Shelton)"
    ]
   ],
   "keys": [],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-02T22:59:12Z",
- "updatedLabel": "Wed, Dec 2, 2026 · 5:59 PM ET",
+ "updated": "2026-12-03T08:46:35Z",
+ "updatedLabel": "Thu, Dec 3, 2026 · 3:46 AM ET",
  "team": {
   "abbr": "ARI",
   "name": "Arizona Cardinals",
@@ -23,7 +23,7 @@
   "timeLabel": "4:05 PM ET",
   "venue": "State Farm Stadium",
   "line": "PHI -4.5 · O/U 38.5",
-  "moneyline": "PHI -203 · ARI +170"
+  "moneyline": "PHI -221 · ARI +184"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "3 OUT",
-     "title": "Week 12 injury report",
-     "body": "Out: Carson Beck (QB), Jon Gaines II (G), Zachary Carter (DT). Questionable or limited: Cody Simon (LB), Hunter Long (TE), Karson Sharar (LB).",
+     "tag": "q",
+     "tagText": "7 Q",
+     "title": "Week 13 injury report",
+     "body": "Questionable or limited: Bam Knight (RB), Carson Beck (QB), Cody Simon (LB), Eku Leota (LB), Harrison Wallace III (WR), Jon Gaines II (G)….",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -170,55 +170,63 @@
  ],
  "injuries": [
   {
+   "player": "Bam Knight",
+   "pos": "RB",
+   "injury": "Back",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 13 report"
+  },
+  {
    "player": "Carson Beck",
    "pos": "QB",
    "injury": "Back",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 12 report · practice: Did Not Participate In Practice"
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 13 report"
+  },
+  {
+   "player": "Cody Simon",
+   "pos": "LB",
+   "injury": "Shoulder",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 13 report"
+  },
+  {
+   "player": "Eku Leota",
+   "pos": "LB",
+   "injury": "Ribs",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 13 report"
+  },
+  {
+   "player": "Harrison Wallace III",
+   "pos": "WR",
+   "injury": "Quadricep",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 13 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Jon Gaines II",
    "pos": "G",
    "injury": "Ankle",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 12 report · practice: Did Not Participate In Practice"
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 13 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Zachary Carter",
-   "pos": "DT",
-   "injury": "Knee",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 12 report · practice: Full Participation in Practice"
-  },
-  {
-   "player": "Cody Simon",
+   "player": "Zaven Collins",
    "pos": "LB",
-   "injury": "Calf",
-   "status": "Questionable",
+   "injury": "Hip",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 12 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Hunter Long",
-   "pos": "TE",
-   "injury": "Ankle",
-   "status": "Questionable",
-   "cls": "q",
-   "note": "Week 12 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Karson Sharar",
-   "pos": "LB",
-   "injury": "Groin",
-   "status": "Questionable",
-   "cls": "q",
-   "note": "Week 12 report · practice: Limited Participation in Practice"
+   "note": "Week 13 report"
   }
  ],
- "injuryNote": "From the official Week 12 injury report (via nflverse). The Week 13 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 13 injury report (via nflverse).",
  "standings": [
   {
    "team": "San Francisco 49ers",
@@ -400,7 +408,7 @@
    ],
    [
     "Line",
-    "PHI -4.5 · O/U 38.5 · PHI -203 · ARI +170"
+    "PHI -4.5 · O/U 38.5 · PHI -221 · ARI +184"
    ],
    [
     "Last game",
@@ -420,7 +428,7 @@
    ],
    [
     "Injuries",
-    "Week 12: 2 ruled out (Jonathan Jones, Arnold Ebiketie)"
+    "Week 13: 0 ruled out"
    ]
   ],
   "keys": [],

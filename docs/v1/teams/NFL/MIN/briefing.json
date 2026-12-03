@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-03T02:38:06Z",
- "updatedLabel": "Wed, Dec 2, 2026 · 9:38 PM ET",
+ "updated": "2026-12-03T08:46:35Z",
+ "updatedLabel": "Thu, Dec 3, 2026 · 3:46 AM ET",
  "team": {
   "abbr": "MIN",
   "name": "Minnesota Vikings",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "3 OUT",
-     "title": "Week 12 injury report",
-     "body": "Out: Christian Darrisaw (T), Isaiah Rodgers (CB), Jordan Addison (WR). Questionable or limited: Harrison Smith (S).",
+     "tag": "q",
+     "tagText": "6 Q",
+     "title": "Week 13 injury report",
+     "body": "Questionable or limited: Blake Cashman (LB), Christian Darrisaw (T), Isaiah Rodgers (CB), Jalen Redmond (DT), Jordan Addison (WR), Myles Price (WR).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -170,39 +170,55 @@
  ],
  "injuries": [
   {
+   "player": "Blake Cashman",
+   "pos": "LB",
+   "injury": "Back",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 13 report"
+  },
+  {
    "player": "Christian Darrisaw",
    "pos": "T",
    "injury": "Shoulder",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 12 report · practice: Did Not Participate In Practice"
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 13 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Isaiah Rodgers",
    "pos": "CB",
    "injury": "Thigh",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 12 report · practice: Did Not Participate In Practice"
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 13 report"
+  },
+  {
+   "player": "Jalen Redmond",
+   "pos": "DT",
+   "injury": "Ankle",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 13 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Jordan Addison",
    "pos": "WR",
    "injury": "Thumb",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 12 report · practice: Did Not Participate In Practice"
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 13 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Harrison Smith",
-   "pos": "S",
-   "injury": "Thigh",
-   "status": "Questionable",
+   "player": "Myles Price",
+   "pos": "WR",
+   "injury": "Groin",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 12 report · practice: Limited Participation in Practice"
+   "note": "Week 13 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 12 injury report (via nflverse). The Week 13 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 13 injury report (via nflverse).",
  "standings": [
   {
    "team": "Chicago Bears",
@@ -403,7 +419,7 @@
    ],
    [
     "Injuries",
-    "Week 12: 2 ruled out (Bobby Okereke, Patrick Jones II)"
+    "Week 13: 0 ruled out"
    ]
   ],
   "keys": [],

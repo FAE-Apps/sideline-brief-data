@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-03T02:38:06Z",
- "updatedLabel": "Wed, Dec 2, 2026 · 9:38 PM ET",
+ "updated": "2026-12-03T08:46:35Z",
+ "updatedLabel": "Thu, Dec 3, 2026 · 3:46 AM ET",
  "team": {
   "abbr": "JAX",
   "name": "Jacksonville Jaguars",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "4 OUT",
-     "title": "Week 12 injury report",
-     "body": "Out: BJ Green II (DE), Bhayshul Tuten (RB), Parker Washington (WR), Patrick Mekari (G). Questionable or limited: Dennis Gardeck (LB), Jonah Monheim (C), Matt Dickerson (DT), Robert Hainsey (C), Walker Little (T).",
+     "tag": "q",
+     "tagText": "11 Q",
+     "title": "Week 13 injury report",
+     "body": "Questionable or limited: Bhayshul Tuten (RB), Brenton Strange (TE), Caleb Ransaw (S), Dennis Gardeck (LB), Jakobi Meyers (WR), Jarrian Jones (CB)….",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -170,36 +170,28 @@
  ],
  "injuries": [
   {
-   "player": "BJ Green II",
-   "pos": "DE",
-   "injury": "Forearm",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 12 report · practice: Full Participation in Practice"
-  },
-  {
    "player": "Bhayshul Tuten",
    "pos": "RB",
    "injury": "Ankle",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 12 report · practice: Did Not Participate In Practice"
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 13 report"
   },
   {
-   "player": "Parker Washington",
-   "pos": "WR",
-   "injury": "Shoulder",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 12 report · practice: Did Not Participate In Practice"
+   "player": "Brenton Strange",
+   "pos": "TE",
+   "injury": "Concussion",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 13 report"
   },
   {
-   "player": "Patrick Mekari",
-   "pos": "G",
-   "injury": "Back",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 12 report · practice: Limited Participation in Practice"
+   "player": "Caleb Ransaw",
+   "pos": "S",
+   "injury": "Hamstring",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 13 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Dennis Gardeck",
@@ -207,42 +199,66 @@
    "injury": "Neck",
    "status": "Limited",
    "cls": "q",
-   "note": "Week 12 report · practice: Limited Participation in Practice"
+   "note": "Week 13 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Jonah Monheim",
-   "pos": "C",
+   "player": "Jakobi Meyers",
+   "pos": "WR",
    "injury": "Ankle",
    "status": "Limited",
    "cls": "q",
-   "note": "Week 12 report · practice: Limited Participation in Practice"
+   "note": "Week 13 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Matt Dickerson",
-   "pos": "DT",
-   "injury": "Neck",
+   "player": "Jarrian Jones",
+   "pos": "CB",
+   "injury": "Knee",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 13 report"
+  },
+  {
+   "player": "Kaevon Merriweather",
+   "pos": "S",
+   "injury": "Foot",
    "status": "Limited",
    "cls": "q",
-   "note": "Week 12 report · practice: Limited Participation in Practice"
+   "note": "Week 13 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Robert Hainsey",
-   "pos": "C",
-   "injury": "Knee",
-   "status": "Questionable",
+   "player": "Parker Washington",
+   "pos": "WR",
+   "injury": "Shoulder",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 12 report · practice: Limited Participation in Practice"
+   "note": "Week 13 report"
+  },
+  {
+   "player": "Quintin Morris",
+   "pos": "TE",
+   "injury": "Ankle",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 13 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Walker Little",
    "pos": "T",
    "injury": "Knee",
-   "status": "Limited",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 12 report · practice: Limited Participation in Practice"
+   "note": "Week 13 report"
+  },
+  {
+   "player": "Wyatt Milum",
+   "pos": "G",
+   "injury": "Concussion",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 13 report"
   }
  ],
- "injuryNote": "From the official Week 12 injury report (via nflverse). The Week 13 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 13 injury report (via nflverse).",
  "standings": [
   {
    "team": "Jacksonville Jaguars",
@@ -443,7 +459,7 @@
    ],
    [
     "Injuries",
-    "Week 12: 3 ruled out (Elijah Hicks, Kyler Gordon, Roschon Johnson)"
+    "Week 13: 0 ruled out"
    ]
   ],
   "keys": [],
