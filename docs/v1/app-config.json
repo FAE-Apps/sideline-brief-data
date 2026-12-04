@@ -28,11 +28,19 @@
     },
     {
       "q": "How do I follow more than one team?",
-      "a": "Tap the team name at the top left, then Add team. Long-press the team name to switch quickly between the teams you follow."
+      "a": "Tap the team name at the top left, then Add team (part of Pro). Long-press the team name to switch quickly between the teams you follow."
     },
     {
       "q": "What notifications can I get?",
-      "a": "A reminder before kickoff, a morning briefing alert, and, when your phone checks in the background, injury changes and final scores. iOS decides when background checks run, so those two can arrive later than the game itself. Turn each on or off in Settings."
+      "a": "Free: a morning briefing alert and a reminder before kickoff. Pro adds injury changes and final scores for every team you follow; those arrive when your phone checks for updates in the background, which iOS schedules, so they can come a little after the news. Turn each on or off in Settings."
+    },
+    {
+      "q": "What's in Pro, and what does it cost?",
+      "a": "Pro lets you follow as many teams as you like and adds injury and final-score alerts. It's $0.99 a month or $9.99 a year in the US (local prices vary), with a 1-week free trial. Your team's full daily briefing is always free."
+    },
+    {
+      "q": "How do I cancel or restore Pro?",
+      "a": "Cancel anytime in your iPhone's Settings › your name › Subscriptions, or from Settings › Manage subscription in the app. On a new phone, tap Restore purchase in Settings."
     },
     {
       "q": "Does it work offline?",
@@ -48,7 +56,56 @@
     },
     {
       "q": "Which leagues are covered?",
-      "a": "All 32 NFL teams today. Other leagues are marked Coming soon."
+      "a": "All 32 NFL teams today. More leagues are on the way and will appear in the app as soon as they're ready, without an update."
     }
-  ]
+  ],
+  "tips": [
+    {
+      "id": "new-since",
+      "title": "See what changed",
+      "message": "When something is new or updated since your last visit, a line appears under the headline. Tap Show to see only those items."
+    },
+    {
+      "id": "matchup",
+      "title": "Tap the game card",
+      "message": "Open the matchup preview for TV, venue, scouting and keys to the game."
+    },
+    {
+      "id": "sources",
+      "title": "Every item is sourced",
+      "message": "Open any briefing item to read it in full and jump to its sources."
+    },
+    {
+      "id": "teams",
+      "title": "Switch teams fast",
+      "message": "Tap the team name at the top to add or switch teams. Long-press it to jump between the teams you follow."
+    },
+    {
+      "id": "refresh",
+      "title": "Pull to refresh",
+      "message": "Briefings update about every 3 hours. Pull down on this screen to check for the newest one."
+    }
+  ],
+  "proHeadline": "Every team. Every injury. Every final.",
+  "proFeatures": [
+    {
+      "id": "multipleTeams",
+      "title": "Follow every team you care about",
+      "line": "Add as many teams as you like and switch in one tap."
+    },
+    {
+      "id": "alerts",
+      "title": "Injury and final-score alerts",
+      "line": "Know when a player's status changes and how the game ended."
+    }
+  ],
+  "availableLeagues": [
+    "NFL"
+  ],
+  "update": null,
+  "flags": {
+    "tips": true,
+    "reviewPrompt": true,
+    "backgroundAlerts": true
+  }
 }
