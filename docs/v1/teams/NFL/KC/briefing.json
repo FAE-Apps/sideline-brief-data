@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-04T04:30:12Z",
- "updatedLabel": "Thu, Dec 3, 2026 · 11:30 PM ET",
+ "updated": "2026-12-04T07:39:46Z",
+ "updatedLabel": "Fri, Dec 4, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "KC",
   "name": "Kansas City Chiefs",
@@ -22,8 +22,8 @@
   "dateLabel": "Sun, Dec 13",
   "timeLabel": "1:00 PM ET",
   "venue": "Paycor Stadium",
-  "line": null,
-  "moneyline": null
+  "line": "KC -1.5 · O/U 48.5",
+  "moneyline": "KC -110 · CIN -108"
  },
  "briefing": [
   {
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: at Bengals",
-     "body": "Week 14: at the Cincinnati Bengals (8-3), Sun, Dec 13 at 1:00 PM ET, Paycor Stadium.",
+     "body": "Week 14: at the Cincinnati Bengals (8-3), Sun, Dec 13 at 1:00 PM ET, Paycor Stadium. Line: KC -1.5 · O/U 48.5.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -391,6 +391,10 @@
     "8-3 · 1st in AFC North (leads by 1 game)"
    ],
    [
+    "Line",
+    "KC -1.5 · O/U 48.5 · KC -110 · CIN -108"
+   ],
+   [
     "Last game",
     "W 19-9 vs. Saints"
    ],
@@ -451,7 +455,7 @@
    "lowIsGood": false
   },
   {
-   "v": "262.1",
+   "v": "266.5",
    "k": "Passing yards per game",
    "rank": 7,
    "of": 32,
@@ -459,40 +463,41 @@
    "lowIsGood": false
   },
   {
-   "v": "128.7",
+   "v": "125.0",
    "k": "Rushing yards per game",
-   "rank": 8,
+   "rank": 9,
    "of": 32,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],
  "playerStats": [
   {
-   "v": "2,883",
+   "v": "3,198",
    "k": "Mahomes pass yds",
-   "d": "Patrick Mahomes · 22 TD · 4 INT",
-   "rank": 8,
+   "d": "Patrick Mahomes · 22 TD · 6 INT",
+   "rank": 3,
    "tie": false
   },
   {
-   "v": "872",
+   "v": "932",
    "k": "III rush yds",
-   "d": "Kenneth Walker III · 159 car · 7 TD",
-   "rank": 8,
+   "d": "Kenneth Walker III · 179 car · 8 TD",
+   "rank": 6,
    "tie": false
   },
   {
-   "v": "657",
+   "v": "671",
    "k": "Kelce rec yds",
-   "d": "Travis Kelce · 45 rec · 4 TD",
+   "d": "Travis Kelce · 48 rec · 4 TD",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "8",
+   "v": "9",
    "k": "Karlaftis sacks",
-   "d": "George Karlaftis · 18 solo tackles",
-   "rankNote": "Outside top 10"
+   "d": "George Karlaftis · 20 solo tackles",
+   "rank": 7,
+   "tie": true
   }
  ],
  "statsNote": "Regular season stats and ranks through Week 13.",

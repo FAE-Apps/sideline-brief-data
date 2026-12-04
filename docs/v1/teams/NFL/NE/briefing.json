@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-04T04:30:12Z",
- "updatedLabel": "Thu, Dec 3, 2026 · 11:30 PM ET",
+ "updated": "2026-12-04T07:39:46Z",
+ "updatedLabel": "Fri, Dec 4, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "NE",
   "name": "New England Patriots",
@@ -23,7 +23,7 @@
   "timeLabel": "4:25 PM ET",
   "venue": "Gillette Stadium",
   "line": "BUF -8.5 · O/U 44.5",
-  "moneyline": "BUF -512 · NE +391"
+  "moneyline": "BUF -531 · NE +403"
  },
  "briefing": [
   {
@@ -62,9 +62,9 @@
    "items": [
     {
      "tag": "q",
-     "tagText": "10 Q",
+     "tagText": "11 Q",
      "title": "Week 13 injury report",
-     "body": "Questionable or limited: Alijah Vera-Tucker (G), Carlton Davis III (CB), Christian Barmore (DT), Christian Elliss (LB), Drake Maye (QB), Mack Hollins (WR)….",
+     "body": "Questionable or limited: Alijah Vera-Tucker (G), Carlton Davis III (CB), Christian Barmore (DT), Christian Elliss (LB), Drake Maye (QB), Jared Wilson (C)….",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -148,9 +148,9 @@
    "player": "Carlton Davis III",
    "pos": "CB",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 13 report"
+   "note": "Week 13 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Christian Barmore",
@@ -175,6 +175,14 @@
    "status": "Did Not Participate In Practice",
    "cls": "q",
    "note": "Week 13 report"
+  },
+  {
+   "player": "Jared Wilson",
+   "pos": "C",
+   "injury": "Elbow",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 13 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Mack Hollins",
@@ -212,9 +220,9 @@
    "player": "Will Campbell",
    "pos": "T",
    "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 13 report"
+   "note": "Week 13 report · practice: Limited Participation in Practice"
   }
  ],
  "injuryNote": "From the official Week 13 injury report (via nflverse).",
@@ -398,7 +406,7 @@
    ],
    [
     "Line",
-    "BUF -8.5 · O/U 44.5 · BUF -512 · NE +391"
+    "BUF -8.5 · O/U 44.5 · BUF -531 · NE +403"
    ],
    [
     "Last game",
@@ -463,7 +471,7 @@
   {
    "v": "242.4",
    "k": "Passing yards per game",
-   "rank": 14,
+   "rank": 13,
    "of": 32,
    "tie": false,
    "lowIsGood": false
@@ -500,8 +508,7 @@
    "v": "8.5",
    "k": "Ponder sacks",
    "d": "Elijah Ponder · 17 solo tackles",
-   "rank": 10,
-   "tie": true
+   "rankNote": "Outside top 10"
   }
  ],
  "statsNote": "Regular season stats and ranks through Week 13.",
