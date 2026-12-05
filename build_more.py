@@ -26,8 +26,13 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
+
+import college_sites
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.join(ROOT, "docs", "v1")
@@ -294,6 +299,14 @@ def build_team(L, t, ranks, poll_name):
     for i, g in enumerate(games, 1):
         o = L.opp(g, t)
         e = {"wk": str(i), "opp": L.name_of(g, o), "home": g["home"] == t}
+        # Row label for app 0.2.1+ (older versions show "Wk <n>").
+        if L.numbered:
+            e["label"], e["labelSpoken"] = f"Gm {i}", f"Game {i}"
+        elif g["post"]:
+            e["label"], e["labelSpoken"] = "Bowl", g["label"]
+        else:
+            e["label"] = f"Wk {g['week']}" if g.get("week") else f"Gm {i}"
+            e["labelSpoken"] = g["label"] if g["label"] and not g["label"].startswith("Week") else e["label"].replace("Wk", "Week")
         if g["start"]:
             e["date"] = date_label(g["start"])
         if g["done"]:
@@ -382,6 +395,10 @@ def build_team(L, t, ranks, poll_name):
             "body": f"{team['short']} is ranked No. {my_rank} in the latest {poll_name}, at {L.record_text(t)}.",
             "sources": [L.source]}]})
 
+    team_news = news_items(L.news.get(t, []), team["short"]) if getattr(L, "news", None) else []
+    if team_news:
+        briefing.append({"category": "Team News", "items": team_news})
+
     upd = NOW.astimezone(ET_TZ)
     return {
         "state": "ready",
@@ -396,7 +413,7 @@ def build_team(L, t, ranks, poll_name):
         "nextGame": next_game,
         "briefing": briefing,
         "injuries": [],
-        "injuryNote": f"Injury reports aren't available for the {L.sport} yet.",
+        "injuryNote": f"Injury reports aren't available for {L.sport} yet.",
         "standings": standings,
         "schedule": sched,
         "scouting": scouting,
@@ -435,6 +452,106 @@ def write_league(L, ranks, poll_name):
                for t in sorted(L.teams, key=lambda k: L.teams[k]["name"]) if L.by_team[t]]
     print(f"{L.code}: {built} briefings, {len(L.games)} games, {sum(g['done'] for g in L.games)} final")
     return catalog
+
+
+
+# ---------------------------------------------------------------- College team news (school athletics sites)
+
+FEED_PATHS = {  # tried in order; Sidearm sites take ?path=, WordPress-based sites have per-sport feeds
+    "football": ["/rss.aspx?path=football", "/sports/football/feed/"],
+    "mbball": ["/rss.aspx?path=mbball", "/sports/mens-basketball/feed/"],
+}
+
+
+def _host_ok(link, domain):
+    host = urllib.parse.urlparse(link).hostname or ""
+    return host == domain or host.endswith("." + domain)
+
+
+def _read_feed(url, domain):
+    """[(title, link, when)] if url is an RSS feed whose stories live on this school's own site."""
+    if MOCK:
+        p = os.path.join(MOCK, "feeds", urllib.parse.quote(url, safe="") + ".xml")
+        if not os.path.exists(p):
+            return None
+        raw = open(p, "rb").read()
+    else:
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml"})
+        try:
+            with urllib.request.urlopen(req, timeout=8) as r:
+                raw = r.read(2_000_000)
+        except Exception:
+            return None
+    try:
+        root = ET.fromstring(raw)
+    except ET.ParseError:
+        return None
+    out = []
+    for it in root.iter("item"):
+        title = (it.findtext("title") or "").strip()
+        link = (it.findtext("link") or "").strip()
+        pub = it.findtext("pubDate")
+        try:
+            when = parsedate_to_datetime(pub) if pub else None
+            if when and not when.tzinfo:
+                when = when.replace(tzinfo=timezone.utc)
+        except Exception:
+            when = None
+        if title and link.startswith("http") and _host_ok(link, domain):
+            out.append((title, link, when))
+    return out or None
+
+
+def college_news(L, sport):
+    """team key -> headlines from the school's own athletics site. Feed URLs are rediscovered weekly."""
+    cname = f"college_feeds_{sport}"
+    known = cache_load(cname) or {}
+    fresh_known = not stale(cname, timedelta(days=7))
+
+    def one(k):
+        school = L.teams[k]["short"]
+        domain = college_sites.site_for(school)
+        if not domain:
+            return k, None, None
+        if fresh_known and school in known:
+            url = known[school]
+            return k, url, (_read_feed(f"https://{domain}{url}", domain) if url else None)
+        for path in FEED_PATHS[sport]:
+            items = _read_feed(f"https://{domain}{path}", domain)
+            if items:
+                return k, path, items
+        return k, "", None
+
+    found, news = dict(known) if fresh_known else {}, {}
+    with ThreadPoolExecutor(max_workers=16) as pool:
+        for k, path, items in pool.map(one, list(L.teams)):
+            if path is not None:
+                found[L.teams[k]["short"]] = path
+            if items:
+                news[k] = items
+    cache_save(cname, found)
+    print(f"{L.code}: team news for {len(news)} of {len(L.teams)} teams")
+    return news
+
+
+def news_items(headlines, team_name):
+    far_past = datetime(1970, 1, 1, tzinfo=timezone.utc)
+    ordered = sorted(headlines, key=lambda h: h[2] or far_past, reverse=True)
+    window = timedelta(days=7)
+    if sum(1 for h in ordered if h[2] and NOW - h[2] <= window) < 3:
+        window = timedelta(days=30)
+    out, seen = [], set()
+    for title, link, when in ordered:
+        if (when and NOW - when > window) or title in seen:
+            continue
+        seen.add(title)
+        when_txt = when.astimezone(ET_TZ).strftime("%a, %b %-d") if when else ""
+        out.append({"tag": "new" if when and NOW - when < timedelta(hours=24) else "", "title": title,
+                    "body": f"From the {team_name} athletics site{(' · ' + when_txt) if when_txt else ''}. Tap the source to read it there.",
+                    "sources": [{"name": f"{team_name} athletics", "url": link}]})
+        if len(out) >= 8:
+            break
+    return out
 
 
 # ---------------------------------------------------------------- NBA (BALLDONTLIE)
@@ -502,7 +619,7 @@ def nba(key):
                       "hs": g.get("home_team_score") or 0, "as_": g.get("visitor_team_score") or 0, "done": final,
                       "label": "Playoffs" if g.get("postseason") else "Regular season", "venue": None,
                       "neutral": False, "confGame": False, "post": bool(g.get("postseason"))})
-    L = League("NBA", teams, games, BDL, None, "NBA")
+    L = League("NBA", teams, games, BDL, None, "NBA teams")
     L.season_label = f"{season}-{str(season + 1)[2:]}"
     return L
 
@@ -583,9 +700,10 @@ def ncaaf(key, budget):
                       "homeName": g.get("homeTeam"), "awayName": g.get("awayTeam"),
                       "hs": g.get("homePoints") or 0, "as_": g.get("awayPoints") or 0, "done": done,
                       "label": label, "venue": g.get("venue"), "neutral": bool(g.get("neutralSite")),
-                      "confGame": bool(g.get("conferenceGame")), "post": post})
-    L = League("NCAAF", teams, games, CFBD, "conference", "college football")
+                      "confGame": bool(g.get("conferenceGame")), "post": post, "week": g.get("week")})
+    L = League("NCAAF", teams, games, CFBD, "conference", "college football teams")
     L.season_label = str(year)
+    L.news = college_news(L, "football")
     return L, {k: v for k, v in ranks.items() if k in teams}, (poll or "AP Top 25")
 
 
@@ -646,8 +764,9 @@ def ncaab(key, budget):
                       "label": (g.get("tournament") or "Postseason") if post else ("Conference game" if g.get("conferenceGame") else "Non-conference game"),
                       "venue": g.get("venue"), "neutral": bool(g.get("neutralSite")),
                       "confGame": bool(g.get("conferenceGame")), "post": post})
-    L = League("NCAAB", teams, games, CBBD, "conference", "college basketball")
+    L = League("NCAAB", teams, games, CBBD, "conference", "college basketball teams")
     L.season_label = f"{season - 1}-{str(season)[2:]}"
+    L.news = college_news(L, "mbball")
     return L, {k: v for k, v in ranks.items() if k in teams}, "AP Top 25"
 
 

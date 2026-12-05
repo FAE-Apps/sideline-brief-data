@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["build_more.py", ".github/workflows/build-more.yml"]
+    paths: ["build_more.py", "college_sites.py", ".github/workflows/build-more.yml"]
 
 permissions:
   contents: write
@@ -22,7 +22,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
