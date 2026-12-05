@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T19:55:00Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 2:55 PM ET",
+ "updated": "2026-12-05T20:03:47Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 3:03 PM ET",
  "team": {
   "abbr": "NEB",
   "name": "Nebraska Cornhuskers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-1",
+ "record": "8-1",
  "divisionPlace": "T-8th in Big Ten (0-1 conference)",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Creighton",
+  "week": "Game 10",
+  "opponent": "Penn State",
   "opponentRecord": "7-2",
   "home": false,
-  "kickoffISO": "2026-12-05T18:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "1:00 PM ET",
-  "venue": "CHI Health Center Omaha",
+  "kickoffISO": "2026-12-09T01:00:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Bryce Jordan Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 75-85 vs. Ohio State",
-     "body": "Nebraska lost to Ohio State 75-85 at home (Wed, Dec 2). That puts them at 7-1, T-8th in Big Ten (0-1 conference).",
+     "tag": "new",
+     "title": "Win, 78-73 at Creighton",
+     "body": "Nebraska beat Creighton 78-73 on the road (Sat, Dec 5). That puts them at 8-1, T-8th in Big Ten (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Creighton",
-     "body": "Game 9: at Creighton (7-2), Sat, Dec 5 at 1:00 PM ET, CHI Health Center Omaha.",
+     "title": "Up next: at Penn State",
+     "body": "Game 10: at Penn State (7-2), Tue, Dec 8 at 8:00 PM ET, Bryce Jordan Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 18 in the AP Top 25",
-     "body": "Nebraska is ranked No. 18 in the latest AP Top 25, at 7-1.",
+     "body": "Nebraska is ranked No. 18 in the latest AP Top 25, at 8-1.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -70,7 +70,7 @@
   }
  ],
  "injuries": [],
- "injuryNote": "Injury reports aren't available for the college basketball yet.",
+ "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
    "team": "Indiana Hoosiers",
@@ -204,6 +204,8 @@
    "wk": "1",
    "opp": "Le Moyne",
    "home": true,
+   "label": "Gm 1",
+   "labelSpoken": "Game 1",
    "date": "Mon, Nov 2",
    "result": "W",
    "score": "106-64"
@@ -212,6 +214,8 @@
    "wk": "2",
    "opp": "Providence",
    "home": false,
+   "label": "Gm 2",
+   "labelSpoken": "Game 2",
    "date": "Sat, Nov 7",
    "result": "W",
    "score": "67-58"
@@ -220,6 +224,8 @@
    "wk": "3",
    "opp": "Lindenwood",
    "home": true,
+   "label": "Gm 3",
+   "labelSpoken": "Game 3",
    "date": "Wed, Nov 11",
    "result": "W",
    "score": "94-60"
@@ -228,6 +234,8 @@
    "wk": "4",
    "opp": "Boise State",
    "home": true,
+   "label": "Gm 4",
+   "labelSpoken": "Game 4",
    "date": "Sun, Nov 15",
    "result": "W",
    "score": "102-75"
@@ -236,6 +244,8 @@
    "wk": "5",
    "opp": "South Dakota",
    "home": true,
+   "label": "Gm 5",
+   "labelSpoken": "Game 5",
    "date": "Wed, Nov 18",
    "result": "W",
    "score": "73-47"
@@ -244,6 +254,8 @@
    "wk": "6",
    "opp": "Butler",
    "home": true,
+   "label": "Gm 6",
+   "labelSpoken": "Game 6",
    "date": "Sun, Nov 22",
    "result": "W",
    "score": "76-74"
@@ -252,6 +264,8 @@
    "wk": "7",
    "opp": "Southern",
    "home": true,
+   "label": "Gm 7",
+   "labelSpoken": "Game 7",
    "date": "Wed, Nov 25",
    "result": "W",
    "score": "101-72"
@@ -260,6 +274,8 @@
    "wk": "8",
    "opp": "Ohio State",
    "home": true,
+   "label": "Gm 8",
+   "labelSpoken": "Game 8",
    "date": "Wed, Dec 2",
    "result": "L",
    "score": "75-85"
@@ -268,21 +284,28 @@
    "wk": "9",
    "opp": "Creighton",
    "home": false,
+   "label": "Gm 9",
+   "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "78-73"
   },
   {
    "wk": "10",
    "opp": "Penn State",
    "home": false,
+   "label": "Gm 10",
+   "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
    "opp": "Missouri",
    "home": false,
+   "label": "Gm 11",
+   "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
    "time": "7:00 PM ET"
   },
@@ -290,6 +313,8 @@
    "wk": "12",
    "opp": "Mount St. Mary's",
    "home": true,
+   "label": "Gm 12",
+   "labelSpoken": "Game 12",
    "date": "Thu, Dec 17",
    "time": "7:00 PM ET"
   },
@@ -297,6 +322,8 @@
    "wk": "13",
    "opp": "Fairleigh Dickinson",
    "home": true,
+   "label": "Gm 13",
+   "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
    "time": "4:00 PM ET"
   },
@@ -304,6 +331,8 @@
    "wk": "14",
    "opp": "New Haven",
    "home": true,
+   "label": "Gm 14",
+   "labelSpoken": "Game 14",
    "date": "Wed, Dec 30",
    "time": "2:00 PM ET"
   },
@@ -311,6 +340,8 @@
    "wk": "15",
    "opp": "Michigan State",
    "home": true,
+   "label": "Gm 15",
+   "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "3:45 PM ET"
   },
@@ -318,6 +349,8 @@
    "wk": "16",
    "opp": "Michigan",
    "home": true,
+   "label": "Gm 16",
+   "labelSpoken": "Game 16",
    "date": "Tue, Jan 5",
    "time": "7:00 PM ET"
   },
@@ -325,6 +358,8 @@
    "wk": "17",
    "opp": "Oregon",
    "home": false,
+   "label": "Gm 17",
+   "labelSpoken": "Game 17",
    "date": "Sun, Jan 10",
    "time": "6:30 PM ET"
   },
@@ -332,6 +367,8 @@
    "wk": "18",
    "opp": "Washington",
    "home": false,
+   "label": "Gm 18",
+   "labelSpoken": "Game 18",
    "date": "Wed, Jan 13",
    "time": "11:00 PM ET"
   },
@@ -339,6 +376,8 @@
    "wk": "19",
    "opp": "Iowa",
    "home": true,
+   "label": "Gm 19",
+   "labelSpoken": "Game 19",
    "date": "Sat, Jan 16",
    "time": "8:00 PM ET"
   },
@@ -346,6 +385,8 @@
    "wk": "20",
    "opp": "Illinois",
    "home": false,
+   "label": "Gm 20",
+   "labelSpoken": "Game 20",
    "date": "Tue, Jan 19",
    "time": "9:00 PM ET"
   },
@@ -353,6 +394,8 @@
    "wk": "21",
    "opp": "UCLA",
    "home": true,
+   "label": "Gm 21",
+   "labelSpoken": "Game 21",
    "date": "Fri, Jan 22",
    "time": "9:00 PM ET"
   },
@@ -360,6 +403,8 @@
    "wk": "22",
    "opp": "Purdue",
    "home": false,
+   "label": "Gm 22",
+   "labelSpoken": "Game 22",
    "date": "Tue, Jan 26",
    "time": "6:00 PM ET"
   },
@@ -367,6 +412,8 @@
    "wk": "23",
    "opp": "Iowa",
    "home": false,
+   "label": "Gm 23",
+   "labelSpoken": "Game 23",
    "date": "Sat, Jan 30",
    "time": "5:00 PM ET"
   },
@@ -374,12 +421,16 @@
    "wk": "24",
    "opp": "Indiana",
    "home": true,
+   "label": "Gm 24",
+   "labelSpoken": "Game 24",
    "date": "Sat, Feb 6"
   },
   {
    "wk": "25",
    "opp": "Maryland",
    "home": false,
+   "label": "Gm 25",
+   "labelSpoken": "Game 25",
    "date": "Tue, Feb 9",
    "time": "6:30 PM ET"
   },
@@ -387,6 +438,8 @@
    "wk": "26",
    "opp": "Penn State",
    "home": true,
+   "label": "Gm 26",
+   "labelSpoken": "Game 26",
    "date": "Fri, Feb 12",
    "time": "9:30 PM ET"
   },
@@ -394,6 +447,8 @@
    "wk": "27",
    "opp": "Rutgers",
    "home": true,
+   "label": "Gm 27",
+   "labelSpoken": "Game 27",
    "date": "Tue, Feb 16",
    "time": "7:00 PM ET"
   },
@@ -401,6 +456,8 @@
    "wk": "28",
    "opp": "Michigan State",
    "home": false,
+   "label": "Gm 28",
+   "labelSpoken": "Game 28",
    "date": "Sat, Feb 20",
    "time": "8:00 PM ET"
   },
@@ -408,6 +465,8 @@
    "wk": "29",
    "opp": "USC",
    "home": true,
+   "label": "Gm 29",
+   "labelSpoken": "Game 29",
    "date": "Tue, Feb 23",
    "time": "9:00 PM ET"
   },
@@ -415,6 +474,8 @@
    "wk": "30",
    "opp": "Northwestern",
    "home": false,
+   "label": "Gm 30",
+   "labelSpoken": "Game 30",
    "date": "Sat, Feb 27",
    "time": "3:00 PM ET"
   },
@@ -422,6 +483,8 @@
    "wk": "31",
    "opp": "Wisconsin",
    "home": false,
+   "label": "Gm 31",
+   "labelSpoken": "Game 31",
    "date": "Wed, Mar 3",
    "time": "8:30 PM ET"
   },
@@ -429,36 +492,38 @@
    "wk": "32",
    "opp": "Minnesota",
    "home": true,
+   "label": "Gm 32",
+   "labelSpoken": "Game 32",
    "date": "Sun, Mar 7",
    "time": "7:00 PM ET"
   }
  ],
  "scouting": {
-  "title": "Creighton Bluejays",
+  "title": "Penn State Nittany Lions",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 1:00 PM ET · CHI Health Center Omaha"
+    "Tue, Dec 8 · 8:00 PM ET · Bryce Jordan Center"
    ],
    [
     "Record",
-    "7-2 · T-4th in Big East by overall record"
+    "7-2 · T-8th in Big Ten (0-0 conference)"
    ],
    [
     "Last game",
-    "L 69-96 vs. Louisville"
+    "W 97-64 vs. UAlbany"
    ],
    [
     "Streak",
-    "L1"
+    "W2"
    ],
    [
     "Offense",
-    "84.3 points per game (67th of 365)"
+    "82.7 points per game (92nd of 365)"
    ],
    [
     "Defense",
-    "76.0 points allowed per game (259th of 365)"
+    "69.4 points allowed per game (120th of 365)"
    ]
   ],
   "keys": [],
@@ -471,29 +536,29 @@
  },
  "teamStats": [
   {
-   "v": "86.8",
+   "v": "85.8",
    "k": "Points per game",
-   "rank": 36,
+   "rank": 50,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "694 points in 8 games"
+   "d": "772 points in 9 games"
   },
   {
-   "v": "66.9",
+   "v": "67.6",
    "k": "Points allowed per game",
-   "rank": 71,
+   "rank": 86,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "535 allowed"
+   "d": "608 allowed"
   },
   {
-   "v": "+159",
+   "v": "+164",
    "k": "Point differential",
-   "rank": 34,
+   "rank": 31,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

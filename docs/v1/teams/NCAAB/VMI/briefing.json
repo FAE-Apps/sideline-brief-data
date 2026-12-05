@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T19:53:05Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 2:53 PM ET",
+ "updated": "2026-12-05T20:03:47Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 3:03 PM ET",
  "team": {
   "abbr": "VMI",
   "name": "VMI Keydets",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
- "divisionPlace": "1st in SoCon (1-0 conference)",
- "streak": "W1",
+ "record": "6-5",
+ "divisionPlace": "2nd in SoCon (1-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "East Tennessee State",
-  "opponentRecord": "5-4",
+  "week": "Game 12",
+  "opponent": "Christendom",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-05T18:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "1:00 PM ET",
+  "kickoffISO": "2026-12-07T23:00:00Z",
+  "dateLabel": "Mon, Dec 7",
+  "timeLabel": "6:00 PM ET",
   "venue": "Cameron Hall",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 83-80 vs. UNC Greensboro",
-     "body": "VMI beat UNC Greensboro 83-80 at home (Tue, Dec 1). That puts them at 6-4, 1st in SoCon (1-0 conference).",
+     "tag": "new",
+     "title": "Loss, 68-70 vs. East Tennessee State",
+     "body": "VMI lost to East Tennessee State 68-70 at home (Sat, Dec 5). That puts them at 6-5, 2nd in SoCon (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. East Tennessee State",
-     "body": "Game 11: vs. East Tennessee State (5-4), Sat, Dec 5 at 1:00 PM ET, Cameron Hall.",
+     "title": "Up next: vs. Christendom",
+     "body": "Game 12: vs. Christendom, Mon, Dec 7 at 6:00 PM ET, Cameron Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -54,13 +54,20 @@
   }
  ],
  "injuries": [],
- "injuryNote": "Injury reports aren't available for the college basketball yet.",
+ "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
+  {
+   "team": "East Tennessee State Buccaneers",
+   "abbr": "ETSU",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
   {
    "team": "VMI Keydets",
    "abbr": "VMI",
    "w": 1,
-   "l": 0,
+   "l": 1,
    "me": true
   },
   {
@@ -99,13 +106,6 @@
    "me": false
   },
   {
-   "team": "East Tennessee State Buccaneers",
-   "abbr": "ETSU",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Mercer Bears",
    "abbr": "MER",
    "w": 0,
@@ -139,6 +139,8 @@
    "wk": "1",
    "opp": "Virginia-Lynchburg",
    "home": true,
+   "label": "Gm 1",
+   "labelSpoken": "Game 1",
    "date": "Mon, Nov 2",
    "result": "W",
    "score": "115-83"
@@ -147,6 +149,8 @@
    "wk": "2",
    "opp": "SMU",
    "home": false,
+   "label": "Gm 2",
+   "labelSpoken": "Game 2",
    "date": "Thu, Nov 5",
    "result": "L",
    "score": "70-95"
@@ -155,6 +159,8 @@
    "wk": "3",
    "opp": "UTSA",
    "home": false,
+   "label": "Gm 3",
+   "labelSpoken": "Game 3",
    "date": "Sat, Nov 7",
    "result": "L",
    "score": "68-70"
@@ -163,6 +169,8 @@
    "wk": "4",
    "opp": "North Carolina Central",
    "home": true,
+   "label": "Gm 4",
+   "labelSpoken": "Game 4",
    "date": "Wed, Nov 11",
    "result": "W",
    "score": "65-51"
@@ -171,6 +179,8 @@
    "wk": "5",
    "opp": "Mary Baldwin",
    "home": true,
+   "label": "Gm 5",
+   "labelSpoken": "Game 5",
    "date": "Fri, Nov 13",
    "result": "W",
    "score": "71-53"
@@ -179,6 +189,8 @@
    "wk": "6",
    "opp": "Longwood",
    "home": false,
+   "label": "Gm 6",
+   "labelSpoken": "Game 6",
    "date": "Wed, Nov 18",
    "result": "L",
    "score": "76-82"
@@ -187,6 +199,8 @@
    "wk": "7",
    "opp": "Gardner-Webb",
    "home": true,
+   "label": "Gm 7",
+   "labelSpoken": "Game 7",
    "date": "Sat, Nov 21",
    "result": "W",
    "score": "71-68"
@@ -195,6 +209,8 @@
    "wk": "8",
    "opp": "Southern Indiana",
    "home": true,
+   "label": "Gm 8",
+   "labelSpoken": "Game 8",
    "date": "Tue, Nov 24",
    "result": "W",
    "score": "87-83"
@@ -203,6 +219,8 @@
    "wk": "9",
    "opp": "Richmond",
    "home": false,
+   "label": "Gm 9",
+   "labelSpoken": "Game 9",
    "date": "Sat, Nov 28",
    "result": "L",
    "score": "87-89"
@@ -211,6 +229,8 @@
    "wk": "10",
    "opp": "UNC Greensboro",
    "home": true,
+   "label": "Gm 10",
+   "labelSpoken": "Game 10",
    "date": "Tue, Dec 1",
    "result": "W",
    "score": "83-80"
@@ -219,21 +239,28 @@
    "wk": "11",
    "opp": "East Tennessee State",
    "home": true,
+   "label": "Gm 11",
+   "labelSpoken": "Game 11",
    "date": "Sat, Dec 5",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "68-70"
   },
   {
    "wk": "12",
    "opp": "Christendom",
    "home": true,
+   "label": "Gm 12",
+   "labelSpoken": "Game 12",
    "date": "Mon, Dec 7",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
    "opp": "Bluefield University",
    "home": true,
+   "label": "Gm 13",
+   "labelSpoken": "Game 13",
    "date": "Thu, Dec 10",
    "time": "6:00 PM ET"
   },
@@ -241,30 +268,40 @@
    "wk": "14",
    "opp": "Virginia Tech",
    "home": false,
+   "label": "Gm 14",
+   "labelSpoken": "Game 14",
    "date": "Mon, Dec 21"
   },
   {
    "wk": "15",
    "opp": "Furman",
    "home": true,
+   "label": "Gm 15",
+   "labelSpoken": "Game 15",
    "date": "Wed, Dec 30"
   },
   {
    "wk": "16",
    "opp": "Western Carolina",
    "home": false,
+   "label": "Gm 16",
+   "labelSpoken": "Game 16",
    "date": "Sat, Jan 2"
   },
   {
    "wk": "17",
    "opp": "Tennessee Tech",
    "home": false,
+   "label": "Gm 17",
+   "labelSpoken": "Game 17",
    "date": "Thu, Jan 7"
   },
   {
    "wk": "18",
    "opp": "Chattanooga",
    "home": false,
+   "label": "Gm 18",
+   "labelSpoken": "Game 18",
    "date": "Sat, Jan 9",
    "time": "2:00 PM ET"
   },
@@ -272,24 +309,32 @@
    "wk": "19",
    "opp": "Wofford",
    "home": true,
+   "label": "Gm 19",
+   "labelSpoken": "Game 19",
    "date": "Wed, Jan 13"
   },
   {
    "wk": "20",
    "opp": "The Citadel",
    "home": true,
+   "label": "Gm 20",
+   "labelSpoken": "Game 20",
    "date": "Sat, Jan 16"
   },
   {
    "wk": "21",
    "opp": "Samford",
    "home": false,
+   "label": "Gm 21",
+   "labelSpoken": "Game 21",
    "date": "Mon, Jan 18"
   },
   {
    "wk": "22",
    "opp": "Mercer",
    "home": false,
+   "label": "Gm 22",
+   "labelSpoken": "Game 22",
    "date": "Wed, Jan 20",
    "time": "6:00 PM ET"
   },
@@ -297,6 +342,8 @@
    "wk": "23",
    "opp": "Chattanooga",
    "home": true,
+   "label": "Gm 23",
+   "labelSpoken": "Game 23",
    "date": "Thu, Jan 28",
    "time": "6:00 PM ET"
   },
@@ -304,24 +351,32 @@
    "wk": "24",
    "opp": "Tennessee Tech",
    "home": true,
+   "label": "Gm 24",
+   "labelSpoken": "Game 24",
    "date": "Sat, Jan 30"
   },
   {
    "wk": "25",
    "opp": "Wofford",
    "home": false,
+   "label": "Gm 25",
+   "labelSpoken": "Game 25",
    "date": "Wed, Feb 3"
   },
   {
    "wk": "26",
    "opp": "East Tennessee State",
    "home": false,
+   "label": "Gm 26",
+   "labelSpoken": "Game 26",
    "date": "Sat, Feb 6"
   },
   {
    "wk": "27",
    "opp": "Mercer",
    "home": true,
+   "label": "Gm 27",
+   "labelSpoken": "Game 27",
    "date": "Thu, Feb 11",
    "time": "6:00 PM ET"
   },
@@ -329,92 +384,67 @@
    "wk": "28",
    "opp": "Samford",
    "home": true,
+   "label": "Gm 28",
+   "labelSpoken": "Game 28",
    "date": "Sat, Feb 13"
   },
   {
    "wk": "29",
    "opp": "Furman",
    "home": false,
+   "label": "Gm 29",
+   "labelSpoken": "Game 29",
    "date": "Thu, Feb 18"
   },
   {
    "wk": "30",
    "opp": "The Citadel",
    "home": false,
+   "label": "Gm 30",
+   "labelSpoken": "Game 30",
    "date": "Sat, Feb 20"
   },
   {
    "wk": "31",
    "opp": "UNC Greensboro",
    "home": false,
+   "label": "Gm 31",
+   "labelSpoken": "Game 31",
    "date": "Wed, Feb 24"
   },
   {
    "wk": "32",
    "opp": "Western Carolina",
    "home": true,
+   "label": "Gm 32",
+   "labelSpoken": "Game 32",
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "East Tennessee State Buccaneers",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 5 · 1:00 PM ET · Cameron Hall"
-   ],
-   [
-    "Record",
-    "5-4 · T-2nd in SoCon (0-0 conference)"
-   ],
-   [
-    "Last game",
-    "W 108-66 vs. Virginia-Lynchburg"
-   ],
-   [
-    "Streak",
-    "W2"
-   ],
-   [
-    "Offense",
-    "76.6 points per game (208th of 365)"
-   ],
-   [
-    "Defense",
-    "68.3 points allowed per game (102nd of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "79.3",
+   "v": "78.3",
    "k": "Points per game",
-   "rank": 155,
+   "rank": 173,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "793 points in 10 games"
+   "d": "861 points in 11 games"
   },
   {
-   "v": "75.4",
+   "v": "74.9",
    "k": "Points allowed per game",
-   "rank": 247,
+   "rank": 236,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "754 allowed"
+   "d": "824 allowed"
   },
   {
-   "v": "+39",
+   "v": "+37",
    "k": "Point differential",
-   "rank": 203,
+   "rank": 206,
    "of": 365,
    "tie": true,
    "lowIsGood": false

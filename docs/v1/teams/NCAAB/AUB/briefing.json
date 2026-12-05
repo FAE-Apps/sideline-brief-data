@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T19:55:00Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 2:55 PM ET",
+ "updated": "2026-12-05T20:03:47Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 3:03 PM ET",
  "team": {
   "abbr": "AUB",
   "name": "Auburn Tigers",
@@ -11,7 +11,7 @@
  },
  "season": "2026-27",
  "record": "5-3",
- "divisionPlace": "T-13th in SEC by overall record",
+ "divisionPlace": "T-14th in SEC by overall record",
  "streak": "W2",
  "nextGame": {
   "week": "Game 9",
@@ -31,7 +31,7 @@
     {
      "tag": "",
      "title": "Win, 76-51 at Clemson",
-     "body": "Auburn beat Clemson 76-51 on the road (Tue, Dec 1). That puts them at 5-3, T-13th in SEC by overall record.",
+     "body": "Auburn beat Clemson 76-51 on the road (Tue, Dec 1). That puts them at 5-3, T-14th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -54,7 +54,7 @@
   }
  ],
  "injuries": [],
- "injuryNote": "Injury reports aren't available for the college basketball yet.",
+ "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
    "team": "LSU Tigers",
@@ -141,6 +141,13 @@
    "me": false
   },
   {
+   "team": "Kentucky Wildcats",
+   "abbr": "UK",
+   "w": 6,
+   "l": 3,
+   "me": false
+  },
+  {
    "team": "Auburn Tigers",
    "abbr": "AUB",
    "w": 5,
@@ -150,13 +157,6 @@
   {
    "team": "Arkansas Razorbacks",
    "abbr": "ARK",
-   "w": 5,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Kentucky Wildcats",
-   "abbr": "UK",
    "w": 5,
    "l": 3,
    "me": false
@@ -174,6 +174,8 @@
    "wk": "1",
    "opp": "SE Louisiana",
    "home": true,
+   "label": "Gm 1",
+   "labelSpoken": "Game 1",
    "date": "Wed, Nov 4",
    "result": "W",
    "score": "92-59"
@@ -182,6 +184,8 @@
    "wk": "2",
    "opp": "App State",
    "home": true,
+   "label": "Gm 2",
+   "labelSpoken": "Game 2",
    "date": "Mon, Nov 9",
    "result": "W",
    "score": "75-53"
@@ -190,6 +194,8 @@
    "wk": "3",
    "opp": "Arizona",
    "home": true,
+   "label": "Gm 3",
+   "labelSpoken": "Game 3",
    "date": "Fri, Nov 13",
    "result": "L",
    "score": "69-80"
@@ -198,6 +204,8 @@
    "wk": "4",
    "opp": "West Virginia",
    "home": true,
+   "label": "Gm 4",
+   "labelSpoken": "Game 4",
    "date": "Tue, Nov 17",
    "result": "L",
    "score": "70-76"
@@ -206,6 +214,8 @@
    "wk": "5",
    "opp": "UNLV",
    "home": true,
+   "label": "Gm 5",
+   "labelSpoken": "Game 5",
    "date": "Wed, Nov 18",
    "result": "W",
    "score": "86-71"
@@ -214,6 +224,8 @@
    "wk": "6",
    "opp": "Notre Dame",
    "home": true,
+   "label": "Gm 6",
+   "labelSpoken": "Game 6",
    "date": "Thu, Nov 19",
    "result": "L",
    "score": "73-78"
@@ -222,6 +234,8 @@
    "wk": "7",
    "opp": "Lipscomb",
    "home": true,
+   "label": "Gm 7",
+   "labelSpoken": "Game 7",
    "date": "Tue, Nov 24",
    "result": "W",
    "score": "101-66"
@@ -230,6 +244,8 @@
    "wk": "8",
    "opp": "Clemson",
    "home": false,
+   "label": "Gm 8",
+   "labelSpoken": "Game 8",
    "date": "Tue, Dec 1",
    "result": "W",
    "score": "76-51"
@@ -238,6 +254,8 @@
    "wk": "9",
    "opp": "Eastern Kentucky",
    "home": true,
+   "label": "Gm 9",
+   "labelSpoken": "Game 9",
    "date": "Sun, Dec 6",
    "time": "4:00 PM ET",
    "next": true
@@ -246,6 +264,8 @@
    "wk": "10",
    "opp": "Alabama State",
    "home": true,
+   "label": "Gm 10",
+   "labelSpoken": "Game 10",
    "date": "Sun, Dec 13",
    "time": "4:00 PM ET"
   },
@@ -253,6 +273,8 @@
    "wk": "11",
    "opp": "Middle Tennessee",
    "home": true,
+   "label": "Gm 11",
+   "labelSpoken": "Game 11",
    "date": "Tue, Dec 15",
    "time": "8:00 PM ET"
   },
@@ -260,6 +282,8 @@
    "wk": "12",
    "opp": "Wisconsin",
    "home": true,
+   "label": "Gm 12",
+   "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
    "time": "4:00 PM ET"
   },
@@ -267,18 +291,24 @@
    "wk": "13",
    "opp": "Lehigh",
    "home": true,
+   "label": "Gm 13",
+   "labelSpoken": "Game 13",
    "date": "Tue, Dec 22"
   },
   {
    "wk": "14",
    "opp": "Morgan State",
    "home": true,
+   "label": "Gm 14",
+   "labelSpoken": "Game 14",
    "date": "Tue, Dec 29"
   },
   {
    "wk": "15",
    "opp": "Texas A&M",
    "home": false,
+   "label": "Gm 15",
+   "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "8:30 PM ET"
   },
@@ -286,6 +316,8 @@
    "wk": "16",
    "opp": "Tennessee",
    "home": true,
+   "label": "Gm 16",
+   "labelSpoken": "Game 16",
    "date": "Wed, Jan 6",
    "time": "7:00 PM ET"
   },
@@ -293,6 +325,8 @@
    "wk": "17",
    "opp": "Georgia",
    "home": true,
+   "label": "Gm 17",
+   "labelSpoken": "Game 17",
    "date": "Sat, Jan 9",
    "time": "1:00 PM ET"
   },
@@ -300,6 +334,8 @@
    "wk": "18",
    "opp": "Texas",
    "home": false,
+   "label": "Gm 18",
+   "labelSpoken": "Game 18",
    "date": "Tue, Jan 12",
    "time": "9:00 PM ET"
   },
@@ -307,6 +343,8 @@
    "wk": "19",
    "opp": "Ole Miss",
    "home": true,
+   "label": "Gm 19",
+   "labelSpoken": "Game 19",
    "date": "Sat, Jan 16",
    "time": "8:30 PM ET"
   },
@@ -314,6 +352,8 @@
    "wk": "20",
    "opp": "Vanderbilt",
    "home": false,
+   "label": "Gm 20",
+   "labelSpoken": "Game 20",
    "date": "Tue, Jan 19",
    "time": "7:00 PM ET"
   },
@@ -321,6 +361,8 @@
    "wk": "21",
    "opp": "LSU",
    "home": false,
+   "label": "Gm 21",
+   "labelSpoken": "Game 21",
    "date": "Sat, Jan 23",
    "time": "3:30 PM ET"
   },
@@ -328,6 +370,8 @@
    "wk": "22",
    "opp": "Mississippi State",
    "home": true,
+   "label": "Gm 22",
+   "labelSpoken": "Game 22",
    "date": "Tue, Jan 26",
    "time": "7:00 PM ET"
   },
@@ -335,12 +379,16 @@
    "wk": "23",
    "opp": "Alabama",
    "home": false,
+   "label": "Gm 23",
+   "labelSpoken": "Game 23",
    "date": "Sat, Jan 30"
   },
   {
    "wk": "24",
    "opp": "Oklahoma",
    "home": true,
+   "label": "Gm 24",
+   "labelSpoken": "Game 24",
    "date": "Sat, Feb 6",
    "time": "3:30 PM ET"
   },
@@ -348,6 +396,8 @@
    "wk": "25",
    "opp": "Florida",
    "home": true,
+   "label": "Gm 25",
+   "labelSpoken": "Game 25",
    "date": "Tue, Feb 9",
    "time": "7:00 PM ET"
   },
@@ -355,6 +405,8 @@
    "wk": "26",
    "opp": "South Carolina",
    "home": false,
+   "label": "Gm 26",
+   "labelSpoken": "Game 26",
    "date": "Sat, Feb 13",
    "time": "6:00 PM ET"
   },
@@ -362,6 +414,8 @@
    "wk": "27",
    "opp": "Arkansas",
    "home": false,
+   "label": "Gm 27",
+   "labelSpoken": "Game 27",
    "date": "Tue, Feb 16",
    "time": "9:00 PM ET"
   },
@@ -369,6 +423,8 @@
    "wk": "28",
    "opp": "Missouri",
    "home": true,
+   "label": "Gm 28",
+   "labelSpoken": "Game 28",
    "date": "Sat, Feb 20",
    "time": "12:00 PM ET"
   },
@@ -376,6 +432,8 @@
    "wk": "29",
    "opp": "LSU",
    "home": true,
+   "label": "Gm 29",
+   "labelSpoken": "Game 29",
    "date": "Wed, Feb 24",
    "time": "7:00 PM ET"
   },
@@ -383,12 +441,16 @@
    "wk": "30",
    "opp": "Kentucky",
    "home": false,
+   "label": "Gm 30",
+   "labelSpoken": "Game 30",
    "date": "Sat, Feb 27"
   },
   {
    "wk": "31",
    "opp": "Ole Miss",
    "home": false,
+   "label": "Gm 31",
+   "labelSpoken": "Game 31",
    "date": "Tue, Mar 2",
    "time": "10:00 PM ET"
   },
@@ -396,6 +458,8 @@
    "wk": "32",
    "opp": "Alabama",
    "home": true,
+   "label": "Gm 32",
+   "labelSpoken": "Game 32",
    "date": "Sat, Mar 6",
    "time": "6:00 PM ET"
   }
@@ -458,7 +522,7 @@
   {
    "v": "+108",
    "k": "Point differential",
-   "rank": 87,
+   "rank": 86,
    "of": 365,
    "tie": false,
    "lowIsGood": false
