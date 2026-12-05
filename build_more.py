@@ -223,6 +223,8 @@ class League:
         conf = self.teams[t]["conf"]
         members = [k for k in self.teams if self.teams[k]["conf"] == conf]
         use_conf = self.conf_word is not None and not conf.lower().endswith("independents")
+        if use_conf and not any(g["confGame"] for k in members for g in self.done(k)):
+            use_conf = False  # conference play hasn't started: rank by overall record
         key = (lambda k: (self.pct(self.record(k, True)), self.pct(self.record(k)), self.record(k)[0])) if use_conf \
             else (lambda k: (self.pct(self.record(k)), self.record(k)[0]))
         return conf, sorted(members, key=key, reverse=True), use_conf
@@ -234,6 +236,8 @@ class League:
         better = sum(1 for k in rows if self.pct(rec(k)) > mine)
         tied = sum(1 for k in rows if self.pct(rec(k)) == mine) > 1
         txt = f"{'T-' if tied else ''}{ordinal(better + 1)} in {'the ' if self.pro else ''}{title}"
+        if self.conf_word and not use_conf and not title.lower().endswith("independents"):
+            txt += " by overall record"
         if use_conf:
             txt += f" ({self.record_text(t, True)} {self.conf_word})"
         return txt
@@ -573,7 +577,7 @@ def ncaaf(key, budget):
         start = parse_dt(g.get("startDate"))
         done = bool(g.get("completed")) and g.get("homePoints") is not None and g.get("awayPoints") is not None
         post = g.get("seasonType") == "postseason"
-        label = (g.get("notes") or "Bowl game") if post else f"Week {g.get('week')}"
+        label = g.get("notes") or ("Bowl game" if post else f"Week {g.get('week')}")
         games.append({"id": g["id"], "start": start, "tbd": bool(g.get("startTimeTBD")),
                       "home": hid if hid in teams else None, "away": aid if aid in teams else None,
                       "homeName": g.get("homeTeam"), "awayName": g.get("awayTeam"),
