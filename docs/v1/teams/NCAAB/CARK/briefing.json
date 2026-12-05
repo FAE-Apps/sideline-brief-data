@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:25:22Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:25 PM ET",
+ "updated": "2026-12-05T20:37:17Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
  "team": {
   "abbr": "CARK",
   "name": "Central Arkansas Bears",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-4",
+ "record": "6-4",
  "divisionPlace": "5th in UAC by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Kansas Christian",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Farris Center",
+  "week": "Game 11",
+  "opponent": "Colorado",
+  "opponentRecord": "4-4",
+  "home": false,
+  "kickoffISO": "2026-12-13T02:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "9:00 PM ET",
+  "venue": "CU Events Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 38-77 at Houston",
-     "body": "Central Arkansas lost to No. 1 Houston 38-77 on the road (Wed, Dec 2). That puts them at 5-4, 5th in UAC by overall record.",
+     "tag": "new",
+     "title": "Win, 117-52 vs. Kansas Christian",
+     "body": "Central Arkansas beat Kansas Christian 117-52 at home (Sat, Dec 5). That puts them at 6-4, 5th in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,12 +41,50 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Kansas Christian",
-     "body": "Game 10: vs. Kansas Christian, Sat, Dec 5 at 2:00 PM ET, Farris Center.",
+     "title": "Up next: at Colorado",
+     "body": "Game 11: at Colorado (4-4), Sat, Dec 12 at 9:00 PM ET, CU Events Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
        "url": "https://collegebasketballdata.com"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Team News",
+   "items": [
+    {
+     "tag": "",
+     "title": "Bears Fall at #1 Houston",
+     "body": "From the Central Arkansas athletics site · Wed, Dec 2. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Central Arkansas athletics",
+       "url": "https://ucasports.com/news/2026/12/2/mens-basketball-bears-fall-at-1-houston.aspx"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Preview: Bears at #1 Houston and then Home on Saturday",
+     "body": "From the Central Arkansas athletics site · Tue, Dec 1. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Central Arkansas athletics",
+       "url": "https://ucasports.com/news/2026/12/1/mens-basketball-preview-bears-at-1-houston-and-home-on-saturday.aspx"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Bears Roll to a 120-68 Win in the Farris Center",
+     "body": "From the Central Arkansas athletics site · Sat, Nov 28. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Central Arkansas athletics",
+       "url": "https://ucasports.com/news/2026/11/28/mens-basketball-bears-roll-to-a-120-68-win-in-the-farris-center.aspx"
       }
      ]
     }
@@ -87,7 +125,7 @@
   {
    "team": "Central Arkansas Bears",
    "abbr": "CARK",
-   "w": 5,
+   "w": 6,
    "l": 4,
    "me": true
   },
@@ -218,8 +256,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "117-52"
   },
   {
    "wk": "11",
@@ -228,7 +266,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -413,32 +452,67 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Colorado Buffaloes",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 12 · 9:00 PM ET · CU Events Center"
+   ],
+   [
+    "Record",
+    "4-4 · 14th in Big 12 by overall record"
+   ],
+   [
+    "Last game",
+    "W 88-56 vs. UTEP"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "75.1 points per game (235th of 365)"
+   ],
+   [
+    "Defense",
+    "69.4 points allowed per game (115th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "80.4",
+   "v": "84.1",
    "k": "Points per game",
-   "rank": 134,
+   "rank": 69,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "724 points in 9 games"
+   "d": "841 points in 10 games"
   },
   {
-   "v": "73.0",
+   "v": "70.9",
    "k": "Points allowed per game",
-   "rank": 195,
+   "rank": 153,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "657 allowed"
+   "d": "709 allowed"
   },
   {
-   "v": "+67",
+   "v": "+132",
    "k": "Point differential",
-   "rank": 160,
+   "rank": 61,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],
