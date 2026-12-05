@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:03:47Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:03 PM ET",
+ "updated": "2026-12-05T20:25:22Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 3:25 PM ET",
  "team": {
   "abbr": "WCU",
   "name": "Western Carolina Catamounts",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-5",
- "divisionPlace": "T-3rd in SoCon (0-0 conference)",
- "streak": "W1",
+ "record": "5-5",
+ "divisionPlace": "T-1st in SoCon (1-0 conference)",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "The Citadel",
-  "opponentRecord": "5-4",
+  "week": "Game 11",
+  "opponent": "Southern Virginia",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-05T18:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "1:00 PM ET",
+  "kickoffISO": "2026-12-07T16:00:00Z",
+  "dateLabel": "Mon, Dec 7",
+  "timeLabel": "11:00 AM ET",
   "venue": "Ramsey Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 117-49 vs. Piedmont",
-     "body": "Western Carolina beat Piedmont 117-49 at home (Wed, Dec 2). That puts them at 4-5, T-3rd in SoCon (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 69-48 vs. The Citadel",
+     "body": "Western Carolina beat The Citadel 69-48 at home (Sat, Dec 5). That puts them at 5-5, T-1st in SoCon (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. The Citadel",
-     "body": "Game 10: vs. The Citadel (5-4), Sat, Dec 5 at 1:00 PM ET, Ramsey Center.",
+     "title": "Up next: vs. Southern Virginia",
+     "body": "Game 11: vs. Southern Virginia, Mon, Dec 7 at 11:00 AM ET, Ramsey Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -62,6 +62,13 @@
    "w": 1,
    "l": 0,
    "me": false
+  },
+  {
+   "team": "Western Carolina Catamounts",
+   "abbr": "WCU",
+   "w": 1,
+   "l": 0,
+   "me": true
   },
   {
    "team": "VMI Keydets",
@@ -99,17 +106,17 @@
    "me": false
   },
   {
-   "team": "The Citadel Bulldogs",
-   "abbr": "CIT",
+   "team": "Mercer Bears",
+   "abbr": "MER",
    "w": 0,
    "l": 0,
    "me": false
   },
   {
-   "team": "Mercer Bears",
-   "abbr": "MER",
+   "team": "The Citadel Bulldogs",
+   "abbr": "CIT",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -118,13 +125,6 @@
    "w": 0,
    "l": 0,
    "me": false
-  },
-  {
-   "team": "Western Carolina Catamounts",
-   "abbr": "WCU",
-   "w": 0,
-   "l": 0,
-   "me": true
   },
   {
    "team": "UNC Greensboro Spartans",
@@ -232,8 +232,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "69-48"
   },
   {
    "wk": "11",
@@ -242,7 +242,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Mon, Dec 7",
-   "time": "11:00 AM ET"
+   "time": "11:00 AM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -409,67 +410,32 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "The Citadel Bulldogs",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 5 · 1:00 PM ET · Ramsey Center"
-   ],
-   [
-    "Record",
-    "5-4 · T-3rd in SoCon (0-0 conference)"
-   ],
-   [
-    "Last game",
-    "L 75-83 at Charleston Southern"
-   ],
-   [
-    "Streak",
-    "L2"
-   ],
-   [
-    "Offense",
-    "80.7 points per game (130th of 365)"
-   ],
-   [
-    "Defense",
-    "71.1 points allowed per game (155th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "86.7",
+   "v": "84.9",
    "k": "Points per game",
-   "rank": 37,
+   "rank": 62,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "780 points in 9 games"
+   "d": "849 points in 10 games"
   },
   {
-   "v": "72.4",
+   "v": "70.0",
    "k": "Points allowed per game",
-   "rank": 185,
+   "rank": 130,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "652 allowed"
+   "d": "700 allowed"
   },
   {
-   "v": "+128",
+   "v": "+149",
    "k": "Point differential",
-   "rank": 65,
+   "rank": 41,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

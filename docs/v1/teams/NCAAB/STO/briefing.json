@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:03:47Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:03 PM ET",
+ "updated": "2026-12-05T20:25:22Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 3:25 PM ET",
  "team": {
   "abbr": "STO",
   "name": "Stonehill Skyhawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-6",
- "divisionPlace": "6th in NEC by overall record",
- "streak": "L2",
+ "record": "4-6",
+ "divisionPlace": "T-4th in NEC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Holy Cross",
-  "opponentRecord": "1-8",
-  "home": true,
-  "kickoffISO": "2026-12-05T18:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Merkert Gymnasium",
+  "week": "Game 11",
+  "opponent": "UMass Lowell",
+  "opponentRecord": "6-4",
+  "home": false,
+  "kickoffISO": "2026-12-12T19:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Costello Athletic Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 52-61 at Providence",
-     "body": "Stonehill lost to Providence 52-61 on the road (Tue, Dec 1). That puts them at 3-6, 6th in NEC by overall record.",
+     "tag": "new",
+     "title": "Win, 70-68 vs. Holy Cross",
+     "body": "Stonehill beat Holy Cross 70-68 at home (Sat, Dec 5). That puts them at 4-6, T-4th in NEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Holy Cross",
-     "body": "Game 10: vs. Holy Cross (1-8), Sat, Dec 5 at 1:00 PM ET, Merkert Gymnasium.",
+     "title": "Up next: at UMass Lowell",
+     "body": "Game 11: at UMass Lowell (6-4), Sat, Dec 12 at 2:00 PM ET, Costello Athletic Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -78,6 +78,13 @@
    "me": false
   },
   {
+   "team": "Stonehill Skyhawks",
+   "abbr": "STO",
+   "w": 4,
+   "l": 6,
+   "me": true
+  },
+  {
    "team": "Mercyhurst Lakers",
    "abbr": "MERC",
    "w": 4,
@@ -90,13 +97,6 @@
    "w": 4,
    "l": 7,
    "me": false
-  },
-  {
-   "team": "Stonehill Skyhawks",
-   "abbr": "STO",
-   "w": 3,
-   "l": 6,
-   "me": true
   },
   {
    "team": "Chicago State Cougars",
@@ -218,8 +218,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "70-68"
   },
   {
    "wk": "11",
@@ -228,7 +228,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -399,19 +400,19 @@
   }
  ],
  "scouting": {
-  "title": "Holy Cross Crusaders",
+  "title": "UMass Lowell River Hawks",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 1:00 PM ET · Merkert Gymnasium"
+    "Sat, Dec 12 · 2:00 PM ET · Costello Athletic Center"
    ],
    [
     "Record",
-    "1-8 · 9th in Patriot by overall record"
+    "6-4 · T-1st in Am. East by overall record"
    ],
    [
     "Last game",
-    "L 54-89 at Northeastern"
+    "L 82-93 at Georgetown"
    ],
    [
     "Streak",
@@ -419,11 +420,11 @@
    ],
    [
     "Offense",
-    "62.8 points per game (354th of 365)"
+    "73.7 points per game (257th of 365)"
    ],
    [
     "Defense",
-    "79.4 points allowed per game (314th of 365)"
+    "66.4 points allowed per game (62nd of 365)"
    ]
   ],
   "keys": [],
@@ -436,29 +437,29 @@
  },
  "teamStats": [
   {
-   "v": "68.8",
+   "v": "68.9",
    "k": "Points per game",
-   "rank": 318,
+   "rank": 317,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "619 points in 9 games"
+   "d": "689 points in 10 games"
   },
   {
-   "v": "74.3",
+   "v": "73.7",
    "k": "Points allowed per game",
-   "rank": 222,
+   "rank": 213,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "669 allowed"
+   "d": "737 allowed"
   },
   {
-   "v": "-50",
+   "v": "-48",
    "k": "Point differential",
-   "rank": 309,
+   "rank": 310,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

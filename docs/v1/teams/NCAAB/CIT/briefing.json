@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:03:47Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:03 PM ET",
+ "updated": "2026-12-05T20:25:22Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 3:25 PM ET",
  "team": {
   "abbr": "CIT",
   "name": "The Citadel Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-4",
- "divisionPlace": "T-3rd in SoCon (0-0 conference)",
- "streak": "L2",
+ "record": "5-5",
+ "divisionPlace": "T-4th in SoCon (0-1 conference)",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Western Carolina",
-  "opponentRecord": "4-5",
+  "week": "Game 11",
+  "opponent": "Georgia Tech",
+  "opponentRecord": "6-3",
   "home": false,
-  "kickoffISO": "2026-12-05T18:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Ramsey Center",
+  "kickoffISO": "2026-12-10T00:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "7:00 PM ET",
+  "venue": "McCamish Pavilion",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 75-83 at Charleston Southern",
-     "body": "The Citadel lost to Charleston Southern 75-83 on the road (Tue, Dec 1). That puts them at 5-4, T-3rd in SoCon (0-0 conference).",
+     "tag": "new",
+     "title": "Loss, 48-69 at Western Carolina",
+     "body": "The Citadel lost to Western Carolina 48-69 on the road (Sat, Dec 5). That puts them at 5-5, T-4th in SoCon (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Western Carolina",
-     "body": "Game 10: at Western Carolina (4-5), Sat, Dec 5 at 1:00 PM ET, Ramsey Center.",
+     "title": "Up next: at Georgia Tech",
+     "body": "Game 11: at Georgia Tech (6-3), Wed, Dec 9 at 7:00 PM ET, McCamish Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -59,6 +59,13 @@
   {
    "team": "East Tennessee State Buccaneers",
    "abbr": "ETSU",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Western Carolina Catamounts",
+   "abbr": "WCU",
    "w": 1,
    "l": 0,
    "me": false
@@ -99,13 +106,6 @@
    "me": false
   },
   {
-   "team": "The Citadel Bulldogs",
-   "abbr": "CIT",
-   "w": 0,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "Mercer Bears",
    "abbr": "MER",
    "w": 0,
@@ -113,15 +113,15 @@
    "me": false
   },
   {
-   "team": "Wofford Terriers",
-   "abbr": "WOF",
+   "team": "The Citadel Bulldogs",
+   "abbr": "CIT",
    "w": 0,
-   "l": 0,
-   "me": false
+   "l": 1,
+   "me": true
   },
   {
-   "team": "Western Carolina Catamounts",
-   "abbr": "WCU",
+   "team": "Wofford Terriers",
+   "abbr": "WOF",
    "w": 0,
    "l": 0,
    "me": false
@@ -232,8 +232,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "48-69"
   },
   {
    "wk": "11",
@@ -242,7 +242,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -419,31 +420,31 @@
   }
  ],
  "scouting": {
-  "title": "Western Carolina Catamounts",
+  "title": "Georgia Tech Yellow Jackets",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 1:00 PM ET · Ramsey Center"
+    "Wed, Dec 9 · 7:00 PM ET · McCamish Pavilion"
    ],
    [
     "Record",
-    "4-5 · T-3rd in SoCon (0-0 conference)"
+    "6-3 · T-14th in ACC by overall record"
    ],
    [
     "Last game",
-    "W 117-49 vs. Piedmont"
+    "L 80-90 at Mississippi State"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "86.7 points per game (37th of 365)"
+    "84.8 points per game (63rd of 365)"
    ],
    [
     "Defense",
-    "72.4 points allowed per game (185th of 365)"
+    "78.8 points allowed per game (305th of 365)"
    ]
   ],
   "keys": [],
@@ -456,27 +457,27 @@
  },
  "teamStats": [
   {
-   "v": "80.7",
+   "v": "77.4",
    "k": "Points per game",
-   "rank": 130,
+   "rank": 191,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "726 points in 9 games"
+   "d": "774 points in 10 games"
   },
   {
-   "v": "71.1",
+   "v": "70.9",
    "k": "Points allowed per game",
-   "rank": 155,
+   "rank": 153,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "640 allowed"
+   "d": "709 allowed"
   },
   {
-   "v": "+86",
+   "v": "+65",
    "k": "Point differential",
-   "rank": 122,
+   "rank": 163,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:03:47Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:03 PM ET",
+ "updated": "2026-12-05T20:25:22Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 3:25 PM ET",
  "team": {
   "abbr": "RMU",
   "name": "Robert Morris Colonials",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-7",
- "divisionPlace": "T-7th in Horizon (0-1 conference)",
- "streak": "L3",
+ "record": "2-8",
+ "divisionPlace": "T-7th in Horizon (0-2 conference)",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Youngstown State",
-  "opponentRecord": "5-4",
+  "week": "Game 11",
+  "opponent": "Duquesne",
+  "opponentRecord": "6-2",
   "home": true,
-  "kickoffISO": "2026-12-05T18:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "1:00 PM ET",
-  "venue": "UPMC Events Center",
-  "note": null
+  "kickoffISO": "2026-12-10T01:30:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "8:30 PM ET",
+  "venue": "PPG Paints Arena",
+  "note": "Neutral site"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 67-70 at IU Indianapolis",
-     "body": "Robert Morris lost to IU Indianapolis 67-70 on the road (Wed, Dec 2). That puts them at 2-7, T-7th in Horizon (0-1 conference).",
+     "tag": "new",
+     "title": "Loss, 59-69 vs. Youngstown State",
+     "body": "Robert Morris lost to Youngstown State 59-69 at home (Sat, Dec 5). That puts them at 2-8, T-7th in Horizon (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Youngstown State",
-     "body": "Game 10: vs. Youngstown State (5-4), Sat, Dec 5 at 1:00 PM ET, UPMC Events Center.",
+     "title": "Up next: vs. Duquesne",
+     "body": "Game 11: vs. Duquesne (6-2), Wed, Dec 9 at 8:30 PM ET, PPG Paints Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -73,7 +73,7 @@
   {
    "team": "Youngstown State Penguins",
    "abbr": "YSU",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -87,7 +87,7 @@
   {
    "team": "Northern Kentucky Norse",
    "abbr": "NKU",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -95,7 +95,7 @@
    "team": "Detroit Mercy Titans",
    "abbr": "DETM",
    "w": 1,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -130,7 +130,7 @@
    "team": "Robert Morris Colonials",
    "abbr": "RMU",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": true
   },
   {
@@ -239,8 +239,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "59-69"
   },
   {
    "wk": "11",
@@ -249,7 +249,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "8:30 PM ET"
+   "time": "8:30 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -431,31 +432,31 @@
   }
  ],
  "scouting": {
-  "title": "Youngstown State Penguins",
+  "title": "Duquesne Dukes",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 1:00 PM ET · UPMC Events Center"
+    "Wed, Dec 9 · 8:30 PM ET · PPG Paints Arena"
    ],
    [
     "Record",
-    "5-4 · T-1st in Horizon (1-0 conference)"
+    "6-2 · T-8th in A-10 by overall record"
    ],
    [
     "Last game",
-    "W 87-77 at Cleveland State"
+    "W 79-53 vs. South Carolina State"
    ],
    [
     "Streak",
-    "W3"
+    "W1"
    ],
    [
     "Offense",
-    "73.9 points per game (253rd of 365)"
+    "71.6 points per game (281st of 365)"
    ],
    [
     "Defense",
-    "77.3 points allowed per game (283rd of 365)"
+    "66.6 points allowed per game (64th of 365)"
    ]
   ],
   "keys": [],
@@ -468,27 +469,27 @@
  },
  "teamStats": [
   {
-   "v": "66.8",
+   "v": "66.0",
    "k": "Points per game",
-   "rank": 331,
+   "rank": 334,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "601 points in 9 games"
+   "d": "660 points in 10 games"
   },
   {
-   "v": "75.1",
+   "v": "74.5",
    "k": "Points allowed per game",
-   "rank": 238,
+   "rank": 225,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "676 allowed"
+   "d": "745 allowed"
   },
   {
-   "v": "-75",
+   "v": "-85",
    "k": "Point differential",
-   "rank": 330,
+   "rank": 334,
    "of": 365,
    "tie": false,
    "lowIsGood": false

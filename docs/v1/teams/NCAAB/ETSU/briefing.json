@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:03:47Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:03 PM ET",
+ "updated": "2026-12-05T20:25:22Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 3:25 PM ET",
  "team": {
   "abbr": "ETSU",
   "name": "East Tennessee State Buccaneers",
@@ -11,7 +11,7 @@
  },
  "season": "2026-27",
  "record": "6-4",
- "divisionPlace": "1st in SoCon (1-0 conference)",
+ "divisionPlace": "T-1st in SoCon (1-0 conference)",
  "streak": "W3",
  "nextGame": {
   "week": "Game 11",
@@ -31,7 +31,7 @@
     {
      "tag": "new",
      "title": "Win, 70-68 at VMI",
-     "body": "East Tennessee State beat VMI 70-68 on the road (Sat, Dec 5). That puts them at 6-4, 1st in SoCon (1-0 conference).",
+     "body": "East Tennessee State beat VMI 70-68 on the road (Sat, Dec 5). That puts them at 6-4, T-1st in SoCon (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -62,6 +62,13 @@
    "w": 1,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "Western Carolina Catamounts",
+   "abbr": "WCU",
+   "w": 1,
+   "l": 0,
+   "me": false
   },
   {
    "team": "VMI Keydets",
@@ -99,13 +106,6 @@
    "me": false
   },
   {
-   "team": "The Citadel Bulldogs",
-   "abbr": "CIT",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Mercer Bears",
    "abbr": "MER",
    "w": 0,
@@ -113,15 +113,15 @@
    "me": false
   },
   {
-   "team": "Wofford Terriers",
-   "abbr": "WOF",
+   "team": "The Citadel Bulldogs",
+   "abbr": "CIT",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
-   "team": "Western Carolina Catamounts",
-   "abbr": "WCU",
+   "team": "Wofford Terriers",
+   "abbr": "WOF",
    "w": 0,
    "l": 0,
    "me": false
@@ -444,7 +444,7 @@
    ],
    [
     "Defense",
-    "80.6 points allowed per game (327th of 365)"
+    "80.6 points allowed per game (328th of 365)"
    ]
   ],
   "keys": [],
@@ -477,7 +477,7 @@
   {
    "v": "+76",
    "k": "Point differential",
-   "rank": 143,
+   "rank": 142,
    "of": 365,
    "tie": true,
    "lowIsGood": false

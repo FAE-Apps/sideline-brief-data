@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:03:47Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:03 PM ET",
+ "updated": "2026-12-05T20:25:22Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 3:25 PM ET",
  "team": {
   "abbr": "HC",
   "name": "Holy Cross Crusaders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "1-8",
- "divisionPlace": "9th in Patriot by overall record",
- "streak": "L2",
+ "record": "1-9",
+ "divisionPlace": "T-9th in Patriot by overall record",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Stonehill",
-  "opponentRecord": "3-6",
-  "home": false,
-  "kickoffISO": "2026-12-05T18:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Merkert Gymnasium",
+  "week": "Game 11",
+  "opponent": "Johnson & Wales (RI)",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-09T00:00:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Hart Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 54-89 at Northeastern",
-     "body": "Holy Cross lost to Northeastern 54-89 on the road (Wed, Dec 2). That puts them at 1-8, 9th in Patriot by overall record.",
+     "tag": "new",
+     "title": "Loss, 68-70 at Stonehill",
+     "body": "Holy Cross lost to Stonehill 68-70 on the road (Sat, Dec 5). That puts them at 1-9, T-9th in Patriot by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Stonehill",
-     "body": "Game 10: at Stonehill (3-6), Sat, Dec 5 at 1:00 PM ET, Merkert Gymnasium.",
+     "title": "Up next: vs. Johnson & Wales (RI)",
+     "body": "Game 11: vs. Johnson & Wales (RI), Tue, Dec 8 at 7:00 PM ET, Hart Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -116,7 +116,7 @@
    "team": "Holy Cross Crusaders",
    "abbr": "HC",
    "w": 1,
-   "l": 8,
+   "l": 9,
    "me": true
   },
   {
@@ -225,8 +225,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "68-70"
   },
   {
    "wk": "11",
@@ -235,7 +235,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -412,63 +413,28 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "Stonehill Skyhawks",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 5 · 1:00 PM ET · Merkert Gymnasium"
-   ],
-   [
-    "Record",
-    "3-6 · 6th in NEC by overall record"
-   ],
-   [
-    "Last game",
-    "L 52-61 at Providence"
-   ],
-   [
-    "Streak",
-    "L2"
-   ],
-   [
-    "Offense",
-    "68.8 points per game (318th of 365)"
-   ],
-   [
-    "Defense",
-    "74.3 points allowed per game (222nd of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "62.8",
+   "v": "63.3",
    "k": "Points per game",
-   "rank": 354,
+   "rank": 351,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "565 points in 9 games"
+   "d": "633 points in 10 games"
   },
   {
-   "v": "79.4",
+   "v": "78.5",
    "k": "Points allowed per game",
-   "rank": 314,
+   "rank": 299,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "715 allowed"
+   "d": "785 allowed"
   },
   {
-   "v": "-150",
+   "v": "-152",
    "k": "Point differential",
    "rank": 352,
    "of": 365,

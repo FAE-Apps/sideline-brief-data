@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:03:47Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:03 PM ET",
+ "updated": "2026-12-05T20:25:22Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 3:25 PM ET",
  "team": {
   "abbr": "MER",
   "name": "Mercer Bears",
@@ -11,7 +11,7 @@
  },
  "season": "2026-27",
  "record": "5-5",
- "divisionPlace": "T-3rd in SoCon (0-0 conference)",
+ "divisionPlace": "T-4th in SoCon (0-0 conference)",
  "streak": "W2",
  "nextGame": {
   "week": "Game 11",
@@ -31,7 +31,7 @@
     {
      "tag": "",
      "title": "Win, 87-86 at Georgia State",
-     "body": "Mercer beat Georgia State 87-86 on the road (Tue, Dec 1). That puts them at 5-5, T-3rd in SoCon (0-0 conference).",
+     "body": "Mercer beat Georgia State 87-86 on the road (Tue, Dec 1). That puts them at 5-5, T-4th in SoCon (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -59,6 +59,13 @@
   {
    "team": "East Tennessee State Buccaneers",
    "abbr": "ETSU",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Western Carolina Catamounts",
+   "abbr": "WCU",
    "w": 1,
    "l": 0,
    "me": false
@@ -99,13 +106,6 @@
    "me": false
   },
   {
-   "team": "The Citadel Bulldogs",
-   "abbr": "CIT",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Mercer Bears",
    "abbr": "MER",
    "w": 0,
@@ -113,15 +113,15 @@
    "me": true
   },
   {
-   "team": "Wofford Terriers",
-   "abbr": "WOF",
+   "team": "The Citadel Bulldogs",
+   "abbr": "CIT",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
-   "team": "Western Carolina Catamounts",
-   "abbr": "WCU",
+   "team": "Wofford Terriers",
+   "abbr": "WOF",
    "w": 0,
    "l": 0,
    "me": false
@@ -437,7 +437,7 @@
    ],
    [
     "Record",
-    "5-5 · T-3rd in SoCon (0-0 conference)"
+    "5-5 · T-4th in SoCon (0-0 conference)"
    ],
    [
     "Last game",
@@ -453,7 +453,7 @@
    ],
    [
     "Defense",
-    "83.5 points allowed per game (343rd of 365)"
+    "83.5 points allowed per game (344th of 365)"
    ]
   ],
   "keys": [],
@@ -468,7 +468,7 @@
   {
    "v": "81.0",
    "k": "Points per game",
-   "rank": 119,
+   "rank": 120,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
@@ -479,7 +479,7 @@
    "k": "Points allowed per game",
    "rank": 313,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
    "d": "792 allowed"
   },

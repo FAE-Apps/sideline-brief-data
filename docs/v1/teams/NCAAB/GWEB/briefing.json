@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:03:47Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:03 PM ET",
+ "updated": "2026-12-05T20:25:22Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 3:25 PM ET",
  "team": {
   "abbr": "GWEB",
   "name": "Gardner-Webb Runnin' Bulldogs",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-6",
+ "record": "3-7",
  "divisionPlace": "8th in Big South by overall record",
- "streak": "W2",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Queens University",
-  "opponentRecord": "4-5",
+  "week": "Game 11",
+  "opponent": "Campbell",
+  "opponentRecord": "3-5",
   "home": true,
-  "kickoffISO": "2026-12-05T18:00:00Z",
-  "dateLabel": "Sat, Dec 5",
+  "kickoffISO": "2026-12-12T18:00:00Z",
+  "dateLabel": "Sat, Dec 12",
   "timeLabel": "1:00 PM ET",
   "venue": "Paul Porter Arena",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 100-68 vs. Bob Jones",
-     "body": "Gardner-Webb beat Bob Jones 100-68 at home (Wed, Dec 2). That puts them at 3-6, 8th in Big South by overall record.",
+     "tag": "new",
+     "title": "Loss, 75-86 vs. Queens University",
+     "body": "Gardner-Webb lost to Queens University 75-86 at home (Sat, Dec 5). That puts them at 3-7, 8th in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Queens University",
-     "body": "Game 10: vs. Queens University (4-5), Sat, Dec 5 at 1:00 PM ET, Paul Porter Arena.",
+     "title": "Up next: vs. Campbell",
+     "body": "Game 11: vs. Campbell (3-5), Sat, Dec 12 at 1:00 PM ET, Paul Porter Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -109,7 +109,7 @@
    "team": "Gardner-Webb Runnin' Bulldogs",
    "abbr": "GWEB",
    "w": 3,
-   "l": 6,
+   "l": 7,
    "me": true
   },
   {
@@ -218,8 +218,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "75-86"
   },
   {
    "wk": "11",
@@ -228,7 +228,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -402,31 +403,31 @@
   }
  ],
  "scouting": {
-  "title": "Queens University Royals",
+  "title": "Campbell Fighting Camels",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 1:00 PM ET · Paul Porter Arena"
+    "Sat, Dec 12 · 1:00 PM ET · Paul Porter Arena"
    ],
    [
     "Record",
-    "4-5 · T-3rd in ASUN by overall record"
+    "3-5 · 9th in CAA by overall record"
    ],
    [
     "Last game",
-    "W 86-62 vs. Coastal Carolina"
+    "L 76-79 at Longwood"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "82.7 points per game (92nd of 365)"
+    "73.1 points per game (267th of 365)"
    ],
    [
     "Defense",
-    "94.4 points allowed per game (363rd of 365)"
+    "77.1 points allowed per game (280th of 365)"
    ]
   ],
   "keys": [],
@@ -439,27 +440,27 @@
  },
  "teamStats": [
   {
-   "v": "70.3",
+   "v": "70.8",
    "k": "Points per game",
-   "rank": 300,
+   "rank": 296,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "633 points in 9 games"
+   "d": "708 points in 10 games"
   },
   {
-   "v": "78.4",
+   "v": "79.2",
    "k": "Points allowed per game",
-   "rank": 299,
+   "rank": 313,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "706 allowed"
+   "d": "792 allowed"
   },
   {
-   "v": "-73",
+   "v": "-84",
    "k": "Point differential",
-   "rank": 327,
+   "rank": 332,
    "of": 365,
    "tie": true,
    "lowIsGood": false

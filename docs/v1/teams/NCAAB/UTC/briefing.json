@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:03:47Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:03 PM ET",
+ "updated": "2026-12-05T20:25:22Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 3:25 PM ET",
  "team": {
   "abbr": "UTC",
   "name": "Chattanooga Mocs",
@@ -11,7 +11,7 @@
  },
  "season": "2026-27",
  "record": "5-4",
- "divisionPlace": "T-3rd in SoCon (0-0 conference)",
+ "divisionPlace": "T-4th in SoCon (0-0 conference)",
  "streak": "L1",
  "nextGame": {
   "week": "Game 10",
@@ -31,7 +31,7 @@
     {
      "tag": "",
      "title": "Loss, 74-85 vs. Alabama A&M",
-     "body": "Chattanooga lost to Alabama A&M 74-85 at home (Tue, Dec 1). That puts them at 5-4, T-3rd in SoCon (0-0 conference).",
+     "body": "Chattanooga lost to Alabama A&M 74-85 at home (Tue, Dec 1). That puts them at 5-4, T-4th in SoCon (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -59,6 +59,13 @@
   {
    "team": "East Tennessee State Buccaneers",
    "abbr": "ETSU",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Western Carolina Catamounts",
+   "abbr": "WCU",
    "w": 1,
    "l": 0,
    "me": false
@@ -99,13 +106,6 @@
    "me": true
   },
   {
-   "team": "The Citadel Bulldogs",
-   "abbr": "CIT",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Mercer Bears",
    "abbr": "MER",
    "w": 0,
@@ -113,15 +113,15 @@
    "me": false
   },
   {
-   "team": "Wofford Terriers",
-   "abbr": "WOF",
+   "team": "The Citadel Bulldogs",
+   "abbr": "CIT",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
-   "team": "Western Carolina Catamounts",
-   "abbr": "WCU",
+   "team": "Wofford Terriers",
+   "abbr": "WOF",
    "w": 0,
    "l": 0,
    "me": false
@@ -438,7 +438,7 @@
   {
    "v": "75.9",
    "k": "Points allowed per game",
-   "rank": 257,
+   "rank": 258,
    "of": 365,
    "tie": false,
    "lowIsGood": true,

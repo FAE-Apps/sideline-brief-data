@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:03:47Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:03 PM ET",
+ "updated": "2026-12-05T20:25:22Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 3:25 PM ET",
  "team": {
   "abbr": "DETM",
   "name": "Detroit Mercy Titans",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "1-7",
- "divisionPlace": "T-1st in Horizon (1-0 conference)",
- "streak": "W1",
+ "record": "1-8",
+ "divisionPlace": "6th in Horizon (1-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Northern Kentucky",
-  "opponentRecord": "4-5",
+  "week": "Game 10",
+  "opponent": "Cleary University",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-05T18:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "1:00 PM ET",
+  "kickoffISO": "2026-12-13T21:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "4:00 PM ET",
   "venue": "Calihan Hall",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 65-58 at Purdue Fort Wayne",
-     "body": "Detroit Mercy beat Purdue Fort Wayne 65-58 on the road (Wed, Dec 2). That puts them at 1-7, T-1st in Horizon (1-0 conference).",
+     "tag": "new",
+     "title": "Loss, 63-69 vs. Northern Kentucky",
+     "body": "Detroit Mercy lost to Northern Kentucky 63-69 at home (Sat, Dec 5). That puts them at 1-8, 6th in Horizon (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Northern Kentucky",
-     "body": "Game 9: vs. Northern Kentucky (4-5), Sat, Dec 5 at 1:00 PM ET, Calihan Hall.",
+     "title": "Up next: vs. Cleary University",
+     "body": "Game 10: vs. Cleary University, Sun, Dec 13 at 4:00 PM ET, Calihan Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -73,7 +73,7 @@
   {
    "team": "Youngstown State Penguins",
    "abbr": "YSU",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -87,7 +87,7 @@
   {
    "team": "Northern Kentucky Norse",
    "abbr": "NKU",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -95,7 +95,7 @@
    "team": "Detroit Mercy Titans",
    "abbr": "DETM",
    "w": 1,
-   "l": 0,
+   "l": 1,
    "me": true
   },
   {
@@ -130,7 +130,7 @@
    "team": "Robert Morris Colonials",
    "abbr": "RMU",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -229,8 +229,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "63-69"
   },
   {
    "wk": "10",
@@ -239,7 +239,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 13",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -410,63 +411,28 @@
    "time": "3:30 PM ET"
   }
  ],
- "scouting": {
-  "title": "Northern Kentucky Norse",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 5 · 1:00 PM ET · Calihan Hall"
-   ],
-   [
-    "Record",
-    "4-5 · T-1st in Horizon (1-0 conference)"
-   ],
-   [
-    "Last game",
-    "W 84-75 at Oakland"
-   ],
-   [
-    "Streak",
-    "W1"
-   ],
-   [
-    "Offense",
-    "75.7 points per game (227th of 365)"
-   ],
-   [
-    "Defense",
-    "81.4 points allowed per game (332nd of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
    "v": "63.2",
    "k": "Points per game",
-   "rank": 351,
+   "rank": 352,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "506 points in 8 games"
+   "d": "569 points in 9 games"
   },
   {
-   "v": "87.0",
+   "v": "85.0",
    "k": "Points allowed per game",
-   "rank": 357,
+   "rank": 351,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "696 allowed"
+   "d": "765 allowed"
   },
   {
-   "v": "-190",
+   "v": "-196",
    "k": "Point differential",
    "rank": 361,
    "of": 365,
