@@ -457,9 +457,9 @@ def write_league(L, ranks, poll_name):
 
 # ---------------------------------------------------------------- College team news (school athletics sites)
 
-FEED_PATHS = {  # tried in order; Sidearm sites take ?path=, WordPress-based sites have per-sport feeds
-    "football": ["/rss.aspx?path=football", "/sports/football/feed/"],
-    "mbball": ["/rss.aspx?path=mbball", "/sports/mens-basketball/feed/"],
+FEED_PATHS = {  # tried in order: current Sidearm (/rss), older Sidearm (/rss.aspx), WordPress-based per-sport feeds
+    "football": ["/rss?path=football", "/rss.aspx?path=football", "/sports/football/feed/"],
+    "mbball": ["/rss?path=mbball", "/rss.aspx?path=mbball", "/sports/mens-basketball/feed/"],
 }
 
 
@@ -504,7 +504,7 @@ def _read_feed(url, domain):
 
 def college_news(L, sport):
     """team key -> headlines from the school's own athletics site. Feed URLs are rediscovered weekly."""
-    cname = f"college_feeds_{sport}"
+    cname = f"college_feeds_v2_{sport}"
     known = cache_load(cname) or {}
     fresh_known = not stale(cname, timedelta(days=7))
 
