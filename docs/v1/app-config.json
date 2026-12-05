@@ -16,7 +16,7 @@
   "faq": [
     {
       "q": "Where does the briefing come from?",
-      "a": "Each team's briefing is built automatically every 3 hours from free public sources: nflverse game, injury and stats data (CC BY 4.0) and the team's official news feed. Every item links to where it came from."
+      "a": "Each team's briefing is built automatically from free public sources, and every item links to where it came from. NFL: nflverse game, injury and stats data (CC BY 4.0) and the team's official news feed, about every 3 hours. NBA: scores and schedules from BALLDONTLIE. College football and basketball: CollegeFootballData.com and CollegeBasketballData.com. NBA and college briefings refresh about every 6 hours."
     },
     {
       "q": "How fresh is it?",
@@ -56,7 +56,7 @@
     },
     {
       "q": "Which leagues are covered?",
-      "a": "All 32 NFL teams today. More leagues are on the way and will appear in the app as soon as they're ready, without an update."
+      "a": "All 32 NFL teams, all 30 NBA teams, every FBS college football team and every Division I men's college basketball team. NBA and college teams don't have injury reports or team news yet. More leagues will appear as soon as they're ready, without an app update."
     }
   ],
   "tips": [
@@ -105,7 +105,10 @@
     }
   ],
   "availableLeagues": [
-    "NFL"
+    "NFL",
+    "NBA",
+    "NCAAF",
+    "NCAAB"
   ],
   "update": null,
   "flags": {
