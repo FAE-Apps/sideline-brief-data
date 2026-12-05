@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T04:18:15Z",
- "updatedLabel": "Fri, Dec 4, 2026 · 11:18 PM ET",
+ "updated": "2026-12-05T07:27:24Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "LAC",
   "name": "Los Angeles Chargers",
@@ -23,7 +23,7 @@
   "timeLabel": "1:00 PM ET",
   "venue": "Raymond James Stadium",
   "line": "TB -6 · O/U 41.5",
-  "moneyline": "LAC +244 · TB -300"
+  "moneyline": "LAC +247 · TB -304"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "13 Q",
+     "tag": "out",
+     "tagText": "5 OUT",
      "title": "Week 13 injury report",
-     "body": "Questionable or limited: Akheem Mesidor (DE), Brenen Thompson (WR), Bud Dupree (DE), Daiyan Henley (LB), Dalvin Tomlinson (DT), David Njoku (TE)….",
+     "body": "Out: Brenen Thompson (WR), Daiyan Henley (LB), Derius Davis (WR), Kimani Vidal (RB), Logan Taylor (G). Questionable or limited: Bud Dupree (DE), David Njoku (TE), Justin Herbert (QB), Tarheeb Still (CB), Travis Burke (T), Tre Harris (WR).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -170,42 +170,50 @@
  ],
  "injuries": [
   {
-   "player": "Akheem Mesidor",
-   "pos": "DE",
-   "injury": "Ankle",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 13 report · practice: Limited Participation in Practice"
-  },
-  {
    "player": "Brenen Thompson",
    "pos": "WR",
    "injury": "Hamstring",
-   "status": "Limited",
-   "cls": "q",
+   "status": "Out",
+   "cls": "out",
    "note": "Week 13 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Bud Dupree",
-   "pos": "DE",
-   "injury": "Illness",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 13 report"
   },
   {
    "player": "Daiyan Henley",
    "pos": "LB",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 13 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
   },
   {
-   "player": "Dalvin Tomlinson",
-   "pos": "DT",
+   "player": "Derius Davis",
+   "pos": "WR",
+   "injury": "Concussion",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Kimani Vidal",
+   "pos": "RB",
    "injury": "Knee",
-   "status": "Limited",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Logan Taylor",
+   "pos": "G",
+   "injury": "Concussion",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Bud Dupree",
+   "pos": "DE",
+   "injury": "Illness",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 13 report · practice: Limited Participation in Practice"
   },
@@ -213,47 +221,23 @@
    "player": "David Njoku",
    "pos": "TE",
    "injury": "Shoulder",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 13 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Derius Davis",
-   "pos": "WR",
+   "player": "Justin Herbert",
+   "pos": "QB",
    "injury": "Concussion",
-   "status": "Did Not Participate In Practice",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 13 report"
-  },
-  {
-   "player": "Keaton Mitchell",
-   "pos": "RB",
-   "injury": "Knee",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 13 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Kimani Vidal",
-   "pos": "RB",
-   "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 13 report"
-  },
-  {
-   "player": "Logan Taylor",
-   "pos": "G",
-   "injury": "Concussion",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 13 report"
+   "note": "Week 13 report · practice: Full Participation in Practice"
   },
   {
    "player": "Tarheeb Still",
    "pos": "CB",
    "injury": "Ankle",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 13 report · practice: Limited Participation in Practice"
   },
@@ -261,15 +245,15 @@
    "player": "Travis Burke",
    "pos": "T",
    "injury": "Shoulder",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 13 report · practice: Limited Participation in Practice"
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Tre Harris",
    "pos": "WR",
    "injury": "Back",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 13 report · practice: Limited Participation in Practice"
   }
@@ -455,7 +439,7 @@
    ],
    [
     "Line",
-    "TB -6 · O/U 41.5 · LAC +244 · TB -300"
+    "TB -6 · O/U 41.5 · LAC +247 · TB -304"
    ],
    [
     "Last game",
@@ -475,7 +459,7 @@
    ],
    [
     "Injuries",
-    "Week 13: 0 ruled out"
+    "Week 13: 2 ruled out (Antoine Winfield Jr., Josh Hayes)"
    ]
   ],
   "keys": [],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-04T22:02:18Z",
- "updatedLabel": "Fri, Dec 4, 2026 · 5:02 PM ET",
+ "updated": "2026-12-05T07:27:24Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "DET",
   "name": "Detroit Lions",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "6 Q",
+     "tag": "out",
+     "tagText": "2 OUT",
      "title": "Week 13 injury report",
-     "body": "Questionable or limited: Brian Branch (S), DJ Wonnum (DE), Derrick Moore (DE), Ennis Rakestraw Jr. (CB), Malcolm Rodriguez (LB), Tate Ratledge (G).",
+     "body": "Out: Ennis Rakestraw Jr. (CB), Malcolm Rodriguez (LB). Questionable or limited: Brian Branch (S), DJ Wonnum (DE), Derrick Moore (DE), Isiah Pacheco (RB), Tate Ratledge (G).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -170,10 +170,26 @@
  ],
  "injuries": [
   {
+   "player": "Ennis Rakestraw Jr.",
+   "pos": "CB",
+   "injury": "Shoulder",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Malcolm Rodriguez",
+   "pos": "LB",
+   "injury": "Ankle",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
+  },
+  {
    "player": "Brian Branch",
    "pos": "S",
    "injury": "Shoulder",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 13 report · practice: Limited Participation in Practice"
   },
@@ -181,7 +197,7 @@
    "player": "DJ Wonnum",
    "pos": "DE",
    "injury": "Back",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 13 report · practice: Limited Participation in Practice"
   },
@@ -189,31 +205,23 @@
    "player": "Derrick Moore",
    "pos": "DE",
    "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 13 report"
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
   },
   {
-   "player": "Ennis Rakestraw Jr.",
-   "pos": "CB",
-   "injury": "Shoulder",
-   "status": "Did Not Participate In Practice",
+   "player": "Isiah Pacheco",
+   "pos": "RB",
+   "injury": "Back",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 13 report"
-  },
-  {
-   "player": "Malcolm Rodriguez",
-   "pos": "LB",
-   "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 13 report"
+   "note": "Week 13 report · practice: Full Participation in Practice"
   },
   {
    "player": "Tate Ratledge",
    "pos": "G",
    "injury": "Knee",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 13 report · practice: Limited Participation in Practice"
   }
@@ -419,7 +427,7 @@
    ],
    [
     "Injuries",
-    "Week 13: 0 ruled out"
+    "Week 13: 2 ruled out (Jahan Dotson, Billy Bowman Jr.)"
    ]
   ],
   "keys": [],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T04:18:15Z",
- "updatedLabel": "Fri, Dec 4, 2026 · 11:18 PM ET",
+ "updated": "2026-12-05T07:27:24Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "NYG",
   "name": "New York Giants",
@@ -22,8 +22,8 @@
   "dateLabel": "Sun, Dec 6",
   "timeLabel": "1:00 PM ET",
   "venue": "MetLife Stadium",
-  "line": "SF -6.5 · O/U 45.5",
-  "moneyline": "SF -298 · NYG +243"
+  "line": "SF -6.5 · O/U 46.5",
+  "moneyline": "SF -301 · NYG +245"
  },
  "briefing": [
   {
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: vs. 49ers",
-     "body": "Week 13: vs. the San Francisco 49ers (10-1), Sun, Dec 6 at 1:00 PM ET, MetLife Stadium. Line: SF -6.5 · O/U 45.5.",
+     "body": "Week 13: vs. the San Francisco 49ers (10-1), Sun, Dec 6 at 1:00 PM ET, MetLife Stadium. Line: SF -6.5 · O/U 46.5.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "10 Q",
+     "tag": "out",
+     "tagText": "2 OUT",
      "title": "Week 13 injury report",
-     "body": "Questionable or limited: Abdul Carter (LB), Cam Skattebo (RB), Deonte Banks (CB), Elijah Campbell (S), Francis Mauigoa (T), Jameis Winston (QB)….",
+     "body": "Out: Cam Skattebo (RB), Tavierre Thomas (S). Questionable or limited: Abdul Carter (LB), Deonte Banks (CB), Francis Mauigoa (T), Jordan Stout (P), Korie Black (CB), Malik Nabers (WR)….",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -170,34 +170,34 @@
  ],
  "injuries": [
   {
-   "player": "Abdul Carter",
-   "pos": "LB",
-   "injury": "Neck",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 13 report"
-  },
-  {
    "player": "Cam Skattebo",
    "pos": "RB",
    "injury": "Calf",
-   "status": "Did Not Participate In Practice",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Tavierre Thomas",
+   "pos": "S",
+   "injury": "Hamstring",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Abdul Carter",
+   "pos": "LB",
+   "injury": "Neck",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 13 report"
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Deonte Banks",
    "pos": "CB",
    "injury": "Hamstring",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 13 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Elijah Campbell",
-   "pos": "S",
-   "injury": "Hamstring",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 13 report · practice: Limited Participation in Practice"
   },
@@ -205,15 +205,7 @@
    "player": "Francis Mauigoa",
    "pos": "T",
    "injury": "Neck",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 13 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Jameis Winston",
-   "pos": "QB",
-   "injury": "Hamstring",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 13 report · practice: Limited Participation in Practice"
   },
@@ -221,31 +213,31 @@
    "player": "Jordan Stout",
    "pos": "P",
    "injury": "Groin",
-   "status": "Did Not Participate In Practice",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 13 report"
+   "note": "Week 13 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Korie Black",
+   "pos": "CB",
+   "injury": "Groin",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 13 report · practice: Full Participation in Practice"
   },
   {
    "player": "Malik Nabers",
    "pos": "WR",
    "injury": "Heel",
-   "status": "Did Not Participate In Practice",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 13 report"
-  },
-  {
-   "player": "Tavierre Thomas",
-   "pos": "S",
-   "injury": "Hamstring",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 13 report"
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Tyrone Tracy Jr.",
    "pos": "RB",
    "injury": "Hamstring",
-   "status": "Limited",
+   "status": "Doubtful",
    "cls": "q",
    "note": "Week 13 report · practice: Limited Participation in Practice"
   }
@@ -433,7 +425,7 @@
    ],
    [
     "Line",
-    "SF -6.5 · O/U 45.5 · SF -298 · NYG +243"
+    "SF -6.5 · O/U 46.5 · SF -301 · NYG +245"
    ],
    [
     "Last game",
@@ -453,7 +445,7 @@
    ],
    [
     "Injuries",
-    "Week 13: 0 ruled out"
+    "Week 13: 1 ruled out (Deebo Samuel Sr.)"
    ]
   ],
   "keys": [],

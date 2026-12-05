@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T01:40:20Z",
- "updatedLabel": "Fri, Dec 4, 2026 · 8:40 PM ET",
+ "updated": "2026-12-05T07:27:24Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "CIN",
   "name": "Cincinnati Bengals",
@@ -23,7 +23,7 @@
   "timeLabel": "1:00 PM ET",
   "venue": "Huntington Bank Field",
   "line": "CIN -7 · O/U 40.5",
-  "moneyline": "CIN -341 · CLE +274"
+  "moneyline": "CIN -356 · CLE +285"
  },
  "briefing": [
   {
@@ -62,9 +62,9 @@
    "items": [
     {
      "tag": "q",
-     "tagText": "1 Q",
+     "tagText": "3 Q",
      "title": "Week 13 injury report",
-     "body": "Questionable or limited: Tee Higgins (WR).",
+     "body": "Questionable or limited: Demetrius Knight Jr. (LB), Joe Burrow (QB), Tee Higgins (WR).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -170,12 +170,28 @@
  ],
  "injuries": [
   {
+   "player": "Demetrius Knight Jr.",
+   "pos": "LB",
+   "injury": "Knee",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 13 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Joe Burrow",
+   "pos": "QB",
+   "injury": "Ankle",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 13 report · practice: Limited Participation in Practice"
+  },
+  {
    "player": "Tee Higgins",
    "pos": "WR",
    "injury": "Hamstring",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 13 report · practice: Limited Participation in Practice"
+   "note": "Week 13 report · practice: Full Participation in Practice"
   }
  ],
  "injuryNote": "From the official Week 13 injury report (via nflverse).",
@@ -359,7 +375,7 @@
    ],
    [
     "Line",
-    "CIN -7 · O/U 40.5 · CIN -341 · CLE +274"
+    "CIN -7 · O/U 40.5 · CIN -356 · CLE +285"
    ],
    [
     "Last game",
@@ -379,7 +395,7 @@
    ],
    [
     "Injuries",
-    "Week 13: 0 ruled out"
+    "Week 13: 2 ruled out (Derek Barnett, Malachi Corley)"
    ]
   ],
   "keys": [],

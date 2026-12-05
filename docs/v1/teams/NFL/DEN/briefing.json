@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T01:40:20Z",
- "updatedLabel": "Fri, Dec 4, 2026 · 8:40 PM ET",
+ "updated": "2026-12-05T07:27:24Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "DEN",
   "name": "Denver Broncos",
@@ -48,6 +48,23 @@
      "tag": "",
      "title": "Up next: vs. Dolphins",
      "body": "Week 13: vs. the Miami Dolphins (1-10), Sun, Dec 6 at 4:05 PM ET, Empower Field at Mile High. Line: DEN -16.5 · O/U 36.5.",
+     "sources": [
+      {
+       "name": "nflverse (CC BY 4.0)",
+       "url": "https://github.com/nflverse/nflverse-data"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Injuries",
+   "items": [
+    {
+     "tag": "out",
+     "tagText": "1 OUT",
+     "title": "Week 13 injury report",
+     "body": "Out: Caleb Lohner (TE). Questionable or limited: RJ Harvey (RB).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -151,7 +168,24 @@
    ]
   }
  ],
- "injuries": [],
+ "injuries": [
+  {
+   "player": "Caleb Lohner",
+   "pos": "TE",
+   "injury": "Foot",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Full Participation in Practice"
+  },
+  {
+   "player": "RJ Harvey",
+   "pos": "RB",
+   "injury": "Knee",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 13 report · practice: Full Participation in Practice"
+  }
+ ],
  "injuryNote": "From the official Week 13 injury report (via nflverse).",
  "standings": [
   {
@@ -353,7 +387,7 @@
    ],
    [
     "Injuries",
-    "Week 13: 0 ruled out"
+    "Week 13: 3 ruled out (Bradley Pinion, Austin Jackson, Jared Wayne)"
    ]
   ],
   "keys": [],

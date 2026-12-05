@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-04T22:02:18Z",
- "updatedLabel": "Fri, Dec 4, 2026 · 5:02 PM ET",
+ "updated": "2026-12-05T07:27:24Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "ATL",
   "name": "Atlanta Falcons",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "8 Q",
+     "tag": "out",
+     "tagText": "2 OUT",
      "title": "Week 13 injury report",
-     "body": "Questionable or limited: Billy Bowman Jr. (CB), Cameron Thomas (DE), DeMarcco Hellams (S), Jahan Dotson (WR), James Pearce Jr. (DE), Kendal Daniels (LB)….",
+     "body": "Out: Billy Bowman Jr. (CB), Jahan Dotson (WR). Questionable or limited: Cameron Thomas (DE), DeMarcco Hellams (S), Divine Deablo (LB), Matthew Bergeron (G), Michael Penix Jr. (QB), Zachariah Branch (WR).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -173,15 +173,23 @@
    "player": "Billy Bowman Jr.",
    "pos": "CB",
    "injury": "Hamstring",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 13 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Jahan Dotson",
+   "pos": "WR",
+   "injury": "Hamstring",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Cameron Thomas",
    "pos": "DE",
    "injury": "Groin",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 13 report · practice: Limited Participation in Practice"
   },
@@ -189,31 +197,15 @@
    "player": "DeMarcco Hellams",
    "pos": "S",
    "injury": "Foot",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 13 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Jahan Dotson",
-   "pos": "WR",
-   "injury": "Hamstring",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 13 report"
-  },
-  {
-   "player": "James Pearce Jr.",
-   "pos": "DE",
-   "injury": "Back",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 13 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Kendal Daniels",
+   "player": "Divine Deablo",
    "pos": "LB",
-   "injury": "Achilles",
-   "status": "Limited",
+   "injury": "Hamstring",
+   "status": "Doubtful",
    "cls": "q",
    "note": "Week 13 report · practice: Limited Participation in Practice"
   },
@@ -221,15 +213,23 @@
    "player": "Matthew Bergeron",
    "pos": "G",
    "injury": "Back",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 13 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Michael Penix Jr.",
+   "pos": "QB",
+   "injury": "Back",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Zachariah Branch",
    "pos": "WR",
    "injury": "Hamstring",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 13 report · practice: Limited Participation in Practice"
   }
@@ -435,7 +435,7 @@
    ],
    [
     "Injuries",
-    "Week 13: 0 ruled out"
+    "Week 13: 2 ruled out (Malcolm Rodriguez, Ennis Rakestraw Jr.)"
    ]
   ],
   "keys": [],

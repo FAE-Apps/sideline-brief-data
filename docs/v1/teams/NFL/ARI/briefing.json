@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T01:40:20Z",
- "updatedLabel": "Fri, Dec 4, 2026 · 8:40 PM ET",
+ "updated": "2026-12-05T07:27:24Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "ARI",
   "name": "Arizona Cardinals",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "8 Q",
+     "tag": "out",
+     "tagText": "4 OUT",
      "title": "Week 13 injury report",
-     "body": "Questionable or limited: Bam Knight (RB), Carson Beck (QB), Cody Simon (LB), Eku Leota (LB), Jeremiyah Love (RB), Jon Gaines II (G)….",
+     "body": "Out: Bam Knight (RB), Carson Beck (QB), Cody Simon (LB), Jeremiyah Love (RB). Questionable or limited: Eku Leota (LB), Jon Gaines II (G), Max Melton (CB), Zaven Collins (LB).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -173,47 +173,47 @@
    "player": "Bam Knight",
    "pos": "RB",
    "injury": "Back",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 13 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Carson Beck",
    "pos": "QB",
    "injury": "Back",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 13 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Cody Simon",
    "pos": "LB",
    "injury": "Shoulder",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 13 report"
-  },
-  {
-   "player": "Eku Leota",
-   "pos": "LB",
-   "injury": "Ribs",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 13 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Jeremiyah Love",
    "pos": "RB",
    "injury": "Ankle",
-   "status": "Limited",
-   "cls": "q",
+   "status": "Out",
+   "cls": "out",
    "note": "Week 13 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Eku Leota",
+   "pos": "LB",
+   "injury": "Ribs",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Jon Gaines II",
    "pos": "G",
    "injury": "Ankle",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 13 report · practice: Limited Participation in Practice"
   },
@@ -221,7 +221,7 @@
    "player": "Max Melton",
    "pos": "CB",
    "injury": "Foot",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 13 report · practice: Limited Participation in Practice"
   },
@@ -229,9 +229,9 @@
    "player": "Zaven Collins",
    "pos": "LB",
    "injury": "Hip",
-   "status": "Did Not Participate In Practice",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 13 report"
+   "note": "Week 13 report · practice: Limited Participation in Practice"
   }
  ],
  "injuryNote": "From the official Week 13 injury report (via nflverse).",
@@ -436,7 +436,7 @@
    ],
    [
     "Injuries",
-    "Week 13: 0 ruled out"
+    "Week 13: 3 ruled out (Jonathan Jones, Dallas Goedert, Marcus Epps)"
    ]
   ],
   "keys": [],

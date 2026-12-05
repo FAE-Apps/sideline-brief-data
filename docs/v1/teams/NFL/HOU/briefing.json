@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T01:40:20Z",
- "updatedLabel": "Fri, Dec 4, 2026 · 8:40 PM ET",
+ "updated": "2026-12-05T07:27:24Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "HOU",
   "name": "Houston Texans",
@@ -22,7 +22,7 @@
   "dateLabel": "Sun, Dec 6",
   "timeLabel": "8:20 PM ET",
   "venue": "Acrisure Stadium",
-  "line": "HOU -1.5 · O/U 36.5",
+  "line": "HOU -1.5 · O/U 37.5",
   "moneyline": "HOU -130 · PIT +112"
  },
  "briefing": [
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: at Steelers",
-     "body": "Week 13: at the Pittsburgh Steelers (7-4), Sun, Dec 6 at 8:20 PM ET, Acrisure Stadium. Line: HOU -1.5 · O/U 36.5.",
+     "body": "Week 13: at the Pittsburgh Steelers (7-4), Sun, Dec 6 at 8:20 PM ET, Acrisure Stadium. Line: HOU -1.5 · O/U 37.5.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "9 Q",
+     "tag": "out",
+     "tagText": "5 OUT",
      "title": "Week 13 injury report",
-     "body": "Questionable or limited: Brevin Jordan (TE), Danielle Hunter (DE), David Montgomery (RB), Jacob Hummel (LB), Jake Hansen (LB), Kayshon Boutte (WR)….",
+     "body": "Out: Danielle Hunter (DE), Jacob Hummel (LB), Jake Hansen (LB), Kayshon Boutte (WR), Nikko Remigio (WR). Questionable or limited: Marvin Harrison Jr. (WR), Tank Dell (WR).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -170,74 +170,58 @@
  ],
  "injuries": [
   {
-   "player": "Brevin Jordan",
-   "pos": "TE",
-   "injury": "Finger",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 13 report · practice: Limited Participation in Practice"
-  },
-  {
    "player": "Danielle Hunter",
    "pos": "DE",
    "injury": "Hamstring",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 13 report"
-  },
-  {
-   "player": "David Montgomery",
-   "pos": "RB",
-   "injury": "Foot",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 13 report · practice: Limited Participation in Practice"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Jacob Hummel",
    "pos": "LB",
    "injury": "Abdomen",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 13 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Jake Hansen",
    "pos": "LB",
    "injury": "Back",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 13 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Kayshon Boutte",
    "pos": "WR",
    "injury": "Hip",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 13 report"
-  },
-  {
-   "player": "Marvin Harrison Jr.",
-   "pos": "WR",
-   "injury": "Hamstring",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 13 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Nikko Remigio",
    "pos": "WR",
    "injury": "Concussion",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 13 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
   },
   {
-   "player": "Wade Woodaz",
-   "pos": "LB",
-   "injury": "Ankle",
-   "status": "Limited",
+   "player": "Marvin Harrison Jr.",
+   "pos": "WR",
+   "injury": "Hamstring",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 13 report · practice: Full Participation in Practice"
+  },
+  {
+   "player": "Tank Dell",
+   "pos": "WR",
+   "injury": "Shoulder",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 13 report · practice: Limited Participation in Practice"
   }
@@ -423,7 +407,7 @@
    ],
    [
     "Line",
-    "HOU -1.5 · O/U 36.5 · HOU -130 · PIT +112"
+    "HOU -1.5 · O/U 37.5 · HOU -130 · PIT +112"
    ],
    [
     "Last game",
@@ -443,7 +427,7 @@
    ],
    [
     "Injuries",
-    "Week 13: 0 ruled out"
+    "Week 13: 2 ruled out (Brandin Echols, Jack Sawyer)"
    ]
   ],
   "keys": [],

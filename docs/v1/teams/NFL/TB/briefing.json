@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T04:18:15Z",
- "updatedLabel": "Fri, Dec 4, 2026 · 11:18 PM ET",
+ "updated": "2026-12-05T07:27:24Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "TB",
   "name": "Tampa Bay Buccaneers",
@@ -23,7 +23,7 @@
   "timeLabel": "1:00 PM ET",
   "venue": "Raymond James Stadium",
   "line": "TB -6 · O/U 41.5",
-  "moneyline": "LAC +244 · TB -300"
+  "moneyline": "LAC +247 · TB -304"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "1 Q",
+     "tag": "out",
+     "tagText": "2 OUT",
      "title": "Week 13 injury report",
-     "body": "Questionable or limited: Antoine Winfield Jr. (S).",
+     "body": "Out: Antoine Winfield Jr. (S), Josh Hayes (CB). Questionable or limited: Jalen McMillan (WR).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -173,9 +173,25 @@
    "player": "Antoine Winfield Jr.",
    "pos": "S",
    "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Josh Hayes",
+   "pos": "CB",
+   "injury": "Knee",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 13 report · practice: Full Participation in Practice"
+  },
+  {
+   "player": "Jalen McMillan",
+   "pos": "WR",
+   "injury": "Knee",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 13 report"
+   "note": "Week 13 report · practice: Full Participation in Practice"
   }
  ],
  "injuryNote": "From the official Week 13 injury report (via nflverse).",
@@ -359,7 +375,7 @@
    ],
    [
     "Line",
-    "TB -6 · O/U 41.5 · LAC +244 · TB -300"
+    "TB -6 · O/U 41.5 · LAC +247 · TB -304"
    ],
    [
     "Last game",
@@ -379,7 +395,7 @@
    ],
    [
     "Injuries",
-    "Week 13: 0 ruled out"
+    "Week 13: 5 ruled out (Daiyan Henley, Derius Davis, Kimani Vidal…)"
    ]
   ],
   "keys": [],
