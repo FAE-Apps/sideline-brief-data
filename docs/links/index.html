@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sideline Brief: your team's daily briefing</title>
+<meta name="description" content="Injuries, the next game, standings and stats for your team in one quick read, every item sourced. Free for one team.">
+<meta property="og:title" content="Sideline Brief: your team's daily briefing">
+<meta property="og:description" content="Injuries, the next game, standings and stats for your team, every item sourced. Free for one team.">
+<meta property="og:image" content="https://fae-apps.github.io/sideline-brief-data/links/og.png">
+<meta property="og:url" content="https://fae-apps.github.io/sideline-brief-data/links/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: #0B0B0C; color: #F2F2F4;
+         font: 16px/1.45 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+         display: flex; justify-content: center; padding: 48px 20px calc(48px + env(safe-area-inset-bottom)); }
+  main { width: 100%; max-width: 420px; text-align: center; }
+  .icon { width: 96px; height: 96px; border-radius: 22px; display: block; margin: 0 auto 20px; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700;
+             letter-spacing: 3px; color: #A3A3AA; }
+  .eyebrow i { width: 8px; height: 8px; background: #FF5A3C; border-radius: 2px; }
+  h1 { font-size: 30px; line-height: 1.1; letter-spacing: -0.6px; margin: 12px 0 10px; }
+  p { color: #A3A3AA; margin: 0 0 28px; }
+  .btn { display: block; padding: 16px; border-radius: 14px; font-weight: 600; text-decoration: none;
+         margin-bottom: 12px; min-height: 52px; }
+  .primary { background: #F2F2F4; color: #0B0B0C; }
+  .secondary { background: #1F1F22; color: #F2F2F4; }
+  .team { margin: 4px 0 28px; font-size: 14px; color: #D3BC8D; }
+  footer { margin-top: 28px; font-size: 13px; color: #8E8E95; }
+  footer a { color: #A3A3AA; }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon.png" alt="Sideline Brief app icon">
+  <div class="eyebrow"><i></i>SIDELINE BRIEF</div>
+  <h1>Your team's daily briefing.</h1>
+  <p>Injuries, the next game, standings and stats in one quick read, every item sourced. Free for one team; Pro follows more teams and adds alerts.</p>
+  <div class="team" id="team" hidden></div>
+  <a class="btn primary" id="store" href="https://apps.apple.com/app/id6839339736">Download on the App Store</a>
+  <a class="btn secondary" href="https://fae-apps.github.io/sideline-brief-data/help.html">How it works</a>
+  <footer>
+    iPhone and iPad · Made by FAE Apps<br>
+    <a href="https://fae-apps.github.io/sideline-brief-data/privacy.html">Privacy</a> ·
+    <a href="https://fae-apps.github.io/sideline-brief-data/terms.html">Terms</a> ·
+    <a href="mailto:mike@formeragencyexecs.com">Support</a>
+  </footer>
+</main>
+<script>
+// No trackers, no cookies. Turns ?src=tt|ig|x&c=<post id>&team=<abbr> into an App Store campaign link,
+// opening that team's custom product page when one exists. ?go=1 skips this page.
+(function () {
+  var q = new URLSearchParams(location.search);
+  var clean = function (v, n) { return (v || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, n); };
+  var src = clean(q.get('src'), 8), c = clean(q.get('c'), 40), team = clean(q.get('team'), 6).toUpperCase();
+  var pages = {
+    SF: ['San Francisco 49ers', '91d8581a-08f7-4e38-af65-2924c23e5054'],
+    BUF: ['Buffalo Bills', 'b962b79b-6e9a-4c06-8202-acbef48c5608'],
+    CHI: ['Chicago Bears', '6123d313-3feb-4433-9768-207a1856a050'],
+    KC: ['Kansas City Chiefs', 'a6fa7345-fd52-4f71-be87-b24f5f78a1ab'],
+    DET: ['Detroit Lions', '29c7c448-5081-4ef5-94c9-bdc5b1946dea'],
+    CIN: ['Cincinnati Bengals', 'f5b3ac29-15d7-4f94-8437-898c9e0c1056'],
+    JAX: ['Jacksonville Jaguars', 'a688a5d4-73db-49bc-a2ae-452d8cd01127'],
+    DEN: ['Denver Broncos', '590f681d-9c76-4ed7-a59b-8d1fef03958a'],
+    MIN: ['Minnesota Vikings', 'a08f766e-dcf5-4880-8410-16e155760f8a'],
+    NYG: ['New York Giants', 'c430ddaf-6ce7-4e2f-90fa-e70ddee01c76']
+  };
+  var url = 'https://apps.apple.com/app/apple-store/id6839339736?pt=129312181&mt=8';
+  if (src) url += '&ct=' + encodeURIComponent(src + (c ? '-' + c : ''));
+  if (pages[team]) {
+    url += '&ppid=' + pages[team][1];
+    var t = document.getElementById('team');
+    t.textContent = 'Set up for ' + pages[team][0] + ' fans';
+    t.hidden = false;
+  }
+  document.getElementById('store').href = url;
+  if (q.get('go') === '1') location.replace(url);
+})();
+</script>
+</body>
+</html>
