@@ -457,8 +457,15 @@ def build_team(s, t, inj, pstats, tstats, headlines):
             "title": f"Week {inj_week} injury report", "body": " ".join(parts), "sources": [NFLVERSE]}]})
     news = []
     seen_titles = set()
-    for title, link, when in headlines:
-        if when and NOW - when > timedelta(days=7):
+    # Newest first (some team feeds list old stories at the top). Last 7 days; if a team's site has
+    # posted fewer than 3 stories in that time, fill in from the last 30 days so the section isn't empty.
+    far_past = datetime(1970, 1, 1, tzinfo=timezone.utc)
+    ordered = sorted(headlines, key=lambda h: h[2] or far_past, reverse=True)
+    window = timedelta(days=7)
+    if sum(1 for h in ordered if h[2] and NOW - h[2] <= window) < 3:
+        window = timedelta(days=30)
+    for title, link, when in ordered:
+        if when and NOW - when > window:
             continue
         if title in seen_titles:
             continue
