@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-06T07:51:00Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
  "team": {
   "abbr": "NAU",
   "name": "Northern Arizona Lumberjacks",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-6",
- "divisionPlace": "T-6th in Big Sky (0-1 conference)",
- "streak": "L1",
+ "record": "3-6",
+ "divisionPlace": "T-5th in Big Sky (1-1 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Montana State",
-  "opponentRecord": "4-4",
+  "week": "Game 10",
+  "opponent": "Nelson American Indian",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-06T01:00:00Z",
-  "dateLabel": "Sat, Dec 5",
+  "kickoffISO": "2026-12-11T01:00:00Z",
+  "dateLabel": "Thu, Dec 10",
   "timeLabel": "8:00 PM ET",
   "venue": "J. Lawrence Walkup Skydome",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 62-80 vs. Montana",
-     "body": "Northern Arizona lost to Montana 62-80 at home (Thu, Dec 3). That puts them at 2-6, T-6th in Big Sky (0-1 conference).",
+     "tag": "new",
+     "title": "Win, 80-61 vs. Montana State",
+     "body": "Northern Arizona beat Montana State 80-61 at home (Sat, Dec 5). That puts them at 3-6, T-5th in Big Sky (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Montana State",
-     "body": "Game 9: vs. Montana State (4-4), Sat, Dec 5 at 8:00 PM ET, J. Lawrence Walkup Skydome.",
+     "title": "Up next: vs. Nelson American Indian",
+     "body": "Game 10: vs. Nelson American Indian, Thu, Dec 10 at 8:00 PM ET, J. Lawrence Walkup Skydome.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "NAU Basketball Earns First Big Sky Win of the Season with 19 Point Victory Over Montana State",
+     "body": "From the Northern Arizona athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Northern Arizona athletics",
+       "url": "https://nauathletics.com/news/2026/12/5/mens-basketball-nau-basketball-earns-first-big-sky-win-of-the-season-with-19-point-win-over-montana-state.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Montana Pulls Away in Second Half to Defeat NAU in Big Sky Opener",
@@ -74,17 +85,6 @@
       {
        "name": "Northern Arizona athletics",
        "url": "https://nauathletics.com/news/2026/12/1/mens-basketball-welcomes-montana-montana-state-to-rolle-for-big-sky-opening-weekend.aspx"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "NAU Closes Strong to Secure Road Win at CSU Bakersfield",
-     "body": "From the Northern Arizona athletics site · Sat, Nov 28. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Northern Arizona athletics",
-       "url": "https://nauathletics.com/news/2026/11/28/mens-basketball-nau-closes-strong-to-secure-road-win-at-csu-bakersfield.aspx"
       }
      ]
     }
@@ -116,24 +116,38 @@
    "me": false
   },
   {
-   "team": "Idaho State Bengals",
-   "abbr": "IDST",
-   "w": 1,
+   "team": "Utah Tech Trailblazers",
+   "abbr": "UTU",
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
-   "team": "Utah Tech Trailblazers",
-   "abbr": "UTU",
+   "team": "Idaho State Bengals",
+   "abbr": "IDST",
    "w": 1,
-   "l": 0,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Northern Arizona Lumberjacks",
+   "abbr": "NAU",
+   "w": 1,
+   "l": 1,
+   "me": true
+  },
+  {
+   "team": "Weber State Wildcats",
+   "abbr": "WEB",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
    "team": "Montana State Bobcats",
    "abbr": "MTST",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -147,21 +161,7 @@
    "team": "Southern Utah Thunderbirds",
    "abbr": "SUU",
    "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Northern Arizona Lumberjacks",
-   "abbr": "NAU",
-   "w": 0,
-   "l": 1,
-   "me": true
-  },
-  {
-   "team": "Weber State Wildcats",
-   "abbr": "WEB",
-   "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -260,8 +260,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "80-61"
   },
   {
    "wk": "10",
@@ -270,7 +270,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Thu, Dec 10",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -457,65 +458,30 @@
    "date": "Mon, Mar 1"
   }
  ],
- "scouting": {
-  "title": "Montana State Bobcats",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 5 · 8:00 PM ET · J. Lawrence Walkup Skydome"
-   ],
-   [
-    "Record",
-    "4-4 · T-6th in Big Sky (0-0 conference)"
-   ],
-   [
-    "Last game",
-    "W 84-72 at South Dakota"
-   ],
-   [
-    "Streak",
-    "W2"
-   ],
-   [
-    "Offense",
-    "79.4 points per game (146th of 365)"
-   ],
-   [
-    "Defense",
-    "70.8 points allowed per game (149th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "70.9",
+   "v": "71.9",
    "k": "Points per game",
-   "rank": 293,
+   "rank": 280,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "567 points in 8 games"
+   "d": "647 points in 9 games"
   },
   {
-   "v": "80.0",
+   "v": "77.9",
    "k": "Points allowed per game",
-   "rank": 324,
+   "rank": 296,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "640 allowed"
+   "d": "701 allowed"
   },
   {
-   "v": "-73",
+   "v": "-54",
    "k": "Point differential",
-   "rank": 327,
+   "rank": 310,
    "of": 365,
    "tie": true,
    "lowIsGood": false

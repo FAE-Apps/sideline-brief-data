@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-06T07:51:00Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
  "team": {
   "abbr": "LAM",
   "name": "Lamar Cardinals",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-2",
- "divisionPlace": "T-5th in Southland (0-0 conference)",
- "streak": "W2",
+ "record": "5-3",
+ "divisionPlace": "T-7th in Southland (0-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 8",
-  "opponent": "Northwestern State",
-  "opponentRecord": "3-5",
+  "week": "Game 9",
+  "opponent": "East Texas A&M",
+  "opponentRecord": "4-5",
   "home": true,
-  "kickoffISO": "2026-12-06T00:00:00Z",
-  "dateLabel": "Sat, Dec 5",
+  "kickoffISO": "2026-12-08T00:00:00Z",
+  "dateLabel": "Mon, Dec 7",
   "timeLabel": "7:00 PM ET",
   "venue": "Montagne Center",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 95-78 vs. UL Monroe",
-     "body": "Lamar beat UL Monroe 95-78 at home (Wed, Dec 2). That puts them at 5-2, T-5th in Southland (0-0 conference).",
+     "tag": "new",
+     "title": "Loss, 69-70 vs. Northwestern State",
+     "body": "Lamar lost to Northwestern State 69-70 at home (Sat, Dec 5). That puts them at 5-3, T-7th in Southland (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Northwestern State",
-     "body": "Game 8: vs. Northwestern State (3-5), Sat, Dec 5 at 7:00 PM ET, Montagne Center.",
+     "title": "Up next: vs. East Texas A&M",
+     "body": "Game 9: vs. East Texas A&M (4-5), Mon, Dec 7 at 7:00 PM ET, Montagne Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Cardinals Fall in Southland Opener on Buzzer Beater",
+     "body": "From the Lamar athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Lamar athletics",
+       "url": "https://lamarcardinals.com/news/2026/12/5/mens-basketball-cardinals-fall-in-southland-opener-on-buzzer-beater.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Cardinals Open Southland Play Against Northwestern State",
@@ -95,6 +106,13 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Stephen F. Austin Lumberjacks",
+   "abbr": "SFA",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "McNeese Cowboys",
    "abbr": "MCN",
    "w": 1,
@@ -105,6 +123,13 @@
    "team": "UT Rio Grande Valley Vaqueros",
    "abbr": "RGV",
    "w": 2,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Northwestern State Demons",
+   "abbr": "NWST",
+   "w": 1,
    "l": 0,
    "me": false
   },
@@ -130,31 +155,17 @@
    "me": false
   },
   {
-   "team": "Stephen F. Austin Lumberjacks",
-   "abbr": "SFA",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Lamar Cardinals",
    "abbr": "LAM",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": true
   },
   {
    "team": "East Texas A&M Lions",
    "abbr": "ETAM",
    "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Northwestern State Demons",
-   "abbr": "NWST",
-   "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -257,8 +268,8 @@
    "label": "Gm 8",
    "labelSpoken": "Game 8",
    "date": "Sat, Dec 5",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "69-70"
   },
   {
    "wk": "9",
@@ -267,7 +278,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Mon, Dec 7",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "10",
@@ -473,31 +485,31 @@
   }
  ],
  "scouting": {
-  "title": "Northwestern State Demons",
+  "title": "East Texas A&M Lions",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 7:00 PM ET · Montagne Center"
+    "Mon, Dec 7 · 7:00 PM ET · Montagne Center"
    ],
    [
     "Record",
-    "3-5 · T-5th in Southland (0-0 conference)"
+    "4-5 · T-7th in Southland (0-1 conference)"
    ],
    [
     "Last game",
-    "W 126-54 vs. Ecclesia"
+    "L 66-73 at Stephen F. Austin"
    ],
    [
     "Streak",
-    "W2"
+    "L2"
    ],
    [
     "Offense",
-    "74.9 points per game (240th of 365)"
+    "71.0 points per game (295th of 365)"
    ],
    [
     "Defense",
-    "71.9 points allowed per game (171st of 365)"
+    "78.9 points allowed per game (306th of 365)"
    ]
   ],
   "keys": [],
@@ -510,25 +522,25 @@
  },
  "teamStats": [
   {
-   "v": "99.1",
+   "v": "95.4",
    "k": "Points per game",
-   "rank": 2,
+   "rank": 4,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "694 points in 7 games"
+   "d": "763 points in 8 games"
   },
   {
-   "v": "71.6",
+   "v": "71.4",
    "k": "Points allowed per game",
-   "rank": 167,
+   "rank": 164,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "501 allowed"
+   "d": "571 allowed"
   },
   {
-   "v": "+193",
+   "v": "+192",
    "k": "Point differential",
    "rank": 18,
    "of": 365,

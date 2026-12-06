@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-06T07:51:00Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
  "team": {
   "abbr": "CIN",
   "name": "Cincinnati Bearcats",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-1",
- "divisionPlace": "T-2nd in Big 12 by overall record",
- "streak": "W6",
+ "record": "9-1",
+ "divisionPlace": "2nd in Big 12 by overall record",
+ "streak": "W7",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Xavier",
-  "opponentRecord": "7-2",
+  "week": "Game 11",
+  "opponent": "Stetson",
+  "opponentRecord": "3-7",
   "home": true,
-  "kickoffISO": "2026-12-06T01:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2026-12-15T00:00:00Z",
+  "dateLabel": "Mon, Dec 14",
+  "timeLabel": "7:00 PM ET",
   "venue": "Fifth Third Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 75-53 vs. Monmouth",
-     "body": "Cincinnati beat Monmouth 75-53 at home (Wed, Dec 2). That puts them at 8-1, T-2nd in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Win, 95-81 vs. Xavier",
+     "body": "Cincinnati beat Xavier 95-81 at home (Sat, Dec 5). That puts them at 9-1, 2nd in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Xavier",
-     "body": "Game 10: vs. Xavier (7-2), Sat, Dec 5 at 8:00 PM ET, Fifth Third Arena.",
+     "title": "Up next: vs. Stetson",
+     "body": "Game 11: vs. Stetson (3-7), Mon, Dec 14 at 7:00 PM ET, Fifth Third Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -64,6 +64,13 @@
    "me": false
   },
   {
+   "team": "Cincinnati Bearcats",
+   "abbr": "CIN",
+   "w": 9,
+   "l": 1,
+   "me": true
+  },
+  {
    "team": "BYU Cougars",
    "abbr": "BYU",
    "w": 8,
@@ -76,13 +83,6 @@
    "w": 8,
    "l": 1,
    "me": false
-  },
-  {
-   "team": "Cincinnati Bearcats",
-   "abbr": "CIN",
-   "w": 8,
-   "l": 1,
-   "me": true
   },
   {
    "team": "Texas Tech Red Raiders",
@@ -127,6 +127,13 @@
    "me": false
   },
   {
+   "team": "Iowa State Cyclones",
+   "abbr": "ISU",
+   "w": 6,
+   "l": 3,
+   "me": false
+  },
+  {
    "team": "UCF Knights",
    "abbr": "UCF",
    "w": 6,
@@ -141,22 +148,15 @@
    "me": false
   },
   {
-   "team": "Iowa State Cyclones",
-   "abbr": "ISU",
+   "team": "Colorado Buffaloes",
+   "abbr": "COLO",
    "w": 5,
-   "l": 3,
+   "l": 4,
    "me": false
   },
   {
    "team": "Utah Utes",
    "abbr": "UTAH",
-   "w": 4,
-   "l": 4,
-   "me": false
-  },
-  {
-   "team": "Colorado Buffaloes",
-   "abbr": "COLO",
    "w": 4,
    "l": 4,
    "me": false
@@ -267,8 +267,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "95-81"
   },
   {
    "wk": "11",
@@ -277,7 +277,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Mon, Dec 14",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -463,31 +464,31 @@
   }
  ],
  "scouting": {
-  "title": "Xavier Musketeers",
+  "title": "Stetson Hatters",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 8:00 PM ET · Fifth Third Arena"
+    "Mon, Dec 14 · 7:00 PM ET · Fifth Third Arena"
    ],
    [
     "Record",
-    "7-2 · T-3rd in Big East by overall record"
+    "3-7 · T-7th in ASUN by overall record"
    ],
    [
     "Last game",
-    "W 96-68 vs. Texas Southern"
+    "L 61-102 at Miami"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "83.2 points per game (75th of 365)"
+    "72.9 points per game (266th of 365)"
    ],
    [
     "Defense",
-    "67.4 points allowed per game (77th of 365)"
+    "77.4 points allowed per game (283rd of 365)"
    ]
   ],
   "keys": [],
@@ -500,29 +501,29 @@
  },
  "teamStats": [
   {
-   "v": "79.2",
+   "v": "80.8",
    "k": "Points per game",
-   "rank": 153,
+   "rank": 123,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "713 points in 9 games"
+   "d": "808 points in 10 games"
   },
   {
-   "v": "63.0",
+   "v": "64.8",
    "k": "Points allowed per game",
-   "rank": 21,
+   "rank": 39,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "567 allowed"
+   "d": "648 allowed"
   },
   {
-   "v": "+146",
+   "v": "+160",
    "k": "Point differential",
-   "rank": 45,
+   "rank": 36,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

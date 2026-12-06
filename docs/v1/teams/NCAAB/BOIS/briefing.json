@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-06T07:51:00Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
  "team": {
   "abbr": "BOIS",
   "name": "Boise State Broncos",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-2",
- "divisionPlace": "T-4th in Pac-12 by overall record",
- "streak": "W4",
+ "record": "7-3",
+ "divisionPlace": "T-5th in Pac-12 by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Wichita State",
-  "opponentRecord": "8-1",
-  "home": false,
-  "kickoffISO": "2026-12-06T00:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Charles Koch Arena",
+  "week": "Game 11",
+  "opponent": "Texas A&M-Corpus Christi",
+  "opponentRecord": "4-5",
+  "home": true,
+  "kickoffISO": "2026-12-12T19:30:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "2:30 PM ET",
+  "venue": "ExtraMile Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 97-73 vs. North Dakota State",
-     "body": "Boise State beat North Dakota State 97-73 on a neutral site (Sun, Nov 29). That puts them at 7-2, T-4th in Pac-12 by overall record.",
+     "tag": "new",
+     "title": "Loss, 75-93 at Wichita State",
+     "body": "Boise State lost to Wichita State 75-93 on the road (Sat, Dec 5). That puts them at 7-3, T-5th in Pac-12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Wichita State",
-     "body": "Game 10: at Wichita State (8-1), Sat, Dec 5 at 7:00 PM ET, Charles Koch Arena.",
+     "title": "Up next: vs. Texas A&M-Corpus Christi",
+     "body": "Game 11: vs. Texas A&M-Corpus Christi (4-5), Sat, Dec 12 at 2:30 PM ET, ExtraMile Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Broncos Fall to Shockers",
+     "body": "From the Boise State athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Boise State athletics",
+       "url": "https://broncosports.com/news/2026/12/5/mens-basketball-broncos-fall-to-shockers"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Broncos Head Southeast to Face Wichita State",
@@ -108,7 +119,7 @@
   {
    "team": "Oregon State Beavers",
    "abbr": "ORST",
-   "w": 9,
+   "w": 10,
    "l": 0,
    "me": false
   },
@@ -127,23 +138,9 @@
    "me": false
   },
   {
-   "team": "Boise State Broncos",
-   "abbr": "BOIS",
-   "w": 7,
-   "l": 2,
-   "me": true
-  },
-  {
    "team": "San Diego State Aztecs",
    "abbr": "SDSU",
    "w": 7,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Gonzaga Bulldogs",
-   "abbr": "GONZ",
-   "w": 6,
    "l": 2,
    "me": false
   },
@@ -155,10 +152,24 @@
    "me": false
   },
   {
+   "team": "Boise State Broncos",
+   "abbr": "BOIS",
+   "w": 7,
+   "l": 3,
+   "me": true
+  },
+  {
+   "team": "Gonzaga Bulldogs",
+   "abbr": "GONZ",
+   "w": 6,
+   "l": 3,
+   "me": false
+  },
+  {
    "team": "Colorado State Rams",
    "abbr": "CSU",
    "w": 6,
-   "l": 3,
+   "l": 4,
    "me": false
   },
   {
@@ -267,8 +278,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "75-93"
   },
   {
    "wk": "11",
@@ -277,7 +288,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "2:30 PM ET"
+   "time": "2:30 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -443,31 +455,31 @@
   }
  ],
  "scouting": {
-  "title": "Wichita State Shockers",
+  "title": "Texas A&M-Corpus Christi Islanders",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 7:00 PM ET · Charles Koch Arena"
+    "Sat, Dec 12 · 2:30 PM ET · ExtraMile Arena"
    ],
    [
     "Record",
-    "8-1 · 1st in American by overall record"
+    "4-5 · T-1st in Southland (1-0 conference)"
    ],
    [
     "Last game",
-    "W 97-70 vs. Southeast Missouri State"
+    "W 86-66 at Nicholls"
    ],
    [
     "Streak",
-    "W7"
+    "W2"
    ],
    [
     "Offense",
-    "86.6 points per game (34th of 365)"
+    "74.4 points per game (241st of 365)"
    ],
    [
     "Defense",
-    "69.9 points allowed per game (127th of 365)"
+    "69.0 points allowed per game (105th of 365)"
    ]
   ],
   "keys": [],
@@ -480,29 +492,29 @@
  },
  "teamStats": [
   {
-   "v": "93.8",
+   "v": "91.9",
    "k": "Points per game",
-   "rank": 5,
+   "rank": 7,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "844 points in 9 games"
+   "d": "919 points in 10 games"
   },
   {
-   "v": "76.0",
+   "v": "77.7",
    "k": "Points allowed per game",
-   "rank": 259,
+   "rank": 290,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "684 allowed"
+   "d": "777 allowed"
   },
   {
-   "v": "+160",
+   "v": "+142",
    "k": "Point differential",
-   "rank": 35,
+   "rank": 51,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

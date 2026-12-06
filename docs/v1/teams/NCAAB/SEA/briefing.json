@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-06T07:51:00Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
  "team": {
   "abbr": "SEA",
   "name": "Seattle U Redhawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
- "divisionPlace": "5th in WCC by overall record",
- "streak": "W1",
+ "record": "7-3",
+ "divisionPlace": "T-4th in WCC by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "San José State",
-  "opponentRecord": "5-3",
-  "home": false,
-  "kickoffISO": "2026-12-06T02:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "9:00 PM ET",
-  "venue": "Provident Credit Union Event Center",
+  "week": "Game 11",
+  "opponent": "Puget Sound",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-13T01:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Redhawk Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 89-38 vs. Norfolk State",
-     "body": "Seattle U beat Norfolk State 89-38 at home (Tue, Dec 1). That puts them at 6-3, 5th in WCC by overall record.",
+     "tag": "new",
+     "title": "Win, 73-62 at San José State",
+     "body": "Seattle U beat San José State 73-62 on the road (Sat, Dec 5). That puts them at 7-3, T-4th in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at San José State",
-     "body": "Game 10: at San José State (5-3), Sat, Dec 5 at 9:00 PM ET, Provident Credit Union Event Center.",
+     "title": "Up next: vs. Puget Sound",
+     "body": "Game 11: vs. Puget Sound, Sat, Dec 12 at 8:00 PM ET, Redhawk Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -64,15 +64,15 @@
    "me": false
   },
   {
-   "team": "Santa Clara Broncos",
-   "abbr": "SCU",
+   "team": "Saint Mary's Gaels",
+   "abbr": "SMC",
    "w": 8,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
-   "team": "Saint Mary's Gaels",
-   "abbr": "SMC",
+   "team": "Santa Clara Broncos",
+   "abbr": "SCU",
    "w": 8,
    "l": 3,
    "me": false
@@ -87,21 +87,21 @@
   {
    "team": "Seattle U Redhawks",
    "abbr": "SEA",
-   "w": 6,
+   "w": 7,
    "l": 3,
    "me": true
   },
   {
    "team": "Pepperdine Waves",
    "abbr": "PEPP",
-   "w": 6,
+   "w": 7,
    "l": 4,
    "me": false
   },
   {
    "team": "San Francisco Dons",
    "abbr": "SF",
-   "w": 5,
+   "w": 6,
    "l": 4,
    "me": false
   },
@@ -225,8 +225,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "73-62"
   },
   {
    "wk": "11",
@@ -235,7 +235,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -401,67 +402,32 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "San José State Spartans",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 5 · 9:00 PM ET · Provident Credit Union Event Center"
-   ],
-   [
-    "Record",
-    "5-3 · T-6th in Mountain West by overall record"
-   ],
-   [
-    "Last game",
-    "W 81-66 at Utah Valley"
-   ],
-   [
-    "Streak",
-    "W2"
-   ],
-   [
-    "Offense",
-    "81.6 points per game (107th of 365)"
-   ],
-   [
-    "Defense",
-    "77.0 points allowed per game (276th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "78.4",
+   "v": "77.9",
    "k": "Points per game",
-   "rank": 166,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "706 points in 9 games"
-  },
-  {
-   "v": "65.8",
-   "k": "Points allowed per game",
-   "rank": 49,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "592 allowed"
-  },
-  {
-   "v": "+114",
-   "k": "Point differential",
-   "rank": 85,
+   "rank": 172,
    "of": 365,
    "tie": false,
+   "lowIsGood": false,
+   "d": "779 points in 10 games"
+  },
+  {
+   "v": "65.4",
+   "k": "Points allowed per game",
+   "rank": 44,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "654 allowed"
+  },
+  {
+   "v": "+125",
+   "k": "Point differential",
+   "rank": 69,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

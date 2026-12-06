@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-06T07:51:00Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
  "team": {
   "abbr": "MRSH",
   "name": "Marshall Thundering Herd",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-5",
+ "record": "5-5",
  "divisionPlace": "T-2nd in Sun Belt (0-0 conference)",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Bethune-Cookman",
-  "opponentRecord": "1-7",
+  "week": "Game 11",
+  "opponent": "Kentucky Christian",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-06T00:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-12T21:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "4:00 PM ET",
   "venue": "Cam Henderson Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 75-86 vs. UNC Wilmington",
-     "body": "Marshall lost to UNC Wilmington 75-86 at home (Wed, Dec 2). That puts them at 4-5, T-2nd in Sun Belt (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 86-74 vs. Bethune-Cookman",
+     "body": "Marshall beat Bethune-Cookman 86-74 at home (Sat, Dec 5). That puts them at 5-5, T-2nd in Sun Belt (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bethune-Cookman",
-     "body": "Game 10: vs. Bethune-Cookman (1-7), Sat, Dec 5 at 7:00 PM ET, Cam Henderson Center.",
+     "title": "Up next: vs. Kentucky Christian",
+     "body": "Game 11: vs. Kentucky Christian, Sat, Dec 12 at 4:00 PM ET, Cam Henderson Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Marshall Men’s Basketball Battles Past Bethune-Cookman, 86-74",
+     "body": "From the Marshall athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Marshall athletics",
+       "url": "https://herdzone.com/news/2026/12/5/mens-basketball-marshall-mens-basketball-battles-past-bethune-cookman-86-74"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Herd Men’s Basketball Hosts Bethune-Cookman Saturday Night in Huntington",
@@ -155,18 +166,18 @@
    "me": false
   },
   {
-   "team": "Southern Miss Golden Eagles",
-   "abbr": "USM",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Marshall Thundering Herd",
    "abbr": "MRSH",
    "w": 0,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "Southern Miss Golden Eagles",
+   "abbr": "USM",
+   "w": 0,
+   "l": 0,
+   "me": false
   },
   {
    "team": "Coastal Carolina Chanticleers",
@@ -302,8 +313,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "86-74"
   },
   {
    "wk": "11",
@@ -312,7 +323,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -484,65 +496,30 @@
    "time": "9:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Bethune-Cookman Wildcats",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 5 · 7:00 PM ET · Cam Henderson Center"
-   ],
-   [
-    "Record",
-    "1-7 · 7th in SWAC by overall record"
-   ],
-   [
-    "Last game",
-    "L 74-75 at San Francisco"
-   ],
-   [
-    "Streak",
-    "L3"
-   ],
-   [
-    "Offense",
-    "73.8 points per game (256th of 365)"
-   ],
-   [
-    "Defense",
-    "81.9 points allowed per game (337th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "75.4",
+   "v": "76.5",
    "k": "Points per game",
-   "rank": 225,
+   "rank": 201,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "679 points in 9 games"
+   "d": "765 points in 10 games"
   },
   {
-   "v": "72.2",
+   "v": "72.4",
    "k": "Points allowed per game",
    "rank": 181,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "650 allowed"
+   "d": "724 allowed"
   },
   {
-   "v": "+29",
+   "v": "+41",
    "k": "Point differential",
-   "rank": 217,
+   "rank": 201,
    "of": 365,
    "tie": true,
    "lowIsGood": false

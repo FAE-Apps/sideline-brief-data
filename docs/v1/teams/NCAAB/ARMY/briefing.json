@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-06T07:51:00Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
  "team": {
   "abbr": "ARMY",
   "name": "Army Black Knights",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-6",
- "divisionPlace": "7th in Patriot by overall record",
- "streak": "L1",
+ "record": "5-6",
+ "divisionPlace": "T-6th in Patriot by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "UAlbany",
-  "opponentRecord": "4-6",
-  "home": false,
-  "kickoffISO": "2026-12-06T00:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Broadview Center",
+  "week": "Game 12",
+  "opponent": "York (NY)",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-07T23:00:00Z",
+  "dateLabel": "Mon, Dec 7",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Christl Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 58-72 vs. UMBC",
-     "body": "Army lost to UMBC 58-72 at home (Wed, Dec 2). That puts them at 4-6, 7th in Patriot by overall record.",
+     "tag": "new",
+     "title": "Win, 93-86 at UAlbany",
+     "body": "Army beat UAlbany 93-86 on the road (Sat, Dec 5). That puts them at 5-6, T-6th in Patriot by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at UAlbany",
-     "body": "Game 11: at UAlbany (4-6), Sat, Dec 5 at 7:00 PM ET, Broadview Center.",
+     "title": "Up next: vs. York (NY)",
+     "body": "Game 12: vs. York (NY), Mon, Dec 7 at 6:00 PM ET, Christl Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Men’s Basketball Outlasts UAlbany, Secures Win in Triple Overtime Thriller",
+     "body": "From the Army athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Army athletics",
+       "url": "https://goarmywestpoint.com/news/2026/12/5/mens-basketball-mens-basketball-outlasts-ualbany-secures-win-in-triple-overtime-thriller"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Men’s Basketball Travels to New York State Capital to Face UAlbany Great Danes",
@@ -85,17 +96,6 @@
       {
        "name": "Army athletics",
        "url": "https://goarmywestpoint.com/news/2026/12/1/mens-basketball-mens-basketball-welcomes-umbc-inside-christl-arena-for-education-day"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "Men’s Basketball Holds Off Rider University in 65-64 Thriller at Christl Arena",
-     "body": "From the Army athletics site · Sat, Nov 28. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Army athletics",
-       "url": "https://goarmywestpoint.com/news/2026/11/28/mens-basketball-mens-basketball-holds-off-rider-university-in-65-64-thriller-at-christl-arena"
       }
      ]
     }
@@ -150,7 +150,7 @@
   {
    "team": "Army Black Knights",
    "abbr": "ARMY",
-   "w": 4,
+   "w": 5,
    "l": 6,
    "me": true
   },
@@ -284,8 +284,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 5",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "93-86"
   },
   {
    "wk": "12",
@@ -294,7 +294,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Mon, Dec 7",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -462,65 +463,30 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "UAlbany Great Danes",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 5 · 7:00 PM ET · Broadview Center"
-   ],
-   [
-    "Record",
-    "4-6 · 7th in Am. East by overall record"
-   ],
-   [
-    "Last game",
-    "L 64-97 at Penn State"
-   ],
-   [
-    "Streak",
-    "L4"
-   ],
-   [
-    "Offense",
-    "68.2 points per game (324th of 365)"
-   ],
-   [
-    "Defense",
-    "75.3 points allowed per game (243rd of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "69.7",
+   "v": "71.8",
    "k": "Points per game",
-   "rank": 308,
+   "rank": 282,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "697 points in 10 games"
+   "d": "790 points in 11 games"
   },
   {
-   "v": "69.0",
+   "v": "70.5",
    "k": "Points allowed per game",
-   "rank": 105,
+   "rank": 143,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "690 allowed"
+   "d": "776 allowed"
   },
   {
-   "v": "+7",
+   "v": "+14",
    "k": "Point differential",
-   "rank": 246,
+   "rank": 240,
    "of": 365,
    "tie": true,
    "lowIsGood": false

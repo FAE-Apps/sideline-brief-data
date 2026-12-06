@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-06T07:51:00Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
  "team": {
   "abbr": "ACU",
   "name": "Abilene Christian Wildcats",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
- "divisionPlace": "T-1st in UAC by overall record",
- "streak": "W5",
+ "record": "6-4",
+ "divisionPlace": "T-3rd in UAC by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "South Dakota State",
-  "opponentRecord": "5-4",
+  "week": "Game 11",
+  "opponent": "Hardin-Simmons",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-06T00:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-10T01:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "8:00 PM ET",
   "venue": "Moody Coliseum (Abilene)",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 71-62 vs. Pepperdine",
-     "body": "Abilene Christian beat Pepperdine 71-62 at home (Tue, Dec 1). That puts them at 6-3, T-1st in UAC by overall record.",
+     "tag": "new",
+     "title": "Loss, 58-75 vs. South Dakota State",
+     "body": "Abilene Christian lost to South Dakota State 58-75 at home (Sat, Dec 5). That puts them at 6-4, T-3rd in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. South Dakota State",
-     "body": "Game 10: vs. South Dakota State (5-4), Sat, Dec 5 at 7:00 PM ET, Moody Coliseum (Abilene).",
+     "title": "Up next: vs. Hardin-Simmons",
+     "body": "Game 11: vs. Hardin-Simmons, Wed, Dec 9 at 8:00 PM ET, Moody Coliseum (Abilene).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "ACU Hits New Season-High for Steals in Loss vs. SDSU",
+     "body": "From the Abilene Christian athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Abilene Christian athletics",
+       "url": "https://acusports.com/news/2026/12/5/mens-basketball-acu-hits-new-season-high-for-steals-in-loss-vs-sdsu"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "ACU Hosts Rematch with South Dakota State on Saturday",
@@ -98,17 +109,6 @@
        "url": "https://acusports.com/news/2026/11/30/mens-basketball-acu-hosts-sister-school-pepperdine-on-tuesday-night"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "ACU's Hot Shooting Continues for 4th Straight Win",
-     "body": "From the Abilene Christian athletics site · Sat, Nov 28. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Abilene Christian athletics",
-       "url": "https://acusports.com/news/2026/11/28/mens-basketball-acus-hot-shooting-continues-for-4th-straight-win"
-      }
-     ]
     }
    ]
   }
@@ -124,13 +124,6 @@
    "me": false
   },
   {
-   "team": "Abilene Christian Wildcats",
-   "abbr": "ACU",
-   "w": 6,
-   "l": 3,
-   "me": true
-  },
-  {
    "team": "North Alabama Lions",
    "abbr": "UNA",
    "w": 5,
@@ -143,6 +136,13 @@
    "w": 6,
    "l": 4,
    "me": false
+  },
+  {
+   "team": "Abilene Christian Wildcats",
+   "abbr": "ACU",
+   "w": 6,
+   "l": 4,
+   "me": true
   },
   {
    "team": "Tarleton State Texans",
@@ -278,8 +278,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "58-75"
   },
   {
    "wk": "11",
@@ -288,7 +288,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -470,65 +471,30 @@
    "time": "8:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "South Dakota State Jackrabbits",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 5 · 7:00 PM ET · Moody Coliseum (Abilene)"
-   ],
-   [
-    "Record",
-    "5-4 · T-2nd in Summit by overall record"
-   ],
-   [
-    "Last game",
-    "L 79-81 vs. Fresno State"
-   ],
-   [
-    "Streak",
-    "L4"
-   ],
-   [
-    "Offense",
-    "79.4 points per game (143rd of 365)"
-   ],
-   [
-    "Defense",
-    "71.9 points allowed per game (173rd of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "82.8",
+   "v": "80.3",
    "k": "Points per game",
-   "rank": 91,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "745 points in 9 games"
-  },
-  {
-   "v": "72.4",
-   "k": "Points allowed per game",
-   "rank": 187,
+   "rank": 131,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "652 allowed"
+   "lowIsGood": false,
+   "d": "803 points in 10 games"
   },
   {
-   "v": "+93",
+   "v": "72.7",
+   "k": "Points allowed per game",
+   "rank": 189,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "727 allowed"
+  },
+  {
+   "v": "+76",
    "k": "Point differential",
-   "rank": 111,
+   "rank": 145,
    "of": 365,
    "tie": true,
    "lowIsGood": false

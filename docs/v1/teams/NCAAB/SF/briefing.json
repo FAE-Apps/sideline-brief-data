@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-06T07:51:00Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
  "team": {
   "abbr": "SF",
   "name": "San Francisco Dons",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-4",
+ "record": "6-4",
  "divisionPlace": "7th in WCC by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "South Dakota",
-  "opponentRecord": "6-6",
+  "week": "Game 11",
+  "opponent": "Grace University",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-06T00:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-09T03:00:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "10:00 PM ET",
   "venue": "The Sobrato Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 58-75 vs. UNLV",
-     "body": "San Francisco lost to UNLV 58-75 at home (Wed, Dec 2). That puts them at 5-4, 7th in WCC by overall record.",
+     "tag": "new",
+     "title": "Win, 79-58 vs. South Dakota",
+     "body": "San Francisco beat South Dakota 79-58 at home (Sat, Dec 5). That puts them at 6-4, 7th in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. South Dakota",
-     "body": "Game 10: vs. South Dakota (6-6), Sat, Dec 5 at 7:00 PM ET, The Sobrato Center.",
+     "title": "Up next: vs. Grace University",
+     "body": "Game 11: vs. Grace University, Tue, Dec 8 at 10:00 PM ET, The Sobrato Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Bordon's Double-Double Leads Dons Over South Dakota",
+     "body": "From the San Francisco athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "San Francisco athletics",
+       "url": "https://usfdons.com/news/2026/12/5/bordon"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Dons Set For Matchup With South Dakota",
@@ -87,17 +98,6 @@
        "url": "https://usfdons.com/news/2026/11/30/mens-basketball-home-battle-with-unlv-on-tap-for-wednesday"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Hilman Heroics Lead USF Over Bethune-Cookman",
-     "body": "From the San Francisco athletics site · Sat, Nov 28. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "San Francisco athletics",
-       "url": "https://usfdons.com/news/2026/11/28/mens-basketball-usf-vs-bethune-cookman"
-      }
-     ]
     }
    ]
   }
@@ -113,15 +113,15 @@
    "me": false
   },
   {
-   "team": "Santa Clara Broncos",
-   "abbr": "SCU",
+   "team": "Saint Mary's Gaels",
+   "abbr": "SMC",
    "w": 8,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
-   "team": "Saint Mary's Gaels",
-   "abbr": "SMC",
+   "team": "Santa Clara Broncos",
+   "abbr": "SCU",
    "w": 8,
    "l": 3,
    "me": false
@@ -136,21 +136,21 @@
   {
    "team": "Seattle U Redhawks",
    "abbr": "SEA",
-   "w": 6,
+   "w": 7,
    "l": 3,
    "me": false
   },
   {
    "team": "Pepperdine Waves",
    "abbr": "PEPP",
-   "w": 6,
+   "w": 7,
    "l": 4,
    "me": false
   },
   {
    "team": "San Francisco Dons",
    "abbr": "SF",
-   "w": 5,
+   "w": 6,
    "l": 4,
    "me": true
   },
@@ -274,8 +274,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "79-58"
   },
   {
    "wk": "11",
@@ -284,7 +284,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -459,65 +460,30 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "South Dakota Coyotes",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 5 · 7:00 PM ET · The Sobrato Center"
-   ],
-   [
-    "Record",
-    "6-6 · T-5th in Summit by overall record"
-   ],
-   [
-    "Last game",
-    "W 78-67 at North Florida"
-   ],
-   [
-    "Streak",
-    "W1"
-   ],
-   [
-    "Offense",
-    "79.9 points per game (137th of 365)"
-   ],
-   [
-    "Defense",
-    "72.1 points allowed per game (176th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "70.1",
+   "v": "71.0",
    "k": "Points per game",
-   "rank": 299,
+   "rank": 295,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "631 points in 9 games"
+   "d": "710 points in 10 games"
   },
   {
-   "v": "70.8",
+   "v": "69.5",
    "k": "Points allowed per game",
-   "rank": 150,
+   "rank": 116,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "637 allowed"
+   "d": "695 allowed"
   },
   {
-   "v": "-6",
+   "v": "+15",
    "k": "Point differential",
-   "rank": 265,
+   "rank": 239,
    "of": 365,
    "tie": false,
    "lowIsGood": false

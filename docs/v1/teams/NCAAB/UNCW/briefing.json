@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-06T07:51:00Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
  "team": {
   "abbr": "UNCW",
   "name": "UNC Wilmington Seahawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-1",
+ "record": "10-1",
  "divisionPlace": "1st in CAA by overall record",
- "streak": "W5",
+ "streak": "W6",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Valparaiso",
-  "opponentRecord": "5-3",
-  "home": true,
-  "kickoffISO": "2026-12-06T00:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Trask Coliseum",
+  "week": "Game 12",
+  "opponent": "Georgia Southern",
+  "opponentRecord": "4-7",
+  "home": false,
+  "kickoffISO": "2026-12-12T22:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Jack and Ruth Ann Hill Convocation Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 86-75 at Marshall",
-     "body": "UNC Wilmington beat Marshall 86-75 on the road (Wed, Dec 2). That puts them at 9-1, 1st in CAA by overall record.",
+     "tag": "new",
+     "title": "Win, 87-77 vs. Valparaiso",
+     "body": "UNC Wilmington beat Valparaiso 87-77 at home (Sat, Dec 5). That puts them at 10-1, 1st in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Valparaiso",
-     "body": "Game 11: vs. Valparaiso (5-3), Sat, Dec 5 at 7:00 PM ET, Trask Coliseum.",
+     "title": "Up next: at Georgia Southern",
+     "body": "Game 12: at Georgia Southern (4-7), Sat, Dec 12 at 5:00 PM ET, Jack and Ruth Ann Hill Convocation Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Lamothe Keys Overtime Win vs. Valpo",
+     "body": "From the UNC Wilmington athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "UNC Wilmington athletics",
+       "url": "https://uncwsports.com/news/2026/12/5/mens-basketball-lamothe-keys-overtime-win-vs-valpo.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "MBB Fan Guide: Valparaiso",
@@ -130,7 +141,7 @@
   {
    "team": "UNC Wilmington Seahawks",
    "abbr": "UNCW",
-   "w": 9,
+   "w": 10,
    "l": 1,
    "me": true
   },
@@ -208,7 +219,7 @@
    "team": "Hampton Pirates",
    "abbr": "HAMP",
    "w": 1,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
@@ -327,8 +338,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 5",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "87-77"
   },
   {
    "wk": "12",
@@ -337,7 +348,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -503,31 +515,31 @@
   }
  ],
  "scouting": {
-  "title": "Valparaiso Beacons",
+  "title": "Georgia Southern Eagles",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 7:00 PM ET · Trask Coliseum"
+    "Sat, Dec 12 · 5:00 PM ET · Jack and Ruth Ann Hill Convocation Center"
    ],
    [
     "Record",
-    "5-3 · T-2nd in MVC (0-1 conference)"
+    "4-7 · T-2nd in Sun Belt (0-0 conference)"
    ],
    [
     "Last game",
-    "L 70-79 at UIC"
+    "W 103-62 vs. Johnson C Smith"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "81.0 points per game (121st of 365)"
+    "81.3 points per game (107th of 365)"
    ],
    [
     "Defense",
-    "71.0 points allowed per game (158th of 365)"
+    "81.5 points allowed per game (335th of 365)"
    ]
   ],
   "keys": [],
@@ -540,27 +552,27 @@
  },
  "teamStats": [
   {
-   "v": "89.6",
+   "v": "89.4",
    "k": "Points per game",
-   "rank": 14,
+   "rank": 17,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "896 points in 10 games"
+   "d": "983 points in 11 games"
   },
   {
-   "v": "74.7",
+   "v": "74.9",
    "k": "Points allowed per game",
-   "rank": 234,
+   "rank": 240,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "747 allowed"
+   "d": "824 allowed"
   },
   {
-   "v": "+149",
+   "v": "+159",
    "k": "Point differential",
-   "rank": 42,
+   "rank": 38,
    "of": 365,
    "tie": true,
    "lowIsGood": false

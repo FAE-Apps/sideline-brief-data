@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-06T07:51:00Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
  "team": {
   "abbr": "ALB",
   "name": "UAlbany Great Danes",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-6",
+ "record": "4-7",
  "divisionPlace": "7th in Am. East by overall record",
- "streak": "L4",
+ "streak": "L5",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Army",
-  "opponentRecord": "4-6",
-  "home": true,
-  "kickoffISO": "2026-12-06T00:00:00Z",
-  "dateLabel": "Sat, Dec 5",
+  "week": "Game 12",
+  "opponent": "Cornell",
+  "opponentRecord": "6-4",
+  "home": false,
+  "kickoffISO": "2026-12-09T00:00:00Z",
+  "dateLabel": "Tue, Dec 8",
   "timeLabel": "7:00 PM ET",
-  "venue": "Broadview Center",
+  "venue": "Newman Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 64-97 at Penn State",
-     "body": "UAlbany lost to Penn State 64-97 on the road (Tue, Dec 1). That puts them at 4-6, 7th in Am. East by overall record.",
+     "tag": "new",
+     "title": "Loss, 86-93 vs. Army",
+     "body": "UAlbany lost to Army 86-93 at home (Sat, Dec 5). That puts them at 4-7, 7th in Am. East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Army",
-     "body": "Game 11: vs. Army (4-6), Sat, Dec 5 at 7:00 PM ET, Broadview Center.",
+     "title": "Up next: at Cornell",
+     "body": "Game 12: at Cornell (6-4), Tue, Dec 8 at 7:00 PM ET, Newman Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Great Danes Drop Triple-Overtime Contest Against Army",
+     "body": "From the UAlbany athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "UAlbany athletics",
+       "url": "https://ualbanysports.com/news/2026/12/5/mens-basketball-great-danes-drop-triple-overtime-contest-against-army.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "UAlbany Athletes of the Week - December 2",
@@ -102,15 +113,15 @@
    "me": false
   },
   {
-   "team": "UMass Lowell River Hawks",
-   "abbr": "UML",
+   "team": "New Hampshire Wildcats",
+   "abbr": "UNH",
    "w": 6,
-   "l": 4,
+   "l": 5,
    "me": false
   },
   {
-   "team": "New Hampshire Wildcats",
-   "abbr": "UNH",
+   "team": "UMass Lowell River Hawks",
+   "abbr": "UML",
    "w": 6,
    "l": 5,
    "me": false
@@ -140,7 +151,7 @@
    "team": "UAlbany Great Danes",
    "abbr": "ALB",
    "w": 4,
-   "l": 6,
+   "l": 7,
    "me": true
   },
   {
@@ -266,8 +277,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 5",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "86-93"
   },
   {
    "wk": "12",
@@ -276,7 +287,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -446,19 +458,19 @@
   }
  ],
  "scouting": {
-  "title": "Army Black Knights",
+  "title": "Cornell Big Red",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 7:00 PM ET · Broadview Center"
+    "Tue, Dec 8 · 7:00 PM ET · Newman Arena"
    ],
    [
     "Record",
-    "4-6 · 7th in Patriot by overall record"
+    "6-4 · 4th in Ivy by overall record"
    ],
    [
     "Last game",
-    "L 58-72 vs. UMBC"
+    "L 74-82 at Colgate"
    ],
    [
     "Streak",
@@ -466,11 +478,11 @@
    ],
    [
     "Offense",
-    "69.7 points per game (308th of 365)"
+    "81.9 points per game (100th of 365)"
    ],
    [
     "Defense",
-    "69.0 points allowed per game (105th of 365)"
+    "74.0 points allowed per game (223rd of 365)"
    ]
   ],
   "keys": [],
@@ -483,29 +495,29 @@
  },
  "teamStats": [
   {
-   "v": "68.2",
+   "v": "69.8",
    "k": "Points per game",
-   "rank": 324,
+   "rank": 305,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "682 points in 10 games"
+   "d": "768 points in 11 games"
   },
   {
-   "v": "75.3",
+   "v": "76.9",
    "k": "Points allowed per game",
-   "rank": 243,
+   "rank": 274,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "753 allowed"
+   "d": "846 allowed"
   },
   {
-   "v": "-71",
+   "v": "-78",
    "k": "Point differential",
-   "rank": 324,
+   "rank": 330,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

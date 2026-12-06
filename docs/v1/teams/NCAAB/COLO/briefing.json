@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-06T07:51:00Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
  "team": {
   "abbr": "COLO",
   "name": "Colorado Buffaloes",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-4",
- "divisionPlace": "T-14th in Big 12 by overall record",
- "streak": "W1",
+ "record": "5-4",
+ "divisionPlace": "14th in Big 12 by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Colorado State",
-  "opponentRecord": "6-3",
+  "week": "Game 10",
+  "opponent": "Central Arkansas",
+  "opponentRecord": "6-4",
   "home": true,
-  "kickoffISO": "2026-12-06T03:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "10:00 PM ET",
+  "kickoffISO": "2026-12-13T02:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "9:00 PM ET",
   "venue": "CU Events Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 88-56 vs. UTEP",
-     "body": "Colorado beat UTEP 88-56 at home (Tue, Dec 1). That puts them at 4-4, T-14th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Win, 75-60 vs. Colorado State",
+     "body": "Colorado beat Colorado State 75-60 at home (Sat, Dec 5). That puts them at 5-4, 14th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Colorado State",
-     "body": "Game 9: vs. Colorado State (6-3), Sat, Dec 5 at 10:00 PM ET, CU Events Center.",
+     "title": "Up next: vs. Central Arkansas",
+     "body": "Game 10: vs. Central Arkansas (6-4), Sat, Dec 12 at 9:00 PM ET, CU Events Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Buffs Run Over Rams",
+     "body": "From the Colorado athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Colorado athletics",
+       "url": "https://cubuffs.com/news/2026/12/5/mens-basketball-buffs-run-over-rams"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "A 120-Year Rivalry: Some Highs & Lows",
@@ -124,6 +135,13 @@
    "me": false
   },
   {
+   "team": "Cincinnati Bearcats",
+   "abbr": "CIN",
+   "w": 9,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "BYU Cougars",
    "abbr": "BYU",
    "w": 8,
@@ -133,13 +151,6 @@
   {
    "team": "Kansas Jayhawks",
    "abbr": "KU",
-   "w": 8,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Cincinnati Bearcats",
-   "abbr": "CIN",
    "w": 8,
    "l": 1,
    "me": false
@@ -187,6 +198,13 @@
    "me": false
   },
   {
+   "team": "Iowa State Cyclones",
+   "abbr": "ISU",
+   "w": 6,
+   "l": 3,
+   "me": false
+  },
+  {
    "team": "UCF Knights",
    "abbr": "UCF",
    "w": 6,
@@ -201,11 +219,11 @@
    "me": false
   },
   {
-   "team": "Iowa State Cyclones",
-   "abbr": "ISU",
+   "team": "Colorado Buffaloes",
+   "abbr": "COLO",
    "w": 5,
-   "l": 3,
-   "me": false
+   "l": 4,
+   "me": true
   },
   {
    "team": "Utah Utes",
@@ -213,13 +231,6 @@
    "w": 4,
    "l": 4,
    "me": false
-  },
-  {
-   "team": "Colorado Buffaloes",
-   "abbr": "COLO",
-   "w": 4,
-   "l": 4,
-   "me": true
   },
   {
    "team": "Kansas State Wildcats",
@@ -317,8 +328,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "75-60"
   },
   {
    "wk": "10",
@@ -327,7 +338,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 12",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -520,31 +532,31 @@
   }
  ],
  "scouting": {
-  "title": "Colorado State Rams",
+  "title": "Central Arkansas Bears",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 10:00 PM ET · CU Events Center"
+    "Sat, Dec 12 · 9:00 PM ET · CU Events Center"
    ],
    [
     "Record",
-    "6-3 · 8th in Pac-12 by overall record"
+    "6-4 · T-3rd in UAC by overall record"
    ],
    [
     "Last game",
-    "W 95-74 vs. UT Arlington"
+    "W 117-52 vs. Kansas Christian"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "79.3 points per game (148th of 365)"
+    "84.1 points per game (67th of 365)"
    ],
    [
     "Defense",
-    "75.3 points allowed per game (245th of 365)"
+    "70.9 points allowed per game (155th of 365)"
    ]
   ],
   "keys": [],
@@ -559,27 +571,27 @@
   {
    "v": "75.1",
    "k": "Points per game",
-   "rank": 233,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "601 points in 8 games"
-  },
-  {
-   "v": "69.4",
-   "k": "Points allowed per game",
-   "rank": 111,
+   "rank": 231,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "555 allowed"
+   "lowIsGood": false,
+   "d": "676 points in 9 games"
   },
   {
-   "v": "+46",
-   "k": "Point differential",
-   "rank": 193,
+   "v": "68.3",
+   "k": "Points allowed per game",
+   "rank": 97,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "615 allowed"
+  },
+  {
+   "v": "+61",
+   "k": "Point differential",
+   "rank": 167,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

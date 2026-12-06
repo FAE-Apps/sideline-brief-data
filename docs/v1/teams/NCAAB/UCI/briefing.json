@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-06T07:51:00Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
  "team": {
   "abbr": "UCI",
   "name": "UC Irvine Anteaters",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-3",
- "divisionPlace": "T-1st in Big West (1-0 conference)",
- "streak": "W2",
+ "record": "6-3",
+ "divisionPlace": "T-1st in Big West (2-0 conference)",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "UC San Diego",
-  "opponentRecord": "4-4",
+  "week": "Game 10",
+  "opponent": "Northern Iowa",
+  "opponentRecord": "5-6",
   "home": true,
-  "kickoffISO": "2026-12-06T03:00:00Z",
-  "dateLabel": "Sat, Dec 5",
+  "kickoffISO": "2026-12-12T03:00:00Z",
+  "dateLabel": "Fri, Dec 11",
   "timeLabel": "10:00 PM ET",
   "venue": "Bren Events Center",
   "note": null
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Win, 87-78 vs. UC Riverside",
-     "body": "UC Irvine beat UC Riverside 87-78 at home (Thu, Dec 3). That puts them at 5-3, T-1st in Big West (1-0 conference).",
+     "title": "Win, 77-57 vs. UC San Diego",
+     "body": "UC Irvine beat UC San Diego 77-57 at home (Sat, Dec 5). That puts them at 6-3, T-1st in Big West (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. UC San Diego",
-     "body": "Game 9: vs. UC San Diego (4-4), Sat, Dec 5 at 10:00 PM ET, Bren Events Center.",
+     "title": "Up next: vs. Northern Iowa",
+     "body": "Game 10: vs. Northern Iowa (5-6), Fri, Dec 11 at 10:00 PM ET, Bren Events Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Anteaters Ride 19-0 Run Past UC San Diego, 77-57",
+     "body": "From the UC Irvine athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "UC Irvine athletics",
+       "url": "https://ucirvinesports.com/news/2026/12/5/mens-basketball-anteaters-ride-19-0-run-past-uc-san-diego-77-57"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Isaac Scores Career-High 25 as UC Irvine Wins Big West Opener",
@@ -95,16 +106,9 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Cal State Fullerton Titans",
-   "abbr": "CSUF",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "UC Irvine Anteaters",
    "abbr": "UCI",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": true
   },
@@ -118,20 +122,34 @@
   {
    "team": "Long Beach State Beach",
    "abbr": "LBSU",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "California Baptist Lancers",
    "abbr": "CBU",
-   "w": 1,
+   "w": 2,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "UC Santa Barbara Gauchos",
+   "abbr": "UCSB",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
    "team": "Utah Valley Wolverines",
    "abbr": "UVU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Cal State Fullerton Titans",
+   "abbr": "CSUF",
    "w": 1,
    "l": 1,
    "me": false
@@ -144,31 +162,24 @@
    "me": false
   },
   {
-   "team": "UC Santa Barbara Gauchos",
-   "abbr": "UCSB",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "UC Riverside Highlanders",
    "abbr": "UCR",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "UC San Diego Tritons",
    "abbr": "UCSD",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Cal Poly Mustangs",
    "abbr": "CP",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -267,8 +278,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "77-57"
   },
   {
    "wk": "10",
@@ -277,7 +288,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Fri, Dec 11",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -483,31 +495,31 @@
   }
  ],
  "scouting": {
-  "title": "UC San Diego Tritons",
+  "title": "Northern Iowa Panthers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 10:00 PM ET · Bren Events Center"
+    "Fri, Dec 11 · 10:00 PM ET · Bren Events Center"
    ],
    [
     "Record",
-    "4-4 · T-8th in Big West (0-1 conference)"
+    "5-6 · T-2nd in MVC (0-0 conference)"
    ],
    [
     "Last game",
-    "L 77-83 vs. California Baptist"
+    "W 82-62 vs. Wartburg"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "83.0 points per game (78th of 365)"
+    "76.1 points per game (211th of 365)"
    ],
    [
     "Defense",
-    "86.2 points allowed per game (356th of 365)"
+    "79.1 points allowed per game (314th of 365)"
    ]
   ],
   "keys": [],
@@ -520,29 +532,29 @@
  },
  "teamStats": [
   {
-   "v": "79.5",
+   "v": "79.2",
    "k": "Points per game",
-   "rank": 141,
+   "rank": 147,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "636 points in 8 games"
+   "d": "713 points in 9 games"
   },
   {
-   "v": "68.4",
+   "v": "67.1",
    "k": "Points allowed per game",
-   "rank": 99,
+   "rank": 69,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "547 allowed"
+   "d": "604 allowed"
   },
   {
-   "v": "+89",
+   "v": "+109",
    "k": "Point differential",
-   "rank": 118,
+   "rank": 89,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

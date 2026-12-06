@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-06T07:51:00Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
  "team": {
   "abbr": "JOES",
   "name": "Saint Joseph's Hawks",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-1",
- "divisionPlace": "3rd in A-10 by overall record",
- "streak": "W2",
+ "record": "7-2",
+ "divisionPlace": "T-5th in A-10 by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Villanova",
-  "opponentRecord": "6-3",
+  "week": "Game 10",
+  "opponent": "Boston University",
+  "opponentRecord": "7-3",
   "home": true,
-  "kickoffISO": "2026-12-06T00:00:00Z",
-  "dateLabel": "Sat, Dec 5",
+  "kickoffISO": "2026-12-09T00:00:00Z",
+  "dateLabel": "Tue, Dec 8",
   "timeLabel": "7:00 PM ET",
-  "venue": "Wells Fargo Center",
-  "note": "Neutral site"
+  "venue": "Michael J. Hagan '85 Arena",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 79-68 at Monmouth",
-     "body": "Saint Joseph's beat Monmouth 79-68 on the road (Sat, Nov 28). That puts them at 7-1, 3rd in A-10 by overall record.",
+     "tag": "new",
+     "title": "Loss, 68-74 vs. Villanova",
+     "body": "Saint Joseph's lost to Villanova 68-74 on a neutral site (Sat, Dec 5). That puts them at 7-2, T-5th in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Villanova",
-     "body": "Game 9: vs. Villanova (6-3), Sat, Dec 5 at 7:00 PM ET, Wells Fargo Center.",
+     "title": "Up next: vs. Boston University",
+     "body": "Game 10: vs. Boston University (7-3), Tue, Dec 8 at 7:00 PM ET, Michael J. Hagan '85 Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Men's Basketball Battles Villanova to Final Whistle",
+     "body": "From the Saint Joseph's athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Saint Joseph's athletics",
+       "url": "https://sjuhawks.com/news/2026/12/5/mens-basketball-battles-villanova-to-final-whistle.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Men's Basketball Set for Big 5 Title Tilt Vs. Villanova",
@@ -87,17 +98,6 @@
        "url": "https://sjuhawks.com/news/2026/11/30/mens-basketball-ranson-garners-third-straight-a10-rookie-honor.aspx"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Men's Basketball Withstands Road Test to Down Monmouth",
-     "body": "From the Saint Joseph's athletics site · Sat, Nov 28. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Saint Joseph's athletics",
-       "url": "https://sjuhawks.com/news/2026/11/28/mens-basketball-withstands-road-test-to-down-monmouth.aspx"
-      }
-     ]
     }
    ]
   }
@@ -120,13 +120,6 @@
    "me": false
   },
   {
-   "team": "Saint Joseph's Hawks",
-   "abbr": "JOES",
-   "w": 7,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Fordham Rams",
    "abbr": "FOR",
    "w": 9,
@@ -139,6 +132,13 @@
    "w": 8,
    "l": 2,
    "me": false
+  },
+  {
+   "team": "Saint Joseph's Hawks",
+   "abbr": "JOES",
+   "w": 7,
+   "l": 2,
+   "me": true
   },
   {
    "team": "George Mason Patriots",
@@ -155,17 +155,17 @@
    "me": false
   },
   {
-   "team": "Duquesne Dukes",
-   "abbr": "DUQ",
+   "team": "VCU Rams",
+   "abbr": "VCU",
    "w": 6,
    "l": 2,
    "me": false
   },
   {
-   "team": "VCU Rams",
-   "abbr": "VCU",
+   "team": "Duquesne Dukes",
+   "abbr": "DUQ",
    "w": 6,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
@@ -292,8 +292,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "68-74"
   },
   {
    "wk": "10",
@@ -302,7 +302,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -477,19 +478,19 @@
   }
  ],
  "scouting": {
-  "title": "Villanova Wildcats",
+  "title": "Boston University Terriers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 7:00 PM ET · Wells Fargo Center"
+    "Tue, Dec 8 · 7:00 PM ET · Michael J. Hagan '85 Arena"
    ],
    [
     "Record",
-    "6-3 · T-7th in Big East by overall record"
+    "7-3 · 1st in Patriot by overall record"
    ],
    [
     "Last game",
-    "W 82-76 at Temple"
+    "W 80-77 vs. New Hampshire"
    ],
    [
     "Streak",
@@ -497,11 +498,11 @@
    ],
    [
     "Offense",
-    "76.4 points per game (204th of 365)"
+    "76.2 points per game (206th of 365)"
    ],
    [
     "Defense",
-    "67.6 points allowed per game (83rd of 365)"
+    "72.7 points allowed per game (189th of 365)"
    ]
   ],
   "keys": [],
@@ -514,29 +515,29 @@
  },
  "teamStats": [
   {
-   "v": "80.8",
+   "v": "79.3",
    "k": "Points per game",
-   "rank": 129,
+   "rank": 143,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "646 points in 8 games"
+   "d": "714 points in 9 games"
   },
   {
-   "v": "67.9",
+   "v": "68.6",
    "k": "Points allowed per game",
-   "rank": 91,
+   "rank": 100,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "543 allowed"
+   "d": "617 allowed"
   },
   {
-   "v": "+103",
+   "v": "+97",
    "k": "Point differential",
-   "rank": 96,
+   "rank": 108,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

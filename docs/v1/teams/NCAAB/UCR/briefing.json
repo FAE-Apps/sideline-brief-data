@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-06T07:51:00Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
  "team": {
   "abbr": "UCR",
   "name": "UC Riverside Highlanders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-4",
- "divisionPlace": "T-8th in Big West (0-1 conference)",
- "streak": "L1",
+ "record": "4-5",
+ "divisionPlace": "T-9th in Big West (0-2 conference)",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "California Baptist",
-  "opponentRecord": "3-5",
-  "home": true,
-  "kickoffISO": "2026-12-06T02:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "9:00 PM ET",
-  "venue": "SRC Arena",
+  "week": "Game 10",
+  "opponent": "California",
+  "opponentRecord": "7-2",
+  "home": false,
+  "kickoffISO": "2026-12-12T20:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "3:00 PM ET",
+  "venue": "Haas Pavilion",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Loss, 78-87 at UC Irvine",
-     "body": "UC Riverside lost to UC Irvine 78-87 on the road (Thu, Dec 3). That puts them at 4-4, T-8th in Big West (0-1 conference).",
+     "title": "Loss, 62-73 vs. California Baptist",
+     "body": "UC Riverside lost to California Baptist 62-73 at home (Sat, Dec 5). That puts them at 4-5, T-9th in Big West (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. California Baptist",
-     "body": "Game 9: vs. California Baptist (3-5), Sat, Dec 5 at 9:00 PM ET, SRC Arena.",
+     "title": "Up next: at California",
+     "body": "Game 10: at California (7-2), Sat, Dec 12 at 3:00 PM ET, Haas Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Duckett scores 19 as UCR battles California Baptist in hard-fought 73-62 loss",
+     "body": "From the UC Riverside athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "UC Riverside athletics",
+       "url": "https://gohighlanders.com/news/2026/12/5/mens-basketball-duckett-scores-19-as-ucr-battles-california-baptist-in-hard-fought-73-62-loss"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Washington, Parrish-Tillman Lead UCR in Big West Opener at UC Irvine",
@@ -131,17 +142,6 @@
        "url": "https://gohighlanders.com/news/2026/11/9/general-uc-riverside-announces-2026-athletics-give-campaign"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Parrish-Tillman Leads Highlanders Past Denver With 30-Point Double-Double",
-     "body": "From the UC Riverside athletics site · Sat, Nov 7. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "UC Riverside athletics",
-       "url": "https://gohighlanders.com/news/2026/11/7/mens-basketball-parrish-tillman-leads-highlanders-past-denver-with-30-point-double-double"
-      }
-     ]
     }
    ]
   }
@@ -150,16 +150,9 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Cal State Fullerton Titans",
-   "abbr": "CSUF",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "UC Irvine Anteaters",
    "abbr": "UCI",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -173,20 +166,34 @@
   {
    "team": "Long Beach State Beach",
    "abbr": "LBSU",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "California Baptist Lancers",
    "abbr": "CBU",
-   "w": 1,
+   "w": 2,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "UC Santa Barbara Gauchos",
+   "abbr": "UCSB",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
    "team": "Utah Valley Wolverines",
    "abbr": "UVU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Cal State Fullerton Titans",
+   "abbr": "CSUF",
    "w": 1,
    "l": 1,
    "me": false
@@ -199,31 +206,24 @@
    "me": false
   },
   {
-   "team": "UC Santa Barbara Gauchos",
-   "abbr": "UCSB",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "UC Riverside Highlanders",
    "abbr": "UCR",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": true
   },
   {
    "team": "UC San Diego Tritons",
    "abbr": "UCSD",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Cal Poly Mustangs",
    "abbr": "CP",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -322,8 +322,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "62-73"
   },
   {
    "wk": "10",
@@ -332,7 +332,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -534,31 +535,31 @@
   }
  ],
  "scouting": {
-  "title": "California Baptist Lancers",
+  "title": "California Golden Bears",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 9:00 PM ET · SRC Arena"
+    "Sat, Dec 12 · 3:00 PM ET · Haas Pavilion"
    ],
    [
     "Record",
-    "3-5 · T-1st in Big West (1-0 conference)"
+    "7-2 · T-7th in ACC by overall record"
    ],
    [
     "Last game",
-    "W 83-77 at UC San Diego"
+    "W 78-74 at Utah"
    ],
    [
     "Streak",
-    "W2"
+    "W5"
    ],
    [
     "Offense",
-    "69.5 points per game (310th of 365)"
+    "81.9 points per game (101st of 365)"
    ],
    [
     "Defense",
-    "77.4 points allowed per game (284th of 365)"
+    "69.8 points allowed per game (122nd of 365)"
    ]
   ],
   "keys": [],
@@ -571,27 +572,27 @@
  },
  "teamStats": [
   {
-   "v": "79.2",
+   "v": "77.3",
    "k": "Points per game",
-   "rank": 152,
+   "rank": 183,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "634 points in 8 games"
+   "d": "696 points in 9 games"
   },
   {
-   "v": "68.2",
+   "v": "68.8",
    "k": "Points allowed per game",
-   "rank": 96,
+   "rank": 102,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "546 allowed"
+   "d": "619 allowed"
   },
   {
-   "v": "+88",
+   "v": "+77",
    "k": "Point differential",
-   "rank": 119,
+   "rank": 139,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-06T07:51:00Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
  "team": {
   "abbr": "DUQ",
   "name": "Duquesne Dukes",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-2",
- "divisionPlace": "T-8th in A-10 by overall record",
- "streak": "W1",
+ "record": "6-3",
+ "divisionPlace": "9th in A-10 by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Kansas City",
-  "opponentRecord": "5-5",
-  "home": true,
-  "kickoffISO": "2026-12-06T00:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "7:00 PM ET",
-  "venue": "LeBron James Arena",
+  "week": "Game 10",
+  "opponent": "Robert Morris",
+  "opponentRecord": "2-8",
+  "home": false,
+  "kickoffISO": "2026-12-10T01:30:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "8:30 PM ET",
+  "venue": "PPG Paints Arena",
   "note": "Neutral site"
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 79-53 vs. South Carolina State",
-     "body": "Duquesne beat South Carolina State 79-53 at home (Sat, Nov 28). That puts them at 6-2, T-8th in A-10 by overall record.",
+     "tag": "new",
+     "title": "Loss, 71-76 vs. Kansas City",
+     "body": "Duquesne lost to Kansas City 71-76 on a neutral site (Sat, Dec 5). That puts them at 6-3, 9th in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Kansas City",
-     "body": "Game 9: vs. Kansas City (5-5), Sat, Dec 5 at 7:00 PM ET, LeBron James Arena.",
+     "title": "Up next: vs. Robert Morris",
+     "body": "Game 10: vs. Robert Morris (2-8), Wed, Dec 9 at 8:30 PM ET, PPG Paints Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Roos Trip Up Dukes in Morgan & Morgan Classic",
+     "body": "From the Duquesne athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Duquesne athletics",
+       "url": "https://goduquesne.com/news/2026/12/5/mens-basketball-roos-trip-up-dukes-in-morgan-morgan-classic"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Dukes, Roos Square Off in City of Invention",
@@ -131,17 +142,6 @@
        "url": "https://goduquesne.com/news/2026/11/21/mens-basketball-preview-sunshine-slam"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Dukes Cap Perfect Homestand to Open Year",
-     "body": "From the Duquesne athletics site · Wed, Nov 18. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Duquesne athletics",
-       "url": "https://goduquesne.com/news/2026/11/18/mens-basketball-dukes-cap-perfect-homestand-to-open-year"
-      }
-     ]
     }
    ]
   }
@@ -164,13 +164,6 @@
    "me": false
   },
   {
-   "team": "Saint Joseph's Hawks",
-   "abbr": "JOES",
-   "w": 7,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Fordham Rams",
    "abbr": "FOR",
    "w": 9,
@@ -181,6 +174,13 @@
    "team": "George Washington Revolutionaries",
    "abbr": "GW",
    "w": 8,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Saint Joseph's Hawks",
+   "abbr": "JOES",
+   "w": 7,
    "l": 2,
    "me": false
   },
@@ -199,18 +199,18 @@
    "me": false
   },
   {
-   "team": "Duquesne Dukes",
-   "abbr": "DUQ",
-   "w": 6,
-   "l": 2,
-   "me": true
-  },
-  {
    "team": "VCU Rams",
    "abbr": "VCU",
    "w": 6,
    "l": 2,
    "me": false
+  },
+  {
+   "team": "Duquesne Dukes",
+   "abbr": "DUQ",
+   "w": 6,
+   "l": 3,
+   "me": true
   },
   {
    "team": "Richmond Spiders",
@@ -336,8 +336,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "71-76"
   },
   {
    "wk": "10",
@@ -346,7 +346,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "8:30 PM ET"
+   "time": "8:30 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -528,31 +529,31 @@
   }
  ],
  "scouting": {
-  "title": "Kansas City Roos",
+  "title": "Robert Morris Colonials",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 7:00 PM ET · LeBron James Arena"
+    "Wed, Dec 9 · 8:30 PM ET · PPG Paints Arena"
    ],
    [
     "Record",
-    "5-5 · T-5th in Summit by overall record"
+    "2-8 · T-9th in Horizon (0-2 conference)"
    ],
    [
     "Last game",
-    "W 102-57 vs. Peru State"
+    "L 59-69 vs. Youngstown State"
    ],
    [
     "Streak",
-    "W2"
+    "L4"
    ],
    [
     "Offense",
-    "77.1 points per game (190th of 365)"
+    "66.0 points per game (338th of 365)"
    ],
    [
     "Defense",
-    "73.2 points allowed per game (207th of 365)"
+    "74.5 points allowed per game (231st of 365)"
    ]
   ],
   "keys": [],
@@ -567,27 +568,27 @@
   {
    "v": "71.6",
    "k": "Points per game",
-   "rank": 279,
+   "rank": 284,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "573 points in 8 games"
+   "d": "644 points in 9 games"
   },
   {
-   "v": "66.6",
+   "v": "67.7",
    "k": "Points allowed per game",
-   "rank": 63,
+   "rank": 85,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "533 allowed"
+   "d": "609 allowed"
   },
   {
-   "v": "+40",
+   "v": "+35",
    "k": "Point differential",
-   "rank": 202,
+   "rank": 208,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-06T07:51:00Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
  "team": {
   "abbr": "SCU",
   "name": "Santa Clara Broncos",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-2",
- "divisionPlace": "T-1st in WCC by overall record",
- "streak": "W2",
+ "record": "8-3",
+ "divisionPlace": "T-2nd in WCC by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Grand Canyon",
-  "opponentRecord": "7-1",
+  "week": "Game 12",
+  "opponent": "Murray State",
+  "opponentRecord": "8-1",
   "home": false,
-  "kickoffISO": "2026-12-06T01:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Global Credit Union Arena",
+  "kickoffISO": "2026-12-13T00:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "7:00 PM ET",
+  "venue": "CFSB Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 101-76 vs. Fresno State",
-     "body": "Santa Clara beat Fresno State 101-76 at home (Wed, Dec 2). That puts them at 8-2, T-1st in WCC by overall record.",
+     "tag": "new",
+     "title": "Loss, 78-83 at Grand Canyon",
+     "body": "Santa Clara lost to Grand Canyon 78-83 on the road (Sat, Dec 5). That puts them at 8-3, T-2nd in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Grand Canyon",
-     "body": "Game 11: at Grand Canyon (7-1), Sat, Dec 5 at 8:00 PM ET, Global Credit Union Arena.",
+     "title": "Up next: at Murray State",
+     "body": "Game 12: at Murray State (8-1), Sat, Dec 12 at 7:00 PM ET, CFSB Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Broncos Fall at GCU, 83-78",
+     "body": "From the Santa Clara athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Santa Clara athletics",
+       "url": "https://santaclarabroncos.com/news/2026/12/5/mens-basketball-broncos-fall-at-gcu-83-78.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Cochran Scores 30 as Broncos Bury Bulldogs",
@@ -76,17 +87,6 @@
        "url": "https://santaclarabroncos.com/news/2026/12/2/mens-basketball-need-to-know-fresno-state.aspx"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Broncos Run Away For 79-52 Win Over Utah Tech",
-     "body": "From the Santa Clara athletics site · Sat, Nov 28. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Santa Clara athletics",
-       "url": "https://santaclarabroncos.com/news/2026/11/28/mens-basketball-broncos-run-away-for-79-52-win-over-utah-tech.aspx"
-      }
-     ]
     }
    ]
   }
@@ -102,18 +102,18 @@
    "me": false
   },
   {
-   "team": "Santa Clara Broncos",
-   "abbr": "SCU",
-   "w": 8,
-   "l": 2,
-   "me": true
-  },
-  {
    "team": "Saint Mary's Gaels",
    "abbr": "SMC",
    "w": 8,
    "l": 3,
    "me": false
+  },
+  {
+   "team": "Santa Clara Broncos",
+   "abbr": "SCU",
+   "w": 8,
+   "l": 3,
+   "me": true
   },
   {
    "team": "Pacific Tigers",
@@ -125,21 +125,21 @@
   {
    "team": "Seattle U Redhawks",
    "abbr": "SEA",
-   "w": 6,
+   "w": 7,
    "l": 3,
    "me": false
   },
   {
    "team": "Pepperdine Waves",
    "abbr": "PEPP",
-   "w": 6,
+   "w": 7,
    "l": 4,
    "me": false
   },
   {
    "team": "San Francisco Dons",
    "abbr": "SF",
-   "w": 5,
+   "w": 6,
    "l": 4,
    "me": false
   },
@@ -273,8 +273,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 5",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "78-83"
   },
   {
    "wk": "12",
@@ -283,7 +283,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -450,31 +451,31 @@
   }
  ],
  "scouting": {
-  "title": "Grand Canyon Lopes",
+  "title": "Murray State Racers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 8:00 PM ET · Global Credit Union Arena"
+    "Sat, Dec 12 · 7:00 PM ET · CFSB Center"
    ],
    [
     "Record",
-    "7-1 · 1st in Mountain West by overall record"
+    "8-1 · T-2nd in MVC (0-0 conference)"
    ],
    [
     "Last game",
-    "L 58-77 at Oklahoma State"
+    "W 89-53 vs. Chicago State"
    ],
    [
     "Streak",
-    "L1"
+    "W3"
    ],
    [
     "Offense",
-    "88.5 points per game (25th of 365)"
+    "86.7 points per game (34th of 365)"
    ],
    [
     "Defense",
-    "74.0 points allowed per game (221st of 365)"
+    "67.4 points allowed per game (77th of 365)"
    ]
   ],
   "keys": [],
@@ -487,27 +488,27 @@
  },
  "teamStats": [
   {
-   "v": "85.8",
+   "v": "85.1",
    "k": "Points per game",
-   "rank": 42,
+   "rank": 54,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "858 points in 10 games"
+   "d": "936 points in 11 games"
   },
   {
-   "v": "77.0",
+   "v": "77.5",
    "k": "Points allowed per game",
-   "rank": 276,
+   "rank": 287,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "770 allowed"
+   "d": "853 allowed"
   },
   {
-   "v": "+88",
+   "v": "+83",
    "k": "Point differential",
-   "rank": 119,
+   "rank": 129,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-06T07:51:00Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
  "team": {
   "abbr": "VAL",
   "name": "Valparaiso Beacons",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-3",
+ "record": "5-4",
  "divisionPlace": "T-2nd in MVC (0-1 conference)",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "UNC Wilmington",
-  "opponentRecord": "9-1",
-  "home": false,
-  "kickoffISO": "2026-12-06T00:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Trask Coliseum",
+  "week": "Game 10",
+  "opponent": "St. Xavier  (IL)",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-09T01:00:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Athletics-Recreation Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 70-79 at UIC",
-     "body": "Valparaiso lost to UIC 70-79 on the road (Wed, Dec 2). That puts them at 5-3, T-2nd in MVC (0-1 conference).",
+     "tag": "new",
+     "title": "Loss, 77-87 at UNC Wilmington",
+     "body": "Valparaiso lost to UNC Wilmington 77-87 on the road (Sat, Dec 5). That puts them at 5-4, T-2nd in MVC (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at UNC Wilmington",
-     "body": "Game 9: at UNC Wilmington (9-1), Sat, Dec 5 at 7:00 PM ET, Trask Coliseum.",
+     "title": "Up next: vs. St. Xavier  (IL)",
+     "body": "Game 10: vs. St. Xavier  (IL), Tue, Dec 8 at 8:00 PM ET, Athletics-Recreation Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Valpo Rallies From 24 Down to Force OT, Falls in Battle at UNCW",
+     "body": "From the Valparaiso athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Valparaiso athletics",
+       "url": "https://valpoathletics.com/news/2026/12/6/mens-basketball-valpo-rallies-from-24-down-to-force-ot-falls-in-battle-at-uncw.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Beacons to Close Out Nonconference Road Slate at UNCW",
@@ -109,18 +120,18 @@
    "me": false
   },
   {
-   "team": "Valparaiso Beacons",
-   "abbr": "VAL",
-   "w": 0,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Belmont Bruins",
    "abbr": "BEL",
    "w": 0,
    "l": 0,
    "me": false
+  },
+  {
+   "team": "Valparaiso Beacons",
+   "abbr": "VAL",
+   "w": 0,
+   "l": 1,
+   "me": true
   },
   {
    "team": "Indiana State Sycamores",
@@ -260,8 +271,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "77-87"
   },
   {
    "wk": "10",
@@ -270,7 +281,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -443,65 +455,30 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "UNC Wilmington Seahawks",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 5 · 7:00 PM ET · Trask Coliseum"
-   ],
-   [
-    "Record",
-    "9-1 · 1st in CAA by overall record"
-   ],
-   [
-    "Last game",
-    "W 86-75 at Marshall"
-   ],
-   [
-    "Streak",
-    "W5"
-   ],
-   [
-    "Offense",
-    "89.6 points per game (14th of 365)"
-   ],
-   [
-    "Defense",
-    "74.7 points allowed per game (234th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "81.0",
+   "v": "80.6",
    "k": "Points per game",
-   "rank": 121,
+   "rank": 129,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "648 points in 8 games"
+   "d": "725 points in 9 games"
   },
   {
-   "v": "71.0",
+   "v": "72.8",
    "k": "Points allowed per game",
-   "rank": 158,
+   "rank": 191,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "568 allowed"
+   "d": "655 allowed"
   },
   {
-   "v": "+80",
+   "v": "+70",
    "k": "Point differential",
-   "rank": 136,
+   "rank": 153,
    "of": 365,
    "tie": true,
    "lowIsGood": false

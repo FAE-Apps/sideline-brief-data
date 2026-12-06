@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-06T07:51:00Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
  "team": {
   "abbr": "SUU",
   "name": "Southern Utah Thunderbirds",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-7",
- "divisionPlace": "T-6th in Big Sky (0-1 conference)",
- "streak": "L7",
+ "record": "3-8",
+ "divisionPlace": "T-8th in Big Sky (0-2 conference)",
+ "streak": "L8",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Weber State",
-  "opponentRecord": "2-7",
-  "home": true,
-  "kickoffISO": "2026-12-06T01:30:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "8:30 PM ET",
-  "venue": "America First Events Center",
+  "week": "Game 12",
+  "opponent": "Washington",
+  "opponentRecord": "6-4",
+  "home": false,
+  "kickoffISO": "2026-12-09T03:00:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "10:00 PM ET",
+  "venue": "Alaska Airlines Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 70-86 vs. Idaho State",
-     "body": "Southern Utah lost to Idaho State 70-86 at home (Thu, Dec 3). That puts them at 3-7, T-6th in Big Sky (0-1 conference).",
+     "tag": "new",
+     "title": "Loss, 77-78 vs. Weber State",
+     "body": "Southern Utah lost to Weber State 77-78 at home (Sat, Dec 5). That puts them at 3-8, T-8th in Big Sky (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Weber State",
-     "body": "Game 11: vs. Weber State (2-7), Sat, Dec 5 at 8:30 PM ET, America First Events Center.",
+     "title": "Up next: at Washington",
+     "body": "Game 12: at Washington (6-4), Tue, Dec 8 at 10:00 PM ET, Alaska Airlines Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Thunderbirds' Thrilling Rally Falls One Point Short",
+     "body": "From the Southern Utah athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Southern Utah athletics",
+       "url": "https://suutbirds.com/news/2026/12/5/mens-basketball-thunderbirds-thrilling-rally-falls-one-point-short.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Thunderbirds Welcome Wildcats To Wrap Big Sky Home Stand",
@@ -116,24 +127,38 @@
    "me": false
   },
   {
-   "team": "Idaho State Bengals",
-   "abbr": "IDST",
-   "w": 1,
+   "team": "Utah Tech Trailblazers",
+   "abbr": "UTU",
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
-   "team": "Utah Tech Trailblazers",
-   "abbr": "UTU",
+   "team": "Idaho State Bengals",
+   "abbr": "IDST",
    "w": 1,
-   "l": 0,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Northern Arizona Lumberjacks",
+   "abbr": "NAU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Weber State Wildcats",
+   "abbr": "WEB",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
    "team": "Montana State Bobcats",
    "abbr": "MTST",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -147,22 +172,8 @@
    "team": "Southern Utah Thunderbirds",
    "abbr": "SUU",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": true
-  },
-  {
-   "team": "Northern Arizona Lumberjacks",
-   "abbr": "NAU",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Weber State Wildcats",
-   "abbr": "WEB",
-   "w": 0,
-   "l": 1,
-   "me": false
   },
   {
    "team": "Eastern Washington Eagles",
@@ -280,8 +291,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 5",
-   "time": "8:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "77-78"
   },
   {
    "wk": "12",
@@ -290,7 +301,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 8",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -473,31 +485,31 @@
   }
  ],
  "scouting": {
-  "title": "Weber State Wildcats",
+  "title": "Washington Huskies",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 8:30 PM ET · America First Events Center"
+    "Tue, Dec 8 · 10:00 PM ET · Alaska Airlines Arena"
    ],
    [
     "Record",
-    "2-7 · T-6th in Big Sky (0-1 conference)"
+    "6-4 · T-8th in Big Ten (0-1 conference)"
    ],
    [
     "Last game",
-    "L 77-82 at Utah Tech"
+    "L 67-76 at Utah"
    ],
    [
     "Streak",
-    "L3"
+    "L2"
    ],
    [
     "Offense",
-    "77.1 points per game (189th of 365)"
+    "77.1 points per game (188th of 365)"
    ],
    [
     "Defense",
-    "89.6 points allowed per game (360th of 365)"
+    "70.6 points allowed per game (145th of 365)"
    ]
   ],
   "keys": [],
@@ -510,29 +522,29 @@
  },
  "teamStats": [
   {
-   "v": "85.4",
+   "v": "84.6",
    "k": "Points per game",
-   "rank": 50,
+   "rank": 61,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "854 points in 10 games"
+   "d": "931 points in 11 games"
   },
   {
    "v": "77.6",
    "k": "Points allowed per game",
-   "rank": 290,
+   "rank": 289,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "776 allowed"
+   "d": "854 allowed"
   },
   {
-   "v": "+78",
+   "v": "+77",
    "k": "Point differential",
-   "rank": 142,
+   "rank": 139,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

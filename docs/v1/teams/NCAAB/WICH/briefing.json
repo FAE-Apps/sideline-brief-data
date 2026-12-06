@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-06T07:51:00Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
  "team": {
   "abbr": "WICH",
   "name": "Wichita State Shockers",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-1",
+ "record": "9-1",
  "divisionPlace": "1st in American by overall record",
- "streak": "W7",
+ "streak": "W8",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Boise State",
-  "opponentRecord": "7-2",
-  "home": true,
-  "kickoffISO": "2026-12-06T00:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Charles Koch Arena",
-  "note": null
+  "week": "Game 11",
+  "opponent": "Kansas State",
+  "opponentRecord": "3-6",
+  "home": false,
+  "kickoffISO": "2026-12-12T01:30:00Z",
+  "dateLabel": "Fri, Dec 11",
+  "timeLabel": "8:30 PM ET",
+  "venue": "T-Mobile Center",
+  "note": "Neutral site"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 97-70 vs. Southeast Missouri State",
-     "body": "Wichita State beat Southeast Missouri State 97-70 at home (Mon, Nov 30). That puts them at 8-1, 1st in American by overall record.",
+     "tag": "new",
+     "title": "Win, 93-75 vs. Boise State",
+     "body": "Wichita State beat Boise State 93-75 at home (Sat, Dec 5). That puts them at 9-1, 1st in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Boise State",
-     "body": "Game 10: vs. Boise State (7-2), Sat, Dec 5 at 7:00 PM ET, Charles Koch Arena.",
+     "title": "Up next: vs. Kansas State",
+     "body": "Game 11: vs. Kansas State (3-6), Fri, Dec 11 at 8:30 PM ET, T-Mobile Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Shockers Keep Rolling, Earn Eighth Straight Win",
+     "body": "From the Wichita State athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Wichita State athletics",
+       "url": "https://goshockers.com/news/2026/12/5/mens-basketball-shockers-keep-rolling-earn-eighth-straight-win.aspx"
+      }
+     ]
+    },
     {
      "tag": "new",
      "title": "Kipchirchir Breaks 5K Record in Season Opener",
@@ -131,17 +142,6 @@
        "url": "https://goshockers.com/news/2026/12/2/womens-basketball-shockers-cruise-past-haskell-tie-win-margin-program-record.aspx"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Olivia Lizzi Named Conference USA November Freshman of the Month",
-     "body": "From the Wichita State athletics site · Wed, Dec 2. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Wichita State athletics",
-       "url": "https://goshockers.com/news/2026/12/2/womens-bowling-olivia-lizzi-named-conference-usa-november-freshman-of-the-month.aspx"
-      }
-     ]
     }
    ]
   }
@@ -152,7 +152,7 @@
   {
    "team": "Wichita State Shockers",
    "abbr": "WICH",
-   "w": 8,
+   "w": 9,
    "l": 1,
    "me": true
   },
@@ -339,8 +339,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "93-75"
   },
   {
    "wk": "11",
@@ -349,7 +349,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Fri, Dec 11",
-   "time": "8:30 PM ET"
+   "time": "8:30 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -523,31 +524,31 @@
   }
  ],
  "scouting": {
-  "title": "Boise State Broncos",
+  "title": "Kansas State Wildcats",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 7:00 PM ET · Charles Koch Arena"
+    "Fri, Dec 11 · 8:30 PM ET · T-Mobile Center"
    ],
    [
     "Record",
-    "7-2 · T-4th in Pac-12 by overall record"
+    "3-6 · 16th in Big 12 by overall record"
    ],
    [
     "Last game",
-    "W 97-73 vs. North Dakota State"
+    "L 57-72 at Seton Hall"
    ],
    [
     "Streak",
-    "W4"
+    "L5"
    ],
    [
     "Offense",
-    "93.8 points per game (5th of 365)"
+    "76.0 points per game (212th of 365)"
    ],
    [
     "Defense",
-    "76.0 points allowed per game (259th of 365)"
+    "80.9 points allowed per game (332nd of 365)"
    ]
   ],
   "keys": [],
@@ -560,29 +561,29 @@
  },
  "teamStats": [
   {
-   "v": "86.6",
+   "v": "87.2",
    "k": "Points per game",
-   "rank": 34,
+   "rank": 30,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "779 points in 9 games"
+   "d": "872 points in 10 games"
   },
   {
-   "v": "69.9",
+   "v": "70.4",
    "k": "Points allowed per game",
-   "rank": 127,
+   "rank": 137,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "629 allowed"
+   "d": "704 allowed"
   },
   {
-   "v": "+150",
+   "v": "+168",
    "k": "Point differential",
-   "rank": 41,
+   "rank": 31,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

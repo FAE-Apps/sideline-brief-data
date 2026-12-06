@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-06T07:51:00Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
  "team": {
   "abbr": "MTSU",
   "name": "Middle Tennessee Blue Raiders",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
- "divisionPlace": "T-1st in CUSA by overall record",
- "streak": "L1",
+ "record": "7-4",
+ "divisionPlace": "3rd in CUSA by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Belmont",
-  "opponentRecord": "5-4",
+  "week": "Game 12",
+  "opponent": "Auburn",
+  "opponentRecord": "5-3",
   "home": false,
-  "kickoffISO": "2026-12-06T01:00:00Z",
-  "dateLabel": "Sat, Dec 5",
+  "kickoffISO": "2026-12-16T01:00:00Z",
+  "dateLabel": "Tue, Dec 15",
   "timeLabel": "8:00 PM ET",
-  "venue": "Curb Event Center Arena",
-  "note": null
+  "venue": "Propst Arena",
+  "note": "Neutral site"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 73-81 vs. Tennessee Tech",
-     "body": "Middle Tennessee lost to Tennessee Tech 73-81 at home (Tue, Dec 1). That puts them at 7-3, T-1st in CUSA by overall record.",
+     "tag": "new",
+     "title": "Loss, 65-71 at Belmont",
+     "body": "Middle Tennessee lost to Belmont 65-71 on the road (Sat, Dec 5). That puts them at 7-4, 3rd in CUSA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Belmont",
-     "body": "Game 11: at Belmont (5-4), Sat, Dec 5 at 8:00 PM ET, Curb Event Center Arena.",
+     "title": "Up next: vs. Auburn",
+     "body": "Game 12: vs. Auburn (5-3), Tue, Dec 15 at 8:00 PM ET, Propst Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Middle Tennessee drops Saturday evening tilt to Belmont on the road",
+     "body": "From the Middle Tennessee athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Middle Tennessee athletics",
+       "url": "https://goblueraiders.com/news/2026/12/5/mens-basketball-middle-tennessee-drops-saturday-evening-tilt-to-belmont-on-the-road"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Blue Raiders head to Belmont for Saturday tilt",
@@ -106,13 +117,6 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Middle Tennessee Blue Raiders",
-   "abbr": "MTSU",
-   "w": 7,
-   "l": 3,
-   "me": true
-  },
-  {
    "team": "Kennesaw State Owls",
    "abbr": "KENN",
    "w": 7,
@@ -125,6 +129,13 @@
    "w": 6,
    "l": 3,
    "me": false
+  },
+  {
+   "team": "Middle Tennessee Blue Raiders",
+   "abbr": "MTSU",
+   "w": 7,
+   "l": 4,
+   "me": true
   },
   {
    "team": "Missouri State Bears",
@@ -284,8 +295,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 5",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "65-71"
   },
   {
    "wk": "12",
@@ -294,7 +305,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -462,31 +474,31 @@
   }
  ],
  "scouting": {
-  "title": "Belmont Bruins",
+  "title": "Auburn Tigers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 8:00 PM ET · Curb Event Center Arena"
+    "Tue, Dec 15 · 8:00 PM ET · Propst Arena"
    ],
    [
     "Record",
-    "5-4 · T-2nd in MVC (0-0 conference)"
+    "5-3 · 15th in SEC by overall record"
    ],
    [
     "Last game",
-    "L 62-74 at Western Kentucky"
+    "W 76-51 at Clemson"
    ],
    [
     "Streak",
-    "L3"
+    "W2"
    ],
    [
     "Offense",
-    "71.3 points per game (287th of 365)"
+    "80.2 points per game (132nd of 365)"
    ],
    [
     "Defense",
-    "65.0 points allowed per game (42nd of 365)"
+    "66.8 points allowed per game (66th of 365)"
    ]
   ],
   "keys": [],
@@ -499,27 +511,27 @@
  },
  "teamStats": [
   {
-   "v": "79.4",
+   "v": "78.1",
    "k": "Points per game",
-   "rank": 145,
+   "rank": 169,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "794 points in 10 games"
+   "d": "859 points in 11 games"
   },
   {
-   "v": "74.0",
+   "v": "73.7",
    "k": "Points allowed per game",
-   "rank": 221,
+   "rank": 219,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "740 allowed"
+   "d": "811 allowed"
   },
   {
-   "v": "+54",
+   "v": "+48",
    "k": "Point differential",
-   "rank": 182,
+   "rank": 191,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-06T07:51:00Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
  "team": {
   "abbr": "KC",
   "name": "Kansas City Roos",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-5",
- "divisionPlace": "T-5th in Summit by overall record",
- "streak": "W2",
+ "record": "6-5",
+ "divisionPlace": "T-4th in Summit by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Duquesne",
-  "opponentRecord": "6-2",
-  "home": false,
-  "kickoffISO": "2026-12-06T00:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "7:00 PM ET",
-  "venue": "LeBron James Arena",
-  "note": "Neutral site"
+  "week": "Game 12",
+  "opponent": "Denver",
+  "opponentRecord": "2-7",
+  "home": true,
+  "kickoffISO": "2026-12-08T23:30:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "6:30 PM ET",
+  "venue": "Swinney Center",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 102-57 vs. Peru State",
-     "body": "Kansas City beat Peru State 102-57 at home (Mon, Nov 30). That puts them at 5-5, T-5th in Summit by overall record.",
+     "tag": "new",
+     "title": "Win, 76-71 vs. Duquesne",
+     "body": "Kansas City beat Duquesne 76-71 on a neutral site (Sat, Dec 5). That puts them at 6-5, T-4th in Summit by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Duquesne",
-     "body": "Game 11: vs. Duquesne (6-2), Sat, Dec 5 at 7:00 PM ET, LeBron James Arena.",
+     "title": "Up next: vs. Denver",
+     "body": "Game 12: vs. Denver (2-7), Tue, Dec 8 at 6:30 PM ET, Swinney Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -157,6 +157,13 @@
    "me": false
   },
   {
+   "team": "South Dakota State Jackrabbits",
+   "abbr": "SDST",
+   "w": 6,
+   "l": 4,
+   "me": false
+  },
+  {
    "team": "Oral Roberts Golden Eagles",
    "abbr": "ORU",
    "w": 5,
@@ -164,11 +171,11 @@
    "me": false
   },
   {
-   "team": "South Dakota State Jackrabbits",
-   "abbr": "SDST",
-   "w": 5,
-   "l": 4,
-   "me": false
+   "team": "Kansas City Roos",
+   "abbr": "KC",
+   "w": 6,
+   "l": 5,
+   "me": true
   },
   {
    "team": "Omaha Mavericks",
@@ -181,15 +188,8 @@
    "team": "South Dakota Coyotes",
    "abbr": "SDAK",
    "w": 6,
-   "l": 6,
+   "l": 7,
    "me": false
-  },
-  {
-   "team": "Kansas City Roos",
-   "abbr": "KC",
-   "w": 5,
-   "l": 5,
-   "me": true
   },
   {
    "team": "St. Thomas-Minnesota Tommies",
@@ -314,8 +314,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 5",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "76-71"
   },
   {
    "wk": "12",
@@ -324,7 +324,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 8",
-   "time": "6:30 PM ET"
+   "time": "6:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -498,31 +499,31 @@
   }
  ],
  "scouting": {
-  "title": "Duquesne Dukes",
+  "title": "Denver Pioneers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 7:00 PM ET · LeBron James Arena"
+    "Tue, Dec 8 · 6:30 PM ET · Swinney Center"
    ],
    [
     "Record",
-    "6-2 · T-8th in A-10 by overall record"
+    "2-7 · 10th in WCC by overall record"
    ],
    [
     "Last game",
-    "W 79-53 vs. South Carolina State"
+    "L 56-58 at SIU Edwardsville"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "71.6 points per game (279th of 365)"
+    "68.2 points per game (324th of 365)"
    ],
    [
     "Defense",
-    "66.6 points allowed per game (63rd of 365)"
+    "70.0 points allowed per game (129th of 365)"
    ]
   ],
   "keys": [],
@@ -535,27 +536,27 @@
  },
  "teamStats": [
   {
-   "v": "77.1",
+   "v": "77.0",
    "k": "Points per game",
    "rank": 190,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "771 points in 10 games"
+   "d": "847 points in 11 games"
   },
   {
-   "v": "73.2",
+   "v": "73.0",
    "k": "Points allowed per game",
-   "rank": 207,
+   "rank": 198,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "732 allowed"
+   "d": "803 allowed"
   },
   {
-   "v": "+39",
+   "v": "+44",
    "k": "Point differential",
-   "rank": 203,
+   "rank": 198,
    "of": 365,
    "tie": true,
    "lowIsGood": false
