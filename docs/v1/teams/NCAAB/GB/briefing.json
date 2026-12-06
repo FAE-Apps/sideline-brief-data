@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "GB",
   "name": "Green Bay Phoenix",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-6",
- "divisionPlace": "T-7th in Horizon (0-1 conference)",
- "streak": "L2",
+ "record": "5-6",
+ "divisionPlace": "T-5th in Horizon (1-1 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Wright State",
-  "opponentRecord": "7-2",
-  "home": true,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Resch Center",
+  "week": "Game 12",
+  "opponent": "Bradley",
+  "opponentRecord": "4-6",
+  "home": false,
+  "kickoffISO": "2026-12-09T01:00:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Carver Arena",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Loss, 71-74 vs. Northern Illinois",
-     "body": "Green Bay lost to Northern Illinois 71-74 at home (Thu, Dec 3). That puts them at 4-6, T-7th in Horizon (0-1 conference).",
+     "title": "Win, 83-75 vs. Wright State",
+     "body": "Green Bay beat Wright State 83-75 at home (Sat, Dec 5). That puts them at 5-6, T-5th in Horizon (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Wright State",
-     "body": "Game 11: vs. Wright State (7-2), Sat, Dec 5 at 2:00 PM ET, Resch Center.",
+     "title": "Up next: at Bradley",
+     "body": "Game 12: at Bradley (4-6), Tue, Dec 8 at 8:00 PM ET, Carver Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Lovejoy and Hadaway Lead Green Bay Past Wright State",
+     "body": "From the Green Bay athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Green Bay athletics",
+       "url": "https://greenbayphoenix.com/news/2026/12/5/mens-basketball-lovejoy-scores-22-points-in-green-bays-83-75-win-against-wright-state-.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Green Bay Falls in Horizon League Opener Against NIU",
@@ -95,16 +106,9 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Wright State Raiders",
-   "abbr": "WRST",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Northern Illinois Huskies",
    "abbr": "NIU",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -118,7 +122,7 @@
   {
    "team": "IU Indianapolis Jaguars",
    "abbr": "IUIN",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -128,6 +132,27 @@
    "w": 2,
    "l": 0,
    "me": false
+  },
+  {
+   "team": "Wright State Raiders",
+   "abbr": "WRST",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Cleveland State Vikings",
+   "abbr": "CLE",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Green Bay Phoenix",
+   "abbr": "GB",
+   "w": 1,
+   "l": 1,
+   "me": true
   },
   {
    "team": "Detroit Mercy Titans",
@@ -140,28 +165,14 @@
    "team": "Purdue Fort Wayne Mastodons",
    "abbr": "PFW",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
-  },
-  {
-   "team": "Cleveland State Vikings",
-   "abbr": "CLE",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Green Bay Phoenix",
-   "abbr": "GB",
-   "w": 0,
-   "l": 1,
-   "me": true
   },
   {
    "team": "Milwaukee Panthers",
    "abbr": "MILW",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -175,7 +186,7 @@
    "team": "Oakland Golden Grizzlies",
    "abbr": "OAK",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -287,8 +298,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "83-75"
   },
   {
    "wk": "12",
@@ -297,7 +308,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 8",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -477,31 +489,31 @@
   }
  ],
  "scouting": {
-  "title": "Wright State Raiders",
+  "title": "Bradley Braves",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:00 PM ET · Resch Center"
+    "Tue, Dec 8 · 8:00 PM ET · Carver Arena"
    ],
    [
     "Record",
-    "7-2 · T-1st in Horizon (1-0 conference)"
+    "4-6 · T-2nd in MVC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 86-67 at Milwaukee"
+    "L 49-76 at North Texas"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "81.6 points per game (110th of 365)"
+    "62.3 points per game (356th of 365)"
    ],
    [
     "Defense",
-    "67.9 points allowed per game (95th of 365)"
+    "59.5 points allowed per game (6th of 365)"
    ]
   ],
   "keys": [],
@@ -514,27 +526,27 @@
  },
  "teamStats": [
   {
-   "v": "72.3",
+   "v": "73.3",
    "k": "Points per game",
-   "rank": 275,
+   "rank": 264,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "723 points in 10 games"
+   "d": "806 points in 11 games"
   },
   {
-   "v": "72.9",
+   "v": "73.1",
    "k": "Points allowed per game",
-   "rank": 192,
+   "rank": 203,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "729 allowed"
+   "d": "804 allowed"
   },
   {
-   "v": "-6",
+   "v": "+2",
    "k": "Point differential",
-   "rank": 267,
+   "rank": 255,
    "of": 365,
    "tie": true,
    "lowIsGood": false

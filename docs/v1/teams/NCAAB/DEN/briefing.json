@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "DEN",
   "name": "Denver Pioneers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-6",
+ "record": "2-7",
  "divisionPlace": "10th in WCC by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "SIU Edwardsville",
-  "opponentRecord": "4-6",
+  "week": "Game 10",
+  "opponent": "Kansas City",
+  "opponentRecord": "5-5",
   "home": false,
-  "kickoffISO": "2026-12-05T21:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "4:00 PM ET",
-  "venue": "First Community Arena",
+  "kickoffISO": "2026-12-08T23:30:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "6:30 PM ET",
+  "venue": "Swinney Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 87-75 at Air Force",
-     "body": "Denver beat Air Force 87-75 on the road (Tue, Dec 1). That puts them at 2-6, 10th in WCC by overall record.",
+     "tag": "new",
+     "title": "Loss, 56-58 at SIU Edwardsville",
+     "body": "Denver lost to SIU Edwardsville 56-58 on the road (Sat, Dec 5). That puts them at 2-7, 10th in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at SIU Edwardsville",
-     "body": "Game 9: at SIU Edwardsville (4-6), Sat, Dec 5 at 4:00 PM ET, First Community Arena.",
+     "title": "Up next: at Kansas City",
+     "body": "Game 10: at Kansas City (5-5), Tue, Dec 8 at 6:30 PM ET, Swinney Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Denver Drops Nailbiter at SIUE",
+     "body": "From the Denver athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Denver athletics",
+       "url": "https://denverpioneers.com/news/2026/12/5/mens-basketball-denver-drops-nailbiter-at-siue"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Denver Men’s Basketball Heads to SIUE Saturday Afternoon",
@@ -87,17 +98,6 @@
        "url": "https://denverpioneers.com/news/2026/11/30/mens-basketball-denver-mens-basketball-makes-i-25-south-trip-to-air-force-tuesday"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Denver Falls to Old Conference Foe New Mexico State",
-     "body": "From the Denver athletics site · Sat, Nov 28. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Denver athletics",
-       "url": "https://denverpioneers.com/news/2026/11/28/mens-basketball-denver-falls-to-old-conference-foe-new-mexico-state"
-      }
-     ]
     }
    ]
   }
@@ -109,13 +109,6 @@
    "team": "San Diego Toreros",
    "abbr": "USD",
    "w": 8,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Saint Mary's Gaels",
-   "abbr": "SMC",
-   "w": 8,
    "l": 2,
    "me": false
   },
@@ -124,6 +117,13 @@
    "abbr": "SCU",
    "w": 8,
    "l": 2,
+   "me": false
+  },
+  {
+   "team": "Saint Mary's Gaels",
+   "abbr": "SMC",
+   "w": 8,
+   "l": 3,
    "me": false
   },
   {
@@ -172,7 +172,7 @@
    "team": "Denver Pioneers",
    "abbr": "DEN",
    "w": 2,
-   "l": 6,
+   "l": 7,
    "me": true
   }
  ],
@@ -264,8 +264,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "56-58"
   },
   {
    "wk": "10",
@@ -274,7 +274,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "6:30 PM ET"
+   "time": "6:30 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -459,31 +460,31 @@
   }
  ],
  "scouting": {
-  "title": "SIU Edwardsville Cougars",
+  "title": "Kansas City Roos",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 4:00 PM ET · First Community Arena"
+    "Tue, Dec 8 · 6:30 PM ET · Swinney Center"
    ],
    [
     "Record",
-    "4-6 · T-3rd in OVC by overall record"
+    "5-5 · T-5th in Summit by overall record"
    ],
    [
     "Last game",
-    "L 55-69 at Indiana State"
+    "W 102-57 vs. Peru State"
    ],
    [
     "Streak",
-    "L1"
+    "W2"
    ],
    [
     "Offense",
-    "70.1 points per game (304th of 365)"
+    "77.1 points per game (190th of 365)"
    ],
    [
     "Defense",
-    "69.4 points allowed per game (119th of 365)"
+    "73.2 points allowed per game (207th of 365)"
    ]
   ],
   "keys": [],
@@ -496,27 +497,27 @@
  },
  "teamStats": [
   {
-   "v": "69.8",
+   "v": "68.2",
    "k": "Points per game",
-   "rank": 307,
+   "rank": 323,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "558 points in 8 games"
+   "d": "614 points in 9 games"
   },
   {
-   "v": "71.5",
+   "v": "70.0",
    "k": "Points allowed per game",
-   "rank": 163,
+   "rank": 130,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "572 allowed"
+   "d": "630 allowed"
   },
   {
-   "v": "-14",
+   "v": "-16",
    "k": "Point differential",
-   "rank": 274,
+   "rank": 273,
    "of": 365,
    "tie": true,
    "lowIsGood": false

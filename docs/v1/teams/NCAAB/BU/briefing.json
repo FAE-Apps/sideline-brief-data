@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "BU",
   "name": "Boston University Terriers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
+ "record": "7-3",
  "divisionPlace": "1st in Patriot by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "New Hampshire",
-  "opponentRecord": "6-4",
-  "home": true,
-  "kickoffISO": "2026-12-05T21:30:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "4:30 PM ET",
-  "venue": "Case Gym",
+  "week": "Game 11",
+  "opponent": "Saint Joseph's",
+  "opponentRecord": "7-1",
+  "home": false,
+  "kickoffISO": "2026-12-09T00:00:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Michael J. Hagan '85 Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 55-65 at Fordham",
-     "body": "Boston University lost to Fordham 55-65 on the road (Tue, Dec 1). That puts them at 6-3, 1st in Patriot by overall record.",
+     "tag": "new",
+     "title": "Win, 80-77 vs. New Hampshire",
+     "body": "Boston University beat New Hampshire 80-77 at home (Sat, Dec 5). That puts them at 7-3, 1st in Patriot by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. New Hampshire",
-     "body": "Game 10: vs. New Hampshire (6-4), Sat, Dec 5 at 4:30 PM ET, Case Gym.",
+     "title": "Up next: at Saint Joseph's",
+     "body": "Game 11: at Saint Joseph's (7-1), Tue, Dec 8 at 7:00 PM ET, Michael J. Hagan '85 Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,17 @@
    "items": [
     {
      "tag": "new",
+     "title": "Men's Basketball Outlasts New Hampshire in 80-77 Thriller",
+     "body": "From the Boston University athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Boston University athletics",
+       "url": "https://goterriers.com/news/2026/12/5/mens-basketball-outlasts-new-hampshire-in-80-77-thriller"
+      }
+     ]
+    },
+    {
+     "tag": "",
      "title": "Men's Basketball to Host UNH in Doubleheader Finale Saturday",
      "body": "From the Boston University athletics site · Fri, Dec 4. Tap the source to read it there.",
      "sources": [
@@ -97,7 +108,7 @@
   {
    "team": "Boston University Terriers",
    "abbr": "BU",
-   "w": 6,
+   "w": 7,
    "l": 3,
    "me": true
   },
@@ -111,21 +122,21 @@
   {
    "team": "Colgate Raiders",
    "abbr": "COLG",
-   "w": 5,
+   "w": 6,
    "l": 4,
+   "me": false
+  },
+  {
+   "team": "Lehigh Mountain Hawks",
+   "abbr": "LEH",
+   "w": 6,
+   "l": 5,
    "me": false
   },
   {
    "team": "Navy Midshipmen",
    "abbr": "NAVY",
    "w": 6,
-   "l": 5,
-   "me": false
-  },
-  {
-   "team": "Lehigh Mountain Hawks",
-   "abbr": "LEH",
-   "w": 5,
    "l": 5,
    "me": false
   },
@@ -151,15 +162,15 @@
    "me": false
   },
   {
-   "team": "Holy Cross Crusaders",
-   "abbr": "HC",
-   "w": 1,
+   "team": "Bucknell Bison",
+   "abbr": "BUCK",
+   "w": 2,
    "l": 9,
    "me": false
   },
   {
-   "team": "Bucknell Bison",
-   "abbr": "BUCK",
+   "team": "Holy Cross Crusaders",
+   "abbr": "HC",
    "w": 1,
    "l": 9,
    "me": false
@@ -263,8 +274,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "4:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "80-77"
   },
   {
    "wk": "11",
@@ -273,7 +284,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -440,19 +452,19 @@
   }
  ],
  "scouting": {
-  "title": "New Hampshire Wildcats",
+  "title": "Saint Joseph's Hawks",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 4:30 PM ET · Case Gym"
+    "Tue, Dec 8 · 7:00 PM ET · Michael J. Hagan '85 Arena"
    ],
    [
     "Record",
-    "6-4 · T-1st in Am. East by overall record"
+    "7-1 · 3rd in A-10 by overall record"
    ],
    [
     "Last game",
-    "W 55-48 vs. Harvard"
+    "W 79-68 at Monmouth"
    ],
    [
     "Streak",
@@ -460,11 +472,11 @@
    ],
    [
     "Offense",
-    "65.9 points per game (337th of 365)"
+    "80.8 points per game (129th of 365)"
    ],
    [
     "Defense",
-    "61.8 points allowed per game (17th of 365)"
+    "67.9 points allowed per game (91st of 365)"
    ]
   ],
   "keys": [],
@@ -477,29 +489,29 @@
  },
  "teamStats": [
   {
-   "v": "75.8",
+   "v": "76.2",
    "k": "Points per game",
-   "rank": 225,
+   "rank": 208,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": false,
+   "d": "762 points in 10 games"
+  },
+  {
+   "v": "72.7",
+   "k": "Points allowed per game",
+   "rank": 191,
    "of": 365,
    "tie": false,
-   "lowIsGood": false,
-   "d": "682 points in 9 games"
-  },
-  {
-   "v": "72.2",
-   "k": "Points allowed per game",
-   "rank": 179,
-   "of": 365,
-   "tie": true,
    "lowIsGood": true,
-   "d": "650 allowed"
+   "d": "727 allowed"
   },
   {
-   "v": "+32",
+   "v": "+35",
    "k": "Point differential",
-   "rank": 212,
+   "rank": 211,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

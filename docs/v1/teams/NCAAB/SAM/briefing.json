@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "SAM",
   "name": "Samford Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-2",
- "divisionPlace": "T-4th in SoCon (0-0 conference)",
- "streak": "W5",
+ "record": "6-3",
+ "divisionPlace": "T-7th in SoCon (0-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Tennessee Tech",
-  "opponentRecord": "8-2",
+  "week": "Game 10",
+  "opponent": "Presbyterian",
+  "opponentRecord": "3-6",
   "home": false,
-  "kickoffISO": "2026-12-05T22:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "5:00 PM ET",
-  "venue": "Hooper Eblen Center",
+  "kickoffISO": "2026-12-13T00:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Templeton Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 85-83 at UAB",
-     "body": "Samford beat UAB 85-83 on the road (Wed, Dec 2). That puts them at 6-2, T-4th in SoCon (0-0 conference).",
+     "tag": "new",
+     "title": "Loss, 101-108 at Tennessee Tech",
+     "body": "Samford lost to Tennessee Tech 101-108 on the road (Sat, Dec 5). That puts them at 6-3, T-7th in SoCon (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Tennessee Tech",
-     "body": "Game 9: at Tennessee Tech (8-2), Sat, Dec 5 at 5:00 PM ET, Hooper Eblen Center.",
+     "title": "Up next: at Presbyterian",
+     "body": "Game 10: at Presbyterian (3-6), Sat, Dec 12 at 7:00 PM ET, Templeton Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "title": "Samford Travels to Tennessee Tech for First SoCon Test",
      "body": "From the Samford athletics site · Fri, Dec 4. Tap the source to read it there.",
      "sources": [
@@ -109,17 +109,6 @@
        "url": "https://samfordsports.com/news/2026/11/29/mens-basketball-bulldogs-earn-108-63-victory-over-point"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Bulldogs Set to Host Point on Sunday",
-     "body": "From the Samford athletics site · Sat, Nov 28. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Samford athletics",
-       "url": "https://samfordsports.com/news/2026/11/28/mens-basketball-bulldogs-set-to-host-point-on-sunday"
-      }
-     ]
     }
    ]
   }
@@ -128,8 +117,29 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Tennessee Tech Golden Eagles",
+   "abbr": "TNTC",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Furman Paladins",
+   "abbr": "FUR",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "East Tennessee State Buccaneers",
    "abbr": "ETSU",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Mercer Bears",
+   "abbr": "MER",
    "w": 1,
    "l": 0,
    "me": false
@@ -149,36 +159,15 @@
    "me": false
   },
   {
-   "team": "Tennessee Tech Golden Eagles",
-   "abbr": "TNTC",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Furman Paladins",
-   "abbr": "FUR",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Samford Bulldogs",
    "abbr": "SAM",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": true
   },
   {
    "team": "Chattanooga Mocs",
    "abbr": "UTC",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Mercer Bears",
-   "abbr": "MER",
    "w": 0,
    "l": 0,
    "me": false
@@ -194,14 +183,14 @@
    "team": "Wofford Terriers",
    "abbr": "WOF",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "UNC Greensboro Spartans",
    "abbr": "UNCG",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -293,8 +282,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "101-108"
   },
   {
    "wk": "10",
@@ -303,7 +292,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 12",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -490,31 +480,31 @@
   }
  ],
  "scouting": {
-  "title": "Tennessee Tech Golden Eagles",
+  "title": "Presbyterian Blue Hose",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 5:00 PM ET · Hooper Eblen Center"
+    "Sat, Dec 12 · 7:00 PM ET · Templeton Center"
    ],
    [
     "Record",
-    "8-2 · T-4th in SoCon (0-0 conference)"
+    "3-6 · 7th in Big South by overall record"
    ],
    [
     "Last game",
-    "W 81-73 at Middle Tennessee"
+    "L 60-69 at Morehead State"
    ],
    [
     "Streak",
-    "W6"
+    "L2"
    ],
    [
     "Offense",
-    "96.4 points per game (3rd of 365)"
+    "77.7 points per game (181st of 365)"
    ],
    [
     "Defense",
-    "76.8 points allowed per game (271st of 365)"
+    "79.3 points allowed per game (316th of 365)"
    ]
   ],
   "keys": [],
@@ -527,29 +517,29 @@
  },
  "teamStats": [
   {
-   "v": "83.9",
+   "v": "85.8",
    "k": "Points per game",
-   "rank": 75,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "671 points in 8 games"
-  },
-  {
-   "v": "75.5",
-   "k": "Points allowed per game",
-   "rank": 249,
+   "rank": 43,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "604 allowed"
+   "lowIsGood": false,
+   "d": "772 points in 9 games"
   },
   {
-   "v": "+67",
-   "k": "Point differential",
-   "rank": 161,
+   "v": "79.1",
+   "k": "Points allowed per game",
+   "rank": 314,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "712 allowed"
+  },
+  {
+   "v": "+60",
+   "k": "Point differential",
+   "rank": 171,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

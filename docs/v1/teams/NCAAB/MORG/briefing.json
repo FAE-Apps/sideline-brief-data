@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "MORG",
   "name": "Morgan State Bears",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-5",
+ "record": "4-6",
  "divisionPlace": "2nd in MEAC by overall record",
- "streak": "L4",
+ "streak": "L5",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Mercyhurst",
-  "opponentRecord": "4-6",
-  "home": true,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Hill Field House",
+  "week": "Game 11",
+  "opponent": "George Mason",
+  "opponentRecord": "7-2",
+  "home": false,
+  "kickoffISO": "2026-12-09T00:00:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "7:00 PM ET",
+  "venue": "EagleBank Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 60-86 vs. Manhattan",
-     "body": "Morgan State lost to Manhattan 60-86 at home (Sat, Nov 28). That puts them at 4-5, 2nd in MEAC by overall record.",
+     "tag": "new",
+     "title": "Loss, 69-71 vs. Mercyhurst",
+     "body": "Morgan State lost to Mercyhurst 69-71 at home (Sat, Dec 5). That puts them at 4-6, 2nd in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Mercyhurst",
-     "body": "Game 10: vs. Mercyhurst (4-6), Sat, Dec 5 at 2:00 PM ET, Hill Field House.",
+     "title": "Up next: at George Mason",
+     "body": "Game 11: at George Mason (7-2), Tue, Dec 8 at 7:00 PM ET, EagleBank Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Worrell Pours in 30 Points as Morgan State Falls to Mercyhurst in Down-to-the-Wire Battle",
+     "body": "From the Morgan State athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Morgan State athletics",
+       "url": "https://morganstatebears.com/news/2026/12/5/mens-basketball-worrell-pours-in-30-points-as-morgan-state-falls-to-mercyhurst-in-down-to-the-wire-battle.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Bears Abroad: Morgan State Basketball Alumni Making Impact on International Professional Stage",
@@ -76,17 +87,6 @@
        "url": "https://morganstatebears.com/news/2026/12/2/mens-basketball-game-10-mercyhurst.aspx"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Cold Stretch Costs Morgan State in 86-60 Defeat to Manhattan",
-     "body": "From the Morgan State athletics site · Sat, Nov 28. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Morgan State athletics",
-       "url": "https://morganstatebears.com/news/2026/11/28/mens-basketball-manhattan-pulls-away-from-morgan-state-86-60.aspx"
-      }
-     ]
     }
    ]
   }
@@ -105,15 +105,8 @@
    "team": "Morgan State Bears",
    "abbr": "MORG",
    "w": 4,
-   "l": 5,
-   "me": true
-  },
-  {
-   "team": "Delaware State Hornets",
-   "abbr": "DSU",
-   "w": 3,
    "l": 6,
-   "me": false
+   "me": true
   },
   {
    "team": "South Carolina State Bulldogs",
@@ -123,17 +116,24 @@
    "me": false
   },
   {
+   "team": "Delaware State Hornets",
+   "abbr": "DSU",
+   "w": 3,
+   "l": 7,
+   "me": false
+  },
+  {
    "team": "North Carolina Central Eagles",
    "abbr": "NCCU",
    "w": 3,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
    "team": "Norfolk State Spartans",
    "abbr": "NORF",
    "w": 3,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
@@ -147,7 +147,7 @@
    "team": "Maryland Eastern Shore Hawks",
    "abbr": "UMES",
    "w": 2,
-   "l": 9,
+   "l": 10,
    "me": false
   }
  ],
@@ -249,8 +249,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "69-71"
   },
   {
    "wk": "11",
@@ -259,7 +259,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -417,19 +418,19 @@
   }
  ],
  "scouting": {
-  "title": "Mercyhurst Lakers",
+  "title": "George Mason Patriots",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:00 PM ET · Hill Field House"
+    "Tue, Dec 8 · 7:00 PM ET · EagleBank Arena"
    ],
    [
     "Record",
-    "4-6 · T-4th in NEC by overall record"
+    "7-2 · T-6th in A-10 by overall record"
    ],
    [
     "Last game",
-    "L 46-87 at West Virginia"
+    "L 49-72 at High Point"
    ],
    [
     "Streak",
@@ -437,11 +438,11 @@
    ],
    [
     "Offense",
-    "65.9 points per game (337th of 365)"
+    "73.3 points per game (263rd of 365)"
    ],
    [
     "Defense",
-    "70.9 points allowed per game (153rd of 365)"
+    "58.8 points allowed per game (3rd of 365)"
    ]
   ],
   "keys": [],
@@ -454,27 +455,27 @@
  },
  "teamStats": [
   {
-   "v": "74.6",
+   "v": "74.0",
    "k": "Points per game",
-   "rank": 244,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "671 points in 9 games"
-  },
-  {
-   "v": "72.2",
-   "k": "Points allowed per game",
-   "rank": 179,
+   "rank": 249,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "650 allowed"
+   "lowIsGood": false,
+   "d": "740 points in 10 games"
   },
   {
-   "v": "+21",
+   "v": "72.1",
+   "k": "Points allowed per game",
+   "rank": 177,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "721 allowed"
+  },
+  {
+   "v": "+19",
    "k": "Point differential",
-   "rank": 226,
+   "rank": 231,
    "of": 365,
    "tie": true,
    "lowIsGood": false

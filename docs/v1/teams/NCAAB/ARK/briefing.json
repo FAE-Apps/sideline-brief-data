@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "ARK",
   "name": "Arkansas Razorbacks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-3",
- "divisionPlace": "T-14th in SEC by overall record",
- "streak": "W1",
+ "record": "6-3",
+ "divisionPlace": "T-11th in SEC by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Oral Roberts",
-  "opponentRecord": "5-3",
+  "week": "Game 10",
+  "opponent": "Oakland",
+  "opponentRecord": "1-10",
   "home": true,
-  "kickoffISO": "2026-12-05T21:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Simmons Bank Arena",
+  "kickoffISO": "2026-12-09T02:00:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "9:00 PM ET",
+  "venue": "Bud Walton Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 83-82 at North Carolina",
-     "body": "Arkansas beat North Carolina 83-82 on the road (Tue, Dec 1). That puts them at 5-3, T-14th in SEC by overall record.",
+     "tag": "new",
+     "title": "Win, 80-69 vs. Oral Roberts",
+     "body": "Arkansas beat Oral Roberts 80-69 at home (Sat, Dec 5). That puts them at 6-3, T-11th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Oral Roberts",
-     "body": "Game 9: vs. Oral Roberts (5-3), Sat, Dec 5 at 4:00 PM ET, Simmons Bank Arena.",
+     "title": "Up next: vs. Oakland",
+     "body": "Game 10: vs. Oakland (1-10), Tue, Dec 8 at 9:00 PM ET, Bud Walton Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -152,7 +152,7 @@
   {
    "team": "LSU Tigers",
    "abbr": "LSU",
-   "w": 9,
+   "w": 10,
    "l": 0,
    "me": false
   },
@@ -234,6 +234,13 @@
    "me": false
   },
   {
+   "team": "Arkansas Razorbacks",
+   "abbr": "ARK",
+   "w": 6,
+   "l": 3,
+   "me": true
+  },
+  {
    "team": "Kentucky Wildcats",
    "abbr": "UK",
    "w": 6,
@@ -246,13 +253,6 @@
    "w": 5,
    "l": 3,
    "me": false
-  },
-  {
-   "team": "Arkansas Razorbacks",
-   "abbr": "ARK",
-   "w": 5,
-   "l": 3,
-   "me": true
   },
   {
    "team": "Oklahoma Sooners",
@@ -350,8 +350,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "80-69"
   },
   {
    "wk": "10",
@@ -360,7 +360,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -559,31 +560,31 @@
   }
  ],
  "scouting": {
-  "title": "Oral Roberts Golden Eagles",
+  "title": "Oakland Golden Grizzlies",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 4:00 PM ET · Simmons Bank Arena"
+    "Tue, Dec 8 · 9:00 PM ET · Bud Walton Arena"
    ],
    [
     "Record",
-    "5-3 · 1st in Summit by overall record"
+    "1-10 · T-9th in Horizon (0-2 conference)"
    ],
    [
     "Last game",
-    "W 72-66 vs. Missouri State"
+    "L 101-104 at IU Indianapolis"
    ],
    [
     "Streak",
-    "W3"
+    "L5"
    ],
    [
     "Offense",
-    "76.0 points per game (218th of 365)"
+    "69.2 points per game (315th of 365)"
    ],
    [
     "Defense",
-    "67.4 points allowed per game (78th of 365)"
+    "89.0 points allowed per game (358th of 365)"
    ]
   ],
   "keys": [],
@@ -596,27 +597,27 @@
  },
  "teamStats": [
   {
-   "v": "81.4",
+   "v": "81.2",
    "k": "Points per game",
-   "rank": 111,
+   "rank": 113,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "651 points in 8 games"
+   "d": "731 points in 9 games"
   },
   {
    "v": "69.0",
    "k": "Points allowed per game",
-   "rank": 109,
+   "rank": 105,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "552 allowed"
+   "d": "621 allowed"
   },
   {
-   "v": "+99",
+   "v": "+110",
    "k": "Point differential",
-   "rank": 100,
+   "rank": 87,
    "of": 365,
    "tie": true,
    "lowIsGood": false

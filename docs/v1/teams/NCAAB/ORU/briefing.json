@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "ORU",
   "name": "Oral Roberts Golden Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-3",
- "divisionPlace": "1st in Summit by overall record",
- "streak": "W3",
+ "record": "5-4",
+ "divisionPlace": "T-2nd in Summit by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Arkansas",
-  "opponentRecord": "5-3",
-  "home": false,
-  "kickoffISO": "2026-12-05T21:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Simmons Bank Arena",
+  "week": "Game 10",
+  "opponent": "Louisiana",
+  "opponentRecord": "2-6",
+  "home": true,
+  "kickoffISO": "2026-12-12T20:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "3:00 PM ET",
+  "venue": "Mabee Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 72-66 vs. Missouri State",
-     "body": "Oral Roberts beat Missouri State 72-66 at home (Fri, Nov 27). That puts them at 5-3, 1st in Summit by overall record.",
+     "tag": "new",
+     "title": "Loss, 69-80 at Arkansas",
+     "body": "Oral Roberts lost to Arkansas 69-80 on the road (Sat, Dec 5). That puts them at 5-4, T-2nd in Summit by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Arkansas",
-     "body": "Game 9: at Arkansas (5-3), Sat, Dec 5 at 4:00 PM ET, Simmons Bank Arena.",
+     "title": "Up next: vs. Louisiana",
+     "body": "Game 10: vs. Louisiana (2-6), Sat, Dec 12 at 3:00 PM ET, Mabee Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Late Arkansas Run Hands #ORUMBB 80-69 Loss in Little Rock",
+     "body": "From the Oral Roberts athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Oral Roberts athletics",
+       "url": "https://oruathletics.com/news/2026/12/5/mens-basketball-late-arkansas-run-hands-orumbb-80-69-loss-in-little-rock.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "#ORUMBB Returns to Action Against Arkansas",
@@ -131,17 +142,6 @@
        "url": "https://oruathletics.com/news/2026/11/23/mens-basketball-orumbb-travels-to-texas-for-battle-with-ut-arlington.aspx"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Gray Scores Career-High 32 as ORU Rallies from 17 Down to Beat TAMUCC, 78-74",
-     "body": "From the Oral Roberts athletics site · Sat, Nov 21. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Oral Roberts athletics",
-       "url": "https://oruathletics.com/news/2026/11/21/mens-basketball-gray-scores-career-high-32-as-oru-rallies-from-17-down-to-beat-tamucc-78-74.aspx"
-      }
-     ]
     }
    ]
   }
@@ -150,18 +150,18 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "North Dakota Fighting Hawks",
+   "abbr": "UND",
+   "w": 7,
+   "l": 4,
+   "me": false
+  },
+  {
    "team": "Oral Roberts Golden Eagles",
    "abbr": "ORU",
    "w": 5,
-   "l": 3,
-   "me": true
-  },
-  {
-   "team": "North Dakota Fighting Hawks",
-   "abbr": "UND",
-   "w": 6,
    "l": 4,
-   "me": false
+   "me": true
   },
   {
    "team": "South Dakota State Jackrabbits",
@@ -171,15 +171,15 @@
    "me": false
   },
   {
-   "team": "South Dakota Coyotes",
-   "abbr": "SDAK",
+   "team": "Omaha Mavericks",
+   "abbr": "OMA",
    "w": 6,
-   "l": 6,
+   "l": 5,
    "me": false
   },
   {
-   "team": "St. Thomas-Minnesota Tommies",
-   "abbr": "STMN",
+   "team": "South Dakota Coyotes",
+   "abbr": "SDAK",
    "w": 6,
    "l": 6,
    "me": false
@@ -192,10 +192,10 @@
    "me": false
   },
   {
-   "team": "Omaha Mavericks",
-   "abbr": "OMA",
-   "w": 5,
-   "l": 5,
+   "team": "St. Thomas-Minnesota Tommies",
+   "abbr": "STMN",
+   "w": 6,
+   "l": 7,
    "me": false
   },
   {
@@ -294,8 +294,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "69-80"
   },
   {
    "wk": "10",
@@ -304,7 +304,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -476,31 +477,31 @@
   }
  ],
  "scouting": {
-  "title": "Arkansas Razorbacks",
+  "title": "Louisiana Ragin' Cajuns",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 4:00 PM ET · Simmons Bank Arena"
+    "Sat, Dec 12 · 3:00 PM ET · Mabee Center"
    ],
    [
     "Record",
-    "5-3 · T-14th in SEC by overall record"
+    "2-6 · T-2nd in Sun Belt (0-0 conference)"
    ],
    [
     "Last game",
-    "W 83-82 at North Carolina"
+    "L 63-68 vs. Houston Christian"
    ],
    [
     "Streak",
-    "W1"
+    "L2"
    ],
    [
     "Offense",
-    "81.4 points per game (111th of 365)"
+    "61.5 points per game (358th of 365)"
    ],
    [
     "Defense",
-    "69.0 points allowed per game (109th of 365)"
+    "60.8 points allowed per game (11th of 365)"
    ]
   ],
   "keys": [],
@@ -513,27 +514,27 @@
  },
  "teamStats": [
   {
-   "v": "76.0",
+   "v": "75.2",
    "k": "Points per game",
-   "rank": 218,
+   "rank": 231,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "608 points in 8 games"
+   "d": "677 points in 9 games"
   },
   {
-   "v": "67.4",
+   "v": "68.8",
    "k": "Points allowed per game",
-   "rank": 78,
+   "rank": 103,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "539 allowed"
+   "d": "619 allowed"
   },
   {
-   "v": "+69",
+   "v": "+58",
    "k": "Point differential",
-   "rank": 156,
+   "rank": 174,
    "of": 365,
    "tie": true,
    "lowIsGood": false

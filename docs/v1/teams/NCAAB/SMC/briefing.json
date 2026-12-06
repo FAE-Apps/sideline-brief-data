@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:25:22Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:25 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "SMC",
   "name": "Saint Mary's Gaels",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-2",
- "divisionPlace": "T-2nd in WCC by overall record",
- "streak": "W1",
+ "record": "8-3",
+ "divisionPlace": "3rd in WCC by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Oklahoma State",
-  "opponentRecord": "7-2",
-  "home": false,
-  "kickoffISO": "2026-12-05T20:15:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "3:15 PM ET",
-  "venue": "Gallagher-Iba Arena",
+  "week": "Game 12",
+  "opponent": "New Mexico State",
+  "opponentRecord": "2-7",
+  "home": true,
+  "kickoffISO": "2026-12-10T03:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "10:00 PM ET",
+  "venue": "University Credit Union Pavilion",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 81-71 vs. Hofstra",
-     "body": "Saint Mary's beat Hofstra 81-71 at home (Tue, Dec 1). That puts them at 8-2, T-2nd in WCC by overall record.",
+     "tag": "new",
+     "title": "Loss, 65-87 at Oklahoma State",
+     "body": "Saint Mary's lost to Oklahoma State 65-87 on the road (Sat, Dec 5). That puts them at 8-3, 3rd in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Oklahoma State",
-     "body": "Game 11: at Oklahoma State (7-2), Sat, Dec 5 at 3:15 PM ET, Gallagher-Iba Arena.",
+     "title": "Up next: vs. New Mexico State",
+     "body": "Game 12: vs. New Mexico State (2-7), Wed, Dec 9 at 10:00 PM ET, University Credit Union Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "MBB | Gaels Drop First True Road Contest of 2026-27 to Oklahoma State",
+     "body": "From the Saint Mary's athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Saint Mary's athletics",
+       "url": "https://smcgaels.com/news/2026/12/5/mens-basketball-mbb-gaels-drop-first-true-road-contest-of-2026-27-to-oklahoma-state"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "MBB | Four Score in Double Figures as Gaels Best Hofstra, 81-71",
@@ -131,15 +142,8 @@
    "team": "San Diego Toreros",
    "abbr": "USD",
    "w": 8,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Saint Mary's Gaels",
-   "abbr": "SMC",
-   "w": 8,
    "l": 2,
-   "me": true
+   "me": false
   },
   {
    "team": "Santa Clara Broncos",
@@ -147,6 +151,13 @@
    "w": 8,
    "l": 2,
    "me": false
+  },
+  {
+   "team": "Saint Mary's Gaels",
+   "abbr": "SMC",
+   "w": 8,
+   "l": 3,
+   "me": true
   },
   {
    "team": "Pacific Tigers",
@@ -194,7 +205,7 @@
    "team": "Denver Pioneers",
    "abbr": "DEN",
    "w": 2,
-   "l": 6,
+   "l": 7,
    "me": false
   }
  ],
@@ -306,8 +317,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 5",
-   "time": "3:15 PM ET",
-   "next": true
+   "result": "L",
+   "score": "65-87"
   },
   {
    "wk": "12",
@@ -316,7 +327,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 9",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -482,31 +494,31 @@
   }
  ],
  "scouting": {
-  "title": "Oklahoma State Cowboys",
+  "title": "New Mexico State Aggies",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 3:15 PM ET · Gallagher-Iba Arena"
+    "Wed, Dec 9 · 10:00 PM ET · University Credit Union Pavilion"
    ],
    [
     "Record",
-    "7-2 · T-7th in Big 12 by overall record"
+    "2-7 · 10th in CUSA by overall record"
    ],
    [
     "Last game",
-    "W 77-58 vs. Grand Canyon"
+    "L 64-72 at New Mexico"
    ],
    [
     "Streak",
-    "W4"
+    "L1"
    ],
    [
     "Offense",
-    "89.8 points per game (13th of 365)"
+    "67.2 points per game (330th of 365)"
    ],
    [
     "Defense",
-    "70.4 points allowed per game (138th of 365)"
+    "74.6 points allowed per game (230th of 365)"
    ]
   ],
   "keys": [],
@@ -519,27 +531,27 @@
  },
  "teamStats": [
   {
-   "v": "89.6",
+   "v": "87.4",
    "k": "Points per game",
-   "rank": 14,
+   "rank": 28,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "896 points in 10 games"
+   "d": "961 points in 11 games"
   },
   {
-   "v": "75.7",
+   "v": "76.7",
    "k": "Points allowed per game",
-   "rank": 254,
+   "rank": 271,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "757 allowed"
+   "d": "844 allowed"
   },
   {
-   "v": "+139",
+   "v": "+117",
    "k": "Point differential",
-   "rank": 56,
+   "rank": 80,
    "of": 365,
    "tie": false,
    "lowIsGood": false

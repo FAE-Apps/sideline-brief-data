@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "CAM",
   "name": "Campbell Fighting Camels",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-5",
- "divisionPlace": "9th in CAA by overall record",
- "streak": "L1",
+ "record": "4-5",
+ "divisionPlace": "T-7th in CAA by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Norfolk State",
-  "opponentRecord": "3-8",
-  "home": true,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
-  "venue": "John W. Pope Jr. Convocation Center",
+  "week": "Game 10",
+  "opponent": "Davidson",
+  "opponentRecord": "7-2",
+  "home": false,
+  "kickoffISO": "2026-12-10T00:30:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "7:30 PM ET",
+  "venue": "John M. Belk Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 76-79 at Longwood",
-     "body": "Campbell lost to Longwood 76-79 on the road (Wed, Dec 2). That puts them at 3-5, 9th in CAA by overall record.",
+     "tag": "new",
+     "title": "Win, 84-72 vs. Norfolk State",
+     "body": "Campbell beat Norfolk State 84-72 at home (Sat, Dec 5). That puts them at 4-5, T-7th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Norfolk State",
-     "body": "Game 9: vs. Norfolk State (3-8), Sat, Dec 5 at 2:00 PM ET, John W. Pope Jr. Convocation Center.",
+     "title": "Up next: at Davidson",
+     "body": "Game 10: at Davidson (7-2), Wed, Dec 9 at 7:30 PM ET, John M. Belk Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Hot shooting lifts Campbell past Norfolk State",
+     "body": "From the Campbell athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Campbell athletics",
+       "url": "https://gocamels.com/news/2026/12/5/mens-basketball-hot-shooting-lifts-campbell-past-norfolk-state.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Camels return home to host Norfolk State",
@@ -120,17 +131,6 @@
        "url": "https://gocamels.com/news/2026/12/2/cheerleading-campbell-athletics-holiday-shopping-guide.aspx"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Support Campbell Athletics on Giving Tuesday",
-     "body": "From the Campbell athletics site · Tue, Dec 1. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Campbell athletics",
-       "url": "https://gocamels.com/news/2026/12/1/general-support-campbell-athletics-on-giving-tuesday.aspx"
-      }
-     ]
     }
    ]
   }
@@ -146,16 +146,16 @@
    "me": false
   },
   {
-   "team": "Stony Brook Seawolves",
-   "abbr": "STBK",
+   "team": "North Carolina A&T Aggies",
+   "abbr": "NCAT",
    "w": 7,
    "l": 2,
    "me": false
   },
   {
-   "team": "North Carolina A&T Aggies",
-   "abbr": "NCAT",
-   "w": 6,
+   "team": "Stony Brook Seawolves",
+   "abbr": "STBK",
+   "w": 7,
    "l": 2,
    "me": false
   },
@@ -184,8 +184,15 @@
    "team": "Drexel Dragons",
    "abbr": "DREX",
    "w": 4,
-   "l": 4,
+   "l": 5,
    "me": false
+  },
+  {
+   "team": "Campbell Fighting Camels",
+   "abbr": "CAM",
+   "w": 4,
+   "l": 5,
+   "me": true
   },
   {
    "team": "Elon Phoenix",
@@ -193,13 +200,6 @@
    "w": 4,
    "l": 5,
    "me": false
-  },
-  {
-   "team": "Campbell Fighting Camels",
-   "abbr": "CAM",
-   "w": 3,
-   "l": 5,
-   "me": true
   },
   {
    "team": "Northeastern Huskies",
@@ -212,7 +212,7 @@
    "team": "Hofstra Pride",
    "abbr": "HOF",
    "w": 3,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
@@ -226,7 +226,7 @@
    "team": "Monmouth Hawks",
    "abbr": "MONM",
    "w": 1,
-   "l": 7,
+   "l": 8,
    "me": false
   }
  ],
@@ -318,8 +318,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "84-72"
   },
   {
    "wk": "10",
@@ -328,7 +328,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -511,31 +512,31 @@
   }
  ],
  "scouting": {
-  "title": "Norfolk State Spartans",
+  "title": "Davidson Wildcats",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:00 PM ET · John W. Pope Jr. Convocation Center"
+    "Wed, Dec 9 · 7:30 PM ET · John M. Belk Arena"
    ],
    [
     "Record",
-    "3-8 · 6th in MEAC by overall record"
+    "7-2 · T-6th in A-10 by overall record"
    ],
    [
     "Last game",
-    "W 70-59 vs. Florida A&M"
+    "W 74-59 vs. Dartmouth"
    ],
    [
     "Streak",
-    "W1"
+    "W4"
    ],
    [
     "Offense",
-    "64.3 points per game (344th of 365)"
+    "72.8 points per game (270th of 365)"
    ],
    [
     "Defense",
-    "77.0 points allowed per game (273rd of 365)"
+    "60.6 points allowed per game (9th of 365)"
    ]
   ],
   "keys": [],
@@ -548,29 +549,29 @@
  },
  "teamStats": [
   {
-   "v": "73.1",
+   "v": "74.3",
    "k": "Points per game",
-   "rank": 267,
+   "rank": 246,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "585 points in 8 games"
+   "d": "669 points in 9 games"
   },
   {
-   "v": "77.1",
+   "v": "76.6",
    "k": "Points allowed per game",
-   "rank": 280,
+   "rank": 268,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "617 allowed"
+   "d": "689 allowed"
   },
   {
-   "v": "-32",
+   "v": "-20",
    "k": "Point differential",
-   "rank": 291,
+   "rank": 279,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

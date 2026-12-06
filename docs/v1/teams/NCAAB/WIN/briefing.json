@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "WIN",
   "name": "Winthrop Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-7",
+ "record": "2-8",
  "divisionPlace": "9th in Big South by overall record",
- "streak": "W2",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Coastal Carolina",
-  "opponentRecord": "3-6",
-  "home": false,
-  "kickoffISO": "2026-12-05T20:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "3:00 PM ET",
-  "venue": "The HTC Center",
+  "week": "Game 11",
+  "opponent": "Bob Jones",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-08T23:30:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "6:30 PM ET",
+  "venue": "Winthrop Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 81-80 at South Carolina State",
-     "body": "Winthrop beat South Carolina State 81-80 on the road (Wed, Dec 2). That puts them at 2-7, 9th in Big South by overall record.",
+     "tag": "new",
+     "title": "Loss, 80-88 at Coastal Carolina",
+     "body": "Winthrop lost to Coastal Carolina 80-88 on the road (Sat, Dec 5). That puts them at 2-8, 9th in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Coastal Carolina",
-     "body": "Game 10: at Coastal Carolina (3-6), Sat, Dec 5 at 3:00 PM ET, The HTC Center.",
+     "title": "Up next: vs. Bob Jones",
+     "body": "Game 11: vs. Bob Jones, Tue, Dec 8 at 6:30 PM ET, Winthrop Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Eagles Fall At Coastal Saturday Afternoon",
+     "body": "From the Winthrop athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Winthrop athletics",
+       "url": "https://winthropeagles.com/news/2026/12/5/mens-basketball-eagles-fall-at-coastal-saturday-afternoon.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Men's Hoops On The Road To Battle Coastal Saturday Afternoon",
@@ -98,17 +109,6 @@
        "url": "https://winthropeagles.com/news/2026/12/1/mens-basketball-looks-for-second-straight-win-ats-c-state-wednesday-night.aspx"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Men's Hoops Cruises To Win Over Clinton",
-     "body": "From the Winthrop athletics site · Sat, Nov 28. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Winthrop athletics",
-       "url": "https://winthropeagles.com/news/2026/11/28/mens-basketball-eagles-cruise-to-win-over-clinton.aspx"
-      }
-     ]
     }
    ]
   }
@@ -131,17 +131,24 @@
    "me": false
   },
   {
-   "team": "Radford Highlanders",
-   "abbr": "RAD",
+   "team": "Charleston Southern Buccaneers",
+   "abbr": "CHSO",
    "w": 5,
    "l": 5,
    "me": false
   },
   {
-   "team": "Charleston Southern Buccaneers",
-   "abbr": "CHSO",
+   "team": "Radford Highlanders",
+   "abbr": "RAD",
    "w": 5,
-   "l": 5,
+   "l": 6,
+   "me": false
+  },
+  {
+   "team": "South Carolina Upstate Spartans",
+   "abbr": "UPST",
+   "w": 5,
+   "l": 7,
    "me": false
   },
   {
@@ -155,14 +162,7 @@
    "team": "Presbyterian Blue Hose",
    "abbr": "PRES",
    "w": 3,
-   "l": 5,
-   "me": false
-  },
-  {
-   "team": "South Carolina Upstate Spartans",
-   "abbr": "UPST",
-   "w": 4,
-   "l": 7,
+   "l": 6,
    "me": false
   },
   {
@@ -176,7 +176,7 @@
    "team": "Winthrop Eagles",
    "abbr": "WIN",
    "w": 2,
-   "l": 7,
+   "l": 8,
    "me": true
   }
  ],
@@ -278,8 +278,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "80-88"
   },
   {
    "wk": "11",
@@ -288,7 +288,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "6:30 PM ET"
+   "time": "6:30 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -476,67 +477,32 @@
    "time": "6:30 PM ET"
   }
  ],
- "scouting": {
-  "title": "Coastal Carolina Chanticleers",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 5 · 3:00 PM ET · The HTC Center"
-   ],
-   [
-    "Record",
-    "3-6 · T-11th in Sun Belt by overall record"
-   ],
-   [
-    "Last game",
-    "L 62-86 at Queens University"
-   ],
-   [
-    "Streak",
-    "L1"
-   ],
-   [
-    "Offense",
-    "67.8 points per game (326th of 365)"
-   ],
-   [
-    "Defense",
-    "74.9 points allowed per game (235th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "86.1",
+   "v": "85.5",
    "k": "Points per game",
-   "rank": 44,
+   "rank": 49,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "775 points in 9 games"
+   "d": "855 points in 10 games"
   },
   {
-   "v": "91.3",
+   "v": "91.0",
    "k": "Points allowed per game",
    "rank": 362,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "822 allowed"
+   "d": "910 allowed"
   },
   {
-   "v": "-47",
+   "v": "-55",
    "k": "Point differential",
-   "rank": 308,
+   "rank": 311,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

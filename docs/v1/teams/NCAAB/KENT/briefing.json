@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "KENT",
   "name": "Kent State Golden Flashes",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-3",
- "divisionPlace": "T-1st in MAC (1-0 conference)",
- "streak": "W4",
+ "record": "6-3",
+ "divisionPlace": "T-1st in MAC (2-0 conference)",
+ "streak": "W5",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Toledo",
-  "opponentRecord": "4-4",
+  "week": "Game 10",
+  "opponent": "Central Michigan",
+  "opponentRecord": "4-5",
   "home": false,
-  "kickoffISO": "2026-12-05T23:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Savage Arena",
+  "kickoffISO": "2026-12-10T00:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "7:00 PM ET",
+  "venue": "McGuirk Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 82-74 vs. Bowling Green",
-     "body": "Kent State beat Bowling Green 82-74 at home (Wed, Dec 2). That puts them at 5-3, T-1st in MAC (1-0 conference).",
+     "tag": "new",
+     "title": "Win, 72-56 at Toledo",
+     "body": "Kent State beat Toledo 72-56 on the road (Sat, Dec 5). That puts them at 6-3, T-1st in MAC (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Toledo",
-     "body": "Game 9: at Toledo (4-4), Sat, Dec 5 at 6:00 PM ET, Savage Arena.",
+     "title": "Up next: at Central Michigan",
+     "body": "Game 10: at Central Michigan (4-5), Wed, Dec 9 at 7:00 PM ET, McGuirk Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -128,25 +128,11 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Miami (OH) RedHawks",
-   "abbr": "MOH",
-   "w": 1,
+   "team": "Kent State Golden Flashes",
+   "abbr": "KENT",
+   "w": 2,
    "l": 0,
-   "me": false
-  },
-  {
-   "team": "Western Michigan Broncos",
-   "abbr": "WMU",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Eastern Michigan Eagles",
-   "abbr": "EMU",
-   "w": 1,
-   "l": 0,
-   "me": false
+   "me": true
   },
   {
    "team": "Akron Zips",
@@ -156,17 +142,59 @@
    "me": false
   },
   {
-   "team": "Kent State Golden Flashes",
-   "abbr": "KENT",
+   "team": "Miami (OH) RedHawks",
+   "abbr": "MOH",
    "w": 1,
-   "l": 0,
-   "me": true
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Western Michigan Broncos",
+   "abbr": "WMU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Eastern Michigan Eagles",
+   "abbr": "EMU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Ohio Bobcats",
+   "abbr": "OHIO",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Bowling Green Falcons",
+   "abbr": "BGSU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Buffalo Bulls",
+   "abbr": "BUF",
+   "w": 1,
+   "l": 1,
+   "me": false
   },
   {
    "team": "Toledo Rockets",
    "abbr": "TOL",
    "w": 1,
-   "l": 0,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Ball State Cardinals",
+   "abbr": "BALL",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
@@ -177,38 +205,10 @@
    "me": false
   },
   {
-   "team": "Ohio Bobcats",
-   "abbr": "OHIO",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Central Michigan Chippewas",
    "abbr": "CMU",
    "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Bowling Green Falcons",
-   "abbr": "BGSU",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Buffalo Bulls",
-   "abbr": "BUF",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Ball State Cardinals",
-   "abbr": "BALL",
-   "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -300,8 +300,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "72-56"
   },
   {
    "wk": "10",
@@ -310,7 +310,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -478,31 +479,31 @@
   }
  ],
  "scouting": {
-  "title": "Toledo Rockets",
+  "title": "Central Michigan Chippewas",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 6:00 PM ET · Savage Arena"
+    "Wed, Dec 9 · 7:00 PM ET · McGuirk Arena"
    ],
    [
     "Record",
-    "4-4 · T-1st in MAC (1-0 conference)"
+    "4-5 · T-11th in MAC (0-2 conference)"
    ],
    [
     "Last game",
-    "W 85-82 at Ohio"
+    "L 77-91 vs. Ohio"
    ],
    [
     "Streak",
-    "W1"
+    "L5"
    ],
    [
     "Offense",
-    "74.6 points per game (242nd of 365)"
+    "78.9 points per game (159th of 365)"
    ],
    [
     "Defense",
-    "77.2 points allowed per game (282nd of 365)"
+    "80.8 points allowed per game (331st of 365)"
    ]
   ],
   "keys": [],
@@ -515,27 +516,27 @@
  },
  "teamStats": [
   {
-   "v": "77.6",
+   "v": "77.0",
    "k": "Points per game",
-   "rank": 184,
+   "rank": 193,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "621 points in 8 games"
+   "d": "693 points in 9 games"
   },
   {
-   "v": "69.1",
+   "v": "67.7",
    "k": "Points allowed per game",
-   "rank": 113,
+   "rank": 86,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "553 allowed"
+   "d": "609 allowed"
   },
   {
-   "v": "+68",
+   "v": "+84",
    "k": "Point differential",
-   "rank": 158,
+   "rank": 129,
    "of": 365,
    "tie": true,
    "lowIsGood": false

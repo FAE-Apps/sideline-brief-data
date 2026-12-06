@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "WMU",
   "name": "Western Michigan Broncos",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-1",
- "divisionPlace": "T-1st in MAC (1-0 conference)",
- "streak": "W7",
+ "record": "7-2",
+ "divisionPlace": "T-3rd in MAC (1-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Bowling Green",
-  "opponentRecord": "4-4",
+  "week": "Game 10",
+  "opponent": "Massachusetts",
+  "opponentRecord": "4-3",
   "home": false,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Stroh Center",
+  "kickoffISO": "2026-12-10T00:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Mullins Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 75-64 vs. Buffalo",
-     "body": "Western Michigan beat Buffalo 75-64 at home (Wed, Dec 2). That puts them at 7-1, T-1st in MAC (1-0 conference).",
+     "tag": "new",
+     "title": "Loss, 64-84 at Bowling Green",
+     "body": "Western Michigan lost to Bowling Green 64-84 on the road (Sat, Dec 5). That puts them at 7-2, T-3rd in MAC (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Bowling Green",
-     "body": "Game 9: at Bowling Green (4-4), Sat, Dec 5 at 2:00 PM ET, Stroh Center.",
+     "title": "Up next: at Massachusetts",
+     "body": "Game 10: at Massachusetts (4-3), Wed, Dec 9 at 7:00 PM ET, Mullins Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "WMU Stumbles in First MAC Road Tilt at Bowling Green",
+     "body": "From the Western Michigan athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Western Michigan athletics",
+       "url": "https://wmubroncos.com/news/2026/12/5/mens-basketball-wmu-stumbles-in-first-mac-road-tilt-at-bowling-green.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Men's Basketball Gears Up for First MAC Road Trip at BGSU",
@@ -106,23 +117,9 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Miami (OH) RedHawks",
-   "abbr": "MOH",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Western Michigan Broncos",
-   "abbr": "WMU",
-   "w": 1,
-   "l": 0,
-   "me": true
-  },
-  {
-   "team": "Eastern Michigan Eagles",
-   "abbr": "EMU",
-   "w": 1,
+   "team": "Kent State Golden Flashes",
+   "abbr": "KENT",
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -134,17 +131,59 @@
    "me": false
   },
   {
-   "team": "Kent State Golden Flashes",
-   "abbr": "KENT",
+   "team": "Miami (OH) RedHawks",
+   "abbr": "MOH",
    "w": 1,
-   "l": 0,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Western Michigan Broncos",
+   "abbr": "WMU",
+   "w": 1,
+   "l": 1,
+   "me": true
+  },
+  {
+   "team": "Eastern Michigan Eagles",
+   "abbr": "EMU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Ohio Bobcats",
+   "abbr": "OHIO",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Bowling Green Falcons",
+   "abbr": "BGSU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Buffalo Bulls",
+   "abbr": "BUF",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
    "team": "Toledo Rockets",
    "abbr": "TOL",
    "w": 1,
-   "l": 0,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Ball State Cardinals",
+   "abbr": "BALL",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
@@ -155,38 +194,10 @@
    "me": false
   },
   {
-   "team": "Ohio Bobcats",
-   "abbr": "OHIO",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Central Michigan Chippewas",
    "abbr": "CMU",
    "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Bowling Green Falcons",
-   "abbr": "BGSU",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Buffalo Bulls",
-   "abbr": "BUF",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Ball State Cardinals",
-   "abbr": "BALL",
-   "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -278,8 +289,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "64-84"
   },
   {
    "wk": "10",
@@ -288,7 +299,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -465,31 +477,31 @@
   }
  ],
  "scouting": {
-  "title": "Bowling Green Falcons",
+  "title": "Massachusetts Minutemen",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:00 PM ET · Stroh Center"
+    "Wed, Dec 9 · 7:00 PM ET · Mullins Center"
    ],
    [
     "Record",
-    "4-4 · T-7th in MAC (0-1 conference)"
+    "4-3 · T-11th in MAC (0-1 conference)"
    ],
    [
     "Last game",
-    "L 74-82 at Kent State"
+    "L 64-68 at Eastern Michigan"
    ],
    [
     "Streak",
-    "L2"
+    "L1"
    ],
    [
     "Offense",
-    "77.8 points per game (180th of 365)"
+    "69.0 points per game (316th of 365)"
    ],
    [
     "Defense",
-    "78.9 points allowed per game (307th of 365)"
+    "64.3 points allowed per game (35th of 365)"
    ]
   ],
   "keys": [],
@@ -502,29 +514,29 @@
  },
  "teamStats": [
   {
-   "v": "81.0",
+   "v": "79.1",
    "k": "Points per game",
-   "rank": 121,
+   "rank": 155,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "648 points in 8 games"
+   "d": "712 points in 9 games"
   },
   {
-   "v": "60.6",
+   "v": "63.2",
    "k": "Points allowed per game",
-   "rank": 10,
+   "rank": 24,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "485 allowed"
+   "d": "569 allowed"
   },
   {
-   "v": "+163",
+   "v": "+143",
    "k": "Point differential",
-   "rank": 32,
+   "rank": 49,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

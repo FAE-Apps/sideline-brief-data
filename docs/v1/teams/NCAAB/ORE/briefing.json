@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "ORE",
   "name": "Oregon Ducks",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-4",
- "divisionPlace": "T-8th in Big Ten (0-1 conference)",
- "streak": "L1",
+ "record": "4-5",
+ "divisionPlace": "T-8th in Big Ten (0-2 conference)",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "No. 22 USC",
-  "opponentRecord": "8-1",
+  "week": "Game 10",
+  "opponent": "Western Oregon",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-05T21:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "4:00 PM ET",
+  "kickoffISO": "2026-12-10T02:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "9:00 PM ET",
   "venue": "Matthew Knight Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 73-88 at UCLA",
-     "body": "Oregon lost to No. 14 UCLA 73-88 on the road (Tue, Dec 1). That puts them at 4-4, T-8th in Big Ten (0-1 conference).",
+     "tag": "new",
+     "title": "Loss, 75-81 vs. USC",
+     "body": "Oregon lost to No. 22 USC 75-81 at home (Sat, Dec 5). That puts them at 4-5, T-8th in Big Ten (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. USC",
-     "body": "Game 9: vs. No. 22 USC (8-1), Sat, Dec 5 at 4:00 PM ET, Matthew Knight Arena.",
+     "title": "Up next: vs. Western Oregon",
+     "body": "Game 10: vs. Western Oregon, Wed, Dec 9 at 9:00 PM ET, Matthew Knight Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Ducks' Late Rally Falls Short Against No. 22 USC",
+     "body": "From the Oregon athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Oregon athletics",
+       "url": "https://goducks.com/news/2026/12/5/mens-basketball-ducks-late-rally-falls-short-against-no-22-usc"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Ducks Host No. 22 USC Saturday",
@@ -113,15 +124,15 @@
    "me": false
   },
   {
-   "team": "UCLA Bruins",
-   "abbr": "UCLA",
-   "w": 1,
+   "team": "USC Trojans",
+   "abbr": "USC",
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
-   "team": "USC Trojans",
-   "abbr": "USC",
+   "team": "UCLA Bruins",
+   "abbr": "UCLA",
    "w": 1,
    "l": 0,
    "me": false
@@ -183,15 +194,15 @@
    "me": false
   },
   {
-   "team": "Washington Huskies",
-   "abbr": "WASH",
+   "team": "Rutgers Scarlet Knights",
+   "abbr": "RUTG",
    "w": 0,
    "l": 1,
    "me": false
   },
   {
-   "team": "Rutgers Scarlet Knights",
-   "abbr": "RUTG",
+   "team": "Washington Huskies",
+   "abbr": "WASH",
    "w": 0,
    "l": 1,
    "me": false
@@ -211,18 +222,18 @@
    "me": false
   },
   {
-   "team": "Oregon Ducks",
-   "abbr": "ORE",
-   "w": 0,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Purdue Boilermakers",
    "abbr": "PUR",
    "w": 0,
    "l": 1,
    "me": false
+  },
+  {
+   "team": "Oregon Ducks",
+   "abbr": "ORE",
+   "w": 0,
+   "l": 2,
+   "me": true
   },
   {
    "team": "Maryland Terrapins",
@@ -320,8 +331,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "75-81"
   },
   {
    "wk": "10",
@@ -330,7 +341,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -530,71 +542,32 @@
    "time": "10:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "USC Trojans",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 5 · 4:00 PM ET · Matthew Knight Arena"
-   ],
-   [
-    "Record",
-    "8-1 · T-1st in Big Ten (1-0 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 22 in the AP Top 25"
-   ],
-   [
-    "Last game",
-    "W 77-72 vs. Washington"
-   ],
-   [
-    "Streak",
-    "W1"
-   ],
-   [
-    "Offense",
-    "87.4 points per game (31st of 365)"
-   ],
-   [
-    "Defense",
-    "65.1 points allowed per game (42nd of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "81.9",
+   "v": "81.1",
    "k": "Points per game",
-   "rank": 107,
+   "rank": 120,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "655 points in 8 games"
+   "d": "730 points in 9 games"
   },
   {
-   "v": "75.1",
+   "v": "75.8",
    "k": "Points allowed per game",
-   "rank": 239,
+   "rank": 257,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "601 allowed"
+   "d": "682 allowed"
   },
   {
-   "v": "+54",
+   "v": "+48",
    "k": "Point differential",
-   "rank": 180,
+   "rank": 192,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

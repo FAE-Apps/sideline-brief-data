@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "TNTC",
   "name": "Tennessee Tech Golden Eagles",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-2",
- "divisionPlace": "T-4th in SoCon (0-0 conference)",
- "streak": "W6",
+ "record": "9-2",
+ "divisionPlace": "T-1st in SoCon (1-0 conference)",
+ "streak": "W7",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Samford",
-  "opponentRecord": "6-2",
+  "week": "Game 12",
+  "opponent": "Welch",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-05T22:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "5:00 PM ET",
+  "kickoffISO": "2026-12-08T00:30:00Z",
+  "dateLabel": "Mon, Dec 7",
+  "timeLabel": "7:30 PM ET",
   "venue": "Hooper Eblen Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 81-73 at Middle Tennessee",
-     "body": "Tennessee Tech beat Middle Tennessee 81-73 on the road (Tue, Dec 1). That puts them at 8-2, T-4th in SoCon (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 108-101 vs. Samford",
+     "body": "Tennessee Tech beat Samford 108-101 at home (Sat, Dec 5). That puts them at 9-2, T-1st in SoCon (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Samford",
-     "body": "Game 11: vs. Samford (6-2), Sat, Dec 5 at 5:00 PM ET, Hooper Eblen Center.",
+     "title": "Up next: vs. Welch",
+     "body": "Game 12: vs. Welch, Mon, Dec 7 at 7:30 PM ET, Hooper Eblen Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,8 +57,29 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Tennessee Tech Golden Eagles",
+   "abbr": "TNTC",
+   "w": 1,
+   "l": 0,
+   "me": true
+  },
+  {
+   "team": "Furman Paladins",
+   "abbr": "FUR",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "East Tennessee State Buccaneers",
    "abbr": "ETSU",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Mercer Bears",
+   "abbr": "MER",
    "w": 1,
    "l": 0,
    "me": false
@@ -78,36 +99,15 @@
    "me": false
   },
   {
-   "team": "Tennessee Tech Golden Eagles",
-   "abbr": "TNTC",
-   "w": 0,
-   "l": 0,
-   "me": true
-  },
-  {
-   "team": "Furman Paladins",
-   "abbr": "FUR",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Samford Bulldogs",
    "abbr": "SAM",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Chattanooga Mocs",
    "abbr": "UTC",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Mercer Bears",
-   "abbr": "MER",
    "w": 0,
    "l": 0,
    "me": false
@@ -123,14 +123,14 @@
    "team": "Wofford Terriers",
    "abbr": "WOF",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "UNC Greensboro Spartans",
    "abbr": "UNCG",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -242,8 +242,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 5",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "108-101"
   },
   {
    "wk": "12",
@@ -252,7 +252,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Mon, Dec 7",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -419,65 +420,30 @@
    "time": "7:30 PM ET"
   }
  ],
- "scouting": {
-  "title": "Samford Bulldogs",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 5 · 5:00 PM ET · Hooper Eblen Center"
-   ],
-   [
-    "Record",
-    "6-2 · T-4th in SoCon (0-0 conference)"
-   ],
-   [
-    "Last game",
-    "W 85-83 at UAB"
-   ],
-   [
-    "Streak",
-    "W5"
-   ],
-   [
-    "Offense",
-    "83.9 points per game (75th of 365)"
-   ],
-   [
-    "Defense",
-    "75.5 points allowed per game (249th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "96.4",
+   "v": "97.5",
    "k": "Points per game",
    "rank": 3,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "964 points in 10 games"
+   "d": "1072 points in 11 games"
   },
   {
-   "v": "76.8",
+   "v": "79.0",
    "k": "Points allowed per game",
-   "rank": 271,
+   "rank": 311,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "768 allowed"
+   "d": "869 allowed"
   },
   {
-   "v": "+196",
+   "v": "+203",
    "k": "Point differential",
-   "rank": 14,
+   "rank": 15,
    "of": 365,
    "tie": false,
    "lowIsGood": false

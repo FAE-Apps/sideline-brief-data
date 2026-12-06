@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "HCU",
   "name": "Houston Christian Huskies",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-1",
- "divisionPlace": "T-2nd in Southland (0-0 conference)",
- "streak": "W3",
+ "record": "7-2",
+ "divisionPlace": "T-5th in Southland (0-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "McNeese",
-  "opponentRecord": "4-2",
+  "week": "Game 10",
+  "opponent": "SE Louisiana",
+  "opponentRecord": "4-5",
   "home": false,
-  "kickoffISO": "2026-12-05T22:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "5:00 PM ET",
-  "venue": "Legacy Center",
+  "kickoffISO": "2026-12-08T00:00:00Z",
+  "dateLabel": "Mon, Dec 7",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Pride Roofing University Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 68-63 at Louisiana",
-     "body": "Houston Christian beat Louisiana 68-63 on the road (Wed, Dec 2). That puts them at 7-1, T-2nd in Southland (0-0 conference).",
+     "tag": "new",
+     "title": "Loss, 72-92 at McNeese",
+     "body": "Houston Christian lost to McNeese 72-92 on the road (Sat, Dec 5). That puts them at 7-2, T-5th in Southland (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at McNeese",
-     "body": "Game 9: at McNeese (4-2), Sat, Dec 5 at 5:00 PM ET, Legacy Center.",
+     "title": "Up next: at SE Louisiana",
+     "body": "Game 10: at SE Louisiana (4-5), Mon, Dec 7 at 7:00 PM ET, Pride Roofing University Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "MBB: Winning streak snapped as HCU drops SLC opener at McNeese",
+     "body": "From the Houston Christian athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Houston Christian athletics",
+       "url": "https://hcuhuskies.com/news/2026/12/5/mens-basketball-mbb-winning-streak-snapped-as-hcu-drops-slc-opener-at-mcneese.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "MBB: HCU opens SLC play at three-time defending champ McNeese on Saturday",
@@ -117,8 +128,29 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "McNeese Cowboys",
+   "abbr": "MCN",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "UT Rio Grande Valley Vaqueros",
    "abbr": "RGV",
+   "w": 2,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "SE Louisiana Lions",
+   "abbr": "SELA",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Texas A&M-Corpus Christi Islanders",
+   "abbr": "AMCC",
    "w": 1,
    "l": 0,
    "me": false
@@ -127,7 +159,7 @@
    "team": "Houston Christian Huskies",
    "abbr": "HCU",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": true
   },
   {
@@ -145,22 +177,8 @@
    "me": false
   },
   {
-   "team": "McNeese Cowboys",
-   "abbr": "MCN",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "East Texas A&M Lions",
    "abbr": "ETAM",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "New Orleans Privateers",
-   "abbr": "UNO",
    "w": 0,
    "l": 0,
    "me": false
@@ -173,31 +191,24 @@
    "me": false
   },
   {
-   "team": "SE Louisiana Lions",
-   "abbr": "SELA",
+   "team": "New Orleans Privateers",
+   "abbr": "UNO",
    "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Texas A&M-Corpus Christi Islanders",
-   "abbr": "AMCC",
-   "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Nicholls Colonels",
    "abbr": "NICH",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Incarnate Word Cardinals",
    "abbr": "UIW",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   }
  ],
@@ -289,8 +300,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "72-92"
   },
   {
    "wk": "10",
@@ -299,7 +310,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Mon, Dec 7",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -493,31 +505,31 @@
   }
  ],
  "scouting": {
-  "title": "McNeese Cowboys",
+  "title": "SE Louisiana Lions",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 5:00 PM ET · Legacy Center"
+    "Mon, Dec 7 · 7:00 PM ET · Pride Roofing University Center"
    ],
    [
     "Record",
-    "4-2 · T-2nd in Southland (0-0 conference)"
+    "4-5 · T-1st in Southland (1-0 conference)"
    ],
    [
     "Last game",
-    "W 86-64 vs. Champion Christian"
+    "W 68-63 vs. Incarnate Word"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "85.0 points per game (60th of 365)"
+    "65.9 points per game (339th of 365)"
    ],
    [
     "Defense",
-    "75.0 points allowed per game (238th of 365)"
+    "81.3 points allowed per game (334th of 365)"
    ]
   ],
   "keys": [],
@@ -530,29 +542,29 @@
  },
  "teamStats": [
   {
-   "v": "86.0",
+   "v": "84.4",
    "k": "Points per game",
-   "rank": 45,
+   "rank": 63,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "688 points in 8 games"
+   "d": "760 points in 9 games"
   },
   {
-   "v": "66.6",
+   "v": "69.4",
    "k": "Points allowed per game",
-   "rank": 64,
+   "rank": 114,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "533 allowed"
+   "d": "625 allowed"
   },
   {
-   "v": "+155",
+   "v": "+135",
    "k": "Point differential",
-   "rank": 37,
+   "rank": 56,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

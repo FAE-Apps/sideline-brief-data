@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "BELL",
   "name": "Bellarmine Knights",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-6",
- "divisionPlace": "3rd in ASUN by overall record",
- "streak": "W1",
+ "record": "6-6",
+ "divisionPlace": "T-2nd in ASUN by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Eastern Illinois",
-  "opponentRecord": "2-8",
+  "week": "Game 13",
+  "opponent": "Spalding",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
+  "kickoffISO": "2026-12-11T00:00:00Z",
+  "dateLabel": "Thu, Dec 10",
+  "timeLabel": "7:00 PM ET",
   "venue": "Knights Hall",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 58-51 at Morehead State",
-     "body": "Bellarmine beat Morehead State 58-51 on the road (Wed, Dec 2). That puts them at 5-6, 3rd in ASUN by overall record.",
+     "tag": "new",
+     "title": "Win, 79-71 vs. Eastern Illinois",
+     "body": "Bellarmine beat Eastern Illinois 79-71 at home (Sat, Dec 5). That puts them at 6-6, T-2nd in ASUN by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Eastern Illinois",
-     "body": "Game 12: vs. Eastern Illinois (2-8), Sat, Dec 5 at 2:00 PM ET, Knights Hall.",
+     "title": "Up next: vs. Spalding",
+     "body": "Game 13: vs. Spalding, Thu, Dec 10 at 7:00 PM ET, Knights Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Men's basketball tops Eastern Illinois 79-71 in return to Knights Hall",
+     "body": "From the Bellarmine athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Bellarmine athletics",
+       "url": "https://athletics.bellarmine.edu/news/2026/12/5/mens-basketball-mens-basketball-tops-eastern-illinois-79-71-in-return-to-knights-hall.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Men's basketball returns home for Saturday clash with Eastern Illinois",
@@ -97,9 +108,16 @@
   {
    "team": "North Florida Ospreys",
    "abbr": "UNF",
-   "w": 5,
+   "w": 6,
    "l": 5,
    "me": false
+  },
+  {
+   "team": "Bellarmine Knights",
+   "abbr": "BELL",
+   "w": 6,
+   "l": 6,
+   "me": true
   },
   {
    "team": "Queens University Royals",
@@ -107,13 +125,6 @@
    "w": 5,
    "l": 5,
    "me": false
-  },
-  {
-   "team": "Bellarmine Knights",
-   "abbr": "BELL",
-   "w": 5,
-   "l": 6,
-   "me": true
   },
   {
    "team": "Florida Gulf Coast Eagles",
@@ -125,6 +136,13 @@
   {
    "team": "Lipscomb Bisons",
    "abbr": "LIP",
+   "w": 5,
+   "l": 7,
+   "me": false
+  },
+  {
+   "team": "West Florida Argonauts",
+   "abbr": "WEST",
    "w": 4,
    "l": 7,
    "me": false
@@ -133,19 +151,12 @@
    "team": "Jacksonville Dolphins",
    "abbr": "JAX",
    "w": 3,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
    "team": "Stetson Hatters",
    "abbr": "STET",
-   "w": 3,
-   "l": 6,
-   "me": false
-  },
-  {
-   "team": "West Florida Argonauts",
-   "abbr": "WEST",
    "w": 3,
    "l": 7,
    "me": false
@@ -269,8 +280,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "79-71"
   },
   {
    "wk": "13",
@@ -279,7 +290,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -436,67 +448,32 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "Eastern Illinois Panthers",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 5 · 2:00 PM ET · Knights Hall"
-   ],
-   [
-    "Record",
-    "2-8 · T-7th in OVC by overall record"
-   ],
-   [
-    "Last game",
-    "L 57-74 vs. Illinois State"
-   ],
-   [
-    "Streak",
-    "L2"
-   ],
-   [
-    "Offense",
-    "66.0 points per game (334th of 365)"
-   ],
-   [
-    "Defense",
-    "82.8 points allowed per game (341st of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "68.4",
+   "v": "69.2",
    "k": "Points per game",
-   "rank": 320,
+   "rank": 313,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "752 points in 11 games"
+   "d": "831 points in 12 games"
   },
   {
-   "v": "75.7",
+   "v": "75.3",
    "k": "Points allowed per game",
-   "rank": 256,
+   "rank": 245,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "833 allowed"
+   "d": "904 allowed"
   },
   {
-   "v": "-81",
+   "v": "-73",
    "k": "Point differential",
-   "rank": 331,
+   "rank": 327,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:25:22Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:25 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "ILST",
   "name": "Illinois State Redbirds",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-4",
+ "record": "5-5",
  "divisionPlace": "T-2nd in MVC (0-0 conference)",
- "streak": "W2",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Chicago State",
-  "opponentRecord": "3-8",
-  "home": false,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Jones Convocation Center",
+  "week": "Game 11",
+  "opponent": "Long Beach State",
+  "opponentRecord": "3-5",
+  "home": true,
+  "kickoffISO": "2026-12-11T00:00:00Z",
+  "dateLabel": "Thu, Dec 10",
+  "timeLabel": "7:00 PM ET",
+  "venue": "CEFCU Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 74-57 at Eastern Illinois",
-     "body": "Illinois State beat Eastern Illinois 74-57 on the road (Wed, Dec 2). That puts them at 5-4, T-2nd in MVC (0-0 conference).",
+     "tag": "new",
+     "title": "Loss, 54-63 at Chicago State",
+     "body": "Illinois State lost to Chicago State 54-63 on the road (Sat, Dec 5). That puts them at 5-5, T-2nd in MVC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Chicago State",
-     "body": "Game 10: at Chicago State (3-8), Sat, Dec 5 at 2:00 PM ET, Jones Convocation Center.",
+     "title": "Up next: vs. Long Beach State",
+     "body": "Game 11: vs. Long Beach State (3-5), Thu, Dec 10 at 7:00 PM ET, CEFCU Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Redbirds Fall in Chicago",
+     "body": "From the Illinois State athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Illinois State athletics",
+       "url": "https://goredbirds.com/news/2026/12/5/mens-basketball-redbirds-fall-in-chicago.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Redbirds Close Road Swing with Game at Chicago State",
@@ -127,20 +138,6 @@
    "me": false
   },
   {
-   "team": "Illinois State Redbirds",
-   "abbr": "ILST",
-   "w": 0,
-   "l": 0,
-   "me": true
-  },
-  {
-   "team": "Drake Bulldogs",
-   "abbr": "DRKE",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Belmont Bruins",
    "abbr": "BEL",
    "w": 0,
@@ -157,6 +154,20 @@
   {
    "team": "Evansville Purple Aces",
    "abbr": "EVAN",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Illinois State Redbirds",
+   "abbr": "ILST",
+   "w": 0,
+   "l": 0,
+   "me": true
+  },
+  {
+   "team": "Drake Bulldogs",
+   "abbr": "DRKE",
    "w": 0,
    "l": 0,
    "me": false
@@ -281,8 +292,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "54-63"
   },
   {
    "wk": "11",
@@ -291,7 +302,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -465,31 +477,31 @@
   }
  ],
  "scouting": {
-  "title": "Chicago State Cougars",
+  "title": "Long Beach State Beach",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:00 PM ET · Jones Convocation Center"
+    "Thu, Dec 10 · 7:00 PM ET · CEFCU Arena"
    ],
    [
     "Record",
-    "3-8 · 7th in NEC by overall record"
+    "3-5 · T-1st in Big West (1-0 conference)"
    ],
    [
     "Last game",
-    "L 53-89 at Murray State"
+    "W 80-68 vs. Utah Valley"
    ],
    [
     "Streak",
-    "L2"
+    "W2"
    ],
    [
     "Offense",
-    "63.1 points per game (353rd of 365)"
+    "70.2 points per game (298th of 365)"
    ],
    [
     "Defense",
-    "79.0 points allowed per game (311th of 365)"
+    "78.8 points allowed per game (304th of 365)"
    ]
   ],
   "keys": [],
@@ -502,27 +514,27 @@
  },
  "teamStats": [
   {
-   "v": "86.2",
+   "v": "83.0",
    "k": "Points per game",
-   "rank": 43,
+   "rank": 78,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "776 points in 9 games"
+   "d": "830 points in 10 games"
   },
   {
-   "v": "70.7",
+   "v": "69.9",
    "k": "Points allowed per game",
-   "rank": 148,
+   "rank": 128,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "636 allowed"
+   "d": "699 allowed"
   },
   {
-   "v": "+140",
+   "v": "+131",
    "k": "Point differential",
-   "rank": 52,
+   "rank": 63,
    "of": 365,
    "tie": true,
    "lowIsGood": false

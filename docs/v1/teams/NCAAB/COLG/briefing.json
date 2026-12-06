@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "COLG",
   "name": "Colgate Raiders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-4",
- "divisionPlace": "3rd in Patriot by overall record",
- "streak": "W5",
+ "record": "6-4",
+ "divisionPlace": "T-2nd in Patriot by overall record",
+ "streak": "W6",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Cornell",
-  "opponentRecord": "6-3",
-  "home": true,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Cotterell Court",
+  "week": "Game 11",
+  "opponent": "Syracuse",
+  "opponentRecord": "6-2",
+  "home": false,
+  "kickoffISO": "2026-12-09T00:00:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "7:00 PM ET",
+  "venue": "JMA Wireless Dome",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 61-54 vs. Merrimack",
-     "body": "Colgate beat Merrimack 61-54 on a neutral site (Sun, Nov 29). That puts them at 5-4, 3rd in Patriot by overall record.",
+     "tag": "new",
+     "title": "Win, 82-74 vs. Cornell",
+     "body": "Colgate beat Cornell 82-74 at home (Sat, Dec 5). That puts them at 6-4, T-2nd in Patriot by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Cornell",
-     "body": "Game 10: vs. Cornell (6-3), Sat, Dec 5 at 2:00 PM ET, Cotterell Court.",
+     "title": "Up next: at Syracuse",
+     "body": "Game 11: at Syracuse (6-2), Tue, Dec 8 at 7:00 PM ET, JMA Wireless Dome.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -59,7 +59,7 @@
   {
    "team": "Boston University Terriers",
    "abbr": "BU",
-   "w": 6,
+   "w": 7,
    "l": 3,
    "me": false
   },
@@ -73,21 +73,21 @@
   {
    "team": "Colgate Raiders",
    "abbr": "COLG",
-   "w": 5,
+   "w": 6,
    "l": 4,
    "me": true
   },
   {
-   "team": "Navy Midshipmen",
-   "abbr": "NAVY",
+   "team": "Lehigh Mountain Hawks",
+   "abbr": "LEH",
    "w": 6,
    "l": 5,
    "me": false
   },
   {
-   "team": "Lehigh Mountain Hawks",
-   "abbr": "LEH",
-   "w": 5,
+   "team": "Navy Midshipmen",
+   "abbr": "NAVY",
+   "w": 6,
    "l": 5,
    "me": false
   },
@@ -113,15 +113,15 @@
    "me": false
   },
   {
-   "team": "Holy Cross Crusaders",
-   "abbr": "HC",
-   "w": 1,
+   "team": "Bucknell Bison",
+   "abbr": "BUCK",
+   "w": 2,
    "l": 9,
    "me": false
   },
   {
-   "team": "Bucknell Bison",
-   "abbr": "BUCK",
+   "team": "Holy Cross Crusaders",
+   "abbr": "HC",
    "w": 1,
    "l": 9,
    "me": false
@@ -225,8 +225,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "82-74"
   },
   {
    "wk": "11",
@@ -235,7 +235,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -411,19 +412,19 @@
   }
  ],
  "scouting": {
-  "title": "Cornell Big Red",
+  "title": "Syracuse Orange",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:00 PM ET · Cotterell Court"
+    "Tue, Dec 8 · 7:00 PM ET · JMA Wireless Dome"
    ],
    [
     "Record",
-    "6-3 · 3rd in Ivy by overall record"
+    "6-2 · 10th in ACC by overall record"
    ],
    [
     "Last game",
-    "W 92-81 at Long Island University"
+    "W 66-62 at Oklahoma"
    ],
    [
     "Streak",
@@ -431,11 +432,11 @@
    ],
    [
     "Offense",
-    "82.8 points per game (91st of 365)"
+    "79.1 points per game (154th of 365)"
    ],
    [
     "Defense",
-    "73.1 points allowed per game (203rd of 365)"
+    "68.4 points allowed per game (99th of 365)"
    ]
   ],
   "keys": [],
@@ -448,27 +449,27 @@
  },
  "teamStats": [
   {
-   "v": "73.6",
+   "v": "74.4",
    "k": "Points per game",
-   "rank": 260,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "662 points in 9 games"
-  },
-  {
-   "v": "65.2",
-   "k": "Points allowed per game",
-   "rank": 44,
+   "rank": 245,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "587 allowed"
+   "lowIsGood": false,
+   "d": "744 points in 10 games"
   },
   {
-   "v": "+75",
+   "v": "66.1",
+   "k": "Points allowed per game",
+   "rank": 56,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "661 allowed"
+  },
+  {
+   "v": "+83",
    "k": "Point differential",
-   "rank": 145,
+   "rank": 131,
    "of": 365,
    "tie": true,
    "lowIsGood": false

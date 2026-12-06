@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "PRST",
   "name": "Portland State Vikings",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
- "divisionPlace": "T-1st in Big Sky (1-0 conference)",
- "streak": "W3",
+ "record": "7-4",
+ "divisionPlace": "T-1st in Big Sky (2-0 conference)",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Idaho",
-  "opponentRecord": "4-5",
+  "week": "Game 12",
+  "opponent": "Evergreen State",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-05T22:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "5:00 PM ET",
+  "kickoffISO": "2026-12-09T03:00:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "10:00 PM ET",
   "venue": "Viking Pavilion",
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Win, 86-71 vs. Eastern Washington",
-     "body": "Portland State beat Eastern Washington 86-71 at home (Thu, Dec 3). That puts them at 6-4, T-1st in Big Sky (1-0 conference).",
+     "title": "Win, 78-71 vs. Idaho",
+     "body": "Portland State beat Idaho 78-71 at home (Sat, Dec 5). That puts them at 7-4, T-1st in Big Sky (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Idaho",
-     "body": "Game 11: vs. Idaho (4-5), Sat, Dec 5 at 5:00 PM ET, Viking Pavilion.",
+     "title": "Up next: vs. Evergreen State",
+     "body": "Game 12: vs. Evergreen State, Tue, Dec 8 at 10:00 PM ET, Viking Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "title": "Reigning Regular-Season Champ Meets Tourney Champ as Vikings Host Idaho Saturday",
      "body": "From the Portland State athletics site · Fri, Dec 4. Tap the source to read it there.",
      "sources": [
@@ -119,14 +119,14 @@
   {
    "team": "Portland State Vikings",
    "abbr": "PRST",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": true
   },
   {
    "team": "Northern Colorado Bears",
    "abbr": "UNCO",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -162,7 +162,7 @@
    "team": "Idaho Vandals",
    "abbr": "IDHO",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -180,17 +180,17 @@
    "me": false
   },
   {
-   "team": "Eastern Washington Eagles",
-   "abbr": "EWU",
+   "team": "Weber State Wildcats",
+   "abbr": "WEB",
    "w": 0,
    "l": 1,
    "me": false
   },
   {
-   "team": "Weber State Wildcats",
-   "abbr": "WEB",
+   "team": "Eastern Washington Eagles",
+   "abbr": "EWU",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -302,8 +302,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 5",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "78-71"
   },
   {
    "wk": "12",
@@ -312,7 +312,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 8",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -483,67 +484,32 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "Idaho Vandals",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 5 · 5:00 PM ET · Viking Pavilion"
-   ],
-   [
-    "Record",
-    "4-5 · T-6th in Big Sky (0-1 conference)"
-   ],
-   [
-    "Last game",
-    "L 74-76 at Northern Colorado"
-   ],
-   [
-    "Streak",
-    "L2"
-   ],
-   [
-    "Offense",
-    "80.8 points per game (128th of 365)"
-   ],
-   [
-    "Defense",
-    "72.2 points allowed per game (179th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "85.4",
+   "v": "84.7",
    "k": "Points per game",
-   "rank": 54,
+   "rank": 61,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "854 points in 10 games"
+   "d": "932 points in 11 games"
   },
   {
-   "v": "73.6",
+   "v": "73.4",
    "k": "Points allowed per game",
-   "rank": 208,
+   "rank": 209,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "736 allowed"
+   "d": "807 allowed"
   },
   {
-   "v": "+118",
+   "v": "+125",
    "k": "Point differential",
-   "rank": 76,
+   "rank": 68,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

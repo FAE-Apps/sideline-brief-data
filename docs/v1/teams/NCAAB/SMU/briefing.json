@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "SMU",
   "name": "SMU Mustangs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-2",
- "divisionPlace": "T-6th in ACC by overall record",
- "streak": "W1",
+ "record": "8-2",
+ "divisionPlace": "T-4th in ACC by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "DePaul",
-  "opponentRecord": "7-1",
-  "home": false,
-  "kickoffISO": "2026-12-05T22:30:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "5:30 PM ET",
-  "venue": "Wintrust Arena",
+  "week": "Game 11",
+  "opponent": "UTSA",
+  "opponentRecord": "4-5",
+  "home": true,
+  "kickoffISO": "2026-12-09T01:00:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Moody Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 98-92 vs. Stephen F. Austin",
-     "body": "SMU beat Stephen F. Austin 98-92 at home (Tue, Dec 1). That puts them at 7-2, T-6th in ACC by overall record.",
+     "tag": "new",
+     "title": "Win, 61-57 at DePaul",
+     "body": "SMU beat DePaul 61-57 on the road (Sat, Dec 5). That puts them at 8-2, T-4th in ACC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at DePaul",
-     "body": "Game 10: at DePaul (7-1), Sat, Dec 5 at 5:30 PM ET, Wintrust Arena.",
+     "title": "Up next: vs. UTSA",
+     "body": "Game 11: vs. UTSA (4-5), Tue, Dec 8 at 8:00 PM ET, Moody Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Mustangs Win Road Game At DePaul, 61-57",
+     "body": "From the SMU athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "SMU athletics",
+       "url": "https://smumustangs.com/news/2026/12/5/mens-basketball-mustangs-win-road-game-at-depaul-61-57"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "SMU (7-2) at DePaul (7-1) | Saturday 4:30pm | TNT",
@@ -97,7 +108,7 @@
   {
    "team": "Pittsburgh Panthers",
    "abbr": "PITT",
-   "w": 9,
+   "w": 10,
    "l": 0,
    "me": false
   },
@@ -109,6 +120,13 @@
    "me": false
   },
   {
+   "team": "Miami Hurricanes",
+   "abbr": "MIA",
+   "w": 9,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Florida State Seminoles",
    "abbr": "FSU",
    "w": 8,
@@ -116,18 +134,11 @@
    "me": false
   },
   {
-   "team": "Miami Hurricanes",
-   "abbr": "MIA",
+   "team": "SMU Mustangs",
+   "abbr": "SMU",
    "w": 8,
    "l": 2,
-   "me": false
-  },
-  {
-   "team": "Notre Dame Fighting Irish",
-   "abbr": "ND",
-   "w": 8,
-   "l": 2,
-   "me": false
+   "me": true
   },
   {
    "team": "California Golden Bears",
@@ -151,20 +162,6 @@
    "me": false
   },
   {
-   "team": "SMU Mustangs",
-   "abbr": "SMU",
-   "w": 7,
-   "l": 2,
-   "me": true
-  },
-  {
-   "team": "Virginia Tech Hokies",
-   "abbr": "VT",
-   "w": 7,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "Boston College Eagles",
    "abbr": "BC",
    "w": 7,
@@ -179,8 +176,22 @@
    "me": false
   },
   {
+   "team": "Notre Dame Fighting Irish",
+   "abbr": "ND",
+   "w": 8,
+   "l": 3,
+   "me": false
+  },
+  {
    "team": "Louisville Cardinals",
    "abbr": "LOU",
+   "w": 7,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "Virginia Tech Hokies",
+   "abbr": "VT",
    "w": 7,
    "l": 3,
    "me": false
@@ -319,8 +330,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "5:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "61-57"
   },
   {
    "wk": "11",
@@ -329,7 +340,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -522,31 +534,31 @@
   }
  ],
  "scouting": {
-  "title": "DePaul Blue Demons",
+  "title": "UTSA Roadrunners",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 5:30 PM ET · Wintrust Arena"
+    "Tue, Dec 8 · 8:00 PM ET · Moody Coliseum"
    ],
    [
     "Record",
-    "7-1 · 3rd in Big East by overall record"
+    "4-5 · T-11th in American by overall record"
    ],
    [
     "Last game",
-    "W 102-75 vs. North Alabama"
+    "L 65-75 at South Alabama"
    ],
    [
     "Streak",
-    "W1"
+    "L3"
    ],
    [
     "Offense",
-    "77.8 points per game (180th of 365)"
+    "75.1 points per game (234th of 365)"
    ],
    [
     "Defense",
-    "59.1 points allowed per game (4th of 365)"
+    "76.7 points allowed per game (269th of 365)"
    ]
   ],
   "keys": [],
@@ -559,29 +571,29 @@
  },
  "teamStats": [
   {
-   "v": "87.6",
+   "v": "84.9",
    "k": "Points per game",
-   "rank": 30,
+   "rank": 58,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "788 points in 9 games"
+   "d": "849 points in 10 games"
   },
   {
-   "v": "75.2",
+   "v": "73.4",
    "k": "Points allowed per game",
-   "rank": 241,
+   "rank": 212,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "677 allowed"
+   "d": "734 allowed"
   },
   {
-   "v": "+111",
+   "v": "+115",
    "k": "Point differential",
-   "rank": 83,
+   "rank": 82,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

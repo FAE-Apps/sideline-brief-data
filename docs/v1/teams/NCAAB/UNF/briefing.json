@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "UNF",
   "name": "North Florida Ospreys",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-5",
- "divisionPlace": "T-1st in ASUN by overall record",
- "streak": "L1",
+ "record": "6-5",
+ "divisionPlace": "1st in ASUN by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Florida Polytechnic",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
+  "week": "Game 12",
+  "opponent": "South Dakota",
+  "opponentRecord": "6-6",
+  "home": false,
+  "kickoffISO": "2026-12-12T19:00:00Z",
+  "dateLabel": "Sat, Dec 12",
   "timeLabel": "2:00 PM ET",
-  "venue": "UNF Arena",
+  "venue": "Sanford Coyote Sports Center",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Loss, 67-78 vs. South Dakota",
-     "body": "North Florida lost to South Dakota 67-78 at home (Thu, Dec 3). That puts them at 5-5, T-1st in ASUN by overall record.",
+     "title": "Win, 85-75 vs. Florida Polytechnic",
+     "body": "North Florida beat Florida Polytechnic 85-75 at home (Sat, Dec 5). That puts them at 6-5, 1st in ASUN by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Florida Polytechnic",
-     "body": "Game 11: vs. Florida Polytechnic, Sat, Dec 5 at 2:00 PM ET, UNF Arena.",
+     "title": "Up next: at South Dakota",
+     "body": "Game 12: at South Dakota (6-6), Sat, Dec 12 at 2:00 PM ET, Sanford Coyote Sports Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Men's Basketball Defeats Florida Poly, 85-75",
+     "body": "From the North Florida athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "North Florida athletics",
+       "url": "https://unfospreys.com/news/2026/12/5/mens-basketball-defeats-florida-polytechnic-85-75"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Kent Jackson Posts 21 Points, Men's Basketball Falls To South Dakota",
@@ -131,17 +142,6 @@
        "url": "https://unfospreys.com/news/2026/11/19/general-north-florida-athletics-reveals-2027-hall-of-fame-class"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Seven Ospreys In Double Figures Lead Men's Basketball Past University Of Fort Lauderdale, 98-59",
-     "body": "From the North Florida athletics site · Tue, Nov 17. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "North Florida athletics",
-       "url": "https://unfospreys.com/news/2026/11/17/seven-ospreys-score-in-double-figures-to-lead-mens-basketball-over-university-of-fort-lauderdale-98-59"
-      }
-     ]
     }
    ]
   }
@@ -152,22 +152,22 @@
   {
    "team": "North Florida Ospreys",
    "abbr": "UNF",
-   "w": 5,
+   "w": 6,
    "l": 5,
    "me": true
+  },
+  {
+   "team": "Bellarmine Knights",
+   "abbr": "BELL",
+   "w": 6,
+   "l": 6,
+   "me": false
   },
   {
    "team": "Queens University Royals",
    "abbr": "QUC",
    "w": 5,
    "l": 5,
-   "me": false
-  },
-  {
-   "team": "Bellarmine Knights",
-   "abbr": "BELL",
-   "w": 5,
-   "l": 6,
    "me": false
   },
   {
@@ -180,6 +180,13 @@
   {
    "team": "Lipscomb Bisons",
    "abbr": "LIP",
+   "w": 5,
+   "l": 7,
+   "me": false
+  },
+  {
+   "team": "West Florida Argonauts",
+   "abbr": "WEST",
    "w": 4,
    "l": 7,
    "me": false
@@ -188,19 +195,12 @@
    "team": "Jacksonville Dolphins",
    "abbr": "JAX",
    "w": 3,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
    "team": "Stetson Hatters",
    "abbr": "STET",
-   "w": 3,
-   "l": 6,
-   "me": false
-  },
-  {
-   "team": "West Florida Argonauts",
-   "abbr": "WEST",
    "w": 3,
    "l": 7,
    "me": false
@@ -314,8 +314,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "85-75"
   },
   {
    "wk": "12",
@@ -324,7 +324,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -490,30 +491,65 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "South Dakota Coyotes",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 12 · 2:00 PM ET · Sanford Coyote Sports Center"
+   ],
+   [
+    "Record",
+    "6-6 · T-5th in Summit by overall record"
+   ],
+   [
+    "Last game",
+    "W 78-67 at North Florida"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "79.9 points per game (137th of 365)"
+   ],
+   [
+    "Defense",
+    "72.1 points allowed per game (176th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "78.2",
+   "v": "78.8",
    "k": "Points per game",
-   "rank": 174,
+   "rank": 161,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "782 points in 10 games"
+   "d": "867 points in 11 games"
   },
   {
-   "v": "80.4",
+   "v": "79.9",
    "k": "Points allowed per game",
-   "rank": 327,
+   "rank": 323,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "804 allowed"
+   "d": "879 allowed"
   },
   {
-   "v": "-22",
+   "v": "-12",
    "k": "Point differential",
-   "rank": 283,
+   "rank": 270,
    "of": 365,
    "tie": false,
    "lowIsGood": false

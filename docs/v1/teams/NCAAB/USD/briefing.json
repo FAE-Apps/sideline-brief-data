@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "USD",
   "name": "San Diego Toreros",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-1",
- "divisionPlace": "1st in WCC by overall record",
- "streak": "W6",
+ "record": "8-2",
+ "divisionPlace": "T-1st in WCC by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Wyoming",
-  "opponentRecord": "7-2",
-  "home": false,
-  "kickoffISO": "2026-12-05T21:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Arena-Auditorium",
+  "week": "Game 11",
+  "opponent": "No. 22 USC",
+  "opponentRecord": "9-1",
+  "home": true,
+  "kickoffISO": "2026-12-09T02:30:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "9:30 PM ET",
+  "venue": "Jenny Craig Pavilion",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 69-68 vs. Hawai'i",
-     "body": "San Diego beat Hawai'i 69-68 at home (Tue, Dec 1). That puts them at 8-1, 1st in WCC by overall record.",
+     "tag": "new",
+     "title": "Loss, 62-65 at Wyoming",
+     "body": "San Diego lost to Wyoming 62-65 on the road (Sat, Dec 5). That puts them at 8-2, T-1st in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Wyoming",
-     "body": "Game 10: at Wyoming (7-2), Sat, Dec 5 at 4:00 PM ET, Arena-Auditorium.",
+     "title": "Up next: vs. USC",
+     "body": "Game 11: vs. No. 22 USC (9-1), Tue, Dec 8 at 9:30 PM ET, Jenny Craig Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,17 @@
    "items": [
     {
      "tag": "new",
+     "title": "Stromer Scores 17 as Toreros Fall 65-62 at Wyoming",
+     "body": "From the San Diego athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "San Diego athletics",
+       "url": "https://usdtoreros.com/news/2026/12/5/mens-basketball-stromer-scores-17-as-toreros-fall-65-62-at-wyoming.aspx"
+      }
+     ]
+    },
+    {
+     "tag": "",
      "title": "San Diego Takes 8-1 Start to Wyoming",
      "body": "From the San Diego athletics site · Fri, Dec 4. Tap the source to read it there.",
      "sources": [
@@ -87,17 +98,6 @@
        "url": "https://usdtoreros.com/news/2026/11/30/mens-basketball-toreros-host-hawai-i-seek-8-1-start-to-2026-27.aspx"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Toreros Win Fifth Straight, Move to 7-1 With 78-66 Win Over Bears",
-     "body": "From the San Diego athletics site · Sat, Nov 28. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "San Diego athletics",
-       "url": "https://usdtoreros.com/news/2026/11/28/mens-basketball-toreros-win-fifth-straight-move-to-7-1-with-78-66-win-over-bears.aspx"
-      }
-     ]
     }
    ]
   }
@@ -109,21 +109,21 @@
    "team": "San Diego Toreros",
    "abbr": "USD",
    "w": 8,
-   "l": 1,
-   "me": true
-  },
-  {
-   "team": "Saint Mary's Gaels",
-   "abbr": "SMC",
-   "w": 8,
    "l": 2,
-   "me": false
+   "me": true
   },
   {
    "team": "Santa Clara Broncos",
    "abbr": "SCU",
    "w": 8,
    "l": 2,
+   "me": false
+  },
+  {
+   "team": "Saint Mary's Gaels",
+   "abbr": "SMC",
+   "w": 8,
+   "l": 3,
    "me": false
   },
   {
@@ -172,7 +172,7 @@
    "team": "Denver Pioneers",
    "abbr": "DEN",
    "w": 2,
-   "l": 6,
+   "l": 7,
    "me": false
   }
  ],
@@ -274,8 +274,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "62-65"
   },
   {
    "wk": "11",
@@ -284,7 +284,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "9:30 PM ET"
+   "time": "9:30 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -443,19 +444,23 @@
   }
  ],
  "scouting": {
-  "title": "Wyoming Cowboys",
+  "title": "USC Trojans",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 4:00 PM ET · Arena-Auditorium"
+    "Tue, Dec 8 · 9:30 PM ET · Jenny Craig Pavilion"
    ],
    [
     "Record",
-    "7-2 · T-2nd in Mountain West by overall record"
+    "9-1 · T-1st in Big Ten (2-0 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 22 in the AP Top 25"
    ],
    [
     "Last game",
-    "W 93-67 vs. Austin Peay"
+    "W 81-75 at Oregon"
    ],
    [
     "Streak",
@@ -463,11 +468,11 @@
    ],
    [
     "Offense",
-    "82.6 points per game (95th of 365)"
+    "86.8 points per game (30th of 365)"
    ],
    [
     "Defense",
-    "63.2 points allowed per game (25th of 365)"
+    "66.1 points allowed per game (56th of 365)"
    ]
   ],
   "keys": [],
@@ -480,27 +485,27 @@
  },
  "teamStats": [
   {
-   "v": "78.0",
+   "v": "76.4",
    "k": "Points per game",
-   "rank": 177,
+   "rank": 206,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "702 points in 9 games"
+   "d": "764 points in 10 games"
   },
   {
-   "v": "68.9",
+   "v": "68.5",
    "k": "Points allowed per game",
-   "rank": 108,
+   "rank": 101,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "620 allowed"
+   "d": "685 allowed"
   },
   {
-   "v": "+82",
+   "v": "+79",
    "k": "Point differential",
-   "rank": 130,
+   "rank": 140,
    "of": 365,
    "tie": true,
    "lowIsGood": false

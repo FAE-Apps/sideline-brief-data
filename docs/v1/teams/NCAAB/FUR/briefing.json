@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:25:22Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:25 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "FUR",
   "name": "Furman Paladins",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-2",
- "divisionPlace": "T-4th in SoCon (0-0 conference)",
- "streak": "L1",
+ "record": "9-2",
+ "divisionPlace": "T-1st in SoCon (1-0 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "UNC Greensboro",
-  "opponentRecord": "4-5",
-  "home": false,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
-  "venue": "First Horizon Coliseum",
+  "week": "Game 12",
+  "opponent": "North Carolina A&T",
+  "opponentRecord": "7-2",
+  "home": true,
+  "kickoffISO": "2026-12-12T21:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Timmons Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 70-76 at Troy",
-     "body": "Furman lost to Troy 70-76 on the road (Tue, Dec 1). That puts them at 8-2, T-4th in SoCon (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 78-73 at UNC Greensboro",
+     "body": "Furman beat UNC Greensboro 78-73 on the road (Sat, Dec 5). That puts them at 9-2, T-1st in SoCon (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at UNC Greensboro",
-     "body": "Game 11: at UNC Greensboro (4-5), Sat, Dec 5 at 2:00 PM ET, First Horizon Coliseum.",
+     "title": "Up next: vs. North Carolina A&T",
+     "body": "Game 12: vs. North Carolina A&T (7-2), Sat, Dec 12 at 4:00 PM ET, Timmons Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Furman Overcomes UNCG In SoCon Opener, 78-73",
+     "body": "From the Furman athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Furman athletics",
+       "url": "https://furmanpaladins.com/news/2026/12/5/mens-basketball-furman-overcomes-uncg-in-socon-opener-78-73.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Men's Basketball Opens SoCon Play Saturday Afternoon At UNCG",
@@ -98,17 +109,6 @@
        "url": "https://furmanpaladins.com/news/2026/11/30/mens-basketball-paladins-visit-troy-on-tuesday-night.aspx"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Furman Rallies To Edge Austin Peay In Overtime, 90-86",
-     "body": "From the Furman athletics site · Sat, Nov 28. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Furman athletics",
-       "url": "https://furmanpaladins.com/news/2026/11/28/mens-basketball-furman-rallies-to-edge-austin-peay-in-overtime-90-86.aspx"
-      }
-     ]
     }
    ]
   }
@@ -117,8 +117,29 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Tennessee Tech Golden Eagles",
+   "abbr": "TNTC",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Furman Paladins",
+   "abbr": "FUR",
+   "w": 1,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "East Tennessee State Buccaneers",
    "abbr": "ETSU",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Mercer Bears",
+   "abbr": "MER",
    "w": 1,
    "l": 0,
    "me": false
@@ -138,36 +159,15 @@
    "me": false
   },
   {
-   "team": "Tennessee Tech Golden Eagles",
-   "abbr": "TNTC",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Furman Paladins",
-   "abbr": "FUR",
-   "w": 0,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "Samford Bulldogs",
    "abbr": "SAM",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Chattanooga Mocs",
    "abbr": "UTC",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Mercer Bears",
-   "abbr": "MER",
    "w": 0,
    "l": 0,
    "me": false
@@ -183,14 +183,14 @@
    "team": "Wofford Terriers",
    "abbr": "WOF",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "UNC Greensboro Spartans",
    "abbr": "UNCG",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -302,8 +302,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "78-73"
   },
   {
    "wk": "12",
@@ -312,7 +312,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -479,31 +480,31 @@
   }
  ],
  "scouting": {
-  "title": "UNC Greensboro Spartans",
+  "title": "North Carolina A&T Aggies",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:00 PM ET · First Horizon Coliseum"
+    "Sat, Dec 12 · 4:00 PM ET · Timmons Arena"
    ],
    [
     "Record",
-    "4-5 · T-4th in SoCon (0-1 conference)"
+    "7-2 · T-2nd in CAA by overall record"
    ],
    [
     "Last game",
-    "L 80-83 at VMI"
+    "W 72-41 at Maryland Eastern Shore"
    ],
    [
     "Streak",
-    "L3"
+    "W6"
    ],
    [
     "Offense",
-    "77.1 points per game (195th of 365)"
+    "79.0 points per game (156th of 365)"
    ],
    [
     "Defense",
-    "75.3 points allowed per game (245th of 365)"
+    "64.4 points allowed per game (37th of 365)"
    ]
   ],
   "keys": [],
@@ -516,27 +517,27 @@
  },
  "teamStats": [
   {
-   "v": "86.8",
+   "v": "86.0",
    "k": "Points per game",
-   "rank": 35,
+   "rank": 39,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "868 points in 10 games"
+   "d": "946 points in 11 games"
   },
   {
-   "v": "70.6",
+   "v": "70.8",
    "k": "Points allowed per game",
-   "rank": 144,
+   "rank": 154,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "706 allowed"
+   "d": "779 allowed"
   },
   {
-   "v": "+162",
+   "v": "+167",
    "k": "Point differential",
-   "rank": 33,
+   "rank": 32,
    "of": 365,
    "tie": false,
    "lowIsGood": false

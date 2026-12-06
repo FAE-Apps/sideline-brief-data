@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "UAB",
   "name": "UAB Blazers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-4",
+ "record": "6-4",
  "divisionPlace": "9th in American by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Troy",
-  "opponentRecord": "4-5",
-  "home": false,
-  "kickoffISO": "2026-12-05T22:15:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "5:15 PM ET",
-  "venue": "Trojan Arena",
+  "week": "Game 11",
+  "opponent": "Belmont",
+  "opponentRecord": "5-4",
+  "home": true,
+  "kickoffISO": "2026-12-09T00:00:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Bartow Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 83-85 vs. Samford",
-     "body": "UAB lost to Samford 83-85 at home (Wed, Dec 2). That puts them at 5-4, 9th in American by overall record.",
+     "tag": "new",
+     "title": "Win, 84-75 at Troy",
+     "body": "UAB beat Troy 84-75 on the road (Sat, Dec 5). That puts them at 6-4, 9th in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Troy",
-     "body": "Game 10: at Troy (4-5), Sat, Dec 5 at 5:15 PM ET, Trojan Arena.",
+     "title": "Up next: vs. Belmont",
+     "body": "Game 11: vs. Belmont (5-4), Tue, Dec 8 at 7:00 PM ET, Bartow Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "title": "In-State Battle on Deck for Blazers",
      "body": "From the UAB athletics site · Fri, Dec 4. Tap the source to read it there.",
      "sources": [
@@ -164,15 +164,15 @@
   {
    "team": "UAB Blazers",
    "abbr": "UAB",
-   "w": 5,
+   "w": 6,
    "l": 4,
    "me": true
   },
   {
-   "team": "UTSA Roadrunners",
-   "abbr": "UTSA",
-   "w": 4,
-   "l": 4,
+   "team": "East Carolina Pirates",
+   "abbr": "ECU",
+   "w": 5,
+   "l": 5,
    "me": false
   },
   {
@@ -183,8 +183,8 @@
    "me": false
   },
   {
-   "team": "East Carolina Pirates",
-   "abbr": "ECU",
+   "team": "UTSA Roadrunners",
+   "abbr": "UTSA",
    "w": 4,
    "l": 5,
    "me": false
@@ -193,7 +193,7 @@
    "team": "Temple Owls",
    "abbr": "TEM",
    "w": 3,
-   "l": 5,
+   "l": 6,
    "me": false
   }
  ],
@@ -295,8 +295,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "5:15 PM ET",
-   "next": true
+   "result": "W",
+   "score": "84-75"
   },
   {
    "wk": "11",
@@ -305,7 +305,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -479,31 +480,31 @@
   }
  ],
  "scouting": {
-  "title": "Troy Trojans",
+  "title": "Belmont Bruins",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 5:15 PM ET · Trojan Arena"
+    "Tue, Dec 8 · 7:00 PM ET · Bartow Arena"
    ],
    [
     "Record",
-    "4-5 · T-8th in Sun Belt by overall record"
+    "5-4 · T-2nd in MVC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 76-70 vs. Furman"
+    "L 62-74 at Western Kentucky"
    ],
    [
     "Streak",
-    "W1"
+    "L3"
    ],
    [
     "Offense",
-    "70.7 points per game (298th of 365)"
+    "71.3 points per game (287th of 365)"
    ],
    [
     "Defense",
-    "76.7 points allowed per game (269th of 365)"
+    "65.0 points allowed per game (42nd of 365)"
    ]
   ],
   "keys": [],
@@ -516,27 +517,27 @@
  },
  "teamStats": [
   {
-   "v": "81.3",
+   "v": "81.6",
    "k": "Points per game",
-   "rank": 113,
+   "rank": 108,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "732 points in 9 games"
+   "d": "816 points in 10 games"
   },
   {
-   "v": "75.7",
+   "v": "75.6",
    "k": "Points allowed per game",
    "rank": 253,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "681 allowed"
+   "d": "756 allowed"
   },
   {
-   "v": "+51",
+   "v": "+60",
    "k": "Point differential",
-   "rank": 185,
+   "rank": 171,
    "of": 365,
    "tie": true,
    "lowIsGood": false

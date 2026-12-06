@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "NORF",
   "name": "Norfolk State Spartans",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-8",
+ "record": "3-9",
  "divisionPlace": "6th in MEAC by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Campbell",
-  "opponentRecord": "3-5",
-  "home": false,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
-  "venue": "John W. Pope Jr. Convocation Center",
+  "week": "Game 13",
+  "opponent": "Apprentice School",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-10T00:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Joseph G. Echols Hall",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Win, 70-59 vs. Florida A&M",
-     "body": "Norfolk State beat Florida A&M 70-59 on a neutral site (Fri, Dec 4). That puts them at 3-8, 6th in MEAC by overall record.",
+     "title": "Loss, 72-84 at Campbell",
+     "body": "Norfolk State lost to Campbell 72-84 on the road (Sat, Dec 5). That puts them at 3-9, 6th in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Campbell",
-     "body": "Game 12: at Campbell (3-5), Sat, Dec 5 at 2:00 PM ET, John W. Pope Jr. Convocation Center.",
+     "title": "Up next: vs. Apprentice School",
+     "body": "Game 13: vs. Apprentice School, Wed, Dec 9 at 7:00 PM ET, Joseph G. Echols Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Skyers Leads Norfolk State Men’s Basketball with 29 Points in 84-72 Loss to Campbell",
+     "body": "From the Norfolk State athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Norfolk State athletics",
+       "url": "https://nsuspartans.com/news/2026/12/5/skyers-leads-norfolk-state-mens-basketball-with-29-points-in-84-72-loss-to-campbell.aspx"
+      }
+     ]
+    },
     {
      "tag": "new",
      "title": "Laster Scores a Career-High 23 Points in 70-59 Win Over Florida A&M in the Chris Paul HBCU Classic",
@@ -109,17 +120,6 @@
        "url": "https://nsuspartans.com/news/2026/11/29/mens-basketball-skyers-records-first-career-double-double-in-68-59-loss-to-washington.aspx"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Norfolk State Men’s Basketball Travels to the West Coast for Matchups at Washington and Seattle",
-     "body": "From the Norfolk State athletics site · Sat, Nov 28. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Norfolk State athletics",
-       "url": "https://nsuspartans.com/news/2026/11/28/norfolk-state-mens-basketball-travels-to-the-west-coast-for-matchups-at-washington-and-seattle.aspx"
-      }
-     ]
     }
    ]
   }
@@ -138,13 +138,6 @@
    "team": "Morgan State Bears",
    "abbr": "MORG",
    "w": 4,
-   "l": 5,
-   "me": false
-  },
-  {
-   "team": "Delaware State Hornets",
-   "abbr": "DSU",
-   "w": 3,
    "l": 6,
    "me": false
   },
@@ -156,17 +149,24 @@
    "me": false
   },
   {
+   "team": "Delaware State Hornets",
+   "abbr": "DSU",
+   "w": 3,
+   "l": 7,
+   "me": false
+  },
+  {
    "team": "North Carolina Central Eagles",
    "abbr": "NCCU",
    "w": 3,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
    "team": "Norfolk State Spartans",
    "abbr": "NORF",
    "w": 3,
-   "l": 8,
+   "l": 9,
    "me": true
   },
   {
@@ -180,7 +180,7 @@
    "team": "Maryland Eastern Shore Hawks",
    "abbr": "UMES",
    "w": 2,
-   "l": 9,
+   "l": 10,
    "me": false
   }
  ],
@@ -302,8 +302,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "72-84"
   },
   {
    "wk": "13",
@@ -312,7 +312,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -484,67 +485,32 @@
    "time": "8:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Campbell Fighting Camels",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 5 · 2:00 PM ET · John W. Pope Jr. Convocation Center"
-   ],
-   [
-    "Record",
-    "3-5 · 9th in CAA by overall record"
-   ],
-   [
-    "Last game",
-    "L 76-79 at Longwood"
-   ],
-   [
-    "Streak",
-    "L1"
-   ],
-   [
-    "Offense",
-    "73.1 points per game (267th of 365)"
-   ],
-   [
-    "Defense",
-    "77.1 points allowed per game (280th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "64.3",
+   "v": "64.9",
    "k": "Points per game",
-   "rank": 344,
+   "rank": 342,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "707 points in 11 games"
+   "d": "779 points in 12 games"
   },
   {
-   "v": "77.0",
+   "v": "77.6",
    "k": "Points allowed per game",
-   "rank": 273,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "847 allowed"
-  },
-  {
-   "v": "-140",
-   "k": "Point differential",
-   "rank": 349,
+   "rank": 289,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "931 allowed"
+  },
+  {
+   "v": "-152",
+   "k": "Point differential",
+   "rank": 350,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

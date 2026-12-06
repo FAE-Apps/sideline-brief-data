@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "MOH",
   "name": "Miami (OH) RedHawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-0",
- "divisionPlace": "T-1st in MAC (1-0 conference)",
- "streak": "W7",
+ "record": "7-1",
+ "divisionPlace": "T-3rd in MAC (1-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 8",
-  "opponent": "Buffalo",
-  "opponentRecord": "3-5",
+  "week": "Game 9",
+  "opponent": "High Point",
+  "opponentRecord": "10-0",
   "home": false,
-  "kickoffISO": "2026-12-05T22:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "5:00 PM ET",
-  "venue": "Alumni Arena",
+  "kickoffISO": "2026-12-12T18:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Qubein Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 93-83 vs. Central Michigan",
-     "body": "Miami (OH) beat Central Michigan 93-83 at home (Wed, Dec 2). That puts them at 7-0, T-1st in MAC (1-0 conference).",
+     "tag": "new",
+     "title": "Loss, 72-75 at Buffalo",
+     "body": "Miami (OH) lost to Buffalo 72-75 on the road (Sat, Dec 5). That puts them at 7-1, T-3rd in MAC (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Buffalo",
-     "body": "Game 8: at Buffalo (3-5), Sat, Dec 5 at 5:00 PM ET, Alumni Arena.",
+     "title": "Up next: at High Point",
+     "body": "Game 9: at High Point (10-0), Sat, Dec 12 at 1:00 PM ET, Qubein Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -128,23 +128,9 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Miami (OH) RedHawks",
-   "abbr": "MOH",
-   "w": 1,
-   "l": 0,
-   "me": true
-  },
-  {
-   "team": "Western Michigan Broncos",
-   "abbr": "WMU",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Eastern Michigan Eagles",
-   "abbr": "EMU",
-   "w": 1,
+   "team": "Kent State Golden Flashes",
+   "abbr": "KENT",
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -156,17 +142,59 @@
    "me": false
   },
   {
-   "team": "Kent State Golden Flashes",
-   "abbr": "KENT",
+   "team": "Miami (OH) RedHawks",
+   "abbr": "MOH",
    "w": 1,
-   "l": 0,
+   "l": 1,
+   "me": true
+  },
+  {
+   "team": "Western Michigan Broncos",
+   "abbr": "WMU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Eastern Michigan Eagles",
+   "abbr": "EMU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Ohio Bobcats",
+   "abbr": "OHIO",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Bowling Green Falcons",
+   "abbr": "BGSU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Buffalo Bulls",
+   "abbr": "BUF",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
    "team": "Toledo Rockets",
    "abbr": "TOL",
    "w": 1,
-   "l": 0,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Ball State Cardinals",
+   "abbr": "BALL",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
@@ -177,38 +205,10 @@
    "me": false
   },
   {
-   "team": "Ohio Bobcats",
-   "abbr": "OHIO",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Central Michigan Chippewas",
    "abbr": "CMU",
    "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Bowling Green Falcons",
-   "abbr": "BGSU",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Buffalo Bulls",
-   "abbr": "BUF",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Ball State Cardinals",
-   "abbr": "BALL",
-   "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -290,8 +290,8 @@
    "label": "Gm 8",
    "labelSpoken": "Game 8",
    "date": "Sat, Dec 5",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "72-75"
   },
   {
    "wk": "9",
@@ -300,7 +300,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 12",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "10",
@@ -485,31 +486,31 @@
   }
  ],
  "scouting": {
-  "title": "Buffalo Bulls",
+  "title": "High Point Panthers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 5:00 PM ET · Alumni Arena"
+    "Sat, Dec 12 · 1:00 PM ET · Qubein Center"
    ],
    [
     "Record",
-    "3-5 · T-7th in MAC (0-1 conference)"
+    "10-0 · 1st in Big South by overall record"
    ],
    [
     "Last game",
-    "L 64-75 at Western Michigan"
+    "W 79-46 vs. Wagner"
    ],
    [
     "Streak",
-    "L2"
+    "W10"
    ],
    [
     "Offense",
-    "75.9 points per game (224th of 365)"
+    "78.0 points per game (176th of 365)"
    ],
    [
     "Defense",
-    "70.6 points allowed per game (146th of 365)"
+    "62.2 points allowed per game (18th of 365)"
    ]
   ],
   "keys": [],
@@ -522,27 +523,27 @@
  },
  "teamStats": [
   {
-   "v": "84.6",
+   "v": "83.0",
    "k": "Points per game",
-   "rank": 65,
+   "rank": 78,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "592 points in 7 games"
+   "d": "664 points in 8 games"
   },
   {
-   "v": "73.1",
+   "v": "73.4",
    "k": "Points allowed per game",
-   "rank": 205,
+   "rank": 210,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "512 allowed"
+   "d": "587 allowed"
   },
   {
-   "v": "+80",
+   "v": "+77",
    "k": "Point differential",
-   "rank": 134,
+   "rank": 143,
    "of": 365,
    "tie": true,
    "lowIsGood": false

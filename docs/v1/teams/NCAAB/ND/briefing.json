@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "ND",
   "name": "Notre Dame Fighting Irish",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-2",
- "divisionPlace": "T-3rd in ACC by overall record",
- "streak": "L1",
+ "record": "8-3",
+ "divisionPlace": "11th in ACC by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "TCU",
-  "opponentRecord": "6-2",
+  "week": "Game 12",
+  "opponent": "Long Island University",
+  "opponentRecord": "1-9",
   "home": true,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
+  "kickoffISO": "2026-12-09T00:00:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "7:00 PM ET",
   "venue": "Purcell Pavilion",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 67-82 vs. Vanderbilt",
-     "body": "Notre Dame lost to No. 12 Vanderbilt 67-82 at home (Wed, Dec 2). That puts them at 8-2, T-3rd in ACC by overall record.",
+     "tag": "new",
+     "title": "Loss, 73-76 vs. TCU",
+     "body": "Notre Dame lost to TCU 73-76 at home (Sat, Dec 5). That puts them at 8-3, 11th in ACC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. TCU",
-     "body": "Game 11: vs. TCU (6-2), Sat, Dec 5 at 2:00 PM ET, Purcell Pavilion.",
+     "title": "Up next: vs. Long Island University",
+     "body": "Game 12: vs. Long Island University (1-9), Tue, Dec 8 at 7:00 PM ET, Purcell Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -59,7 +59,7 @@
   {
    "team": "Pittsburgh Panthers",
    "abbr": "PITT",
-   "w": 9,
+   "w": 10,
    "l": 0,
    "me": false
   },
@@ -71,6 +71,13 @@
    "me": false
   },
   {
+   "team": "Miami Hurricanes",
+   "abbr": "MIA",
+   "w": 9,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Florida State Seminoles",
    "abbr": "FSU",
    "w": 8,
@@ -78,18 +85,11 @@
    "me": false
   },
   {
-   "team": "Miami Hurricanes",
-   "abbr": "MIA",
+   "team": "SMU Mustangs",
+   "abbr": "SMU",
    "w": 8,
    "l": 2,
    "me": false
-  },
-  {
-   "team": "Notre Dame Fighting Irish",
-   "abbr": "ND",
-   "w": 8,
-   "l": 2,
-   "me": true
   },
   {
    "team": "California Golden Bears",
@@ -113,20 +113,6 @@
    "me": false
   },
   {
-   "team": "SMU Mustangs",
-   "abbr": "SMU",
-   "w": 7,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Virginia Tech Hokies",
-   "abbr": "VT",
-   "w": 7,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "Boston College Eagles",
    "abbr": "BC",
    "w": 7,
@@ -141,8 +127,22 @@
    "me": false
   },
   {
+   "team": "Notre Dame Fighting Irish",
+   "abbr": "ND",
+   "w": 8,
+   "l": 3,
+   "me": true
+  },
+  {
    "team": "Louisville Cardinals",
    "abbr": "LOU",
+   "w": 7,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "Virginia Tech Hokies",
+   "abbr": "VT",
    "w": 7,
    "l": 3,
    "me": false
@@ -291,8 +291,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "73-76"
   },
   {
    "wk": "12",
@@ -301,7 +301,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -484,31 +485,31 @@
   }
  ],
  "scouting": {
-  "title": "TCU Horned Frogs",
+  "title": "Long Island University Sharks",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:00 PM ET · Purcell Pavilion"
+    "Tue, Dec 8 · 7:00 PM ET · Purcell Pavilion"
    ],
    [
     "Record",
-    "6-2 · T-9th in Big 12 by overall record"
+    "1-9 · 9th in NEC by overall record"
    ],
    [
     "Last game",
-    "W 88-69 vs. Baylor"
+    "L 57-88 at George Washington"
    ],
    [
     "Streak",
-    "W1"
+    "L3"
    ],
    [
     "Offense",
-    "91.4 points per game (8th of 365)"
+    "69.8 points per game (304th of 365)"
    ],
    [
     "Defense",
-    "75.1 points allowed per game (239th of 365)"
+    "82.2 points allowed per game (341st of 365)"
    ]
   ],
   "keys": [],
@@ -521,29 +522,29 @@
  },
  "teamStats": [
   {
-   "v": "84.1",
+   "v": "83.1",
    "k": "Points per game",
-   "rank": 69,
+   "rank": 77,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "841 points in 10 games"
+   "d": "914 points in 11 games"
   },
   {
-   "v": "71.9",
+   "v": "72.3",
    "k": "Points allowed per game",
-   "rank": 174,
+   "rank": 183,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "719 allowed"
+   "d": "795 allowed"
   },
   {
-   "v": "+122",
+   "v": "+119",
    "k": "Point differential",
-   "rank": 70,
+   "rank": 74,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

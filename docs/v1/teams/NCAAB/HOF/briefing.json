@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "HOF",
   "name": "Hofstra Pride",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-6",
- "divisionPlace": "T-10th in CAA by overall record",
- "streak": "L1",
+ "record": "3-7",
+ "divisionPlace": "11th in CAA by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "No. 17 LSU",
-  "opponentRecord": "9-0",
+  "week": "Game 11",
+  "opponent": "Columbia",
+  "opponentRecord": "7-3",
   "home": false,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Pete Maravich Assembly Center",
+  "kickoffISO": "2026-12-09T00:00:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Levien Gymnasium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 71-81 at Saint Mary's",
-     "body": "Hofstra lost to Saint Mary's 71-81 on the road (Tue, Dec 1). That puts them at 3-6, T-10th in CAA by overall record.",
+     "tag": "new",
+     "title": "Loss, 63-86 at LSU",
+     "body": "Hofstra lost to No. 17 LSU 63-86 on the road (Sat, Dec 5). That puts them at 3-7, 11th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at LSU",
-     "body": "Game 10: at No. 17 LSU (9-0), Sat, Dec 5 at 2:00 PM ET, Pete Maravich Assembly Center.",
+     "title": "Up next: at Columbia",
+     "body": "Game 11: at Columbia (7-3), Tue, Dec 8 at 7:00 PM ET, Levien Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Lopez Leads Hofstra With 15 Points In Loss At No. 17 LSU",
+     "body": "From the Hofstra athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Hofstra athletics",
+       "url": "https://gohofstra.com/news/2026/12/5/mens-basketball-lopez-leads-hofstra-with-15-points-in-loss-at-no-17-lsu.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Hofstra Continues Road Swing At No. 17 LSU",
@@ -98,17 +109,6 @@
        "url": "https://gohofstra.com/news/2026/11/29/mens-basketball-three-hofstra-players-finish-in-double-figures-in-dominant-win-over-vermont.aspx"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Hofstra Falls To Merrimack Despite Double-Double From Zorgvol",
-     "body": "From the Hofstra athletics site · Sat, Nov 28. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Hofstra athletics",
-       "url": "https://gohofstra.com/news/2026/11/28/mens-basketball-hofstra-falls-to-merrimack-despite-double-double-from-zorgvol.aspx"
-      }
-     ]
     }
    ]
   }
@@ -124,16 +124,16 @@
    "me": false
   },
   {
-   "team": "Stony Brook Seawolves",
-   "abbr": "STBK",
+   "team": "North Carolina A&T Aggies",
+   "abbr": "NCAT",
    "w": 7,
    "l": 2,
    "me": false
   },
   {
-   "team": "North Carolina A&T Aggies",
-   "abbr": "NCAT",
-   "w": 6,
+   "team": "Stony Brook Seawolves",
+   "abbr": "STBK",
+   "w": 7,
    "l": 2,
    "me": false
   },
@@ -162,20 +162,20 @@
    "team": "Drexel Dragons",
    "abbr": "DREX",
    "w": 4,
-   "l": 4,
-   "me": false
-  },
-  {
-   "team": "Elon Phoenix",
-   "abbr": "ELON",
-   "w": 4,
    "l": 5,
    "me": false
   },
   {
    "team": "Campbell Fighting Camels",
    "abbr": "CAM",
-   "w": 3,
+   "w": 4,
+   "l": 5,
+   "me": false
+  },
+  {
+   "team": "Elon Phoenix",
+   "abbr": "ELON",
+   "w": 4,
    "l": 5,
    "me": false
   },
@@ -190,7 +190,7 @@
    "team": "Hofstra Pride",
    "abbr": "HOF",
    "w": 3,
-   "l": 6,
+   "l": 7,
    "me": true
   },
   {
@@ -204,7 +204,7 @@
    "team": "Monmouth Hawks",
    "abbr": "MONM",
    "w": 1,
-   "l": 7,
+   "l": 8,
    "me": false
   }
  ],
@@ -306,8 +306,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "63-86"
   },
   {
    "wk": "11",
@@ -316,7 +316,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -489,35 +490,31 @@
   }
  ],
  "scouting": {
-  "title": "LSU Tigers",
+  "title": "Columbia Lions",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:00 PM ET · Pete Maravich Assembly Center"
+    "Tue, Dec 8 · 7:00 PM ET · Levien Gymnasium"
    ],
    [
     "Record",
-    "9-0 · T-1st in SEC by overall record"
-   ],
-   [
-    "Ranking",
-    "No. 17 in the AP Top 25"
+    "7-3 · T-1st in Ivy by overall record"
    ],
    [
     "Last game",
-    "W 84-80 vs. Wake Forest"
+    "W 79-64 at New Haven"
    ],
    [
     "Streak",
-    "W9"
+    "W1"
    ],
    [
     "Offense",
-    "91.2 points per game (10th of 365)"
+    "78.8 points per game (162nd of 365)"
    ],
    [
     "Defense",
-    "70.9 points allowed per game (152nd of 365)"
+    "67.3 points allowed per game (73rd of 365)"
    ]
   ],
   "keys": [],
@@ -530,29 +527,29 @@
  },
  "teamStats": [
   {
-   "v": "66.9",
+   "v": "66.5",
    "k": "Points per game",
-   "rank": 329,
+   "rank": 333,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "602 points in 9 games"
+   "d": "665 points in 10 games"
   },
   {
-   "v": "69.1",
+   "v": "70.8",
    "k": "Points allowed per game",
-   "rank": 112,
+   "rank": 152,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "622 allowed"
+   "d": "708 allowed"
   },
   {
-   "v": "-20",
+   "v": "-43",
    "k": "Point differential",
-   "rank": 280,
+   "rank": 297,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

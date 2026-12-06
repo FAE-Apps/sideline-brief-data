@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:25:22Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:25 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "UVU",
   "name": "Utah Valley Wolverines",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-3",
- "divisionPlace": "T-7th in Big West (0-1 conference)",
- "streak": "L3",
+ "record": "6-3",
+ "divisionPlace": "T-6th in Big West (1-1 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Sacramento State",
-  "opponentRecord": "1-5",
-  "home": true,
-  "kickoffISO": "2026-12-05T21:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "4:00 PM ET",
-  "venue": "UCCU Center",
+  "week": "Game 10",
+  "opponent": "Pacific",
+  "opponentRecord": "7-3",
+  "home": false,
+  "kickoffISO": "2026-12-12T22:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Alex G. Spanos Center",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Loss, 68-80 at Long Beach State",
-     "body": "Utah Valley lost to Long Beach State 68-80 on the road (Thu, Dec 3). That puts them at 5-3, T-7th in Big West (0-1 conference).",
+     "title": "Win, 86-59 vs. Sacramento State",
+     "body": "Utah Valley beat Sacramento State 86-59 at home (Sat, Dec 5). That puts them at 6-3, T-6th in Big West (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Sacramento State",
-     "body": "Game 9: vs. Sacramento State (1-5), Sat, Dec 5 at 4:00 PM ET, UCCU Center.",
+     "title": "Up next: at Pacific",
+     "body": "Game 10: at Pacific (7-3), Sat, Dec 12 at 5:00 PM ET, Alex G. Spanos Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,17 @@
    "items": [
     {
      "tag": "new",
+     "title": "Utah Valley rolls past Sacramento State, 86-59, for first-ever Big West victory",
+     "body": "From the Utah Valley athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Utah Valley athletics",
+       "url": "https://gouvu.com/news/2026/12/5/mens-basketball-utah-valley-rolls-past-sacramento-state-86-59-for-first-ever-big-west-victory.aspx"
+      }
+     ]
+    },
+    {
+     "tag": "",
      "title": "Utah Valley hosts Sacramento State in historic Big West home opener Saturday",
      "body": "From the Utah Valley athletics site · Fri, Dec 4. Tap the source to read it there.",
      "sources": [
@@ -87,17 +98,6 @@
        "url": "https://gouvu.com/news/2026/12/1/mens-basketball-utah-valley-opens-big-west-era-at-long-beach-state-on-thursday-night.aspx"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Utah Valley Falls to San Jose State, 81-66",
-     "body": "From the Utah Valley athletics site · Sat, Nov 28. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Utah Valley athletics",
-       "url": "https://gouvu.com/news/2026/11/28/mens-basketball-utah-valley-falls-to-san-jose-state-81-66.aspx"
-      }
-     ]
     }
    ]
   }
@@ -120,16 +120,9 @@
    "me": false
   },
   {
-   "team": "Cal State Bakersfield Roadrunners",
-   "abbr": "CSUB",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Cal State Northridge Matadors",
    "abbr": "CSUN",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -148,18 +141,25 @@
    "me": false
   },
   {
+   "team": "Utah Valley Wolverines",
+   "abbr": "UVU",
+   "w": 1,
+   "l": 1,
+   "me": true
+  },
+  {
+   "team": "Cal State Bakersfield Roadrunners",
+   "abbr": "CSUB",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "UC Santa Barbara Gauchos",
    "abbr": "UCSB",
    "w": 0,
    "l": 1,
    "me": false
-  },
-  {
-   "team": "Utah Valley Wolverines",
-   "abbr": "UVU",
-   "w": 0,
-   "l": 1,
-   "me": true
   },
   {
    "team": "UC Riverside Highlanders",
@@ -186,7 +186,7 @@
    "team": "Sacramento State Hornets",
    "abbr": "SAC",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -278,8 +278,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "86-59"
   },
   {
    "wk": "10",
@@ -288,7 +288,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 12",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -482,31 +483,31 @@
   }
  ],
  "scouting": {
-  "title": "Sacramento State Hornets",
+  "title": "Pacific Tigers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 4:00 PM ET · UCCU Center"
+    "Sat, Dec 12 · 5:00 PM ET · Alex G. Spanos Center"
    ],
    [
     "Record",
-    "1-5 · T-7th in Big West (0-1 conference)"
+    "7-3 · 4th in WCC by overall record"
    ],
    [
     "Last game",
-    "L 84-94 at Cal State Fullerton"
+    "L 64-79 at Nevada"
    ],
    [
     "Streak",
-    "L5"
+    "L1"
    ],
    [
     "Offense",
-    "74.0 points per game (249th of 365)"
+    "76.5 points per game (202nd of 365)"
    ],
    [
     "Defense",
-    "79.7 points allowed per game (322nd of 365)"
+    "61.8 points allowed per game (16th of 365)"
    ]
   ],
   "keys": [],
@@ -519,27 +520,27 @@
  },
  "teamStats": [
   {
-   "v": "79.0",
+   "v": "79.8",
    "k": "Points per game",
-   "rank": 159,
+   "rank": 140,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "632 points in 8 games"
+   "d": "718 points in 9 games"
   },
   {
-   "v": "77.5",
+   "v": "75.4",
    "k": "Points allowed per game",
-   "rank": 288,
+   "rank": 249,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "620 allowed"
+   "d": "679 allowed"
   },
   {
-   "v": "+12",
+   "v": "+39",
    "k": "Point differential",
-   "rank": 241,
+   "rank": 203,
    "of": 365,
    "tie": true,
    "lowIsGood": false

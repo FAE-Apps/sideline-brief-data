@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "JAX",
   "name": "Jacksonville Dolphins",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-6",
- "divisionPlace": "T-6th in ASUN by overall record",
- "streak": "L1",
+ "record": "3-7",
+ "divisionPlace": "T-7th in ASUN by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Florida International",
-  "opponentRecord": "5-3",
-  "home": true,
-  "kickoffISO": "2026-12-05T20:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "3:00 PM ET",
-  "venue": "Swisher Gymnasium",
+  "week": "Game 11",
+  "opponent": "South Florida",
+  "opponentRecord": "6-3",
+  "home": false,
+  "kickoffISO": "2026-12-10T00:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Yuengling Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 72-97 at UCF",
-     "body": "Jacksonville lost to UCF 72-97 on the road (Tue, Dec 1). That puts them at 3-6, T-6th in ASUN by overall record.",
+     "tag": "new",
+     "title": "Loss, 77-79 vs. Florida International",
+     "body": "Jacksonville lost to Florida International 77-79 at home (Sat, Dec 5). That puts them at 3-7, T-7th in ASUN by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Florida International",
-     "body": "Game 10: vs. Florida International (5-3), Sat, Dec 5 at 3:00 PM ET, Swisher Gymnasium.",
+     "title": "Up next: at South Florida",
+     "body": "Game 11: at South Florida (6-3), Wed, Dec 9 at 7:00 PM ET, Yuengling Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Career Night For Phillips Jr. Carries Dolphins In Close Loss To FIU",
+     "body": "From the Jacksonville athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Jacksonville athletics",
+       "url": "https://judolphins.com/news/2026/12/5/mens-basketball-career-night-for-phillips-jr-carries-dolphins-in-close-loss-to-fiu.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Phillips Jr. Leads All Scorers At UCF",
@@ -131,17 +142,6 @@
        "url": "https://judolphins.com/news/2026/11/16/mens-basketball-dolphins-fall-in-athens.aspx"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Jacksonville Inks Three During Early Signing Period",
-     "body": "From the Jacksonville athletics site · Fri, Nov 13. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Jacksonville athletics",
-       "url": "https://judolphins.com/news/2026/11/13/mens-basketball-jacksonville-inks-three-during-early-signing-period.aspx"
-      }
-     ]
     }
    ]
   }
@@ -152,8 +152,15 @@
   {
    "team": "North Florida Ospreys",
    "abbr": "UNF",
-   "w": 5,
+   "w": 6,
    "l": 5,
+   "me": false
+  },
+  {
+   "team": "Bellarmine Knights",
+   "abbr": "BELL",
+   "w": 6,
+   "l": 6,
    "me": false
   },
   {
@@ -161,13 +168,6 @@
    "abbr": "QUC",
    "w": 5,
    "l": 5,
-   "me": false
-  },
-  {
-   "team": "Bellarmine Knights",
-   "abbr": "BELL",
-   "w": 5,
-   "l": 6,
    "me": false
   },
   {
@@ -180,6 +180,13 @@
   {
    "team": "Lipscomb Bisons",
    "abbr": "LIP",
+   "w": 5,
+   "l": 7,
+   "me": false
+  },
+  {
+   "team": "West Florida Argonauts",
+   "abbr": "WEST",
    "w": 4,
    "l": 7,
    "me": false
@@ -188,19 +195,12 @@
    "team": "Jacksonville Dolphins",
    "abbr": "JAX",
    "w": 3,
-   "l": 6,
+   "l": 7,
    "me": true
   },
   {
    "team": "Stetson Hatters",
    "abbr": "STET",
-   "w": 3,
-   "l": 6,
-   "me": false
-  },
-  {
-   "team": "West Florida Argonauts",
-   "abbr": "WEST",
    "w": 3,
    "l": 7,
    "me": false
@@ -304,8 +304,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "77-79"
   },
   {
    "wk": "11",
@@ -314,7 +314,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -482,31 +483,31 @@
   }
  ],
  "scouting": {
-  "title": "Florida International Panthers",
+  "title": "South Florida Bulls",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 3:00 PM ET · Swisher Gymnasium"
+    "Wed, Dec 9 · 7:00 PM ET · Yuengling Center"
    ],
    [
     "Record",
-    "5-3 · T-4th in CUSA by overall record"
+    "6-3 · T-5th in American by overall record"
    ],
    [
     "Last game",
-    "L 83-97 vs. Florida Atlantic"
+    "W 94-60 vs. West Florida"
    ],
    [
     "Streak",
-    "L2"
+    "W3"
    ],
    [
     "Offense",
-    "86.0 points per game (45th of 365)"
+    "85.8 points per game (43rd of 365)"
    ],
    [
     "Defense",
-    "79.6 points allowed per game (320th of 365)"
+    "72.7 points allowed per game (190th of 365)"
    ]
   ],
   "keys": [],
@@ -519,27 +520,27 @@
  },
  "teamStats": [
   {
-   "v": "74.9",
+   "v": "75.1",
    "k": "Points per game",
-   "rank": 239,
+   "rank": 236,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "674 points in 9 games"
+   "d": "751 points in 10 games"
   },
   {
-   "v": "79.6",
+   "v": "79.5",
    "k": "Points allowed per game",
-   "rank": 317,
+   "rank": 320,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "716 allowed"
+   "d": "795 allowed"
   },
   {
-   "v": "-42",
+   "v": "-44",
    "k": "Point differential",
-   "rank": 300,
+   "rank": 299,
    "of": 365,
    "tie": true,
    "lowIsGood": false

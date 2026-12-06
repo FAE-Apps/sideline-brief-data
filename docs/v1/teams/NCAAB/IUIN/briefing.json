@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "IUIN",
   "name": "IU Indianapolis Jaguars",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-4",
- "divisionPlace": "T-1st in Horizon (1-0 conference)",
- "streak": "W1",
+ "record": "6-4",
+ "divisionPlace": "T-1st in Horizon (2-0 conference)",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Oakland",
-  "opponentRecord": "1-9",
-  "home": true,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
-  "venue": "James T. Morris Arena",
+  "week": "Game 11",
+  "opponent": "Kansas State",
+  "opponentRecord": "3-6",
+  "home": false,
+  "kickoffISO": "2026-12-09T02:00:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "9:00 PM ET",
+  "venue": "Bramlage Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 70-67 vs. Robert Morris",
-     "body": "IU Indianapolis beat Robert Morris 70-67 at home (Wed, Dec 2). That puts them at 5-4, T-1st in Horizon (1-0 conference).",
+     "tag": "new",
+     "title": "Win, 104-101 vs. Oakland",
+     "body": "IU Indianapolis beat Oakland 104-101 at home (Sat, Dec 5). That puts them at 6-4, T-1st in Horizon (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Oakland",
-     "body": "Game 10: vs. Oakland (1-9), Sat, Dec 5 at 2:00 PM ET, James T. Morris Arena.",
+     "title": "Up next: at Kansas State",
+     "body": "Game 11: at Kansas State (3-6), Tue, Dec 8 at 9:00 PM ET, Bramlage Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "JAGUARS STEAL IMPROBABLE OVERTIME WIN FROM OAKLAND, 104-101",
+     "body": "From the IU Indianapolis athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "IU Indianapolis athletics",
+       "url": "https://iuindyjags.com/news/2026/12/5/mens-basketball-jaguars-steal-improbable-overtime-win-from-oakland-104-101.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "MEN'S BASKETBALL TO HOST OAKLAND UNIVERSITY ON SATURDAY",
@@ -117,16 +128,9 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Wright State Raiders",
-   "abbr": "WRST",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Northern Illinois Huskies",
    "abbr": "NIU",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -140,7 +144,7 @@
   {
    "team": "IU Indianapolis Jaguars",
    "abbr": "IUIN",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": true
   },
@@ -149,6 +153,27 @@
    "abbr": "NKU",
    "w": 2,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Wright State Raiders",
+   "abbr": "WRST",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Cleveland State Vikings",
+   "abbr": "CLE",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Green Bay Phoenix",
+   "abbr": "GB",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
@@ -162,28 +187,14 @@
    "team": "Purdue Fort Wayne Mastodons",
    "abbr": "PFW",
    "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Cleveland State Vikings",
-   "abbr": "CLE",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Green Bay Phoenix",
-   "abbr": "GB",
-   "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Milwaukee Panthers",
    "abbr": "MILW",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -197,7 +208,7 @@
    "team": "Oakland Golden Grizzlies",
    "abbr": "OAK",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -299,8 +310,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "104-101"
   },
   {
    "wk": "11",
@@ -309,7 +320,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -498,31 +510,31 @@
   }
  ],
  "scouting": {
-  "title": "Oakland Golden Grizzlies",
+  "title": "Kansas State Wildcats",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:00 PM ET · James T. Morris Arena"
+    "Tue, Dec 8 · 9:00 PM ET · Bramlage Coliseum"
    ],
    [
     "Record",
-    "1-9 · T-7th in Horizon (0-1 conference)"
+    "3-6 · 16th in Big 12 by overall record"
    ],
    [
     "Last game",
-    "L 75-84 vs. Northern Kentucky"
+    "L 57-72 at Seton Hall"
    ],
    [
     "Streak",
-    "L4"
+    "L5"
    ],
    [
     "Offense",
-    "66.0 points per game (334th of 365)"
+    "76.0 points per game (213th of 365)"
    ],
    [
     "Defense",
-    "87.5 points allowed per game (358th of 365)"
+    "80.9 points allowed per game (332nd of 365)"
    ]
   ],
   "keys": [],
@@ -535,29 +547,29 @@
  },
  "teamStats": [
   {
-   "v": "78.4",
+   "v": "81.0",
    "k": "Points per game",
-   "rank": 165,
+   "rank": 121,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "706 points in 9 games"
+   "d": "810 points in 10 games"
   },
   {
-   "v": "76.4",
+   "v": "78.9",
    "k": "Points allowed per game",
-   "rank": 268,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "688 allowed"
-  },
-  {
-   "v": "+18",
-   "k": "Point differential",
-   "rank": 230,
+   "rank": 308,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "789 allowed"
+  },
+  {
+   "v": "+21",
+   "k": "Point differential",
+   "rank": 228,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

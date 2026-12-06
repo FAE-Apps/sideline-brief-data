@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "RICH",
   "name": "Richmond Spiders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
+ "record": "7-4",
  "divisionPlace": "10th in A-10 by overall record",
- "streak": "W4",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Old Dominion",
-  "opponentRecord": "7-2",
-  "home": false,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Chartway Arena",
+  "week": "Game 12",
+  "opponent": "Elon",
+  "opponentRecord": "4-5",
+  "home": true,
+  "kickoffISO": "2026-12-12T23:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Robins Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 87-79 at East Carolina",
-     "body": "Richmond beat East Carolina 87-79 on the road (Tue, Dec 1). That puts them at 7-3, 10th in A-10 by overall record.",
+     "tag": "new",
+     "title": "Loss, 59-66 at Old Dominion",
+     "body": "Richmond lost to Old Dominion 59-66 on the road (Sat, Dec 5). That puts them at 7-4, 10th in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Old Dominion",
-     "body": "Game 11: at Old Dominion (7-2), Sat, Dec 5 at 2:00 PM ET, Chartway Arena.",
+     "title": "Up next: vs. Elon",
+     "body": "Game 12: vs. Elon (4-5), Sat, Dec 12 at 6:00 PM ET, Robins Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "ODU Shuts Down Spiders in Second Half Saturday",
+     "body": "From the Richmond athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Richmond athletics",
+       "url": "https://richmondspiders.com/news/2026/12/5/mens-basketball-monarchs-shut-down-spiders-in-second-half-saturday"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Preview: Men's Basketball Visits ODU Saturday",
@@ -147,7 +158,7 @@
   {
    "team": "George Washington Revolutionaries",
    "abbr": "GW",
-   "w": 7,
+   "w": 8,
    "l": 2,
    "me": false
   },
@@ -183,8 +194,15 @@
    "team": "Richmond Spiders",
    "abbr": "RICH",
    "w": 7,
-   "l": 3,
+   "l": 4,
    "me": true
+  },
+  {
+   "team": "La Salle Explorers",
+   "abbr": "LAS",
+   "w": 6,
+   "l": 4,
+   "me": false
   },
   {
    "team": "Loyola Chicago Ramblers",
@@ -196,13 +214,6 @@
   {
    "team": "Saint Louis Billikens",
    "abbr": "SLU",
-   "w": 5,
-   "l": 4,
-   "me": false
-  },
-  {
-   "team": "La Salle Explorers",
-   "abbr": "LAS",
    "w": 5,
    "l": 4,
    "me": false
@@ -323,8 +334,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "59-66"
   },
   {
    "wk": "12",
@@ -333,7 +344,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -498,19 +510,19 @@
   }
  ],
  "scouting": {
-  "title": "Old Dominion Monarchs",
+  "title": "Elon Phoenix",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:00 PM ET · Chartway Arena"
+    "Sat, Dec 12 · 6:00 PM ET · Robins Center"
    ],
    [
     "Record",
-    "7-2 · 2nd in Sun Belt by overall record"
+    "4-5 · T-7th in CAA by overall record"
    ],
    [
     "Last game",
-    "W 65-55 vs. Drexel"
+    "W 78-70 vs. James Madison"
    ],
    [
     "Streak",
@@ -518,11 +530,11 @@
    ],
    [
     "Offense",
-    "71.9 points per game (280th of 365)"
+    "71.6 points per game (282nd of 365)"
    ],
    [
     "Defense",
-    "62.3 points allowed per game (20th of 365)"
+    "74.6 points allowed per game (230th of 365)"
    ]
   ],
   "keys": [],
@@ -535,27 +547,27 @@
  },
  "teamStats": [
   {
-   "v": "84.6",
+   "v": "82.3",
    "k": "Points per game",
-   "rank": 64,
+   "rank": 100,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "846 points in 10 games"
+   "d": "905 points in 11 games"
   },
   {
-   "v": "75.6",
+   "v": "74.7",
    "k": "Points allowed per game",
-   "rank": 252,
+   "rank": 235,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "756 allowed"
+   "d": "822 allowed"
   },
   {
-   "v": "+90",
+   "v": "+83",
    "k": "Point differential",
-   "rank": 113,
+   "rank": 131,
    "of": 365,
    "tie": true,
    "lowIsGood": false

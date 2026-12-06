@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "CSUN",
   "name": "Cal State Northridge Matadors",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-4",
- "divisionPlace": "T-1st in Big West (1-0 conference)",
- "streak": "W2",
+ "record": "4-4",
+ "divisionPlace": "T-1st in Big West (2-0 conference)",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 8",
-  "opponent": "Cal State Bakersfield",
-  "opponentRecord": "5-3",
+  "week": "Game 9",
+  "opponent": "Fresno State",
+  "opponentRecord": "7-3",
   "home": false,
-  "kickoffISO": "2026-12-05T22:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "5:00 PM ET",
-  "venue": "Icardo Center",
+  "kickoffISO": "2026-12-10T02:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "9:00 PM ET",
+  "venue": "Save Mart Center",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Win, 96-92 vs. Cal Poly",
-     "body": "Cal State Northridge beat Cal Poly 96-92 at home (Thu, Dec 3). That puts them at 3-4, T-1st in Big West (1-0 conference).",
+     "title": "Win, 90-84 at Cal State Bakersfield",
+     "body": "Cal State Northridge beat Cal State Bakersfield 90-84 on the road (Sat, Dec 5). That puts them at 4-4, T-1st in Big West (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Cal State Bakersfield",
-     "body": "Game 8: at Cal State Bakersfield (5-3), Sat, Dec 5 at 5:00 PM ET, Icardo Center.",
+     "title": "Up next: at Fresno State",
+     "body": "Game 9: at Fresno State (7-3), Wed, Dec 9 at 9:00 PM ET, Save Mart Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -164,16 +164,9 @@
    "me": false
   },
   {
-   "team": "Cal State Bakersfield Roadrunners",
-   "abbr": "CSUB",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Cal State Northridge Matadors",
    "abbr": "CSUN",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": true
   },
@@ -192,15 +185,22 @@
    "me": false
   },
   {
-   "team": "UC Santa Barbara Gauchos",
-   "abbr": "UCSB",
-   "w": 0,
+   "team": "Utah Valley Wolverines",
+   "abbr": "UVU",
+   "w": 1,
    "l": 1,
    "me": false
   },
   {
-   "team": "Utah Valley Wolverines",
-   "abbr": "UVU",
+   "team": "Cal State Bakersfield Roadrunners",
+   "abbr": "CSUB",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "UC Santa Barbara Gauchos",
+   "abbr": "UCSB",
    "w": 0,
    "l": 1,
    "me": false
@@ -230,7 +230,7 @@
    "team": "Sacramento State Hornets",
    "abbr": "SAC",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -312,8 +312,8 @@
    "label": "Gm 8",
    "labelSpoken": "Game 8",
    "date": "Sat, Dec 5",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "90-84"
   },
   {
    "wk": "9",
@@ -322,7 +322,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Wed, Dec 9",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "10",
@@ -533,19 +534,19 @@
   }
  ],
  "scouting": {
-  "title": "Cal State Bakersfield Roadrunners",
+  "title": "Fresno State Bulldogs",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 5:00 PM ET · Icardo Center"
+    "Wed, Dec 9 · 9:00 PM ET · Save Mart Center"
    ],
    [
     "Record",
-    "5-3 · T-1st in Big West (1-0 conference)"
+    "7-3 · 7th in Pac-12 by overall record"
    ],
    [
     "Last game",
-    "W 72-67 vs. UC Santa Barbara"
+    "W 87-69 vs. Southern"
    ],
    [
     "Streak",
@@ -553,11 +554,11 @@
    ],
    [
     "Offense",
-    "78.8 points per game (162nd of 365)"
+    "82.8 points per game (90th of 365)"
    ],
    [
     "Defense",
-    "71.8 points allowed per game (170th of 365)"
+    "80.2 points allowed per game (328th of 365)"
    ]
   ],
   "keys": [],
@@ -570,29 +571,29 @@
  },
  "teamStats": [
   {
-   "v": "86.3",
+   "v": "86.8",
    "k": "Points per game",
-   "rank": 41,
+   "rank": 31,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "604 points in 7 games"
+   "d": "694 points in 8 games"
   },
   {
-   "v": "83.3",
+   "v": "83.4",
    "k": "Points allowed per game",
-   "rank": 342,
+   "rank": 345,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "583 allowed"
+   "d": "667 allowed"
   },
   {
-   "v": "+21",
+   "v": "+27",
    "k": "Point differential",
-   "rank": 226,
+   "rank": 222,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

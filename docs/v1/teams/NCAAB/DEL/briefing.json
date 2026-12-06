@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "DEL",
   "name": "Delaware Blue Hens",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-4",
- "divisionPlace": "7th in CUSA by overall record",
- "streak": "W1",
+ "record": "6-4",
+ "divisionPlace": "T-5th in CUSA by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Yale",
-  "opponentRecord": "6-4",
+  "week": "Game 11",
+  "opponent": "William & Mary",
+  "opponentRecord": "7-3",
   "home": true,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
+  "kickoffISO": "2026-12-11T00:00:00Z",
+  "dateLabel": "Thu, Dec 10",
+  "timeLabel": "7:00 PM ET",
   "venue": "Bob Carpenter Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 79-54 vs. Bucknell",
-     "body": "Delaware beat Bucknell 79-54 at home (Wed, Dec 2). That puts them at 5-4, 7th in CUSA by overall record.",
+     "tag": "new",
+     "title": "Win, 76-58 vs. Yale",
+     "body": "Delaware beat Yale 76-58 at home (Sat, Dec 5). That puts them at 6-4, T-5th in CUSA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Yale",
-     "body": "Game 10: vs. Yale (6-4), Sat, Dec 5 at 2:00 PM ET, Bob Carpenter Center.",
+     "title": "Up next: vs. William & Mary",
+     "body": "Game 11: vs. William & Mary (7-3), Thu, Dec 10 at 7:00 PM ET, Bob Carpenter Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Men's Basketball Defeats Yale 76-58 as Ingelsby Ties All-Time Wins Record",
+     "body": "From the Delaware athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Delaware athletics",
+       "url": "https://bluehens.com/news/2026/12/5/mens-basketball-defeats-yale-76-58-as-ingelsby-ties-all-time-wins-record"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Men's Basketball to Host Yale",
@@ -87,17 +98,6 @@
        "url": "https://bluehens.com/news/2026/12/1/mens-basketball-returns-to-newark-to-host-bucknell"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Men’s Basketball Drops Match Up at Stony Brook",
-     "body": "From the Delaware athletics site · Sat, Nov 28. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Delaware athletics",
-       "url": "https://bluehens.com/news/2026/11/28/mens-basketball-mens-basketball-drop-match-up-at-stony-brook"
-      }
-     ]
     }
    ]
   }
@@ -113,15 +113,15 @@
    "me": false
   },
   {
-   "team": "Western Kentucky Hilltoppers",
-   "abbr": "WKU",
-   "w": 6,
+   "team": "Kennesaw State Owls",
+   "abbr": "KENN",
+   "w": 7,
    "l": 3,
    "me": false
   },
   {
-   "team": "Kennesaw State Owls",
-   "abbr": "KENN",
+   "team": "Florida International Panthers",
+   "abbr": "FIU",
    "w": 6,
    "l": 3,
    "me": false
@@ -134,15 +134,8 @@
    "me": false
   },
   {
-   "team": "Florida International Panthers",
-   "abbr": "FIU",
-   "w": 5,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Liberty Flames",
-   "abbr": "LIB",
+   "team": "Western Kentucky Hilltoppers",
+   "abbr": "WKU",
    "w": 6,
    "l": 4,
    "me": false
@@ -150,9 +143,16 @@
   {
    "team": "Delaware Blue Hens",
    "abbr": "DEL",
-   "w": 5,
+   "w": 6,
    "l": 4,
    "me": true
+  },
+  {
+   "team": "Liberty Flames",
+   "abbr": "LIB",
+   "w": 6,
+   "l": 4,
+   "me": false
   },
   {
    "team": "Jacksonville State Gamecocks",
@@ -172,7 +172,7 @@
    "team": "New Mexico State Aggies",
    "abbr": "NMSU",
    "w": 2,
-   "l": 6,
+   "l": 7,
    "me": false
   }
  ],
@@ -274,8 +274,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "76-58"
   },
   {
    "wk": "11",
@@ -284,7 +284,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -462,31 +463,31 @@
   }
  ],
  "scouting": {
-  "title": "Yale Bulldogs",
+  "title": "William & Mary Tribe",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:00 PM ET · Bob Carpenter Center"
+    "Thu, Dec 10 · 7:00 PM ET · Bob Carpenter Center"
    ],
    [
     "Record",
-    "6-4 · T-4th in Ivy by overall record"
+    "7-3 · 4th in CAA by overall record"
    ],
    [
     "Last game",
-    "W 63-56 vs. Quinnipiac"
+    "W 91-69 vs. Winston-Salem"
    ],
    [
     "Streak",
-    "W3"
+    "W1"
    ],
    [
     "Offense",
-    "71.2 points per game (293rd of 365)"
+    "85.4 points per game (50th of 365)"
    ],
    [
     "Defense",
-    "69.9 points allowed per game (129th of 365)"
+    "77.3 points allowed per game (282nd of 365)"
    ]
   ],
   "keys": [],
@@ -501,27 +502,27 @@
   {
    "v": "75.6",
    "k": "Points per game",
-   "rank": 227,
+   "rank": 222,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "680 points in 9 games"
+   "d": "756 points in 10 games"
   },
   {
-   "v": "66.4",
+   "v": "65.6",
    "k": "Points allowed per game",
-   "rank": 63,
+   "rank": 47,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "598 allowed"
+   "d": "656 allowed"
   },
   {
-   "v": "+82",
+   "v": "+100",
    "k": "Point differential",
-   "rank": 130,
+   "rank": 104,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "WOF",
   "name": "Wofford Terriers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-5",
- "divisionPlace": "T-4th in SoCon (0-0 conference)",
- "streak": "L2",
+ "record": "5-6",
+ "divisionPlace": "T-7th in SoCon (0-1 conference)",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Mercer",
-  "opponentRecord": "5-5",
-  "home": false,
-  "kickoffISO": "2026-12-05T21:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Hawkins Arena",
+  "week": "Game 12",
+  "opponent": "Georgia Southern",
+  "opponentRecord": "4-7",
+  "home": true,
+  "kickoffISO": "2026-12-09T23:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Jerry Richardson Indoor Stadium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 86-93 at La Salle",
-     "body": "Wofford lost to La Salle 86-93 on the road (Tue, Dec 1). That puts them at 5-5, T-4th in SoCon (0-0 conference).",
+     "tag": "new",
+     "title": "Loss, 70-74 at Mercer",
+     "body": "Wofford lost to Mercer 70-74 on the road (Sat, Dec 5). That puts them at 5-6, T-7th in SoCon (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Mercer",
-     "body": "Game 11: at Mercer (5-5), Sat, Dec 5 at 4:00 PM ET, Hawkins Arena.",
+     "title": "Up next: vs. Georgia Southern",
+     "body": "Game 12: vs. Georgia Southern (4-7), Wed, Dec 9 at 6:00 PM ET, Jerry Richardson Indoor Stadium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Second Half Comeback Falls Short at Mercer",
+     "body": "From the Wofford athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Wofford athletics",
+       "url": "https://woffordterriers.com/news/2026/12/5/mens-basketball-second-half-comeback-falls-short-at-mercer.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Men’s Basketball Comeback Falls Short at La Salle",
@@ -131,17 +142,6 @@
        "url": "https://woffordterriers.com/news/2026/11/18/mens-basketball-mens-basketball-earns-gritty-79-77-win-at-charleston-southern.aspx"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Men’s Basketball Falls Late at Queens 97-92",
-     "body": "From the Wofford athletics site · Sat, Nov 14. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Wofford athletics",
-       "url": "https://woffordterriers.com/news/2026/11/14/mens-basketball-mens-basketball-falls-late-at-queens-97-92.aspx"
-      }
-     ]
     }
    ]
   }
@@ -150,8 +150,29 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Tennessee Tech Golden Eagles",
+   "abbr": "TNTC",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Furman Paladins",
+   "abbr": "FUR",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "East Tennessee State Buccaneers",
    "abbr": "ETSU",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Mercer Bears",
+   "abbr": "MER",
    "w": 1,
    "l": 0,
    "me": false
@@ -171,36 +192,15 @@
    "me": false
   },
   {
-   "team": "Tennessee Tech Golden Eagles",
-   "abbr": "TNTC",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Furman Paladins",
-   "abbr": "FUR",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Samford Bulldogs",
    "abbr": "SAM",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Chattanooga Mocs",
    "abbr": "UTC",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Mercer Bears",
-   "abbr": "MER",
    "w": 0,
    "l": 0,
    "me": false
@@ -216,14 +216,14 @@
    "team": "Wofford Terriers",
    "abbr": "WOF",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": true
   },
   {
    "team": "UNC Greensboro Spartans",
    "abbr": "UNCG",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -335,8 +335,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 5",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "70-74"
   },
   {
    "wk": "12",
@@ -345,7 +345,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 9",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -513,31 +514,31 @@
   }
  ],
  "scouting": {
-  "title": "Mercer Bears",
+  "title": "Georgia Southern Eagles",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 4:00 PM ET · Hawkins Arena"
+    "Wed, Dec 9 · 6:00 PM ET · Jerry Richardson Indoor Stadium"
    ],
    [
     "Record",
-    "5-5 · T-4th in SoCon (0-0 conference)"
+    "4-7 · T-2nd in Sun Belt (0-0 conference)"
    ],
    [
     "Last game",
-    "W 87-86 at Georgia State"
+    "W 103-62 vs. Johnson C Smith"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "81.0 points per game (121st of 365)"
+    "81.3 points per game (111th of 365)"
    ],
    [
     "Defense",
-    "79.2 points allowed per game (313th of 365)"
+    "81.5 points allowed per game (335th of 365)"
    ]
   ],
   "keys": [],
@@ -550,27 +551,27 @@
  },
  "teamStats": [
   {
-   "v": "84.1",
+   "v": "82.8",
    "k": "Points per game",
-   "rank": 69,
+   "rank": 89,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "841 points in 10 games"
+   "d": "911 points in 11 games"
   },
   {
-   "v": "83.5",
+   "v": "82.6",
    "k": "Points allowed per game",
    "rank": 344,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "835 allowed"
+   "d": "909 allowed"
   },
   {
-   "v": "+6",
+   "v": "+2",
    "k": "Point differential",
-   "rank": 252,
+   "rank": 255,
    "of": 365,
    "tie": true,
    "lowIsGood": false

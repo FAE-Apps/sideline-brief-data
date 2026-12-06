@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "UNCG",
   "name": "UNC Greensboro Spartans",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-5",
- "divisionPlace": "T-4th in SoCon (0-1 conference)",
- "streak": "L3",
+ "record": "4-6",
+ "divisionPlace": "T-7th in SoCon (0-2 conference)",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Furman",
-  "opponentRecord": "8-2",
-  "home": true,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
-  "venue": "First Horizon Coliseum",
+  "week": "Game 11",
+  "opponent": "NC State",
+  "opponentRecord": "7-2",
+  "home": false,
+  "kickoffISO": "2026-12-12T00:00:00Z",
+  "dateLabel": "Fri, Dec 11",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Reynolds Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 80-83 at VMI",
-     "body": "UNC Greensboro lost to VMI 80-83 on the road (Tue, Dec 1). That puts them at 4-5, T-4th in SoCon (0-1 conference).",
+     "tag": "new",
+     "title": "Loss, 73-78 vs. Furman",
+     "body": "UNC Greensboro lost to Furman 73-78 at home (Sat, Dec 5). That puts them at 4-6, T-7th in SoCon (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Furman",
-     "body": "Game 10: vs. Furman (8-2), Sat, Dec 5 at 2:00 PM ET, First Horizon Coliseum.",
+     "title": "Up next: at NC State",
+     "body": "Game 11: at NC State (7-2), Fri, Dec 11 at 7:00 PM ET, Reynolds Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Men’s Basketball Rallies Before Narrow Setback to Furman, 78-73",
+     "body": "From the UNC Greensboro athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "UNC Greensboro athletics",
+       "url": "https://uncgspartans.com/news/2026/12/5/mens-basketball-mens-basketball-rallies-before-narrow-setback-to-furman-78-73.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Men’s Basketball, Furman Clash on Saturday Afternoon in Bodford Arena",
@@ -95,8 +106,29 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Tennessee Tech Golden Eagles",
+   "abbr": "TNTC",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Furman Paladins",
+   "abbr": "FUR",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "East Tennessee State Buccaneers",
    "abbr": "ETSU",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Mercer Bears",
+   "abbr": "MER",
    "w": 1,
    "l": 0,
    "me": false
@@ -116,36 +148,15 @@
    "me": false
   },
   {
-   "team": "Tennessee Tech Golden Eagles",
-   "abbr": "TNTC",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Furman Paladins",
-   "abbr": "FUR",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Samford Bulldogs",
    "abbr": "SAM",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Chattanooga Mocs",
    "abbr": "UTC",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Mercer Bears",
-   "abbr": "MER",
    "w": 0,
    "l": 0,
    "me": false
@@ -161,14 +172,14 @@
    "team": "Wofford Terriers",
    "abbr": "WOF",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "UNC Greensboro Spartans",
    "abbr": "UNCG",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": true
   }
  ],
@@ -270,8 +281,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "73-78"
   },
   {
    "wk": "11",
@@ -280,7 +291,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Fri, Dec 11",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -448,19 +460,19 @@
   }
  ],
  "scouting": {
-  "title": "Furman Paladins",
+  "title": "NC State Wolfpack",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:00 PM ET · First Horizon Coliseum"
+    "Fri, Dec 11 · 7:00 PM ET · Reynolds Coliseum"
    ],
    [
     "Record",
-    "8-2 · T-4th in SoCon (0-0 conference)"
+    "7-2 · T-6th in ACC by overall record"
    ],
    [
     "Last game",
-    "L 70-76 at Troy"
+    "L 68-72 vs. South Carolina"
    ],
    [
     "Streak",
@@ -468,11 +480,11 @@
    ],
    [
     "Offense",
-    "86.8 points per game (35th of 365)"
+    "83.7 points per game (70th of 365)"
    ],
    [
     "Defense",
-    "70.6 points allowed per game (144th of 365)"
+    "68.0 points allowed per game (94th of 365)"
    ]
   ],
   "keys": [],
@@ -485,27 +497,27 @@
  },
  "teamStats": [
   {
-   "v": "77.1",
+   "v": "76.7",
    "k": "Points per game",
-   "rank": 195,
+   "rank": 201,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "694 points in 9 games"
+   "d": "767 points in 10 games"
   },
   {
-   "v": "75.3",
+   "v": "75.6",
    "k": "Points allowed per game",
-   "rank": 245,
+   "rank": 253,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "678 allowed"
+   "d": "756 allowed"
   },
   {
-   "v": "+16",
+   "v": "+11",
    "k": "Point differential",
-   "rank": 233,
+   "rank": 242,
    "of": 365,
    "tie": true,
    "lowIsGood": false

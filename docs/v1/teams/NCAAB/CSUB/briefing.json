@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "CSUB",
   "name": "Cal State Bakersfield Roadrunners",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-3",
- "divisionPlace": "T-1st in Big West (1-0 conference)",
- "streak": "W1",
+ "record": "5-4",
+ "divisionPlace": "T-6th in Big West (1-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Cal State Northridge",
-  "opponentRecord": "3-4",
+  "week": "Game 10",
+  "opponent": "Whittier",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-05T22:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "5:00 PM ET",
+  "kickoffISO": "2026-12-13T02:30:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "9:30 PM ET",
   "venue": "Icardo Center",
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Win, 72-67 vs. UC Santa Barbara",
-     "body": "Cal State Bakersfield beat UC Santa Barbara 72-67 at home (Thu, Dec 3). That puts them at 5-3, T-1st in Big West (1-0 conference).",
+     "title": "Loss, 84-90 vs. Cal State Northridge",
+     "body": "Cal State Bakersfield lost to Cal State Northridge 84-90 at home (Sat, Dec 5). That puts them at 5-4, T-6th in Big West (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Cal State Northridge",
-     "body": "Game 9: vs. Cal State Northridge (3-4), Sat, Dec 5 at 5:00 PM ET, Icardo Center.",
+     "title": "Up next: vs. Whittier",
+     "body": "Game 10: vs. Whittier, Sat, Dec 12 at 9:30 PM ET, Icardo Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "CSUB Comeback Falls Short in Battle Against CSUN",
+     "body": "From the Cal State Bakersfield athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Cal State Bakersfield athletics",
+       "url": "https://gorunners.com/news/2026/12/5/mens-basketball-csub-comeback-falls-short-in-battle-against-csun.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "`Runners Make History, Take Down Undefeated UC Santa Barbara, 72-67",
@@ -74,17 +85,6 @@
       {
        "name": "Cal State Bakersfield athletics",
        "url": "https://gorunners.com/news/2026/12/1/mens-basketball-this-week-in-csub-athletics-dec-1-7.aspx"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "`Runners Fall Short After Late Lead Slips Away",
-     "body": "From the Cal State Bakersfield athletics site · Sat, Nov 28. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Cal State Bakersfield athletics",
-       "url": "https://gorunners.com/news/2026/11/28/mens-basketball-runners-fall-short-after-late-lead-slips-away.aspx"
       }
      ]
     }
@@ -109,16 +109,9 @@
    "me": false
   },
   {
-   "team": "Cal State Bakersfield Roadrunners",
-   "abbr": "CSUB",
-   "w": 1,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "Cal State Northridge Matadors",
    "abbr": "CSUN",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -137,15 +130,22 @@
    "me": false
   },
   {
-   "team": "UC Santa Barbara Gauchos",
-   "abbr": "UCSB",
-   "w": 0,
+   "team": "Utah Valley Wolverines",
+   "abbr": "UVU",
+   "w": 1,
    "l": 1,
    "me": false
   },
   {
-   "team": "Utah Valley Wolverines",
-   "abbr": "UVU",
+   "team": "Cal State Bakersfield Roadrunners",
+   "abbr": "CSUB",
+   "w": 1,
+   "l": 1,
+   "me": true
+  },
+  {
+   "team": "UC Santa Barbara Gauchos",
+   "abbr": "UCSB",
    "w": 0,
    "l": 1,
    "me": false
@@ -175,7 +175,7 @@
    "team": "Sacramento State Hornets",
    "abbr": "SAC",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -267,8 +267,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "84-90"
   },
   {
    "wk": "10",
@@ -277,7 +277,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 12",
-   "time": "9:30 PM ET"
+   "time": "9:30 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -476,67 +477,32 @@
    "time": "5:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Cal State Northridge Matadors",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 5 · 5:00 PM ET · Icardo Center"
-   ],
-   [
-    "Record",
-    "3-4 · T-1st in Big West (1-0 conference)"
-   ],
-   [
-    "Last game",
-    "W 96-92 vs. Cal Poly"
-   ],
-   [
-    "Streak",
-    "W2"
-   ],
-   [
-    "Offense",
-    "86.3 points per game (41st of 365)"
-   ],
-   [
-    "Defense",
-    "83.3 points allowed per game (342nd of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "78.8",
+   "v": "79.3",
    "k": "Points per game",
-   "rank": 162,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "630 points in 8 games"
-  },
-  {
-   "v": "71.8",
-   "k": "Points allowed per game",
-   "rank": 170,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "574 allowed"
-  },
-  {
-   "v": "+56",
-   "k": "Point differential",
-   "rank": 178,
+   "rank": 148,
    "of": 365,
    "tie": true,
+   "lowIsGood": false,
+   "d": "714 points in 9 games"
+  },
+  {
+   "v": "73.8",
+   "k": "Points allowed per game",
+   "rank": 219,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "664 allowed"
+  },
+  {
+   "v": "+50",
+   "k": "Point differential",
+   "rank": 187,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

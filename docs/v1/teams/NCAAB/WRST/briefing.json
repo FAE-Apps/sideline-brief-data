@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "WRST",
   "name": "Wright State Raiders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-2",
- "divisionPlace": "T-1st in Horizon (1-0 conference)",
- "streak": "W1",
+ "record": "7-3",
+ "divisionPlace": "T-5th in Horizon (1-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Green Bay",
-  "opponentRecord": "4-6",
-  "home": false,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Resch Center",
+  "week": "Game 11",
+  "opponent": "Cornerstone University",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-10T00:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Nutter Center",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Win, 86-67 at Milwaukee",
-     "body": "Wright State beat Milwaukee 86-67 on the road (Thu, Dec 3). That puts them at 7-2, T-1st in Horizon (1-0 conference).",
+     "title": "Loss, 75-83 at Green Bay",
+     "body": "Wright State lost to Green Bay 75-83 on the road (Sat, Dec 5). That puts them at 7-3, T-5th in Horizon (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Green Bay",
-     "body": "Game 10: at Green Bay (4-6), Sat, Dec 5 at 2:00 PM ET, Resch Center.",
+     "title": "Up next: vs. Cornerstone University",
+     "body": "Game 11: vs. Cornerstone University, Wed, Dec 9 at 7:00 PM ET, Nutter Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Raiders fall on the road to Green Bay",
+     "body": "From the Wright State athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Wright State athletics",
+       "url": "https://wsuraiders.com/news/2026/12/5/mens-basketball-raiders-fall-on-the-road-to-green-bay"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "MBB Preview: Raiders stay in Wisconsin, head north to face Green Bay",
@@ -106,16 +117,9 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Wright State Raiders",
-   "abbr": "WRST",
-   "w": 1,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "Northern Illinois Huskies",
    "abbr": "NIU",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -129,7 +133,7 @@
   {
    "team": "IU Indianapolis Jaguars",
    "abbr": "IUIN",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -138,6 +142,27 @@
    "abbr": "NKU",
    "w": 2,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Wright State Raiders",
+   "abbr": "WRST",
+   "w": 1,
+   "l": 1,
+   "me": true
+  },
+  {
+   "team": "Cleveland State Vikings",
+   "abbr": "CLE",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Green Bay Phoenix",
+   "abbr": "GB",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
@@ -151,28 +176,14 @@
    "team": "Purdue Fort Wayne Mastodons",
    "abbr": "PFW",
    "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Cleveland State Vikings",
-   "abbr": "CLE",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Green Bay Phoenix",
-   "abbr": "GB",
-   "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Milwaukee Panthers",
    "abbr": "MILW",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -186,7 +197,7 @@
    "team": "Oakland Golden Grizzlies",
    "abbr": "OAK",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -288,8 +299,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "75-83"
   },
   {
    "wk": "11",
@@ -298,7 +309,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -478,65 +490,30 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "Green Bay Phoenix",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 5 · 2:00 PM ET · Resch Center"
-   ],
-   [
-    "Record",
-    "4-6 · T-7th in Horizon (0-1 conference)"
-   ],
-   [
-    "Last game",
-    "L 71-74 vs. Northern Illinois"
-   ],
-   [
-    "Streak",
-    "L2"
-   ],
-   [
-    "Offense",
-    "72.3 points per game (275th of 365)"
-   ],
-   [
-    "Defense",
-    "72.9 points allowed per game (192nd of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "81.6",
+   "v": "80.9",
    "k": "Points per game",
-   "rank": 110,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "734 points in 9 games"
-  },
-  {
-   "v": "67.9",
-   "k": "Points allowed per game",
-   "rank": 95,
+   "rank": 125,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "611 allowed"
+   "lowIsGood": false,
+   "d": "809 points in 10 games"
   },
   {
-   "v": "+123",
+   "v": "69.4",
+   "k": "Points allowed per game",
+   "rank": 113,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "694 allowed"
+  },
+  {
+   "v": "+115",
    "k": "Point differential",
-   "rank": 68,
+   "rank": 82,
    "of": 365,
    "tie": true,
    "lowIsGood": false

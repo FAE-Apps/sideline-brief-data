@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:25:22Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:25 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "OHIO",
   "name": "Ohio Bobcats",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-3",
- "divisionPlace": "T-7th in MAC (0-1 conference)",
- "streak": "L2",
+ "record": "5-3",
+ "divisionPlace": "T-3rd in MAC (1-1 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 8",
-  "opponent": "Central Michigan",
-  "opponentRecord": "4-4",
-  "home": false,
-  "kickoffISO": "2026-12-05T20:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "3:00 PM ET",
-  "venue": "McGuirk Arena",
+  "week": "Game 9",
+  "opponent": "Kent State Tuscarawas",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-13T21:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Convocation Center (OH)",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 82-85 vs. Toledo",
-     "body": "Ohio lost to Toledo 82-85 at home (Wed, Dec 2). That puts them at 4-3, T-7th in MAC (0-1 conference).",
+     "tag": "new",
+     "title": "Win, 91-77 at Central Michigan",
+     "body": "Ohio beat Central Michigan 91-77 on the road (Sat, Dec 5). That puts them at 5-3, T-3rd in MAC (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Central Michigan",
-     "body": "Game 8: at Central Michigan (4-4), Sat, Dec 5 at 3:00 PM ET, McGuirk Arena.",
+     "title": "Up next: vs. Kent State Tuscarawas",
+     "body": "Game 9: vs. Kent State Tuscarawas, Sun, Dec 13 at 4:00 PM ET, Convocation Center (OH).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Ohio Men’s Basketball Defeats Central Michigan, 91-77, on the Road",
+     "body": "From the Ohio athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Ohio athletics",
+       "url": "https://ohiobobcats.com/news/2026/12/5/mens-basketball-ohio-mens-basketball-defeats-central-michigan-91-77-on-the-road"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Ohio Men's Basketball Looks to Bounce Back at CMU Saturday Afternoon",
@@ -106,23 +117,9 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Miami (OH) RedHawks",
-   "abbr": "MOH",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Western Michigan Broncos",
-   "abbr": "WMU",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Eastern Michigan Eagles",
-   "abbr": "EMU",
-   "w": 1,
+   "team": "Kent State Golden Flashes",
+   "abbr": "KENT",
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -134,17 +131,59 @@
    "me": false
   },
   {
-   "team": "Kent State Golden Flashes",
-   "abbr": "KENT",
+   "team": "Miami (OH) RedHawks",
+   "abbr": "MOH",
    "w": 1,
-   "l": 0,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Western Michigan Broncos",
+   "abbr": "WMU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Eastern Michigan Eagles",
+   "abbr": "EMU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Ohio Bobcats",
+   "abbr": "OHIO",
+   "w": 1,
+   "l": 1,
+   "me": true
+  },
+  {
+   "team": "Bowling Green Falcons",
+   "abbr": "BGSU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Buffalo Bulls",
+   "abbr": "BUF",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
    "team": "Toledo Rockets",
    "abbr": "TOL",
    "w": 1,
-   "l": 0,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Ball State Cardinals",
+   "abbr": "BALL",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
@@ -155,38 +194,10 @@
    "me": false
   },
   {
-   "team": "Ohio Bobcats",
-   "abbr": "OHIO",
-   "w": 0,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Central Michigan Chippewas",
    "abbr": "CMU",
    "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Bowling Green Falcons",
-   "abbr": "BGSU",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Buffalo Bulls",
-   "abbr": "BUF",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Ball State Cardinals",
-   "abbr": "BALL",
-   "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -268,8 +279,8 @@
    "label": "Gm 8",
    "labelSpoken": "Game 8",
    "date": "Sat, Dec 5",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "91-77"
   },
   {
    "wk": "9",
@@ -278,7 +289,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sun, Dec 13",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "10",
@@ -464,67 +476,32 @@
    "date": "Fri, Mar 5"
   }
  ],
- "scouting": {
-  "title": "Central Michigan Chippewas",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 5 · 3:00 PM ET · McGuirk Arena"
-   ],
-   [
-    "Record",
-    "4-4 · T-7th in MAC (0-1 conference)"
-   ],
-   [
-    "Last game",
-    "L 83-93 at Miami (OH)"
-   ],
-   [
-    "Streak",
-    "L4"
-   ],
-   [
-    "Offense",
-    "79.1 points per game (157th of 365)"
-   ],
-   [
-    "Defense",
-    "79.5 points allowed per game (316th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "77.7",
+   "v": "79.4",
    "k": "Points per game",
-   "rank": 183,
+   "rank": 146,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "544 points in 7 games"
+   "d": "635 points in 8 games"
   },
   {
    "v": "77.0",
    "k": "Points allowed per game",
-   "rank": 273,
+   "rank": 276,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "539 allowed"
+   "d": "616 allowed"
   },
   {
-   "v": "+5",
+   "v": "+19",
    "k": "Point differential",
-   "rank": 254,
+   "rank": 231,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "CHST",
   "name": "Chicago State Cougars",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-8",
+ "record": "4-8",
  "divisionPlace": "7th in NEC by overall record",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Illinois State",
-  "opponentRecord": "5-4",
-  "home": true,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Jones Convocation Center",
+  "week": "Game 13",
+  "opponent": "Valparaiso",
+  "opponentRecord": "5-3",
+  "home": false,
+  "kickoffISO": "2026-12-12T20:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "3:00 PM ET",
+  "venue": "Athletics-Recreation Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 53-89 at Murray State",
-     "body": "Chicago State lost to Murray State 53-89 on the road (Wed, Dec 2). That puts them at 3-8, 7th in NEC by overall record.",
+     "tag": "new",
+     "title": "Win, 63-54 vs. Illinois State",
+     "body": "Chicago State beat Illinois State 63-54 at home (Sat, Dec 5). That puts them at 4-8, 7th in NEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Illinois State",
-     "body": "Game 12: vs. Illinois State (5-4), Sat, Dec 5 at 2:00 PM ET, Jones Convocation Center.",
+     "title": "Up next: at Valparaiso",
+     "body": "Game 13: at Valparaiso (5-3), Sat, Dec 12 at 3:00 PM ET, Athletics-Recreation Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Chicago State Men’s Basketball Defeats Illinois State For First Time in 41 Years",
+     "body": "From the Chicago State athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Chicago State athletics",
+       "url": "https://gocsucougars.com/news/2026/12/5/mens-basketball-chicago-state-mens-basketball-defeats-illinois-state-for-first-time-in-31-years.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Chicago State Men's Basketball Loses to Murray State Wednesday",
@@ -74,17 +85,6 @@
       {
        "name": "Chicago State athletics",
        "url": "https://gocsucougars.com/news/2026/11/30/chicago-state-mens-basketball-late-comeback-falls-short-against-evansville-monday.aspx"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "Chicago State Men's Basketball Snaps Four-Game Skid; Defeats Bradley For First Time",
-     "body": "From the Chicago State athletics site · Sat, Nov 28. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Chicago State athletics",
-       "url": "https://gocsucougars.com/news/2026/11/28/chicago-state-mens-basketball-snaps-four-game-skid-defeats-bradley-for-first-time.aspx"
       }
      ]
     }
@@ -116,15 +116,15 @@
    "me": false
   },
   {
-   "team": "Stonehill Skyhawks",
-   "abbr": "STO",
-   "w": 4,
+   "team": "Mercyhurst Lakers",
+   "abbr": "MERC",
+   "w": 5,
    "l": 6,
    "me": false
   },
   {
-   "team": "Mercyhurst Lakers",
-   "abbr": "MERC",
+   "team": "Stonehill Skyhawks",
+   "abbr": "STO",
    "w": 4,
    "l": 6,
    "me": false
@@ -139,7 +139,7 @@
   {
    "team": "Chicago State Cougars",
    "abbr": "CHST",
-   "w": 3,
+   "w": 4,
    "l": 8,
    "me": true
   },
@@ -154,7 +154,7 @@
    "team": "Long Island University Sharks",
    "abbr": "LIU",
    "w": 1,
-   "l": 8,
+   "l": 9,
    "me": false
   }
  ],
@@ -276,8 +276,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "63-54"
   },
   {
    "wk": "13",
@@ -286,7 +286,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -445,31 +446,31 @@
   }
  ],
  "scouting": {
-  "title": "Illinois State Redbirds",
+  "title": "Valparaiso Beacons",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:00 PM ET · Jones Convocation Center"
+    "Sat, Dec 12 · 3:00 PM ET · Athletics-Recreation Center"
    ],
    [
     "Record",
-    "5-4 · T-2nd in MVC (0-0 conference)"
+    "5-3 · T-2nd in MVC (0-1 conference)"
    ],
    [
     "Last game",
-    "W 74-57 at Eastern Illinois"
+    "L 70-79 at UIC"
    ],
    [
     "Streak",
-    "W2"
+    "L1"
    ],
    [
     "Offense",
-    "86.2 points per game (43rd of 365)"
+    "81.0 points per game (121st of 365)"
    ],
    [
     "Defense",
-    "70.7 points allowed per game (148th of 365)"
+    "71.0 points allowed per game (158th of 365)"
    ]
   ],
   "keys": [],
@@ -488,21 +489,21 @@
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "694 points in 11 games"
+   "d": "757 points in 12 games"
   },
   {
-   "v": "79.0",
+   "v": "76.9",
    "k": "Points allowed per game",
-   "rank": 311,
+   "rank": 275,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "869 allowed"
+   "d": "923 allowed"
   },
   {
-   "v": "-175",
+   "v": "-166",
    "k": "Point differential",
-   "rank": 358,
+   "rank": 354,
    "of": 365,
    "tie": false,
    "lowIsGood": false

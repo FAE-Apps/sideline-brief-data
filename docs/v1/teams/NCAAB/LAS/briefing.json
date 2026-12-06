@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "LAS",
   "name": "La Salle Explorers",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-4",
- "divisionPlace": "T-11th in A-10 by overall record",
- "streak": "W3",
+ "record": "6-4",
+ "divisionPlace": "11th in A-10 by overall record",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Drexel",
-  "opponentRecord": "4-4",
+  "week": "Game 11",
+  "opponent": "Monmouth",
+  "opponentRecord": "1-8",
   "home": false,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Wells Fargo Center",
-  "note": "Neutral site"
+  "kickoffISO": "2026-12-09T00:00:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "7:00 PM ET",
+  "venue": "OceanFirst Bank Center",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 93-86 vs. Wofford",
-     "body": "La Salle beat Wofford 93-86 at home (Tue, Dec 1). That puts them at 5-4, T-11th in A-10 by overall record.",
+     "tag": "new",
+     "title": "Win, 74-64 vs. Drexel",
+     "body": "La Salle beat Drexel 74-64 on a neutral site (Sat, Dec 5). That puts them at 6-4, 11th in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Drexel",
-     "body": "Game 10: vs. Drexel (4-4), Sat, Dec 5 at 2:00 PM ET, Wells Fargo Center.",
+     "title": "Up next: at Monmouth",
+     "body": "Game 11: at Monmouth (1-8), Tue, Dec 8 at 7:00 PM ET, OceanFirst Bank Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -136,7 +136,7 @@
   {
    "team": "George Washington Revolutionaries",
    "abbr": "GW",
-   "w": 7,
+   "w": 8,
    "l": 2,
    "me": false
   },
@@ -172,8 +172,15 @@
    "team": "Richmond Spiders",
    "abbr": "RICH",
    "w": 7,
-   "l": 3,
+   "l": 4,
    "me": false
+  },
+  {
+   "team": "La Salle Explorers",
+   "abbr": "LAS",
+   "w": 6,
+   "l": 4,
+   "me": true
   },
   {
    "team": "Loyola Chicago Ramblers",
@@ -188,13 +195,6 @@
    "w": 5,
    "l": 4,
    "me": false
-  },
-  {
-   "team": "La Salle Explorers",
-   "abbr": "LAS",
-   "w": 5,
-   "l": 4,
-   "me": true
   },
   {
    "team": "Dayton Flyers",
@@ -302,8 +302,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "74-64"
   },
   {
    "wk": "11",
@@ -312,7 +312,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -486,31 +487,31 @@
   }
  ],
  "scouting": {
-  "title": "Drexel Dragons",
+  "title": "Monmouth Hawks",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:00 PM ET · Wells Fargo Center"
+    "Tue, Dec 8 · 7:00 PM ET · OceanFirst Bank Center"
    ],
    [
     "Record",
-    "4-4 · 7th in CAA by overall record"
+    "1-8 · 13th in CAA by overall record"
    ],
    [
     "Last game",
-    "L 55-65 at Old Dominion"
+    "L 71-74 at Lehigh"
    ],
    [
     "Streak",
-    "L1"
+    "L6"
    ],
    [
     "Offense",
-    "67.6 points per game (327th of 365)"
+    "64.4 points per game (344th of 365)"
    ],
    [
     "Defense",
-    "71.4 points allowed per game (162nd of 365)"
+    "77.9 points allowed per game (296th of 365)"
    ]
   ],
   "keys": [],
@@ -523,29 +524,29 @@
  },
  "teamStats": [
   {
-   "v": "78.4",
+   "v": "78.0",
    "k": "Points per game",
-   "rank": 165,
+   "rank": 176,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "706 points in 9 games"
+   "d": "780 points in 10 games"
   },
   {
-   "v": "77.3",
+   "v": "76.0",
    "k": "Points allowed per game",
-   "rank": 284,
+   "rank": 259,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "696 allowed"
+   "d": "760 allowed"
   },
   {
-   "v": "+10",
+   "v": "+20",
    "k": "Point differential",
-   "rank": 244,
+   "rank": 229,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

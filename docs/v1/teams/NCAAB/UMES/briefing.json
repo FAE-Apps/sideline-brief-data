@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:03:47Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:03 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "UMES",
   "name": "Maryland Eastern Shore Hawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-9",
+ "record": "2-10",
  "divisionPlace": "8th in MEAC by overall record",
- "streak": "L4",
+ "streak": "L5",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "North Carolina A&T",
-  "opponentRecord": "6-2",
-  "home": true,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Hytche Center",
+  "week": "Game 14",
+  "opponent": "Virginia Tech",
+  "opponentRecord": "7-3",
+  "home": false,
+  "kickoffISO": "2026-12-11T00:00:00Z",
+  "dateLabel": "Thu, Dec 10",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Cassell Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 47-62 at Stony Brook",
-     "body": "Maryland Eastern Shore lost to Stony Brook 47-62 on the road (Wed, Dec 2). That puts them at 2-9, 8th in MEAC by overall record.",
+     "tag": "new",
+     "title": "Loss, 41-72 vs. North Carolina A&T",
+     "body": "Maryland Eastern Shore lost to North Carolina A&T 41-72 at home (Sat, Dec 5). That puts them at 2-10, 8th in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. North Carolina A&T",
-     "body": "Game 13: vs. North Carolina A&T (6-2), Sat, Dec 5 at 2:00 PM ET, Hytche Center.",
+     "title": "Up next: at Virginia Tech",
+     "body": "Game 14: at Virginia Tech (7-3), Thu, Dec 10 at 7:00 PM ET, Cassell Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -67,13 +67,6 @@
    "team": "Morgan State Bears",
    "abbr": "MORG",
    "w": 4,
-   "l": 5,
-   "me": false
-  },
-  {
-   "team": "Delaware State Hornets",
-   "abbr": "DSU",
-   "w": 3,
    "l": 6,
    "me": false
   },
@@ -85,17 +78,24 @@
    "me": false
   },
   {
+   "team": "Delaware State Hornets",
+   "abbr": "DSU",
+   "w": 3,
+   "l": 7,
+   "me": false
+  },
+  {
    "team": "North Carolina Central Eagles",
    "abbr": "NCCU",
    "w": 3,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
    "team": "Norfolk State Spartans",
    "abbr": "NORF",
    "w": 3,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
@@ -109,7 +109,7 @@
    "team": "Maryland Eastern Shore Hawks",
    "abbr": "UMES",
    "w": 2,
-   "l": 9,
+   "l": 10,
    "me": true
   }
  ],
@@ -240,8 +240,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "41-72"
   },
   {
    "wk": "14",
@@ -250,7 +250,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -411,31 +412,31 @@
   }
  ],
  "scouting": {
-  "title": "North Carolina A&T Aggies",
+  "title": "Virginia Tech Hokies",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:00 PM ET · Hytche Center"
+    "Thu, Dec 10 · 7:00 PM ET · Cassell Coliseum"
    ],
    [
     "Record",
-    "6-2 · 3rd in CAA by overall record"
+    "7-3 · T-12th in ACC by overall record"
    ],
    [
     "Last game",
-    "W 90-67 vs. Washington Adventist"
+    "L 59-64 at West Virginia"
    ],
    [
     "Streak",
-    "W5"
+    "L2"
    ],
    [
     "Offense",
-    "79.9 points per game (144th of 365)"
+    "80.6 points per game (131st of 365)"
    ],
    [
     "Defense",
-    "67.4 points allowed per game (78th of 365)"
+    "71.2 points allowed per game (162nd of 365)"
    ]
   ],
   "keys": [],
@@ -448,27 +449,27 @@
  },
  "teamStats": [
   {
-   "v": "60.0",
+   "v": "58.4",
    "k": "Points per game",
-   "rank": 362,
+   "rank": 363,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "660 points in 11 games"
+   "d": "701 points in 12 games"
   },
   {
-   "v": "73.5",
+   "v": "73.3",
    "k": "Points allowed per game",
-   "rank": 207,
+   "rank": 208,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "808 allowed"
+   "d": "880 allowed"
   },
   {
-   "v": "-148",
+   "v": "-179",
    "k": "Point differential",
-   "rank": 351,
+   "rank": 358,
    "of": 365,
    "tie": false,
    "lowIsGood": false

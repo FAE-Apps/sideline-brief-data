@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:25:22Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:25 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "MARQ",
   "name": "Marquette Golden Eagles",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-4",
- "divisionPlace": "11th in Big East by overall record",
- "streak": "W1",
+ "record": "6-4",
+ "divisionPlace": "T-10th in Big East by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Wisconsin",
-  "opponentRecord": "6-2",
+  "week": "Game 11",
+  "opponent": "New Hampshire",
+  "opponentRecord": "6-5",
   "home": true,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
+  "kickoffISO": "2026-12-10T00:30:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "7:30 PM ET",
   "venue": "Fiserv Forum",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 73-47 vs. Wagner",
-     "body": "Marquette beat Wagner 73-47 at home (Tue, Dec 1). That puts them at 5-4, 11th in Big East by overall record.",
+     "tag": "new",
+     "title": "Win, 85-52 vs. Wisconsin",
+     "body": "Marquette beat Wisconsin 85-52 at home (Sat, Dec 5). That puts them at 6-4, T-10th in Big East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Wisconsin",
-     "body": "Game 10: vs. Wisconsin (6-2), Sat, Dec 5 at 2:00 PM ET, Fiserv Forum.",
+     "title": "Up next: vs. New Hampshire",
+     "body": "Game 11: vs. New Hampshire (6-5), Wed, Dec 9 at 7:30 PM ET, Fiserv Forum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "#MUBB Earns 85-52 Win Against Wisconsin at Fiserv Forum",
+     "body": "From the Marquette athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Marquette athletics",
+       "url": "https://gomarquette.com/news/2026/12/5/mens-basketball-mub-vs-wisconsin"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "#MUBB Radio Show Returns Dec. 3 To MOTOR Bar & Restaurant",
@@ -131,13 +142,6 @@
    "me": false
   },
   {
-   "team": "DePaul Blue Demons",
-   "abbr": "DEP",
-   "w": 7,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Georgetown Hoyas",
    "abbr": "GTWN",
    "w": 7,
@@ -147,6 +151,13 @@
   {
    "team": "Xavier Musketeers",
    "abbr": "XAV",
+   "w": 7,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "DePaul Blue Demons",
+   "abbr": "DEP",
    "w": 7,
    "l": 2,
    "me": false
@@ -189,7 +200,7 @@
   {
    "team": "Marquette Golden Eagles",
    "abbr": "MARQ",
-   "w": 5,
+   "w": 6,
    "l": 4,
    "me": true
   }
@@ -292,8 +303,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "85-52"
   },
   {
    "wk": "11",
@@ -302,7 +313,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -494,31 +506,31 @@
   }
  ],
  "scouting": {
-  "title": "Wisconsin Badgers",
+  "title": "New Hampshire Wildcats",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:00 PM ET · Fiserv Forum"
+    "Wed, Dec 9 · 7:30 PM ET · Fiserv Forum"
    ],
    [
     "Record",
-    "6-2 · T-1st in Big Ten (1-0 conference)"
+    "6-5 · 3rd in Am. East by overall record"
    ],
    [
     "Last game",
-    "W 82-73 at Northwestern"
+    "L 77-80 at Boston University"
    ],
    [
     "Streak",
-    "W2"
+    "L1"
    ],
    [
     "Offense",
-    "77.6 points per game (184th of 365)"
+    "66.9 points per game (332nd of 365)"
    ],
    [
     "Defense",
-    "65.8 points allowed per game (49th of 365)"
+    "63.5 points allowed per game (28th of 365)"
    ]
   ],
   "keys": [],
@@ -531,27 +543,27 @@
  },
  "teamStats": [
   {
-   "v": "77.0",
+   "v": "77.8",
    "k": "Points per game",
-   "rank": 198,
+   "rank": 178,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "693 points in 9 games"
+   "d": "778 points in 10 games"
   },
   {
-   "v": "60.0",
+   "v": "59.2",
    "k": "Points allowed per game",
-   "rank": 6,
+   "rank": 4,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "540 allowed"
+   "d": "592 allowed"
   },
   {
-   "v": "+153",
+   "v": "+186",
    "k": "Point differential",
-   "rank": 38,
+   "rank": 20,
    "of": 365,
    "tie": false,
    "lowIsGood": false

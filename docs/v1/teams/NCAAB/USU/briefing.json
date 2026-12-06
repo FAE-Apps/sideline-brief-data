@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:25:22Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:25 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "USU",
   "name": "Utah State Aggies",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-1",
+ "record": "8-1",
  "divisionPlace": "3rd in Pac-12 by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Montana",
-  "opponentRecord": "4-4",
-  "home": true,
-  "kickoffISO": "2026-12-05T23:30:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "6:30 PM ET",
-  "venue": "Dee Glen Smith Spectrum",
+  "week": "Game 10",
+  "opponent": "No. 21 BYU",
+  "opponentRecord": "8-1",
+  "home": false,
+  "kickoffISO": "2026-12-10T03:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "10:00 PM ET",
+  "venue": "Marriott Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 71-77 at New Mexico",
-     "body": "Utah State lost to New Mexico 71-77 on the road (Sun, Nov 29). That puts them at 7-1, 3rd in Pac-12 by overall record.",
+     "tag": "new",
+     "title": "Win, 97-47 vs. Montana",
+     "body": "Utah State beat Montana 97-47 at home (Sat, Dec 5). That puts them at 8-1, 3rd in Pac-12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Montana",
-     "body": "Game 9: vs. Montana (4-4), Sat, Dec 5 at 6:30 PM ET, Dee Glen Smith Spectrum.",
+     "title": "Up next: at BYU",
+     "body": "Game 10: at No. 21 BYU (8-1), Wed, Dec 9 at 10:00 PM ET, Marriott Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -150,13 +150,6 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Texas State Bobcats",
-   "abbr": "TXST",
-   "w": 11,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Oregon State Beavers",
    "abbr": "ORST",
    "w": 9,
@@ -164,15 +157,29 @@
    "me": false
   },
   {
+   "team": "Texas State Bobcats",
+   "abbr": "TXST",
+   "w": 11,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Utah State Aggies",
    "abbr": "USU",
-   "w": 7,
+   "w": 8,
    "l": 1,
    "me": true
   },
   {
    "team": "Boise State Broncos",
    "abbr": "BOIS",
+   "w": 7,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "San Diego State Aztecs",
+   "abbr": "SDSU",
    "w": 7,
    "l": 2,
    "me": false
@@ -185,22 +192,15 @@
    "me": false
   },
   {
-   "team": "San Diego State Aztecs",
-   "abbr": "SDSU",
-   "w": 6,
-   "l": 2,
+   "team": "Fresno State Bulldogs",
+   "abbr": "FRES",
+   "w": 7,
+   "l": 3,
    "me": false
   },
   {
    "team": "Colorado State Rams",
    "abbr": "CSU",
-   "w": 6,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Fresno State Bulldogs",
-   "abbr": "FRES",
    "w": 6,
    "l": 3,
    "me": false
@@ -301,8 +301,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "97-47"
   },
   {
    "wk": "10",
@@ -311,7 +311,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -495,31 +496,35 @@
   }
  ],
  "scouting": {
-  "title": "Montana Grizzlies",
+  "title": "BYU Cougars",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 6:30 PM ET · Dee Glen Smith Spectrum"
+    "Wed, Dec 9 · 10:00 PM ET · Marriott Center"
    ],
    [
     "Record",
-    "4-4 · T-1st in Big Sky (1-0 conference)"
+    "8-1 · T-2nd in Big 12 by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 21 in the AP Top 25"
    ],
    [
     "Last game",
-    "W 80-62 at Northern Arizona"
+    "W 91-57 vs. Northwestern"
    ],
    [
     "Streak",
-    "W1"
+    "W2"
    ],
    [
     "Offense",
-    "72.0 points per game (278th of 365)"
+    "89.6 points per game (15th of 365)"
    ],
    [
     "Defense",
-    "66.9 points allowed per game (71st of 365)"
+    "71.8 points allowed per game (170th of 365)"
    ]
   ],
   "keys": [],
@@ -532,27 +537,27 @@
  },
  "teamStats": [
   {
-   "v": "95.6",
+   "v": "95.8",
    "k": "Points per game",
    "rank": 4,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "765 points in 8 games"
+   "d": "862 points in 9 games"
   },
   {
-   "v": "70.4",
+   "v": "67.8",
    "k": "Points allowed per game",
-   "rank": 137,
+   "rank": 89,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "563 allowed"
+   "d": "610 allowed"
   },
   {
-   "v": "+202",
+   "v": "+252",
    "k": "Point differential",
-   "rank": 11,
+   "rank": 4,
    "of": 365,
    "tie": false,
    "lowIsGood": false

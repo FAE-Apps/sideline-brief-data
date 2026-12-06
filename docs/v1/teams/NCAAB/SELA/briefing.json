@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "SELA",
   "name": "SE Louisiana Lions",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-5",
- "divisionPlace": "T-2nd in Southland (0-0 conference)",
- "streak": "L1",
+ "record": "4-5",
+ "divisionPlace": "T-1st in Southland (1-0 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Incarnate Word",
-  "opponentRecord": "1-7",
+  "week": "Game 10",
+  "opponent": "Houston Christian",
+  "opponentRecord": "7-2",
   "home": true,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
+  "kickoffISO": "2026-12-08T00:00:00Z",
+  "dateLabel": "Mon, Dec 7",
+  "timeLabel": "7:00 PM ET",
   "venue": "Pride Roofing University Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 61-78 at George Washington",
-     "body": "SE Louisiana lost to George Washington 61-78 on the road (Tue, Dec 1). That puts them at 3-5, T-2nd in Southland (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 68-63 vs. Incarnate Word",
+     "body": "SE Louisiana beat Incarnate Word 68-63 at home (Sat, Dec 5). That puts them at 4-5, T-1st in Southland (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Incarnate Word",
-     "body": "Game 9: vs. Incarnate Word (1-7), Sat, Dec 5 at 2:00 PM ET, Pride Roofing University Center.",
+     "title": "Up next: vs. Houston Christian",
+     "body": "Game 10: vs. Houston Christian (7-2), Mon, Dec 7 at 7:00 PM ET, Pride Roofing University Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,17 @@
    "items": [
     {
      "tag": "new",
+     "title": "Lions Hold Off UIW 68-63 in Home Opener",
+     "body": "From the SE Louisiana athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "SE Louisiana athletics",
+       "url": "https://lionsports.net/news/2026/12/5/mens-basketball-lions-hold-off-uiw-68-63-in-home-opener.aspx"
+      }
+     ]
+    },
+    {
+     "tag": "",
      "title": "Southeastern Opens Southland Conference Play at Home",
      "body": "From the SE Louisiana athletics site · Fri, Dec 4. Tap the source to read it there.",
      "sources": [
@@ -106,8 +117,29 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "McNeese Cowboys",
+   "abbr": "MCN",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "UT Rio Grande Valley Vaqueros",
    "abbr": "RGV",
+   "w": 2,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "SE Louisiana Lions",
+   "abbr": "SELA",
+   "w": 1,
+   "l": 0,
+   "me": true
+  },
+  {
+   "team": "Texas A&M-Corpus Christi Islanders",
+   "abbr": "AMCC",
    "w": 1,
    "l": 0,
    "me": false
@@ -116,7 +148,7 @@
    "team": "Houston Christian Huskies",
    "abbr": "HCU",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -134,22 +166,8 @@
    "me": false
   },
   {
-   "team": "McNeese Cowboys",
-   "abbr": "MCN",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "East Texas A&M Lions",
    "abbr": "ETAM",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "New Orleans Privateers",
-   "abbr": "UNO",
    "w": 0,
    "l": 0,
    "me": false
@@ -162,31 +180,24 @@
    "me": false
   },
   {
-   "team": "SE Louisiana Lions",
-   "abbr": "SELA",
+   "team": "New Orleans Privateers",
+   "abbr": "UNO",
    "w": 0,
-   "l": 0,
-   "me": true
-  },
-  {
-   "team": "Texas A&M-Corpus Christi Islanders",
-   "abbr": "AMCC",
-   "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Nicholls Colonels",
    "abbr": "NICH",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Incarnate Word Cardinals",
    "abbr": "UIW",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   }
  ],
@@ -278,8 +289,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "68-63"
   },
   {
    "wk": "10",
@@ -288,7 +299,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Mon, Dec 7",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -490,31 +502,31 @@
   }
  ],
  "scouting": {
-  "title": "Incarnate Word Cardinals",
+  "title": "Houston Christian Huskies",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:00 PM ET · Pride Roofing University Center"
+    "Mon, Dec 7 · 7:00 PM ET · Pride Roofing University Center"
    ],
    [
     "Record",
-    "1-7 · T-2nd in Southland (0-0 conference)"
+    "7-2 · T-5th in Southland (0-1 conference)"
    ],
    [
     "Last game",
-    "L 71-91 at Grand Canyon"
+    "L 72-92 at McNeese"
    ],
    [
     "Streak",
-    "L2"
+    "L1"
    ],
    [
     "Offense",
-    "70.8 points per game (297th of 365)"
+    "84.4 points per game (63rd of 365)"
    ],
    [
     "Defense",
-    "80.8 points allowed per game (329th of 365)"
+    "69.4 points allowed per game (114th of 365)"
    ]
   ],
   "keys": [],
@@ -527,27 +539,27 @@
  },
  "teamStats": [
   {
-   "v": "65.6",
+   "v": "65.9",
    "k": "Points per game",
-   "rank": 340,
+   "rank": 339,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "525 points in 8 games"
+   "d": "593 points in 9 games"
   },
   {
-   "v": "83.6",
+   "v": "81.3",
    "k": "Points allowed per game",
-   "rank": 346,
+   "rank": 334,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "669 allowed"
+   "d": "732 allowed"
   },
   {
-   "v": "-144",
+   "v": "-139",
    "k": "Point differential",
-   "rank": 350,
+   "rank": 348,
    "of": 365,
    "tie": false,
    "lowIsGood": false

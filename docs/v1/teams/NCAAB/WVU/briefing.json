@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "WVU",
   "name": "West Virginia Mountaineers",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-2",
- "divisionPlace": "T-9th in Big 12 by overall record",
- "streak": "W2",
+ "record": "7-2",
+ "divisionPlace": "T-8th in Big 12 by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Virginia Tech",
-  "opponentRecord": "7-2",
-  "home": true,
-  "kickoffISO": "2026-12-05T21:30:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "4:30 PM ET",
-  "venue": "WVU Coliseum",
-  "note": null
+  "week": "Game 10",
+  "opponent": "No. 25 Pittsburgh",
+  "opponentRecord": "10-0",
+  "home": false,
+  "kickoffISO": "2026-12-09T23:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "6:00 PM ET",
+  "venue": "PPG Paints Arena",
+  "note": "Neutral site"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 87-46 vs. Mercyhurst",
-     "body": "West Virginia beat Mercyhurst 87-46 at home (Tue, Dec 1). That puts them at 6-2, T-9th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Win, 64-59 vs. Virginia Tech",
+     "body": "West Virginia beat Virginia Tech 64-59 at home (Sat, Dec 5). That puts them at 7-2, T-8th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Virginia Tech",
-     "body": "Game 9: vs. Virginia Tech (7-2), Sat, Dec 5 at 4:30 PM ET, WVU Coliseum.",
+     "title": "Up next: vs. Pittsburgh",
+     "body": "Game 10: vs. No. 25 Pittsburgh (10-0), Wed, Dec 9 at 6:00 PM ET, PPG Paints Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Mountaineers Outlast Hokies to Improve to 7-2 on the Season With Pitt Looming",
+     "body": "From the West Virginia athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "West Virginia athletics",
+       "url": "https://wvusports.com/news/2026/12/5/mens-basketball-mountaineers-outlast-hokies-to-improve-to-7-2-on-the-season-with-pitt-looming"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Mountaineers, Hokies to Renew Rivalry on Saturday in Morgantown",
@@ -108,8 +119,15 @@
   {
    "team": "Houston Cougars",
    "abbr": "HOU",
-   "w": 9,
+   "w": 10,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "BYU Cougars",
+   "abbr": "BYU",
+   "w": 8,
+   "l": 1,
    "me": false
   },
   {
@@ -134,15 +152,15 @@
    "me": false
   },
   {
-   "team": "BYU Cougars",
-   "abbr": "BYU",
-   "w": 7,
-   "l": 1,
+   "team": "Arizona Wildcats",
+   "abbr": "ARIZ",
+   "w": 8,
+   "l": 2,
    "me": false
   },
   {
-   "team": "Arizona Wildcats",
-   "abbr": "ARIZ",
+   "team": "Oklahoma State Cowboys",
+   "abbr": "OKST",
    "w": 8,
    "l": 2,
    "me": false
@@ -155,23 +173,16 @@
    "me": false
   },
   {
-   "team": "Oklahoma State Cowboys",
-   "abbr": "OKST",
-   "w": 7,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "TCU Horned Frogs",
    "abbr": "TCU",
-   "w": 6,
+   "w": 7,
    "l": 2,
    "me": false
   },
   {
    "team": "West Virginia Mountaineers",
    "abbr": "WVU",
-   "w": 6,
+   "w": 7,
    "l": 2,
    "me": true
   },
@@ -197,16 +208,16 @@
    "me": false
   },
   {
-   "team": "Colorado Buffaloes",
-   "abbr": "COLO",
+   "team": "Utah Utes",
+   "abbr": "UTAH",
    "w": 4,
    "l": 4,
    "me": false
   },
   {
-   "team": "Utah Utes",
-   "abbr": "UTAH",
-   "w": 3,
+   "team": "Colorado Buffaloes",
+   "abbr": "COLO",
+   "w": 4,
    "l": 4,
    "me": false
   },
@@ -306,8 +317,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 5",
-   "time": "4:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "64-59"
   },
   {
    "wk": "10",
@@ -316,7 +327,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -515,31 +527,35 @@
   }
  ],
  "scouting": {
-  "title": "Virginia Tech Hokies",
+  "title": "Pittsburgh Panthers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 4:30 PM ET · WVU Coliseum"
+    "Wed, Dec 9 · 6:00 PM ET · PPG Paints Arena"
    ],
    [
     "Record",
-    "7-2 · T-6th in ACC by overall record"
+    "10-0 · 1st in ACC by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 25 in the AP Top 25"
    ],
    [
     "Last game",
-    "L 66-72 vs. Ole Miss"
+    "W 70-50 vs. Tarleton State"
    ],
    [
     "Streak",
-    "L1"
+    "W10"
    ],
    [
     "Offense",
-    "83.0 points per game (83rd of 365)"
+    "81.2 points per game (116th of 365)"
    ],
    [
     "Defense",
-    "72.0 points allowed per game (175th of 365)"
+    "64.4 points allowed per game (36th of 365)"
    ]
   ],
   "keys": [],
@@ -552,27 +568,27 @@
  },
  "teamStats": [
   {
-   "v": "80.8",
+   "v": "78.9",
    "k": "Points per game",
-   "rank": 130,
+   "rank": 159,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "646 points in 8 games"
+   "d": "710 points in 9 games"
   },
   {
-   "v": "63.2",
+   "v": "62.8",
    "k": "Points allowed per game",
-   "rank": 28,
+   "rank": 20,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "506 allowed"
+   "d": "565 allowed"
   },
   {
-   "v": "+140",
+   "v": "+145",
    "k": "Point differential",
-   "rank": 52,
+   "rank": 46,
    "of": 365,
    "tie": true,
    "lowIsGood": false

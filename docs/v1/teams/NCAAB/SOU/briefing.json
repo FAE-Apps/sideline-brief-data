@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "SOU",
   "name": "Southern Jaguars",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-7",
+ "record": "2-8",
  "divisionPlace": "6th in SWAC by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Fresno State",
-  "opponentRecord": "6-3",
+  "week": "Game 11",
+  "opponent": "Oregon",
+  "opponentRecord": "4-5",
   "home": false,
-  "kickoffISO": "2026-12-05T19:30:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:30 PM ET",
-  "venue": "Save Mart Center",
+  "kickoffISO": "2026-12-17T03:30:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "10:30 PM ET",
+  "venue": "Matthew Knight Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 109-57 vs. Champion Christian",
-     "body": "Southern beat Champion Christian 109-57 at home (Tue, Dec 1). That puts them at 2-7, 6th in SWAC by overall record.",
+     "tag": "new",
+     "title": "Loss, 69-87 at Fresno State",
+     "body": "Southern lost to Fresno State 69-87 on the road (Sat, Dec 5). That puts them at 2-8, 6th in SWAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Fresno State",
-     "body": "Game 10: at Fresno State (6-3), Sat, Dec 5 at 2:30 PM ET, Save Mart Center.",
+     "title": "Up next: at Oregon",
+     "body": "Game 11: at Oregon (4-5), Wed, Dec 16 at 10:30 PM ET, Matthew Knight Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -177,7 +177,7 @@
    "team": "Southern Jaguars",
    "abbr": "SOU",
    "w": 2,
-   "l": 7,
+   "l": 8,
    "me": true
   },
   {
@@ -219,7 +219,7 @@
    "team": "Florida A&M Rattlers",
    "abbr": "FAMU",
    "w": 0,
-   "l": 9,
+   "l": 10,
    "me": false
   }
  ],
@@ -321,8 +321,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "2:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "69-87"
   },
   {
    "wk": "11",
@@ -331,7 +331,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 16",
-   "time": "10:30 PM ET"
+   "time": "10:30 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -510,31 +511,31 @@
   }
  ],
  "scouting": {
-  "title": "Fresno State Bulldogs",
+  "title": "Oregon Ducks",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:30 PM ET · Save Mart Center"
+    "Wed, Dec 16 · 10:30 PM ET · Matthew Knight Arena"
    ],
    [
     "Record",
-    "6-3 · T-7th in Pac-12 by overall record"
+    "4-5 · T-8th in Big Ten (0-2 conference)"
    ],
    [
     "Last game",
-    "L 76-101 at Santa Clara"
+    "L 75-81 vs. USC"
    ],
    [
     "Streak",
-    "L1"
+    "L2"
    ],
    [
     "Offense",
-    "82.3 points per game (99th of 365)"
+    "81.1 points per game (120th of 365)"
    ],
    [
     "Defense",
-    "81.4 points allowed per game (333rd of 365)"
+    "75.8 points allowed per game (257th of 365)"
    ]
   ],
   "keys": [],
@@ -547,27 +548,27 @@
  },
  "teamStats": [
   {
-   "v": "71.0",
+   "v": "70.8",
    "k": "Points per game",
    "rank": 294,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "639 points in 9 games"
+   "d": "708 points in 10 games"
   },
   {
-   "v": "85.3",
+   "v": "85.5",
    "k": "Points allowed per game",
    "rank": 352,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "768 allowed"
+   "d": "855 allowed"
   },
   {
-   "v": "-129",
+   "v": "-147",
    "k": "Point differential",
-   "rank": 348,
+   "rank": 349,
    "of": 365,
    "tie": false,
    "lowIsGood": false

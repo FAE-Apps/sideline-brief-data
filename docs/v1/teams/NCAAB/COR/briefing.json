@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "COR",
   "name": "Cornell Big Red",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
- "divisionPlace": "3rd in Ivy by overall record",
- "streak": "W4",
+ "record": "6-4",
+ "divisionPlace": "4th in Ivy by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Colgate",
-  "opponentRecord": "5-4",
-  "home": false,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Cotterell Court",
+  "week": "Game 11",
+  "opponent": "UAlbany",
+  "opponentRecord": "4-6",
+  "home": true,
+  "kickoffISO": "2026-12-09T00:00:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Newman Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 92-81 at Long Island University",
-     "body": "Cornell beat Long Island University 92-81 on the road (Wed, Dec 2). That puts them at 6-3, 3rd in Ivy by overall record.",
+     "tag": "new",
+     "title": "Loss, 74-82 at Colgate",
+     "body": "Cornell lost to Colgate 74-82 on the road (Sat, Dec 5). That puts them at 6-4, 4th in Ivy by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Colgate",
-     "body": "Game 10: at Colgate (5-4), Sat, Dec 5 at 2:00 PM ET, Cotterell Court.",
+     "title": "Up next: vs. UAlbany",
+     "body": "Game 11: vs. UAlbany (4-6), Tue, Dec 8 at 7:00 PM ET, Newman Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Colgate Pulls Away Late To Top Men's Basketball, 82-74",
+     "body": "From the Cornell athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Cornell athletics",
+       "url": "https://cornellbigred.com/news/2026/12/5/colgate-pulls-away-late-to-top-mens-basketball-82-74.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Men's Basketball Visits Central New York Rival Colgate on Saturday",
@@ -120,24 +131,24 @@
    "me": false
   },
   {
+   "team": "Pennsylvania Quakers",
+   "abbr": "PENN",
+   "w": 7,
+   "l": 4,
+   "me": false
+  },
+  {
    "team": "Cornell Big Red",
    "abbr": "COR",
    "w": 6,
-   "l": 3,
-   "me": true
-  },
-  {
-   "team": "Pennsylvania Quakers",
-   "abbr": "PENN",
-   "w": 6,
    "l": 4,
-   "me": false
+   "me": true
   },
   {
    "team": "Yale Bulldogs",
    "abbr": "YALE",
    "w": 6,
-   "l": 4,
+   "l": 5,
    "me": false
   },
   {
@@ -260,8 +271,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "74-82"
   },
   {
    "wk": "11",
@@ -270,7 +281,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -433,31 +445,31 @@
   }
  ],
  "scouting": {
-  "title": "Colgate Raiders",
+  "title": "UAlbany Great Danes",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:00 PM ET · Cotterell Court"
+    "Tue, Dec 8 · 7:00 PM ET · Newman Arena"
    ],
    [
     "Record",
-    "5-4 · 3rd in Patriot by overall record"
+    "4-6 · 7th in Am. East by overall record"
    ],
    [
     "Last game",
-    "W 61-54 vs. Merrimack"
+    "L 64-97 at Penn State"
    ],
    [
     "Streak",
-    "W5"
+    "L4"
    ],
    [
     "Offense",
-    "73.6 points per game (260th of 365)"
+    "68.2 points per game (324th of 365)"
    ],
    [
     "Defense",
-    "65.2 points allowed per game (44th of 365)"
+    "75.3 points allowed per game (243rd of 365)"
    ]
   ],
   "keys": [],
@@ -470,29 +482,29 @@
  },
  "teamStats": [
   {
-   "v": "82.8",
+   "v": "81.9",
    "k": "Points per game",
-   "rank": 91,
+   "rank": 104,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "745 points in 9 games"
+   "d": "819 points in 10 games"
   },
   {
-   "v": "73.1",
+   "v": "74.0",
    "k": "Points allowed per game",
-   "rank": 203,
+   "rank": 221,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "658 allowed"
+   "d": "740 allowed"
   },
   {
-   "v": "+87",
+   "v": "+79",
    "k": "Point differential",
-   "rank": 122,
+   "rank": 140,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

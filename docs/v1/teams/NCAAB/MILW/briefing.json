@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "MILW",
   "name": "Milwaukee Panthers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-7",
- "divisionPlace": "T-7th in Horizon (0-1 conference)",
- "streak": "L5",
+ "record": "2-8",
+ "divisionPlace": "T-9th in Horizon (0-2 conference)",
+ "streak": "L6",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Northern Illinois",
-  "opponentRecord": "7-3",
+  "week": "Game 11",
+  "opponent": "South Dakota State",
+  "opponentRecord": "5-4",
   "home": false,
-  "kickoffISO": "2026-12-05T20:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "3:00 PM ET",
-  "venue": "NIU Convocation Center",
+  "kickoffISO": "2026-12-09T01:00:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "8:00 PM ET",
+  "venue": "First Bank & Trust Arena",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Loss, 67-86 vs. Wright State",
-     "body": "Milwaukee lost to Wright State 67-86 at home (Thu, Dec 3). That puts them at 2-7, T-7th in Horizon (0-1 conference).",
+     "title": "Loss, 66-84 at Northern Illinois",
+     "body": "Milwaukee lost to Northern Illinois 66-84 on the road (Sat, Dec 5). That puts them at 2-8, T-9th in Horizon (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Northern Illinois",
-     "body": "Game 10: at Northern Illinois (7-3), Sat, Dec 5 at 3:00 PM ET, NIU Convocation Center.",
+     "title": "Up next: at South Dakota State",
+     "body": "Game 11: at South Dakota State (5-4), Tue, Dec 8 at 8:00 PM ET, First Bank & Trust Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Huskies Pull Away From Panthers in Second Half",
+     "body": "From the Milwaukee athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Milwaukee athletics",
+       "url": "https://mkepanthers.com/news/2026/12/5/mens-basketball-huskies-pull-away-from-panthers-in-second-half.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "PREVIEW: Milwaukee Looks To Bounce Back At Northern Illinois Saturday",
@@ -117,16 +128,9 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Wright State Raiders",
-   "abbr": "WRST",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Northern Illinois Huskies",
    "abbr": "NIU",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -140,7 +144,7 @@
   {
    "team": "IU Indianapolis Jaguars",
    "abbr": "IUIN",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -149,6 +153,27 @@
    "abbr": "NKU",
    "w": 2,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Wright State Raiders",
+   "abbr": "WRST",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Cleveland State Vikings",
+   "abbr": "CLE",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Green Bay Phoenix",
+   "abbr": "GB",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
@@ -162,28 +187,14 @@
    "team": "Purdue Fort Wayne Mastodons",
    "abbr": "PFW",
    "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Cleveland State Vikings",
-   "abbr": "CLE",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Green Bay Phoenix",
-   "abbr": "GB",
-   "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Milwaukee Panthers",
    "abbr": "MILW",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": true
   },
   {
@@ -197,7 +208,7 @@
    "team": "Oakland Golden Grizzlies",
    "abbr": "OAK",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -299,8 +310,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "66-84"
   },
   {
    "wk": "11",
@@ -309,7 +320,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -498,31 +510,31 @@
   }
  ],
  "scouting": {
-  "title": "Northern Illinois Huskies",
+  "title": "South Dakota State Jackrabbits",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 3:00 PM ET · NIU Convocation Center"
+    "Tue, Dec 8 · 8:00 PM ET · First Bank & Trust Arena"
    ],
    [
     "Record",
-    "7-3 · T-1st in Horizon (1-0 conference)"
+    "5-4 · T-2nd in Summit by overall record"
    ],
    [
     "Last game",
-    "W 74-71 at Green Bay"
+    "L 79-81 vs. Fresno State"
    ],
    [
     "Streak",
-    "W4"
+    "L4"
    ],
    [
     "Offense",
-    "76.2 points per game (215th of 365)"
+    "79.4 points per game (143rd of 365)"
    ],
    [
     "Defense",
-    "71.7 points allowed per game (169th of 365)"
+    "71.9 points allowed per game (173rd of 365)"
    ]
   ],
   "keys": [],
@@ -535,29 +547,29 @@
  },
  "teamStats": [
   {
-   "v": "73.3",
+   "v": "72.6",
    "k": "Points per game",
-   "rank": 264,
+   "rank": 271,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "660 points in 9 games"
+   "d": "726 points in 10 games"
   },
   {
-   "v": "81.3",
+   "v": "81.6",
    "k": "Points allowed per game",
-   "rank": 332,
+   "rank": 336,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "732 allowed"
+   "d": "816 allowed"
   },
   {
-   "v": "-72",
+   "v": "-90",
    "k": "Point differential",
-   "rank": 325,
+   "rank": 335,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

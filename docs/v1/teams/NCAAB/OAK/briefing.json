@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "OAK",
   "name": "Oakland Golden Grizzlies",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "1-9",
- "divisionPlace": "T-7th in Horizon (0-1 conference)",
- "streak": "L4",
+ "record": "1-10",
+ "divisionPlace": "T-9th in Horizon (0-2 conference)",
+ "streak": "L5",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "IU Indianapolis",
-  "opponentRecord": "5-4",
+  "week": "Game 12",
+  "opponent": "Arkansas",
+  "opponentRecord": "6-3",
   "home": false,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
-  "venue": "James T. Morris Arena",
+  "kickoffISO": "2026-12-09T02:00:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "9:00 PM ET",
+  "venue": "Bud Walton Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 75-84 vs. Northern Kentucky",
-     "body": "Oakland lost to Northern Kentucky 75-84 at home (Wed, Dec 2). That puts them at 1-9, T-7th in Horizon (0-1 conference).",
+     "tag": "new",
+     "title": "Loss, 101-104 at IU Indianapolis",
+     "body": "Oakland lost to IU Indianapolis 101-104 on the road (Sat, Dec 5). That puts them at 1-10, T-9th in Horizon (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at IU Indianapolis",
-     "body": "Game 11: at IU Indianapolis (5-4), Sat, Dec 5 at 2:00 PM ET, James T. Morris Arena.",
+     "title": "Up next: at Arkansas",
+     "body": "Game 12: at Arkansas (6-3), Tue, Dec 8 at 9:00 PM ET, Bud Walton Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Oakland’s Offensive Outburst Falls Short in Overtime Heartbreaker at IU Indy",
+     "body": "From the Oakland athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Oakland athletics",
+       "url": "https://goldengrizzlies.com/news/2026/12/5/mens-basketball-oaklands-offensive-outburst-falls-short-in-overtime-heartbreaker-at-iu-indy.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Oakland Looks to Bounce Back Against IU Indy on Saturday",
@@ -95,16 +106,9 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Wright State Raiders",
-   "abbr": "WRST",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Northern Illinois Huskies",
    "abbr": "NIU",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -118,7 +122,7 @@
   {
    "team": "IU Indianapolis Jaguars",
    "abbr": "IUIN",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -127,6 +131,27 @@
    "abbr": "NKU",
    "w": 2,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Wright State Raiders",
+   "abbr": "WRST",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Cleveland State Vikings",
+   "abbr": "CLE",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Green Bay Phoenix",
+   "abbr": "GB",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
@@ -140,28 +165,14 @@
    "team": "Purdue Fort Wayne Mastodons",
    "abbr": "PFW",
    "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Cleveland State Vikings",
-   "abbr": "CLE",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Green Bay Phoenix",
-   "abbr": "GB",
-   "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Milwaukee Panthers",
    "abbr": "MILW",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -175,7 +186,7 @@
    "team": "Oakland Golden Grizzlies",
    "abbr": "OAK",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": true
   }
  ],
@@ -287,8 +298,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "101-104"
   },
   {
    "wk": "12",
@@ -297,7 +308,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 8",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -478,31 +490,31 @@
   }
  ],
  "scouting": {
-  "title": "IU Indianapolis Jaguars",
+  "title": "Arkansas Razorbacks",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:00 PM ET · James T. Morris Arena"
+    "Tue, Dec 8 · 9:00 PM ET · Bud Walton Arena"
    ],
    [
     "Record",
-    "5-4 · T-1st in Horizon (1-0 conference)"
+    "6-3 · T-11th in SEC by overall record"
    ],
    [
     "Last game",
-    "W 70-67 vs. Robert Morris"
+    "W 80-69 vs. Oral Roberts"
    ],
    [
     "Streak",
-    "W1"
+    "W2"
    ],
    [
     "Offense",
-    "78.4 points per game (165th of 365)"
+    "81.2 points per game (113th of 365)"
    ],
    [
     "Defense",
-    "76.4 points allowed per game (268th of 365)"
+    "69.0 points allowed per game (105th of 365)"
    ]
   ],
   "keys": [],
@@ -515,27 +527,27 @@
  },
  "teamStats": [
   {
-   "v": "66.0",
+   "v": "69.2",
    "k": "Points per game",
-   "rank": 334,
+   "rank": 315,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "660 points in 10 games"
+   "d": "761 points in 11 games"
   },
   {
-   "v": "87.5",
+   "v": "89.0",
    "k": "Points allowed per game",
    "rank": 358,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "875 allowed"
+   "d": "979 allowed"
   },
   {
-   "v": "-215",
+   "v": "-218",
    "k": "Point differential",
-   "rank": 363,
+   "rank": 362,
    "of": 365,
    "tie": false,
    "lowIsGood": false

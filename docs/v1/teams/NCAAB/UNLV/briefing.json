@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "UNLV",
   "name": "UNLV Rebels",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
- "divisionPlace": "6th in Mountain West by overall record",
- "streak": "W3",
+ "record": "6-4",
+ "divisionPlace": "T-8th in Mountain West by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "San Diego State",
-  "opponentRecord": "6-2",
-  "home": false,
-  "kickoffISO": "2026-12-05T21:30:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "4:30 PM ET",
-  "venue": "Viejas Arena",
-  "note": null
+  "week": "Game 11",
+  "opponent": "Washington State",
+  "opponentRecord": "4-6",
+  "home": true,
+  "kickoffISO": "2026-12-12T20:45:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "3:45 PM ET",
+  "venue": "Lee's Family Forum",
+  "note": "Neutral site"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 75-58 at San Francisco",
-     "body": "UNLV beat San Francisco 75-58 on the road (Wed, Dec 2). That puts them at 6-3, 6th in Mountain West by overall record.",
+     "tag": "new",
+     "title": "Loss, 62-87 at San Diego State",
+     "body": "UNLV lost to San Diego State 62-87 on the road (Sat, Dec 5). That puts them at 6-4, T-8th in Mountain West by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at San Diego State",
-     "body": "Game 10: at San Diego State (6-2), Sat, Dec 5 at 4:30 PM ET, Viejas Arena.",
+     "title": "Up next: vs. Washington State",
+     "body": "Game 11: vs. Washington State (4-6), Sat, Dec 12 at 3:45 PM ET, Lee's Family Forum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Runnin' Rebels Fall At San Diego State 87-62",
+     "body": "From the UNLV athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "UNLV athletics",
+       "url": "https://unlvrebels.com/news/2026/12/5/mens-basketball-runnin-rebels-fall-at-san-diego-state-87-62"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Runnin' Rebels Take Three-Game Winning Streak To San Diego State Saturday",
@@ -87,17 +98,6 @@
        "url": "https://unlvrebels.com/news/2026/12/1/mens-basketball-runnin-rebels-travel-to-san-francisco-wednesday-for-first-road-game-of-season"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Runnin' Rebels Remain Unbeaten At Home With 99-76 Victory Over UTRGV",
-     "body": "From the UNLV athletics site · Sat, Nov 28. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "UNLV athletics",
-       "url": "https://unlvrebels.com/news/2026/11/28/mens-basketball-runnin-rebels-remain-unbeaten-at-home-with-99-76-victory-over-utrgv"
-      }
-     ]
     }
    ]
   }
@@ -113,6 +113,13 @@
    "me": false
   },
   {
+   "team": "Wyoming Cowboys",
+   "abbr": "WYO",
+   "w": 8,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Nevada Wolf Pack",
    "abbr": "NEV",
    "w": 7,
@@ -120,9 +127,9 @@
    "me": false
   },
   {
-   "team": "Wyoming Cowboys",
-   "abbr": "WYO",
-   "w": 7,
+   "team": "New Mexico Lobos",
+   "abbr": "UNM",
+   "w": 6,
    "l": 2,
    "me": false
   },
@@ -130,22 +137,8 @@
    "team": "UTEP Miners",
    "abbr": "UTEP",
    "w": 6,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "New Mexico Lobos",
-   "abbr": "UNM",
-   "w": 5,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "UNLV Rebels",
-   "abbr": "UNLV",
-   "w": 6,
    "l": 3,
-   "me": true
+   "me": false
   },
   {
    "team": "Hawai'i Rainbow Warriors",
@@ -160,6 +153,13 @@
    "w": 5,
    "l": 3,
    "me": false
+  },
+  {
+   "team": "UNLV Rebels",
+   "abbr": "UNLV",
+   "w": 6,
+   "l": 4,
+   "me": true
   },
   {
    "team": "UC Davis Aggies",
@@ -274,8 +274,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "4:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "62-87"
   },
   {
    "wk": "11",
@@ -284,7 +284,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "3:45 PM ET"
+   "time": "3:45 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -481,31 +482,31 @@
   }
  ],
  "scouting": {
-  "title": "San Diego State Aztecs",
+  "title": "Washington State Cougars",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 4:30 PM ET · Viejas Arena"
+    "Sat, Dec 12 · 3:45 PM ET · Lee's Family Forum"
    ],
    [
     "Record",
-    "6-2 · T-5th in Pac-12 by overall record"
+    "4-6 · 9th in Pac-12 by overall record"
    ],
    [
     "Last game",
-    "L 75-78 vs. Texas Tech"
+    "L 69-84 at Southern Illinois"
    ],
    [
     "Streak",
-    "L1"
+    "L2"
    ],
    [
     "Offense",
-    "81.9 points per game (107th of 365)"
+    "76.9 points per game (198th of 365)"
    ],
    [
     "Defense",
-    "70.1 points allowed per game (133rd of 365)"
+    "75.3 points allowed per game (243rd of 365)"
    ]
   ],
   "keys": [],
@@ -518,27 +519,27 @@
  },
  "teamStats": [
   {
-   "v": "80.8",
+   "v": "78.9",
    "k": "Points per game",
-   "rank": 128,
+   "rank": 158,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "727 points in 9 games"
+   "d": "789 points in 10 games"
   },
   {
-   "v": "77.3",
+   "v": "78.3",
    "k": "Points allowed per game",
-   "rank": 284,
+   "rank": 298,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "696 allowed"
+   "d": "783 allowed"
   },
   {
-   "v": "+31",
+   "v": "+6",
    "k": "Point differential",
-   "rank": 214,
+   "rank": 249,
    "of": 365,
    "tie": true,
    "lowIsGood": false

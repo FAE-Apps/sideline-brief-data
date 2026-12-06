@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "UNM",
   "name": "New Mexico Lobos",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-2",
- "divisionPlace": "5th in Mountain West by overall record",
- "streak": "W2",
+ "record": "6-2",
+ "divisionPlace": "4th in Mountain West by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 8",
-  "opponent": "New Mexico State",
-  "opponentRecord": "2-6",
+  "week": "Game 9",
+  "opponent": "Saint Mary's",
+  "opponentRecord": "8-3",
   "home": true,
-  "kickoffISO": "2026-12-05T19:15:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:15 PM ET",
+  "kickoffISO": "2026-12-12T23:30:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "6:30 PM ET",
   "venue": "The Pit",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 77-71 vs. Utah State",
-     "body": "New Mexico beat Utah State 77-71 at home (Sun, Nov 29). That puts them at 5-2, 5th in Mountain West by overall record.",
+     "tag": "new",
+     "title": "Win, 72-64 vs. New Mexico State",
+     "body": "New Mexico beat New Mexico State 72-64 at home (Sat, Dec 5). That puts them at 6-2, 4th in Mountain West by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. New Mexico State",
-     "body": "Game 8: vs. New Mexico State (2-6), Sat, Dec 5 at 2:15 PM ET, The Pit.",
+     "title": "Up next: vs. Saint Mary's",
+     "body": "Game 9: vs. Saint Mary's (8-3), Sat, Dec 12 at 6:30 PM ET, The Pit.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -64,6 +64,13 @@
    "me": false
   },
   {
+   "team": "Wyoming Cowboys",
+   "abbr": "WYO",
+   "w": 8,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Nevada Wolf Pack",
    "abbr": "NEV",
    "w": 7,
@@ -71,29 +78,15 @@
    "me": false
   },
   {
-   "team": "Wyoming Cowboys",
-   "abbr": "WYO",
-   "w": 7,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "UTEP Miners",
-   "abbr": "UTEP",
-   "w": 6,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "New Mexico Lobos",
    "abbr": "UNM",
-   "w": 5,
+   "w": 6,
    "l": 2,
    "me": true
   },
   {
-   "team": "UNLV Rebels",
-   "abbr": "UNLV",
+   "team": "UTEP Miners",
+   "abbr": "UTEP",
    "w": 6,
    "l": 3,
    "me": false
@@ -110,6 +103,13 @@
    "abbr": "SJSU",
    "w": 5,
    "l": 3,
+   "me": false
+  },
+  {
+   "team": "UNLV Rebels",
+   "abbr": "UNLV",
+   "w": 6,
+   "l": 4,
    "me": false
   },
   {
@@ -205,8 +205,8 @@
    "label": "Gm 8",
    "labelSpoken": "Game 8",
    "date": "Sat, Dec 5",
-   "time": "2:15 PM ET",
-   "next": true
+   "result": "W",
+   "score": "72-64"
   },
   {
    "wk": "9",
@@ -215,7 +215,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sat, Dec 12",
-   "time": "6:30 PM ET"
+   "time": "6:30 PM ET",
+   "next": true
   },
   {
    "wk": "10",
@@ -404,31 +405,31 @@
   }
  ],
  "scouting": {
-  "title": "New Mexico State Aggies",
+  "title": "Saint Mary's Gaels",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:15 PM ET · The Pit"
+    "Sat, Dec 12 · 6:30 PM ET · The Pit"
    ],
    [
     "Record",
-    "2-6 · 10th in CUSA by overall record"
+    "8-3 · 3rd in WCC by overall record"
    ],
    [
     "Last game",
-    "W 65-54 vs. Denver"
+    "L 65-87 at Oklahoma State"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "67.6 points per game (327th of 365)"
+    "87.4 points per game (28th of 365)"
    ],
    [
     "Defense",
-    "74.9 points allowed per game (234th of 365)"
+    "76.7 points allowed per game (271st of 365)"
    ]
   ],
   "keys": [],
@@ -441,27 +442,27 @@
  },
  "teamStats": [
   {
-   "v": "87.1",
+   "v": "85.2",
    "k": "Points per game",
-   "rank": 33,
+   "rank": 53,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "610 points in 7 games"
+   "d": "682 points in 8 games"
   },
   {
-   "v": "73.9",
+   "v": "72.6",
    "k": "Points allowed per game",
-   "rank": 216,
+   "rank": 188,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "517 allowed"
+   "d": "581 allowed"
   },
   {
-   "v": "+93",
+   "v": "+101",
    "k": "Point differential",
-   "rank": 108,
+   "rank": 101,
    "of": 365,
    "tie": true,
    "lowIsGood": false

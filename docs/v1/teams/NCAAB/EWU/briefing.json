@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "EWU",
   "name": "Eastern Washington Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-7",
- "divisionPlace": "T-6th in Big Sky (0-1 conference)",
- "streak": "L4",
+ "record": "2-8",
+ "divisionPlace": "T-6th in Big Sky (0-2 conference)",
+ "streak": "L5",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Northern Colorado",
-  "opponentRecord": "5-5",
-  "home": false,
-  "kickoffISO": "2026-12-05T21:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Bank of Colorado Arena",
+  "week": "Game 11",
+  "opponent": "Northwest University",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-09T02:00:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "9:00 PM ET",
+  "venue": "Reese Court",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Loss, 71-86 at Portland State",
-     "body": "Eastern Washington lost to Portland State 71-86 on the road (Thu, Dec 3). That puts them at 2-7, T-6th in Big Sky (0-1 conference).",
+     "title": "Loss, 73-82 at Northern Colorado",
+     "body": "Eastern Washington lost to Northern Colorado 73-82 on the road (Sat, Dec 5). That puts them at 2-8, T-6th in Big Sky (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Northern Colorado",
-     "body": "Game 10: at Northern Colorado (5-5), Sat, Dec 5 at 4:00 PM ET, Bank of Colorado Arena.",
+     "title": "Up next: vs. Northwest University",
+     "body": "Game 11: vs. Northwest University, Tue, Dec 8 at 9:00 PM ET, Reese Court.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Eagles Fall to Northern Colorado Despite Second-Half Push",
+     "body": "From the Eastern Washington athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Eastern Washington athletics",
+       "url": "https://goeags.com/news/2026/12/5/mens-basketball-eagles-fall-to-northern-colorado-despite-second-half-push.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Eagles Fall to Portland State in Big Sky Opener",
@@ -97,14 +108,14 @@
   {
    "team": "Portland State Vikings",
    "abbr": "PRST",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "Northern Colorado Bears",
    "abbr": "UNCO",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -140,7 +151,7 @@
    "team": "Idaho Vandals",
    "abbr": "IDHO",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -158,18 +169,18 @@
    "me": false
   },
   {
-   "team": "Eastern Washington Eagles",
-   "abbr": "EWU",
-   "w": 0,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Weber State Wildcats",
    "abbr": "WEB",
    "w": 0,
    "l": 1,
    "me": false
+  },
+  {
+   "team": "Eastern Washington Eagles",
+   "abbr": "EWU",
+   "w": 0,
+   "l": 2,
+   "me": true
   }
  ],
  "schedule": [
@@ -270,8 +281,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "73-82"
   },
   {
    "wk": "11",
@@ -280,7 +291,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -459,51 +471,16 @@
    "date": "Mon, Mar 1"
   }
  ],
- "scouting": {
-  "title": "Northern Colorado Bears",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 5 · 4:00 PM ET · Bank of Colorado Arena"
-   ],
-   [
-    "Record",
-    "5-5 · T-1st in Big Sky (1-0 conference)"
-   ],
-   [
-    "Last game",
-    "W 76-74 vs. Idaho"
-   ],
-   [
-    "Streak",
-    "W1"
-   ],
-   [
-    "Offense",
-    "76.6 points per game (207th of 365)"
-   ],
-   [
-    "Defense",
-    "74.6 points allowed per game (228th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "71.3",
+   "v": "71.5",
    "k": "Points per game",
-   "rank": 288,
+   "rank": 286,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "642 points in 9 games"
+   "d": "715 points in 10 games"
   },
   {
    "v": "82.0",
@@ -512,10 +489,10 @@
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "738 allowed"
+   "d": "820 allowed"
   },
   {
-   "v": "-96",
+   "v": "-105",
    "k": "Point differential",
    "rank": 341,
    "of": 365,

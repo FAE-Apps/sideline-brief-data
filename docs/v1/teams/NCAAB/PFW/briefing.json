@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:37:17Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:37 PM ET",
+ "updated": "2026-12-06T01:52:45Z",
+ "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
  "team": {
   "abbr": "PFW",
   "name": "Purdue Fort Wayne Mastodons",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
- "divisionPlace": "T-7th in Horizon (0-1 conference)",
- "streak": "L1",
+ "record": "6-4",
+ "divisionPlace": "T-9th in Horizon (0-2 conference)",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Cleveland State",
-  "opponentRecord": "4-5",
-  "home": true,
-  "kickoffISO": "2026-12-05T19:00:00Z",
-  "dateLabel": "Sat, Dec 5",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Memorial Coliseum (IN)",
+  "week": "Game 11",
+  "opponent": "Xavier",
+  "opponentRecord": "7-2",
+  "home": false,
+  "kickoffISO": "2026-12-10T00:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Cintas Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 58-65 vs. Detroit Mercy",
-     "body": "Purdue Fort Wayne lost to Detroit Mercy 58-65 at home (Wed, Dec 2). That puts them at 6-3, T-7th in Horizon (0-1 conference).",
+     "tag": "new",
+     "title": "Loss, 67-68 vs. Cleveland State",
+     "body": "Purdue Fort Wayne lost to Cleveland State 67-68 at home (Sat, Dec 5). That puts them at 6-4, T-9th in Horizon (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Cleveland State",
-     "body": "Game 10: vs. Cleveland State (4-5), Sat, Dec 5 at 2:00 PM ET, Memorial Coliseum (IN).",
+     "title": "Up next: at Xavier",
+     "body": "Game 11: at Xavier (7-2), Wed, Dec 9 at 7:00 PM ET, Cintas Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "'Dons Fall to Cleveland State in Nailbiter",
+     "body": "From the Purdue Fort Wayne athletics site · Sat, Dec 5. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Purdue Fort Wayne athletics",
+       "url": "https://gomastodons.com/news/2026/12/5/mens-basketball-dons-fall-to-cleveland-state-in-nailbiter"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Purdue Fort Wayne Hosts Cleveland State For #HLMBB Contest",
@@ -87,17 +98,6 @@
        "url": "https://gomastodons.com/news/2026/12/1/mens-basketball-horizon-league-play-opens-with-visit-from-detroit-mercy"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Mastodon MBB Wins Fifth in a Row, Tops Wofford 92-87",
-     "body": "From the Purdue Fort Wayne athletics site · Sat, Nov 28. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Purdue Fort Wayne athletics",
-       "url": "https://gomastodons.com/news/2026/11/28/mens-basketball-mastodon-mbb-wins-fifth-in-a-row-tops-wofford-92-87"
-      }
-     ]
     }
    ]
   }
@@ -106,16 +106,9 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Wright State Raiders",
-   "abbr": "WRST",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Northern Illinois Huskies",
    "abbr": "NIU",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -129,7 +122,7 @@
   {
    "team": "IU Indianapolis Jaguars",
    "abbr": "IUIN",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -138,6 +131,27 @@
    "abbr": "NKU",
    "w": 2,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Wright State Raiders",
+   "abbr": "WRST",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Cleveland State Vikings",
+   "abbr": "CLE",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Green Bay Phoenix",
+   "abbr": "GB",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
@@ -151,28 +165,14 @@
    "team": "Purdue Fort Wayne Mastodons",
    "abbr": "PFW",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": true
-  },
-  {
-   "team": "Cleveland State Vikings",
-   "abbr": "CLE",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Green Bay Phoenix",
-   "abbr": "GB",
-   "w": 0,
-   "l": 1,
-   "me": false
   },
   {
    "team": "Milwaukee Panthers",
    "abbr": "MILW",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -186,7 +186,7 @@
    "team": "Oakland Golden Grizzlies",
    "abbr": "OAK",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -288,8 +288,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 5",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "67-68"
   },
   {
    "wk": "11",
@@ -298,7 +298,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -489,31 +490,31 @@
   }
  ],
  "scouting": {
-  "title": "Cleveland State Vikings",
+  "title": "Xavier Musketeers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 5 · 2:00 PM ET · Memorial Coliseum (IN)"
+    "Wed, Dec 9 · 7:00 PM ET · Cintas Center"
    ],
    [
     "Record",
-    "4-5 · T-7th in Horizon (0-1 conference)"
+    "7-2 · T-3rd in Big East by overall record"
    ],
    [
     "Last game",
-    "L 77-87 vs. Youngstown State"
+    "W 96-68 vs. Texas Southern"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "73.0 points per game (269th of 365)"
+    "83.2 points per game (75th of 365)"
    ],
    [
     "Defense",
-    "78.0 points allowed per game (296th of 365)"
+    "67.4 points allowed per game (77th of 365)"
    ]
   ],
   "keys": [],
@@ -526,29 +527,29 @@
  },
  "teamStats": [
   {
-   "v": "80.7",
+   "v": "79.3",
    "k": "Points per game",
-   "rank": 132,
+   "rank": 151,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "726 points in 9 games"
+   "d": "793 points in 10 games"
   },
   {
-   "v": "72.3",
+   "v": "71.9",
    "k": "Points allowed per game",
-   "rank": 185,
+   "rank": 174,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "651 allowed"
+   "d": "719 allowed"
   },
   {
-   "v": "+75",
+   "v": "+74",
    "k": "Point differential",
-   "rank": 145,
+   "rank": 149,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],
