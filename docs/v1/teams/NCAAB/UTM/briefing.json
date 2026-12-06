@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T07:51:00Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
+ "updated": "2026-12-06T19:31:28Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
  "team": {
   "abbr": "UTM",
   "name": "UT Martin Skyhawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
+ "record": "7-4",
  "divisionPlace": "1st in OVC by overall record",
- "streak": "W3",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "South Carolina",
-  "opponentRecord": "7-1",
+  "week": "Game 12",
+  "opponent": "North Alabama",
+  "opponentRecord": "5-3",
   "home": false,
-  "kickoffISO": "2026-12-06T17:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Colonial Life Arena",
+  "kickoffISO": "2026-12-10T00:30:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "7:30 PM ET",
+  "venue": "Flowers Hall",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 72-67 at Eastern Kentucky",
-     "body": "UT Martin beat Eastern Kentucky 72-67 on the road (Wed, Dec 2). That puts them at 7-3, 1st in OVC by overall record.",
+     "tag": "new",
+     "title": "Loss, 57-64 at South Carolina",
+     "body": "UT Martin lost to South Carolina 57-64 on the road (Sun, Dec 6). That puts them at 7-4, 1st in OVC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at South Carolina",
-     "body": "Game 11: at South Carolina (7-1), Sun, Dec 6 at 12:00 PM ET, Colonial Life Arena.",
+     "title": "Up next: at North Alabama",
+     "body": "Game 12: at North Alabama (5-3), Wed, Dec 9 at 7:30 PM ET, Flowers Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "title": "Surging UT Martin Travels For First-Ever Meeting Against South Carolina Tomorrow",
      "body": "From the UT Martin athletics site · Sat, Dec 5. Tap the source to read it there.",
      "sources": [
@@ -120,7 +120,7 @@
    "team": "UT Martin Skyhawks",
    "abbr": "UTM",
    "w": 7,
-   "l": 3,
+   "l": 4,
    "me": true
   },
   {
@@ -288,8 +288,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sun, Dec 6",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "57-64"
   },
   {
    "wk": "12",
@@ -298,7 +298,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 9",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -482,31 +483,31 @@
   }
  ],
  "scouting": {
-  "title": "South Carolina Gamecocks",
+  "title": "North Alabama Lions",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 12:00 PM ET · Colonial Life Arena"
+    "Wed, Dec 9 · 7:30 PM ET · Flowers Hall"
    ],
    [
     "Record",
-    "7-1 · T-6th in SEC by overall record"
+    "5-3 · 2nd in UAC by overall record"
    ],
    [
     "Last game",
-    "W 72-68 at NC State"
+    "L 75-102 at DePaul"
    ],
    [
     "Streak",
-    "W2"
+    "L1"
    ],
    [
     "Offense",
-    "77.0 points per game (190th of 365)"
+    "74.0 points per game (247th of 365)"
    ],
    [
     "Defense",
-    "63.8 points allowed per game (29th of 365)"
+    "76.0 points allowed per game (259th of 365)"
    ]
   ],
   "keys": [],
@@ -519,29 +520,29 @@
  },
  "teamStats": [
   {
-   "v": "89.0",
+   "v": "86.1",
    "k": "Points per game",
-   "rank": 21,
+   "rank": 37,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "890 points in 10 games"
+   "d": "947 points in 11 games"
   },
   {
-   "v": "70.5",
+   "v": "69.9",
    "k": "Points allowed per game",
-   "rank": 140,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "705 allowed"
-  },
-  {
-   "v": "+185",
-   "k": "Point differential",
-   "rank": 22,
+   "rank": 129,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "769 allowed"
+  },
+  {
+   "v": "+178",
+   "k": "Point differential",
+   "rank": 24,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

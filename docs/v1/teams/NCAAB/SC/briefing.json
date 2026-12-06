@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T07:51:00Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
+ "updated": "2026-12-06T19:31:28Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
  "team": {
   "abbr": "SC",
   "name": "South Carolina Gamecocks",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-1",
- "divisionPlace": "T-6th in SEC by overall record",
- "streak": "W2",
+ "record": "8-1",
+ "divisionPlace": "T-4th in SEC by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "UT Martin",
-  "opponentRecord": "7-3",
+  "week": "Game 10",
+  "opponent": "Youngstown State",
+  "opponentRecord": "6-4",
   "home": true,
-  "kickoffISO": "2026-12-06T17:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "12:00 PM ET",
+  "kickoffISO": "2026-12-12T21:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "4:00 PM ET",
   "venue": "Colonial Life Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 72-68 at NC State",
-     "body": "South Carolina beat NC State 72-68 on the road (Tue, Dec 1). That puts them at 7-1, T-6th in SEC by overall record.",
+     "tag": "new",
+     "title": "Win, 64-57 vs. UT Martin",
+     "body": "South Carolina beat UT Martin 64-57 at home (Sun, Dec 6). That puts them at 8-1, T-4th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. UT Martin",
-     "body": "Game 9: vs. UT Martin (7-3), Sun, Dec 6 at 12:00 PM ET, Colonial Life Arena.",
+     "title": "Up next: vs. Youngstown State",
+     "body": "Game 10: vs. Youngstown State (6-4), Sat, Dec 12 at 4:00 PM ET, Colonial Life Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "title": "Gamecocks Set for Sunday Tilt on ABC",
      "body": "From the South Carolina athletics site · Sat, Dec 5. Tap the source to read it there.",
      "sources": [
@@ -171,6 +171,13 @@
    "me": false
   },
   {
+   "team": "South Carolina Gamecocks",
+   "abbr": "SC",
+   "w": 8,
+   "l": 1,
+   "me": true
+  },
+  {
    "team": "Tennessee Volunteers",
    "abbr": "TENN",
    "w": 8,
@@ -185,13 +192,6 @@
    "me": false
   },
   {
-   "team": "South Carolina Gamecocks",
-   "abbr": "SC",
-   "w": 7,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Ole Miss Rebels",
    "abbr": "MISS",
    "w": 7,
@@ -201,7 +201,7 @@
   {
    "team": "Florida Gators",
    "abbr": "FLA",
-   "w": 7,
+   "w": 8,
    "l": 2,
    "me": false
   },
@@ -350,8 +350,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sun, Dec 6",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "64-57"
   },
   {
    "wk": "10",
@@ -360,7 +360,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 12",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -561,31 +562,31 @@
   }
  ],
  "scouting": {
-  "title": "UT Martin Skyhawks",
+  "title": "Youngstown State Penguins",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 12:00 PM ET · Colonial Life Arena"
+    "Sat, Dec 12 · 4:00 PM ET · Colonial Life Arena"
    ],
    [
     "Record",
-    "7-3 · 1st in OVC by overall record"
+    "6-4 · T-1st in Horizon (2-0 conference)"
    ],
    [
     "Last game",
-    "W 72-67 at Eastern Kentucky"
+    "W 69-59 at Robert Morris"
    ],
    [
     "Streak",
-    "W3"
+    "W4"
    ],
    [
     "Offense",
-    "89.0 points per game (21st of 365)"
+    "73.4 points per game (259th of 365)"
    ],
    [
     "Defense",
-    "70.5 points allowed per game (140th of 365)"
+    "75.5 points allowed per game (252nd of 365)"
    ]
   ],
   "keys": [],
@@ -598,29 +599,29 @@
  },
  "teamStats": [
   {
-   "v": "77.0",
+   "v": "75.6",
    "k": "Points per game",
-   "rank": 190,
+   "rank": 220,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "616 points in 8 games"
+   "d": "680 points in 9 games"
   },
   {
-   "v": "63.8",
+   "v": "63.0",
    "k": "Points allowed per game",
-   "rank": 29,
+   "rank": 21,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "510 allowed"
+   "d": "567 allowed"
   },
   {
-   "v": "+106",
+   "v": "+113",
    "k": "Point differential",
-   "rank": 96,
+   "rank": 87,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

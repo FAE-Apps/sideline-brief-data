@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T13:41:21Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 8:41 AM ET",
+ "updated": "2026-12-06T19:31:28Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
  "team": {
   "abbr": "OSU",
   "name": "Ohio State Buckeyes",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
- "divisionPlace": "T-1st in Big Ten (1-0 conference)",
- "streak": "W2",
+ "record": "6-4",
+ "divisionPlace": "8th in Big Ten (1-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Maryland",
-  "opponentRecord": "4-5",
-  "home": true,
-  "kickoffISO": "2026-12-06T17:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Schottenstein Center",
+  "week": "Game 11",
+  "opponent": "Notre Dame",
+  "opponentRecord": "8-3",
+  "home": false,
+  "kickoffISO": "2026-12-12T19:30:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "2:30 PM ET",
+  "venue": "Purcell Pavilion",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 85-75 at Nebraska",
-     "body": "Ohio State beat No. 18 Nebraska 85-75 on the road (Wed, Dec 2). That puts them at 6-3, T-1st in Big Ten (1-0 conference).",
+     "tag": "new",
+     "title": "Loss, 65-66 vs. Maryland",
+     "body": "Ohio State lost to Maryland 65-66 at home (Sun, Dec 6). That puts them at 6-4, 8th in Big Ten (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Maryland",
-     "body": "Game 10: vs. Maryland (4-5), Sun, Dec 6 at 12:00 PM ET, Schottenstein Center.",
+     "title": "Up next: at Notre Dame",
+     "body": "Game 11: at Notre Dame (8-3), Sat, Dec 12 at 2:30 PM ET, Purcell Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -78,7 +78,7 @@
      ]
     },
     {
-     "tag": "new",
+     "tag": "",
      "title": "PWHL Opening Weekend to Feature 27 Ohio State Alumnae Alumnae",
      "body": "From the Ohio State athletics site · Sat, Dec 5. Tap the source to read it there.",
      "sources": [
@@ -192,10 +192,17 @@
    "me": false
   },
   {
+   "team": "Maryland Terrapins",
+   "abbr": "MD",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Ohio State Buckeyes",
    "abbr": "OSU",
    "w": 1,
-   "l": 0,
+   "l": 1,
    "me": true
   },
   {
@@ -259,13 +266,6 @@
    "abbr": "ORE",
    "w": 0,
    "l": 2,
-   "me": false
-  },
-  {
-   "team": "Maryland Terrapins",
-   "abbr": "MD",
-   "w": 0,
-   "l": 0,
    "me": false
   },
   {
@@ -374,8 +374,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 6",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "65-66"
   },
   {
    "wk": "11",
@@ -384,7 +384,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "2:30 PM ET"
+   "time": "2:30 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -576,31 +577,31 @@
   }
  ],
  "scouting": {
-  "title": "Maryland Terrapins",
+  "title": "Notre Dame Fighting Irish",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 12:00 PM ET · Schottenstein Center"
+    "Sat, Dec 12 · 2:30 PM ET · Purcell Pavilion"
    ],
    [
     "Record",
-    "4-5 · T-8th in Big Ten (0-0 conference)"
+    "8-3 · 11th in ACC by overall record"
    ],
    [
     "Last game",
-    "W 89-81 vs. American University"
+    "L 73-76 vs. TCU"
    ],
    [
     "Streak",
-    "W1"
+    "L2"
    ],
    [
     "Offense",
-    "81.0 points per game (117th of 365)"
+    "83.1 points per game (75th of 365)"
    ],
    [
     "Defense",
-    "73.1 points allowed per game (206th of 365)"
+    "72.3 points allowed per game (181st of 365)"
    ]
   ],
   "keys": [],
@@ -613,29 +614,29 @@
  },
  "teamStats": [
   {
-   "v": "83.9",
+   "v": "82.0",
    "k": "Points per game",
-   "rank": 69,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "755 points in 9 games"
-  },
-  {
-   "v": "72.9",
-   "k": "Points allowed per game",
-   "rank": 194,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "656 allowed"
-  },
-  {
-   "v": "+99",
-   "k": "Point differential",
-   "rank": 106,
+   "rank": 98,
    "of": 365,
    "tie": true,
+   "lowIsGood": false,
+   "d": "820 points in 10 games"
+  },
+  {
+   "v": "72.2",
+   "k": "Points allowed per game",
+   "rank": 178,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "722 allowed"
+  },
+  {
+   "v": "+98",
+   "k": "Point differential",
+   "rank": 108,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],
