@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:06:30Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:06 PM ET",
+ "updated": "2026-12-06T21:58:57Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 4:58 PM ET",
  "team": {
   "abbr": "SF",
   "name": "San Francisco 49ers",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "10-1",
- "divisionPlace": "1st in NFC West (leads by 3.5 games)",
- "streak": "W4",
+ "record": "11-1",
+ "divisionPlace": "1st in NFC West (leads by 4 games)",
+ "streak": "W5",
  "nextGame": {
-  "week": "Week 13",
-  "opponent": "Giants",
-  "opponentRecord": "7-3-1",
-  "home": false,
-  "kickoffISO": "2026-12-06T18:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "1:00 PM ET",
-  "venue": "MetLife Stadium",
-  "line": "SF -7 · O/U 47.5",
-  "moneyline": "SF -354 · NYG +284"
+  "week": "Week 14",
+  "opponent": "Rams",
+  "opponentRecord": "7-5",
+  "home": true,
+  "kickoffISO": "2026-12-13T21:25:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "4:25 PM ET",
+  "venue": "Levi's Stadium",
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 20-17 vs. Seahawks",
-     "body": "The 49ers beat the Seahawks 20-17 at home in Week 12 (Sun, Nov 29). That puts them at 10-1, 1st in NFC West (leads by 3.5 games).",
+     "tag": "new",
+     "title": "Win, 33-23 at Giants",
+     "body": "The 49ers beat the Giants 33-23 on the road in Week 13 (Sun, Dec 6). That puts them at 11-1, 1st in NFC West (leads by 4 games).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202611290sfo.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612060nyg.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Giants",
-     "body": "Week 13: at the New York Giants (7-3-1), Sun, Dec 6 at 1:00 PM ET, MetLife Stadium. Line: SF -7 · O/U 47.5.",
+     "title": "Up next: vs. Rams",
+     "body": "Week 14: vs. the Los Angeles Rams (7-5), Sun, Dec 13 at 4:25 PM ET, Levi's Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -77,6 +77,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "2027 Pro Bowl Voting Is Open: Vote for Your Favorite 49ers",
+     "body": "From the San Francisco 49ers official site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "San Francisco 49ers official site",
+       "url": "https://www.49ers.com/news/2027-pro-bowl-voting-is-open-vote-for-your-favorite-49ers"
+      }
+     ]
+    },
     {
      "tag": "new",
      "title": "Brock Purdy, Mike Evans ACTIVE vs. Giants; Week 13 Inactives #SFvsNYG",
@@ -153,17 +164,6 @@
        "url": "https://www.49ers.com/news/power-rankings-where-the-49ers-stand-entering-week-13"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Ways to Watch and Listen: 49ers vs. Giants | Week 13",
-     "body": "From the San Francisco 49ers official site · Tue, Dec 1. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "San Francisco 49ers official site",
-       "url": "https://www.49ers.com/news/ways-to-watch-and-listen-49ers-vs-giants-week-13"
-      }
-     ]
     }
    ]
   }
@@ -226,12 +226,12 @@
    "note": "Week 13 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 13 injury report (via nflverse).",
+ "injuryNote": "From the official Week 13 injury report (via nflverse). The Week 14 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "San Francisco 49ers",
    "abbr": "SF",
-   "w": 10,
+   "w": 11,
    "l": 1,
    "me": true
   },
@@ -355,15 +355,16 @@
    "opp": "New York Giants",
    "home": false,
    "date": "Sun, Dec 6",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "33-23"
   },
   {
    "wk": "14",
    "opp": "Los Angeles Rams",
    "home": true,
    "date": "Sun, Dec 13",
-   "time": "4:25 PM ET"
+   "time": "4:25 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -395,39 +396,35 @@
   }
  ],
  "scouting": {
-  "title": "New York Giants",
+  "title": "Los Angeles Rams",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 1:00 PM ET · MetLife Stadium"
+    "Sun, Dec 13 · 4:25 PM ET · Levi's Stadium"
    ],
    [
     "Record",
-    "7-3-1 · 1st in NFC East (leads by 2 games)"
-   ],
-   [
-    "Line",
-    "SF -7 · O/U 47.5 · SF -354 · NYG +284"
+    "7-5 · 2nd in NFC West (4 games back)"
    ],
    [
     "Last game",
-    "W 34-30 at Colts"
+    "L 10-17 vs. Chiefs"
    ],
    [
     "Streak",
-    "W2"
+    "L1"
    ],
    [
     "Offense",
-    "23.6 points per game (13th of 32)"
+    "23.7 points per game (12th of 32)"
    ],
    [
     "Defense",
-    "22.2 points allowed per game (13th of 32)"
+    "18.1 points allowed per game (5th of 32)"
    ],
    [
     "Injuries",
-    "Week 13: 2 ruled out (Tavierre Thomas, Cam Skattebo)"
+    "Week 13: 1 ruled out (Coleman Shelton)"
    ]
   ],
   "keys": [],
@@ -437,34 +434,34 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "New York Giants official site",
-    "url": "https://www.giants.com"
+    "name": "Los Angeles Rams official site",
+    "url": "https://www.therams.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "30.5",
+   "v": "30.8",
    "k": "Points per game",
    "rank": 2,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "336 points in 11 games"
+   "d": "369 points in 12 games"
   },
   {
-   "v": "20.3",
+   "v": "20.5",
    "k": "Points allowed per game",
-   "rank": 8,
+   "rank": 9,
    "of": 32,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "223 allowed"
+   "d": "246 allowed"
   },
   {
-   "v": "+113",
+   "v": "+123",
    "k": "Point differential",
-   "rank": 2,
+   "rank": 1,
    "of": 32,
    "tie": false,
    "lowIsGood": false

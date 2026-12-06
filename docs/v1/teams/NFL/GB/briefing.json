@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:06:30Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:06 PM ET",
+ "updated": "2026-12-06T21:58:57Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 4:58 PM ET",
  "team": {
   "abbr": "GB",
   "name": "Green Bay Packers",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "6-5",
+ "record": "7-5",
  "divisionPlace": "4th in NFC North (3 games back)",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Week 13",
-  "opponent": "Saints",
-  "opponentRecord": "3-8",
-  "home": false,
-  "kickoffISO": "2026-12-06T18:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Caesars Superdome",
-  "line": "GB -6.5 · O/U 44.5",
-  "moneyline": "GB -300 · NO +244"
+  "week": "Week 14",
+  "opponent": "Bills",
+  "opponentRecord": "10-1",
+  "home": true,
+  "kickoffISO": "2026-12-14T01:20:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "8:20 PM ET",
+  "venue": "Lambeau Field",
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 13-26 at Rams",
-     "body": "The Packers lost to the Rams 13-26 on the road in Week 12 (Wed, Nov 25). That puts them at 6-5, 4th in NFC North (3 games back).",
+     "tag": "new",
+     "title": "Win, 33-20 at Saints",
+     "body": "The Packers beat the Saints 33-20 on the road in Week 13 (Sun, Dec 6). That puts them at 7-5, 4th in NFC North (3 games back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202611250ram.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612060nor.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Saints",
-     "body": "Week 13: at the New Orleans Saints (3-8), Sun, Dec 6 at 1:00 PM ET, Caesars Superdome. Line: GB -6.5 · O/U 44.5.",
+     "title": "Up next: vs. Bills",
+     "body": "Week 14: vs. the Buffalo Bills (10-1), Sun, Dec 13 at 8:20 PM ET, Lambeau Field.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -79,23 +79,23 @@
    "items": [
     {
      "tag": "new",
+     "title": "Packers defeat Saints, 33-20",
+     "body": "From the Green Bay Packers official site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Green Bay Packers official site",
+       "url": "https://www.packers.com/news/packers-saints-in-game-updates-week-13-2026"
+      }
+     ]
+    },
+    {
+     "tag": "new",
      "title": "Live Chat: Packers vs. Saints | Week 13",
      "body": "From the Green Bay Packers official site · Sun, Dec 6. Tap the source to read it there.",
      "sources": [
       {
        "name": "Green Bay Packers official site",
        "url": "https://www.packers.com/news/live-chat-packers-vs-saints-week-13-2026"
-      }
-     ]
-    },
-    {
-     "tag": "new",
-     "title": "Packers and Saints tied at 7 after first quarter",
-     "body": "From the Green Bay Packers official site · Sun, Dec 6. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Green Bay Packers official site",
-       "url": "https://www.packers.com/news/packers-saints-in-game-updates-week-13-2026"
       }
      ]
     },
@@ -122,7 +122,7 @@
      ]
     },
     {
-     "tag": "new",
+     "tag": "",
      "title": "Packers vs. Saints: This & that with stats",
      "body": "From the Green Bay Packers official site · Sat, Dec 5. Tap the source to read it there.",
      "sources": [
@@ -133,7 +133,7 @@
      ]
     },
     {
-     "tag": "new",
+     "tag": "",
      "title": "Packers announce roster move | Dec. 5, 2026",
      "body": "From the Green Bay Packers official site · Sat, Dec 5. Tap the source to read it there.",
      "sources": [
@@ -258,19 +258,19 @@
    "note": "Week 13 report · practice: Full Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 13 injury report (via nflverse).",
+ "injuryNote": "From the official Week 13 injury report (via nflverse). The Week 14 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "Chicago Bears",
    "abbr": "CHI",
-   "w": 9,
+   "w": 10,
    "l": 2,
    "me": false
   },
   {
    "team": "Detroit Lions",
    "abbr": "DET",
-   "w": 8,
+   "w": 9,
    "l": 3,
    "me": false
   },
@@ -284,7 +284,7 @@
   {
    "team": "Green Bay Packers",
    "abbr": "GB",
-   "w": 6,
+   "w": 7,
    "l": 5,
    "me": true
   }
@@ -387,15 +387,16 @@
    "opp": "New Orleans Saints",
    "home": false,
    "date": "Sun, Dec 6",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "33-20"
   },
   {
    "wk": "14",
    "opp": "Buffalo Bills",
    "home": true,
    "date": "Sun, Dec 13",
-   "time": "8:20 PM ET"
+   "time": "8:20 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -427,39 +428,35 @@
   }
  ],
  "scouting": {
-  "title": "New Orleans Saints",
+  "title": "Buffalo Bills",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 1:00 PM ET · Caesars Superdome"
+    "Sun, Dec 13 · 8:20 PM ET · Lambeau Field"
    ],
    [
     "Record",
-    "3-8 · T-2nd in NFC South (3 games back)"
-   ],
-   [
-    "Line",
-    "GB -6.5 · O/U 44.5 · GB -300 · NO +244"
+    "10-1 · 1st in AFC East (leads by 4 games)"
    ],
    [
     "Last game",
-    "L 9-19 at Bengals"
+    "W 13-10 vs. Chiefs"
    ],
    [
     "Streak",
-    "L3"
+    "W7"
    ],
    [
     "Offense",
-    "20.4 points per game (22nd of 32)"
+    "29.6 points per game (3rd of 32)"
    ],
    [
     "Defense",
-    "25.1 points allowed per game (23rd of 32)"
+    "19.8 points allowed per game (7th of 32)"
    ],
    [
     "Injuries",
-    "Week 13: 1 ruled out (Tyler Shough)"
+    "Week 13: 0 ruled out"
    ]
   ],
   "keys": [],
@@ -469,34 +466,34 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "New Orleans Saints official site",
-    "url": "https://www.neworleanssaints.com"
+    "name": "Buffalo Bills official site",
+    "url": "https://www.buffalobills.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "21.7",
+   "v": "22.7",
    "k": "Points per game",
-   "rank": 21,
+   "rank": 15,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "239 points in 11 games"
+   "d": "272 points in 12 games"
   },
   {
-   "v": "22.5",
+   "v": "22.2",
    "k": "Points allowed per game",
-   "rank": 15,
+   "rank": 14,
    "of": 32,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "247 allowed"
+   "d": "267 allowed"
   },
   {
-   "v": "-8",
+   "v": "+5",
    "k": "Point differential",
-   "rank": 19,
+   "rank": 15,
    "of": 32,
    "tie": false,
    "lowIsGood": false

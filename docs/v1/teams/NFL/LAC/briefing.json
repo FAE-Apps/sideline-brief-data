@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:06:30Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:06 PM ET",
+ "updated": "2026-12-06T21:58:57Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 4:58 PM ET",
  "team": {
   "abbr": "LAC",
   "name": "Los Angeles Chargers",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "1-10",
- "divisionPlace": "4th in AFC West (7.5 games back)",
- "streak": "L2",
+ "record": "1-11",
+ "divisionPlace": "4th in AFC West (8 games back)",
+ "streak": "L3",
  "nextGame": {
-  "week": "Week 13",
-  "opponent": "Buccaneers",
-  "opponentRecord": "3-8",
+  "week": "Week 14",
+  "opponent": "Raiders",
+  "opponentRecord": "5-7",
   "home": false,
-  "kickoffISO": "2026-12-06T18:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Raymond James Stadium",
-  "line": "TB -6 · O/U 41.5",
-  "moneyline": "LAC +232 · TB -284"
+  "kickoffISO": "2026-12-13T21:05:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "4:05 PM ET",
+  "venue": "Allegiant Stadium",
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 10-35 vs. Patriots",
-     "body": "The Chargers lost to the Patriots 10-35 at home in Week 12 (Sun, Nov 29). That puts them at 1-10, 4th in AFC West (7.5 games back).",
+     "tag": "new",
+     "title": "Loss, 12-20 at Buccaneers",
+     "body": "The Chargers lost to the Buccaneers 12-20 on the road in Week 13 (Sun, Dec 6). That puts them at 1-11, 4th in AFC West (8 games back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202611290sdg.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612060tam.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Buccaneers",
-     "body": "Week 13: at the Tampa Bay Buccaneers (3-8), Sun, Dec 6 at 1:00 PM ET, Raymond James Stadium. Line: TB -6 · O/U 41.5.",
+     "title": "Up next: at Raiders",
+     "body": "Week 14: at the Las Vegas Raiders (5-7), Sun, Dec 13 at 4:05 PM ET, Allegiant Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -77,6 +77,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Game Recap: Chargers Drop Week 13 Road Contest to Buccaneers",
+     "body": "From the Los Angeles Chargers official site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Los Angeles Chargers official site",
+       "url": "https://www.chargers.com/news/game-recap-buccaneers-week-13-2026"
+      }
+     ]
+    },
     {
      "tag": "new",
      "title": "Chargers-Buccaneers Week 13 Inactives: Justin Herbert Active Against Tampa Bay",
@@ -122,7 +133,7 @@
      ]
     },
     {
-     "tag": "new",
+     "tag": "",
      "title": "Los Angeles Chargers Sign Theo Wease to Active Roster",
      "body": "From the Los Angeles Chargers official site · Sat, Dec 5. Tap the source to read it there.",
      "sources": [
@@ -151,17 +162,6 @@
       {
        "name": "Los Angeles Chargers official site",
        "url": "https://www.chargers.com/news/nfl-betting-odds-buccaneers-game-picks-week-13-2026"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "How Omarion Hampton & Chargers RBs Are Approaching Matchup Against Buccaneers Defense",
-     "body": "From the Los Angeles Chargers official site · Thu, Dec 3. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Los Angeles Chargers official site",
-       "url": "https://www.chargers.com/news/omarion-hampton-keaton-mitchell-fantasy-depth-chart-week-13-2026"
       }
      ]
     }
@@ -258,7 +258,7 @@
    "note": "Week 13 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 13 injury report (via nflverse).",
+ "injuryNote": "From the official Week 13 injury report (via nflverse). The Week 14 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "Kansas City Chiefs",
@@ -285,7 +285,7 @@
    "team": "Los Angeles Chargers",
    "abbr": "LAC",
    "w": 1,
-   "l": 10,
+   "l": 11,
    "me": true
   }
  ],
@@ -387,15 +387,16 @@
    "opp": "Tampa Bay Buccaneers",
    "home": false,
    "date": "Sun, Dec 6",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "12-20"
   },
   {
    "wk": "14",
    "opp": "Las Vegas Raiders",
    "home": false,
    "date": "Sun, Dec 13",
-   "time": "4:05 PM ET"
+   "time": "4:05 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -427,39 +428,35 @@
   }
  ],
  "scouting": {
-  "title": "Tampa Bay Buccaneers",
+  "title": "Las Vegas Raiders",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 1:00 PM ET · Raymond James Stadium"
+    "Sun, Dec 13 · 4:05 PM ET · Allegiant Stadium"
    ],
    [
     "Record",
-    "3-8 · T-2nd in NFC South (3 games back)"
-   ],
-   [
-    "Line",
-    "TB -6 · O/U 41.5 · LAC +232 · TB -284"
+    "5-7 · 3rd in AFC West (4 games back)"
    ],
    [
     "Last game",
-    "L 20-38 vs. Panthers"
+    "W 16-13 at Browns"
    ],
    [
     "Streak",
-    "L3"
+    "W1"
    ],
    [
     "Offense",
-    "22.1 points per game (16th of 32)"
+    "24.2 points per game (11th of 32)"
    ],
    [
     "Defense",
-    "22.5 points allowed per game (15th of 32)"
+    "28.3 points allowed per game (29th of 32)"
    ],
    [
     "Injuries",
-    "Week 13: 2 ruled out (Antoine Winfield Jr., Josh Hayes)"
+    "Week 12: 4 ruled out (Adam Butler, Jackson Powers-Johnson, Tonka Hemingway…)"
    ]
   ],
   "keys": [],
@@ -469,32 +466,32 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Tampa Bay Buccaneers official site",
-    "url": "https://www.buccaneers.com"
+    "name": "Las Vegas Raiders official site",
+    "url": "https://www.raiders.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "16.2",
+   "v": "15.8",
    "k": "Points per game",
    "rank": 31,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "178 points in 11 games"
+   "d": "190 points in 12 games"
   },
   {
-   "v": "27.4",
+   "v": "26.8",
    "k": "Points allowed per game",
    "rank": 27,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "301 allowed"
+   "d": "321 allowed"
   },
   {
-   "v": "-123",
+   "v": "-131",
    "k": "Point differential",
    "rank": 31,
    "of": 32,

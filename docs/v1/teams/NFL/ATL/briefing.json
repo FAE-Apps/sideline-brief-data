@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:06:30Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:06 PM ET",
+ "updated": "2026-12-06T21:58:57Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 4:58 PM ET",
  "team": {
   "abbr": "ATL",
   "name": "Atlanta Falcons",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "3-8",
- "divisionPlace": "T-2nd in NFC South (3 games back)",
- "streak": "L4",
+ "record": "3-9",
+ "divisionPlace": "T-3rd in NFC South (3.5 games back)",
+ "streak": "L5",
  "nextGame": {
-  "week": "Week 13",
-  "opponent": "Lions",
-  "opponentRecord": "8-3",
-  "home": true,
-  "kickoffISO": "2026-12-06T18:00:00Z",
-  "dateLabel": "Sun, Dec 6",
+  "week": "Week 14",
+  "opponent": "Browns",
+  "opponentRecord": "7-5",
+  "home": false,
+  "kickoffISO": "2026-12-13T18:00:00Z",
+  "dateLabel": "Sun, Dec 13",
   "timeLabel": "1:00 PM ET",
-  "venue": "Mercedes-Benz Stadium",
-  "line": "DET -6.5 · O/U 54.5",
-  "moneyline": "DET -318 · ATL +258"
+  "venue": "Huntington Bank Field",
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 14-28 at Vikings",
-     "body": "The Falcons lost to the Vikings 14-28 on the road in Week 12 (Sun, Nov 29). That puts them at 3-8, T-2nd in NFC South (3 games back).",
+     "tag": "new",
+     "title": "Loss, 12-20 vs. Lions",
+     "body": "The Falcons lost to the Lions 12-20 at home in Week 13 (Sun, Dec 6). That puts them at 3-9, T-3rd in NFC South (3.5 games back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202611290min.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612060atl.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Lions",
-     "body": "Week 13: vs. the Detroit Lions (8-3), Sun, Dec 6 at 1:00 PM ET, Mercedes-Benz Stadium. Line: DET -6.5 · O/U 54.5.",
+     "title": "Up next: at Browns",
+     "body": "Week 14: at the Cleveland Browns (7-5), Sun, Dec 13 at 1:00 PM ET, Huntington Bank Field.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -79,6 +79,17 @@
    "items": [
     {
      "tag": "new",
+     "title": "Game Breakdown: What happened in Falcons vs. Lions",
+     "body": "From the Atlanta Falcons official site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Atlanta Falcons official site",
+       "url": "https://www.atlantafalcons.com/news/game-breakdown-falcons-lions-score-takeaways"
+      }
+     ]
+    },
+    {
+     "tag": "new",
      "title": "Atlanta Falcons Week 13 inactives vs. Detroit Lions",
      "body": "From the Atlanta Falcons official site · Sun, Dec 6. Tap the source to read it there.",
      "sources": [
@@ -89,7 +100,7 @@
      ]
     },
     {
-     "tag": "new",
+     "tag": "",
      "title": "Falcons place LB Divine Deablo on IR, sign RB Jam Miller to active roster",
      "body": "From the Atlanta Falcons official site · Sat, Dec 5. Tap the source to read it there.",
      "sources": [
@@ -151,17 +162,6 @@
       {
        "name": "Atlanta Falcons official site",
        "url": "https://www.atlantafalcons.com/news/falcons-injury-report-wr-jahan-dotson-misses-second-consecutive-week-13-practice"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "Where to watch Atlanta Falcons vs. Detroit Lions",
-     "body": "From the Atlanta Falcons official site · Thu, Dec 3. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Atlanta Falcons official site",
-       "url": "https://www.atlantafalcons.com/news/where-watch-atlanta-falcons-vs-detroit-lions-stream-tv-radio"
       }
      ]
     }
@@ -234,7 +234,7 @@
    "note": "Week 13 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 13 injury report (via nflverse).",
+ "injuryNote": "From the official Week 13 injury report (via nflverse). The Week 14 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "Carolina Panthers",
@@ -244,24 +244,24 @@
    "me": false
   },
   {
+   "team": "Tampa Bay Buccaneers",
+   "abbr": "TB",
+   "w": 4,
+   "l": 8,
+   "me": false
+  },
+  {
    "team": "Atlanta Falcons",
    "abbr": "ATL",
    "w": 3,
-   "l": 8,
+   "l": 9,
    "me": true
   },
   {
    "team": "New Orleans Saints",
    "abbr": "NO",
    "w": 3,
-   "l": 8,
-   "me": false
-  },
-  {
-   "team": "Tampa Bay Buccaneers",
-   "abbr": "TB",
-   "w": 3,
-   "l": 8,
+   "l": 9,
    "me": false
   }
  ],
@@ -363,15 +363,16 @@
    "opp": "Detroit Lions",
    "home": true,
    "date": "Sun, Dec 6",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "12-20"
   },
   {
    "wk": "14",
    "opp": "Cleveland Browns",
    "home": false,
    "date": "Sun, Dec 13",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -403,39 +404,35 @@
   }
  ],
  "scouting": {
-  "title": "Detroit Lions",
+  "title": "Cleveland Browns",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 1:00 PM ET · Mercedes-Benz Stadium"
+    "Sun, Dec 13 · 1:00 PM ET · Huntington Bank Field"
    ],
    [
     "Record",
-    "8-3 · T-2nd in NFC North (1 game back)"
-   ],
-   [
-    "Line",
-    "DET -6.5 · O/U 54.5 · DET -318 · ATL +258"
+    "7-5 · 3rd in AFC North (1 game back)"
    ],
    [
     "Last game",
-    "L 35-39 vs. Bears"
+    "W 27-10 vs. Bengals"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "29.4 points per game (5th of 32)"
+    "19.0 points per game (27th of 32)"
    ],
    [
     "Defense",
-    "23.5 points allowed per game (18th of 32)"
+    "20.5 points allowed per game (9th of 32)"
    ],
    [
     "Injuries",
-    "Week 13: 3 ruled out (Isiah Pacheco, Malcolm Rodriguez, Ennis Rakestraw Jr.)"
+    "Week 13: 2 ruled out (Derek Barnett, Malachi Corley)"
    ]
   ],
   "keys": [],
@@ -445,32 +442,32 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Detroit Lions official site",
-    "url": "https://www.detroitlions.com"
+    "name": "Cleveland Browns official site",
+    "url": "https://www.clevelandbrowns.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "19.5",
+   "v": "18.9",
    "k": "Points per game",
-   "rank": 26,
+   "rank": 28,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "215 points in 11 games"
+   "d": "227 points in 12 games"
   },
   {
-   "v": "26.0",
+   "v": "25.5",
    "k": "Points allowed per game",
-   "rank": 24,
+   "rank": 23,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "286 allowed"
+   "d": "306 allowed"
   },
   {
-   "v": "-71",
+   "v": "-79",
    "k": "Point differential",
    "rank": 27,
    "of": 32,

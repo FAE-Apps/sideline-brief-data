@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:06:30Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:06 PM ET",
+ "updated": "2026-12-06T21:58:57Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 4:58 PM ET",
  "team": {
   "abbr": "JAX",
   "name": "Jacksonville Jaguars",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "8-3",
- "divisionPlace": "1st in AFC South (leads by 3 games)",
- "streak": "W1",
+ "record": "8-4",
+ "divisionPlace": "1st in AFC South (leads by 2.5 games)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Week 13",
-  "opponent": "Bears",
-  "opponentRecord": "9-2",
-  "home": false,
-  "kickoffISO": "2026-12-06T18:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Soldier Field",
-  "line": "CHI -3 · O/U 42.5",
-  "moneyline": "JAX +145 · CHI -173"
+  "week": "Week 14",
+  "opponent": "Steelers",
+  "opponentRecord": "7-4",
+  "home": true,
+  "kickoffISO": "2026-12-15T01:15:00Z",
+  "dateLabel": "Mon, Dec 14",
+  "timeLabel": "8:15 PM ET",
+  "venue": "EverBank Stadium",
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 37-20 vs. Titans",
-     "body": "The Jaguars beat the Titans 37-20 at home in Week 12 (Sun, Nov 29). That puts them at 8-3, 1st in AFC South (leads by 3 games).",
+     "tag": "new",
+     "title": "Loss, 9-27 at Bears",
+     "body": "The Jaguars lost to the Bears 9-27 on the road in Week 13 (Sun, Dec 6). That puts them at 8-4, 1st in AFC South (leads by 2.5 games).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202611290jax.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612060chi.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Bears",
-     "body": "Week 13: at the Chicago Bears (9-2), Sun, Dec 6 at 1:00 PM ET, Soldier Field. Line: CHI -3 · O/U 42.5.",
+     "title": "Up next: vs. Steelers",
+     "body": "Week 14: vs. the Pittsburgh Steelers (7-4), Mon, Dec 14 at 8:15 PM ET, EverBank Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -79,6 +79,17 @@
    "items": [
     {
      "tag": "new",
+     "title": "Game Report, 2026 Week 13: Bears 27, Jaguars 9",
+     "body": "From the Jacksonville Jaguars official site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Jacksonville Jaguars official site",
+       "url": "https://www.jaguars.com/news/game-report-2026-week-13-bears-27-jaguars-9"
+      }
+     ]
+    },
+    {
+     "tag": "new",
      "title": "In and Out, 2026 Week 13: Washington, Strange and Tuten Inactive for Jaguars vs. Bears",
      "body": "From the Jacksonville Jaguars official site · Sun, Dec 6. Tap the source to read it there.",
      "sources": [
@@ -100,7 +111,7 @@
      ]
     },
     {
-     "tag": "new",
+     "tag": "",
      "title": "Roster Moves: Jaguars Elevate OL Geron Christian Sr. And CB Alijah Huzzie Ahead of JAX vs. CHI",
      "body": "From the Jacksonville Jaguars official site · Sat, Dec 5. Tap the source to read it there.",
      "sources": [
@@ -151,17 +162,6 @@
       {
        "name": "Jacksonville Jaguars official site",
        "url": "https://www.jaguars.com/news/foye-oluokun-discusses-his-jaguars-legacy-on-the-o-zone-podcast"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "Friday Quick Hits: Washington, Strange and Tuten Out",
-     "body": "From the Jacksonville Jaguars official site · Fri, Dec 4. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Jacksonville Jaguars official site",
-       "url": "https://www.jaguars.com/news/friday-quick-hits-washington-strange-and-tuten-out"
       }
      ]
     }
@@ -250,13 +250,13 @@
    "note": "Week 13 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 13 injury report (via nflverse).",
+ "injuryNote": "From the official Week 13 injury report (via nflverse). The Week 14 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "Jacksonville Jaguars",
    "abbr": "JAX",
    "w": 8,
-   "l": 3,
+   "l": 4,
    "me": true
   },
   {
@@ -276,7 +276,7 @@
   {
    "team": "Tennessee Titans",
    "abbr": "TEN",
-   "w": 1,
+   "w": 2,
    "l": 10,
    "me": false
   }
@@ -379,15 +379,16 @@
    "opp": "Chicago Bears",
    "home": false,
    "date": "Sun, Dec 6",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "9-27"
   },
   {
    "wk": "14",
    "opp": "Pittsburgh Steelers",
    "home": true,
    "date": "Mon, Dec 14",
-   "time": "8:15 PM ET"
+   "time": "8:15 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -419,39 +420,35 @@
   }
  ],
  "scouting": {
-  "title": "Chicago Bears",
+  "title": "Pittsburgh Steelers",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 1:00 PM ET · Soldier Field"
+    "Mon, Dec 14 · 8:15 PM ET · EverBank Stadium"
    ],
    [
     "Record",
-    "9-2 · 1st in NFC North (leads by 1 game)"
-   ],
-   [
-    "Line",
-    "CHI -3 · O/U 42.5 · JAX +145 · CHI -173"
+    "7-4 · 2nd in AFC North (0.5 games back)"
    ],
    [
     "Last game",
-    "W 39-35 at Lions"
+    "W 27-5 vs. Broncos"
    ],
    [
     "Streak",
-    "W6"
+    "W1"
    ],
    [
     "Offense",
-    "27.4 points per game (7th of 32)"
+    "21.9 points per game (19th of 32)"
    ],
    [
     "Defense",
-    "21.1 points allowed per game (10th of 32)"
+    "18.7 points allowed per game (6th of 32)"
    ],
    [
     "Injuries",
-    "Week 13: 1 ruled out (Colston Loveland)"
+    "Week 13: 2 ruled out (Brandin Echols, Jack Sawyer)"
    ]
   ],
   "keys": [],
@@ -461,34 +458,34 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Chicago Bears official site",
-    "url": "https://www.chicagobears.com"
+    "name": "Pittsburgh Steelers official site",
+    "url": "https://www.steelers.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "29.5",
+   "v": "27.8",
    "k": "Points per game",
-   "rank": 4,
+   "rank": 5,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "324 points in 11 games"
+   "d": "333 points in 12 games"
   },
   {
-   "v": "17.0",
+   "v": "17.8",
    "k": "Points allowed per game",
-   "rank": 3,
+   "rank": 4,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "187 allowed"
+   "d": "214 allowed"
   },
   {
-   "v": "+137",
+   "v": "+119",
    "k": "Point differential",
-   "rank": 1,
+   "rank": 2,
    "of": 32,
    "tie": false,
    "lowIsGood": false

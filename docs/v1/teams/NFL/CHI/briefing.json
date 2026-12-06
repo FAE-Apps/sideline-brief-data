@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:06:30Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:06 PM ET",
+ "updated": "2026-12-06T21:58:57Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 4:58 PM ET",
  "team": {
   "abbr": "CHI",
   "name": "Chicago Bears",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "9-2",
+ "record": "10-2",
  "divisionPlace": "1st in NFC North (leads by 1 game)",
- "streak": "W6",
+ "streak": "W7",
  "nextGame": {
-  "week": "Week 13",
-  "opponent": "Jaguars",
-  "opponentRecord": "8-3",
-  "home": true,
-  "kickoffISO": "2026-12-06T18:00:00Z",
-  "dateLabel": "Sun, Dec 6",
+  "week": "Week 14",
+  "opponent": "Dolphins",
+  "opponentRecord": "1-10",
+  "home": false,
+  "kickoffISO": "2026-12-13T18:00:00Z",
+  "dateLabel": "Sun, Dec 13",
   "timeLabel": "1:00 PM ET",
-  "venue": "Soldier Field",
-  "line": "CHI -3 · O/U 42.5",
-  "moneyline": "JAX +145 · CHI -173"
+  "venue": "Hard Rock Stadium",
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 39-35 at Lions",
-     "body": "The Bears beat the Lions 39-35 on the road in Week 12 (Thu, Nov 26). That puts them at 9-2, 1st in NFC North (leads by 1 game).",
+     "tag": "new",
+     "title": "Win, 27-9 vs. Jaguars",
+     "body": "The Bears beat the Jaguars 27-9 at home in Week 13 (Sun, Dec 6). That puts them at 10-2, 1st in NFC North (leads by 1 game).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202611260det.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612060chi.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Jaguars",
-     "body": "Week 13: vs. the Jacksonville Jaguars (8-3), Sun, Dec 6 at 1:00 PM ET, Soldier Field. Line: CHI -3 · O/U 42.5.",
+     "title": "Up next: at Dolphins",
+     "body": "Week 14: at the Miami Dolphins (1-10), Sun, Dec 13 at 1:00 PM ET, Hard Rock Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -202,19 +202,19 @@
    "note": "Week 13 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 13 injury report (via nflverse).",
+ "injuryNote": "From the official Week 13 injury report (via nflverse). The Week 14 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "Chicago Bears",
    "abbr": "CHI",
-   "w": 9,
+   "w": 10,
    "l": 2,
    "me": true
   },
   {
    "team": "Detroit Lions",
    "abbr": "DET",
-   "w": 8,
+   "w": 9,
    "l": 3,
    "me": false
   },
@@ -228,7 +228,7 @@
   {
    "team": "Green Bay Packers",
    "abbr": "GB",
-   "w": 6,
+   "w": 7,
    "l": 5,
    "me": false
   }
@@ -331,15 +331,16 @@
    "opp": "Jacksonville Jaguars",
    "home": true,
    "date": "Sun, Dec 6",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "27-9"
   },
   {
    "wk": "14",
    "opp": "Miami Dolphins",
    "home": false,
    "date": "Sun, Dec 13",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -371,39 +372,35 @@
   }
  ],
  "scouting": {
-  "title": "Jacksonville Jaguars",
+  "title": "Miami Dolphins",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 1:00 PM ET · Soldier Field"
+    "Sun, Dec 13 · 1:00 PM ET · Hard Rock Stadium"
    ],
    [
     "Record",
-    "8-3 · 1st in AFC South (leads by 3 games)"
-   ],
-   [
-    "Line",
-    "CHI -3 · O/U 42.5 · JAX +145 · CHI -173"
+    "1-10 · 4th in AFC East (9 games back)"
    ],
    [
     "Last game",
-    "W 37-20 vs. Titans"
+    "L 12-23 vs. Jets"
    ],
    [
     "Streak",
-    "W1"
+    "L5"
    ],
    [
     "Offense",
-    "29.5 points per game (4th of 32)"
+    "15.4 points per game (32nd of 32)"
    ],
    [
     "Defense",
-    "17.0 points allowed per game (3rd of 32)"
+    "24.8 points allowed per game (21st of 32)"
    ],
    [
     "Injuries",
-    "Week 13: 6 ruled out (Walker Little, Parker Washington, Brenton Strange…)"
+    "Week 13: 3 ruled out (Bradley Pinion, Austin Jackson, Jared Wayne)"
    ]
   ],
   "keys": [],
@@ -413,34 +410,34 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Jacksonville Jaguars official site",
-    "url": "https://www.jaguars.com"
+    "name": "Miami Dolphins official site",
+    "url": "https://www.miamidolphins.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "27.4",
+   "v": "27.3",
    "k": "Points per game",
-   "rank": 7,
+   "rank": 6,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "301 points in 11 games"
+   "d": "328 points in 12 games"
   },
   {
-   "v": "21.1",
+   "v": "20.1",
    "k": "Points allowed per game",
-   "rank": 10,
+   "rank": 8,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "232 allowed"
+   "d": "241 allowed"
   },
   {
-   "v": "+69",
+   "v": "+87",
    "k": "Point differential",
-   "rank": 6,
+   "rank": 5,
    "of": 32,
    "tie": false,
    "lowIsGood": false
