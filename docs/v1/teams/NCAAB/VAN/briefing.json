@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-07T01:57:26Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
+ "updated": "2026-12-07T08:18:13Z",
+ "updatedLabel": "Mon, Dec 7, 2026 · 3:18 AM ET",
  "team": {
   "abbr": "VAN",
   "name": "Vanderbilt Commodores",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-0",
+ "record": "10-0",
  "divisionPlace": "T-1st in SEC by overall record",
- "streak": "W9",
+ "streak": "W10",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "California",
-  "opponentRecord": "7-2",
-  "home": false,
-  "kickoffISO": "2026-12-07T01:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Haas Pavilion",
+  "week": "Game 11",
+  "opponent": "West Georgia",
+  "opponentRecord": "4-6",
+  "home": true,
+  "kickoffISO": "2026-12-12T19:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Memorial Gymnasium (TN)",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 82-67 at Notre Dame",
-     "body": "Vanderbilt beat Notre Dame 82-67 on the road (Wed, Dec 2). That puts them at 9-0, T-1st in SEC by overall record.",
+     "tag": "new",
+     "title": "Win, 87-70 at California",
+     "body": "Vanderbilt beat California 87-70 on the road (Sun, Dec 6). That puts them at 10-0, T-1st in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at California",
-     "body": "Game 10: at California (7-2), Sun, Dec 6 at 8:00 PM ET, Haas Pavilion.",
+     "title": "Up next: vs. West Georgia",
+     "body": "Game 11: vs. West Georgia (4-6), Sat, Dec 12 at 2:00 PM ET, Memorial Gymnasium (TN).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 12 in the AP Top 25",
-     "body": "Vanderbilt is ranked No. 12 in the latest AP Top 25, at 9-0.",
+     "body": "Vanderbilt is ranked No. 12 in the latest AP Top 25, at 10-0.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -82,7 +82,7 @@
   {
    "team": "Vanderbilt Commodores",
    "abbr": "VAN",
-   "w": 9,
+   "w": 10,
    "l": 0,
    "me": true
   },
@@ -108,13 +108,6 @@
    "me": false
   },
   {
-   "team": "Tennessee Volunteers",
-   "abbr": "TENN",
-   "w": 8,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Ole Miss Rebels",
    "abbr": "MISS",
    "w": 7,
@@ -124,6 +117,13 @@
   {
    "team": "Florida Gators",
    "abbr": "FLA",
+   "w": 8,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Tennessee Volunteers",
+   "abbr": "TENN",
    "w": 8,
    "l": 2,
    "me": false
@@ -283,8 +283,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 6",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "87-70"
   },
   {
    "wk": "11",
@@ -293,7 +293,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -310,7 +311,8 @@
    "home": true,
    "label": "Gm 13",
    "labelSpoken": "Game 13",
-   "date": "Mon, Dec 21"
+   "date": "Mon, Dec 21",
+   "time": "5:00 PM ET"
   },
   {
    "wk": "14",
@@ -483,31 +485,31 @@
   }
  ],
  "scouting": {
-  "title": "California Golden Bears",
+  "title": "West Georgia Wolves",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 8:00 PM ET · Haas Pavilion"
+    "Sat, Dec 12 · 2:00 PM ET · Memorial Gymnasium (TN)"
    ],
    [
     "Record",
-    "7-2 · T-7th in ACC by overall record"
+    "4-6 · T-7th in UAC by overall record"
    ],
    [
     "Last game",
-    "W 78-74 at Utah"
+    "W 92-56 vs. Life University"
    ],
    [
     "Streak",
-    "W5"
+    "W2"
    ],
    [
     "Offense",
-    "81.9 points per game (102nd of 365)"
+    "77.2 points per game (188th of 365)"
    ],
    [
     "Defense",
-    "69.8 points allowed per game (122nd of 365)"
+    "75.2 points allowed per game (245th of 365)"
    ]
   ],
   "keys": [],
@@ -520,27 +522,27 @@
  },
  "teamStats": [
   {
-   "v": "89.3",
+   "v": "89.1",
    "k": "Points per game",
+   "rank": 19,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": false,
+   "d": "891 points in 10 games"
+  },
+  {
+   "v": "62.4",
+   "k": "Points allowed per game",
    "rank": 18,
    "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "804 points in 9 games"
-  },
-  {
-   "v": "61.6",
-   "k": "Points allowed per game",
-   "rank": 14,
-   "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "554 allowed"
+   "d": "624 allowed"
   },
   {
-   "v": "+250",
+   "v": "+267",
    "k": "Point differential",
-   "rank": 5,
+   "rank": 3,
    "of": 365,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-07T01:57:26Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
+ "updated": "2026-12-07T08:18:13Z",
+ "updatedLabel": "Mon, Dec 7, 2026 · 3:18 AM ET",
  "team": {
   "abbr": "TLSA",
   "name": "Tulsa Golden Hurricane",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
- "divisionPlace": "T-6th in American by overall record",
- "streak": "W2",
+ "record": "7-3",
+ "divisionPlace": "T-3rd in American by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Missouri State",
-  "opponentRecord": "5-3",
-  "home": false,
-  "kickoffISO": "2026-12-07T00:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Great Southern Bank Arena",
+  "week": "Game 11",
+  "opponent": "Florida A&M",
+  "opponentRecord": "0-10",
+  "home": true,
+  "kickoffISO": "2026-12-12T20:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "3:00 PM ET",
+  "venue": "Reynolds Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 134-40 vs. Haskell",
-     "body": "Tulsa beat Haskell 134-40 at home (Wed, Dec 2). That puts them at 6-3, T-6th in American by overall record.",
+     "tag": "new",
+     "title": "Win, 75-50 at Missouri State",
+     "body": "Tulsa beat Missouri State 75-50 on the road (Sun, Dec 6). That puts them at 7-3, T-3rd in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Missouri State",
-     "body": "Game 10: at Missouri State (5-3), Sun, Dec 6 at 7:00 PM ET, Great Southern Bank Arena.",
+     "title": "Up next: vs. Florida A&M",
+     "body": "Game 11: vs. Florida A&M (0-10), Sat, Dec 12 at 3:00 PM ET, Reynolds Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Tulsa’s Defense Suffocates Missouri State in 75-50 Win",
+     "body": "From the Tulsa athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Tulsa athletics",
+       "url": "https://tulsahurricane.com/news/2026/12/6/mens-basketball-tulsas-defense-suffocates-missouri-state-in-75-50-win"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Tulsa Takes on Long-Time Rival Missouri State in Springfield",
@@ -141,18 +152,18 @@
    "me": false
   },
   {
+   "team": "Tulsa Golden Hurricane",
+   "abbr": "TLSA",
+   "w": 7,
+   "l": 3,
+   "me": true
+  },
+  {
    "team": "South Florida Bulls",
    "abbr": "USF",
    "w": 6,
    "l": 3,
    "me": false
-  },
-  {
-   "team": "Tulsa Golden Hurricane",
-   "abbr": "TLSA",
-   "w": 6,
-   "l": 3,
-   "me": true
   },
   {
    "team": "Florida Atlantic Owls",
@@ -295,8 +306,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 6",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "75-50"
   },
   {
    "wk": "11",
@@ -305,7 +316,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -331,7 +343,8 @@
    "home": false,
    "label": "Gm 14",
    "labelSpoken": "Game 14",
-   "date": "Mon, Dec 21"
+   "date": "Mon, Dec 21",
+   "time": "4:00 PM ET"
   },
   {
    "wk": "15",
@@ -479,31 +492,31 @@
   }
  ],
  "scouting": {
-  "title": "Missouri State Bears",
+  "title": "Florida A&M Rattlers",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 7:00 PM ET · Great Southern Bank Arena"
+    "Sat, Dec 12 · 3:00 PM ET · Reynolds Center"
    ],
    [
     "Record",
-    "5-3 · 4th in CUSA by overall record"
+    "0-10 · T-9th in SWAC by overall record"
    ],
    [
     "Last game",
-    "L 69-89 at Arkansas State"
+    "L 56-93 vs. Tennessee State"
    ],
    [
     "Streak",
-    "L3"
+    "L10"
    ],
    [
     "Offense",
-    "74.0 points per game (248th of 365)"
+    "61.0 points per game (360th of 365)"
    ],
    [
     "Defense",
-    "69.8 points allowed per game (121st of 365)"
+    "85.1 points allowed per game (353rd of 365)"
    ]
   ],
   "keys": [],
@@ -516,27 +529,27 @@
  },
  "teamStats": [
   {
-   "v": "84.4",
+   "v": "83.5",
    "k": "Points per game",
-   "rank": 62,
+   "rank": 67,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "760 points in 9 games"
+   "d": "835 points in 10 games"
   },
   {
-   "v": "64.7",
+   "v": "63.2",
    "k": "Points allowed per game",
-   "rank": 38,
+   "rank": 23,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "582 allowed"
+   "d": "632 allowed"
   },
   {
-   "v": "+178",
+   "v": "+203",
    "k": "Point differential",
-   "rank": 28,
+   "rank": 16,
    "of": 365,
    "tie": true,
    "lowIsGood": false

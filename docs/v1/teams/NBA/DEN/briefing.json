@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-07T01:57:26Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
+ "updated": "2026-12-07T08:18:13Z",
+ "updatedLabel": "Mon, Dec 7, 2026 · 3:18 AM ET",
  "team": {
   "abbr": "DEN",
   "name": "Denver Nuggets",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "11-9",
+ "record": "12-9",
  "divisionPlace": "7th in the Western Conference",
- "streak": "L3",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 21",
-  "opponent": "Kings",
-  "opponentRecord": "2-19",
-  "home": true,
-  "kickoffISO": "2026-12-07T02:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "9:00 PM ET",
+  "week": "Game 22",
+  "opponent": "Warriors",
+  "opponentRecord": "11-10",
+  "home": false,
+  "kickoffISO": "2026-12-11T03:00:00Z",
+  "dateLabel": "Thu, Dec 10",
+  "timeLabel": "10:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 103-119 at 76ers",
-     "body": "The Nuggets lost to the 76ers 103-119 on the road (Wed, Dec 2). They are 11-9, 7th in the Western Conference.",
+     "tag": "new",
+     "title": "Win, 115-102 vs. Kings",
+     "body": "The Nuggets beat the Kings 115-102 at home (Sun, Dec 6). They are 12-9, 7th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Kings",
-     "body": "Game 21: vs. the Kings (2-19), Sun, Dec 6 at 9:00 PM ET.",
+     "title": "Up next: at Warriors",
+     "body": "Game 22: at the Warriors (11-10), Thu, Dec 10 at 10:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -73,14 +73,14 @@
   {
    "team": "Los Angeles Lakers",
    "abbr": "LAL",
-   "w": 17,
+   "w": 18,
    "l": 5,
    "me": false
   },
   {
    "team": "Minnesota Timberwolves",
    "abbr": "MIN",
-   "w": 17,
+   "w": 18,
    "l": 6,
    "me": false
   },
@@ -101,7 +101,7 @@
   {
    "team": "Denver Nuggets",
    "abbr": "DEN",
-   "w": 11,
+   "w": 12,
    "l": 9,
    "me": true
   },
@@ -123,7 +123,7 @@
    "team": "Oklahoma City Thunder",
    "abbr": "OKC",
    "w": 11,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
@@ -151,14 +151,14 @@
    "team": "LA Clippers",
    "abbr": "LAC",
    "w": 5,
-   "l": 16,
+   "l": 17,
    "me": false
   },
   {
    "team": "Sacramento Kings",
    "abbr": "SAC",
    "w": 2,
-   "l": 19,
+   "l": 20,
    "me": false
   }
  ],
@@ -370,8 +370,8 @@
    "label": "Gm 21",
    "labelSpoken": "Game 21",
    "date": "Sun, Dec 6",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "115-102"
   },
   {
    "wk": "22",
@@ -380,7 +380,8 @@
    "label": "Gm 22",
    "labelSpoken": "Game 22",
    "date": "Thu, Dec 10",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "23",
@@ -924,31 +925,31 @@
   }
  ],
  "scouting": {
-  "title": "Sacramento Kings",
+  "title": "Golden State Warriors",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 9:00 PM ET"
+    "Thu, Dec 10 · 10:00 PM ET"
    ],
    [
     "Record",
-    "2-19 · 15th in the Western Conference"
+    "11-10 · 9th in the Western Conference"
    ],
    [
     "Last game",
-    "L 101-116 at Suns"
+    "L 110-114 vs. Jazz"
    ],
    [
     "Streak",
-    "L5"
+    "L1"
    ],
    [
     "Offense",
-    "106.2 points per game (29th of 30)"
+    "110.9 points per game (21st of 30)"
    ],
    [
     "Defense",
-    "119.2 points allowed per game (27th of 30)"
+    "111.8 points allowed per game (16th of 30)"
    ]
   ],
   "keys": [],
@@ -963,25 +964,25 @@
   {
    "v": "114.2",
    "k": "Points per game",
-   "rank": 12,
+   "rank": 11,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2283 points in 20 games"
+   "d": "2398 points in 21 games"
   },
   {
-   "v": "115.2",
+   "v": "114.6",
    "k": "Points allowed per game",
-   "rank": 21,
+   "rank": 19,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2304 allowed"
+   "d": "2406 allowed"
   },
   {
-   "v": "-21",
+   "v": "-8",
    "k": "Point differential",
-   "rank": 18,
+   "rank": 15,
    "of": 30,
    "tie": false,
    "lowIsGood": false

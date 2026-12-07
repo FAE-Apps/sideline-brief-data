@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-07T01:57:26Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
+ "updated": "2026-12-07T08:18:13Z",
+ "updatedLabel": "Mon, Dec 7, 2026 · 3:18 AM ET",
  "team": {
   "abbr": "MOST",
   "name": "Missouri State Bears",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-3",
- "divisionPlace": "4th in CUSA by overall record",
- "streak": "L3",
+ "record": "5-4",
+ "divisionPlace": "7th in CUSA by overall record",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Tulsa",
-  "opponentRecord": "6-3",
-  "home": true,
-  "kickoffISO": "2026-12-07T00:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Great Southern Bank Arena",
+  "week": "Game 10",
+  "opponent": "Tarleton State",
+  "opponentRecord": "6-4",
+  "home": false,
+  "kickoffISO": "2026-12-12T22:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "5:00 PM ET",
+  "venue": "ECCU Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 69-89 at Arkansas State",
-     "body": "Missouri State lost to Arkansas State 69-89 on the road (Thu, Dec 3). That puts them at 5-3, 4th in CUSA by overall record.",
+     "tag": "new",
+     "title": "Loss, 50-75 vs. Tulsa",
+     "body": "Missouri State lost to Tulsa 50-75 at home (Sun, Dec 6). That puts them at 5-4, 7th in CUSA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Tulsa",
-     "body": "Game 9: vs. Tulsa (6-3), Sun, Dec 6 at 7:00 PM ET, Great Southern Bank Arena.",
+     "title": "Up next: at Tarleton State",
+     "body": "Game 10: at Tarleton State (6-4), Sat, Dec 12 at 5:00 PM ET, ECCU Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Stubblefield Scores Game-High 18 in Loss to Tulsa",
+     "body": "From the Missouri State athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Missouri State athletics",
+       "url": "https://missouristatebears.com/news/2026/12/6/mens-basketball-stubblefield-scores-game-high-18-in-loss-to-tulsa"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Bears Prep for Visit from Golden Hurricane Sunday at GSB Arena",
@@ -138,13 +149,6 @@
    "me": false
   },
   {
-   "team": "Missouri State Bears",
-   "abbr": "MOST",
-   "w": 5,
-   "l": 3,
-   "me": true
-  },
-  {
    "team": "Western Kentucky Hilltoppers",
    "abbr": "WKU",
    "w": 6,
@@ -164,6 +168,13 @@
    "w": 6,
    "l": 4,
    "me": false
+  },
+  {
+   "team": "Missouri State Bears",
+   "abbr": "MOST",
+   "w": 5,
+   "l": 4,
+   "me": true
   },
   {
    "team": "Jacksonville State Gamecocks",
@@ -275,8 +286,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sun, Dec 6",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "50-75"
   },
   {
    "wk": "10",
@@ -285,7 +296,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 12",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -462,31 +474,31 @@
   }
  ],
  "scouting": {
-  "title": "Tulsa Golden Hurricane",
+  "title": "Tarleton State Texans",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 7:00 PM ET · Great Southern Bank Arena"
+    "Sat, Dec 12 · 5:00 PM ET · ECCU Center"
    ],
    [
     "Record",
-    "6-3 · T-6th in American by overall record"
+    "6-4 · T-2nd in UAC by overall record"
    ],
    [
     "Last game",
-    "W 134-40 vs. Haskell"
+    "L 50-70 at Pittsburgh"
    ],
    [
     "Streak",
-    "W2"
+    "L1"
    ],
    [
     "Offense",
-    "84.4 points per game (62nd of 365)"
+    "76.5 points per game (201st of 365)"
    ],
    [
     "Defense",
-    "64.7 points allowed per game (38th of 365)"
+    "72.0 points allowed per game (175th of 365)"
    ]
   ],
   "keys": [],
@@ -499,27 +511,27 @@
  },
  "teamStats": [
   {
-   "v": "74.0",
+   "v": "71.3",
    "k": "Points per game",
-   "rank": 248,
+   "rank": 286,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "592 points in 8 games"
+   "d": "642 points in 9 games"
   },
   {
-   "v": "69.8",
+   "v": "70.3",
    "k": "Points allowed per game",
-   "rank": 121,
+   "rank": 134,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "558 allowed"
+   "d": "633 allowed"
   },
   {
-   "v": "+34",
+   "v": "+9",
    "k": "Point differential",
-   "rank": 212,
+   "rank": 246,
    "of": 365,
    "tie": true,
    "lowIsGood": false
