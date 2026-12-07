@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "HOU",
   "name": "Houston Cougars",
@@ -13,7 +13,17 @@
  "record": "9-3",
  "divisionPlace": "T-4th in Big 12 (6-3 conference)",
  "streak": "W2",
- "nextGame": null,
+ "nextGame": {
+  "week": "Valero Alamo Bowl",
+  "opponent": "No. 17 Oregon",
+  "opponentRecord": "8-4",
+  "home": false,
+  "kickoffISO": "2026-12-30T02:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "9:00 PM ET",
+  "venue": "Alamodome",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "",
      "title": "Win, 30-27 vs. Baylor",
      "body": "Houston beat Baylor 30-27 at home (Sat, Nov 28). That puts them at 9-3, T-4th in Big 12 (6-3 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Oregon",
+     "body": "Valero Alamo Bowl: vs. No. 17 Oregon (8-4), Tue, Dec 29 at 9:00 PM ET, Alamodome.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -377,9 +398,58 @@
    "date": "Sat, Nov 28",
    "result": "W",
    "score": "30-27"
+  },
+  {
+   "wk": "13",
+   "opp": "Oregon",
+   "home": false,
+   "label": "Bowl",
+   "labelSpoken": "Valero Alamo Bowl",
+   "date": "Tue, Dec 29",
+   "time": "9:00 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Oregon Ducks",
+  "facts": [
+   [
+    "Game",
+    "Tue, Dec 29 · 9:00 PM ET · Alamodome"
+   ],
+   [
+    "Record",
+    "8-4 · T-4th in Big Ten (6-3 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 17 in the Playoff Committee Rankings"
+   ],
+   [
+    "Last game",
+    "L 27-33 vs. Washington"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "34.2 points per game (21st of 138)"
+   ],
+   [
+    "Defense",
+    "20.5 points allowed per game (33rd of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "34.6",

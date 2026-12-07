@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "TENN",
   "name": "Tennessee Volunteers",
@@ -13,7 +13,17 @@
  "record": "10-2",
  "divisionPlace": "T-2nd in SEC (7-2 conference)",
  "streak": "W4",
- "nextGame": null,
+ "nextGame": {
+  "week": "College Football Playoff First Round Game",
+  "opponent": "No. 11 Iowa",
+  "opponentRecord": "10-2",
+  "home": true,
+  "kickoffISO": "2026-12-19T17:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "12:00 PM ET",
+  "venue": "Neyland Stadium",
+  "note": null
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "",
      "title": "Win, 26-12 at Vanderbilt",
      "body": "Tennessee beat Vanderbilt 26-12 on the road (Sat, Nov 28). That puts them at 10-2, T-2nd in SEC (7-2 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Iowa",
+     "body": "College Football Playoff First Round Game: vs. No. 11 Iowa (10-2), Sat, Dec 19 at 12:00 PM ET, Neyland Stadium.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -50,6 +71,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Playoff Neyland: #6 Vols To Host #11 Iowa In “Orange Out” CFP First Round Dec. 19",
+     "body": "From the Tennessee athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Tennessee athletics",
+       "url": "https://utsports.com/news/2026/12/6/football-playoff-neyland-6-vols-to-host-11-iowa-in-orange-out-cfp-first-round-dec-19"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "WATCH: The DeSean Bishop Story",
@@ -366,9 +398,58 @@
    "date": "Sat, Nov 28",
    "result": "W",
    "score": "26-12"
+  },
+  {
+   "wk": "13",
+   "opp": "Iowa",
+   "home": true,
+   "label": "Bowl",
+   "labelSpoken": "College Football Playoff First Round Game",
+   "date": "Sat, Dec 19",
+   "time": "12:00 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Iowa Hawkeyes",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 19 · 12:00 PM ET · Neyland Stadium"
+   ],
+   [
+    "Record",
+    "10-2 · T-1st in Big Ten (7-2 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 11 in the Playoff Committee Rankings"
+   ],
+   [
+    "Last game",
+    "W 31-7 vs. Nebraska"
+   ],
+   [
+    "Streak",
+    "W5"
+   ],
+   [
+    "Offense",
+    "28.6 points per game (59th of 138)"
+   ],
+   [
+    "Defense",
+    "11.8 points allowed per game (1st of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "30.6",

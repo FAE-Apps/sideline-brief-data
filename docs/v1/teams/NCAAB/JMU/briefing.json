@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "JMU",
   "name": "James Madison Dukes",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
+ "record": "6-4",
  "divisionPlace": "T-2nd in Sun Belt (0-0 conference)",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Longwood",
-  "opponentRecord": "6-4",
-  "home": true,
-  "kickoffISO": "2026-12-06T21:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Atlantic Union Bank Center",
+  "week": "Game 11",
+  "opponent": "North Carolina A&T",
+  "opponentRecord": "7-2",
+  "home": false,
+  "kickoffISO": "2026-12-10T00:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Corbett Sports Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 70-78 at Elon",
-     "body": "James Madison lost to Elon 70-78 on the road (Thu, Dec 3). That puts them at 6-3, T-2nd in Sun Belt (0-0 conference).",
+     "tag": "new",
+     "title": "Loss, 79-81 vs. Longwood",
+     "body": "James Madison lost to Longwood 79-81 at home (Sun, Dec 6). That puts them at 6-4, T-2nd in Sun Belt (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Longwood",
-     "body": "Game 10: vs. Longwood (6-4), Sun, Dec 6 at 4:00 PM ET, Atlantic Union Bank Center.",
+     "title": "Up next: at North Carolina A&T",
+     "body": "Game 11: at North Carolina A&T (7-2), Wed, Dec 9 at 7:00 PM ET, Corbett Sports Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Men's Basketball: Sunday Home Hoops Ends in 81-79 Loss for JMU",
+     "body": "From the James Madison athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "James Madison athletics",
+       "url": "https://jmusports.com/news/2026/12/6/mens-basketball-jmu-hosts-longwood"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Men's Basketball: JMU Men’s Basketball Prepares to Host Longwood",
@@ -87,17 +98,6 @@
        "url": "https://jmusports.com/news/2026/12/2/mens-basketball-non-conference-hoops-continues-at-elon"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Men's Basketball: Dukes Earn 90-86 Win Over W&M",
-     "body": "From the James Madison athletics site · Sun, Nov 29. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "James Madison athletics",
-       "url": "https://jmusports.com/news/2026/11/29/mens-basketball-jmu-vs-w-m-mbb-sunday"
-      }
-     ]
     }
    ]
   }
@@ -113,6 +113,13 @@
    "me": false
   },
   {
+   "team": "Arkansas State Red Wolves",
+   "abbr": "ARST",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Old Dominion Monarchs",
    "abbr": "ODU",
    "w": 0,
@@ -120,8 +127,15 @@
    "me": false
   },
   {
-   "team": "Arkansas State Red Wolves",
-   "abbr": "ARST",
+   "team": "App State Mountaineers",
+   "abbr": "APP",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Louisiana Tech Bulldogs",
+   "abbr": "LT",
    "w": 0,
    "l": 0,
    "me": false
@@ -134,22 +148,8 @@
    "me": true
   },
   {
-   "team": "App State Mountaineers",
-   "abbr": "APP",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "South Alabama Jaguars",
    "abbr": "USA",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Louisiana Tech Bulldogs",
-   "abbr": "LT",
    "w": 0,
    "l": 0,
    "me": false
@@ -302,8 +302,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 6",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "79-81"
   },
   {
    "wk": "11",
@@ -312,7 +312,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -494,31 +495,31 @@
   }
  ],
  "scouting": {
-  "title": "Longwood Lancers",
+  "title": "North Carolina A&T Aggies",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 4:00 PM ET · Atlantic Union Bank Center"
+    "Wed, Dec 9 · 7:00 PM ET · Corbett Sports Center"
    ],
    [
     "Record",
-    "6-4 · 2nd in Big South by overall record"
+    "7-2 · T-2nd in CAA by overall record"
    ],
    [
     "Last game",
-    "W 79-76 vs. Campbell"
+    "W 72-41 at Maryland Eastern Shore"
    ],
    [
     "Streak",
-    "W2"
+    "W6"
    ],
    [
     "Offense",
-    "82.4 points per game (92nd of 365)"
+    "79.0 points per game (154th of 365)"
    ],
    [
     "Defense",
-    "73.6 points allowed per game (213th of 365)"
+    "64.4 points allowed per game (37th of 365)"
    ]
   ],
   "keys": [],
@@ -531,29 +532,29 @@
  },
  "teamStats": [
   {
-   "v": "84.0",
+   "v": "83.5",
    "k": "Points per game",
-   "rank": 68,
+   "rank": 69,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "756 points in 9 games"
+   "d": "835 points in 10 games"
   },
   {
-   "v": "69.6",
+   "v": "70.7",
    "k": "Points allowed per game",
-   "rank": 118,
+   "rank": 147,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "626 allowed"
+   "d": "707 allowed"
   },
   {
-   "v": "+130",
+   "v": "+128",
    "k": "Point differential",
-   "rank": 67,
+   "rank": 71,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

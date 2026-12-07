@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "CLT",
   "name": "Charlotte 49ers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-2",
+ "record": "8-2",
  "divisionPlace": "2nd in American by overall record",
- "streak": "W5",
+ "streak": "W6",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "North Alabama",
-  "opponentRecord": "5-3",
+  "week": "Game 11",
+  "opponent": "Johnson C Smith",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-06T19:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "2:00 PM ET",
+  "kickoffISO": "2026-12-13T20:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "3:00 PM ET",
   "venue": "Halton Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 75-65 vs. Charleston",
-     "body": "Charlotte beat Charleston 75-65 at home (Wed, Dec 2). That puts them at 7-2, 2nd in American by overall record.",
+     "tag": "new",
+     "title": "Win, 89-78 vs. North Alabama",
+     "body": "Charlotte beat North Alabama 89-78 at home (Sun, Dec 6). That puts them at 8-2, 2nd in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. North Alabama",
-     "body": "Game 10: vs. North Alabama (5-3), Sun, Dec 6 at 2:00 PM ET, Halton Arena.",
+     "title": "Up next: vs. Johnson C Smith",
+     "body": "Game 11: vs. Johnson C Smith, Sun, Dec 13 at 3:00 PM ET, Halton Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,17 @@
    "items": [
     {
      "tag": "new",
+     "title": "Charlotte Stays Hot With Win Over North Alabama",
+     "body": "From the Charlotte athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Charlotte athletics",
+       "url": "https://charlotte49ers.com/news/2026/12/6/mens-basketball-charlotte-stays-hot-with-win-over-north-alabama"
+      }
+     ]
+    },
+    {
+     "tag": "",
      "title": "Niners Look to Stay Hot Against North Alabama Sunday",
      "body": "From the Charlotte athletics site · Sat, Dec 5. Tap the source to read it there.",
      "sources": [
@@ -87,17 +98,6 @@
        "url": "https://charlotte49ers.com/news/2026/12/1/mens-basketball-charlotte-celebrates-30-years-of-halton-wednesday-against-college-of-charleston"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Tillery Shines in Charlotte's Fourth-Straight Win",
-     "body": "From the Charlotte athletics site · Sun, Nov 29. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Charlotte athletics",
-       "url": "https://charlotte49ers.com/news/2026/11/29/mens-basketball-tillery-shines-in-charlottes-fourth-straight-win"
-      }
-     ]
     }
    ]
   }
@@ -115,7 +115,7 @@
   {
    "team": "Charlotte 49ers",
    "abbr": "CLT",
-   "w": 7,
+   "w": 8,
    "l": 2,
    "me": true
   },
@@ -136,7 +136,7 @@
   {
    "team": "North Texas Mean Green",
    "abbr": "UNT",
-   "w": 6,
+   "w": 7,
    "l": 3,
    "me": false
   },
@@ -176,17 +176,17 @@
    "me": false
   },
   {
-   "team": "Tulane Green Wave",
-   "abbr": "TULN",
+   "team": "UTSA Roadrunners",
+   "abbr": "UTSA",
    "w": 4,
    "l": 5,
    "me": false
   },
   {
-   "team": "UTSA Roadrunners",
-   "abbr": "UTSA",
+   "team": "Tulane Green Wave",
+   "abbr": "TULN",
    "w": 4,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
@@ -295,8 +295,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 6",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "89-78"
   },
   {
    "wk": "11",
@@ -305,7 +305,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sun, Dec 13",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -478,67 +479,32 @@
    "date": "Sun, Mar 7"
   }
  ],
- "scouting": {
-  "title": "North Alabama Lions",
-  "facts": [
-   [
-    "Game",
-    "Sun, Dec 6 · 2:00 PM ET · Halton Arena"
-   ],
-   [
-    "Record",
-    "5-3 · 2nd in UAC by overall record"
-   ],
-   [
-    "Last game",
-    "L 75-102 at DePaul"
-   ],
-   [
-    "Streak",
-    "L1"
-   ],
-   [
-    "Offense",
-    "74.0 points per game (247th of 365)"
-   ],
-   [
-    "Defense",
-    "76.0 points allowed per game (259th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "73.9",
+   "v": "75.4",
    "k": "Points per game",
-   "rank": 253,
+   "rank": 225,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "665 points in 9 games"
+   "d": "754 points in 10 games"
   },
   {
-   "v": "67.7",
+   "v": "68.7",
    "k": "Points allowed per game",
-   "rank": 86,
+   "rank": 102,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "609 allowed"
+   "d": "687 allowed"
   },
   {
-   "v": "+56",
+   "v": "+67",
    "k": "Point differential",
-   "rank": 178,
+   "rank": 159,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

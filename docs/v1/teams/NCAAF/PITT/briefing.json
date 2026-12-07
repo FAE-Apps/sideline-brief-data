@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "PITT",
   "name": "Pittsburgh Panthers",
@@ -13,7 +13,17 @@
  "record": "6-6",
  "divisionPlace": "T-12th in ACC (3-6 conference)",
  "streak": "L3",
- "nextGame": null,
+ "nextGame": {
+  "week": "Wasabi Fenway Bowl",
+  "opponent": "James Madison",
+  "opponentRecord": "9-3",
+  "home": true,
+  "kickoffISO": "2026-12-26T19:00:00Z",
+  "dateLabel": "Sat, Dec 26",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Fenway Park",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "",
      "title": "Loss, 17-41 at California",
      "body": "Pittsburgh lost to California 17-41 on the road (Sat, Nov 28). That puts them at 6-6, T-12th in ACC (3-6 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. James Madison",
+     "body": "Wasabi Fenway Bowl: vs. James Madison (9-3), Sat, Dec 26 at 2:00 PM ET, Fenway Park.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -324,9 +345,54 @@
    "date": "Sat, Nov 28",
    "result": "L",
    "score": "17-41"
+  },
+  {
+   "wk": "13",
+   "opp": "James Madison",
+   "home": true,
+   "label": "Bowl",
+   "labelSpoken": "Wasabi Fenway Bowl",
+   "date": "Sat, Dec 26",
+   "time": "2:00 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "James Madison Dukes",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 26 · 2:00 PM ET · Fenway Park"
+   ],
+   [
+    "Record",
+    "9-3 · T-3rd in Sun Belt (6-2 conference)"
+   ],
+   [
+    "Last game",
+    "W 66-10 vs. Coastal Carolina"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "41.2 points per game (5th of 138)"
+   ],
+   [
+    "Defense",
+    "20.8 points allowed per game (36th of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "27.0",

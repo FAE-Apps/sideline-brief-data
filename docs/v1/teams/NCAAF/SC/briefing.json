@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "SC",
   "name": "South Carolina Gamecocks",
@@ -13,7 +13,17 @@
  "record": "6-6",
  "divisionPlace": "T-10th in SEC (4-5 conference)",
  "streak": "L3",
- "nextGame": null,
+ "nextGame": {
+  "week": "JLab Birmingham Bowl",
+  "opponent": "East Carolina",
+  "opponentRecord": "7-5",
+  "home": true,
+  "kickoffISO": "2026-12-29T19:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Protective Stadium",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "",
      "title": "Loss, 17-21 at Clemson",
      "body": "South Carolina lost to Clemson 17-21 on the road (Sat, Nov 28). That puts them at 6-6, T-10th in SEC (4-5 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. East Carolina",
+     "body": "JLab Birmingham Bowl: vs. East Carolina (7-5), Tue, Dec 29 at 2:00 PM ET, Protective Stadium.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -361,9 +382,54 @@
    "date": "Sat, Nov 28",
    "result": "L",
    "score": "17-21"
+  },
+  {
+   "wk": "13",
+   "opp": "East Carolina",
+   "home": true,
+   "label": "Bowl",
+   "labelSpoken": "JLab Birmingham Bowl",
+   "date": "Tue, Dec 29",
+   "time": "2:00 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "East Carolina Pirates",
+  "facts": [
+   [
+    "Game",
+    "Tue, Dec 29 · 2:00 PM ET · Protective Stadium"
+   ],
+   [
+    "Record",
+    "7-5 · T-3rd in American Athletic (5-3 conference)"
+   ],
+   [
+    "Last game",
+    "L 16-42 vs. Florida Atlantic"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "21.2 points per game (111th of 138)"
+   ],
+   [
+    "Defense",
+    "22.8 points allowed per game (51st of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "28.4",

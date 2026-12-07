@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "NEB",
   "name": "Nebraska Cornhuskers",
@@ -13,7 +13,17 @@
  "record": "7-5",
  "divisionPlace": "T-9th in Big Ten (4-5 conference)",
  "streak": "L1",
- "nextGame": null,
+ "nextGame": {
+  "week": "ReliaQuest Bowl",
+  "opponent": "No. 19 Florida",
+  "opponentRecord": "8-4",
+  "home": true,
+  "kickoffISO": "2026-12-31T17:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "12:00 PM ET",
+  "venue": "Raymond James Stadium",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "",
      "title": "Loss, 7-31 at Iowa",
      "body": "Nebraska lost to No. 11 Iowa 7-31 on the road (Fri, Nov 27). That puts them at 7-5, T-9th in Big Ten (4-5 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Florida",
+     "body": "ReliaQuest Bowl: vs. No. 19 Florida (8-4), Thu, Dec 31 at 12:00 PM ET, Raymond James Stadium.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -282,9 +303,58 @@
    "date": "Fri, Nov 27",
    "result": "L",
    "score": "7-31"
+  },
+  {
+   "wk": "13",
+   "opp": "Florida",
+   "home": true,
+   "label": "Bowl",
+   "labelSpoken": "ReliaQuest Bowl",
+   "date": "Thu, Dec 31",
+   "time": "12:00 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Florida Gators",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 12:00 PM ET · Raymond James Stadium"
+   ],
+   [
+    "Record",
+    "8-4 · T-6th in SEC (5-4 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 19 in the Playoff Committee Rankings"
+   ],
+   [
+    "Last game",
+    "W 26-10 at Florida State"
+   ],
+   [
+    "Streak",
+    "W3"
+   ],
+   [
+    "Offense",
+    "31.1 points per game (40th of 138)"
+   ],
+   [
+    "Defense",
+    "24.9 points allowed per game (71st of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "28.4",

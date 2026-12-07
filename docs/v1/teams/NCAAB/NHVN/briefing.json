@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "NHVN",
   "name": "New Haven Chargers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-5",
+ "record": "6-5",
  "divisionPlace": "3rd in NEC by overall record",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Medgar Evers",
-  "opponentRecord": null,
+  "week": "Game 12",
+  "opponent": "NJIT",
+  "opponentRecord": "2-9",
   "home": true,
-  "kickoffISO": "2026-12-06T22:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "5:00 PM ET",
+  "kickoffISO": "2026-12-10T00:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "7:00 PM ET",
   "venue": "Jeffery P. Hazell Athletics Center",
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Loss, 64-79 vs. Columbia",
-     "body": "New Haven lost to Columbia 64-79 at home (Fri, Dec 4). That puts them at 5-5, 3rd in NEC by overall record.",
+     "title": "Win, 88-45 vs. Medgar Evers",
+     "body": "New Haven beat Medgar Evers 88-45 at home (Sun, Dec 6). That puts them at 6-5, 3rd in NEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Medgar Evers",
-     "body": "Game 11: vs. Medgar Evers, Sun, Dec 6 at 5:00 PM ET, Jeffery P. Hazell Athletics Center.",
+     "title": "Up next: vs. NJIT",
+     "body": "Game 12: vs. NJIT (2-9), Wed, Dec 9 at 7:00 PM ET, Jeffery P. Hazell Athletics Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "New Haven Runs Away with it on Sunday Night",
+     "body": "From the New Haven athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "New Haven athletics",
+       "url": "https://newhavenchargers.com/news/2026/12/6/mens-basketball-new-haven-runs-away-with-it-on-sunday-night.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Big Second Half Earns Columbia Win over New Haven",
@@ -76,17 +87,6 @@
        "url": "https://newhavenchargers.com/news/2026/12/1/mens-basketball-delaware-state-outlasts-new-haven-in-overtime.aspx"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "New Haven Moves to 4-0 at Home",
-     "body": "From the New Haven athletics site · Sun, Nov 29. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "New Haven athletics",
-       "url": "https://newhavenchargers.com/news/2026/11/29/mens-basketball-new-haven-moves-to-4-0-at-home.aspx"
-      }
-     ]
     }
    ]
   }
@@ -104,14 +104,14 @@
   {
    "team": "Central Connecticut Blue Devils",
    "abbr": "CCSU",
-   "w": 5,
+   "w": 6,
    "l": 4,
    "me": false
   },
   {
    "team": "New Haven Chargers",
    "abbr": "NHVN",
-   "w": 5,
+   "w": 6,
    "l": 5,
    "me": true
   },
@@ -130,15 +130,15 @@
    "me": false
   },
   {
-   "team": "Le Moyne Dolphins",
-   "abbr": "LEM",
+   "team": "Chicago State Cougars",
+   "abbr": "CHST",
    "w": 4,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
-   "team": "Chicago State Cougars",
-   "abbr": "CHST",
+   "team": "Le Moyne Dolphins",
+   "abbr": "LEM",
    "w": 4,
    "l": 8,
    "me": false
@@ -266,8 +266,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sun, Dec 6",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "88-45"
   },
   {
    "wk": "12",
@@ -276,7 +276,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -439,30 +440,65 @@
    "date": "Thu, Feb 25"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "NJIT Highlanders",
+  "facts": [
+   [
+    "Game",
+    "Wed, Dec 9 · 7:00 PM ET · Jeffery P. Hazell Athletics Center"
+   ],
+   [
+    "Record",
+    "2-9 · 9th in Am. East by overall record"
+   ],
+   [
+    "Last game",
+    "W 74-58 vs. Navy"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "64.2 points per game (347th of 365)"
+   ],
+   [
+    "Defense",
+    "78.9 points allowed per game (309th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "65.2",
+   "v": "67.3",
    "k": "Points per game",
-   "rank": 341,
+   "rank": 330,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "652 points in 10 games"
+   "d": "740 points in 11 games"
   },
   {
-   "v": "65.3",
+   "v": "63.5",
    "k": "Points allowed per game",
-   "rank": 43,
+   "rank": 28,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "653 allowed"
+   "d": "698 allowed"
   },
   {
-   "v": "-1",
+   "v": "+42",
    "k": "Point differential",
-   "rank": 259,
+   "rank": 200,
    "of": 365,
    "tie": true,
    "lowIsGood": false

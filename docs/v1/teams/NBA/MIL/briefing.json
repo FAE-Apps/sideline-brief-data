@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T07:51:00Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "MIL",
   "name": "Milwaukee Bucks",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "5-18",
+ "record": "5-19",
  "divisionPlace": "15th in the Eastern Conference",
- "streak": "W3",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 24",
-  "opponent": "Jazz",
-  "opponentRecord": "5-18",
-  "home": false,
-  "kickoffISO": "2026-12-06T22:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "5:00 PM ET",
+  "week": "Game 25",
+  "opponent": "Raptors",
+  "opponentRecord": "8-13",
+  "home": true,
+  "kickoffISO": "2026-12-11T01:00:00Z",
+  "dateLabel": "Thu, Dec 10",
+  "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 114-103 vs. Knicks",
-     "body": "The Bucks beat the Knicks 114-103 at home (Wed, Dec 2). They are 5-18, 15th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Loss, 109-136 at Jazz",
+     "body": "The Bucks lost to the Jazz 109-136 on the road (Sun, Dec 6). They are 5-19, 15th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Jazz",
-     "body": "Game 24: at the Jazz (5-18), Sun, Dec 6 at 5:00 PM ET.",
+     "title": "Up next: vs. Raptors",
+     "body": "Game 25: vs. the Raptors (8-13), Thu, Dec 10 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -92,24 +92,24 @@
    "me": false
   },
   {
-   "team": "New York Knicks",
-   "abbr": "NYK",
-   "w": 12,
+   "team": "Orlando Magic",
+   "abbr": "ORL",
+   "w": 11,
    "l": 10,
    "me": false
   },
   {
-   "team": "Orlando Magic",
-   "abbr": "ORL",
-   "w": 10,
-   "l": 10,
+   "team": "New York Knicks",
+   "abbr": "NYK",
+   "w": 12,
+   "l": 11,
    "me": false
   },
   {
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
    "w": 10,
-   "l": 12,
+   "l": 13,
    "me": false
   },
   {
@@ -136,7 +136,7 @@
   {
    "team": "Washington Wizards",
    "abbr": "WAS",
-   "w": 7,
+   "w": 8,
    "l": 15,
    "me": false
   },
@@ -158,7 +158,7 @@
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 18,
+   "l": 19,
    "me": true
   }
  ],
@@ -400,8 +400,8 @@
    "label": "Gm 24",
    "labelSpoken": "Game 24",
    "date": "Sun, Dec 6",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "109-136"
   },
   {
    "wk": "25",
@@ -410,7 +410,8 @@
    "label": "Gm 25",
    "labelSpoken": "Game 25",
    "date": "Thu, Dec 10",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "26",
@@ -927,31 +928,31 @@
   }
  ],
  "scouting": {
-  "title": "Utah Jazz",
+  "title": "Toronto Raptors",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 5:00 PM ET"
+    "Thu, Dec 10 · 8:00 PM ET"
    ],
    [
     "Record",
-    "5-18 · 14th in the Western Conference"
+    "8-13 · T-9th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 109-118 at Trail Blazers"
+    "L 109-120 at Spurs"
    ],
    [
     "Streak",
-    "L1"
+    "L2"
    ],
    [
     "Offense",
-    "108.3 points per game (27th of 30)"
+    "112.4 points per game (15th of 30)"
    ],
    [
     "Defense",
-    "115.0 points allowed per game (20th of 30)"
+    "111.5 points allowed per game (13th of 30)"
    ]
   ],
   "keys": [],
@@ -970,19 +971,19 @@
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2535 points in 23 games"
+   "d": "2644 points in 24 games"
   },
   {
-   "v": "119.0",
+   "v": "119.7",
    "k": "Points allowed per game",
-   "rank": 27,
+   "rank": 28,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2736 allowed"
+   "d": "2872 allowed"
   },
   {
-   "v": "-201",
+   "v": "-228",
    "k": "Point differential",
    "rank": 29,
    "of": 30,

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "ISU",
   "name": "Iowa State Cyclones",
@@ -13,7 +13,17 @@
  "record": "6-6",
  "divisionPlace": "T-7th in Big 12 (4-5 conference)",
  "streak": "W1",
- "nextGame": null,
+ "nextGame": {
+  "week": "AutoZone Liberty Bowl",
+  "opponent": "LSU",
+  "opponentRecord": "7-5",
+  "home": false,
+  "kickoffISO": "2027-01-03T00:30:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "7:30 PM ET",
+  "venue": "Simmons Bank Liberty Stadium",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -28,12 +38,34 @@
        "url": "https://collegefootballdata.com"
       }
      ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. LSU",
+     "body": "AutoZone Liberty Bowl: vs. LSU (7-5), Sat, Jan 2 at 7:30 PM ET, Simmons Bank Liberty Stadium.",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
     }
    ]
   },
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Iowa State to Face LSU in Liberty Bowl",
+     "body": "From the Iowa State athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Iowa State athletics",
+       "url": "https://cyclones.com/news/2026/12/6/football-iowa-state-to-face-lsu-in-liberty-bowl"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Four Cyclones Earn All-Big 12 Honors",
@@ -328,9 +360,54 @@
    "date": "Sat, Nov 28",
    "result": "W",
    "score": "38-20"
+  },
+  {
+   "wk": "13",
+   "opp": "LSU",
+   "home": false,
+   "label": "Bowl",
+   "labelSpoken": "AutoZone Liberty Bowl",
+   "date": "Sat, Jan 2",
+   "time": "7:30 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "LSU Tigers",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 7:30 PM ET · Simmons Bank Liberty Stadium"
+   ],
+   [
+    "Record",
+    "7-5 · T-10th in SEC (4-5 conference)"
+   ],
+   [
+    "Last game",
+    "W 25-10 at Arkansas"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "32.8 points per game (27th of 138)"
+   ],
+   [
+    "Defense",
+    "18.2 points allowed per game (17th of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "29.9",

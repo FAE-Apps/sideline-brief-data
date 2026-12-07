@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "MISS",
   "name": "Ole Miss Rebels",
@@ -13,7 +13,17 @@
  "record": "8-4",
  "divisionPlace": "T-6th in SEC (5-4 conference)",
  "streak": "W2",
- "nextGame": null,
+ "nextGame": {
+  "week": "Las Vegas Bowl",
+  "opponent": "No. 12 USC",
+  "opponentRecord": "9-3",
+  "home": true,
+  "kickoffISO": "2026-12-31T20:45:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "3:45 PM ET",
+  "venue": "Allegiant Stadium",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "",
      "title": "Win, 41-17 vs. Mississippi State",
      "body": "Ole Miss beat Mississippi State 41-17 at home (Fri, Nov 27). That puts them at 8-4, T-6th in SEC (5-4 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. USC",
+     "body": "Las Vegas Bowl: vs. No. 12 USC (9-3), Thu, Dec 31 at 3:45 PM ET, Allegiant Stadium.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -50,6 +71,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "No. 21 Football Accepts Invite to Face No. 12 USC in Las Vegas Bowl",
+     "body": "From the Ole Miss athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Ole Miss athletics",
+       "url": "https://olemisssports.com/news/2026/12/6/no-21-football-accepts-invite-to-face-no-12-usc-in-las-vegas-bowl"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Football Signs Consensus Top 15 Class on Early Signing Day",
@@ -355,9 +387,58 @@
    "date": "Fri, Nov 27",
    "result": "W",
    "score": "41-17"
+  },
+  {
+   "wk": "13",
+   "opp": "USC",
+   "home": true,
+   "label": "Bowl",
+   "labelSpoken": "Las Vegas Bowl",
+   "date": "Thu, Dec 31",
+   "time": "3:45 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "USC Trojans",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 3:45 PM ET · Allegiant Stadium"
+   ],
+   [
+    "Record",
+    "9-3 · T-4th in Big Ten (6-3 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 12 in the Playoff Committee Rankings"
+   ],
+   [
+    "Last game",
+    "W 45-10 at UCLA"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "32.1 points per game (33rd of 138)"
+   ],
+   [
+    "Defense",
+    "23.0 points allowed per game (52nd of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "35.1",

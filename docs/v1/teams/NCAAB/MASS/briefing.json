@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "MASS",
   "name": "Massachusetts Minutemen",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-3",
+ "record": "4-4",
  "divisionPlace": "T-11th in MAC (0-1 conference)",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 8",
-  "opponent": "Wake Forest",
-  "opponentRecord": "6-3",
-  "home": false,
-  "kickoffISO": "2026-12-06T18:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "1:00 PM ET",
-  "venue": "MassMutual Center",
-  "note": "Neutral site"
+  "week": "Game 9",
+  "opponent": "Western Michigan",
+  "opponentRecord": "7-2",
+  "home": true,
+  "kickoffISO": "2026-12-10T00:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Mullins Center",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 64-68 at Eastern Michigan",
-     "body": "Massachusetts lost to Eastern Michigan 64-68 on the road (Wed, Dec 2). That puts them at 4-3, T-11th in MAC (0-1 conference).",
+     "tag": "new",
+     "title": "Loss, 59-88 vs. Wake Forest",
+     "body": "Massachusetts lost to Wake Forest 59-88 on a neutral site (Sun, Dec 6). That puts them at 4-4, T-11th in MAC (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Wake Forest",
-     "body": "Game 8: vs. Wake Forest (6-3), Sun, Dec 6 at 1:00 PM ET, MassMutual Center.",
+     "title": "Up next: vs. Western Michigan",
+     "body": "Game 9: vs. Western Michigan (7-2), Wed, Dec 9 at 7:00 PM ET, Mullins Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Early Wake Forest Run Too Much to Overcome in 88-59 Loss",
+     "body": "From the Massachusetts athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Massachusetts athletics",
+       "url": "https://umassathletics.com/news/2026/12/6/mens-basketball-early-wake-forest-run-too-much-to-overcome-in-88-59-loss"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Minutemen Set to Face Wake Forest in Basketball Hall of Fame Classic Sunday",
@@ -118,17 +129,6 @@
       {
        "name": "Massachusetts athletics",
        "url": "https://umassathletics.com/news/2026/11/30/mens-basketball-clayton-earns-mac-co-player-of-the-week-following-big-performance"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "Clayton Leads Minutemen Surge Past Loyola Chicago, 66-62",
-     "body": "From the Massachusetts athletics site · Sun, Nov 29. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Massachusetts athletics",
-       "url": "https://umassathletics.com/news/2026/11/29/mens-basketball-clayton-leads-minutemen-surge-past-loyola-chicago-66-62"
       }
      ]
     }
@@ -301,8 +301,8 @@
    "label": "Gm 8",
    "labelSpoken": "Game 8",
    "date": "Sun, Dec 6",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "59-88"
   },
   {
    "wk": "9",
@@ -311,7 +311,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "10",
@@ -499,31 +500,31 @@
   }
  ],
  "scouting": {
-  "title": "Wake Forest Demon Deacons",
+  "title": "Western Michigan Broncos",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 1:00 PM ET · MassMutual Center"
+    "Wed, Dec 9 · 7:00 PM ET · Mullins Center"
    ],
    [
     "Record",
-    "6-3 · T-14th in ACC by overall record"
+    "7-2 · T-3rd in MAC (1-1 conference)"
    ],
    [
     "Last game",
-    "L 80-84 at LSU"
+    "L 64-84 at Bowling Green"
    ],
    [
     "Streak",
-    "L2"
+    "L1"
    ],
    [
     "Offense",
-    "79.9 points per game (136th of 365)"
+    "79.1 points per game (152nd of 365)"
    ],
    [
     "Defense",
-    "70.3 points allowed per game (137th of 365)"
+    "63.2 points allowed per game (24th of 365)"
    ]
   ],
   "keys": [],
@@ -536,27 +537,27 @@
  },
  "teamStats": [
   {
-   "v": "69.0",
+   "v": "67.8",
    "k": "Points per game",
-   "rank": 317,
+   "rank": 328,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "483 points in 7 games"
+   "d": "542 points in 8 games"
   },
   {
-   "v": "64.3",
+   "v": "67.2",
    "k": "Points allowed per game",
-   "rank": 34,
+   "rank": 74,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "450 allowed"
+   "d": "538 allowed"
   },
   {
-   "v": "+33",
+   "v": "+4",
    "k": "Point differential",
-   "rank": 214,
+   "rank": 254,
    "of": 365,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "AFA",
   "name": "Air Force Falcons",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-4",
- "divisionPlace": "T-9th in Mountain West by overall record",
- "streak": "L1",
+ "record": "6-4",
+ "divisionPlace": "T-7th in Mountain West by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Navy",
-  "opponentRecord": "6-5",
-  "home": true,
-  "kickoffISO": "2026-12-06T19:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Clune Arena",
+  "week": "Game 11",
+  "opponent": "Austin Peay",
+  "opponentRecord": "3-6",
+  "home": false,
+  "kickoffISO": "2026-12-11T01:00:00Z",
+  "dateLabel": "Thu, Dec 10",
+  "timeLabel": "8:00 PM ET",
+  "venue": "F&M Bank Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 75-87 vs. Denver",
-     "body": "Air Force lost to Denver 75-87 at home (Tue, Dec 1). That puts them at 5-4, T-9th in Mountain West by overall record.",
+     "tag": "new",
+     "title": "Win, 88-74 vs. Navy",
+     "body": "Air Force beat Navy 88-74 at home (Sun, Dec 6). That puts them at 6-4, T-7th in Mountain West by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Navy",
-     "body": "Game 10: vs. Navy (6-5), Sun, Dec 6 at 2:00 PM ET, Clune Arena.",
+     "title": "Up next: at Austin Peay",
+     "body": "Game 11: at Austin Peay (3-6), Thu, Dec 10 at 8:00 PM ET, F&M Bank Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Air Force Soars To 88-74 Win Over Navy",
+     "body": "From the Air Force athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Air Force athletics",
+       "url": "https://goairforcefalcons.com/news/2026/12/6/mens-basketball-air-force-soars-to-88-74-win-over-navy"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Air Force vs. Navy Digital Game Program Available",
@@ -181,6 +192,13 @@
    "me": false
   },
   {
+   "team": "Air Force Falcons",
+   "abbr": "AFA",
+   "w": 6,
+   "l": 4,
+   "me": true
+  },
+  {
    "team": "UNLV Rebels",
    "abbr": "UNLV",
    "w": 6,
@@ -193,13 +211,6 @@
    "w": 6,
    "l": 4,
    "me": false
-  },
-  {
-   "team": "Air Force Falcons",
-   "abbr": "AFA",
-   "w": 5,
-   "l": 4,
-   "me": true
   },
   {
    "team": "San José State Spartans",
@@ -307,8 +318,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 6",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "88-74"
   },
   {
    "wk": "11",
@@ -317,7 +328,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Thu, Dec 10",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -499,31 +511,31 @@
   }
  ],
  "scouting": {
-  "title": "Navy Midshipmen",
+  "title": "Austin Peay Governors",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 2:00 PM ET · Clune Arena"
+    "Thu, Dec 10 · 8:00 PM ET · F&M Bank Arena"
    ],
    [
     "Record",
-    "6-5 · T-4th in Patriot by overall record"
+    "3-6 · 9th in UAC by overall record"
    ],
    [
     "Last game",
-    "L 58-74 at NJIT"
+    "L 66-84 vs. Kennesaw State"
    ],
    [
     "Streak",
-    "L1"
+    "L4"
    ],
    [
     "Offense",
-    "66.3 points per game (337th of 365)"
+    "75.8 points per game (213th of 365)"
    ],
    [
     "Defense",
-    "66.0 points allowed per game (52nd of 365)"
+    "75.1 points allowed per game (243rd of 365)"
    ]
   ],
   "keys": [],
@@ -536,29 +548,29 @@
  },
  "teamStats": [
   {
-   "v": "84.1",
+   "v": "84.5",
    "k": "Points per game",
-   "rank": 66,
+   "rank": 61,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "757 points in 9 games"
+   "d": "845 points in 10 games"
   },
   {
-   "v": "84.0",
+   "v": "83.0",
    "k": "Points allowed per game",
-   "rank": 347,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "756 allowed"
-  },
-  {
-   "v": "+1",
-   "k": "Point differential",
-   "rank": 256,
+   "rank": 345,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "830 allowed"
+  },
+  {
+   "v": "+15",
+   "k": "Point differential",
+   "rank": 236,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

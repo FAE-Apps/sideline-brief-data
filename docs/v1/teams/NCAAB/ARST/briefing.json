@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "ARST",
   "name": "Arkansas State Red Wolves",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-2",
+ "record": "9-2",
  "divisionPlace": "T-2nd in Sun Belt (0-0 conference)",
- "streak": "W7",
+ "streak": "W8",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Little Rock",
-  "opponentRecord": "4-5",
-  "home": true,
-  "kickoffISO": "2026-12-06T20:00:00Z",
-  "dateLabel": "Sun, Dec 6",
+  "week": "Game 12",
+  "opponent": "St. Thomas-Minnesota",
+  "opponentRecord": "6-7",
+  "home": false,
+  "kickoffISO": "2026-12-12T20:00:00Z",
+  "dateLabel": "Sat, Dec 12",
   "timeLabel": "3:00 PM ET",
-  "venue": "First National Bank Arena",
+  "venue": "Lee & Penny Anderson Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 89-69 vs. Missouri State",
-     "body": "Arkansas State beat Missouri State 89-69 at home (Thu, Dec 3). That puts them at 8-2, T-2nd in Sun Belt (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 88-77 vs. Little Rock",
+     "body": "Arkansas State beat Little Rock 88-77 at home (Sun, Dec 6). That puts them at 9-2, T-2nd in Sun Belt (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Little Rock",
-     "body": "Game 11: vs. Little Rock (4-5), Sun, Dec 6 at 3:00 PM ET, First National Bank Arena.",
+     "title": "Up next: at St. Thomas-Minnesota",
+     "body": "Game 12: at St. Thomas-Minnesota (6-7), Sat, Dec 12 at 3:00 PM ET, Lee & Penny Anderson Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,17 @@
    "items": [
     {
      "tag": "new",
+     "title": "A-State Uses Second-Half Surge to Defeat Little Rock, 88-77",
+     "body": "From the Arkansas State athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Arkansas State athletics",
+       "url": "https://astateredwolves.com/news/2026/12/6/mens-basketball-a-state-uses-second-half-surge-to-defeat-little-rock-88-77.aspx"
+      }
+     ]
+    },
+    {
+     "tag": "",
      "title": "Game Notes: A-State vs Little Rock (Dec. 6 | 2 p.m. | ESPN+)",
      "body": "From the Arkansas State athletics site · Sat, Dec 5. Tap the source to read it there.",
      "sources": [
@@ -98,17 +109,6 @@
        "url": "https://astateredwolves.com/news/2026/12/1/mens-basketball-layne-taylor-named-sun-belt-conference-player-of-the-week.aspx"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Red Wolves Remain Hot in Historic 118-115 Victory Over Rice (3OT)",
-     "body": "From the Arkansas State athletics site · Sun, Nov 29. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Arkansas State athletics",
-       "url": "https://astateredwolves.com/news/2026/11/29/mens-basketball-red-wolves-remain-hot-in-historic-118-115-victory-over-rice-3ot.aspx"
-      }
-     ]
     }
    ]
   }
@@ -124,13 +124,6 @@
    "me": false
   },
   {
-   "team": "Old Dominion Monarchs",
-   "abbr": "ODU",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Arkansas State Red Wolves",
    "abbr": "ARST",
    "w": 0,
@@ -138,8 +131,8 @@
    "me": true
   },
   {
-   "team": "James Madison Dukes",
-   "abbr": "JMU",
+   "team": "Old Dominion Monarchs",
+   "abbr": "ODU",
    "w": 0,
    "l": 0,
    "me": false
@@ -152,15 +145,22 @@
    "me": false
   },
   {
-   "team": "South Alabama Jaguars",
-   "abbr": "USA",
+   "team": "Louisiana Tech Bulldogs",
+   "abbr": "LT",
    "w": 0,
    "l": 0,
    "me": false
   },
   {
-   "team": "Louisiana Tech Bulldogs",
-   "abbr": "LT",
+   "team": "James Madison Dukes",
+   "abbr": "JMU",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "South Alabama Jaguars",
+   "abbr": "USA",
    "w": 0,
    "l": 0,
    "me": false
@@ -323,8 +323,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sun, Dec 6",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "88-77"
   },
   {
    "wk": "12",
@@ -333,7 +333,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -499,19 +500,19 @@
   }
  ],
  "scouting": {
-  "title": "Little Rock Trojans",
+  "title": "St. Thomas-Minnesota Tommies",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 3:00 PM ET · First National Bank Arena"
+    "Sat, Dec 12 · 3:00 PM ET · Lee & Penny Anderson Arena"
    ],
    [
     "Record",
-    "4-5 · 7th in UAC by overall record"
+    "6-7 · T-6th in Summit by overall record"
    ],
    [
     "Last game",
-    "L 59-73 at Jacksonville State"
+    "L 69-79 at Bucknell"
    ],
    [
     "Streak",
@@ -519,11 +520,11 @@
    ],
    [
     "Offense",
-    "77.6 points per game (178th of 365)"
+    "82.8 points per game (86th of 365)"
    ],
    [
     "Defense",
-    "76.8 points allowed per game (272nd of 365)"
+    "73.4 points allowed per game (208th of 365)"
    ]
   ],
   "keys": [],
@@ -536,27 +537,27 @@
  },
  "teamStats": [
   {
-   "v": "93.0",
+   "v": "92.5",
    "k": "Points per game",
-   "rank": 5,
+   "rank": 6,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "930 points in 10 games"
+   "d": "1018 points in 11 games"
   },
   {
-   "v": "84.2",
+   "v": "83.5",
    "k": "Points allowed per game",
-   "rank": 349,
+   "rank": 347,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "842 allowed"
+   "d": "919 allowed"
   },
   {
-   "v": "+88",
+   "v": "+99",
    "k": "Point differential",
-   "rank": 118,
+   "rank": 109,
    "of": 365,
    "tie": true,
    "lowIsGood": false

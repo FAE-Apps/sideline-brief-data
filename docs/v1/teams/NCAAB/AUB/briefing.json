@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "AUB",
   "name": "Auburn Tigers",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-3",
- "divisionPlace": "15th in SEC by overall record",
- "streak": "W2",
+ "record": "6-3",
+ "divisionPlace": "T-11th in SEC by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Eastern Kentucky",
-  "opponentRecord": "5-5",
+  "week": "Game 10",
+  "opponent": "Alabama State",
+  "opponentRecord": "3-5",
   "home": true,
-  "kickoffISO": "2026-12-06T21:00:00Z",
-  "dateLabel": "Sun, Dec 6",
+  "kickoffISO": "2026-12-13T21:00:00Z",
+  "dateLabel": "Sun, Dec 13",
   "timeLabel": "4:00 PM ET",
   "venue": "Neville Arena",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 76-51 at Clemson",
-     "body": "Auburn beat Clemson 76-51 on the road (Tue, Dec 1). That puts them at 5-3, 15th in SEC by overall record.",
+     "tag": "new",
+     "title": "Win, 95-60 vs. Eastern Kentucky",
+     "body": "Auburn beat Eastern Kentucky 95-60 at home (Sun, Dec 6). That puts them at 6-3, T-11th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Eastern Kentucky",
-     "body": "Game 9: vs. Eastern Kentucky (5-5), Sun, Dec 6 at 4:00 PM ET, Neville Arena.",
+     "title": "Up next: vs. Alabama State",
+     "body": "Game 10: vs. Alabama State (3-5), Sun, Dec 13 at 4:00 PM ET, Neville Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -78,6 +78,13 @@
    "me": false
   },
   {
+   "team": "Texas A&M Aggies",
+   "abbr": "TAM",
+   "w": 9,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "South Carolina Gamecocks",
    "abbr": "SC",
    "w": 8,
@@ -87,13 +94,6 @@
   {
    "team": "Tennessee Volunteers",
    "abbr": "TENN",
-   "w": 8,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Texas A&M Aggies",
-   "abbr": "TAM",
    "w": 8,
    "l": 1,
    "me": false
@@ -113,17 +113,17 @@
    "me": false
   },
   {
-   "team": "Missouri Tigers",
-   "abbr": "MIZ",
+   "team": "Georgia Bulldogs",
+   "abbr": "UGA",
    "w": 7,
    "l": 2,
    "me": false
   },
   {
-   "team": "Georgia Bulldogs",
-   "abbr": "UGA",
+   "team": "Missouri Tigers",
+   "abbr": "MIZ",
    "w": 7,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
@@ -132,6 +132,13 @@
    "w": 6,
    "l": 3,
    "me": false
+  },
+  {
+   "team": "Auburn Tigers",
+   "abbr": "AUB",
+   "w": 6,
+   "l": 3,
+   "me": true
   },
   {
    "team": "Mississippi State Bulldogs",
@@ -153,13 +160,6 @@
    "w": 6,
    "l": 3,
    "me": false
-  },
-  {
-   "team": "Auburn Tigers",
-   "abbr": "AUB",
-   "w": 5,
-   "l": 3,
-   "me": true
   },
   {
    "team": "Oklahoma Sooners",
@@ -257,8 +257,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sun, Dec 6",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "95-60"
   },
   {
    "wk": "10",
@@ -267,7 +267,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 13",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -465,31 +466,31 @@
   }
  ],
  "scouting": {
-  "title": "Eastern Kentucky Colonels",
+  "title": "Alabama State Hornets",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 4:00 PM ET · Neville Arena"
+    "Sun, Dec 13 · 4:00 PM ET · Neville Arena"
    ],
    [
     "Record",
-    "5-5 · 6th in UAC by overall record"
+    "3-5 · 3rd in SWAC by overall record"
    ],
    [
     "Last game",
-    "L 67-72 vs. UT Martin"
+    "W 72-60 vs. Arkansas-Monticello"
    ],
    [
     "Streak",
-    "L3"
+    "W1"
    ],
    [
     "Offense",
-    "85.2 points per game (52nd of 365)"
+    "68.2 points per game (322nd of 365)"
    ],
    [
     "Defense",
-    "73.1 points allowed per game (205th of 365)"
+    "77.5 points allowed per game (286th of 365)"
    ]
   ],
   "keys": [],
@@ -502,29 +503,29 @@
  },
  "teamStats": [
   {
-   "v": "80.2",
+   "v": "81.9",
    "k": "Points per game",
-   "rank": 131,
+   "rank": 102,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "642 points in 8 games"
+   "d": "737 points in 9 games"
   },
   {
-   "v": "66.8",
+   "v": "66.0",
    "k": "Points allowed per game",
-   "rank": 66,
+   "rank": 51,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "534 allowed"
+   "d": "594 allowed"
   },
   {
-   "v": "+108",
+   "v": "+143",
    "k": "Point differential",
-   "rank": 94,
+   "rank": 49,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

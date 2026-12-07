@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T07:51:00Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "NYK",
   "name": "New York Knicks",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "12-10",
- "divisionPlace": "6th in the Eastern Conference",
- "streak": "L4",
+ "record": "12-11",
+ "divisionPlace": "7th in the Eastern Conference",
+ "streak": "L5",
  "nextGame": {
-  "week": "Game 23",
-  "opponent": "Wizards",
-  "opponentRecord": "7-15",
-  "home": true,
-  "kickoffISO": "2026-12-06T23:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "6:00 PM ET",
+  "week": "Game 24",
+  "opponent": "Hornets",
+  "opponentRecord": "5-15",
+  "home": false,
+  "kickoffISO": "2026-12-11T00:00:00Z",
+  "dateLabel": "Thu, Dec 10",
+  "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 103-114 at Bucks",
-     "body": "The Knicks lost to the Bucks 103-114 on the road (Wed, Dec 2). They are 12-10, 6th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Loss, 112-115 vs. Wizards",
+     "body": "The Knicks lost to the Wizards 112-115 at home (Sun, Dec 6). They are 12-11, 7th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Wizards",
-     "body": "Game 23: vs. the Wizards (7-15), Sun, Dec 6 at 6:00 PM ET.",
+     "title": "Up next: at Hornets",
+     "body": "Game 24: at the Hornets (5-15), Thu, Dec 10 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -92,24 +92,24 @@
    "me": false
   },
   {
+   "team": "Orlando Magic",
+   "abbr": "ORL",
+   "w": 11,
+   "l": 10,
+   "me": false
+  },
+  {
    "team": "New York Knicks",
    "abbr": "NYK",
    "w": 12,
-   "l": 10,
+   "l": 11,
    "me": true
-  },
-  {
-   "team": "Orlando Magic",
-   "abbr": "ORL",
-   "w": 10,
-   "l": 10,
-   "me": false
   },
   {
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
    "w": 10,
-   "l": 12,
+   "l": 13,
    "me": false
   },
   {
@@ -136,7 +136,7 @@
   {
    "team": "Washington Wizards",
    "abbr": "WAS",
-   "w": 7,
+   "w": 8,
    "l": 15,
    "me": false
   },
@@ -158,7 +158,7 @@
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 18,
+   "l": 19,
    "me": false
   }
  ],
@@ -390,8 +390,8 @@
    "label": "Gm 23",
    "labelSpoken": "Game 23",
    "date": "Sun, Dec 6",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "112-115"
   },
   {
    "wk": "24",
@@ -400,7 +400,8 @@
    "label": "Gm 24",
    "labelSpoken": "Game 24",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "25",
@@ -926,31 +927,31 @@
   }
  ],
  "scouting": {
-  "title": "Washington Wizards",
+  "title": "Charlotte Hornets",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 6:00 PM ET"
+    "Thu, Dec 10 · 7:00 PM ET"
    ],
    [
     "Record",
-    "7-15 · 12th in the Eastern Conference"
+    "5-15 · 14th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 121-125 at Heat"
+    "L 99-105 at Celtics"
    ],
    [
     "Streak",
-    "L4"
+    "L1"
    ],
    [
     "Offense",
-    "109.9 points per game (24th of 30)"
+    "102.2 points per game (30th of 30)"
    ],
    [
     "Defense",
-    "116.5 points allowed per game (23rd of 30)"
+    "110.3 points allowed per game (10th of 30)"
    ]
   ],
   "keys": [],
@@ -963,25 +964,25 @@
  },
  "teamStats": [
   {
-   "v": "109.4",
+   "v": "109.5",
    "k": "Points per game",
    "rank": 26,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2406 points in 22 games"
+   "d": "2518 points in 23 games"
   },
   {
-   "v": "106.1",
+   "v": "106.5",
    "k": "Points allowed per game",
-   "rank": 2,
+   "rank": 4,
    "of": 30,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "2334 allowed"
+   "d": "2449 allowed"
   },
   {
-   "v": "+72",
+   "v": "+69",
    "k": "Point differential",
    "rank": 10,
    "of": 30,

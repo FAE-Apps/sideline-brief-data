@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "CIN",
   "name": "Cincinnati Bearcats",
@@ -13,7 +13,17 @@
  "record": "6-6",
  "divisionPlace": "T-11th in Big 12 (3-6 conference)",
  "streak": "L1",
- "nextGame": null,
+ "nextGame": {
+  "week": "Union Home Mortgage Gasparilla Bowl",
+  "opponent": "No. 13 Alabama",
+  "opponentRecord": "9-3",
+  "home": false,
+  "kickoffISO": "2026-12-18T19:30:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "2:30 PM ET",
+  "venue": "Raymond James Stadium",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "",
      "title": "Loss, 10-42 at BYU",
      "body": "Cincinnati lost to No. 8 BYU 10-42 on the road (Sat, Nov 28). That puts them at 6-6, T-11th in Big 12 (3-6 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Alabama",
+     "body": "Union Home Mortgage Gasparilla Bowl: vs. No. 13 Alabama (9-3), Fri, Dec 18 at 2:30 PM ET, Raymond James Stadium.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -268,9 +289,58 @@
    "date": "Sat, Nov 28",
    "result": "L",
    "score": "10-42"
+  },
+  {
+   "wk": "13",
+   "opp": "Alabama",
+   "home": false,
+   "label": "Bowl",
+   "labelSpoken": "Union Home Mortgage Gasparilla Bowl",
+   "date": "Fri, Dec 18",
+   "time": "2:30 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Alabama Crimson Tide",
+  "facts": [
+   [
+    "Game",
+    "Fri, Dec 18 · 2:30 PM ET · Raymond James Stadium"
+   ],
+   [
+    "Record",
+    "9-3 · T-4th in SEC (6-3 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 13 in the Playoff Committee Rankings"
+   ],
+   [
+    "Last game",
+    "L 23-30 vs. Auburn"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "35.7 points per game (16th of 138)"
+   ],
+   [
+    "Defense",
+    "18.2 points allowed per game (18th of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "29.6",

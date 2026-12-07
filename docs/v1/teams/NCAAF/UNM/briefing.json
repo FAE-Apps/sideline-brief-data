@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T07:51:00Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "UNM",
   "name": "New Mexico Lobos",
@@ -13,7 +13,17 @@
  "record": "11-2",
  "divisionPlace": "1st in Mountain West (7-1 conference)",
  "streak": "W3",
- "nextGame": null,
+ "nextGame": {
+  "week": "Frisco Bowl",
+  "opponent": "Liberty",
+  "opponentRecord": "11-2",
+  "home": true,
+  "kickoffISO": "2026-12-24T02:00:00Z",
+  "dateLabel": "Wed, Dec 23",
+  "timeLabel": "9:00 PM ET",
+  "venue": "Ford Center At The Star",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "new",
      "title": "Win, 30-27 vs. North Dakota State",
      "body": "New Mexico beat North Dakota State 30-27 at home (Fri, Dec 4). That puts them at 11-2, 1st in Mountain West (7-1 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Liberty",
+     "body": "Frisco Bowl: vs. Liberty (11-2), Wed, Dec 23 at 9:00 PM ET, Ford Center At The Star.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -236,9 +257,54 @@
    "date": "Fri, Dec 4",
    "result": "W",
    "score": "30-27"
+  },
+  {
+   "wk": "14",
+   "opp": "Liberty",
+   "home": true,
+   "label": "Bowl",
+   "labelSpoken": "Frisco Bowl",
+   "date": "Wed, Dec 23",
+   "time": "9:00 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Liberty Flames",
+  "facts": [
+   [
+    "Game",
+    "Wed, Dec 23 · 9:00 PM ET · Ford Center At The Star"
+   ],
+   [
+    "Record",
+    "11-2 · 1st in Conference USA (8-0 conference)"
+   ],
+   [
+    "Last game",
+    "L 17-20 vs. Jacksonville State"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "34.0 points per game (22nd of 138)"
+   ],
+   [
+    "Defense",
+    "16.0 points allowed per game (9th of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "32.6",

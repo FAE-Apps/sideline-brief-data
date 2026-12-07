@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "KU",
   "name": "Kansas Jayhawks",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-1",
- "divisionPlace": "T-3rd in Big 12 by overall record",
- "streak": "W3",
+ "record": "9-1",
+ "divisionPlace": "T-2nd in Big 12 by overall record",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Missouri",
-  "opponentRecord": "7-2",
-  "home": true,
-  "kickoffISO": "2026-12-06T22:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "5:00 PM ET",
-  "venue": "T-Mobile Center",
-  "note": "Neutral site"
+  "week": "Game 11",
+  "opponent": "No. 16 UConn",
+  "opponentRecord": "5-3",
+  "home": false,
+  "kickoffISO": "2026-12-13T01:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Gampel Pavilion",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 80-57 vs. Northern Iowa",
-     "body": "Kansas beat Northern Iowa 80-57 at home (Tue, Dec 1). That puts them at 8-1, T-3rd in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Win, 97-64 vs. Missouri",
+     "body": "Kansas beat Missouri 97-64 on a neutral site (Sun, Dec 6). That puts them at 9-1, T-2nd in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Missouri",
-     "body": "Game 10: vs. Missouri (7-2), Sun, Dec 6 at 5:00 PM ET, T-Mobile Center.",
+     "title": "Up next: at UConn",
+     "body": "Game 11: at No. 16 UConn (5-3), Sat, Dec 12 at 8:00 PM ET, Gampel Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 10 in the AP Top 25",
-     "body": "Kansas is ranked No. 10 in the latest AP Top 25, at 8-1.",
+     "body": "Kansas is ranked No. 10 in the latest AP Top 25, at 9-1.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -71,6 +71,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "No. 10 Kansas pulls away in second half to rout Missouri 97-64 in latest edition of the Border Showdown",
+     "body": "From the Kansas athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Kansas athletics",
+       "url": "https://kuathletics.com/news/2026/12/6/mens-basketball-no-10-kansas-pulls-away-in-second-half-to-rout-missouri-97-64-in-latest-edition-of-the-border-war"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "No. 10 Kansas to Face Missouri Sunday in Kansas City",
@@ -118,6 +129,13 @@
    "me": false
   },
   {
+   "team": "Kansas Jayhawks",
+   "abbr": "KU",
+   "w": 9,
+   "l": 1,
+   "me": true
+  },
+  {
    "team": "Cincinnati Bearcats",
    "abbr": "CIN",
    "w": 9,
@@ -130,13 +148,6 @@
    "w": 8,
    "l": 1,
    "me": false
-  },
-  {
-   "team": "Kansas Jayhawks",
-   "abbr": "KU",
-   "w": 8,
-   "l": 1,
-   "me": true
   },
   {
    "team": "Texas Tech Red Raiders",
@@ -181,15 +192,15 @@
    "me": false
   },
   {
-   "team": "Iowa State Cyclones",
-   "abbr": "ISU",
-   "w": 6,
+   "team": "UCF Knights",
+   "abbr": "UCF",
+   "w": 7,
    "l": 3,
    "me": false
   },
   {
-   "team": "UCF Knights",
-   "abbr": "UCF",
+   "team": "Iowa State Cyclones",
+   "abbr": "ISU",
    "w": 6,
    "l": 3,
    "me": false
@@ -321,8 +332,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 6",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "97-64"
   },
   {
    "wk": "11",
@@ -331,7 +342,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -521,19 +533,23 @@
   }
  ],
  "scouting": {
-  "title": "Missouri Tigers",
+  "title": "UConn Huskies",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 5:00 PM ET · T-Mobile Center"
+    "Sat, Dec 12 · 8:00 PM ET · Gampel Pavilion"
    ],
    [
     "Record",
-    "7-2 · T-9th in SEC by overall record"
+    "5-3 · 8th in Big East by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 16 in the AP Top 25"
    ],
    [
     "Last game",
-    "L 61-74 vs. Pittsburgh"
+    "L 68-90 vs. Illinois"
    ],
    [
     "Streak",
@@ -541,11 +557,11 @@
    ],
    [
     "Offense",
-    "87.7 points per game (26th of 365)"
+    "81.4 points per game (108th of 365)"
    ],
    [
     "Defense",
-    "63.2 points allowed per game (24th of 365)"
+    "66.6 points allowed per game (63rd of 365)"
    ]
   ],
   "keys": [],
@@ -558,27 +574,27 @@
  },
  "teamStats": [
   {
-   "v": "85.9",
+   "v": "87.0",
    "k": "Points per game",
-   "rank": 40,
+   "rank": 28,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "773 points in 9 games"
+   "d": "870 points in 10 games"
   },
   {
-   "v": "67.1",
+   "v": "66.8",
    "k": "Points allowed per game",
-   "rank": 69,
+   "rank": 67,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "604 allowed"
+   "d": "668 allowed"
   },
   {
-   "v": "+169",
+   "v": "+202",
    "k": "Point differential",
-   "rank": 30,
+   "rank": 17,
    "of": 365,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T07:51:00Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "CLE",
   "name": "Cleveland Cavaliers",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "10-12",
+ "record": "10-13",
  "divisionPlace": "8th in the Eastern Conference",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 23",
-  "opponent": "Magic",
-  "opponentRecord": "10-10",
-  "home": true,
-  "kickoffISO": "2026-12-06T23:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "6:00 PM ET",
+  "week": "Game 24",
+  "opponent": "Heat",
+  "opponentRecord": "14-7",
+  "home": false,
+  "kickoffISO": "2026-12-11T00:30:00Z",
+  "dateLabel": "Thu, Dec 10",
+  "timeLabel": "7:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 116-104 at Bulls",
-     "body": "The Cavaliers beat the Bulls 116-104 on the road (Thu, Dec 3). They are 10-12, 8th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Loss, 105-118 vs. Magic",
+     "body": "The Cavaliers lost to the Magic 105-118 at home (Sun, Dec 6). They are 10-13, 8th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Magic",
-     "body": "Game 23: vs. the Magic (10-10), Sun, Dec 6 at 6:00 PM ET.",
+     "title": "Up next: at Heat",
+     "body": "Game 24: at the Heat (14-7), Thu, Dec 10 at 7:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -92,24 +92,24 @@
    "me": false
   },
   {
-   "team": "New York Knicks",
-   "abbr": "NYK",
-   "w": 12,
+   "team": "Orlando Magic",
+   "abbr": "ORL",
+   "w": 11,
    "l": 10,
    "me": false
   },
   {
-   "team": "Orlando Magic",
-   "abbr": "ORL",
-   "w": 10,
-   "l": 10,
+   "team": "New York Knicks",
+   "abbr": "NYK",
+   "w": 12,
+   "l": 11,
    "me": false
   },
   {
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
    "w": 10,
-   "l": 12,
+   "l": 13,
    "me": true
   },
   {
@@ -136,7 +136,7 @@
   {
    "team": "Washington Wizards",
    "abbr": "WAS",
-   "w": 7,
+   "w": 8,
    "l": 15,
    "me": false
   },
@@ -158,7 +158,7 @@
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 18,
+   "l": 19,
    "me": false
   }
  ],
@@ -390,8 +390,8 @@
    "label": "Gm 23",
    "labelSpoken": "Game 23",
    "date": "Sun, Dec 6",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "105-118"
   },
   {
    "wk": "24",
@@ -400,7 +400,8 @@
    "label": "Gm 24",
    "labelSpoken": "Game 24",
    "date": "Thu, Dec 10",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "25",
@@ -926,31 +927,31 @@
   }
  ],
  "scouting": {
-  "title": "Orlando Magic",
+  "title": "Miami Heat",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 6:00 PM ET"
+    "Thu, Dec 10 · 7:30 PM ET"
    ],
    [
     "Record",
-    "10-10 · 7th in the Eastern Conference"
+    "14-7 · 2nd in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 104-96 at Mavericks"
+    "W 125-121 vs. Wizards"
    ],
    [
     "Streak",
-    "W3"
+    "W4"
    ],
    [
     "Offense",
-    "107.7 points per game (28th of 30)"
+    "118.9 points per game (1st of 30)"
    ],
    [
     "Defense",
-    "109.9 points allowed per game (9th of 30)"
+    "117.5 points allowed per game (25th of 30)"
    ]
   ],
   "keys": [],
@@ -963,25 +964,25 @@
  },
  "teamStats": [
   {
-   "v": "116.9",
+   "v": "116.4",
    "k": "Points per game",
    "rank": 5,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2572 points in 22 games"
+   "d": "2677 points in 23 games"
   },
   {
-   "v": "117.0",
+   "v": "117.1",
    "k": "Points allowed per game",
    "rank": 24,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2575 allowed"
+   "d": "2693 allowed"
   },
   {
-   "v": "-3",
+   "v": "-16",
    "k": "Point differential",
    "rank": 15,
    "of": 30,

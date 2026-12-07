@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "DUKE",
   "name": "Duke Blue Devils",
@@ -13,7 +13,17 @@
  "record": "7-5",
  "divisionPlace": "8th in ACC (4-5 conference)",
  "streak": "L3",
- "nextGame": null,
+ "nextGame": {
+  "week": "The Onion Holiday Bowl",
+  "opponent": "No. 16 Arizona",
+  "opponentRecord": "9-3",
+  "home": false,
+  "kickoffISO": "2026-12-28T22:00:00Z",
+  "dateLabel": "Mon, Dec 28",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Snapdragon Stadium",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "",
      "title": "Loss, 7-31 at Wake Forest",
      "body": "Duke lost to No. 4 Wake Forest 7-31 on the road (Sat, Nov 28). That puts them at 7-5, 8th in ACC (4-5 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Arizona",
+     "body": "The Onion Holiday Bowl: vs. No. 16 Arizona (9-3), Mon, Dec 28 at 5:00 PM ET, Snapdragon Stadium.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -357,9 +378,58 @@
    "date": "Sat, Nov 28",
    "result": "L",
    "score": "7-31"
+  },
+  {
+   "wk": "13",
+   "opp": "Arizona",
+   "home": false,
+   "label": "Bowl",
+   "labelSpoken": "The Onion Holiday Bowl",
+   "date": "Mon, Dec 28",
+   "time": "5:00 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Arizona Wildcats",
+  "facts": [
+   [
+    "Game",
+    "Mon, Dec 28 · 5:00 PM ET · Snapdragon Stadium"
+   ],
+   [
+    "Record",
+    "9-3 · T-4th in Big 12 (6-3 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 16 in the Playoff Committee Rankings"
+   ],
+   [
+    "Last game",
+    "W 42-21 vs. Arizona State"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "35.3 points per game (17th of 138)"
+   ],
+   [
+    "Defense",
+    "22.3 points allowed per game (45th of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "28.2",

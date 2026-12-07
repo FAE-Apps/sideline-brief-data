@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "SHU",
   "name": "Sacred Heart Pioneers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-4",
- "divisionPlace": "T-1st in Metro (1-0 conference)",
- "streak": "W2",
+ "record": "4-5",
+ "divisionPlace": "T-5th in Metro (1-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Saint Peter's",
-  "opponentRecord": "1-7",
-  "home": false,
-  "kickoffISO": "2026-12-06T19:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Yanitelli Center",
+  "week": "Game 10",
+  "opponent": "UMass Lowell",
+  "opponentRecord": "6-5",
+  "home": true,
+  "kickoffISO": "2026-12-09T16:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "11:00 AM ET",
+  "venue": "William H. Pitt Center",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Win, 63-54 at Marist",
-     "body": "Sacred Heart beat Marist 63-54 on the road (Fri, Dec 4). That puts them at 4-4, T-1st in Metro (1-0 conference).",
+     "title": "Loss, 64-79 at Saint Peter's",
+     "body": "Sacred Heart lost to Saint Peter's 64-79 on the road (Sun, Dec 6). That puts them at 4-5, T-5th in Metro (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Saint Peter's",
-     "body": "Game 9: at Saint Peter's (1-7), Sun, Dec 6 at 2:00 PM ET, Yanitelli Center.",
+     "title": "Up next: vs. UMass Lowell",
+     "body": "Game 10: vs. UMass Lowell (6-5), Wed, Dec 9 at 11:00 AM ET, William H. Pitt Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Pioneers Fall to Saint Peter’s Sunday Evening",
+     "body": "From the Sacred Heart athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Sacred Heart athletics",
+       "url": "https://sacredheartpioneers.com/news/2026/12/6/mens-basketball-pioneers-fall-to-saint-peters-sunday-evening"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Pioneers Travel to Jersey City for Another Metro Matchup",
@@ -87,17 +98,6 @@
        "url": "https://sacredheartpioneers.com/news/2026/12/3/mens-basketball-pioneers-set-for-road-matchup-at-marist"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Pioneers Outlast NJIT in Overtime Thriller",
-     "body": "From the Sacred Heart athletics site · Sun, Nov 29. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Sacred Heart athletics",
-       "url": "https://sacredheartpioneers.com/news/2026/11/29/mens-basketball-pioneers-outlast-njit-in-overtime-thriller"
-      }
-     ]
     }
    ]
   }
@@ -106,80 +106,87 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Fairfield Stags",
-   "abbr": "FAIR",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Siena Saints",
    "abbr": "SIE",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
-  },
-  {
-   "team": "Sacred Heart Pioneers",
-   "abbr": "SHU",
-   "w": 1,
-   "l": 0,
-   "me": true
   },
   {
    "team": "Iona Gaels",
    "abbr": "IONA",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "Niagara Purple Eagles",
    "abbr": "NIA",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Rider Broncs",
-   "abbr": "RID",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "Saint Peter's Peacocks",
    "abbr": "SPU",
-   "w": 1,
+   "w": 2,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Fairfield Stags",
+   "abbr": "FAIR",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Sacred Heart Pioneers",
+   "abbr": "SHU",
+   "w": 1,
+   "l": 1,
+   "me": true
+  },
+  {
+   "team": "Merrimack Warriors",
+   "abbr": "MRMK",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Mount St. Mary's Mountaineers",
+   "abbr": "MSM",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Rider Broncs",
+   "abbr": "RID",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
    "team": "Canisius Golden Griffins",
    "abbr": "CAN",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Marist Red Foxes",
    "abbr": "MRST",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Quinnipiac Bobcats",
    "abbr": "QUIN",
    "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Merrimack Warriors",
-   "abbr": "MRMK",
-   "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -187,13 +194,6 @@
    "abbr": "MAN",
    "w": 0,
    "l": 2,
-   "me": false
-  },
-  {
-   "team": "Mount St. Mary's Mountaineers",
-   "abbr": "MSM",
-   "w": 0,
-   "l": 1,
    "me": false
   }
  ],
@@ -285,8 +285,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sun, Dec 6",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "64-79"
   },
   {
    "wk": "10",
@@ -295,7 +295,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "11:00 AM ET"
+   "time": "11:00 AM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -497,31 +498,31 @@
   }
  ],
  "scouting": {
-  "title": "Saint Peter's Peacocks",
+  "title": "UMass Lowell River Hawks",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 2:00 PM ET · Yanitelli Center"
+    "Wed, Dec 9 · 11:00 AM ET · William H. Pitt Center"
    ],
    [
     "Record",
-    "1-7 · T-1st in Metro (1-0 conference)"
+    "6-5 · T-2nd in Am. East by overall record"
    ],
    [
     "Last game",
-    "W 79-72 at Manhattan"
+    "L 59-75 at Boston College"
    ],
    [
     "Streak",
-    "W1"
+    "L3"
    ],
    [
     "Offense",
-    "52.0 points per game (365th of 365)"
+    "72.4 points per game (274th of 365)"
    ],
    [
     "Defense",
-    "65.6 points allowed per game (48th of 365)"
+    "67.2 points allowed per game (73rd of 365)"
    ]
   ],
   "keys": [],
@@ -534,29 +535,29 @@
  },
  "teamStats": [
   {
-   "v": "81.2",
+   "v": "79.3",
    "k": "Points per game",
-   "rank": 108,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "650 points in 8 games"
-  },
-  {
-   "v": "77.8",
-   "k": "Points allowed per game",
-   "rank": 291,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "622 allowed"
-  },
-  {
-   "v": "+28",
-   "k": "Point differential",
-   "rank": 217,
+   "rank": 145,
    "of": 365,
    "tie": true,
+   "lowIsGood": false,
+   "d": "714 points in 9 games"
+  },
+  {
+   "v": "77.9",
+   "k": "Points allowed per game",
+   "rank": 294,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "701 allowed"
+  },
+  {
+   "v": "+13",
+   "k": "Point differential",
+   "rank": 242,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

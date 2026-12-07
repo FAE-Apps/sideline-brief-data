@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "SLU",
   "name": "Saint Louis Billikens",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-4",
- "divisionPlace": "T-12th in A-10 by overall record",
- "streak": "W1",
+ "record": "6-4",
+ "divisionPlace": "T-11th in A-10 by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Southeast Missouri State",
-  "opponentRecord": "4-6",
+  "week": "Game 11",
+  "opponent": "DePaul",
+  "opponentRecord": "7-2",
   "home": true,
-  "kickoffISO": "2026-12-06T19:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "2:00 PM ET",
+  "kickoffISO": "2026-12-12T23:30:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "6:30 PM ET",
   "venue": "Chaifetz Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 110-65 vs. Arkansas-Pine Bluff",
-     "body": "Saint Louis beat Arkansas-Pine Bluff 110-65 at home (Wed, Dec 2). That puts them at 5-4, T-12th in A-10 by overall record.",
+     "tag": "new",
+     "title": "Win, 98-73 vs. Southeast Missouri State",
+     "body": "Saint Louis beat Southeast Missouri State 98-73 at home (Sun, Dec 6). That puts them at 6-4, T-11th in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Southeast Missouri State",
-     "body": "Game 10: vs. Southeast Missouri State (4-6), Sun, Dec 6 at 2:00 PM ET, Chaifetz Arena.",
+     "title": "Up next: vs. DePaul",
+     "body": "Game 11: vs. DePaul (7-2), Sat, Dec 12 at 6:30 PM ET, Chaifetz Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Billikens Run Past SEMO, 98-73",
+     "body": "From the Saint Louis athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Saint Louis athletics",
+       "url": "https://slubillikens.com/news/2026/12/6/mens-basketball-billikens-run-past-semo-98-73.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "MBB PREVIEW: Billikens Host SEMO on Sunday",
@@ -98,17 +109,6 @@
        "url": "https://slubillikens.com/news/2026/12/1/mens-basketball-mbb-preview-billikens-open-six-game-homestand-wednesday-against-uapb.aspx"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Billikens Fall to South Florida in Columbus",
-     "body": "From the Saint Louis athletics site · Sun, Nov 29. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Saint Louis athletics",
-       "url": "https://slubillikens.com/news/2026/11/29/mens-basketball-billikens-fall-to-south-florida-in-columbus.aspx"
-      }
-     ]
     }
    ]
   }
@@ -145,6 +145,13 @@
    "me": false
   },
   {
+   "team": "Davidson Wildcats",
+   "abbr": "DAV",
+   "w": 8,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Saint Joseph's Hawks",
    "abbr": "JOES",
    "w": 7,
@@ -154,13 +161,6 @@
   {
    "team": "George Mason Patriots",
    "abbr": "GMU",
-   "w": 7,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Davidson Wildcats",
-   "abbr": "DAV",
    "w": 7,
    "l": 2,
    "me": false
@@ -187,6 +187,13 @@
    "me": false
   },
   {
+   "team": "Saint Louis Billikens",
+   "abbr": "SLU",
+   "w": 6,
+   "l": 4,
+   "me": true
+  },
+  {
    "team": "La Salle Explorers",
    "abbr": "LAS",
    "w": 6,
@@ -199,13 +206,6 @@
    "w": 5,
    "l": 4,
    "me": false
-  },
-  {
-   "team": "Saint Louis Billikens",
-   "abbr": "SLU",
-   "w": 5,
-   "l": 4,
-   "me": true
   },
   {
    "team": "Dayton Flyers",
@@ -313,8 +313,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 6",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "98-73"
   },
   {
    "wk": "11",
@@ -323,7 +323,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "6:30 PM ET"
+   "time": "6:30 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -497,31 +498,31 @@
   }
  ],
  "scouting": {
-  "title": "Southeast Missouri State Redhawks",
+  "title": "DePaul Blue Demons",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 2:00 PM ET · Chaifetz Arena"
+    "Sat, Dec 12 · 6:30 PM ET · Chaifetz Arena"
    ],
    [
     "Record",
-    "4-6 · 4th in OVC by overall record"
+    "7-2 · T-3rd in Big East by overall record"
    ],
    [
     "Last game",
-    "W 97-70 vs. Baptist Bible"
+    "L 57-61 vs. SMU"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "82.0 points per game (98th of 365)"
+    "75.4 points per game (224th of 365)"
    ],
    [
     "Defense",
-    "78.6 points allowed per game (302nd of 365)"
+    "59.3 points allowed per game (5th of 365)"
    ]
   ],
   "keys": [],
@@ -534,27 +535,27 @@
  },
  "teamStats": [
   {
-   "v": "87.9",
+   "v": "88.9",
    "k": "Points per game",
-   "rank": 24,
+   "rank": 21,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "791 points in 9 games"
+   "d": "889 points in 10 games"
   },
   {
-   "v": "76.0",
+   "v": "75.7",
    "k": "Points allowed per game",
-   "rank": 259,
+   "rank": 257,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "684 allowed"
+   "d": "757 allowed"
   },
   {
-   "v": "+107",
+   "v": "+132",
    "k": "Point differential",
-   "rank": 95,
+   "rank": 65,
    "of": 365,
    "tie": true,
    "lowIsGood": false

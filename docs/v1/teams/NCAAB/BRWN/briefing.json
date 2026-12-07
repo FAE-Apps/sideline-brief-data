@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "BRWN",
   "name": "Brown Bears",
@@ -10,19 +10,19 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-7",
+ "record": "4-8",
  "divisionPlace": "7th in Ivy by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Central Connecticut",
-  "opponentRecord": "5-4",
+  "week": "Game 13",
+  "opponent": "Wheaton (MA)",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-06T20:30:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "3:30 PM ET",
-  "venue": "MassMutual Center",
-  "note": "Neutral site"
+  "kickoffISO": "2026-12-09T23:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Pizzitola Sports Center",
+  "note": null
  },
  "briefing": [
   {
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Win, 67-64 at Bryant",
-     "body": "Brown beat Bryant 67-64 on the road (Fri, Dec 4). That puts them at 4-7, 7th in Ivy by overall record.",
+     "title": "Loss, 65-76 vs. Central Connecticut",
+     "body": "Brown lost to Central Connecticut 65-76 on a neutral site (Sun, Dec 6). That puts them at 4-8, 7th in Ivy by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Central Connecticut",
-     "body": "Game 12: vs. Central Connecticut (5-4), Sun, Dec 6 at 3:30 PM ET, MassMutual Center.",
+     "title": "Up next: vs. Wheaton (MA)",
+     "body": "Game 13: vs. Wheaton (MA), Wed, Dec 9 at 6:00 PM ET, Pizzitola Sports Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Jenkins Leads Men’s Basketball with 15 Points in Loss to Central Connecticut State",
+     "body": "From the Brown athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Brown athletics",
+       "url": "https://brownbears.com/news/2026/12/6/mens-basketball-jenkins-leads-mens-basketball-with-15-points-in-loss-to-central-connecticut-state"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Jenkins Scores 24 as Men’s Basketball Holds Off Bryant, 67-64",
@@ -106,13 +117,6 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Princeton Tigers",
-   "abbr": "PRIN",
-   "w": 7,
-   "l": 3,
-   "me": false
-  },
-  {
    "team": "Columbia Lions",
    "abbr": "COLU",
    "w": 7,
@@ -122,6 +126,13 @@
   {
    "team": "Pennsylvania Quakers",
    "abbr": "PENN",
+   "w": 7,
+   "l": 4,
+   "me": false
+  },
+  {
+   "team": "Princeton Tigers",
+   "abbr": "PRIN",
    "w": 7,
    "l": 4,
    "me": false
@@ -143,7 +154,7 @@
   {
    "team": "Dartmouth Big Green",
    "abbr": "DART",
-   "w": 4,
+   "w": 5,
    "l": 5,
    "me": false
   },
@@ -151,7 +162,7 @@
    "team": "Brown Bears",
    "abbr": "BRWN",
    "w": 4,
-   "l": 7,
+   "l": 8,
    "me": true
   },
   {
@@ -280,8 +291,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 6",
-   "time": "3:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "65-76"
   },
   {
    "wk": "13",
@@ -290,7 +301,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 9",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -434,67 +446,32 @@
    "time": "7:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Central Connecticut Blue Devils",
-  "facts": [
-   [
-    "Game",
-    "Sun, Dec 6 · 3:30 PM ET · MassMutual Center"
-   ],
-   [
-    "Record",
-    "5-4 · 2nd in NEC by overall record"
-   ],
-   [
-    "Last game",
-    "W 91-47 vs. Mitchell College"
-   ],
-   [
-    "Streak",
-    "W1"
-   ],
-   [
-    "Offense",
-    "68.7 points per game (321st of 365)"
-   ],
-   [
-    "Defense",
-    "67.3 points allowed per game (74th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "71.5",
+   "v": "71.0",
    "k": "Points per game",
-   "rank": 287,
+   "rank": 292,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": false,
+   "d": "852 points in 12 games"
+  },
+  {
+   "v": "70.9",
+   "k": "Points allowed per game",
+   "rank": 158,
    "of": 365,
    "tie": false,
-   "lowIsGood": false,
-   "d": "787 points in 11 games"
-  },
-  {
-   "v": "70.5",
-   "k": "Points allowed per game",
-   "rank": 139,
-   "of": 365,
-   "tie": true,
    "lowIsGood": true,
-   "d": "775 allowed"
+   "d": "851 allowed"
   },
   {
-   "v": "+12",
+   "v": "+1",
    "k": "Point differential",
-   "rank": 243,
+   "rank": 258,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

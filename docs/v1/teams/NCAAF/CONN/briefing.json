@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "CONN",
   "name": "UConn Huskies",
@@ -13,7 +13,17 @@
  "record": "7-5",
  "divisionPlace": "2nd in FBS Independents",
  "streak": "W3",
- "nextGame": null,
+ "nextGame": {
+  "week": "CURE Auto Insurance Boca Raton Bowl",
+  "opponent": "Florida Atlantic",
+  "opponentRecord": "8-4",
+  "home": false,
+  "kickoffISO": "2026-12-18T16:00:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "11:00 AM ET",
+  "venue": "FAU Stadium",
+  "note": null
+ },
  "briefing": [
   {
    "category": "Games",
@@ -28,12 +38,34 @@
        "url": "https://collegefootballdata.com"
       }
      ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: at Florida Atlantic",
+     "body": "CURE Auto Insurance Boca Raton Bowl: at Florida Atlantic (8-4), Fri, Dec 18 at 11:00 AM ET, FAU Stadium.",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
     }
    ]
   },
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "HUSKIES HEADED TO CURE AUTO INSURANCE BOCA RATON BOWL",
+     "body": "From the UConn athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "UConn athletics",
+       "url": "https://uconnhuskies.com/news/2026/12/6/football-huskies-headed-to-cure-auto-insurance-boca-raton-bowl"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "UConn Football Announces the Addition of 31 Student-Athletes on Early National Signing Day",
@@ -108,17 +140,6 @@
       {
        "name": "UConn athletics",
        "url": "https://uconnhuskies.com/news/2026/11/18/football-huskies-host-odu-for-senior-day"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "Kick-Off and TV Info Announced for Wyoming Game",
-     "body": "From the UConn athletics site · Mon, Nov 16. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "UConn athletics",
-       "url": "https://uconnhuskies.com/news/2026/11/16/football-kick-off-and-tv-info-announced-for-wyoming-game"
       }
      ]
     }
@@ -263,9 +284,54 @@
    "date": "Sat, Nov 28",
    "result": "W",
    "score": "17-10"
+  },
+  {
+   "wk": "13",
+   "opp": "Florida Atlantic",
+   "home": false,
+   "label": "Bowl",
+   "labelSpoken": "CURE Auto Insurance Boca Raton Bowl",
+   "date": "Fri, Dec 18",
+   "time": "11:00 AM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Florida Atlantic Owls",
+  "facts": [
+   [
+    "Game",
+    "Fri, Dec 18 · 11:00 AM ET · FAU Stadium"
+   ],
+   [
+    "Record",
+    "8-4 · T-3rd in American Athletic (5-3 conference)"
+   ],
+   [
+    "Last game",
+    "W 42-16 at East Carolina"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "38.3 points per game (9th of 138)"
+   ],
+   [
+    "Defense",
+    "31.9 points allowed per game (125th of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "32.3",

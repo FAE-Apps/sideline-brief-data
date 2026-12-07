@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T07:51:00Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "PHX",
   "name": "Phoenix Suns",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "10-11",
+ "record": "10-12",
  "divisionPlace": "11th in the Western Conference",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 22",
-  "opponent": "Rockets",
-  "opponentRecord": "17-5",
-  "home": false,
-  "kickoffISO": "2026-12-06T20:30:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "3:30 PM ET",
+  "week": "Game 23",
+  "opponent": "Thunder",
+  "opponentRecord": "11-11",
+  "home": true,
+  "kickoffISO": "2026-12-11T02:00:00Z",
+  "dateLabel": "Thu, Dec 10",
+  "timeLabel": "9:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 116-101 vs. Kings",
-     "body": "The Suns beat the Kings 116-101 at home (Wed, Dec 2). They are 10-11, 11th in the Western Conference.",
+     "tag": "new",
+     "title": "Loss, 110-121 at Rockets",
+     "body": "The Suns lost to the Rockets 110-121 on the road (Sun, Dec 6). They are 10-12, 11th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Rockets",
-     "body": "Game 22: at the Rockets (17-5), Sun, Dec 6 at 3:30 PM ET.",
+     "title": "Up next: vs. Thunder",
+     "body": "Game 23: vs. the Thunder (11-11), Thu, Dec 10 at 9:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -66,7 +66,7 @@
   {
    "team": "Houston Rockets",
    "abbr": "HOU",
-   "w": 17,
+   "w": 18,
    "l": 5,
    "me": false
   },
@@ -130,7 +130,7 @@
    "team": "Phoenix Suns",
    "abbr": "PHX",
    "w": 10,
-   "l": 11,
+   "l": 12,
    "me": true
   },
   {
@@ -141,17 +141,17 @@
    "me": false
   },
   {
+   "team": "Utah Jazz",
+   "abbr": "UTA",
+   "w": 6,
+   "l": 18,
+   "me": false
+  },
+  {
    "team": "LA Clippers",
    "abbr": "LAC",
    "w": 5,
    "l": 16,
-   "me": false
-  },
-  {
-   "team": "Utah Jazz",
-   "abbr": "UTA",
-   "w": 5,
-   "l": 18,
    "me": false
   },
   {
@@ -380,8 +380,8 @@
    "label": "Gm 22",
    "labelSpoken": "Game 22",
    "date": "Sun, Dec 6",
-   "time": "3:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "110-121"
   },
   {
    "wk": "23",
@@ -390,7 +390,8 @@
    "label": "Gm 23",
    "labelSpoken": "Game 23",
    "date": "Thu, Dec 10",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "24",
@@ -925,31 +926,31 @@
   }
  ],
  "scouting": {
-  "title": "Houston Rockets",
+  "title": "Oklahoma City Thunder",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 3:30 PM ET"
+    "Thu, Dec 10 · 9:00 PM ET"
    ],
    [
     "Record",
-    "17-5 · T-2nd in the Western Conference"
+    "11-11 · 10th in the Western Conference"
    ],
    [
     "Last game",
-    "W 119-114 vs. Raptors"
+    "L 111-119 vs. Nets"
    ],
    [
     "Streak",
-    "W5"
+    "L1"
    ],
    [
     "Offense",
-    "118.3 points per game (2nd of 30)"
+    "112.6 points per game (14th of 30)"
    ],
    [
     "Defense",
-    "109.1 points allowed per game (7th of 30)"
+    "110.7 points allowed per game (11th of 30)"
    ]
   ],
   "keys": [],
@@ -962,27 +963,27 @@
  },
  "teamStats": [
   {
-   "v": "112.3",
+   "v": "112.2",
    "k": "Points per game",
    "rank": 16,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2359 points in 21 games"
+   "d": "2469 points in 22 games"
   },
   {
-   "v": "113.6",
+   "v": "114.0",
    "k": "Points allowed per game",
    "rank": 18,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2386 allowed"
+   "d": "2507 allowed"
   },
   {
-   "v": "-27",
+   "v": "-38",
    "k": "Point differential",
-   "rank": 19,
+   "rank": 20,
    "of": 30,
    "tie": false,
    "lowIsGood": false

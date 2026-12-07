@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "TEX",
   "name": "Texas Longhorns",
@@ -13,7 +13,17 @@
  "record": "10-3",
  "divisionPlace": "T-2nd in SEC (7-2 conference)",
  "streak": "L1",
- "nextGame": null,
+ "nextGame": {
+  "week": "College Football Playoff First Round Game",
+  "opponent": "Boise State",
+  "opponentRecord": "11-2",
+  "home": true,
+  "kickoffISO": "2026-12-19T20:30:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "3:30 PM ET",
+  "venue": "DKR-Texas Memorial Stadium",
+  "note": null
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "new",
      "title": "Loss, 17-34 vs. Georgia",
      "body": "Texas lost to No. 1 Georgia 17-34 on a neutral site (Sat, Dec 5). That puts them at 10-3, T-2nd in SEC (7-2 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Boise State",
+     "body": "College Football Playoff First Round Game: vs. Boise State (11-2), Sat, Dec 19 at 3:30 PM ET, DKR-Texas Memorial Stadium.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -294,9 +315,54 @@
    "date": "Sat, Dec 5",
    "result": "L",
    "score": "17-34"
+  },
+  {
+   "wk": "14",
+   "opp": "Boise State",
+   "home": true,
+   "label": "Bowl",
+   "labelSpoken": "College Football Playoff First Round Game",
+   "date": "Sat, Dec 19",
+   "time": "3:30 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Boise State Broncos",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 19 · 3:30 PM ET · DKR-Texas Memorial Stadium"
+   ],
+   [
+    "Record",
+    "11-2 · 1st in Pac-12 (6-1 conference)"
+   ],
+   [
+    "Last game",
+    "W 28-17 vs. San Diego State"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "38.0 points per game (11th of 138)"
+   ],
+   [
+    "Defense",
+    "25.8 points allowed per game (77th of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "29.2",

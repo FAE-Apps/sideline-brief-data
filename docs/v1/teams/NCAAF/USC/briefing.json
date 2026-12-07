@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "USC",
   "name": "USC Trojans",
@@ -13,7 +13,17 @@
  "record": "9-3",
  "divisionPlace": "T-4th in Big Ten (6-3 conference)",
  "streak": "W2",
- "nextGame": null,
+ "nextGame": {
+  "week": "Las Vegas Bowl",
+  "opponent": "No. 21 Ole Miss",
+  "opponentRecord": "8-4",
+  "home": false,
+  "kickoffISO": "2026-12-31T20:45:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "3:45 PM ET",
+  "venue": "Allegiant Stadium",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "",
      "title": "Win, 45-10 at UCLA",
      "body": "USC beat No. 15 UCLA 45-10 on the road (Sat, Nov 28). That puts them at 9-3, T-4th in Big Ten (6-3 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Ole Miss",
+     "body": "Las Vegas Bowl: vs. No. 21 Ole Miss (8-4), Thu, Dec 31 at 3:45 PM ET, Allegiant Stadium.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -50,6 +71,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "No. 12 USC Football to Face No. 21 Ole Miss in Las Vegas Bowl",
+     "body": "From the USC athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "USC athletics",
+       "url": "https://usctrojans.com/news/2026/12/6/no-12-usc-football-to-face-no-21-ole-miss-in-las-vegas-bowl"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "USC’s Trent Mosley and Luke Wafle Named Finalists for Shaun Alexander Freshman of the Year Award",
@@ -369,9 +401,58 @@
    "date": "Sat, Nov 28",
    "result": "W",
    "score": "45-10"
+  },
+  {
+   "wk": "13",
+   "opp": "Ole Miss",
+   "home": false,
+   "label": "Bowl",
+   "labelSpoken": "Las Vegas Bowl",
+   "date": "Thu, Dec 31",
+   "time": "3:45 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Ole Miss Rebels",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 3:45 PM ET · Allegiant Stadium"
+   ],
+   [
+    "Record",
+    "8-4 · T-6th in SEC (5-4 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 21 in the Playoff Committee Rankings"
+   ],
+   [
+    "Last game",
+    "W 41-17 vs. Mississippi State"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "35.1 points per game (19th of 138)"
+   ],
+   [
+    "Defense",
+    "24.3 points allowed per game (67th of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "32.1",

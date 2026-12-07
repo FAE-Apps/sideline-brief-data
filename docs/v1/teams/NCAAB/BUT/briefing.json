@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "BUT",
   "name": "Butler Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
- "divisionPlace": "8th in Big East by overall record",
- "streak": "W2",
+ "record": "6-4",
+ "divisionPlace": "T-9th in Big East by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "North Carolina",
-  "opponentRecord": "5-3",
+  "week": "Game 11",
+  "opponent": "Providence",
+  "opponentRecord": "6-4",
   "home": false,
-  "kickoffISO": "2026-12-06T20:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "3:00 PM ET",
-  "venue": "Dean E. Smith Center",
+  "kickoffISO": "2026-12-12T19:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Amica Mutual Pavilion",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 74-70 vs. Presbyterian",
-     "body": "Butler beat Presbyterian 74-70 at home (Wed, Dec 2). That puts them at 6-3, 8th in Big East by overall record.",
+     "tag": "new",
+     "title": "Loss, 80-84 at North Carolina",
+     "body": "Butler lost to North Carolina 80-84 on the road (Sun, Dec 6). That puts them at 6-4, T-9th in Big East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at North Carolina",
-     "body": "Game 10: at North Carolina (5-3), Sun, Dec 6 at 3:00 PM ET, Dean E. Smith Center.",
+     "title": "Up next: at Providence",
+     "body": "Game 11: at Providence (6-4), Sat, Dec 12 at 2:00 PM ET, Amica Mutual Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "UNC Holds on Down Stretch for 84-80 Win Over Butler",
+     "body": "From the Butler athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Butler athletics",
+       "url": "https://butlersports.com/news/2026/12/6/mens-basketball-unc-holds-on-down-stretch-for-84-80-win-over-butler.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "CROWN HAVEN GAMEDAY PRIMER: Bulldogs Head to Chapel Hill for Sunday Tip Against UNC",
@@ -155,18 +166,18 @@
    "me": false
   },
   {
-   "team": "Butler Bulldogs",
-   "abbr": "BUT",
-   "w": 6,
-   "l": 3,
-   "me": true
-  },
-  {
    "team": "UConn Huskies",
    "abbr": "CONN",
    "w": 5,
    "l": 3,
    "me": false
+  },
+  {
+   "team": "Butler Bulldogs",
+   "abbr": "BUT",
+   "w": 6,
+   "l": 4,
+   "me": true
   },
   {
    "team": "Providence Friars",
@@ -281,8 +292,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 6",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "80-84"
   },
   {
    "wk": "11",
@@ -291,7 +302,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -483,31 +495,31 @@
   }
  ],
  "scouting": {
-  "title": "North Carolina Tar Heels",
+  "title": "Providence Friars",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 3:00 PM ET · Dean E. Smith Center"
+    "Sat, Dec 12 · 2:00 PM ET · Amica Mutual Pavilion"
    ],
    [
     "Record",
-    "5-3 · 16th in ACC by overall record"
+    "6-4 · T-9th in Big East by overall record"
    ],
    [
     "Last game",
-    "L 82-83 vs. Arkansas"
+    "L 71-75 at Rhode Island"
    ],
    [
     "Streak",
-    "L2"
+    "L1"
    ],
    [
     "Offense",
-    "81.1 points per game (114th of 365)"
+    "72.4 points per game (273rd of 365)"
    ],
    [
     "Defense",
-    "69.4 points allowed per game (112th of 365)"
+    "66.0 points allowed per game (51st of 365)"
    ]
   ],
   "keys": [],
@@ -520,29 +532,29 @@
  },
  "teamStats": [
   {
-   "v": "83.7",
+   "v": "83.3",
    "k": "Points per game",
-   "rank": 69,
+   "rank": 72,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "753 points in 9 games"
+   "d": "833 points in 10 games"
   },
   {
-   "v": "71.6",
+   "v": "72.8",
    "k": "Points allowed per game",
-   "rank": 165,
+   "rank": 194,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "644 allowed"
+   "d": "728 allowed"
   },
   {
-   "v": "+109",
+   "v": "+105",
    "k": "Point differential",
-   "rank": 91,
+   "rank": 100,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

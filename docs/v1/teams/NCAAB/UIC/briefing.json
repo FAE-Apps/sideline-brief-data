@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T07:51:00Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "UIC",
   "name": "UIC Flames",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
+ "record": "7-3",
  "divisionPlace": "1st in MVC (1-0 conference)",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Calumet College",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-06T20:00:00Z",
-  "dateLabel": "Sun, Dec 6",
+  "week": "Game 11",
+  "opponent": "Milwaukee",
+  "opponentRecord": "2-8",
+  "home": false,
+  "kickoffISO": "2026-12-12T20:00:00Z",
+  "dateLabel": "Sat, Dec 12",
   "timeLabel": "3:00 PM ET",
-  "venue": "Credit Union 1 Arena",
+  "venue": "UW-Milwaukee Panther Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 79-70 vs. Valparaiso",
-     "body": "UIC beat Valparaiso 79-70 at home (Wed, Dec 2). That puts them at 6-3, 1st in MVC (1-0 conference).",
+     "tag": "new",
+     "title": "Win, 131-47 vs. Calumet College",
+     "body": "UIC beat Calumet College 131-47 at home (Sun, Dec 6). That puts them at 7-3, 1st in MVC (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Calumet College",
-     "body": "Game 10: vs. Calumet College, Sun, Dec 6 at 3:00 PM ET, Credit Union 1 Arena.",
+     "title": "Up next: at Milwaukee",
+     "body": "Game 11: at Milwaukee (2-8), Sat, Dec 12 at 3:00 PM ET, UW-Milwaukee Panther Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,17 @@
    "items": [
     {
      "tag": "new",
+     "title": "Men’s Basketball Makes History With Record-Setting 131-47 Win over Calumet College of St. Joseph",
+     "body": "From the UIC athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "UIC athletics",
+       "url": "https://uicflames.com/news/2026/12/6/mens-basketball-mens-basketball-makes-history-with-record-setting-131-47-win-over-calumet-college-of-st-joseph.aspx"
+      }
+     ]
+    },
+    {
+     "tag": "",
      "title": "Men's Basketball Back Home Sunday to Take On Calumet College of St. Joseph",
      "body": "From the UIC athletics site · Sat, Dec 5. Tap the source to read it there.",
      "sources": [
@@ -109,17 +120,6 @@
        "url": "https://uicflames.com/news/2026/11/30/mens-basketball-uic-athletics-announces-elevated-gameday-experience-for-flames-basketball.aspx"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Men’s Basketball Returns To Win Column, 83-66 Over Canisius",
-     "body": "From the UIC athletics site · Sun, Nov 29. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "UIC athletics",
-       "url": "https://uicflames.com/news/2026/11/29/mens-basketball-mens-basketball-returns-to-win-column-83-66-over-canisius.aspx"
-      }
-     ]
     }
    ]
   }
@@ -156,13 +156,6 @@
    "me": false
   },
   {
-   "team": "Indiana State Sycamores",
-   "abbr": "INST",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Evansville Purple Aces",
    "abbr": "EVAN",
    "w": 0,
@@ -179,6 +172,13 @@
   {
    "team": "Drake Bulldogs",
    "abbr": "DRKE",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Indiana State Sycamores",
+   "abbr": "INST",
    "w": 0,
    "l": 0,
    "me": false
@@ -303,8 +303,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 6",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "131-47"
   },
   {
    "wk": "11",
@@ -313,7 +313,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -487,32 +488,67 @@
    "date": "Sun, Feb 28"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Milwaukee Panthers",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 12 · 3:00 PM ET · UW-Milwaukee Panther Arena"
+   ],
+   [
+    "Record",
+    "2-8 · T-9th in Horizon (0-2 conference)"
+   ],
+   [
+    "Last game",
+    "L 66-84 at Northern Illinois"
+   ],
+   [
+    "Streak",
+    "L6"
+   ],
+   [
+    "Offense",
+    "72.6 points per game (268th of 365)"
+   ],
+   [
+    "Defense",
+    "81.6 points allowed per game (337th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "74.1",
+   "v": "79.8",
    "k": "Points per game",
-   "rank": 246,
+   "rank": 138,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "667 points in 9 games"
+   "d": "798 points in 10 games"
   },
   {
-   "v": "65.1",
+   "v": "63.3",
    "k": "Points allowed per game",
-   "rank": 42,
+   "rank": 26,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "586 allowed"
+   "d": "633 allowed"
   },
   {
-   "v": "+81",
+   "v": "+165",
    "k": "Point differential",
-   "rank": 133,
+   "rank": 36,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

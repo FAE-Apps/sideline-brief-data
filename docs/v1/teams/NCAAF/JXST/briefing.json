@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T07:51:00Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "JXST",
   "name": "Jacksonville State Gamecocks",
@@ -13,15 +13,36 @@
  "record": "10-3",
  "divisionPlace": "2nd in Conference USA (7-1 conference)",
  "streak": "W3",
- "nextGame": null,
+ "nextGame": {
+  "week": "AWM New Orleans Bowl",
+  "opponent": "Louisiana",
+  "opponentRecord": "9-3",
+  "home": true,
+  "kickoffISO": "2026-12-23T19:00:00Z",
+  "dateLabel": "Wed, Dec 23",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Caesars Superdome",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "title": "Win, 20-17 at Liberty",
      "body": "Jacksonville State beat Liberty 20-17 on the road (Fri, Dec 4). That puts them at 10-3, 2nd in Conference USA (7-1 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Louisiana",
+     "body": "AWM New Orleans Bowl: vs. Louisiana (9-3), Wed, Dec 23 at 2:00 PM ET, Caesars Superdome.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -34,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Gamecocks Return to AWM New Orleans Bowl",
+     "body": "From the Jacksonville State athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Jacksonville State athletics",
+       "url": "https://jaxstatesports.com/news/2026/12/6/football-gamecocks-return-to-awm-new-orleans-bowl"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Rippa's Kick Secures CUSA Title",
@@ -296,9 +328,54 @@
    "date": "Fri, Dec 4",
    "result": "W",
    "score": "20-17"
+  },
+  {
+   "wk": "14",
+   "opp": "Louisiana",
+   "home": true,
+   "label": "Bowl",
+   "labelSpoken": "AWM New Orleans Bowl",
+   "date": "Wed, Dec 23",
+   "time": "2:00 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Louisiana Ragin' Cajuns",
+  "facts": [
+   [
+    "Game",
+    "Wed, Dec 23 · 2:00 PM ET · Caesars Superdome"
+   ],
+   [
+    "Record",
+    "9-3 · T-3rd in Sun Belt (6-2 conference)"
+   ],
+   [
+    "Last game",
+    "W 40-38 at Georgia State"
+   ],
+   [
+    "Streak",
+    "W4"
+   ],
+   [
+    "Offense",
+    "32.4 points per game (30th of 138)"
+   ],
+   [
+    "Defense",
+    "23.2 points allowed per game (58th of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "27.6",

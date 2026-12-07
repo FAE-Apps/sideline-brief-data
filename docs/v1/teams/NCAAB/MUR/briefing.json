@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "MUR",
   "name": "Murray State Racers",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-1",
+ "record": "9-1",
  "divisionPlace": "T-2nd in MVC (0-0 conference)",
- "streak": "W3",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Georgia Tech",
-  "opponentRecord": "6-3",
-  "home": false,
-  "kickoffISO": "2026-12-06T21:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Bridgestone Arena",
-  "note": "Neutral site"
+  "week": "Game 11",
+  "opponent": "Arkansas-Pine Bluff",
+  "opponentRecord": "0-10",
+  "home": true,
+  "kickoffISO": "2026-12-10T01:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "8:00 PM ET",
+  "venue": "CFSB Center",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 89-53 vs. Chicago State",
-     "body": "Murray State beat Chicago State 89-53 at home (Wed, Dec 2). That puts them at 8-1, T-2nd in MVC (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 88-77 vs. Georgia Tech",
+     "body": "Murray State beat Georgia Tech 88-77 on a neutral site (Sun, Dec 6). That puts them at 9-1, T-2nd in MVC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Georgia Tech",
-     "body": "Game 10: vs. Georgia Tech (6-3), Sun, Dec 6 at 4:00 PM ET, Bridgestone Arena.",
+     "title": "Up next: vs. Arkansas-Pine Bluff",
+     "body": "Game 11: vs. Arkansas-Pine Bluff (0-10), Wed, Dec 9 at 8:00 PM ET, CFSB Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -145,13 +145,6 @@
    "me": false
   },
   {
-   "team": "Indiana State Sycamores",
-   "abbr": "INST",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Evansville Purple Aces",
    "abbr": "EVAN",
    "w": 0,
@@ -168,6 +161,13 @@
   {
    "team": "Drake Bulldogs",
    "abbr": "DRKE",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Indiana State Sycamores",
+   "abbr": "INST",
    "w": 0,
    "l": 0,
    "me": false
@@ -292,8 +292,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 6",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "88-77"
   },
   {
    "wk": "11",
@@ -302,7 +302,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -477,31 +478,31 @@
   }
  ],
  "scouting": {
-  "title": "Georgia Tech Yellow Jackets",
+  "title": "Arkansas-Pine Bluff Golden Lions",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 4:00 PM ET · Bridgestone Arena"
+    "Wed, Dec 9 · 8:00 PM ET · CFSB Center"
    ],
    [
     "Record",
-    "6-3 · T-14th in ACC by overall record"
+    "0-10 · T-9th in SWAC by overall record"
    ],
    [
     "Last game",
-    "L 80-90 at Mississippi State"
+    "L 42-120 at Texas A&M"
    ],
    [
     "Streak",
-    "L1"
+    "L10"
    ],
    [
     "Offense",
-    "84.8 points per game (58th of 365)"
+    "54.4 points per game (365th of 365)"
    ],
    [
     "Defense",
-    "78.8 points allowed per game (305th of 365)"
+    "103.0 points allowed per game (365th of 365)"
    ]
   ],
   "keys": [],
@@ -514,27 +515,27 @@
  },
  "teamStats": [
   {
-   "v": "86.7",
+   "v": "86.8",
    "k": "Points per game",
-   "rank": 33,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "780 points in 9 games"
-  },
-  {
-   "v": "67.4",
-   "k": "Points allowed per game",
-   "rank": 78,
+   "rank": 29,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "607 allowed"
+   "lowIsGood": false,
+   "d": "868 points in 10 games"
   },
   {
-   "v": "+173",
+   "v": "68.4",
+   "k": "Points allowed per game",
+   "rank": 97,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "684 allowed"
+  },
+  {
+   "v": "+184",
    "k": "Point differential",
-   "rank": 27,
+   "rank": 25,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "CMU",
   "name": "Central Michigan Chippewas",
@@ -13,7 +13,17 @@
  "record": "6-6",
  "divisionPlace": "T-6th in Mid-American (4-4 conference)",
  "streak": "W1",
- "nextGame": null,
+ "nextGame": {
+  "week": "68 Ventures Bowl",
+  "opponent": "Marshall",
+  "opponentRecord": "7-5",
+  "home": true,
+  "kickoffISO": "2026-12-26T22:30:00Z",
+  "dateLabel": "Sat, Dec 26",
+  "timeLabel": "5:30 PM ET",
+  "venue": "Hancock Whitney Stadium",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "",
      "title": "Win, 17-10 at Ball State",
      "body": "Central Michigan beat Ball State 17-10 on the road (Sat, Nov 28). That puts them at 6-6, T-6th in Mid-American (4-4 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Marshall",
+     "body": "68 Ventures Bowl: vs. Marshall (7-5), Sat, Dec 26 at 5:30 PM ET, Hancock Whitney Stadium.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -307,9 +328,54 @@
    "date": "Sat, Nov 28",
    "result": "W",
    "score": "17-10"
+  },
+  {
+   "wk": "13",
+   "opp": "Marshall",
+   "home": true,
+   "label": "Bowl",
+   "labelSpoken": "68 Ventures Bowl",
+   "date": "Sat, Dec 26",
+   "time": "5:30 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Marshall Thundering Herd",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 26 · 5:30 PM ET · Hancock Whitney Stadium"
+   ],
+   [
+    "Record",
+    "7-5 · T-6th in Sun Belt (4-4 conference)"
+   ],
+   [
+    "Last game",
+    "W 27-17 at UL Monroe"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "22.7 points per game (104th of 138)"
+   ],
+   [
+    "Defense",
+    "29.2 points allowed per game (110th of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "20.3",

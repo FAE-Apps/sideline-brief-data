@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "WSU",
   "name": "Washington State Cougars",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-6",
+ "record": "4-7",
  "divisionPlace": "9th in Pac-12 by overall record",
- "streak": "L2",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "North Dakota State",
-  "opponentRecord": "3-9",
-  "home": true,
-  "kickoffISO": "2026-12-06T21:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Beasley Coliseum",
+  "week": "Game 12",
+  "opponent": "Weber State",
+  "opponentRecord": "3-7",
+  "home": false,
+  "kickoffISO": "2026-12-09T19:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Dee Events Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 69-84 at Southern Illinois",
-     "body": "Washington State lost to Southern Illinois 69-84 on the road (Thu, Dec 3). That puts them at 4-6, 9th in Pac-12 by overall record.",
+     "tag": "new",
+     "title": "Loss, 86-95 vs. North Dakota State",
+     "body": "Washington State lost to North Dakota State 86-95 at home (Sun, Dec 6). That puts them at 4-7, 9th in Pac-12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. North Dakota State",
-     "body": "Game 11: vs. North Dakota State (3-9), Sun, Dec 6 at 4:00 PM ET, Beasley Coliseum.",
+     "title": "Up next: at Weber State",
+     "body": "Game 12: at Weber State (3-7), Wed, Dec 9 at 2:00 PM ET, Dee Events Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -116,7 +116,7 @@
    "team": "Washington State Cougars",
    "abbr": "WSU",
    "w": 4,
-   "l": 6,
+   "l": 7,
    "me": true
   }
  ],
@@ -228,8 +228,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sun, Dec 6",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "86-95"
   },
   {
    "wk": "12",
@@ -238,7 +238,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 9",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -404,31 +405,31 @@
   }
  ],
  "scouting": {
-  "title": "North Dakota State Bison",
+  "title": "Weber State Wildcats",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 4:00 PM ET · Beasley Coliseum"
+    "Wed, Dec 9 · 2:00 PM ET · Dee Events Center"
    ],
    [
     "Record",
-    "3-9 · 8th in Summit by overall record"
+    "3-7 · T-5th in Big Sky (1-1 conference)"
    ],
    [
     "Last game",
-    "L 95-98 vs. UC Davis"
+    "W 78-77 at Southern Utah"
    ],
    [
     "Streak",
-    "L4"
+    "W1"
    ],
    [
     "Offense",
-    "76.2 points per game (208th of 365)"
+    "77.2 points per game (188th of 365)"
    ],
    [
     "Defense",
-    "80.0 points allowed per game (324th of 365)"
+    "88.3 points allowed per game (359th of 365)"
    ]
   ],
   "keys": [],
@@ -441,27 +442,27 @@
  },
  "teamStats": [
   {
-   "v": "76.9",
+   "v": "77.7",
    "k": "Points per game",
-   "rank": 195,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "769 points in 10 games"
-  },
-  {
-   "v": "75.3",
-   "k": "Points allowed per game",
-   "rank": 245,
+   "rank": 176,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "753 allowed"
+   "lowIsGood": false,
+   "d": "855 points in 11 games"
   },
   {
-   "v": "+16",
+   "v": "77.1",
+   "k": "Points allowed per game",
+   "rank": 278,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "848 allowed"
+  },
+  {
+   "v": "+7",
    "k": "Point differential",
-   "rank": 236,
+   "rank": 249,
    "of": 365,
    "tie": true,
    "lowIsGood": false

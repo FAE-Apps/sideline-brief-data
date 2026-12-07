@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "WGA",
   "name": "West Georgia Wolves",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-6",
- "divisionPlace": "T-8th in UAC by overall record",
- "streak": "W1",
+ "record": "4-6",
+ "divisionPlace": "T-7th in UAC by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Life University",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-06T23:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "6:00 PM ET",
-  "venue": "The Coliseum",
+  "week": "Game 11",
+  "opponent": "No. 12 Vanderbilt",
+  "opponentRecord": "9-0",
+  "home": false,
+  "kickoffISO": "2026-12-12T19:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Memorial Gymnasium (TN)",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 84-68 vs. Southern Indiana",
-     "body": "West Georgia beat Southern Indiana 84-68 at home (Tue, Dec 1). That puts them at 3-6, T-8th in UAC by overall record.",
+     "tag": "new",
+     "title": "Win, 92-56 vs. Life University",
+     "body": "West Georgia beat Life University 92-56 at home (Sun, Dec 6). That puts them at 4-6, T-7th in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Life University",
-     "body": "Game 10: vs. Life University, Sun, Dec 6 at 6:00 PM ET, The Coliseum.",
+     "title": "Up next: at Vanderbilt",
+     "body": "Game 11: at No. 12 Vanderbilt (9-0), Sat, Dec 12 at 2:00 PM ET, Memorial Gymnasium (TN).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -60,13 +60,6 @@
    "team": "UT Arlington Mavericks",
    "abbr": "UTA",
    "w": 6,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "North Alabama Lions",
-   "abbr": "UNA",
-   "w": 5,
    "l": 3,
    "me": false
   },
@@ -92,18 +85,32 @@
    "me": false
   },
   {
+   "team": "North Alabama Lions",
+   "abbr": "UNA",
+   "w": 5,
+   "l": 4,
+   "me": false
+  },
+  {
    "team": "Eastern Kentucky Colonels",
    "abbr": "EKU",
    "w": 5,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
    "team": "Little Rock Trojans",
    "abbr": "LR",
    "w": 4,
-   "l": 5,
+   "l": 6,
    "me": false
+  },
+  {
+   "team": "West Georgia Wolves",
+   "abbr": "WGA",
+   "w": 4,
+   "l": 6,
+   "me": true
   },
   {
    "team": "Austin Peay Governors",
@@ -111,13 +118,6 @@
    "w": 3,
    "l": 6,
    "me": false
-  },
-  {
-   "team": "West Georgia Wolves",
-   "abbr": "WGA",
-   "w": 3,
-   "l": 6,
-   "me": true
   }
  ],
  "schedule": [
@@ -218,8 +218,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 6",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "92-56"
   },
   {
    "wk": "11",
@@ -228,7 +228,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -412,30 +413,69 @@
    "time": "7:45 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Vanderbilt Commodores",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 12 · 2:00 PM ET · Memorial Gymnasium (TN)"
+   ],
+   [
+    "Record",
+    "9-0 · T-1st in SEC by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 12 in the AP Top 25"
+   ],
+   [
+    "Last game",
+    "W 82-67 at Notre Dame"
+   ],
+   [
+    "Streak",
+    "W9"
+   ],
+   [
+    "Offense",
+    "89.3 points per game (18th of 365)"
+   ],
+   [
+    "Defense",
+    "61.6 points allowed per game (14th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "75.6",
+   "v": "77.2",
    "k": "Points per game",
-   "rank": 220,
+   "rank": 188,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "680 points in 9 games"
+   "d": "772 points in 10 games"
   },
   {
-   "v": "77.3",
+   "v": "75.2",
    "k": "Points allowed per game",
-   "rank": 282,
+   "rank": 245,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "696 allowed"
+   "d": "752 allowed"
   },
   {
-   "v": "-16",
+   "v": "+20",
    "k": "Point differential",
-   "rank": 271,
+   "rank": 227,
    "of": 365,
    "tie": true,
    "lowIsGood": false

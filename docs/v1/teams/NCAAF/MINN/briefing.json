@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:25:22Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:25 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "MINN",
   "name": "Minnesota Golden Gophers",
@@ -13,7 +13,17 @@
  "record": "6-6",
  "divisionPlace": "T-9th in Big Ten (4-5 conference)",
  "streak": "L1",
- "nextGame": null,
+ "nextGame": {
+  "week": "Cactus Bowl",
+  "opponent": "UCF",
+  "opponentRecord": "6-6",
+  "home": false,
+  "kickoffISO": "2026-12-27T00:30:00Z",
+  "dateLabel": "Sat, Dec 26",
+  "timeLabel": "7:30 PM ET",
+  "venue": "Mountain America Stadium",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -28,12 +38,34 @@
        "url": "https://collegefootballdata.com"
       }
      ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. UCF",
+     "body": "Cactus Bowl: vs. UCF (6-6), Sat, Dec 26 at 7:30 PM ET, Mountain America Stadium.",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
     }
    ]
   },
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Minnesota Headed to Cactus Bowl, Will Face UCF",
+     "body": "From the Minnesota athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Minnesota athletics",
+       "url": "https://gophersports.com/news/2026/12/6/football-minnesota-headed-to-cactus-bowl-will-face-ucf"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Watch Coach Fleck's Press Conference Live at 11:15AM",
@@ -320,9 +352,54 @@
    "date": "Fri, Nov 27",
    "result": "L",
    "score": "5-28"
+  },
+  {
+   "wk": "13",
+   "opp": "UCF",
+   "home": false,
+   "label": "Bowl",
+   "labelSpoken": "Cactus Bowl",
+   "date": "Sat, Dec 26",
+   "time": "7:30 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "UCF Knights",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 26 · 7:30 PM ET · Mountain America Stadium"
+   ],
+   [
+    "Record",
+    "6-6 · T-7th in Big 12 (4-5 conference)"
+   ],
+   [
+    "Last game",
+    "L 28-47 at Colorado"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "30.0 points per game (45th of 138)"
+   ],
+   [
+    "Defense",
+    "27.0 points allowed per game (88th of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "21.8",

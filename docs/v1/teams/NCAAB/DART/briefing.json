@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T07:51:00Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "DART",
   "name": "Dartmouth Big Green",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-5",
+ "record": "5-5",
  "divisionPlace": "6th in Ivy by overall record",
- "streak": "L3",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Maine Maritime",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-06T19:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Leede Arena",
+  "week": "Game 11",
+  "opponent": "New Hampshire",
+  "opponentRecord": "6-5",
+  "home": false,
+  "kickoffISO": "2026-12-12T18:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Lundholm Gymnasium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 59-74 at Davidson",
-     "body": "Dartmouth lost to Davidson 59-74 on the road (Wed, Dec 2). That puts them at 4-5, 6th in Ivy by overall record.",
+     "tag": "new",
+     "title": "Win, 98-61 vs. Maine Maritime",
+     "body": "Dartmouth beat Maine Maritime 98-61 at home (Sun, Dec 6). That puts them at 5-5, 6th in Ivy by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Maine Maritime",
-     "body": "Game 10: vs. Maine Maritime, Sun, Dec 6 at 2:00 PM ET, Leede Arena.",
+     "title": "Up next: at New Hampshire",
+     "body": "Game 11: at New Hampshire (6-5), Sat, Dec 12 at 1:00 PM ET, Lundholm Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,13 +57,6 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Princeton Tigers",
-   "abbr": "PRIN",
-   "w": 7,
-   "l": 3,
-   "me": false
-  },
-  {
    "team": "Columbia Lions",
    "abbr": "COLU",
    "w": 7,
@@ -73,6 +66,13 @@
   {
    "team": "Pennsylvania Quakers",
    "abbr": "PENN",
+   "w": 7,
+   "l": 4,
+   "me": false
+  },
+  {
+   "team": "Princeton Tigers",
+   "abbr": "PRIN",
    "w": 7,
    "l": 4,
    "me": false
@@ -94,7 +94,7 @@
   {
    "team": "Dartmouth Big Green",
    "abbr": "DART",
-   "w": 4,
+   "w": 5,
    "l": 5,
    "me": true
   },
@@ -102,7 +102,7 @@
    "team": "Brown Bears",
    "abbr": "BRWN",
    "w": 4,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
@@ -211,8 +211,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 6",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "98-61"
   },
   {
    "wk": "11",
@@ -221,7 +221,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -376,32 +377,67 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "New Hampshire Wildcats",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 12 · 1:00 PM ET · Lundholm Gymnasium"
+   ],
+   [
+    "Record",
+    "6-5 · T-2nd in Am. East by overall record"
+   ],
+   [
+    "Last game",
+    "L 77-80 at Boston University"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "66.9 points per game (334th of 365)"
+   ],
+   [
+    "Defense",
+    "63.5 points allowed per game (28th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "81.3",
+   "v": "83.0",
    "k": "Points per game",
-   "rank": 106,
+   "rank": 75,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": false,
+   "d": "830 points in 10 games"
+  },
+  {
+   "v": "71.0",
+   "k": "Points allowed per game",
+   "rank": 159,
    "of": 365,
    "tie": false,
-   "lowIsGood": false,
-   "d": "732 points in 9 games"
-  },
-  {
-   "v": "72.1",
-   "k": "Points allowed per game",
-   "rank": 176,
-   "of": 365,
-   "tie": true,
    "lowIsGood": true,
-   "d": "649 allowed"
+   "d": "710 allowed"
   },
   {
-   "v": "+83",
+   "v": "+120",
    "k": "Point differential",
-   "rank": 129,
+   "rank": 79,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

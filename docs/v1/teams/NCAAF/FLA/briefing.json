@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-05T20:25:22Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 3:25 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "FLA",
   "name": "Florida Gators",
@@ -13,7 +13,17 @@
  "record": "8-4",
  "divisionPlace": "T-6th in SEC (5-4 conference)",
  "streak": "W3",
- "nextGame": null,
+ "nextGame": {
+  "week": "ReliaQuest Bowl",
+  "opponent": "Nebraska",
+  "opponentRecord": "7-5",
+  "home": false,
+  "kickoffISO": "2026-12-31T17:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "12:00 PM ET",
+  "venue": "Raymond James Stadium",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "",
      "title": "Win, 26-10 at Florida State",
      "body": "Florida beat Florida State 26-10 on the road (Fri, Nov 27). That puts them at 8-4, T-6th in SEC (5-4 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Nebraska",
+     "body": "ReliaQuest Bowl: vs. Nebraska (7-5), Thu, Dec 31 at 12:00 PM ET, Raymond James Stadium.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -50,6 +71,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Gators Headed to ReliaQuest Bowl for Matchup with Nebraska",
+     "body": "From the Florida athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Florida athletics",
+       "url": "https://floridagators.com/news/2026/12/6/football-gators-headed-to-reliaquest-bowl-for-matchup-with-nebraska"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Carter's Corner: Gators Return To Elite Recruiting Territory",
@@ -366,9 +398,54 @@
    "date": "Fri, Nov 27",
    "result": "W",
    "score": "26-10"
+  },
+  {
+   "wk": "13",
+   "opp": "Nebraska",
+   "home": false,
+   "label": "Bowl",
+   "labelSpoken": "ReliaQuest Bowl",
+   "date": "Thu, Dec 31",
+   "time": "12:00 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Nebraska Cornhuskers",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 12:00 PM ET · Raymond James Stadium"
+   ],
+   [
+    "Record",
+    "7-5 · T-9th in Big Ten (4-5 conference)"
+   ],
+   [
+    "Last game",
+    "L 7-31 at Iowa"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "28.4 points per game (62nd of 138)"
+   ],
+   [
+    "Defense",
+    "17.3 points allowed per game (14th of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "31.1",

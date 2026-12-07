@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "PRIN",
   "name": "Princeton Tigers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
- "divisionPlace": "T-1st in Ivy by overall record",
- "streak": "W2",
+ "record": "7-4",
+ "divisionPlace": "T-2nd in Ivy by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Northeastern",
-  "opponentRecord": "3-6",
-  "home": false,
-  "kickoffISO": "2026-12-06T18:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Cabot Center",
+  "week": "Game 12",
+  "opponent": "Bryant & Stratton",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-09T00:00:00Z",
+  "dateLabel": "Tue, Dec 8",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Jadwin Gymnasium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 78-73 at Vermont",
-     "body": "Princeton beat Vermont 78-73 on the road (Thu, Dec 3). That puts them at 7-3, T-1st in Ivy by overall record.",
+     "tag": "new",
+     "title": "Loss, 72-77 at Northeastern",
+     "body": "Princeton lost to Northeastern 72-77 on the road (Sun, Dec 6). That puts them at 7-4, T-2nd in Ivy by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Northeastern",
-     "body": "Game 11: at Northeastern (3-6), Sun, Dec 6 at 1:00 PM ET, Cabot Center.",
+     "title": "Up next: vs. Bryant & Stratton",
+     "body": "Game 12: vs. Bryant & Stratton, Tue, Dec 8 at 7:00 PM ET, Jadwin Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Tigers Come Up Short Against Northeastern, 77-72",
+     "body": "From the Princeton athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Princeton athletics",
+       "url": "https://goprincetontigers.com/news/2026/12/6/mens-basketball-tigers-come-up-short-against-northeastern-77-72"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Men's Basketball Closes New England Trip at Northeastern Sunday",
@@ -128,13 +139,6 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Princeton Tigers",
-   "abbr": "PRIN",
-   "w": 7,
-   "l": 3,
-   "me": true
-  },
-  {
    "team": "Columbia Lions",
    "abbr": "COLU",
    "w": 7,
@@ -147,6 +151,13 @@
    "w": 7,
    "l": 4,
    "me": false
+  },
+  {
+   "team": "Princeton Tigers",
+   "abbr": "PRIN",
+   "w": 7,
+   "l": 4,
+   "me": true
   },
   {
    "team": "Cornell Big Red",
@@ -165,7 +176,7 @@
   {
    "team": "Dartmouth Big Green",
    "abbr": "DART",
-   "w": 4,
+   "w": 5,
    "l": 5,
    "me": false
   },
@@ -173,7 +184,7 @@
    "team": "Brown Bears",
    "abbr": "BRWN",
    "w": 4,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
@@ -292,8 +303,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sun, Dec 6",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "72-77"
   },
   {
    "wk": "12",
@@ -302,7 +313,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -455,67 +467,32 @@
    "time": "2:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Northeastern Huskies",
-  "facts": [
-   [
-    "Game",
-    "Sun, Dec 6 · 1:00 PM ET · Cabot Center"
-   ],
-   [
-    "Record",
-    "3-6 · 10th in CAA by overall record"
-   ],
-   [
-    "Last game",
-    "W 89-54 vs. Holy Cross"
-   ],
-   [
-    "Streak",
-    "W1"
-   ],
-   [
-    "Offense",
-    "75.3 points per game (225th of 365)"
-   ],
-   [
-    "Defense",
-    "80.2 points allowed per game (327th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
    "v": "72.2",
    "k": "Points per game",
-   "rank": 275,
+   "rank": 277,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "722 points in 10 games"
+   "d": "794 points in 11 games"
   },
   {
-   "v": "67.7",
+   "v": "68.5",
    "k": "Points allowed per game",
-   "rank": 89,
+   "rank": 100,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "677 allowed"
+   "d": "754 allowed"
   },
   {
-   "v": "+45",
+   "v": "+40",
    "k": "Point differential",
-   "rank": 194,
+   "rank": 204,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

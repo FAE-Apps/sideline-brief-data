@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "MIZ",
   "name": "Missouri Tigers",
@@ -13,7 +13,17 @@
  "record": "7-5",
  "divisionPlace": "T-10th in SEC (4-5 conference)",
  "streak": "L1",
- "nextGame": null,
+ "nextGame": {
+  "week": "Kinder's Texas Bowl",
+  "opponent": "Baylor",
+  "opponentRecord": "6-6",
+  "home": true,
+  "kickoffISO": "2027-01-01T00:30:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "7:30 PM ET",
+  "venue": "NRG Stadium",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "",
      "title": "Loss, 31-34 vs. Oklahoma",
      "body": "Missouri lost to No. 14 Oklahoma 31-34 at home (Sat, Nov 28). That puts them at 7-5, T-10th in SEC (4-5 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Baylor",
+     "body": "Kinder's Texas Bowl: vs. Baylor (6-6), Thu, Dec 31 at 7:30 PM ET, NRG Stadium.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -268,9 +289,54 @@
    "date": "Sat, Nov 28",
    "result": "L",
    "score": "31-34"
+  },
+  {
+   "wk": "13",
+   "opp": "Baylor",
+   "home": true,
+   "label": "Bowl",
+   "labelSpoken": "Kinder's Texas Bowl",
+   "date": "Thu, Dec 31",
+   "time": "7:30 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Baylor Bears",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 7:30 PM ET · NRG Stadium"
+   ],
+   [
+    "Record",
+    "6-6 · T-7th in Big 12 (4-5 conference)"
+   ],
+   [
+    "Last game",
+    "L 27-30 at Houston"
+   ],
+   [
+    "Streak",
+    "L3"
+   ],
+   [
+    "Offense",
+    "27.6 points per game (69th of 138)"
+   ],
+   [
+    "Defense",
+    "19.2 points allowed per game (21st of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "29.3",

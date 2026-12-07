@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "IOWA",
   "name": "Iowa Hawkeyes",
@@ -13,7 +13,17 @@
  "record": "10-2",
  "divisionPlace": "T-1st in Big Ten (7-2 conference)",
  "streak": "W5",
- "nextGame": null,
+ "nextGame": {
+  "week": "College Football Playoff First Round Game",
+  "opponent": "No. 6 Tennessee",
+  "opponentRecord": "10-2",
+  "home": false,
+  "kickoffISO": "2026-12-19T17:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "12:00 PM ET",
+  "venue": "Neyland Stadium",
+  "note": null
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "",
      "title": "Win, 31-7 vs. Nebraska",
      "body": "Iowa beat Nebraska 31-7 at home (Fri, Nov 27). That puts them at 10-2, T-1st in Big Ten (7-2 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: at Tennessee",
+     "body": "College Football Playoff First Round Game: at No. 6 Tennessee (10-2), Sat, Dec 19 at 12:00 PM ET, Neyland Stadium.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -298,9 +319,58 @@
    "date": "Fri, Nov 27",
    "result": "W",
    "score": "31-7"
+  },
+  {
+   "wk": "13",
+   "opp": "Tennessee",
+   "home": false,
+   "label": "Bowl",
+   "labelSpoken": "College Football Playoff First Round Game",
+   "date": "Sat, Dec 19",
+   "time": "12:00 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Tennessee Volunteers",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 19 · 12:00 PM ET · Neyland Stadium"
+   ],
+   [
+    "Record",
+    "10-2 · T-2nd in SEC (7-2 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 6 in the Playoff Committee Rankings"
+   ],
+   [
+    "Last game",
+    "W 26-12 at Vanderbilt"
+   ],
+   [
+    "Streak",
+    "W4"
+   ],
+   [
+    "Offense",
+    "30.6 points per game (42nd of 138)"
+   ],
+   [
+    "Defense",
+    "14.0 points allowed per game (4th of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "28.6",

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "UNCA",
   "name": "UNC Asheville Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-6",
- "divisionPlace": "6th in Big South by overall record",
- "streak": "W2",
+ "record": "5-6",
+ "divisionPlace": "T-3rd in Big South by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Alice Lloyd College",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-06T19:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Kimmel Arena",
+  "week": "Game 12",
+  "opponent": "St. Thomas-Minnesota",
+  "opponentRecord": "6-7",
+  "home": false,
+  "kickoffISO": "2026-12-11T01:00:00Z",
+  "dateLabel": "Thu, Dec 10",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Lee & Penny Anderson Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 75-60 at Lipscomb",
-     "body": "UNC Asheville beat Lipscomb 75-60 on the road (Wed, Dec 2). That puts them at 4-6, 6th in Big South by overall record.",
+     "tag": "new",
+     "title": "Win, 109-59 vs. Alice Lloyd College",
+     "body": "UNC Asheville beat Alice Lloyd College 109-59 at home (Sun, Dec 6). That puts them at 5-6, T-3rd in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Alice Lloyd College",
-     "body": "Game 11: vs. Alice Lloyd College, Sun, Dec 6 at 2:00 PM ET, Kimmel Arena.",
+     "title": "Up next: at St. Thomas-Minnesota",
+     "body": "Game 12: at St. Thomas-Minnesota (6-7), Thu, Dec 10 at 8:00 PM ET, Lee & Penny Anderson Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Bulldogs Dish Out 34 Assists in 109-59 Victory Over Alice Lloyd",
+     "body": "From the UNC Asheville athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "UNC Asheville athletics",
+       "url": "https://uncabulldogs.com/news/2026/12/6/mens-basketball-bulldogs-dish-out-34-assists-in-109-59-victory-over-alice-lloyd"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "GAME PREVIEW: Bulldogs Return to Kimmel Arena for Sunday Matinee Against Alice Lloyd",
@@ -108,14 +119,14 @@
   {
    "team": "High Point Panthers",
    "abbr": "HPU",
-   "w": 10,
+   "w": 11,
    "l": 0,
    "me": false
   },
   {
    "team": "Longwood Lancers",
    "abbr": "LONG",
-   "w": 6,
+   "w": 7,
    "l": 4,
    "me": false
   },
@@ -134,18 +145,18 @@
    "me": false
   },
   {
+   "team": "UNC Asheville Bulldogs",
+   "abbr": "UNCA",
+   "w": 5,
+   "l": 6,
+   "me": true
+  },
+  {
    "team": "South Carolina Upstate Spartans",
    "abbr": "UPST",
    "w": 5,
    "l": 7,
    "me": false
-  },
-  {
-   "team": "UNC Asheville Bulldogs",
-   "abbr": "UNCA",
-   "w": 4,
-   "l": 6,
-   "me": true
   },
   {
    "team": "Presbyterian Blue Hose",
@@ -277,8 +288,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sun, Dec 6",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "109-59"
   },
   {
    "wk": "12",
@@ -287,7 +298,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Thu, Dec 10",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -466,32 +478,67 @@
    "time": "2:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "St. Thomas-Minnesota Tommies",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 10 · 8:00 PM ET · Lee & Penny Anderson Arena"
+   ],
+   [
+    "Record",
+    "6-7 · T-6th in Summit by overall record"
+   ],
+   [
+    "Last game",
+    "L 69-79 at Bucknell"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "82.8 points per game (86th of 365)"
+   ],
+   [
+    "Defense",
+    "73.4 points allowed per game (208th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "78.1",
+   "v": "80.9",
    "k": "Points per game",
-   "rank": 168,
+   "rank": 120,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "781 points in 10 games"
+   "d": "890 points in 11 games"
   },
   {
-   "v": "82.1",
+   "v": "80.0",
    "k": "Points allowed per game",
-   "rank": 338,
+   "rank": 324,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "821 allowed"
+   "d": "880 allowed"
   },
   {
-   "v": "-40",
+   "v": "+10",
    "k": "Point differential",
-   "rank": 292,
+   "rank": 246,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

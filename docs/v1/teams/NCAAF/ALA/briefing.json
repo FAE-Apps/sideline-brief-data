@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T07:51:00Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "ALA",
   "name": "Alabama Crimson Tide",
@@ -13,7 +13,17 @@
  "record": "9-3",
  "divisionPlace": "T-4th in SEC (6-3 conference)",
  "streak": "L1",
- "nextGame": null,
+ "nextGame": {
+  "week": "Union Home Mortgage Gasparilla Bowl",
+  "opponent": "Cincinnati",
+  "opponentRecord": "6-6",
+  "home": true,
+  "kickoffISO": "2026-12-18T19:30:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "2:30 PM ET",
+  "venue": "Raymond James Stadium",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "",
      "title": "Loss, 23-30 vs. Auburn",
      "body": "Alabama lost to No. 23 Auburn 23-30 at home (Sat, Nov 28). That puts them at 9-3, T-4th in SEC (6-3 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Cincinnati",
+     "body": "Union Home Mortgage Gasparilla Bowl: vs. Cincinnati (6-6), Fri, Dec 18 at 2:30 PM ET, Raymond James Stadium.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -50,6 +71,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Alabama to Play Cincinnati in the Union Home Mortgage Gasparilla Bowl",
+     "body": "From the Alabama athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Alabama athletics",
+       "url": "https://rolltide.com/news/2026/12/6/football-alabama-to-play-cincinnati-in-the-union-home-mortgage-gasparilla-bowl"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Football Signs 21 Players on First Day of Early Signing Period",
@@ -333,9 +365,54 @@
    "date": "Sat, Nov 28",
    "result": "L",
    "score": "23-30"
+  },
+  {
+   "wk": "13",
+   "opp": "Cincinnati",
+   "home": true,
+   "label": "Bowl",
+   "labelSpoken": "Union Home Mortgage Gasparilla Bowl",
+   "date": "Fri, Dec 18",
+   "time": "2:30 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Cincinnati Bearcats",
+  "facts": [
+   [
+    "Game",
+    "Fri, Dec 18 · 2:30 PM ET · Raymond James Stadium"
+   ],
+   [
+    "Record",
+    "6-6 · T-11th in Big 12 (3-6 conference)"
+   ],
+   [
+    "Last game",
+    "L 10-42 at BYU"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "29.6 points per game (48th of 138)"
+   ],
+   [
+    "Defense",
+    "31.3 points allowed per game (122nd of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "35.7",

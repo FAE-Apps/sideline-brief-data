@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T07:51:00Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "HOU",
   "name": "Houston Rockets",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "17-5",
- "divisionPlace": "T-2nd in the Western Conference",
- "streak": "W5",
+ "record": "18-5",
+ "divisionPlace": "2nd in the Western Conference",
+ "streak": "W6",
  "nextGame": {
-  "week": "Game 23",
-  "opponent": "Suns",
-  "opponentRecord": "10-11",
-  "home": true,
-  "kickoffISO": "2026-12-06T20:30:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "3:30 PM ET",
+  "week": "Game 24",
+  "opponent": "Clippers",
+  "opponentRecord": "5-16",
+  "home": false,
+  "kickoffISO": "2026-12-11T03:30:00Z",
+  "dateLabel": "Thu, Dec 10",
+  "timeLabel": "10:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 119-114 vs. Raptors",
-     "body": "The Rockets beat the Raptors 119-114 at home (Tue, Dec 1). They are 17-5, T-2nd in the Western Conference.",
+     "tag": "new",
+     "title": "Win, 121-110 vs. Suns",
+     "body": "The Rockets beat the Suns 121-110 at home (Sun, Dec 6). They are 18-5, 2nd in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Suns",
-     "body": "Game 23: vs. the Suns (10-11), Sun, Dec 6 at 3:30 PM ET.",
+     "title": "Up next: at Clippers",
+     "body": "Game 24: at the Clippers (5-16), Thu, Dec 10 at 10:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -66,7 +66,7 @@
   {
    "team": "Houston Rockets",
    "abbr": "HOU",
-   "w": 17,
+   "w": 18,
    "l": 5,
    "me": true
   },
@@ -130,7 +130,7 @@
    "team": "Phoenix Suns",
    "abbr": "PHX",
    "w": 10,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
@@ -141,17 +141,17 @@
    "me": false
   },
   {
+   "team": "Utah Jazz",
+   "abbr": "UTA",
+   "w": 6,
+   "l": 18,
+   "me": false
+  },
+  {
    "team": "LA Clippers",
    "abbr": "LAC",
    "w": 5,
    "l": 16,
-   "me": false
-  },
-  {
-   "team": "Utah Jazz",
-   "abbr": "UTA",
-   "w": 5,
-   "l": 18,
    "me": false
   },
   {
@@ -390,8 +390,8 @@
    "label": "Gm 23",
    "labelSpoken": "Game 23",
    "date": "Sun, Dec 6",
-   "time": "3:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "121-110"
   },
   {
    "wk": "24",
@@ -400,7 +400,8 @@
    "label": "Gm 24",
    "labelSpoken": "Game 24",
    "date": "Thu, Dec 10",
-   "time": "10:30 PM ET"
+   "time": "10:30 PM ET",
+   "next": true
   },
   {
    "wk": "25",
@@ -926,31 +927,31 @@
   }
  ],
  "scouting": {
-  "title": "Phoenix Suns",
+  "title": "LA Clippers",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 3:30 PM ET"
+    "Thu, Dec 10 · 10:30 PM ET"
    ],
    [
     "Record",
-    "10-11 · 11th in the Western Conference"
+    "5-16 · 14th in the Western Conference"
    ],
    [
     "Last game",
-    "W 116-101 vs. Kings"
+    "L 122-124 vs. Timberwolves"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "112.3 points per game (16th of 30)"
+    "109.6 points per game (25th of 30)"
    ],
    [
     "Defense",
-    "113.6 points allowed per game (18th of 30)"
+    "115.4 points allowed per game (22nd of 30)"
    ]
   ],
   "keys": [],
@@ -963,13 +964,13 @@
  },
  "teamStats": [
   {
-   "v": "118.3",
+   "v": "118.4",
    "k": "Points per game",
    "rank": 2,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2602 points in 22 games"
+   "d": "2723 points in 23 games"
   },
   {
    "v": "109.1",
@@ -978,10 +979,10 @@
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2400 allowed"
+   "d": "2510 allowed"
   },
   {
-   "v": "+202",
+   "v": "+213",
    "k": "Point differential",
    "rank": 3,
    "of": 30,

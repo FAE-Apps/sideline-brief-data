@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T07:51:00Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "BAY",
   "name": "Baylor Bears",
@@ -13,7 +13,17 @@
  "record": "6-6",
  "divisionPlace": "T-7th in Big 12 (4-5 conference)",
  "streak": "L3",
- "nextGame": null,
+ "nextGame": {
+  "week": "Kinder's Texas Bowl",
+  "opponent": "Missouri",
+  "opponentRecord": "7-5",
+  "home": false,
+  "kickoffISO": "2027-01-01T00:30:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "7:30 PM ET",
+  "venue": "NRG Stadium",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -28,12 +38,34 @@
        "url": "https://collegefootballdata.com"
       }
      ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Missouri",
+     "body": "Kinder's Texas Bowl: vs. Missouri (7-5), Thu, Dec 31 at 7:30 PM ET, NRG Stadium.",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
     }
    ]
   },
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Bears to Face Missouri in Kinder’s Texas Bowl on New Year’s Eve",
+     "body": "From the Baylor athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Baylor athletics",
+       "url": "https://baylorbears.com/news/2026/12/6/football-bears-to-face-missouri-in-kinders-texas-bowl-on-new-years-eve"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "FB Inks 19 in Early Signing Period",
@@ -86,28 +118,6 @@
       {
        "name": "Baylor athletics",
        "url": "https://baylorbears.com/news/2026/11/29/football-pounded-the-rock"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "WELCOME TO WACO, COACH TRAYLOR",
-     "body": "From the Baylor athletics site · Sun, Nov 29. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Baylor athletics",
-       "url": "https://baylorbears.com/news/2026/11/29/desk-of-the-ad-welcome-to-waco-coach-traylor"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "Jeff Traylor Named Baylor Football Head Coach",
-     "body": "From the Baylor athletics site · Sun, Nov 29. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Baylor athletics",
-       "url": "https://baylorbears.com/news/2026/11/29/jeff-traylor-named-baylor-football-head-coach"
       }
      ]
     }
@@ -350,9 +360,54 @@
    "date": "Sat, Nov 28",
    "result": "L",
    "score": "27-30"
+  },
+  {
+   "wk": "13",
+   "opp": "Missouri",
+   "home": false,
+   "label": "Bowl",
+   "labelSpoken": "Kinder's Texas Bowl",
+   "date": "Thu, Dec 31",
+   "time": "7:30 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Missouri Tigers",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 7:30 PM ET · NRG Stadium"
+   ],
+   [
+    "Record",
+    "7-5 · T-10th in SEC (4-5 conference)"
+   ],
+   [
+    "Last game",
+    "L 31-34 vs. Oklahoma"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "29.3 points per game (52nd of 138)"
+   ],
+   [
+    "Defense",
+    "23.1 points allowed per game (54th of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "27.6",

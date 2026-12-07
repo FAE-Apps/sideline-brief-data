@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T07:51:00Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "UTA",
   "name": "Utah Jazz",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "5-18",
- "divisionPlace": "14th in the Western Conference",
- "streak": "L1",
+ "record": "6-18",
+ "divisionPlace": "13th in the Western Conference",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 24",
-  "opponent": "Bucks",
-  "opponentRecord": "5-18",
-  "home": true,
-  "kickoffISO": "2026-12-06T22:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "5:00 PM ET",
+  "week": "Game 25",
+  "opponent": "Lakers",
+  "opponentRecord": "17-5",
+  "home": false,
+  "kickoffISO": "2026-12-11T03:00:00Z",
+  "dateLabel": "Thu, Dec 10",
+  "timeLabel": "10:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 109-118 at Trail Blazers",
-     "body": "The Jazz lost to the Trail Blazers 109-118 on the road (Thu, Dec 3). They are 5-18, 14th in the Western Conference.",
+     "tag": "new",
+     "title": "Win, 136-109 vs. Bucks",
+     "body": "The Jazz beat the Bucks 136-109 at home (Sun, Dec 6). They are 6-18, 13th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bucks",
-     "body": "Game 24: vs. the Bucks (5-18), Sun, Dec 6 at 5:00 PM ET.",
+     "title": "Up next: at Lakers",
+     "body": "Game 25: at the Lakers (17-5), Thu, Dec 10 at 10:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -66,7 +66,7 @@
   {
    "team": "Houston Rockets",
    "abbr": "HOU",
-   "w": 17,
+   "w": 18,
    "l": 5,
    "me": false
   },
@@ -130,7 +130,7 @@
    "team": "Phoenix Suns",
    "abbr": "PHX",
    "w": 10,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
@@ -141,18 +141,18 @@
    "me": false
   },
   {
+   "team": "Utah Jazz",
+   "abbr": "UTA",
+   "w": 6,
+   "l": 18,
+   "me": true
+  },
+  {
    "team": "LA Clippers",
    "abbr": "LAC",
    "w": 5,
    "l": 16,
    "me": false
-  },
-  {
-   "team": "Utah Jazz",
-   "abbr": "UTA",
-   "w": 5,
-   "l": 18,
-   "me": true
   },
   {
    "team": "Sacramento Kings",
@@ -400,8 +400,8 @@
    "label": "Gm 24",
    "labelSpoken": "Game 24",
    "date": "Sun, Dec 6",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "136-109"
   },
   {
    "wk": "25",
@@ -410,7 +410,8 @@
    "label": "Gm 25",
    "labelSpoken": "Game 25",
    "date": "Thu, Dec 10",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "26",
@@ -927,31 +928,31 @@
   }
  ],
  "scouting": {
-  "title": "Milwaukee Bucks",
+  "title": "Los Angeles Lakers",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 5:00 PM ET"
+    "Thu, Dec 10 · 10:00 PM ET"
    ],
    [
     "Record",
-    "5-18 · 15th in the Eastern Conference"
+    "17-5 · 3rd in the Western Conference"
    ],
    [
     "Last game",
-    "W 114-103 vs. Knicks"
+    "W 129-123 at Pelicans"
    ],
    [
     "Streak",
-    "W3"
+    "W1"
    ],
    [
     "Offense",
-    "110.2 points per game (23rd of 30)"
+    "117.4 points per game (4th of 30)"
    ],
    [
     "Defense",
-    "119.0 points allowed per game (27th of 30)"
+    "111.6 points allowed per game (15th of 30)"
    ]
   ],
   "keys": [],
@@ -964,27 +965,27 @@
  },
  "teamStats": [
   {
-   "v": "108.3",
+   "v": "109.5",
    "k": "Points per game",
    "rank": 27,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2491 points in 23 games"
+   "d": "2627 points in 24 games"
   },
   {
-   "v": "115.0",
+   "v": "114.8",
    "k": "Points allowed per game",
-   "rank": 20,
+   "rank": 19,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2645 allowed"
+   "d": "2754 allowed"
   },
   {
-   "v": "-154",
+   "v": "-127",
    "k": "Point differential",
-   "rank": 26,
+   "rank": 24,
    "of": 30,
    "tie": false,
    "lowIsGood": false

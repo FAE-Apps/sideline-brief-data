@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "LT",
   "name": "Louisiana Tech Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-4",
+ "record": "6-4",
  "divisionPlace": "T-2nd in Sun Belt (0-0 conference)",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Jacksonville State",
-  "opponentRecord": "5-5",
-  "home": false,
-  "kickoffISO": "2026-12-06T21:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Pete Mathews Coliseum",
+  "week": "Game 11",
+  "opponent": "Arlington Baptist",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-10T00:30:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "7:30 PM ET",
+  "venue": "Thomas Assembly Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 54-82 at Texas State",
-     "body": "Louisiana Tech lost to Texas State 54-82 on the road (Wed, Dec 2). That puts them at 5-4, T-2nd in Sun Belt (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 74-55 at Jacksonville State",
+     "body": "Louisiana Tech beat Jacksonville State 74-55 on the road (Sun, Dec 6). That puts them at 6-4, T-2nd in Sun Belt (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Jacksonville State",
-     "body": "Game 10: at Jacksonville State (5-5), Sun, Dec 6 at 4:00 PM ET, Pete Mathews Coliseum.",
+     "title": "Up next: vs. Arlington Baptist",
+     "body": "Game 11: vs. Arlington Baptist, Wed, Dec 9 at 7:30 PM ET, Thomas Assembly Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "title": "Preview: LA Tech at Jacksonville State",
      "body": "From the Louisiana Tech athletics site · Sat, Dec 5. Tap the source to read it there.",
      "sources": [
@@ -102,13 +102,6 @@
    "me": false
   },
   {
-   "team": "Old Dominion Monarchs",
-   "abbr": "ODU",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Arkansas State Red Wolves",
    "abbr": "ARST",
    "w": 0,
@@ -116,8 +109,8 @@
    "me": false
   },
   {
-   "team": "James Madison Dukes",
-   "abbr": "JMU",
+   "team": "Old Dominion Monarchs",
+   "abbr": "ODU",
    "w": 0,
    "l": 0,
    "me": false
@@ -130,18 +123,25 @@
    "me": false
   },
   {
-   "team": "South Alabama Jaguars",
-   "abbr": "USA",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Louisiana Tech Bulldogs",
    "abbr": "LT",
    "w": 0,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "James Madison Dukes",
+   "abbr": "JMU",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "South Alabama Jaguars",
+   "abbr": "USA",
+   "w": 0,
+   "l": 0,
+   "me": false
   },
   {
    "team": "Marshall Thundering Herd",
@@ -291,8 +291,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 6",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "74-55"
   },
   {
    "wk": "11",
@@ -301,7 +301,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -482,65 +483,30 @@
    "date": "Fri, Feb 26"
   }
  ],
- "scouting": {
-  "title": "Jacksonville State Gamecocks",
-  "facts": [
-   [
-    "Game",
-    "Sun, Dec 6 · 4:00 PM ET · Pete Mathews Coliseum"
-   ],
-   [
-    "Record",
-    "5-5 · 8th in CUSA by overall record"
-   ],
-   [
-    "Last game",
-    "W 73-59 vs. Little Rock"
-   ],
-   [
-    "Streak",
-    "W1"
-   ],
-   [
-    "Offense",
-    "75.3 points per game (226th of 365)"
-   ],
-   [
-    "Defense",
-    "72.8 points allowed per game (194th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "69.8",
+   "v": "70.2",
    "k": "Points per game",
-   "rank": 308,
+   "rank": 299,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "628 points in 9 games"
+   "d": "702 points in 10 games"
   },
   {
-   "v": "64.9",
+   "v": "63.9",
    "k": "Points allowed per game",
-   "rank": 40,
+   "rank": 32,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "584 allowed"
+   "d": "639 allowed"
   },
   {
-   "v": "+44",
+   "v": "+63",
    "k": "Point differential",
-   "rank": 198,
+   "rank": 165,
    "of": 365,
    "tie": true,
    "lowIsGood": false

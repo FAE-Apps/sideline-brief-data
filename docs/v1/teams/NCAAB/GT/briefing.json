@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "GT",
   "name": "Georgia Tech Yellow Jackets",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
- "divisionPlace": "T-14th in ACC by overall record",
- "streak": "L1",
+ "record": "6-4",
+ "divisionPlace": "17th in ACC by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Murray State",
-  "opponentRecord": "8-1",
+  "week": "Game 11",
+  "opponent": "The Citadel",
+  "opponentRecord": "5-5",
   "home": true,
-  "kickoffISO": "2026-12-06T21:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Bridgestone Arena",
-  "note": "Neutral site"
+  "kickoffISO": "2026-12-10T00:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "7:00 PM ET",
+  "venue": "McCamish Pavilion",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 80-90 at Mississippi State",
-     "body": "Georgia Tech lost to Mississippi State 80-90 on the road (Wed, Dec 2). That puts them at 6-3, T-14th in ACC by overall record.",
+     "tag": "new",
+     "title": "Loss, 77-88 vs. Murray State",
+     "body": "Georgia Tech lost to Murray State 77-88 on a neutral site (Sun, Dec 6). That puts them at 6-4, 17th in ACC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Murray State",
-     "body": "Game 10: vs. Murray State (8-1), Sun, Dec 6 at 4:00 PM ET, Bridgestone Arena.",
+     "title": "Up next: vs. The Citadel",
+     "body": "Game 11: vs. The Citadel (5-5), Wed, Dec 9 at 7:00 PM ET, McCamish Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -150,35 +150,35 @@
   {
    "team": "Wake Forest Demon Deacons",
    "abbr": "WAKE",
-   "w": 6,
+   "w": 7,
    "l": 3,
    "me": false
   },
   {
-   "team": "Georgia Tech Yellow Jackets",
-   "abbr": "GT",
-   "w": 6,
-   "l": 3,
-   "me": true
-  },
-  {
    "team": "North Carolina Tar Heels",
    "abbr": "UNC",
-   "w": 5,
+   "w": 6,
    "l": 3,
    "me": false
   },
   {
    "team": "Stanford Cardinal",
    "abbr": "STAN",
-   "w": 6,
+   "w": 7,
    "l": 4,
    "me": false
   },
   {
+   "team": "Georgia Tech Yellow Jackets",
+   "abbr": "GT",
+   "w": 6,
+   "l": 4,
+   "me": true
+  },
+  {
    "team": "Clemson Tigers",
    "abbr": "CLEM",
-   "w": 4,
+   "w": 5,
    "l": 5,
    "me": false
   }
@@ -281,8 +281,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 6",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "77-88"
   },
   {
    "wk": "11",
@@ -291,7 +291,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -482,31 +483,31 @@
   }
  ],
  "scouting": {
-  "title": "Murray State Racers",
+  "title": "The Citadel Bulldogs",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 4:00 PM ET · Bridgestone Arena"
+    "Wed, Dec 9 · 7:00 PM ET · McCamish Pavilion"
    ],
    [
     "Record",
-    "8-1 · T-2nd in MVC (0-0 conference)"
+    "5-5 · T-7th in SoCon (0-1 conference)"
    ],
    [
     "Last game",
-    "W 89-53 vs. Chicago State"
+    "L 48-69 at Western Carolina"
    ],
    [
     "Streak",
-    "W3"
+    "L3"
    ],
    [
     "Offense",
-    "86.7 points per game (33rd of 365)"
+    "77.4 points per game (184th of 365)"
    ],
    [
     "Defense",
-    "67.4 points allowed per game (78th of 365)"
+    "70.9 points allowed per game (156th of 365)"
    ]
   ],
   "keys": [],
@@ -519,29 +520,29 @@
  },
  "teamStats": [
   {
-   "v": "84.8",
+   "v": "84.0",
    "k": "Points per game",
-   "rank": 58,
+   "rank": 66,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "763 points in 9 games"
+   "d": "840 points in 10 games"
   },
   {
-   "v": "78.8",
+   "v": "79.7",
    "k": "Points allowed per game",
-   "rank": 305,
+   "rank": 322,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "709 allowed"
+   "d": "797 allowed"
   },
   {
-   "v": "+54",
+   "v": "+43",
    "k": "Point differential",
-   "rank": 181,
+   "rank": 199,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

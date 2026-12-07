@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "COFC",
   "name": "Charleston Cougars",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
- "divisionPlace": "5th in CAA by overall record",
- "streak": "L1",
+ "record": "6-4",
+ "divisionPlace": "T-5th in CAA by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Davidson",
-  "opponentRecord": "7-2",
+  "week": "Game 11",
+  "opponent": "Voorhees",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-06T19:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "2:00 PM ET",
+  "kickoffISO": "2026-12-10T00:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "7:00 PM ET",
   "venue": "TD Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 65-75 at Charlotte",
-     "body": "Charleston lost to Charlotte 65-75 on the road (Wed, Dec 2). That puts them at 6-3, 5th in CAA by overall record.",
+     "tag": "new",
+     "title": "Loss, 79-98 vs. Davidson",
+     "body": "Charleston lost to Davidson 79-98 at home (Sun, Dec 6). That puts them at 6-4, T-5th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Davidson",
-     "body": "Game 10: vs. Davidson (7-2), Sun, Dec 6 at 2:00 PM ET, TD Arena.",
+     "title": "Up next: vs. Voorhees",
+     "body": "Game 11: vs. Voorhees, Wed, Dec 9 at 7:00 PM ET, TD Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "CofC Stifled by Davidson Three Ball",
+     "body": "From the Charleston athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Charleston athletics",
+       "url": "https://cofcsports.com/news/2026/12/6/mens-basketball-cofc-stifled-by-davidson-three-ball"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Charleston Faces Davidson Sunday",
@@ -109,17 +120,6 @@
        "url": "https://cofcsports.com/news/2026/12/1/mens-basketball-charleston-travels-to-charlotte-in-midweek-contest"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Kalu Notches First Career Double-Double in Comeback Victory",
-     "body": "From the Charleston athletics site · Sun, Nov 29. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Charleston athletics",
-       "url": "https://cofcsports.com/news/2026/11/29/mens-basketball-kalu-notches-first-career-double-double-in-comeback-victory"
-      }
-     ]
     }
    ]
   }
@@ -159,7 +159,7 @@
    "team": "Charleston Cougars",
    "abbr": "COFC",
    "w": 6,
-   "l": 3,
+   "l": 4,
    "me": true
   },
   {
@@ -167,6 +167,13 @@
    "abbr": "TOW",
    "w": 6,
    "l": 4,
+   "me": false
+  },
+  {
+   "team": "Elon Phoenix",
+   "abbr": "ELON",
+   "w": 5,
+   "l": 5,
    "me": false
   },
   {
@@ -184,16 +191,9 @@
    "me": false
   },
   {
-   "team": "Elon Phoenix",
-   "abbr": "ELON",
-   "w": 4,
-   "l": 5,
-   "me": false
-  },
-  {
    "team": "Northeastern Huskies",
    "abbr": "NE",
-   "w": 3,
+   "w": 4,
    "l": 6,
    "me": false
   },
@@ -317,8 +317,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 6",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "79-98"
   },
   {
    "wk": "11",
@@ -327,7 +327,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -500,65 +501,30 @@
    "date": "Tue, Mar 2"
   }
  ],
- "scouting": {
-  "title": "Davidson Wildcats",
-  "facts": [
-   [
-    "Game",
-    "Sun, Dec 6 · 2:00 PM ET · TD Arena"
-   ],
-   [
-    "Record",
-    "7-2 · T-5th in A-10 by overall record"
-   ],
-   [
-    "Last game",
-    "W 74-59 vs. Dartmouth"
-   ],
-   [
-    "Streak",
-    "W4"
-   ],
-   [
-    "Offense",
-    "72.8 points per game (267th of 365)"
-   ],
-   [
-    "Defense",
-    "60.6 points allowed per game (9th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "87.2",
+   "v": "86.4",
    "k": "Points per game",
-   "rank": 28,
+   "rank": 33,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "785 points in 9 games"
+   "d": "864 points in 10 games"
   },
   {
-   "v": "73.8",
+   "v": "76.2",
    "k": "Points allowed per game",
-   "rank": 219,
+   "rank": 263,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "664 allowed"
+   "d": "762 allowed"
   },
   {
-   "v": "+121",
+   "v": "+102",
    "k": "Point differential",
-   "rank": 73,
+   "rank": 103,
    "of": 365,
    "tie": true,
    "lowIsGood": false

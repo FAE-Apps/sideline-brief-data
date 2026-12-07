@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T13:41:21Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 8:41 AM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "CLEM",
   "name": "Clemson Tigers",
@@ -13,7 +13,17 @@
  "record": "8-4",
  "divisionPlace": "4th in ACC (5-3 conference)",
  "streak": "W2",
- "nextGame": null,
+ "nextGame": {
+  "week": "Pop-Tarts Bowl",
+  "opponent": "Oklahoma State",
+  "opponentRecord": "8-4",
+  "home": true,
+  "kickoffISO": "2026-12-29T22:30:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "5:30 PM ET",
+  "venue": "Camping World Stadium",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "",
      "title": "Win, 21-17 vs. South Carolina",
      "body": "Clemson beat South Carolina 21-17 at home (Sat, Nov 28). That puts them at 8-4, 4th in ACC (5-3 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Oklahoma State",
+     "body": "Pop-Tarts Bowl: vs. Oklahoma State (8-4), Tue, Dec 29 at 5:30 PM ET, Camping World Stadium.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -275,9 +296,54 @@
    "date": "Sat, Nov 28",
    "result": "W",
    "score": "21-17"
+  },
+  {
+   "wk": "13",
+   "opp": "Oklahoma State",
+   "home": true,
+   "label": "Bowl",
+   "labelSpoken": "Pop-Tarts Bowl",
+   "date": "Tue, Dec 29",
+   "time": "5:30 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Oklahoma State Cowboys",
+  "facts": [
+   [
+    "Game",
+    "Tue, Dec 29 · 5:30 PM ET · Camping World Stadium"
+   ],
+   [
+    "Record",
+    "8-4 · T-4th in Big 12 (6-3 conference)"
+   ],
+   [
+    "Last game",
+    "W 49-47 vs. Kansas"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "41.8 points per game (4th of 138)"
+   ],
+   [
+    "Defense",
+    "30.9 points allowed per game (120th of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "20.9",

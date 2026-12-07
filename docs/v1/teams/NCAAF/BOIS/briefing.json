@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T07:51:00Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "BOIS",
   "name": "Boise State Broncos",
@@ -13,15 +13,36 @@
  "record": "11-2",
  "divisionPlace": "1st in Pac-12 (6-1 conference)",
  "streak": "W2",
- "nextGame": null,
+ "nextGame": {
+  "week": "College Football Playoff First Round Game",
+  "opponent": "No. 5 Texas",
+  "opponentRecord": "10-3",
+  "home": false,
+  "kickoffISO": "2026-12-19T20:30:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "3:30 PM ET",
+  "venue": "DKR-Texas Memorial Stadium",
+  "note": null
+ },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "title": "Win, 28-17 vs. San Diego State",
      "body": "Boise State beat San Diego State 28-17 at home (Fri, Dec 4). That puts them at 11-2, 1st in Pac-12 (6-1 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: at Texas",
+     "body": "College Football Playoff First Round Game: at No. 5 Texas (10-3), Sat, Dec 19 at 3:30 PM ET, DKR-Texas Memorial Stadium.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -34,6 +55,28 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Boise State Announces Ticket Information for College Football Playoff Berth",
+     "body": "From the Boise State athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Boise State athletics",
+       "url": "https://broncosports.com/news/2026/12/6/boise-state-announces-ticket-information-for-college-football-playoff-berth"
+      }
+     ]
+    },
+    {
+     "tag": "new",
+     "title": "Boise State Earns College Football Playoff Berth",
+     "body": "From the Boise State athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Boise State athletics",
+       "url": "https://broncosports.com/news/2026/12/6/boise-state-earns-college-football-playoff-berth"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Broncos Claim Pac-12 Crown",
@@ -97,28 +140,6 @@
       {
        "name": "Boise State athletics",
        "url": "https://broncosports.com/news/2026/12/2/football-no-23-23-broncos-host-aztecs-for-pac-12-crown"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "NFL Broncos: Week 13",
-     "body": "From the Boise State athletics site · Wed, Dec 2. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Boise State athletics",
-       "url": "https://broncosports.com/news/2026/12/2/football-nfl-broncos-week-13"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "Pac-12 Championship Fan Fest Open to All Fans Before Friday’s Game",
-     "body": "From the Boise State athletics site · Wed, Dec 2. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Boise State athletics",
-       "url": "https://broncosports.com/news/2026/12/2/football-pac-12-championship-fan-fest-open-to-all-fans-before-fridays-game"
       }
      ]
     }
@@ -315,9 +336,58 @@
    "date": "Fri, Dec 4",
    "result": "W",
    "score": "28-17"
+  },
+  {
+   "wk": "14",
+   "opp": "Texas",
+   "home": false,
+   "label": "Bowl",
+   "labelSpoken": "College Football Playoff First Round Game",
+   "date": "Sat, Dec 19",
+   "time": "3:30 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Texas Longhorns",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 19 · 3:30 PM ET · DKR-Texas Memorial Stadium"
+   ],
+   [
+    "Record",
+    "10-3 · T-2nd in SEC (7-2 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 5 in the Playoff Committee Rankings"
+   ],
+   [
+    "Last game",
+    "L 17-34 vs. Georgia"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "29.2 points per game (53rd of 138)"
+   ],
+   [
+    "Defense",
+    "17.0 points allowed per game (11th of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "38.0",

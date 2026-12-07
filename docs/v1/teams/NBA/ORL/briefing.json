@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T07:51:00Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "ORL",
   "name": "Orlando Magic",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "10-10",
- "divisionPlace": "7th in the Eastern Conference",
- "streak": "W3",
+ "record": "11-10",
+ "divisionPlace": "6th in the Eastern Conference",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 21",
-  "opponent": "Cavaliers",
-  "opponentRecord": "10-12",
-  "home": false,
-  "kickoffISO": "2026-12-06T23:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "6:00 PM ET",
+  "week": "Game 22",
+  "opponent": "Bulls",
+  "opponentRecord": "8-13",
+  "home": true,
+  "kickoffISO": "2026-12-11T00:00:00Z",
+  "dateLabel": "Thu, Dec 10",
+  "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 104-96 at Mavericks",
-     "body": "The Magic beat the Mavericks 104-96 on the road (Wed, Dec 2). They are 10-10, 7th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Win, 118-105 at Cavaliers",
+     "body": "The Magic beat the Cavaliers 118-105 on the road (Sun, Dec 6). They are 11-10, 6th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Cavaliers",
-     "body": "Game 21: at the Cavaliers (10-12), Sun, Dec 6 at 6:00 PM ET.",
+     "title": "Up next: vs. Bulls",
+     "body": "Game 22: vs. the Bulls (8-13), Thu, Dec 10 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -92,24 +92,24 @@
    "me": false
   },
   {
+   "team": "Orlando Magic",
+   "abbr": "ORL",
+   "w": 11,
+   "l": 10,
+   "me": true
+  },
+  {
    "team": "New York Knicks",
    "abbr": "NYK",
    "w": 12,
-   "l": 10,
+   "l": 11,
    "me": false
-  },
-  {
-   "team": "Orlando Magic",
-   "abbr": "ORL",
-   "w": 10,
-   "l": 10,
-   "me": true
   },
   {
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
    "w": 10,
-   "l": 12,
+   "l": 13,
    "me": false
   },
   {
@@ -136,7 +136,7 @@
   {
    "team": "Washington Wizards",
    "abbr": "WAS",
-   "w": 7,
+   "w": 8,
    "l": 15,
    "me": false
   },
@@ -158,7 +158,7 @@
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 18,
+   "l": 19,
    "me": false
   }
  ],
@@ -370,8 +370,8 @@
    "label": "Gm 21",
    "labelSpoken": "Game 21",
    "date": "Sun, Dec 6",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "118-105"
   },
   {
    "wk": "22",
@@ -380,7 +380,8 @@
    "label": "Gm 22",
    "labelSpoken": "Game 22",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "23",
@@ -924,31 +925,31 @@
   }
  ],
  "scouting": {
-  "title": "Cleveland Cavaliers",
+  "title": "Chicago Bulls",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 6:00 PM ET"
+    "Thu, Dec 10 · 7:00 PM ET"
    ],
    [
     "Record",
-    "10-12 · 8th in the Eastern Conference"
+    "8-13 · T-9th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 116-104 at Bulls"
+    "L 104-116 vs. Cavaliers"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "116.9 points per game (5th of 30)"
+    "115.7 points per game (8th of 30)"
    ],
    [
     "Defense",
-    "117.0 points allowed per game (24th of 30)"
+    "121.2 points allowed per game (30th of 30)"
    ]
   ],
   "keys": [],
@@ -961,27 +962,27 @@
  },
  "teamStats": [
   {
-   "v": "107.7",
+   "v": "108.2",
    "k": "Points per game",
    "rank": 28,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2154 points in 20 games"
+   "d": "2272 points in 21 games"
   },
   {
-   "v": "109.9",
+   "v": "109.7",
    "k": "Points allowed per game",
    "rank": 9,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2198 allowed"
+   "d": "2303 allowed"
   },
   {
-   "v": "-44",
+   "v": "-31",
    "k": "Point differential",
-   "rank": 20,
+   "rank": 19,
    "of": 30,
    "tie": false,
    "lowIsGood": false

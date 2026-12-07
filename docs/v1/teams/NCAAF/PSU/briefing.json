@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T01:52:45Z",
- "updatedLabel": "Sat, Dec 5, 2026 · 8:52 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "PSU",
   "name": "Penn State Nittany Lions",
@@ -13,7 +13,17 @@
  "record": "7-5",
  "divisionPlace": "T-9th in Big Ten (4-5 conference)",
  "streak": "W1",
- "nextGame": null,
+ "nextGame": {
+  "week": "Liberty Mutual Music City Bowl",
+  "opponent": "No. 24 Kentucky",
+  "opponentRecord": "8-4",
+  "home": false,
+  "kickoffISO": "2026-12-30T20:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "3:00 PM ET",
+  "venue": "Nissan Stadium",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "",
      "title": "Win, 27-26 at Maryland",
      "body": "Penn State beat Maryland 27-26 on the road (Sat, Nov 28). That puts them at 7-5, T-9th in Big Ten (4-5 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Kentucky",
+     "body": "Liberty Mutual Music City Bowl: vs. No. 24 Kentucky (8-4), Wed, Dec 30 at 3:00 PM ET, Nissan Stadium.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -282,9 +303,58 @@
    "date": "Sat, Nov 28",
    "result": "W",
    "score": "27-26"
+  },
+  {
+   "wk": "13",
+   "opp": "Kentucky",
+   "home": false,
+   "label": "Bowl",
+   "labelSpoken": "Liberty Mutual Music City Bowl",
+   "date": "Wed, Dec 30",
+   "time": "3:00 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Kentucky Wildcats",
+  "facts": [
+   [
+    "Game",
+    "Wed, Dec 30 · 3:00 PM ET · Nissan Stadium"
+   ],
+   [
+    "Record",
+    "8-4 · T-6th in SEC (5-4 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 24 in the Playoff Committee Rankings"
+   ],
+   [
+    "Last game",
+    "W 24-21 vs. Louisville"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "26.8 points per game (78th of 138)"
+   ],
+   [
+    "Defense",
+    "25.2 points allowed per game (74th of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "29.4",

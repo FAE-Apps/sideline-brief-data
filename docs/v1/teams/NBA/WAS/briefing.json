@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T07:51:00Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "WAS",
   "name": "Washington Wizards",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "7-15",
+ "record": "8-15",
  "divisionPlace": "12th in the Eastern Conference",
- "streak": "L4",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 23",
-  "opponent": "Knicks",
-  "opponentRecord": "12-10",
-  "home": false,
-  "kickoffISO": "2026-12-06T23:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "6:00 PM ET",
+  "week": "Game 24",
+  "opponent": "Pacers",
+  "opponentRecord": "8-14",
+  "home": true,
+  "kickoffISO": "2026-12-11T00:00:00Z",
+  "dateLabel": "Thu, Dec 10",
+  "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 121-125 at Heat",
-     "body": "The Wizards lost to the Heat 121-125 on the road (Thu, Dec 3). They are 7-15, 12th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Win, 115-112 at Knicks",
+     "body": "The Wizards beat the Knicks 115-112 on the road (Sun, Dec 6). They are 8-15, 12th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Knicks",
-     "body": "Game 23: at the Knicks (12-10), Sun, Dec 6 at 6:00 PM ET.",
+     "title": "Up next: vs. Pacers",
+     "body": "Game 24: vs. the Pacers (8-14), Thu, Dec 10 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -92,24 +92,24 @@
    "me": false
   },
   {
-   "team": "New York Knicks",
-   "abbr": "NYK",
-   "w": 12,
+   "team": "Orlando Magic",
+   "abbr": "ORL",
+   "w": 11,
    "l": 10,
    "me": false
   },
   {
-   "team": "Orlando Magic",
-   "abbr": "ORL",
-   "w": 10,
-   "l": 10,
+   "team": "New York Knicks",
+   "abbr": "NYK",
+   "w": 12,
+   "l": 11,
    "me": false
   },
   {
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
    "w": 10,
-   "l": 12,
+   "l": 13,
    "me": false
   },
   {
@@ -136,7 +136,7 @@
   {
    "team": "Washington Wizards",
    "abbr": "WAS",
-   "w": 7,
+   "w": 8,
    "l": 15,
    "me": true
   },
@@ -158,7 +158,7 @@
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 18,
+   "l": 19,
    "me": false
   }
  ],
@@ -390,8 +390,8 @@
    "label": "Gm 23",
    "labelSpoken": "Game 23",
    "date": "Sun, Dec 6",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "115-112"
   },
   {
    "wk": "24",
@@ -400,7 +400,8 @@
    "label": "Gm 24",
    "labelSpoken": "Game 24",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "25",
@@ -926,31 +927,31 @@
   }
  ],
  "scouting": {
-  "title": "New York Knicks",
+  "title": "Indiana Pacers",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 6:00 PM ET"
+    "Thu, Dec 10 · 7:00 PM ET"
    ],
    [
     "Record",
-    "12-10 · 6th in the Eastern Conference"
+    "8-14 · 11th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 103-114 at Bucks"
+    "W 127-119 at Hawks"
    ],
    [
     "Streak",
-    "L4"
+    "W2"
    ],
    [
     "Offense",
-    "109.4 points per game (26th of 30)"
+    "112.2 points per game (17th of 30)"
    ],
    [
     "Defense",
-    "106.1 points allowed per game (2nd of 30)"
+    "114.9 points allowed per game (20th of 30)"
    ]
   ],
   "keys": [],
@@ -963,27 +964,27 @@
  },
  "teamStats": [
   {
-   "v": "109.9",
+   "v": "110.1",
    "k": "Points per game",
    "rank": 24,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2417 points in 22 games"
+   "d": "2532 points in 23 games"
   },
   {
-   "v": "116.5",
+   "v": "116.3",
    "k": "Points allowed per game",
    "rank": 23,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2564 allowed"
+   "d": "2676 allowed"
   },
   {
-   "v": "-147",
+   "v": "-144",
    "k": "Point differential",
-   "rank": 24,
+   "rank": 25,
    "of": 30,
    "tie": false,
    "lowIsGood": false

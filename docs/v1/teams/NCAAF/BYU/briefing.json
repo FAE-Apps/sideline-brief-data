@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T07:51:00Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "BYU",
   "name": "BYU Cougars",
@@ -13,7 +13,17 @@
  "record": "10-2",
  "divisionPlace": "3rd in Big 12 (7-2 conference)",
  "streak": "W3",
- "nextGame": null,
+ "nextGame": {
+  "week": "College Football Playoff First Round Game",
+  "opponent": "No. 9 Indiana",
+  "opponentRecord": "11-2",
+  "home": true,
+  "kickoffISO": "2026-12-19T01:00:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "8:00 PM ET",
+  "venue": "LaVell Edwards Stadium",
+  "note": null
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "",
      "title": "Win, 42-10 vs. Cincinnati",
      "body": "BYU beat Cincinnati 42-10 at home (Sat, Nov 28). That puts them at 10-2, 3rd in Big 12 (7-2 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Indiana",
+     "body": "College Football Playoff First Round Game: vs. No. 9 Indiana (11-2), Fri, Dec 18 at 8:00 PM ET, LaVell Edwards Stadium.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -284,9 +305,58 @@
    "date": "Sat, Nov 28",
    "result": "W",
    "score": "42-10"
+  },
+  {
+   "wk": "13",
+   "opp": "Indiana",
+   "home": true,
+   "label": "Bowl",
+   "labelSpoken": "College Football Playoff First Round Game",
+   "date": "Fri, Dec 18",
+   "time": "8:00 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Indiana Hoosiers",
+  "facts": [
+   [
+    "Game",
+    "Fri, Dec 18 · 8:00 PM ET · LaVell Edwards Stadium"
+   ],
+   [
+    "Record",
+    "11-2 · T-1st in Big Ten (7-2 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 9 in the Playoff Committee Rankings"
+   ],
+   [
+    "Last game",
+    "W 31-21 vs. UCLA"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "31.9 points per game (34th of 138)"
+   ],
+   [
+    "Defense",
+    "14.4 points allowed per game (6th of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "31.7",

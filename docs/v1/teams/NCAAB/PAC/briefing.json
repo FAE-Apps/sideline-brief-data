@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "PAC",
   "name": "Pacific Tigers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
- "divisionPlace": "T-4th in WCC by overall record",
- "streak": "L1",
+ "record": "7-4",
+ "divisionPlace": "T-5th in WCC by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Stanford",
-  "opponentRecord": "6-4",
-  "home": false,
-  "kickoffISO": "2026-12-06T21:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Maples Pavilion",
+  "week": "Game 12",
+  "opponent": "Utah Valley",
+  "opponentRecord": "6-3",
+  "home": true,
+  "kickoffISO": "2026-12-12T22:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Alex G. Spanos Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 64-79 at Nevada",
-     "body": "Pacific lost to Nevada 64-79 on the road (Wed, Dec 2). That puts them at 7-3, T-4th in WCC by overall record.",
+     "tag": "new",
+     "title": "Loss, 49-62 at Stanford",
+     "body": "Pacific lost to Stanford 49-62 on the road (Sun, Dec 6). That puts them at 7-4, T-5th in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Stanford",
-     "body": "Game 11: at Stanford (6-4), Sun, Dec 6 at 4:00 PM ET, Maples Pavilion.",
+     "title": "Up next: vs. Utah Valley",
+     "body": "Game 12: vs. Utah Valley (6-3), Sat, Dec 12 at 5:00 PM ET, Alex G. Spanos Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "title": "Pacific Concludes Road Trip with Sunday Matinee at Stanford",
      "body": "From the Pacific athletics site · Sat, Dec 5. Tap the source to read it there.",
      "sources": [
@@ -127,18 +127,18 @@
    "me": false
   },
   {
-   "team": "Pacific Tigers",
-   "abbr": "PAC",
-   "w": 7,
-   "l": 3,
-   "me": true
-  },
-  {
    "team": "Seattle U Redhawks",
    "abbr": "SEA",
    "w": 7,
    "l": 3,
    "me": false
+  },
+  {
+   "team": "Pacific Tigers",
+   "abbr": "PAC",
+   "w": 7,
+   "l": 4,
+   "me": true
   },
   {
    "team": "Pepperdine Waves",
@@ -284,8 +284,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sun, Dec 6",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "49-62"
   },
   {
    "wk": "12",
@@ -294,7 +294,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -462,31 +463,31 @@
   }
  ],
  "scouting": {
-  "title": "Stanford Cardinal",
+  "title": "Utah Valley Wolverines",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 4:00 PM ET · Maples Pavilion"
+    "Sat, Dec 12 · 5:00 PM ET · Alex G. Spanos Center"
    ],
    [
     "Record",
-    "6-4 · 17th in ACC by overall record"
+    "6-3 · T-5th in Big West (1-1 conference)"
    ],
    [
     "Last game",
-    "L 72-75 at Texas A&M"
+    "W 86-59 vs. Sacramento State"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "73.9 points per game (252nd of 365)"
+    "79.8 points per game (140th of 365)"
    ],
    [
     "Defense",
-    "67.4 points allowed per game (75th of 365)"
+    "75.4 points allowed per game (251st of 365)"
    ]
   ],
   "keys": [],
@@ -499,29 +500,29 @@
  },
  "teamStats": [
   {
-   "v": "76.5",
+   "v": "74.0",
    "k": "Points per game",
-   "rank": 200,
+   "rank": 248,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "765 points in 10 games"
+   "d": "814 points in 11 games"
   },
   {
    "v": "61.8",
    "k": "Points allowed per game",
-   "rank": 17,
+   "rank": 15,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "618 allowed"
+   "d": "680 allowed"
   },
   {
-   "v": "+147",
+   "v": "+134",
    "k": "Point differential",
-   "rank": 45,
+   "rank": 59,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T07:51:00Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "HPU",
   "name": "High Point Panthers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-0",
+ "record": "11-0",
  "divisionPlace": "1st in Big South by overall record",
- "streak": "W10",
+ "streak": "W11",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "William Peace",
-  "opponentRecord": null,
+  "week": "Game 12",
+  "opponent": "Miami (OH)",
+  "opponentRecord": "7-1",
   "home": true,
-  "kickoffISO": "2026-12-06T19:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "2:00 PM ET",
+  "kickoffISO": "2026-12-12T18:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "1:00 PM ET",
   "venue": "Qubein Center",
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Win, 79-46 vs. Wagner",
-     "body": "High Point beat Wagner 79-46 at home (Fri, Dec 4). That puts them at 10-0, 1st in Big South by overall record.",
+     "title": "Win, 127-61 vs. William Peace",
+     "body": "High Point beat William Peace 127-61 at home (Sun, Dec 6). That puts them at 11-0, 1st in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. William Peace",
-     "body": "Game 11: vs. William Peace, Sun, Dec 6 at 2:00 PM ET, Qubein Center.",
+     "title": "Up next: vs. Miami (OH)",
+     "body": "Game 12: vs. Miami (OH) (7-1), Sat, Dec 12 at 1:00 PM ET, Qubein Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "HPU Extends Winning Streak to Longest Active in Nation",
+     "body": "From the High Point athletics site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "High Point athletics",
+       "url": "https://highpointpanthers.com/news/2026/12/6/mens-basketball-hpu-extends-winning-streak-to-longest-active-in-nation.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "HPU Becomes Second Team in Big South History to Start 10-0",
@@ -130,14 +141,14 @@
   {
    "team": "High Point Panthers",
    "abbr": "HPU",
-   "w": 10,
+   "w": 11,
    "l": 0,
    "me": true
   },
   {
    "team": "Longwood Lancers",
    "abbr": "LONG",
-   "w": 6,
+   "w": 7,
    "l": 4,
    "me": false
   },
@@ -156,17 +167,17 @@
    "me": false
   },
   {
+   "team": "UNC Asheville Bulldogs",
+   "abbr": "UNCA",
+   "w": 5,
+   "l": 6,
+   "me": false
+  },
+  {
    "team": "South Carolina Upstate Spartans",
    "abbr": "UPST",
    "w": 5,
    "l": 7,
-   "me": false
-  },
-  {
-   "team": "UNC Asheville Bulldogs",
-   "abbr": "UNCA",
-   "w": 4,
-   "l": 6,
    "me": false
   },
   {
@@ -299,8 +310,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sun, Dec 6",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "127-61"
   },
   {
    "wk": "12",
@@ -309,7 +320,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -489,32 +501,67 @@
    "time": "7:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Miami (OH) RedHawks",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 12 · 1:00 PM ET · Qubein Center"
+   ],
+   [
+    "Record",
+    "7-1 · T-3rd in MAC (1-1 conference)"
+   ],
+   [
+    "Last game",
+    "L 72-75 at Buffalo"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "83.0 points per game (75th of 365)"
+   ],
+   [
+    "Defense",
+    "73.4 points allowed per game (207th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "78.0",
+   "v": "82.5",
    "k": "Points per game",
-   "rank": 170,
+   "rank": 92,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "780 points in 10 games"
+   "d": "907 points in 11 games"
   },
   {
-   "v": "62.2",
+   "v": "62.1",
    "k": "Points allowed per game",
-   "rank": 19,
+   "rank": 17,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "622 allowed"
+   "d": "683 allowed"
   },
   {
-   "v": "+158",
+   "v": "+224",
    "k": "Point differential",
-   "rank": 40,
+   "rank": 10,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

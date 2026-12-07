@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T07:51:00Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:51 AM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "UCF",
   "name": "UCF Knights",
@@ -13,7 +13,17 @@
  "record": "6-6",
  "divisionPlace": "T-7th in Big 12 (4-5 conference)",
  "streak": "L1",
- "nextGame": null,
+ "nextGame": {
+  "week": "Cactus Bowl",
+  "opponent": "Minnesota",
+  "opponentRecord": "6-6",
+  "home": true,
+  "kickoffISO": "2026-12-27T00:30:00Z",
+  "dateLabel": "Sat, Dec 26",
+  "timeLabel": "7:30 PM ET",
+  "venue": "Mountain America Stadium",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "",
      "title": "Loss, 28-47 at Colorado",
      "body": "UCF lost to Colorado 28-47 on the road (Sat, Nov 28). That puts them at 6-6, T-7th in Big 12 (4-5 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Minnesota",
+     "body": "Cactus Bowl: vs. Minnesota (6-6), Sat, Dec 26 at 7:30 PM ET, Mountain America Stadium.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -268,9 +289,54 @@
    "date": "Sat, Nov 28",
    "result": "L",
    "score": "28-47"
+  },
+  {
+   "wk": "13",
+   "opp": "Minnesota",
+   "home": true,
+   "label": "Bowl",
+   "labelSpoken": "Cactus Bowl",
+   "date": "Sat, Dec 26",
+   "time": "7:30 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Minnesota Golden Gophers",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 26 · 7:30 PM ET · Mountain America Stadium"
+   ],
+   [
+    "Record",
+    "6-6 · T-9th in Big Ten (4-5 conference)"
+   ],
+   [
+    "Last game",
+    "L 5-28 at Wisconsin"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "21.8 points per game (108th of 138)"
+   ],
+   [
+    "Defense",
+    "23.8 points allowed per game (63rd of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "30.0",

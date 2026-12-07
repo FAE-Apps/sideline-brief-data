@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "STAN",
   "name": "Stanford Cardinal",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
- "divisionPlace": "17th in ACC by overall record",
- "streak": "L1",
+ "record": "7-4",
+ "divisionPlace": "16th in ACC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Pacific",
-  "opponentRecord": "7-3",
+  "week": "Game 12",
+  "opponent": "Northern Colorado",
+  "opponentRecord": "6-5",
   "home": true,
-  "kickoffISO": "2026-12-06T21:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "4:00 PM ET",
+  "kickoffISO": "2026-12-15T03:00:00Z",
+  "dateLabel": "Mon, Dec 14",
+  "timeLabel": "10:00 PM ET",
   "venue": "Maples Pavilion",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 72-75 at Texas A&M",
-     "body": "Stanford lost to Texas A&M 72-75 on the road (Wed, Dec 2). That puts them at 6-4, 17th in ACC by overall record.",
+     "tag": "new",
+     "title": "Win, 62-49 vs. Pacific",
+     "body": "Stanford beat Pacific 62-49 at home (Sun, Dec 6). That puts them at 7-4, 16th in ACC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Pacific",
-     "body": "Game 11: vs. Pacific (7-3), Sun, Dec 6 at 4:00 PM ET, Maples Pavilion.",
+     "title": "Up next: vs. Northern Colorado",
+     "body": "Game 12: vs. Northern Colorado (6-5), Mon, Dec 14 at 10:00 PM ET, Maples Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -150,35 +150,35 @@
   {
    "team": "Wake Forest Demon Deacons",
    "abbr": "WAKE",
-   "w": 6,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Georgia Tech Yellow Jackets",
-   "abbr": "GT",
-   "w": 6,
+   "w": 7,
    "l": 3,
    "me": false
   },
   {
    "team": "North Carolina Tar Heels",
    "abbr": "UNC",
-   "w": 5,
+   "w": 6,
    "l": 3,
    "me": false
   },
   {
    "team": "Stanford Cardinal",
    "abbr": "STAN",
-   "w": 6,
+   "w": 7,
    "l": 4,
    "me": true
   },
   {
+   "team": "Georgia Tech Yellow Jackets",
+   "abbr": "GT",
+   "w": 6,
+   "l": 4,
+   "me": false
+  },
+  {
    "team": "Clemson Tigers",
    "abbr": "CLEM",
-   "w": 4,
+   "w": 5,
    "l": 5,
    "me": false
   }
@@ -291,8 +291,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sun, Dec 6",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "62-49"
   },
   {
    "wk": "12",
@@ -301,7 +301,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Mon, Dec 14",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -484,31 +485,31 @@
   }
  ],
  "scouting": {
-  "title": "Pacific Tigers",
+  "title": "Northern Colorado Bears",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 4:00 PM ET · Maples Pavilion"
+    "Mon, Dec 14 · 10:00 PM ET · Maples Pavilion"
    ],
    [
     "Record",
-    "7-3 · T-4th in WCC by overall record"
+    "6-5 · T-1st in Big Sky (2-0 conference)"
    ],
    [
     "Last game",
-    "L 64-79 at Nevada"
+    "W 82-73 vs. Eastern Washington"
    ],
    [
     "Streak",
-    "L1"
+    "W2"
    ],
    [
     "Offense",
-    "76.5 points per game (200th of 365)"
+    "77.1 points per game (192nd of 365)"
    ],
    [
     "Defense",
-    "61.8 points allowed per game (17th of 365)"
+    "74.5 points allowed per game (228th of 365)"
    ]
   ],
   "keys": [],
@@ -521,29 +522,29 @@
  },
  "teamStats": [
   {
-   "v": "73.9",
+   "v": "72.8",
    "k": "Points per game",
-   "rank": 252,
+   "rank": 267,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "739 points in 10 games"
+   "d": "801 points in 11 games"
   },
   {
-   "v": "67.4",
+   "v": "65.7",
    "k": "Points allowed per game",
-   "rank": 75,
+   "rank": 49,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "674 allowed"
+   "d": "723 allowed"
   },
   {
-   "v": "+65",
+   "v": "+78",
    "k": "Point differential",
-   "rank": 158,
+   "rank": 140,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

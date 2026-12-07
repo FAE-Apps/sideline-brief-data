@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "UCLA",
   "name": "UCLA Bruins",
@@ -13,7 +13,17 @@
  "record": "10-3",
  "divisionPlace": "T-1st in Big Ten (7-2 conference)",
  "streak": "L3",
- "nextGame": null,
+ "nextGame": {
+  "week": "Old El Paso Sun Bowl",
+  "opponent": "SMU",
+  "opponentRecord": "7-5",
+  "home": true,
+  "kickoffISO": "2026-12-31T19:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Sun Bowl",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "new",
      "title": "Loss, 21-31 vs. Indiana",
      "body": "UCLA lost to No. 9 Indiana 21-31 on a neutral site (Sat, Dec 5). That puts them at 10-3, T-1st in Big Ten (7-2 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. SMU",
+     "body": "Old El Paso Sun Bowl: vs. SMU (7-5), Thu, Dec 31 at 2:00 PM ET, Sun Bowl.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -308,9 +329,54 @@
    "date": "Sat, Dec 5",
    "result": "L",
    "score": "21-31"
+  },
+  {
+   "wk": "14",
+   "opp": "SMU",
+   "home": true,
+   "label": "Bowl",
+   "labelSpoken": "Old El Paso Sun Bowl",
+   "date": "Thu, Dec 31",
+   "time": "2:00 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "SMU Mustangs",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 2:00 PM ET · Sun Bowl"
+   ],
+   [
+    "Record",
+    "7-5 · T-5th in ACC (5-4 conference)"
+   ],
+   [
+    "Last game",
+    "L 34-35 at Stanford"
+   ],
+   [
+    "Streak",
+    "L3"
+   ],
+   [
+    "Offense",
+    "31.4 points per game (39th of 138)"
+   ],
+   [
+    "Defense",
+    "26.2 points allowed per game (80th of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "28.5",

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "LR",
   "name": "Little Rock Trojans",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-5",
- "divisionPlace": "7th in UAC by overall record",
- "streak": "L1",
+ "record": "4-6",
+ "divisionPlace": "T-7th in UAC by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Arkansas State",
-  "opponentRecord": "8-2",
-  "home": false,
-  "kickoffISO": "2026-12-06T20:00:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "3:00 PM ET",
-  "venue": "First National Bank Arena",
+  "week": "Game 11",
+  "opponent": "Southern Illinois",
+  "opponentRecord": "4-5",
+  "home": true,
+  "kickoffISO": "2026-12-13T01:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Jack Stephens Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 59-73 at Jacksonville State",
-     "body": "Little Rock lost to Jacksonville State 59-73 on the road (Tue, Dec 1). That puts them at 4-5, 7th in UAC by overall record.",
+     "tag": "new",
+     "title": "Loss, 77-88 at Arkansas State",
+     "body": "Little Rock lost to Arkansas State 77-88 on the road (Sun, Dec 6). That puts them at 4-6, T-7th in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Arkansas State",
-     "body": "Game 10: at Arkansas State (8-2), Sun, Dec 6 at 3:00 PM ET, First National Bank Arena.",
+     "title": "Up next: vs. Southern Illinois",
+     "body": "Game 11: vs. Southern Illinois (4-5), Sat, Dec 12 at 8:00 PM ET, Jack Stephens Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -60,13 +60,6 @@
    "team": "UT Arlington Mavericks",
    "abbr": "UTA",
    "w": 6,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "North Alabama Lions",
-   "abbr": "UNA",
-   "w": 5,
    "l": 3,
    "me": false
   },
@@ -92,29 +85,36 @@
    "me": false
   },
   {
+   "team": "North Alabama Lions",
+   "abbr": "UNA",
+   "w": 5,
+   "l": 4,
+   "me": false
+  },
+  {
    "team": "Eastern Kentucky Colonels",
    "abbr": "EKU",
    "w": 5,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
    "team": "Little Rock Trojans",
    "abbr": "LR",
    "w": 4,
-   "l": 5,
-   "me": true
-  },
-  {
-   "team": "Austin Peay Governors",
-   "abbr": "APSU",
-   "w": 3,
    "l": 6,
-   "me": false
+   "me": true
   },
   {
    "team": "West Georgia Wolves",
    "abbr": "WGA",
+   "w": 4,
+   "l": 6,
+   "me": false
+  },
+  {
+   "team": "Austin Peay Governors",
+   "abbr": "APSU",
    "w": 3,
    "l": 6,
    "me": false
@@ -218,8 +218,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 6",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "77-88"
   },
   {
    "wk": "11",
@@ -228,7 +228,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -421,31 +422,31 @@
   }
  ],
  "scouting": {
-  "title": "Arkansas State Red Wolves",
+  "title": "Southern Illinois Salukis",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 3:00 PM ET · First National Bank Arena"
+    "Sat, Dec 12 · 8:00 PM ET · Jack Stephens Center"
    ],
    [
     "Record",
-    "8-2 · T-2nd in Sun Belt (0-0 conference)"
+    "4-5 · T-2nd in MVC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 89-69 vs. Missouri State"
+    "W 84-69 vs. Washington State"
    ],
    [
     "Streak",
-    "W7"
+    "W1"
    ],
    [
     "Offense",
-    "93.0 points per game (5th of 365)"
+    "81.2 points per game (110th of 365)"
    ],
    [
     "Defense",
-    "84.2 points allowed per game (349th of 365)"
+    "74.8 points allowed per game (235th of 365)"
    ]
   ],
   "keys": [],
@@ -458,27 +459,27 @@
  },
  "teamStats": [
   {
-   "v": "77.6",
+   "v": "77.5",
    "k": "Points per game",
-   "rank": 178,
+   "rank": 181,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "698 points in 9 games"
+   "d": "775 points in 10 games"
   },
   {
-   "v": "76.8",
+   "v": "77.9",
    "k": "Points allowed per game",
-   "rank": 272,
+   "rank": 297,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "691 allowed"
+   "d": "779 allowed"
   },
   {
-   "v": "+7",
+   "v": "-4",
    "k": "Point differential",
-   "rank": 248,
+   "rank": 263,
    "of": 365,
    "tie": false,
    "lowIsGood": false

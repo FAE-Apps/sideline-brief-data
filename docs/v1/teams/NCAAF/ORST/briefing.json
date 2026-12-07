@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T19:31:28Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 2:31 PM ET",
+ "updated": "2026-12-07T01:57:26Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "ORST",
   "name": "Oregon State Beavers",
@@ -13,7 +13,17 @@
  "record": "7-5",
  "divisionPlace": "4th in Pac-12 (4-3 conference)",
  "streak": "W2",
- "nextGame": null,
+ "nextGame": {
+  "week": "San Diego County Credit Union Poinsettia Bowl",
+  "opponent": "Stanford",
+  "opponentRecord": "7-5",
+  "home": true,
+  "kickoffISO": "2026-12-24T00:30:00Z",
+  "dateLabel": "Wed, Dec 23",
+  "timeLabel": "7:30 PM ET",
+  "venue": "Snapdragon Stadium",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "",
      "title": "Win, 38-10 at Fresno State",
      "body": "Oregon State beat Fresno State 38-10 on the road (Sat, Nov 28). That puts them at 7-5, 4th in Pac-12 (4-3 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Stanford",
+     "body": "San Diego County Credit Union Poinsettia Bowl: vs. Stanford (7-5), Wed, Dec 23 at 7:30 PM ET, Snapdragon Stadium.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -261,9 +282,54 @@
    "date": "Sat, Nov 28",
    "result": "W",
    "score": "38-10"
+  },
+  {
+   "wk": "13",
+   "opp": "Stanford",
+   "home": true,
+   "label": "Bowl",
+   "labelSpoken": "San Diego County Credit Union Poinsettia Bowl",
+   "date": "Wed, Dec 23",
+   "time": "7:30 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Stanford Cardinal",
+  "facts": [
+   [
+    "Game",
+    "Wed, Dec 23 · 7:30 PM ET · Snapdragon Stadium"
+   ],
+   [
+    "Record",
+    "7-5 · T-5th in ACC (5-4 conference)"
+   ],
+   [
+    "Last game",
+    "W 35-34 vs. SMU"
+   ],
+   [
+    "Streak",
+    "W3"
+   ],
+   [
+    "Offense",
+    "25.2 points per game (86th of 138)"
+   ],
+   [
+    "Defense",
+    "35.0 points allowed per game (135th of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "37.7",
