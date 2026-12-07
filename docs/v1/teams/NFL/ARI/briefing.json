@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T21:58:57Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 4:58 PM ET",
+ "updated": "2026-12-07T01:29:33Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:29 PM ET",
  "team": {
   "abbr": "ARI",
   "name": "Arizona Cardinals",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "3-9",
- "divisionPlace": "4th in NFC West (8 games back)",
- "streak": "L4",
+ "record": "4-9",
+ "divisionPlace": "4th in NFC West (7.5 games back)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Week 13",
-  "opponent": "Eagles",
-  "opponentRecord": "4-7",
+  "week": "Week 15",
+  "opponent": "Jets",
+  "opponentRecord": "4-8",
   "home": true,
-  "kickoffISO": "2026-12-06T21:05:00Z",
-  "dateLabel": "Sun, Dec 6",
+  "kickoffISO": "2026-12-20T21:05:00Z",
+  "dateLabel": "Sun, Dec 20",
   "timeLabel": "4:05 PM ET",
   "venue": "State Farm Stadium",
-  "line": "PHI -3.5 · O/U 38.5",
-  "moneyline": "PHI -209 · ARI +174"
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 17-27 vs. Commanders",
-     "body": "The Cardinals lost to the Commanders 17-27 at home in Week 12 (Sun, Nov 29). That puts them at 3-9, 4th in NFC West (8 games back).",
+     "tag": "new",
+     "title": "Win, 39-38 vs. Eagles",
+     "body": "The Cardinals beat the Eagles 39-38 at home in Week 13 (Sun, Dec 6). That puts them at 4-9, 4th in NFC West (7.5 games back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202611290crd.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612060crd.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Eagles",
-     "body": "Week 13: vs. the Philadelphia Eagles (4-7), Sun, Dec 6 at 4:05 PM ET, State Farm Stadium. Line: PHI -3.5 · O/U 38.5.",
+     "title": "Up next: vs. Jets",
+     "body": "Week 15: vs. the New York Jets (4-8), Sun, Dec 20 at 4:05 PM ET, State Farm Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -79,6 +79,17 @@
    "items": [
     {
      "tag": "new",
+     "title": "Cardinals Feeling The Brotherly Love After Dramatic Win Over Eagles",
+     "body": "From the Arizona Cardinals official site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Arizona Cardinals official site",
+       "url": "https://www.azcardinals.com/news/cardinals-feeling-the-brotherly-love-after-dramatic-win-over-eagles"
+      }
+     ]
+    },
+    {
+     "tag": "",
      "title": "3x3: Week 13 Cardinals vs Eagles",
      "body": "From the Arizona Cardinals official site · Sat, Dec 5. Tap the source to read it there.",
      "sources": [
@@ -153,17 +164,6 @@
        "url": "https://www.azcardinals.com/news/neon-trees-to-perform-special-halftime-show-at-cardinals-eagles-sunday"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Kedon Slovis Expected QB Starter For Cardinals With Carson Beck's Back Still An Issue",
-     "body": "From the Arizona Cardinals official site · Wed, Dec 2. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Arizona Cardinals official site",
-       "url": "https://www.azcardinals.com/news/kedon-slovis-expected-qb-starter-for-cardinals-with-carson-beck-s-back-still-an-issue"
-      }
-     ]
     }
    ]
   }
@@ -234,7 +234,7 @@
    "note": "Week 13 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 13 injury report (via nflverse).",
+ "injuryNote": "From the official Week 13 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "San Francisco 49ers",
@@ -260,7 +260,7 @@
   {
    "team": "Arizona Cardinals",
    "abbr": "ARI",
-   "w": 3,
+   "w": 4,
    "l": 9,
    "me": true
   }
@@ -367,8 +367,8 @@
    "opp": "Philadelphia Eagles",
    "home": true,
    "date": "Sun, Dec 6",
-   "time": "4:05 PM ET",
-   "next": true
+   "result": "W",
+   "score": "39-38"
   },
   {
    "wk": "14",
@@ -379,7 +379,8 @@
    "opp": "New York Jets",
    "home": true,
    "date": "Sun, Dec 20",
-   "time": "4:05 PM ET"
+   "time": "4:05 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -404,23 +405,19 @@
   }
  ],
  "scouting": {
-  "title": "Philadelphia Eagles",
+  "title": "New York Jets",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 4:05 PM ET · State Farm Stadium"
+    "Sun, Dec 20 · 4:05 PM ET · State Farm Stadium"
    ],
    [
     "Record",
-    "4-7 · 4th in NFC East (3 games back)"
-   ],
-   [
-    "Line",
-    "PHI -3.5 · O/U 38.5 · PHI -209 · ARI +174"
+    "4-8 · 3rd in AFC East (6 games back)"
    ],
    [
     "Last game",
-    "W 39-38 at Cowboys"
+    "W 23-12 at Dolphins"
    ],
    [
     "Streak",
@@ -428,15 +425,15 @@
    ],
    [
     "Offense",
-    "18.7 points per game (29th of 32)"
+    "20.3 points per game (22nd of 32)"
    ],
    [
     "Defense",
-    "25.0 points allowed per game (22nd of 32)"
+    "24.2 points allowed per game (20th of 32)"
    ],
    [
     "Injuries",
-    "Week 13: 3 ruled out (Jonathan Jones, Dallas Goedert, Marcus Epps)"
+    "Week 12: 2 ruled out (David Onyemata, Omar Cooper Jr.)"
    ]
   ],
   "keys": [],
@@ -446,32 +443,32 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Philadelphia Eagles official site",
-    "url": "https://www.philadelphiaeagles.com"
+    "name": "New York Jets official site",
+    "url": "https://www.newyorkjets.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "17.3",
+   "v": "19.0",
    "k": "Points per game",
-   "rank": 30,
+   "rank": 28,
    "of": 32,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "208 points in 12 games"
+   "d": "247 points in 13 games"
   },
   {
-   "v": "29.2",
+   "v": "29.8",
    "k": "Points allowed per game",
-   "rank": 31,
+   "rank": 32,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "350 allowed"
+   "d": "388 allowed"
   },
   {
-   "v": "-142",
+   "v": "-141",
    "k": "Point differential",
    "rank": 32,
    "of": 32,
@@ -479,15 +476,15 @@
    "lowIsGood": false
   },
   {
-   "v": "208.9",
+   "v": "217.1",
    "k": "Passing yards per game",
-   "rank": 23,
+   "rank": 22,
    "of": 32,
    "tie": false,
    "lowIsGood": false
   },
   {
-   "v": "98.7",
+   "v": "104.5",
    "k": "Rushing yards per game",
    "rank": 24,
    "of": 32,
@@ -497,27 +494,27 @@
  ],
  "playerStats": [
   {
-   "v": "354",
-   "k": "Minshew pass yds",
-   "d": "Gardner Minshew · 3 TD · 0 INT",
+   "v": "407",
+   "k": "Slovis pass yds",
+   "d": "Kedon Slovis · 4 TD · 2 INT",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "489",
+   "v": "630",
    "k": "Allgeier rush yds",
-   "d": "Tyler Allgeier · 122 car · 2 TD",
+   "d": "Tyler Allgeier · 151 car · 3 TD",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "756",
+   "v": "820",
    "k": "McBride rec yds",
-   "d": "Trey McBride · 93 rec · 6 TD",
+   "d": "Trey McBride · 96 rec · 7 TD",
    "rankNote": "Outside top 10"
   },
   {
    "v": "4",
    "k": "Sweat sacks",
-   "d": "Josh Sweat · 16 solo tackles",
+   "d": "Josh Sweat · 17 solo tackles",
    "rankNote": "Outside top 10"
   }
  ],

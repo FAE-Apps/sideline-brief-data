@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T21:58:57Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 4:58 PM ET",
+ "updated": "2026-12-07T01:29:33Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:29 PM ET",
  "team": {
   "abbr": "KC",
   "name": "Kansas City Chiefs",
@@ -11,7 +11,7 @@
  },
  "season": "2026",
  "record": "9-3",
- "divisionPlace": "1st in AFC West (leads by 0.5 games)",
+ "divisionPlace": "T-1st in AFC West",
  "streak": "W1",
  "nextGame": {
   "week": "Week 14",
@@ -22,17 +22,17 @@
   "dateLabel": "Sun, Dec 13",
   "timeLabel": "1:00 PM ET",
   "venue": "Paycor Stadium",
-  "line": null,
-  "moneyline": null
+  "line": "KC -1.5 · O/U 47.5",
+  "moneyline": "KC -122 · CIN +103"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "title": "Win, 17-10 at Rams",
-     "body": "The Chiefs beat the Rams 17-10 on the road in Week 13 (Thu, Dec 3). That puts them at 9-3, 1st in AFC West (leads by 0.5 games).",
+     "body": "The Chiefs beat the Rams 17-10 on the road in Week 13 (Thu, Dec 3). That puts them at 9-3, T-1st in AFC West.",
      "sources": [
       {
        "name": "Pro Football Reference box score",
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: at Bengals",
-     "body": "Week 14: at the Cincinnati Bengals (8-4), Sun, Dec 13 at 1:00 PM ET, Paycor Stadium.",
+     "body": "Week 14: at the Cincinnati Bengals (8-4), Sun, Dec 13 at 1:00 PM ET, Paycor Stadium. Line: KC -1.5 · O/U 47.5.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -213,18 +213,18 @@
  "injuryNote": "From the official Week 13 injury report (via nflverse). The Week 14 report starts with Wednesday's practice.",
  "standings": [
   {
+   "team": "Denver Broncos",
+   "abbr": "DEN",
+   "w": 9,
+   "l": 3,
+   "me": false
+  },
+  {
    "team": "Kansas City Chiefs",
    "abbr": "KC",
    "w": 9,
    "l": 3,
    "me": true
-  },
-  {
-   "team": "Denver Broncos",
-   "abbr": "DEN",
-   "w": 8,
-   "l": 3,
-   "me": false
   },
   {
    "team": "Las Vegas Raiders",
@@ -391,6 +391,10 @@
     "8-4 · 1st in AFC North (leads by 0.5 games)"
    ],
    [
+    "Line",
+    "KC -1.5 · O/U 47.5 · KC -122 · CIN +103"
+   ],
+   [
     "Last game",
     "L 10-27 at Browns"
    ],
@@ -404,7 +408,7 @@
    ],
    [
     "Defense",
-    "20.9 points allowed per game (11th of 32)"
+    "20.9 points allowed per game (12th of 32)"
    ],
    [
     "Injuries",
@@ -463,7 +467,7 @@
    "k": "Rushing yards per game",
    "rank": 9,
    "of": 32,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],
@@ -472,7 +476,7 @@
    "v": "3,198",
    "k": "Mahomes pass yds",
    "d": "Patrick Mahomes · 22 TD · 6 INT",
-   "rank": 3,
+   "rank": 7,
    "tie": false
   },
   {
@@ -492,7 +496,7 @@
    "v": "9",
    "k": "Karlaftis sacks",
    "d": "George Karlaftis · 20 solo tackles",
-   "rank": 7,
+   "rank": 10,
    "tie": true
   }
  ],

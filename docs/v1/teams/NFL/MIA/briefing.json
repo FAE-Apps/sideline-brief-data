@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T21:58:57Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 4:58 PM ET",
+ "updated": "2026-12-07T01:29:33Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:29 PM ET",
  "team": {
   "abbr": "MIA",
   "name": "Miami Dolphins",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "1-10",
+ "record": "1-11",
  "divisionPlace": "4th in AFC East (9 games back)",
- "streak": "L5",
+ "streak": "L6",
  "nextGame": {
-  "week": "Week 13",
-  "opponent": "Broncos",
-  "opponentRecord": "8-3",
-  "home": false,
-  "kickoffISO": "2026-12-06T21:05:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "4:05 PM ET",
-  "venue": "Empower Field at Mile High",
-  "line": "DEN -16.5 · O/U 37.5",
-  "moneyline": "MIA +1020 · DEN -1940"
+  "week": "Week 14",
+  "opponent": "Bears",
+  "opponentRecord": "10-2",
+  "home": true,
+  "kickoffISO": "2026-12-13T18:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Hard Rock Stadium",
+  "line": "CHI -16.5 · O/U 42.5",
+  "moneyline": "CHI -1560 · MIA +890"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 12-23 vs. Jets",
-     "body": "The Dolphins lost to the Jets 12-23 at home in Week 12 (Sun, Nov 29). That puts them at 1-10, 4th in AFC East (9 games back).",
+     "tag": "new",
+     "title": "Loss, 10-41 at Broncos",
+     "body": "The Dolphins lost to the Broncos 10-41 on the road in Week 13 (Sun, Dec 6). That puts them at 1-11, 4th in AFC East (9 games back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202611290mia.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612060den.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Broncos",
-     "body": "Week 13: at the Denver Broncos (8-3), Sun, Dec 6 at 4:05 PM ET, Empower Field at Mile High. Line: DEN -16.5 · O/U 37.5.",
+     "title": "Up next: vs. Bears",
+     "body": "Week 14: vs. the Chicago Bears (10-2), Sun, Dec 13 at 1:00 PM ET, Hard Rock Stadium. Line: CHI -16.5 · O/U 42.5.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -226,19 +226,19 @@
    "note": "Week 13 report · practice: Full Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 13 injury report (via nflverse).",
+ "injuryNote": "From the official Week 13 injury report (via nflverse). The Week 14 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "Buffalo Bills",
    "abbr": "BUF",
    "w": 10,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "New England Patriots",
    "abbr": "NE",
-   "w": 6,
+   "w": 7,
    "l": 5,
    "me": false
   },
@@ -253,7 +253,7 @@
    "team": "Miami Dolphins",
    "abbr": "MIA",
    "w": 1,
-   "l": 10,
+   "l": 11,
    "me": true
   }
  ],
@@ -355,15 +355,16 @@
    "opp": "Denver Broncos",
    "home": false,
    "date": "Sun, Dec 6",
-   "time": "4:05 PM ET",
-   "next": true
+   "result": "L",
+   "score": "10-41"
   },
   {
    "wk": "14",
    "opp": "Chicago Bears",
    "home": true,
    "date": "Sun, Dec 13",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -395,39 +396,39 @@
   }
  ],
  "scouting": {
-  "title": "Denver Broncos",
+  "title": "Chicago Bears",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 4:05 PM ET · Empower Field at Mile High"
+    "Sun, Dec 13 · 1:00 PM ET · Hard Rock Stadium"
    ],
    [
     "Record",
-    "8-3 · 2nd in AFC West (0.5 games back)"
+    "10-2 · 1st in NFC North (leads by 1 game)"
    ],
    [
     "Line",
-    "DEN -16.5 · O/U 37.5 · MIA +1020 · DEN -1940"
+    "CHI -16.5 · O/U 42.5 · CHI -1560 · MIA +890"
    ],
    [
     "Last game",
-    "L 5-27 at Steelers"
+    "W 27-9 vs. Jaguars"
    ],
    [
     "Streak",
-    "L1"
+    "W7"
    ],
    [
     "Offense",
-    "21.9 points per game (19th of 32)"
+    "27.3 points per game (6th of 32)"
    ],
    [
     "Defense",
-    "21.5 points allowed per game (12th of 32)"
+    "20.1 points allowed per game (7th of 32)"
    ],
    [
     "Injuries",
-    "Week 13: 1 ruled out (Caleb Lohner)"
+    "Week 13: 1 ruled out (Colston Loveland)"
    ]
   ],
   "keys": [],
@@ -437,50 +438,50 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Denver Broncos official site",
-    "url": "https://www.denverbroncos.com"
+    "name": "Chicago Bears official site",
+    "url": "https://www.chicagobears.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "15.4",
+   "v": "14.9",
    "k": "Points per game",
    "rank": 32,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "169 points in 11 games"
+   "d": "179 points in 12 games"
   },
   {
-   "v": "24.8",
+   "v": "26.2",
    "k": "Points allowed per game",
-   "rank": 21,
+   "rank": 23,
    "of": 32,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "273 allowed"
+   "d": "314 allowed"
   },
   {
-   "v": "-104",
+   "v": "-135",
    "k": "Point differential",
-   "rank": 30,
+   "rank": 31,
    "of": 32,
    "tie": false,
    "lowIsGood": false
   },
   {
-   "v": "182.3",
+   "v": "180.6",
    "k": "Passing yards per game",
-   "rank": 30,
+   "rank": 31,
    "of": 32,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   },
   {
-   "v": "108.5",
+   "v": "103.8",
    "k": "Rushing yards per game",
-   "rank": 20,
+   "rank": 25,
    "of": 32,
    "tie": false,
    "lowIsGood": false
@@ -494,21 +495,21 @@
    "rankNote": "Outside top 10"
   },
   {
-   "v": "673",
+   "v": "705",
    "k": "II rush yds",
-   "d": "Ollie Gordon II · 154 car · 4 TD",
+   "d": "Ollie Gordon II · 161 car · 4 TD",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "446",
+   "v": "516",
    "k": "Douglas rec yds",
-   "d": "Caleb Douglas · 27 rec · 2 TD",
+   "d": "Caleb Douglas · 31 rec · 2 TD",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "5",
+   "v": "6",
    "k": "Robinson sacks",
-   "d": "Chop Robinson · 15 solo tackles",
+   "d": "Chop Robinson · 19 solo tackles",
    "rankNote": "Outside top 10"
   }
  ],

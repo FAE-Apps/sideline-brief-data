@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T21:58:57Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 4:58 PM ET",
+ "updated": "2026-12-07T01:29:33Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:29 PM ET",
  "team": {
   "abbr": "TEN",
   "name": "Tennessee Titans",
@@ -22,8 +22,8 @@
   "dateLabel": "Sun, Dec 13",
   "timeLabel": "1:00 PM ET",
   "venue": "Ford Field",
-  "line": null,
-  "moneyline": null
+  "line": "DET -9.5 · O/U 54.5",
+  "moneyline": "TEN +405 · DET -534"
  },
  "briefing": [
   {
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: at Lions",
-     "body": "Week 14: at the Detroit Lions (9-3), Sun, Dec 13 at 1:00 PM ET, Ford Field.",
+     "body": "Week 14: at the Detroit Lions (9-3), Sun, Dec 13 at 1:00 PM ET, Ford Field. Line: DET -9.5 · O/U 54.5.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -77,6 +77,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Six Things That Stood Out for the Titans in Sunday's 27-20 Win Over the Commanders",
+     "body": "From the Tennessee Titans official site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Tennessee Titans official site",
+       "url": "https://www.tennesseetitans.com/news/six-things-that-stood-out-for-the-titans-in-sunday-s-27-20-win-over-the-commanders"
+      }
+     ]
+    },
     {
      "tag": "new",
      "title": "Titans Beat Commanders 27-20 to Get Second Win of Season",
@@ -151,17 +162,6 @@
       {
        "name": "Tennessee Titans official site",
        "url": "https://www.tennesseetitans.com/news/quick-hits-on-the-titans-from-thursday-of-commanders-week-x1054"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "Some Interesting Numbers and Nuggets on Titans QB Cam Ward",
-     "body": "From the Tennessee Titans official site · Thu, Dec 3. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Tennessee Titans official site",
-       "url": "https://www.tennesseetitans.com/news/some-interesting-numbers-and-nuggets-on-titans-qb-cam-ward"
       }
      ]
     }
@@ -420,7 +420,11 @@
    ],
    [
     "Record",
-    "9-3 · 2nd in NFC North (1 game back)"
+    "9-3 · T-2nd in NFC North (1 game back)"
+   ],
+   [
+    "Line",
+    "DET -9.5 · O/U 54.5 · TEN +405 · DET -534"
    ],
    [
     "Last game",
@@ -483,17 +487,17 @@
    "lowIsGood": false
   },
   {
-   "v": "201.4",
+   "v": "208.3",
    "k": "Passing yards per game",
-   "rank": 25,
+   "rank": 24,
    "of": 32,
    "tie": false,
    "lowIsGood": false
   },
   {
-   "v": "104.5",
+   "v": "105.5",
    "k": "Rushing yards per game",
-   "rank": 23,
+   "rank": 22,
    "of": 32,
    "tie": false,
    "lowIsGood": false
@@ -501,28 +505,30 @@
  ],
  "playerStats": [
   {
-   "v": "2,215",
+   "v": "2,500",
    "k": "Ward pass yds",
-   "d": "Cam Ward · 11 TD · 6 INT",
+   "d": "Cam Ward · 13 TD · 6 INT",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "813",
+   "v": "918",
    "k": "Pollard rush yds",
-   "d": "Tony Pollard · 183 car · 6 TD",
-   "rankNote": "Outside top 10"
+   "d": "Tony Pollard · 220 car · 6 TD",
+   "rank": 7,
+   "tie": false
   },
   {
-   "v": "612",
+   "v": "799",
    "k": "Tate rec yds",
-   "d": "Carnell Tate · 44 rec · 2 TD",
+   "d": "Carnell Tate · 50 rec · 3 TD",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "8.5",
+   "v": "9.5",
    "k": "Martin sacks",
-   "d": "Jacob Martin · 14 solo tackles",
-   "rankNote": "Outside top 10"
+   "d": "Jacob Martin · 15 solo tackles",
+   "rank": 9,
+   "tie": false
   }
  ],
  "statsNote": "Regular season stats and ranks through Week 13.",

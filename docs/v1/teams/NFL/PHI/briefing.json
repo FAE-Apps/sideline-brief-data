@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T21:58:57Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 4:58 PM ET",
+ "updated": "2026-12-07T01:29:33Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:29 PM ET",
  "team": {
   "abbr": "PHI",
   "name": "Philadelphia Eagles",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "4-7",
- "divisionPlace": "4th in NFC East (3 games back)",
- "streak": "W2",
+ "record": "4-8",
+ "divisionPlace": "4th in NFC East (3.5 games back)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Week 13",
-  "opponent": "Cardinals",
+  "week": "Week 14",
+  "opponent": "Colts",
   "opponentRecord": "3-9",
-  "home": false,
-  "kickoffISO": "2026-12-06T21:05:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "4:05 PM ET",
-  "venue": "State Farm Stadium",
-  "line": "PHI -3.5 · O/U 38.5",
-  "moneyline": "PHI -209 · ARI +174"
+  "home": true,
+  "kickoffISO": "2026-12-13T18:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Lincoln Financial Field",
+  "line": "PHI -4.5 · O/U 42.5",
+  "moneyline": "IND +184 · PHI -221"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 39-38 at Cowboys",
-     "body": "The Eagles beat the Cowboys 39-38 on the road in Week 12 (Thu, Nov 26). That puts them at 4-7, 4th in NFC East (3 games back).",
+     "tag": "new",
+     "title": "Loss, 38-39 at Cardinals",
+     "body": "The Eagles lost to the Cardinals 38-39 on the road in Week 13 (Sun, Dec 6). That puts them at 4-8, 4th in NFC East (3.5 games back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202611260dal.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612060crd.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Cardinals",
-     "body": "Week 13: at the Arizona Cardinals (3-9), Sun, Dec 6 at 4:05 PM ET, State Farm Stadium. Line: PHI -3.5 · O/U 38.5.",
+     "title": "Up next: vs. Colts",
+     "body": "Week 14: vs. the Indianapolis Colts (3-9), Sun, Dec 13 at 1:00 PM ET, Lincoln Financial Field. Line: PHI -4.5 · O/U 42.5.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -79,7 +79,7 @@
    "items": [
     {
      "tag": "new",
-     "title": "Live Updates: Eagles at Cardinals",
+     "title": "Game Recap: Cardinals 39, Eagles 38",
      "body": "From the Philadelphia Eagles official site · Sun, Dec 6. Tap the source to read it there.",
      "sources": [
       {
@@ -218,7 +218,7 @@
    "note": "Week 13 report · practice: Full Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 13 injury report (via nflverse).",
+ "injuryNote": "From the official Week 13 injury report (via nflverse). The Week 14 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "New York Giants",
@@ -247,7 +247,7 @@
    "team": "Philadelphia Eagles",
    "abbr": "PHI",
    "w": 4,
-   "l": 7,
+   "l": 8,
    "me": true
   }
  ],
@@ -349,15 +349,16 @@
    "opp": "Arizona Cardinals",
    "home": false,
    "date": "Sun, Dec 6",
-   "time": "4:05 PM ET",
-   "next": true
+   "result": "L",
+   "score": "38-39"
   },
   {
    "wk": "14",
    "opp": "Indianapolis Colts",
    "home": true,
    "date": "Sun, Dec 13",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -389,39 +390,39 @@
   }
  ],
  "scouting": {
-  "title": "Arizona Cardinals",
+  "title": "Indianapolis Colts",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 4:05 PM ET · State Farm Stadium"
+    "Sun, Dec 13 · 1:00 PM ET · Lincoln Financial Field"
    ],
    [
     "Record",
-    "3-9 · 4th in NFC West (8 games back)"
+    "3-9 · 3rd in AFC South (5 games back)"
    ],
    [
     "Line",
-    "PHI -3.5 · O/U 38.5 · PHI -209 · ARI +174"
+    "PHI -4.5 · O/U 42.5 · IND +184 · PHI -221"
    ],
    [
     "Last game",
-    "L 17-27 vs. Commanders"
+    "L 30-34 vs. Giants"
    ],
    [
     "Streak",
-    "L4"
+    "L2"
    ],
    [
     "Offense",
-    "17.3 points per game (30th of 32)"
+    "20.1 points per game (27th of 32)"
    ],
    [
     "Defense",
-    "29.2 points allowed per game (31st of 32)"
+    "27.6 points allowed per game (28th of 32)"
    ],
    [
     "Injuries",
-    "Week 13: 4 ruled out (Bam Knight, Cody Simon, Jeremiyah Love…)"
+    "Week 12: 5 ruled out (Charvarius Ward, Jerry Tillery, Will Mallory…)"
    ]
   ],
   "keys": [],
@@ -431,32 +432,32 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Arizona Cardinals official site",
-    "url": "https://www.azcardinals.com"
+    "name": "Indianapolis Colts official site",
+    "url": "https://www.colts.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "18.7",
+   "v": "20.3",
    "k": "Points per game",
-   "rank": 29,
-   "of": 32,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "206 points in 11 games"
-  },
-  {
-   "v": "25.0",
-   "k": "Points allowed per game",
    "rank": 22,
    "of": 32,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "275 allowed"
+   "tie": true,
+   "lowIsGood": false,
+   "d": "244 points in 12 games"
   },
   {
-   "v": "-69",
+   "v": "26.2",
+   "k": "Points allowed per game",
+   "rank": 23,
+   "of": 32,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "314 allowed"
+  },
+  {
+   "v": "-70",
    "k": "Point differential",
    "rank": 26,
    "of": 32,
@@ -464,15 +465,15 @@
    "lowIsGood": false
   },
   {
-   "v": "201.1",
+   "v": "197.2",
    "k": "Passing yards per game",
-   "rank": 26,
+   "rank": 28,
    "of": 32,
    "tie": false,
    "lowIsGood": false
   },
   {
-   "v": "86.9",
+   "v": "90.2",
    "k": "Rushing yards per game",
    "rank": 29,
    "of": 32,
@@ -488,21 +489,21 @@
    "rankNote": "Outside top 10"
   },
   {
-   "v": "378",
+   "v": "478",
    "k": "Barkley rush yds",
-   "d": "Saquon Barkley · 91 car · 4 TD",
+   "d": "Saquon Barkley · 104 car · 6 TD",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "551",
+   "v": "611",
    "k": "Smith rec yds",
-   "d": "DeVonta Smith · 42 rec · 4 TD",
+   "d": "DeVonta Smith · 46 rec · 5 TD",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "6",
-   "k": "Carter sacks",
-   "d": "Jalen Carter · 14 solo tackles",
+   "v": "8",
+   "k": "Smith sacks",
+   "d": "Nolan Smith · 16 solo tackles",
    "rankNote": "Outside top 10"
   }
  ],

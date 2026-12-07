@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T21:58:57Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 4:58 PM ET",
+ "updated": "2026-12-07T01:29:33Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:29 PM ET",
  "team": {
   "abbr": "DEN",
   "name": "Denver Broncos",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "8-3",
- "divisionPlace": "2nd in AFC West (0.5 games back)",
- "streak": "L1",
+ "record": "9-3",
+ "divisionPlace": "T-1st in AFC West",
+ "streak": "W1",
  "nextGame": {
-  "week": "Week 13",
-  "opponent": "Dolphins",
-  "opponentRecord": "1-10",
-  "home": true,
-  "kickoffISO": "2026-12-06T21:05:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "4:05 PM ET",
-  "venue": "Empower Field at Mile High",
-  "line": "DEN -16.5 · O/U 37.5",
-  "moneyline": "MIA +1020 · DEN -1940"
+  "week": "Week 14",
+  "opponent": "Jets",
+  "opponentRecord": "4-8",
+  "home": false,
+  "kickoffISO": "2026-12-13T18:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "1:00 PM ET",
+  "venue": "MetLife Stadium",
+  "line": "DEN -3.5 · O/U 41.5",
+  "moneyline": "DEN -199 · NYJ +167"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 5-27 at Steelers",
-     "body": "The Broncos lost to the Steelers 5-27 on the road in Week 12 (Fri, Nov 27). That puts them at 8-3, 2nd in AFC West (0.5 games back).",
+     "tag": "new",
+     "title": "Win, 41-10 vs. Dolphins",
+     "body": "The Broncos beat the Dolphins 41-10 at home in Week 13 (Sun, Dec 6). That puts them at 9-3, T-1st in AFC West.",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202611270pit.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612060den.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Dolphins",
-     "body": "Week 13: vs. the Miami Dolphins (1-10), Sun, Dec 6 at 4:05 PM ET, Empower Field at Mile High. Line: DEN -16.5 · O/U 37.5.",
+     "title": "Up next: at Jets",
+     "body": "Week 14: at the New York Jets (4-8), Sun, Dec 13 at 1:00 PM ET, MetLife Stadium. Line: DEN -3.5 · O/U 41.5.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -77,6 +77,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Cover 4: In emotional win, Broncos post season-best marks in 41-10 victory over Miami Dolphins",
+     "body": "From the Denver Broncos official site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Denver Broncos official site",
+       "url": "https://www.denverbroncos.com/news/cover-4-in-emotional-win-broncos-post-season-best-marks-in-41-10-victory-over-miami-dolphins"
+      }
+     ]
+    },
     {
      "tag": "new",
      "title": "LIVE in-game blog: Broncos vs. Dolphins",
@@ -153,17 +164,6 @@
        "url": "https://www.denverbroncos.com/news/injuryreport/injury-report-rb-rj-harvey-listed-as-questionable-for-broncos-week-13-game-vs-dolphins"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Broncos sign CB Ja'Quan McMillian to 4-year contract extension",
-     "body": "From the Denver Broncos official site · Fri, Dec 4. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Denver Broncos official site",
-       "url": "https://www.denverbroncos.com/news/broncos-sign-cb-ja-quan-mcmillian-to-4-year-contract-extension"
-      }
-     ]
     }
    ]
   }
@@ -186,21 +186,21 @@
    "note": "Week 13 report · practice: Full Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 13 injury report (via nflverse).",
+ "injuryNote": "From the official Week 13 injury report (via nflverse). The Week 14 report starts with Wednesday's practice.",
  "standings": [
+  {
+   "team": "Denver Broncos",
+   "abbr": "DEN",
+   "w": 9,
+   "l": 3,
+   "me": true
+  },
   {
    "team": "Kansas City Chiefs",
    "abbr": "KC",
    "w": 9,
    "l": 3,
    "me": false
-  },
-  {
-   "team": "Denver Broncos",
-   "abbr": "DEN",
-   "w": 8,
-   "l": 3,
-   "me": true
   },
   {
    "team": "Las Vegas Raiders",
@@ -315,15 +315,16 @@
    "opp": "Miami Dolphins",
    "home": true,
    "date": "Sun, Dec 6",
-   "time": "4:05 PM ET",
-   "next": true
+   "result": "W",
+   "score": "41-10"
   },
   {
    "wk": "14",
    "opp": "New York Jets",
    "home": false,
    "date": "Sun, Dec 13",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -355,39 +356,39 @@
   }
  ],
  "scouting": {
-  "title": "Miami Dolphins",
+  "title": "New York Jets",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 4:05 PM ET · Empower Field at Mile High"
+    "Sun, Dec 13 · 1:00 PM ET · MetLife Stadium"
    ],
    [
     "Record",
-    "1-10 · 4th in AFC East (9 games back)"
+    "4-8 · 3rd in AFC East (6 games back)"
    ],
    [
     "Line",
-    "DEN -16.5 · O/U 37.5 · MIA +1020 · DEN -1940"
+    "DEN -3.5 · O/U 41.5 · DEN -199 · NYJ +167"
    ],
    [
     "Last game",
-    "L 12-23 vs. Jets"
+    "W 23-12 at Dolphins"
    ],
    [
     "Streak",
-    "L5"
+    "W2"
    ],
    [
     "Offense",
-    "15.4 points per game (32nd of 32)"
+    "20.3 points per game (22nd of 32)"
    ],
    [
     "Defense",
-    "24.8 points allowed per game (21st of 32)"
+    "24.2 points allowed per game (20th of 32)"
    ],
    [
     "Injuries",
-    "Week 13: 3 ruled out (Bradley Pinion, Austin Jackson, Jared Wayne)"
+    "Week 12: 2 ruled out (David Onyemata, Omar Cooper Jr.)"
    ]
   ],
   "keys": [],
@@ -397,40 +398,40 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Miami Dolphins official site",
-    "url": "https://www.miamidolphins.com"
+    "name": "New York Jets official site",
+    "url": "https://www.newyorkjets.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "21.9",
+   "v": "23.5",
    "k": "Points per game",
-   "rank": 19,
+   "rank": 14,
    "of": 32,
    "tie": true,
    "lowIsGood": false,
-   "d": "241 points in 11 games"
+   "d": "282 points in 12 games"
   },
   {
-   "v": "21.5",
+   "v": "20.6",
    "k": "Points allowed per game",
-   "rank": 12,
+   "rank": 11,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "237 allowed"
+   "d": "247 allowed"
   },
   {
-   "v": "+4",
+   "v": "+35",
    "k": "Point differential",
-   "rank": 16,
+   "rank": 12,
    "of": 32,
    "tie": true,
    "lowIsGood": false
   },
   {
-   "v": "193.1",
+   "v": "199.7",
    "k": "Passing yards per game",
    "rank": 27,
    "of": 32,
@@ -438,9 +439,9 @@
    "lowIsGood": false
   },
   {
-   "v": "93.5",
+   "v": "96.8",
    "k": "Rushing yards per game",
-   "rank": 26,
+   "rank": 27,
    "of": 32,
    "tie": false,
    "lowIsGood": false
@@ -448,27 +449,27 @@
  ],
  "playerStats": [
   {
-   "v": "2,124",
+   "v": "2,382",
    "k": "Nix pass yds",
-   "d": "Bo Nix · 12 TD · 7 INT",
+   "d": "Bo Nix · 15 TD · 7 INT",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "328",
+   "v": "418",
    "k": "Coleman rush yds",
-   "d": "Jonah Coleman · 86 car · 6 TD",
+   "d": "Jonah Coleman · 104 car · 7 TD",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "451",
+   "v": "495",
    "k": "Waddle rec yds",
-   "d": "Jaylen Waddle · 38 rec · 2 TD",
+   "d": "Jaylen Waddle · 43 rec · 2 TD",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "6",
+   "v": "7",
    "k": "Bonitto sacks",
-   "d": "Nik Bonitto · 17 solo tackles",
+   "d": "Nik Bonitto · 18 solo tackles",
    "rankNote": "Outside top 10"
   }
  ],

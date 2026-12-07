@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-06T21:58:57Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 4:58 PM ET",
+ "updated": "2026-12-07T01:29:33Z",
+ "updatedLabel": "Sun, Dec 6, 2026 · 8:29 PM ET",
  "team": {
   "abbr": "NE",
   "name": "New England Patriots",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "6-5",
- "divisionPlace": "2nd in AFC East (4 games back)",
- "streak": "W1",
+ "record": "7-5",
+ "divisionPlace": "2nd in AFC East (3 games back)",
+ "streak": "W2",
  "nextGame": {
-  "week": "Week 13",
-  "opponent": "Bills",
-  "opponentRecord": "10-1",
+  "week": "Week 14",
+  "opponent": "Vikings",
+  "opponentRecord": "9-3",
   "home": true,
-  "kickoffISO": "2026-12-06T21:25:00Z",
-  "dateLabel": "Sun, Dec 6",
-  "timeLabel": "4:25 PM ET",
+  "kickoffISO": "2026-12-11T01:15:00Z",
+  "dateLabel": "Thu, Dec 10",
+  "timeLabel": "8:15 PM ET",
   "venue": "Gillette Stadium",
-  "line": "BUF -8.5 · O/U 44.5",
-  "moneyline": "BUF -462 · NE +358"
+  "line": "MIN -5.5 · O/U 39.5",
+  "moneyline": "MIN -243 · NE +201"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 35-10 at Chargers",
-     "body": "The Patriots beat the Chargers 35-10 on the road in Week 12 (Sun, Nov 29). That puts them at 6-5, 2nd in AFC East (4 games back).",
+     "tag": "new",
+     "title": "Win, 26-24 vs. Bills",
+     "body": "The Patriots beat the Bills 26-24 at home in Week 13 (Sun, Dec 6). That puts them at 7-5, 2nd in AFC East (3 games back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202611290sdg.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612060nwe.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bills",
-     "body": "Week 13: vs. the Buffalo Bills (10-1), Sun, Dec 6 at 4:25 PM ET, Gillette Stadium. Line: BUF -8.5 · O/U 44.5.",
+     "title": "Up next: vs. Vikings",
+     "body": "Week 14: vs. the Minnesota Vikings (9-3), Thu, Dec 10 at 8:15 PM ET, Gillette Stadium. Line: MIN -5.5 · O/U 39.5.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -77,6 +77,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Gamebook: Bills at Patriots Week 13",
+     "body": "From the New England Patriots official site · Sun, Dec 6. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "New England Patriots official site",
+       "url": "https://www.patriots.com/news/gamebook-bills-at-patriots-week-13"
+      }
+     ]
+    },
     {
      "tag": "new",
      "title": "Week 13 Inactives: Bills at Patriots",
@@ -118,17 +129,6 @@
       {
        "name": "New England Patriots official site",
        "url": "https://www.patriots.com/news/caleb-lomu-to-honor-his-mother-s-story-of-strength-and-survival-through-my-cause-my-cleats"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "Roster Analysis: Patriots activate WR Romeo Doubs from injured reserve for Sunday's game vs. the Bills",
-     "body": "From the New England Patriots official site · Sat, Dec 5. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "New England Patriots official site",
-       "url": "https://www.patriots.com/news/roster-analysis-patriots-activate-wr-romeo-doubs-from-injured-reserve-for-sunday-s-game-vs-the-bills"
       }
      ]
     }
@@ -217,19 +217,19 @@
    "note": "Week 13 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 13 injury report (via nflverse).",
+ "injuryNote": "From the official Week 13 injury report (via nflverse). The Week 14 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "Buffalo Bills",
    "abbr": "BUF",
    "w": 10,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "New England Patriots",
    "abbr": "NE",
-   "w": 6,
+   "w": 7,
    "l": 5,
    "me": true
   },
@@ -244,7 +244,7 @@
    "team": "Miami Dolphins",
    "abbr": "MIA",
    "w": 1,
-   "l": 10,
+   "l": 11,
    "me": false
   }
  ],
@@ -346,15 +346,16 @@
    "opp": "Buffalo Bills",
    "home": true,
    "date": "Sun, Dec 6",
-   "time": "4:25 PM ET",
-   "next": true
+   "result": "W",
+   "score": "26-24"
   },
   {
    "wk": "14",
    "opp": "Minnesota Vikings",
    "home": true,
    "date": "Thu, Dec 10",
-   "time": "8:15 PM ET"
+   "time": "8:15 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -386,39 +387,39 @@
   }
  ],
  "scouting": {
-  "title": "Buffalo Bills",
+  "title": "Minnesota Vikings",
   "facts": [
    [
     "Game",
-    "Sun, Dec 6 · 4:25 PM ET · Gillette Stadium"
+    "Thu, Dec 10 · 8:15 PM ET · Gillette Stadium"
    ],
    [
     "Record",
-    "10-1 · 1st in AFC East (leads by 4 games)"
+    "9-3 · T-2nd in NFC North (1 game back)"
    ],
    [
     "Line",
-    "BUF -8.5 · O/U 44.5 · BUF -462 · NE +358"
+    "MIN -5.5 · O/U 39.5 · MIN -243 · NE +201"
    ],
    [
     "Last game",
-    "W 13-10 vs. Chiefs"
+    "W 30-17 vs. Panthers"
    ],
    [
     "Streak",
-    "W7"
+    "W2"
    ],
    [
     "Offense",
-    "29.6 points per game (3rd of 32)"
+    "20.3 points per game (22nd of 32)"
    ],
    [
     "Defense",
-    "19.8 points allowed per game (7th of 32)"
+    "16.0 points allowed per game (2nd of 32)"
    ],
    [
     "Injuries",
-    "Week 13: 0 ruled out"
+    "Week 13: 2 ruled out (Blake Cashman, Isaiah Rodgers)"
    ]
   ],
   "keys": [],
@@ -428,48 +429,48 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Buffalo Bills official site",
-    "url": "https://www.buffalobills.com"
+    "name": "Minnesota Vikings official site",
+    "url": "https://www.vikings.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "23.3",
+   "v": "23.5",
    "k": "Points per game",
    "rank": 14,
    "of": 32,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "256 points in 11 games"
+   "d": "282 points in 12 games"
   },
   {
-   "v": "22.9",
+   "v": "23.0",
    "k": "Points allowed per game",
    "rank": 17,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "252 allowed"
+   "d": "276 allowed"
   },
   {
-   "v": "+4",
+   "v": "+6",
    "k": "Point differential",
-   "rank": 16,
+   "rank": 15,
    "of": 32,
    "tie": true,
    "lowIsGood": false
   },
   {
-   "v": "242.4",
+   "v": "244.2",
    "k": "Passing yards per game",
-   "rank": 13,
+   "rank": 12,
    "of": 32,
    "tie": false,
    "lowIsGood": false
   },
   {
-   "v": "117.5",
+   "v": "119.2",
    "k": "Rushing yards per game",
    "rank": 12,
    "of": 32,
@@ -485,15 +486,15 @@
    "rankNote": "Outside top 10"
   },
   {
-   "v": "512",
+   "v": "604",
    "k": "Stevenson rush yds",
-   "d": "Rhamondre Stevenson · 126 car · 5 TD",
+   "d": "Rhamondre Stevenson · 143 car · 5 TD",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "456",
+   "v": "532",
    "k": "Douglas rec yds",
-   "d": "DeMario Douglas · 34 rec · 4 TD",
+   "d": "DeMario Douglas · 39 rec · 4 TD",
    "rankNote": "Outside top 10"
   },
   {
