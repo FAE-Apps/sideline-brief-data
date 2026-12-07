@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-07T08:18:13Z",
- "updatedLabel": "Mon, Dec 7, 2026 · 3:18 AM ET",
+ "updated": "2026-12-07T20:03:44Z",
+ "updatedLabel": "Mon, Dec 7, 2026 · 3:03 PM ET",
  "team": {
   "abbr": "WCU",
   "name": "Western Carolina Catamounts",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-5",
+ "record": "6-5",
  "divisionPlace": "T-1st in SoCon (1-0 conference)",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Southern Virginia",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-07T16:00:00Z",
-  "dateLabel": "Mon, Dec 7",
-  "timeLabel": "11:00 AM ET",
-  "venue": "Ramsey Center",
+  "week": "Game 12",
+  "opponent": "No. 11 Virginia",
+  "opponentRecord": "9-1",
+  "home": false,
+  "kickoffISO": "2026-12-13T17:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "12:00 PM ET",
+  "venue": "John Paul Jones Arena",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Win, 69-48 vs. The Citadel",
-     "body": "Western Carolina beat The Citadel 69-48 at home (Sat, Dec 5). That puts them at 5-5, T-1st in SoCon (1-0 conference).",
+     "title": "Win, 87-45 vs. Southern Virginia",
+     "body": "Western Carolina beat Southern Virginia 87-45 at home (Mon, Dec 7). That puts them at 6-5, T-1st in SoCon (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Southern Virginia",
-     "body": "Game 11: vs. Southern Virginia, Mon, Dec 7 at 11:00 AM ET, Ramsey Center.",
+     "title": "Up next: at Virginia",
+     "body": "Game 12: at No. 11 Virginia (9-1), Sun, Dec 13 at 12:00 PM ET, John Paul Jones Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "title": "Men’s Basketball Hosts Southern Virginia for Education Day",
      "body": "From the Western Carolina athletics site · Sun, Dec 6. Tap the source to read it there.",
      "sources": [
@@ -302,8 +302,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Mon, Dec 7",
-   "time": "11:00 AM ET",
-   "next": true
+   "result": "W",
+   "score": "87-45"
   },
   {
    "wk": "12",
@@ -312,7 +312,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 13",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -470,32 +471,71 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Virginia Cavaliers",
+  "facts": [
+   [
+    "Game",
+    "Sun, Dec 13 · 12:00 PM ET · John Paul Jones Arena"
+   ],
+   [
+    "Record",
+    "9-1 · 2nd in ACC by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 11 in the AP Top 25"
+   ],
+   [
+    "Last game",
+    "L 73-76 vs. Kentucky"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "86.3 points per game (36th of 365)"
+   ],
+   [
+    "Defense",
+    "67.5 points allowed per game (79th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "84.9",
+   "v": "85.1",
    "k": "Points per game",
-   "rank": 55,
+   "rank": 54,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "849 points in 10 games"
+   "d": "936 points in 11 games"
   },
   {
-   "v": "70.0",
+   "v": "67.7",
    "k": "Points allowed per game",
-   "rank": 127,
+   "rank": 86,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "700 allowed"
+   "d": "745 allowed"
   },
   {
-   "v": "+149",
+   "v": "+191",
    "k": "Point differential",
-   "rank": 44,
+   "rank": 22,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],
