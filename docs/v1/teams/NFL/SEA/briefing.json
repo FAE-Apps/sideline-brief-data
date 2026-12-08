@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T01:30:15Z",
- "updatedLabel": "Mon, Dec 7, 2026 · 8:30 PM ET",
+ "updated": "2026-12-08T04:22:13Z",
+ "updatedLabel": "Mon, Dec 7, 2026 · 11:22 PM ET",
  "team": {
   "abbr": "SEA",
   "name": "Seattle Seahawks",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "6-5",
- "divisionPlace": "3rd in NFC West (4.5 games back)",
- "streak": "L1",
+ "record": "7-5",
+ "divisionPlace": "T-2nd in NFC West (4 games back)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Week 13",
-  "opponent": "Cowboys",
-  "opponentRecord": "5-7",
+  "week": "Week 14",
+  "opponent": "Giants",
+  "opponentRecord": "7-4-1",
   "home": true,
-  "kickoffISO": "2026-12-08T01:15:00Z",
-  "dateLabel": "Mon, Dec 7",
-  "timeLabel": "8:15 PM ET",
+  "kickoffISO": "2026-12-13T21:25:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "4:25 PM ET",
   "venue": "Lumen Field",
-  "line": "SEA -5.5 · O/U 50.5",
-  "moneyline": "DAL +205 · SEA -249"
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 17-20 at 49ers",
-     "body": "The Seahawks lost to the 49ers 17-20 on the road in Week 12 (Sun, Nov 29). That puts them at 6-5, 3rd in NFC West (4.5 games back).",
+     "tag": "new",
+     "title": "Win, 36-10 vs. Cowboys",
+     "body": "The Seahawks beat the Cowboys 36-10 at home in Week 13 (Mon, Dec 7). That puts them at 7-5, T-2nd in NFC West (4 games back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202611290sfo.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612070sea.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Cowboys",
-     "body": "Week 13: vs. the Dallas Cowboys (5-7), Mon, Dec 7 at 8:15 PM ET, Lumen Field. Line: SEA -5.5 · O/U 50.5.",
+     "title": "Up next: vs. Giants",
+     "body": "Week 14: vs. the New York Giants (7-4-1), Sun, Dec 13 at 4:25 PM ET, Lumen Field.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -77,6 +77,28 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Rapid Reactions: Ground Game Powers Seahawks Past Cowboys In 36-10 Win",
+     "body": "From the Seattle Seahawks official site · Mon, Dec 7. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Seattle Seahawks official site",
+       "url": "https://www.seahawks.com/news/rapid-reactions-ground-game-powers-seahawks-past-cowboys-in-36-10-win"
+      }
+     ]
+    },
+    {
+     "tag": "new",
+     "title": "Full Highlights: Seahawks vs. Cowboys | 2026 Week 13",
+     "body": "From the Seattle Seahawks official site · Mon, Dec 7. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Seattle Seahawks official site",
+       "url": "https://www.seahawks.com/news/2026-week-13-seahawks-vs-cowboys-full-highlights"
+      }
+     ]
+    },
     {
      "tag": "new",
      "title": "Brian Bosworth Named 12 Flag Raiser For Seahawks vs. Cowboys",
@@ -142,28 +164,6 @@
        "url": "https://www.seahawks.com/news/2027-pro-bowl-voting-now-open"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "What To Watch In Seahawks' Week 13 Game vs. Cowboys",
-     "body": "From the Seattle Seahawks official site · Sat, Dec 5. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Seattle Seahawks official site",
-       "url": "https://www.seahawks.com/news/what-to-watch-in-seahawks-week-13-game-vs-cowboys"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "Quenton Nelson Back For Seahawks; Jadarian Price, Anthony Bradford Out For Season",
-     "body": "From the Seattle Seahawks official site · Sat, Dec 5. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Seattle Seahawks official site",
-       "url": "https://www.seahawks.com/news/quenton-nelson-back-for-seahawks-jadarian-price-anthony-bradford-out-for-season"
-      }
-     ]
     }
    ]
   }
@@ -210,7 +210,7 @@
    "note": "Week 13 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 13 injury report (via nflverse).",
+ "injuryNote": "From the official Week 13 injury report (via nflverse). The Week 14 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "San Francisco 49ers",
@@ -229,7 +229,7 @@
   {
    "team": "Seattle Seahawks",
    "abbr": "SEA",
-   "w": 6,
+   "w": 7,
    "l": 5,
    "me": true
   },
@@ -339,15 +339,16 @@
    "opp": "Dallas Cowboys",
    "home": true,
    "date": "Mon, Dec 7",
-   "time": "8:15 PM ET",
-   "next": true
+   "result": "W",
+   "score": "36-10"
   },
   {
    "wk": "14",
    "opp": "New York Giants",
    "home": true,
    "date": "Sun, Dec 13",
-   "time": "4:25 PM ET"
+   "time": "4:25 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -379,23 +380,19 @@
   }
  ],
  "scouting": {
-  "title": "Dallas Cowboys",
+  "title": "New York Giants",
   "facts": [
    [
     "Game",
-    "Mon, Dec 7 · 8:15 PM ET · Lumen Field"
+    "Sun, Dec 13 · 4:25 PM ET · Lumen Field"
    ],
    [
     "Record",
-    "5-7 · 3rd in NFC East (2.5 games back)"
-   ],
-   [
-    "Line",
-    "SEA -5.5 · O/U 50.5 · DAL +205 · SEA -249"
+    "7-4-1 · 1st in NFC East (leads by 2 games)"
    ],
    [
     "Last game",
-    "L 38-39 vs. Eagles"
+    "L 23-33 vs. 49ers"
    ],
    [
     "Streak",
@@ -403,15 +400,15 @@
    ],
    [
     "Offense",
-    "31.2 points per game (1st of 32)"
+    "23.6 points per game (13th of 32)"
    ],
    [
     "Defense",
-    "29.2 points allowed per game (31st of 32)"
+    "23.1 points allowed per game (18th of 32)"
    ],
    [
     "Injuries",
-    "Week 13: 5 ruled out (KaVontae Turpin, Jake Ferguson, TJ Bass…)"
+    "Week 13: 2 ruled out (Tavierre Thomas, Cam Skattebo)"
    ]
   ],
   "keys": [],
@@ -421,34 +418,34 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Dallas Cowboys official site",
-    "url": "https://www.dallascowboys.com"
+    "name": "New York Giants official site",
+    "url": "https://www.giants.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "21.8",
+   "v": "23.0",
    "k": "Points per game",
-   "rank": 20,
+   "rank": 16,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "240 points in 11 games"
+   "d": "276 points in 12 games"
   },
   {
-   "v": "17.7",
+   "v": "17.1",
    "k": "Points allowed per game",
    "rank": 3,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "195 allowed"
+   "d": "205 allowed"
   },
   {
-   "v": "+45",
+   "v": "+71",
    "k": "Point differential",
-   "rank": 10,
+   "rank": 8,
    "of": 32,
    "tie": false,
    "lowIsGood": false

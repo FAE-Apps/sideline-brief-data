@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T01:30:15Z",
- "updatedLabel": "Mon, Dec 7, 2026 · 8:30 PM ET",
+ "updated": "2026-12-08T04:22:13Z",
+ "updatedLabel": "Mon, Dec 7, 2026 · 11:22 PM ET",
  "team": {
   "abbr": "DAL",
   "name": "Dallas Cowboys",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "5-7",
- "divisionPlace": "3rd in NFC East (2.5 games back)",
- "streak": "L1",
+ "record": "5-8",
+ "divisionPlace": "3rd in NFC East (3 games back)",
+ "streak": "L2",
  "nextGame": {
-  "week": "Week 13",
-  "opponent": "Seahawks",
-  "opponentRecord": "6-5",
+  "week": "Week 15",
+  "opponent": "Rams",
+  "opponentRecord": "7-5",
   "home": false,
-  "kickoffISO": "2026-12-08T01:15:00Z",
-  "dateLabel": "Mon, Dec 7",
-  "timeLabel": "8:15 PM ET",
-  "venue": "Lumen Field",
-  "line": "SEA -5.5 · O/U 50.5",
-  "moneyline": "DAL +205 · SEA -249"
+  "kickoffISO": "2026-12-20T21:25:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "4:25 PM ET",
+  "venue": "SoFi Stadium",
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 38-39 vs. Eagles",
-     "body": "The Cowboys lost to the Eagles 38-39 at home in Week 12 (Thu, Nov 26). That puts them at 5-7, 3rd in NFC East (2.5 games back).",
+     "tag": "new",
+     "title": "Loss, 10-36 at Seahawks",
+     "body": "The Cowboys lost to the Seahawks 10-36 on the road in Week 13 (Mon, Dec 7). That puts them at 5-8, 3rd in NFC East (3 games back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202611260dal.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612070sea.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Seahawks",
-     "body": "Week 13: at the Seattle Seahawks (6-5), Mon, Dec 7 at 8:15 PM ET, Lumen Field. Line: SEA -5.5 · O/U 50.5.",
+     "title": "Up next: at Rams",
+     "body": "Week 15: at the Los Angeles Rams (7-5), Sun, Dec 20 at 4:25 PM ET, SoFi Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -226,7 +226,7 @@
    "note": "Week 13 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 13 injury report (via nflverse).",
+ "injuryNote": "From the official Week 13 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "New York Giants",
@@ -248,7 +248,7 @@
    "team": "Dallas Cowboys",
    "abbr": "DAL",
    "w": 5,
-   "l": 7,
+   "l": 8,
    "me": true
   },
   {
@@ -361,8 +361,8 @@
    "opp": "Seattle Seahawks",
    "home": false,
    "date": "Mon, Dec 7",
-   "time": "8:15 PM ET",
-   "next": true
+   "result": "L",
+   "score": "10-36"
   },
   {
    "wk": "14",
@@ -373,7 +373,8 @@
    "opp": "Los Angeles Rams",
    "home": false,
    "date": "Sun, Dec 20",
-   "time": "4:25 PM ET"
+   "time": "4:25 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -398,23 +399,19 @@
   }
  ],
  "scouting": {
-  "title": "Seattle Seahawks",
+  "title": "Los Angeles Rams",
   "facts": [
    [
     "Game",
-    "Mon, Dec 7 · 8:15 PM ET · Lumen Field"
+    "Sun, Dec 20 · 4:25 PM ET · SoFi Stadium"
    ],
    [
     "Record",
-    "6-5 · 3rd in NFC West (4.5 games back)"
-   ],
-   [
-    "Line",
-    "SEA -5.5 · O/U 50.5 · DAL +205 · SEA -249"
+    "7-5 · T-2nd in NFC West (4 games back)"
    ],
    [
     "Last game",
-    "L 17-20 at 49ers"
+    "L 10-17 vs. Chiefs"
    ],
    [
     "Streak",
@@ -422,15 +419,15 @@
    ],
    [
     "Offense",
-    "21.8 points per game (20th of 32)"
+    "23.7 points per game (12th of 32)"
    ],
    [
     "Defense",
-    "17.7 points allowed per game (3rd of 32)"
+    "18.1 points allowed per game (6th of 32)"
    ],
    [
     "Injuries",
-    "Week 13: 4 ruled out (Jarran Reed, Abraham Lucas, Anthony Bradford…)"
+    "Week 13: 1 ruled out (Coleman Shelton)"
    ]
   ],
   "keys": [],
@@ -440,34 +437,34 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Seattle Seahawks official site",
-    "url": "https://www.seahawks.com"
+    "name": "Los Angeles Rams official site",
+    "url": "https://www.therams.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "31.2",
+   "v": "29.6",
    "k": "Points per game",
-   "rank": 1,
+   "rank": 2,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "375 points in 12 games"
+   "d": "385 points in 13 games"
   },
   {
-   "v": "29.2",
+   "v": "29.8",
    "k": "Points allowed per game",
    "rank": 31,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "351 allowed"
+   "d": "387 allowed"
   },
   {
-   "v": "+24",
+   "v": "-2",
    "k": "Point differential",
-   "rank": 14,
+   "rank": 18,
    "of": 32,
    "tie": false,
    "lowIsGood": false
