@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-07T08:18:13Z",
- "updatedLabel": "Mon, Dec 7, 2026 · 3:18 AM ET",
+ "updated": "2026-12-08T01:57:08Z",
+ "updatedLabel": "Mon, Dec 7, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "LAM",
   "name": "Lamar Cardinals",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-3",
- "divisionPlace": "T-7th in Southland (0-1 conference)",
- "streak": "L1",
+ "record": "6-3",
+ "divisionPlace": "7th in Southland (1-1 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "East Texas A&M",
-  "opponentRecord": "4-5",
-  "home": true,
-  "kickoffISO": "2026-12-08T00:00:00Z",
-  "dateLabel": "Mon, Dec 7",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Montagne Center",
+  "week": "Game 10",
+  "opponent": "Portland",
+  "opponentRecord": "5-5",
+  "home": false,
+  "kickoffISO": "2026-12-10T19:00:00Z",
+  "dateLabel": "Thu, Dec 10",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Chiles Center",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Loss, 69-70 vs. Northwestern State",
-     "body": "Lamar lost to Northwestern State 69-70 at home (Sat, Dec 5). That puts them at 5-3, T-7th in Southland (0-1 conference).",
+     "title": "Win, 90-74 vs. East Texas A&M",
+     "body": "Lamar beat East Texas A&M 90-74 at home (Mon, Dec 7). That puts them at 6-3, 7th in Southland (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. East Texas A&M",
-     "body": "Game 9: vs. East Texas A&M (4-5), Mon, Dec 7 at 7:00 PM ET, Montagne Center.",
+     "title": "Up next: at Portland",
+     "body": "Game 10: at Portland (5-5), Thu, Dec 10 at 2:00 PM ET, Chiles Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "title": "Cardinals Host East Texas A&M in Monday Night Showdown",
      "body": "From the Lamar athletics site · Sun, Dec 6. Tap the source to read it there.",
      "sources": [
@@ -138,15 +138,15 @@
    "me": false
   },
   {
-   "team": "Northwestern State Demons",
-   "abbr": "NWST",
-   "w": 1,
+   "team": "SE Louisiana Lions",
+   "abbr": "SELA",
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
-   "team": "SE Louisiana Lions",
-   "abbr": "SELA",
+   "team": "Northwestern State Demons",
+   "abbr": "NWST",
    "w": 1,
    "l": 0,
    "me": false
@@ -159,24 +159,24 @@
    "me": false
   },
   {
+   "team": "Lamar Cardinals",
+   "abbr": "LAM",
+   "w": 1,
+   "l": 1,
+   "me": true
+  },
+  {
    "team": "Houston Christian Huskies",
    "abbr": "HCU",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
-  },
-  {
-   "team": "Lamar Cardinals",
-   "abbr": "LAM",
-   "w": 0,
-   "l": 1,
-   "me": true
   },
   {
    "team": "East Texas A&M Lions",
    "abbr": "ETAM",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -289,8 +289,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Mon, Dec 7",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "90-74"
   },
   {
    "wk": "10",
@@ -299,7 +299,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Thu, Dec 10",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -496,31 +497,31 @@
   }
  ],
  "scouting": {
-  "title": "East Texas A&M Lions",
+  "title": "Portland Pilots",
   "facts": [
    [
     "Game",
-    "Mon, Dec 7 · 7:00 PM ET · Montagne Center"
+    "Thu, Dec 10 · 2:00 PM ET · Chiles Center"
    ],
    [
     "Record",
-    "4-5 · T-7th in Southland (0-1 conference)"
+    "5-5 · T-8th in WCC by overall record"
    ],
    [
     "Last game",
-    "L 66-73 at Stephen F. Austin"
+    "W 66-60 at UC Davis"
    ],
    [
     "Streak",
-    "L2"
+    "W1"
    ],
    [
     "Offense",
-    "71.0 points per game (292nd of 365)"
+    "85.2 points per game (53rd of 365)"
    ],
    [
     "Defense",
-    "78.9 points allowed per game (304th of 365)"
+    "77.5 points allowed per game (286th of 365)"
    ]
   ],
   "keys": [],
@@ -533,27 +534,27 @@
  },
  "teamStats": [
   {
-   "v": "95.4",
+   "v": "94.8",
    "k": "Points per game",
-   "rank": 4,
+   "rank": 5,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "763 points in 8 games"
+   "d": "853 points in 9 games"
   },
   {
-   "v": "71.4",
+   "v": "71.7",
    "k": "Points allowed per game",
-   "rank": 166,
+   "rank": 169,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "571 allowed"
+   "d": "645 allowed"
   },
   {
-   "v": "+192",
+   "v": "+208",
    "k": "Point differential",
-   "rank": 21,
+   "rank": 13,
    "of": 365,
    "tie": false,
    "lowIsGood": false

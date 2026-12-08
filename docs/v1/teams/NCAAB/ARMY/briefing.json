@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-07T20:03:44Z",
- "updatedLabel": "Mon, Dec 7, 2026 · 3:03 PM ET",
+ "updated": "2026-12-08T01:57:08Z",
+ "updatedLabel": "Mon, Dec 7, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "ARMY",
   "name": "Army Black Knights",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-6",
- "divisionPlace": "T-6th in Patriot by overall record",
- "streak": "W1",
+ "record": "6-6",
+ "divisionPlace": "T-5th in Patriot by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "York (NY)",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-07T23:00:00Z",
-  "dateLabel": "Mon, Dec 7",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Christl Arena",
+  "week": "Game 13",
+  "opponent": "Columbia",
+  "opponentRecord": "7-3",
+  "home": false,
+  "kickoffISO": "2026-12-12T00:00:00Z",
+  "dateLabel": "Fri, Dec 11",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Levien Gymnasium",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Win, 93-86 at UAlbany",
-     "body": "Army beat UAlbany 93-86 on the road (Sat, Dec 5). That puts them at 5-6, T-6th in Patriot by overall record.",
+     "title": "Win, 88-36 vs. York (NY)",
+     "body": "Army beat York (NY) 88-36 at home (Mon, Dec 7). That puts them at 6-6, T-5th in Patriot by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. York (NY)",
-     "body": "Game 12: vs. York (NY), Mon, Dec 7 at 6:00 PM ET, Christl Arena.",
+     "title": "Up next: at Columbia",
+     "body": "Game 13: at Columbia (7-3), Fri, Dec 11 at 7:00 PM ET, Levien Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -163,18 +163,18 @@
    "me": false
   },
   {
+   "team": "Army Black Knights",
+   "abbr": "ARMY",
+   "w": 6,
+   "l": 6,
+   "me": true
+  },
+  {
    "team": "Lafayette Leopards",
    "abbr": "LAF",
    "w": 5,
    "l": 6,
    "me": false
-  },
-  {
-   "team": "Army Black Knights",
-   "abbr": "ARMY",
-   "w": 5,
-   "l": 6,
-   "me": true
   },
   {
    "team": "Loyola Maryland Greyhounds",
@@ -316,8 +316,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Mon, Dec 7",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "88-36"
   },
   {
    "wk": "13",
@@ -326,7 +326,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 11",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -485,32 +486,67 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Columbia Lions",
+  "facts": [
+   [
+    "Game",
+    "Fri, Dec 11 · 7:00 PM ET · Levien Gymnasium"
+   ],
+   [
+    "Record",
+    "7-3 · 1st in Ivy by overall record"
+   ],
+   [
+    "Last game",
+    "W 79-64 at New Haven"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "78.8 points per game (162nd of 365)"
+   ],
+   [
+    "Defense",
+    "67.3 points allowed per game (75th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "71.8",
+   "v": "73.2",
    "k": "Points per game",
-   "rank": 280,
+   "rank": 262,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "790 points in 11 games"
+   "d": "878 points in 12 games"
   },
   {
-   "v": "70.5",
+   "v": "67.7",
    "k": "Points allowed per game",
-   "rank": 139,
+   "rank": 83,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "776 allowed"
+   "d": "812 allowed"
   },
   {
-   "v": "+14",
+   "v": "+66",
    "k": "Point differential",
-   "rank": 237,
+   "rank": 161,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],
