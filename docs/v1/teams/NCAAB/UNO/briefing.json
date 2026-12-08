@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T01:57:08Z",
- "updatedLabel": "Mon, Dec 7, 2026 · 8:57 PM ET",
+ "updated": "2026-12-08T07:59:06Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
  "team": {
   "abbr": "UNO",
   "name": "New Orleans Privateers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-6",
- "divisionPlace": "T-8th in Southland (0-1 conference)",
- "streak": "L4",
+ "record": "3-7",
+ "divisionPlace": "T-8th in Southland (0-2 conference)",
+ "streak": "L5",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Texas A&M-Corpus Christi",
+  "week": "Game 11",
+  "opponent": "Grambling",
   "opponentRecord": "4-5",
-  "home": true,
-  "kickoffISO": "2026-12-08T00:30:00Z",
-  "dateLabel": "Mon, Dec 7",
-  "timeLabel": "7:30 PM ET",
-  "venue": "Lakefront Arena",
+  "home": false,
+  "kickoffISO": "2026-12-13T20:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "3:00 PM ET",
+  "venue": "Fredrick C. Hobdy Assembly Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 73-78 vs. UT Rio Grande Valley",
-     "body": "New Orleans lost to UT Rio Grande Valley 73-78 at home (Sat, Dec 5). That puts them at 3-6, T-8th in Southland (0-1 conference).",
+     "tag": "new",
+     "title": "Loss, 77-86 vs. Texas A&M-Corpus Christi",
+     "body": "New Orleans lost to Texas A&M-Corpus Christi 77-86 at home (Mon, Dec 7). That puts them at 3-7, T-8th in Southland (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Texas A&M-Corpus Christi",
-     "body": "Game 10: vs. Texas A&M-Corpus Christi (4-5), Mon, Dec 7 at 7:30 PM ET, Lakefront Arena.",
+     "title": "Up next: at Grambling",
+     "body": "Game 11: at Grambling (4-5), Sun, Dec 13 at 3:00 PM ET, Fredrick C. Hobdy Assembly Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -66,7 +66,7 @@
   {
    "team": "McNeese Cowboys",
    "abbr": "MCN",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -85,15 +85,15 @@
    "me": false
   },
   {
-   "team": "Northwestern State Demons",
-   "abbr": "NWST",
-   "w": 1,
+   "team": "Texas A&M-Corpus Christi Islanders",
+   "abbr": "AMCC",
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
-   "team": "Texas A&M-Corpus Christi Islanders",
-   "abbr": "AMCC",
+   "team": "Northwestern State Demons",
+   "abbr": "NWST",
    "w": 1,
    "l": 0,
    "me": false
@@ -123,7 +123,7 @@
    "team": "New Orleans Privateers",
    "abbr": "UNO",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": true
   },
   {
@@ -137,7 +137,7 @@
    "team": "Incarnate Word Cardinals",
    "abbr": "UIW",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -239,8 +239,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Mon, Dec 7",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "77-86"
   },
   {
    "wk": "11",
@@ -249,7 +249,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sun, Dec 13",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -427,31 +428,31 @@
   }
  ],
  "scouting": {
-  "title": "Texas A&M-Corpus Christi Islanders",
+  "title": "Grambling Tigers",
   "facts": [
    [
     "Game",
-    "Mon, Dec 7 · 7:30 PM ET · Lakefront Arena"
+    "Sun, Dec 13 · 3:00 PM ET · Fredrick C. Hobdy Assembly Center"
    ],
    [
     "Record",
-    "4-5 · T-1st in Southland (1-0 conference)"
+    "4-5 · 2nd in SWAC by overall record"
    ],
    [
     "Last game",
-    "W 86-66 at Nicholls"
+    "L 56-64 vs. Tennessee State"
    ],
    [
     "Streak",
-    "W2"
+    "L2"
    ],
    [
     "Offense",
-    "74.4 points per game (243rd of 365)"
+    "79.3 points per game (145th of 365)"
    ],
    [
     "Defense",
-    "69.0 points allowed per game (107th of 365)"
+    "77.8 points allowed per game (290th of 365)"
    ]
   ],
   "keys": [],
@@ -464,27 +465,27 @@
  },
  "teamStats": [
   {
-   "v": "73.7",
+   "v": "74.0",
    "k": "Points per game",
-   "rank": 253,
+   "rank": 248,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "663 points in 9 games"
+   "d": "740 points in 10 games"
   },
   {
-   "v": "83.8",
+   "v": "84.0",
    "k": "Points allowed per game",
    "rank": 348,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "754 allowed"
+   "d": "840 allowed"
   },
   {
-   "v": "-91",
+   "v": "-100",
    "k": "Point differential",
-   "rank": 336,
+   "rank": 340,
    "of": 365,
    "tie": false,
    "lowIsGood": false

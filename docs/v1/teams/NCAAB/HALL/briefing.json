@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T01:57:08Z",
- "updatedLabel": "Mon, Dec 7, 2026 · 8:57 PM ET",
+ "updated": "2026-12-08T07:59:06Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
  "team": {
   "abbr": "HALL",
   "name": "Seton Hall Pirates",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-1",
- "divisionPlace": "2nd in Big East by overall record",
- "streak": "W5",
+ "record": "9-1",
+ "divisionPlace": "T-1st in Big East by overall record",
+ "streak": "W6",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "NJIT",
-  "opponentRecord": "2-9",
-  "home": true,
-  "kickoffISO": "2026-12-08T00:00:00Z",
-  "dateLabel": "Mon, Dec 7",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Prudential Center",
+  "week": "Game 11",
+  "opponent": "Rutgers",
+  "opponentRecord": "5-3",
+  "home": false,
+  "kickoffISO": "2026-12-12T21:30:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "4:30 PM ET",
+  "venue": "Jersey Mike’s Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 72-57 vs. Kansas State",
-     "body": "Seton Hall beat Kansas State 72-57 at home (Fri, Dec 4). That puts them at 8-1, 2nd in Big East by overall record.",
+     "tag": "new",
+     "title": "Win, 70-33 vs. NJIT",
+     "body": "Seton Hall beat NJIT 70-33 at home (Mon, Dec 7). That puts them at 9-1, T-1st in Big East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. NJIT",
-     "body": "Game 10: vs. NJIT (2-9), Mon, Dec 7 at 7:00 PM ET, Prudential Center.",
+     "title": "Up next: at Rutgers",
+     "body": "Game 11: at Rutgers (5-3), Sat, Dec 12 at 4:30 PM ET, Jersey Mike’s Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Moore, Dolinski Notch Career Nights as Pirates Down NJIT, 70-33",
+     "body": "From the Seton Hall athletics site · Mon, Dec 7. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Seton Hall athletics",
+       "url": "https://shupirates.com/news/2026/12/7/mens-basketball-moore-dolinski-notch-career-nights-as-pirates-down-njit-70-37"
+      }
+     ]
+    },
     {
      "tag": "new",
      "title": "Seton Hall Opens 100 Level Seating for Jan. 9 vs. UConn",
@@ -128,18 +139,18 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Seton Hall Pirates",
+   "abbr": "HALL",
+   "w": 9,
+   "l": 1,
+   "me": true
+  },
+  {
    "team": "St. John's Red Storm",
    "abbr": "SJU",
    "w": 9,
    "l": 1,
    "me": false
-  },
-  {
-   "team": "Seton Hall Pirates",
-   "abbr": "HALL",
-   "w": 8,
-   "l": 1,
-   "me": true
   },
   {
    "team": "Georgetown Hoyas",
@@ -303,8 +314,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Mon, Dec 7",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "70-33"
   },
   {
    "wk": "11",
@@ -313,7 +324,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "4:30 PM ET"
+   "time": "4:30 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -505,31 +517,31 @@
   }
  ],
  "scouting": {
-  "title": "NJIT Highlanders",
+  "title": "Rutgers Scarlet Knights",
   "facts": [
    [
     "Game",
-    "Mon, Dec 7 · 7:00 PM ET · Prudential Center"
+    "Sat, Dec 12 · 4:30 PM ET · Jersey Mike’s Arena"
    ],
    [
     "Record",
-    "2-9 · 9th in Am. East by overall record"
+    "5-3 · T-9th in Big Ten (0-1 conference)"
    ],
    [
     "Last game",
-    "W 74-58 vs. Navy"
+    "L 61-77 at Indiana"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "64.2 points per game (347th of 365)"
+    "85.4 points per game (47th of 365)"
    ],
    [
     "Defense",
-    "78.9 points allowed per game (308th of 365)"
+    "73.0 points allowed per game (200th of 365)"
    ]
   ],
   "keys": [],
@@ -542,29 +554,29 @@
  },
  "teamStats": [
   {
-   "v": "75.0",
+   "v": "74.5",
    "k": "Points per game",
-   "rank": 237,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "675 points in 9 games"
-  },
-  {
-   "v": "63.2",
-   "k": "Points allowed per game",
-   "rank": 24,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "569 allowed"
-  },
-  {
-   "v": "+106",
-   "k": "Point differential",
-   "rank": 99,
+   "rank": 243,
    "of": 365,
    "tie": false,
+   "lowIsGood": false,
+   "d": "745 points in 10 games"
+  },
+  {
+   "v": "60.2",
+   "k": "Points allowed per game",
+   "rank": 9,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "602 allowed"
+  },
+  {
+   "v": "+143",
+   "k": "Point differential",
+   "rank": 49,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

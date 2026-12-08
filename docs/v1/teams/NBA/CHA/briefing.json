@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-07T01:57:26Z",
- "updatedLabel": "Sun, Dec 6, 2026 · 8:57 PM ET",
+ "updated": "2026-12-08T07:59:06Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
  "team": {
   "abbr": "CHA",
   "name": "Charlotte Hornets",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "5-15",
+ "record": "5-16",
  "divisionPlace": "14th in the Eastern Conference",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 21",
-  "opponent": "Raptors",
-  "opponentRecord": "8-13",
-  "home": false,
-  "kickoffISO": "2026-12-08T00:30:00Z",
-  "dateLabel": "Mon, Dec 7",
-  "timeLabel": "7:30 PM ET",
+  "week": "Game 22",
+  "opponent": "Knicks",
+  "opponentRecord": "12-11",
+  "home": true,
+  "kickoffISO": "2026-12-11T00:00:00Z",
+  "dateLabel": "Thu, Dec 10",
+  "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 99-105 at Celtics",
-     "body": "The Hornets lost to the Celtics 99-105 on the road (Wed, Dec 2). They are 5-15, 14th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Loss, 111-117 at Raptors",
+     "body": "The Hornets lost to the Raptors 111-117 on the road (Mon, Dec 7). They are 5-16, 14th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Raptors",
-     "body": "Game 21: at the Raptors (8-13), Mon, Dec 7 at 7:30 PM ET.",
+     "title": "Up next: vs. Knicks",
+     "body": "Game 22: vs. the Knicks (12-11), Thu, Dec 10 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -64,13 +64,6 @@
    "me": false
   },
   {
-   "team": "Miami Heat",
-   "abbr": "MIA",
-   "w": 14,
-   "l": 7,
-   "me": false
-  },
-  {
    "team": "Boston Celtics",
    "abbr": "BOS",
    "w": 15,
@@ -87,6 +80,13 @@
   {
    "team": "Detroit Pistons",
    "abbr": "DET",
+   "w": 14,
+   "l": 8,
+   "me": false
+  },
+  {
+   "team": "Miami Heat",
+   "abbr": "MIA",
    "w": 14,
    "l": 8,
    "me": false
@@ -113,22 +113,22 @@
    "me": false
   },
   {
-   "team": "Chicago Bulls",
-   "abbr": "CHI",
-   "w": 8,
-   "l": 13,
-   "me": false
-  },
-  {
    "team": "Toronto Raptors",
    "abbr": "TOR",
-   "w": 8,
+   "w": 9,
    "l": 13,
    "me": false
   },
   {
    "team": "Indiana Pacers",
    "abbr": "IND",
+   "w": 9,
+   "l": 14,
+   "me": false
+  },
+  {
+   "team": "Chicago Bulls",
+   "abbr": "CHI",
    "w": 8,
    "l": 14,
    "me": false
@@ -143,7 +143,7 @@
   {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
-   "w": 6,
+   "w": 7,
    "l": 15,
    "me": false
   },
@@ -151,7 +151,7 @@
    "team": "Charlotte Hornets",
    "abbr": "CHA",
    "w": 5,
-   "l": 15,
+   "l": 16,
    "me": true
   },
   {
@@ -370,8 +370,8 @@
    "label": "Gm 21",
    "labelSpoken": "Game 21",
    "date": "Mon, Dec 7",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "111-117"
   },
   {
    "wk": "22",
@@ -380,7 +380,8 @@
    "label": "Gm 22",
    "labelSpoken": "Game 22",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "23",
@@ -924,31 +925,31 @@
   }
  ],
  "scouting": {
-  "title": "Toronto Raptors",
+  "title": "New York Knicks",
   "facts": [
    [
     "Game",
-    "Mon, Dec 7 · 7:30 PM ET"
+    "Thu, Dec 10 · 7:00 PM ET"
    ],
    [
     "Record",
-    "8-13 · T-9th in the Eastern Conference"
+    "12-11 · 7th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 109-120 at Spurs"
+    "L 112-115 vs. Wizards"
    ],
    [
     "Streak",
-    "L2"
+    "L5"
    ],
    [
     "Offense",
-    "112.4 points per game (15th of 30)"
+    "109.5 points per game (25th of 30)"
    ],
    [
     "Defense",
-    "111.5 points allowed per game (13th of 30)"
+    "106.5 points allowed per game (4th of 30)"
    ]
   ],
   "keys": [],
@@ -961,25 +962,25 @@
  },
  "teamStats": [
   {
-   "v": "102.2",
+   "v": "102.7",
    "k": "Points per game",
    "rank": 30,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2045 points in 20 games"
+   "d": "2156 points in 21 games"
   },
   {
-   "v": "110.3",
+   "v": "110.7",
    "k": "Points allowed per game",
    "rank": 10,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2207 allowed"
+   "d": "2324 allowed"
   },
   {
-   "v": "-162",
+   "v": "-168",
    "k": "Point differential",
    "rank": 28,
    "of": 30,

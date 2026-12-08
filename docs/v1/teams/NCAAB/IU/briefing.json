@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T01:57:08Z",
- "updatedLabel": "Mon, Dec 7, 2026 · 8:57 PM ET",
+ "updated": "2026-12-08T07:59:06Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
  "team": {
   "abbr": "IU",
   "name": "Indiana Hoosiers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-0",
- "divisionPlace": "T-1st in Big Ten (1-0 conference)",
- "streak": "W10",
+ "record": "11-0",
+ "divisionPlace": "T-1st in Big Ten (2-0 conference)",
+ "streak": "W11",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Iowa",
-  "opponentRecord": "6-2",
-  "home": false,
-  "kickoffISO": "2026-12-08T00:00:00Z",
-  "dateLabel": "Mon, Dec 7",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Carver-Hawkeye Arena",
+  "week": "Game 12",
+  "opponent": "UCF",
+  "opponentRecord": "7-3",
+  "home": true,
+  "kickoffISO": "2026-12-12T17:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "12:00 PM ET",
+  "venue": "Simon Skjodt Assembly Hall",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 88-57 vs. Western Illinois",
-     "body": "Indiana beat Western Illinois 88-57 at home (Thu, Dec 3). That puts them at 10-0, T-1st in Big Ten (1-0 conference).",
+     "tag": "new",
+     "title": "Win, 91-71 at Iowa",
+     "body": "Indiana beat Iowa 91-71 on the road (Mon, Dec 7). That puts them at 11-0, T-1st in Big Ten (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Iowa",
-     "body": "Game 11: at Iowa (6-2), Mon, Dec 7 at 7:00 PM ET, Carver-Hawkeye Arena.",
+     "title": "Up next: vs. UCF",
+     "body": "Game 12: vs. UCF (7-3), Sat, Dec 12 at 12:00 PM ET, Simon Skjodt Assembly Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 15 in the AP Top 25",
-     "body": "Indiana is ranked No. 15 in the latest AP Top 25, at 10-0.",
+     "body": "Indiana is ranked No. 15 in the latest AP Top 25, at 11-0.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -71,6 +71,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Swift Success in First Road Test",
+     "body": "From the Indiana athletics site · Mon, Dec 7. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Indiana athletics",
+       "url": "https://iuhoosiers.com/news/2026/12/7/mens-basketball-swift-success-in-first-road-test"
+      }
+     ]
+    },
     {
      "tag": "new",
      "title": "High-Energy Alexis Boosts Hoosier Frontcourt",
@@ -147,17 +158,6 @@
        "url": "https://iuhoosiers.com/news/2026/12/1/mens-basketball-postgame-quotes-no-19-19-indiana-vs-rutgers"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Big Ten Play Starts on Strong Note",
-     "body": "From the Indiana athletics site · Tue, Dec 1. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Indiana athletics",
-       "url": "https://iuhoosiers.com/news/2026/12/1/mens-basketball-big-ten-play-starts-on-strong-note"
-      }
-     ]
     }
    ]
   }
@@ -168,7 +168,7 @@
   {
    "team": "Indiana Hoosiers",
    "abbr": "IU",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": true
   },
@@ -194,13 +194,6 @@
    "me": false
   },
   {
-   "team": "Iowa Hawkeyes",
-   "abbr": "IOWA",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Wisconsin Badgers",
    "abbr": "WIS",
    "w": 1,
@@ -212,6 +205,13 @@
    "abbr": "MD",
    "w": 1,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Iowa Hawkeyes",
+   "abbr": "IOWA",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
@@ -400,8 +400,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Mon, Dec 7",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "91-71"
   },
   {
    "wk": "12",
@@ -410,7 +410,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -593,31 +594,31 @@
   }
  ],
  "scouting": {
-  "title": "Iowa Hawkeyes",
+  "title": "UCF Knights",
   "facts": [
    [
     "Game",
-    "Mon, Dec 7 · 7:00 PM ET · Carver-Hawkeye Arena"
+    "Sat, Dec 12 · 12:00 PM ET · Simon Skjodt Assembly Hall"
    ],
    [
     "Record",
-    "6-2 · T-1st in Big Ten (1-0 conference)"
+    "7-3 · 11th in Big 12 by overall record"
    ],
    [
     "Last game",
-    "W 67-66 at Purdue"
+    "W 86-58 vs. American University"
    ],
    [
     "Streak",
-    "W4"
+    "W3"
    ],
    [
     "Offense",
-    "81.1 points per game (115th of 365)"
+    "84.4 points per game (60th of 365)"
    ],
    [
     "Defense",
-    "61.2 points allowed per game (13th of 365)"
+    "75.8 points allowed per game (260th of 365)"
    ]
   ],
   "keys": [],
@@ -630,29 +631,29 @@
  },
  "teamStats": [
   {
-   "v": "86.7",
+   "v": "87.1",
    "k": "Points per game",
-   "rank": 32,
+   "rank": 28,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "867 points in 10 games"
+   "d": "958 points in 11 games"
   },
   {
-   "v": "66.3",
+   "v": "66.7",
    "k": "Points allowed per game",
-   "rank": 58,
+   "rank": 66,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "663 allowed"
+   "d": "734 allowed"
   },
   {
-   "v": "+204",
+   "v": "+224",
    "k": "Point differential",
-   "rank": 16,
+   "rank": 11,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

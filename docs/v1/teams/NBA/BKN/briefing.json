@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-07T08:18:13Z",
- "updatedLabel": "Mon, Dec 7, 2026 · 3:18 AM ET",
+ "updated": "2026-12-08T07:59:06Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
  "team": {
   "abbr": "BKN",
   "name": "Brooklyn Nets",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "6-15",
+ "record": "7-15",
  "divisionPlace": "13th in the Eastern Conference",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 22",
-  "opponent": "Bulls",
-  "opponentRecord": "8-13",
-  "home": false,
-  "kickoffISO": "2026-12-08T01:00:00Z",
-  "dateLabel": "Mon, Dec 7",
-  "timeLabel": "8:00 PM ET",
+  "week": "Game 23",
+  "opponent": "Pelicans",
+  "opponentRecord": "7-17",
+  "home": true,
+  "kickoffISO": "2026-12-11T00:30:00Z",
+  "dateLabel": "Thu, Dec 10",
+  "timeLabel": "7:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 119-111 at Thunder",
-     "body": "The Nets beat the Thunder 119-111 on the road (Wed, Dec 2). They are 6-15, 13th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Win, 118-91 at Bulls",
+     "body": "The Nets beat the Bulls 118-91 on the road (Mon, Dec 7). They are 7-15, 13th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Bulls",
-     "body": "Game 22: at the Bulls (8-13), Mon, Dec 7 at 8:00 PM ET.",
+     "title": "Up next: vs. Pelicans",
+     "body": "Game 23: vs. the Pelicans (7-17), Thu, Dec 10 at 7:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -64,13 +64,6 @@
    "me": false
   },
   {
-   "team": "Miami Heat",
-   "abbr": "MIA",
-   "w": 14,
-   "l": 7,
-   "me": false
-  },
-  {
    "team": "Boston Celtics",
    "abbr": "BOS",
    "w": 15,
@@ -87,6 +80,13 @@
   {
    "team": "Detroit Pistons",
    "abbr": "DET",
+   "w": 14,
+   "l": 8,
+   "me": false
+  },
+  {
+   "team": "Miami Heat",
+   "abbr": "MIA",
    "w": 14,
    "l": 8,
    "me": false
@@ -113,22 +113,22 @@
    "me": false
   },
   {
-   "team": "Chicago Bulls",
-   "abbr": "CHI",
-   "w": 8,
-   "l": 13,
-   "me": false
-  },
-  {
    "team": "Toronto Raptors",
    "abbr": "TOR",
-   "w": 8,
+   "w": 9,
    "l": 13,
    "me": false
   },
   {
    "team": "Indiana Pacers",
    "abbr": "IND",
+   "w": 9,
+   "l": 14,
+   "me": false
+  },
+  {
+   "team": "Chicago Bulls",
+   "abbr": "CHI",
    "w": 8,
    "l": 14,
    "me": false
@@ -143,7 +143,7 @@
   {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
-   "w": 6,
+   "w": 7,
    "l": 15,
    "me": true
   },
@@ -151,7 +151,7 @@
    "team": "Charlotte Hornets",
    "abbr": "CHA",
    "w": 5,
-   "l": 15,
+   "l": 16,
    "me": false
   },
   {
@@ -380,8 +380,8 @@
    "label": "Gm 22",
    "labelSpoken": "Game 22",
    "date": "Mon, Dec 7",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "118-91"
   },
   {
    "wk": "23",
@@ -390,7 +390,8 @@
    "label": "Gm 23",
    "labelSpoken": "Game 23",
    "date": "Thu, Dec 10",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "24",
@@ -925,31 +926,31 @@
   }
  ],
  "scouting": {
-  "title": "Chicago Bulls",
+  "title": "New Orleans Pelicans",
   "facts": [
    [
     "Game",
-    "Mon, Dec 7 · 8:00 PM ET"
+    "Thu, Dec 10 · 7:30 PM ET"
    ],
    [
     "Record",
-    "8-13 · T-9th in the Eastern Conference"
+    "7-17 · 12th in the Western Conference"
    ],
    [
     "Last game",
-    "L 104-116 vs. Cavaliers"
+    "L 119-120 vs. Warriors"
    ],
    [
     "Streak",
-    "L1"
+    "L2"
    ],
    [
     "Offense",
-    "115.7 points per game (7th of 30)"
+    "114.4 points per game (11th of 30)"
    ],
    [
     "Defense",
-    "121.2 points allowed per game (30th of 30)"
+    "120.8 points allowed per game (29th of 30)"
    ]
   ],
   "keys": [],
@@ -962,27 +963,27 @@
  },
  "teamStats": [
   {
-   "v": "110.5",
+   "v": "110.9",
    "k": "Points per game",
    "rank": 22,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2321 points in 21 games"
+   "d": "2439 points in 22 games"
   },
   {
-   "v": "118.1",
+   "v": "116.9",
    "k": "Points allowed per game",
-   "rank": 26,
+   "rank": 24,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2481 allowed"
+   "d": "2572 allowed"
   },
   {
-   "v": "-160",
+   "v": "-133",
    "k": "Point differential",
-   "rank": 27,
+   "rank": 24,
    "of": 30,
    "tie": false,
    "lowIsGood": false

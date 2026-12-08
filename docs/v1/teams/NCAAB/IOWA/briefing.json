@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-07T20:03:44Z",
- "updatedLabel": "Mon, Dec 7, 2026 · 3:03 PM ET",
+ "updated": "2026-12-08T07:59:06Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
  "team": {
   "abbr": "IOWA",
   "name": "Iowa Hawkeyes",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-2",
- "divisionPlace": "T-1st in Big Ten (1-0 conference)",
- "streak": "W4",
+ "record": "6-3",
+ "divisionPlace": "T-7th in Big Ten (1-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "No. 15 Indiana",
-  "opponentRecord": "10-0",
+  "week": "Game 10",
+  "opponent": "Iowa State",
+  "opponentRecord": "6-3",
   "home": true,
-  "kickoffISO": "2026-12-08T00:00:00Z",
-  "dateLabel": "Mon, Dec 7",
+  "kickoffISO": "2026-12-11T00:00:00Z",
+  "dateLabel": "Thu, Dec 10",
   "timeLabel": "7:00 PM ET",
   "venue": "Carver-Hawkeye Arena",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 67-66 at Purdue",
-     "body": "Iowa beat Purdue 67-66 on the road (Tue, Dec 1). That puts them at 6-2, T-1st in Big Ten (1-0 conference).",
+     "tag": "new",
+     "title": "Loss, 71-91 vs. Indiana",
+     "body": "Iowa lost to No. 15 Indiana 71-91 at home (Mon, Dec 7). That puts them at 6-3, T-7th in Big Ten (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Indiana",
-     "body": "Game 9: vs. No. 15 Indiana (10-0), Mon, Dec 7 at 7:00 PM ET, Carver-Hawkeye Arena.",
+     "title": "Up next: vs. Iowa State",
+     "body": "Game 10: vs. Iowa State (6-3), Thu, Dec 10 at 7:00 PM ET, Carver-Hawkeye Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -59,7 +59,7 @@
   {
    "team": "Indiana Hoosiers",
    "abbr": "IU",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -85,13 +85,6 @@
    "me": false
   },
   {
-   "team": "Iowa Hawkeyes",
-   "abbr": "IOWA",
-   "w": 1,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "Wisconsin Badgers",
    "abbr": "WIS",
    "w": 1,
@@ -104,6 +97,13 @@
    "w": 1,
    "l": 0,
    "me": false
+  },
+  {
+   "team": "Iowa Hawkeyes",
+   "abbr": "IOWA",
+   "w": 1,
+   "l": 1,
+   "me": true
   },
   {
    "team": "Ohio State Buckeyes",
@@ -271,8 +271,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Mon, Dec 7",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "71-91"
   },
   {
    "wk": "10",
@@ -281,7 +281,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -482,35 +483,31 @@
   }
  ],
  "scouting": {
-  "title": "Indiana Hoosiers",
+  "title": "Iowa State Cyclones",
   "facts": [
    [
     "Game",
-    "Mon, Dec 7 · 7:00 PM ET · Carver-Hawkeye Arena"
+    "Thu, Dec 10 · 7:00 PM ET · Carver-Hawkeye Arena"
    ],
    [
     "Record",
-    "10-0 · T-1st in Big Ten (1-0 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 15 in the AP Top 25"
+    "6-3 · T-12th in Big 12 by overall record"
    ],
    [
     "Last game",
-    "W 88-57 vs. Western Illinois"
+    "W 69-43 vs. Purdue"
    ],
    [
     "Streak",
-    "W10"
+    "W2"
    ],
    [
     "Offense",
-    "86.7 points per game (32nd of 365)"
+    "77.1 points per game (190th of 365)"
    ],
    [
     "Defense",
-    "66.3 points allowed per game (58th of 365)"
+    "60.6 points allowed per game (10th of 365)"
    ]
   ],
   "keys": [],
@@ -523,29 +520,29 @@
  },
  "teamStats": [
   {
-   "v": "81.1",
+   "v": "80.0",
    "k": "Points per game",
-   "rank": 115,
+   "rank": 136,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "649 points in 8 games"
+   "d": "720 points in 9 games"
   },
   {
-   "v": "61.2",
+   "v": "64.6",
    "k": "Points allowed per game",
-   "rank": 13,
+   "rank": 38,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "490 allowed"
+   "d": "581 allowed"
   },
   {
-   "v": "+159",
+   "v": "+139",
    "k": "Point differential",
-   "rank": 41,
+   "rank": 56,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

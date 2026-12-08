@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T01:57:08Z",
- "updatedLabel": "Mon, Dec 7, 2026 · 8:57 PM ET",
+ "updated": "2026-12-08T07:59:06Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
  "team": {
   "abbr": "FGCU",
   "name": "Florida Gulf Coast Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-6",
- "divisionPlace": "5th in ASUN by overall record",
- "streak": "L1",
+ "record": "4-7",
+ "divisionPlace": "T-5th in ASUN by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Loyola Marymount",
-  "opponentRecord": "5-5",
-  "home": false,
-  "kickoffISO": "2026-12-08T00:30:00Z",
-  "dateLabel": "Mon, Dec 7",
-  "timeLabel": "7:30 PM ET",
-  "venue": "Gersten Pavilion",
+  "week": "Game 12",
+  "opponent": "Alcorn State",
+  "opponentRecord": "0-10",
+  "home": true,
+  "kickoffISO": "2026-12-13T17:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "12:00 PM ET",
+  "venue": "Alico Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 67-75 at Pepperdine",
-     "body": "Florida Gulf Coast lost to Pepperdine 67-75 on the road (Sat, Dec 5). That puts them at 4-6, 5th in ASUN by overall record.",
+     "tag": "new",
+     "title": "Loss, 69-73 at Loyola Marymount",
+     "body": "Florida Gulf Coast lost to Loyola Marymount 69-73 on the road (Mon, Dec 7). That puts them at 4-7, T-5th in ASUN by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Loyola Marymount",
-     "body": "Game 11: at Loyola Marymount (5-5), Mon, Dec 7 at 7:30 PM ET, Gersten Pavilion.",
+     "title": "Up next: vs. Alcorn State",
+     "body": "Game 12: vs. Alcorn State (0-10), Sun, Dec 13 at 12:00 PM ET, Alico Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,17 @@
    "items": [
     {
      "tag": "new",
+     "title": "FGCU rallies from 13 down, but falls 73-69 at Loyola Marymount",
+     "body": "From the Florida Gulf Coast athletics site · Mon, Dec 7. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Florida Gulf Coast athletics",
+       "url": "https://fgcuathletics.com/news/2026/12/7/mens-basketball-fgcu-rallies-from-13-down-but-falls-73-69-at-loyola-marymount"
+      }
+     ]
+    },
+    {
+     "tag": "",
      "title": "FGCU wraps up cross-country road trip at Loyola Marymount on Monday",
      "body": "From the Florida Gulf Coast athletics site · Sun, Dec 6. Tap the source to read it there.",
      "sources": [
@@ -159,7 +170,7 @@
    "team": "Florida Gulf Coast Eagles",
    "abbr": "FGCU",
    "w": 4,
-   "l": 6,
+   "l": 7,
    "me": true
   },
   {
@@ -292,8 +303,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Mon, Dec 7",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "69-73"
   },
   {
    "wk": "12",
@@ -302,7 +313,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 13",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -471,31 +483,31 @@
   }
  ],
  "scouting": {
-  "title": "Loyola Marymount Lions",
+  "title": "Alcorn State Braves",
   "facts": [
    [
     "Game",
-    "Mon, Dec 7 · 7:30 PM ET · Gersten Pavilion"
+    "Sun, Dec 13 · 12:00 PM ET · Alico Arena"
    ],
    [
     "Record",
-    "5-5 · T-8th in WCC by overall record"
+    "0-10 · T-9th in SWAC by overall record"
    ],
    [
     "Last game",
-    "L 56-61 vs. Hawai'i"
+    "L 50-96 at Iowa State"
    ],
    [
     "Streak",
-    "L2"
+    "L10"
    ],
    [
     "Offense",
-    "79.0 points per game (155th of 365)"
+    "60.3 points per game (361st of 365)"
    ],
    [
     "Defense",
-    "70.6 points allowed per game (142nd of 365)"
+    "95.2 points allowed per game (364th of 365)"
    ]
   ],
   "keys": [],
@@ -508,29 +520,29 @@
  },
  "teamStats": [
   {
-   "v": "80.8",
+   "v": "79.7",
    "k": "Points per game",
-   "rank": 123,
+   "rank": 140,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "808 points in 10 games"
+   "d": "877 points in 11 games"
   },
   {
-   "v": "75.3",
+   "v": "75.1",
    "k": "Points allowed per game",
-   "rank": 246,
+   "rank": 242,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "753 allowed"
+   "d": "826 allowed"
   },
   {
-   "v": "+55",
+   "v": "+51",
    "k": "Point differential",
-   "rank": 181,
+   "rank": 187,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

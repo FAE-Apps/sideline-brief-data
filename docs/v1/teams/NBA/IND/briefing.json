@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-07T08:18:13Z",
- "updatedLabel": "Mon, Dec 7, 2026 · 3:18 AM ET",
+ "updated": "2026-12-08T07:59:06Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
  "team": {
   "abbr": "IND",
   "name": "Indiana Pacers",
@@ -10,16 +10,16 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "8-14",
- "divisionPlace": "11th in the Eastern Conference",
- "streak": "W2",
+ "record": "9-14",
+ "divisionPlace": "10th in the Eastern Conference",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 23",
-  "opponent": "Heat",
-  "opponentRecord": "14-7",
-  "home": true,
-  "kickoffISO": "2026-12-08T00:00:00Z",
-  "dateLabel": "Mon, Dec 7",
+  "week": "Game 24",
+  "opponent": "Wizards",
+  "opponentRecord": "8-15",
+  "home": false,
+  "kickoffISO": "2026-12-11T00:00:00Z",
+  "dateLabel": "Thu, Dec 10",
   "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 127-119 at Hawks",
-     "body": "The Pacers beat the Hawks 127-119 on the road (Wed, Dec 2). They are 8-14, 11th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Win, 138-110 vs. Heat",
+     "body": "The Pacers beat the Heat 138-110 at home (Mon, Dec 7). They are 9-14, 10th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Heat",
-     "body": "Game 23: vs. the Heat (14-7), Mon, Dec 7 at 7:00 PM ET.",
+     "title": "Up next: at Wizards",
+     "body": "Game 24: at the Wizards (8-15), Thu, Dec 10 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -64,13 +64,6 @@
    "me": false
   },
   {
-   "team": "Miami Heat",
-   "abbr": "MIA",
-   "w": 14,
-   "l": 7,
-   "me": false
-  },
-  {
    "team": "Boston Celtics",
    "abbr": "BOS",
    "w": 15,
@@ -87,6 +80,13 @@
   {
    "team": "Detroit Pistons",
    "abbr": "DET",
+   "w": 14,
+   "l": 8,
+   "me": false
+  },
+  {
+   "team": "Miami Heat",
+   "abbr": "MIA",
    "w": 14,
    "l": 8,
    "me": false
@@ -113,25 +113,25 @@
    "me": false
   },
   {
-   "team": "Chicago Bulls",
-   "abbr": "CHI",
-   "w": 8,
-   "l": 13,
-   "me": false
-  },
-  {
    "team": "Toronto Raptors",
    "abbr": "TOR",
-   "w": 8,
+   "w": 9,
    "l": 13,
    "me": false
   },
   {
    "team": "Indiana Pacers",
    "abbr": "IND",
-   "w": 8,
+   "w": 9,
    "l": 14,
    "me": true
+  },
+  {
+   "team": "Chicago Bulls",
+   "abbr": "CHI",
+   "w": 8,
+   "l": 14,
+   "me": false
   },
   {
    "team": "Washington Wizards",
@@ -143,7 +143,7 @@
   {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
-   "w": 6,
+   "w": 7,
    "l": 15,
    "me": false
   },
@@ -151,7 +151,7 @@
    "team": "Charlotte Hornets",
    "abbr": "CHA",
    "w": 5,
-   "l": 15,
+   "l": 16,
    "me": false
   },
   {
@@ -390,8 +390,8 @@
    "label": "Gm 23",
    "labelSpoken": "Game 23",
    "date": "Mon, Dec 7",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "138-110"
   },
   {
    "wk": "24",
@@ -400,7 +400,8 @@
    "label": "Gm 24",
    "labelSpoken": "Game 24",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "25",
@@ -926,31 +927,31 @@
   }
  ],
  "scouting": {
-  "title": "Miami Heat",
+  "title": "Washington Wizards",
   "facts": [
    [
     "Game",
-    "Mon, Dec 7 · 7:00 PM ET"
+    "Thu, Dec 10 · 7:00 PM ET"
    ],
    [
     "Record",
-    "14-7 · 2nd in the Eastern Conference"
+    "8-15 · 12th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 125-121 vs. Wizards"
+    "W 115-112 at Knicks"
    ],
    [
     "Streak",
-    "W4"
+    "W1"
    ],
    [
     "Offense",
-    "118.9 points per game (1st of 30)"
+    "110.1 points per game (24th of 30)"
    ],
    [
     "Defense",
-    "117.5 points allowed per game (25th of 30)"
+    "116.3 points allowed per game (23rd of 30)"
    ]
   ],
   "keys": [],
@@ -963,27 +964,27 @@
  },
  "teamStats": [
   {
-   "v": "112.2",
+   "v": "113.3",
    "k": "Points per game",
-   "rank": 17,
+   "rank": 13,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2468 points in 22 games"
+   "d": "2606 points in 23 games"
   },
   {
-   "v": "114.9",
+   "v": "114.7",
    "k": "Points allowed per game",
-   "rank": 21,
+   "rank": 20,
    "of": 30,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "2528 allowed"
+   "d": "2638 allowed"
   },
   {
-   "v": "-60",
+   "v": "-32",
    "k": "Point differential",
-   "rank": 21,
+   "rank": 20,
    "of": 30,
    "tie": false,
    "lowIsGood": false

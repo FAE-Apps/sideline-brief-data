@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T01:57:08Z",
- "updatedLabel": "Mon, Dec 7, 2026 · 8:57 PM ET",
+ "updated": "2026-12-08T07:59:06Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
  "team": {
   "abbr": "MCN",
   "name": "McNeese Cowboys",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-2",
- "divisionPlace": "T-1st in Southland (1-0 conference)",
- "streak": "W3",
+ "record": "6-2",
+ "divisionPlace": "T-1st in Southland (2-0 conference)",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 8",
-  "opponent": "Incarnate Word",
-  "opponentRecord": "1-8",
+  "week": "Game 9",
+  "opponent": "Southern Miss",
+  "opponentRecord": "5-6",
   "home": true,
-  "kickoffISO": "2026-12-08T00:30:00Z",
-  "dateLabel": "Mon, Dec 7",
+  "kickoffISO": "2026-12-11T00:30:00Z",
+  "dateLabel": "Thu, Dec 10",
   "timeLabel": "7:30 PM ET",
   "venue": "Legacy Center",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 92-72 vs. Houston Christian",
-     "body": "McNeese beat Houston Christian 92-72 at home (Sat, Dec 5). That puts them at 5-2, T-1st in Southland (1-0 conference).",
+     "tag": "new",
+     "title": "Win, 70-64 vs. Incarnate Word",
+     "body": "McNeese beat Incarnate Word 70-64 at home (Mon, Dec 7). That puts them at 6-2, T-1st in Southland (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Incarnate Word",
-     "body": "Game 8: vs. Incarnate Word (1-8), Mon, Dec 7 at 7:30 PM ET, Legacy Center.",
+     "title": "Up next: vs. Southern Miss",
+     "body": "Game 9: vs. Southern Miss (5-6), Thu, Dec 10 at 7:30 PM ET, Legacy Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "MBB Recap: McNeese 70, UIW 64",
+     "body": "From the McNeese athletics site · Mon, Dec 7. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "McNeese athletics",
+       "url": "https://mcneesesports.com/news/2026/12/7/mens-basketball-mbb-recap-mcneese-70-uiw-64.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "MBB Recap: McNeese 92, HCU 72",
@@ -76,17 +87,6 @@
        "url": "https://mcneesesports.com/news/2026/12/4/mens-basketball-mbb-preview-mcneese-begins-conference-play-hosting-hcu-on-saturday.aspx"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "MBB Recap: McNeese 86, Champion Christian 64",
-     "body": "From the McNeese athletics site · Mon, Nov 30. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "McNeese athletics",
-       "url": "https://mcneesesports.com/news/2026/11/30/mens-basketball-mbb-recap-mcneese-86-champion-christian-64.aspx"
-      }
-     ]
     }
    ]
   }
@@ -104,7 +104,7 @@
   {
    "team": "McNeese Cowboys",
    "abbr": "MCN",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": true
   },
@@ -123,15 +123,15 @@
    "me": false
   },
   {
-   "team": "Northwestern State Demons",
-   "abbr": "NWST",
-   "w": 1,
+   "team": "Texas A&M-Corpus Christi Islanders",
+   "abbr": "AMCC",
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
-   "team": "Texas A&M-Corpus Christi Islanders",
-   "abbr": "AMCC",
+   "team": "Northwestern State Demons",
+   "abbr": "NWST",
    "w": 1,
    "l": 0,
    "me": false
@@ -161,7 +161,7 @@
    "team": "New Orleans Privateers",
    "abbr": "UNO",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -175,7 +175,7 @@
    "team": "Incarnate Word Cardinals",
    "abbr": "UIW",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -257,8 +257,8 @@
    "label": "Gm 8",
    "labelSpoken": "Game 8",
    "date": "Mon, Dec 7",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "70-64"
   },
   {
    "wk": "9",
@@ -267,7 +267,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Thu, Dec 10",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "10",
@@ -461,19 +462,19 @@
   }
  ],
  "scouting": {
-  "title": "Incarnate Word Cardinals",
+  "title": "Southern Miss Golden Eagles",
   "facts": [
    [
     "Game",
-    "Mon, Dec 7 · 7:30 PM ET · Legacy Center"
+    "Thu, Dec 10 · 7:30 PM ET · Legacy Center"
    ],
    [
     "Record",
-    "1-8 · T-8th in Southland (0-1 conference)"
+    "5-6 · T-2nd in Sun Belt (0-0 conference)"
    ],
    [
     "Last game",
-    "L 63-68 at SE Louisiana"
+    "L 85-99 at Oregon State"
    ],
    [
     "Streak",
@@ -481,11 +482,11 @@
    ],
    [
     "Offense",
-    "69.9 points per game (303rd of 365)"
+    "79.1 points per game (154th of 365)"
    ],
    [
     "Defense",
-    "79.3 points allowed per game (314th of 365)"
+    "80.6 points allowed per game (332nd of 365)"
    ]
   ],
   "keys": [],
@@ -498,27 +499,27 @@
  },
  "teamStats": [
   {
-   "v": "86.0",
+   "v": "84.0",
    "k": "Points per game",
-   "rank": 39,
+   "rank": 63,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "602 points in 7 games"
+   "d": "672 points in 8 games"
   },
   {
-   "v": "74.6",
+   "v": "73.2",
    "k": "Points allowed per game",
-   "rank": 232,
+   "rank": 205,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "522 allowed"
+   "d": "586 allowed"
   },
   {
-   "v": "+80",
+   "v": "+86",
    "k": "Point differential",
-   "rank": 137,
+   "rank": 125,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-07T08:18:13Z",
- "updatedLabel": "Mon, Dec 7, 2026 · 3:18 AM ET",
+ "updated": "2026-12-08T07:59:06Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
  "team": {
   "abbr": "GSW",
   "name": "Golden State Warriors",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "11-10",
- "divisionPlace": "9th in the Western Conference",
- "streak": "L1",
+ "record": "12-10",
+ "divisionPlace": "T-8th in the Western Conference",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 22",
-  "opponent": "Pelicans",
-  "opponentRecord": "7-16",
-  "home": false,
-  "kickoffISO": "2026-12-08T01:00:00Z",
-  "dateLabel": "Mon, Dec 7",
-  "timeLabel": "8:00 PM ET",
+  "week": "Game 23",
+  "opponent": "Nuggets",
+  "opponentRecord": "12-9",
+  "home": true,
+  "kickoffISO": "2026-12-11T03:00:00Z",
+  "dateLabel": "Thu, Dec 10",
+  "timeLabel": "10:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 110-114 vs. Jazz",
-     "body": "The Warriors lost to the Jazz 110-114 at home (Tue, Dec 1). They are 11-10, 9th in the Western Conference.",
+     "tag": "new",
+     "title": "Win, 120-119 at Pelicans",
+     "body": "The Warriors beat the Pelicans 120-119 on the road (Mon, Dec 7). They are 12-10, T-8th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Pelicans",
-     "body": "Game 22: at the Pelicans (7-16), Mon, Dec 7 at 8:00 PM ET.",
+     "title": "Up next: vs. Nuggets",
+     "body": "Game 23: vs. the Nuggets (12-9), Thu, Dec 10 at 10:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -115,7 +115,7 @@
   {
    "team": "Golden State Warriors",
    "abbr": "GSW",
-   "w": 11,
+   "w": 12,
    "l": 10,
    "me": true
   },
@@ -137,7 +137,7 @@
    "team": "New Orleans Pelicans",
    "abbr": "NOP",
    "w": 7,
-   "l": 16,
+   "l": 17,
    "me": false
   },
   {
@@ -380,8 +380,8 @@
    "label": "Gm 22",
    "labelSpoken": "Game 22",
    "date": "Mon, Dec 7",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "120-119"
   },
   {
    "wk": "23",
@@ -390,7 +390,8 @@
    "label": "Gm 23",
    "labelSpoken": "Game 23",
    "date": "Thu, Dec 10",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "24",
@@ -925,23 +926,23 @@
   }
  ],
  "scouting": {
-  "title": "New Orleans Pelicans",
+  "title": "Denver Nuggets",
   "facts": [
    [
     "Game",
-    "Mon, Dec 7 · 8:00 PM ET"
+    "Thu, Dec 10 · 10:00 PM ET"
    ],
    [
     "Record",
-    "7-16 · 12th in the Western Conference"
+    "12-9 · 7th in the Western Conference"
    ],
    [
     "Last game",
-    "L 123-129 vs. Lakers"
+    "W 115-102 vs. Kings"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
@@ -949,7 +950,7 @@
    ],
    [
     "Defense",
-    "120.8 points allowed per game (29th of 30)"
+    "114.6 points allowed per game (19th of 30)"
    ]
   ],
   "keys": [],
@@ -962,25 +963,25 @@
  },
  "teamStats": [
   {
-   "v": "110.9",
+   "v": "111.3",
    "k": "Points per game",
-   "rank": 21,
+   "rank": 19,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2329 points in 21 games"
+   "d": "2449 points in 22 games"
   },
   {
-   "v": "111.8",
+   "v": "112.1",
    "k": "Points allowed per game",
    "rank": 16,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2348 allowed"
+   "d": "2467 allowed"
   },
   {
-   "v": "-19",
+   "v": "-18",
    "k": "Point differential",
    "rank": 18,
    "of": 30,

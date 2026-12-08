@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T01:57:08Z",
- "updatedLabel": "Mon, Dec 7, 2026 · 8:57 PM ET",
+ "updated": "2026-12-08T07:59:06Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
  "team": {
   "abbr": "TNTC",
   "name": "Tennessee Tech Golden Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-2",
+ "record": "10-2",
  "divisionPlace": "T-1st in SoCon (1-0 conference)",
- "streak": "W7",
+ "streak": "W8",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Welch",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-08T00:30:00Z",
-  "dateLabel": "Mon, Dec 7",
-  "timeLabel": "7:30 PM ET",
-  "venue": "Hooper Eblen Center",
+  "week": "Game 13",
+  "opponent": "No. 13 Arizona",
+  "opponentRecord": "8-2",
+  "home": false,
+  "kickoffISO": "2026-12-12T19:30:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "2:30 PM ET",
+  "venue": "McKale Memorial Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 108-101 vs. Samford",
-     "body": "Tennessee Tech beat Samford 108-101 at home (Sat, Dec 5). That puts them at 9-2, T-1st in SoCon (1-0 conference).",
+     "tag": "new",
+     "title": "Win, 120-65 vs. Welch",
+     "body": "Tennessee Tech beat Welch 120-65 at home (Mon, Dec 7). That puts them at 10-2, T-1st in SoCon (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Welch",
-     "body": "Game 12: vs. Welch, Mon, Dec 7 at 7:30 PM ET, Hooper Eblen Center.",
+     "title": "Up next: at Arizona",
+     "body": "Game 13: at No. 13 Arizona (8-2), Sat, Dec 12 at 2:30 PM ET, McKale Memorial Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -252,8 +252,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Mon, Dec 7",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "120-65"
   },
   {
    "wk": "13",
@@ -262,7 +262,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 12",
-   "time": "2:30 PM ET"
+   "time": "2:30 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -420,32 +421,71 @@
    "time": "7:30 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Arizona Wildcats",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 12 · 2:30 PM ET · McKale Memorial Center"
+   ],
+   [
+    "Record",
+    "8-2 · T-6th in Big 12 by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 13 in the AP Top 25"
+   ],
+   [
+    "Last game",
+    "L 62-64 at St. John's"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "85.7 points per game (43rd of 365)"
+   ],
+   [
+    "Defense",
+    "72.4 points allowed per game (183rd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "97.5",
+   "v": "99.3",
    "k": "Points per game",
    "rank": 2,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1072 points in 11 games"
+   "d": "1192 points in 12 games"
   },
   {
-   "v": "79.0",
+   "v": "77.8",
    "k": "Points allowed per game",
-   "rank": 309,
+   "rank": 292,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "869 allowed"
+   "d": "934 allowed"
   },
   {
-   "v": "+203",
+   "v": "+258",
    "k": "Point differential",
-   "rank": 17,
+   "rank": 5,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],
