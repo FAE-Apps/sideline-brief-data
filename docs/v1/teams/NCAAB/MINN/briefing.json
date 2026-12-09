@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T07:59:06Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
+ "updated": "2026-12-09T01:57:00Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "MINN",
   "name": "Minnesota Golden Gophers",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-2",
- "divisionPlace": "T-9th in Big Ten (0-1 conference)",
- "streak": "L2",
+ "record": "7-3",
+ "divisionPlace": "T-10th in Big Ten (0-2 conference)",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "No. 2 Illinois",
-  "opponentRecord": "8-1",
+  "week": "Game 11",
+  "opponent": "SMU",
+  "opponentRecord": "8-2",
   "home": true,
-  "kickoffISO": "2026-12-09T00:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Williams Arena",
-  "note": null
+  "kickoffISO": "2026-12-12T18:30:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "1:30 PM ET",
+  "venue": "Comerica Center",
+  "note": "Neutral site"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 67-81 at Michigan State",
-     "body": "Minnesota lost to No. 4 Michigan State 67-81 on the road (Wed, Dec 2). That puts them at 7-2, T-9th in Big Ten (0-1 conference).",
+     "tag": "new",
+     "title": "Loss, 77-91 vs. Illinois",
+     "body": "Minnesota lost to No. 2 Illinois 77-91 at home (Tue, Dec 8). That puts them at 7-3, T-10th in Big Ten (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Illinois",
-     "body": "Game 10: vs. No. 2 Illinois (8-1), Tue, Dec 8 at 7:00 PM ET, Williams Arena.",
+     "title": "Up next: vs. SMU",
+     "body": "Game 11: vs. SMU (8-2), Sat, Dec 12 at 1:30 PM ET, Comerica Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "title": "Gophers Back at the Barn to Face No. 2 Illinois",
      "body": "From the Minnesota athletics site · Mon, Dec 7. Tap the source to read it there.",
      "sources": [
@@ -171,6 +171,13 @@
    "me": false
   },
   {
+   "team": "Illinois Fighting Illini",
+   "abbr": "ILL",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Michigan State Spartans",
    "abbr": "MSU",
    "w": 1,
@@ -206,13 +213,6 @@
    "me": false
   },
   {
-   "team": "Illinois Fighting Illini",
-   "abbr": "ILL",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Nebraska Cornhuskers",
    "abbr": "NEB",
    "w": 0,
@@ -230,7 +230,7 @@
    "team": "Minnesota Golden Gophers",
    "abbr": "MINN",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": true
   },
   {
@@ -374,8 +374,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "77-91"
   },
   {
    "wk": "11",
@@ -384,7 +384,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "1:30 PM ET"
+   "time": "1:30 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -576,35 +577,31 @@
   }
  ],
  "scouting": {
-  "title": "Illinois Fighting Illini",
+  "title": "SMU Mustangs",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 7:00 PM ET · Williams Arena"
+    "Sat, Dec 12 · 1:30 PM ET · Comerica Center"
    ],
    [
     "Record",
-    "8-1 · T-9th in Big Ten (0-0 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 2 in the AP Top 25"
+    "8-2 · T-4th in ACC by overall record"
    ],
    [
     "Last game",
-    "W 90-68 vs. UConn"
+    "W 61-57 at DePaul"
    ],
    [
     "Streak",
-    "W6"
+    "W2"
    ],
    [
     "Offense",
-    "107.8 points per game (1st of 365)"
+    "84.9 points per game (54th of 365)"
    ],
    [
     "Defense",
-    "71.3 points allowed per game (163rd of 365)"
+    "73.4 points allowed per game (211th of 365)"
    ]
   ],
   "keys": [],
@@ -619,25 +616,25 @@
   {
    "v": "77.4",
    "k": "Points per game",
-   "rank": 183,
+   "rank": 184,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "697 points in 9 games"
+   "d": "774 points in 10 games"
   },
   {
-   "v": "64.0",
+   "v": "66.7",
    "k": "Points allowed per game",
-   "rank": 34,
+   "rank": 62,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "576 allowed"
+   "d": "667 allowed"
   },
   {
-   "v": "+121",
+   "v": "+107",
    "k": "Point differential",
-   "rank": 80,
+   "rank": 100,
    "of": 365,
    "tie": true,
    "lowIsGood": false

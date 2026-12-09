@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T07:59:06Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
+ "updated": "2026-12-09T01:57:00Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "STBK",
   "name": "Stony Brook Seawolves",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-2",
- "divisionPlace": "T-2nd in CAA by overall record",
- "streak": "W6",
+ "record": "8-2",
+ "divisionPlace": "2nd in CAA by overall record",
+ "streak": "W7",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "SUNY-Canton",
-  "opponentRecord": null,
+  "week": "Game 11",
+  "opponent": "La Salle",
+  "opponentRecord": "6-4",
   "home": true,
-  "kickoffISO": "2026-12-08T23:30:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "6:30 PM ET",
+  "kickoffISO": "2026-12-12T19:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "2:00 PM ET",
   "venue": "Stony Brook Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 65-50 at Maine",
-     "body": "Stony Brook beat Maine 65-50 on the road (Sat, Dec 5). That puts them at 7-2, T-2nd in CAA by overall record.",
+     "tag": "new",
+     "title": "Win, 95-45 vs. SUNY-Canton",
+     "body": "Stony Brook beat SUNY-Canton 95-45 at home (Tue, Dec 8). That puts them at 8-2, 2nd in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. SUNY-Canton",
-     "body": "Game 10: vs. SUNY-Canton, Tue, Dec 8 at 6:30 PM ET, Stony Brook Arena.",
+     "title": "Up next: vs. La Salle",
+     "body": "Game 11: vs. La Salle (6-4), Sat, Dec 12 at 2:00 PM ET, Stony Brook Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -113,18 +113,18 @@
    "me": false
   },
   {
+   "team": "Stony Brook Seawolves",
+   "abbr": "STBK",
+   "w": 8,
+   "l": 2,
+   "me": true
+  },
+  {
    "team": "North Carolina A&T Aggies",
    "abbr": "NCAT",
    "w": 7,
    "l": 2,
    "me": false
-  },
-  {
-   "team": "Stony Brook Seawolves",
-   "abbr": "STBK",
-   "w": 7,
-   "l": 2,
-   "me": true
   },
   {
    "team": "William & Mary Tribe",
@@ -178,7 +178,7 @@
   {
    "team": "Hofstra Pride",
    "abbr": "HOF",
-   "w": 3,
+   "w": 4,
    "l": 7,
    "me": false
   },
@@ -295,8 +295,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "95-45"
   },
   {
    "wk": "11",
@@ -305,7 +305,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -479,32 +480,67 @@
    "date": "Tue, Mar 2"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "La Salle Explorers",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 12 · 2:00 PM ET · Stony Brook Arena"
+   ],
+   [
+    "Record",
+    "6-4 · T-11th in A-10 by overall record"
+   ],
+   [
+    "Last game",
+    "W 74-64 vs. Drexel"
+   ],
+   [
+    "Streak",
+    "W4"
+   ],
+   [
+    "Offense",
+    "78.0 points per game (173rd of 365)"
+   ],
+   [
+    "Defense",
+    "76.0 points allowed per game (263rd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "73.6",
+   "v": "75.7",
    "k": "Points per game",
-   "rank": 255,
+   "rank": 220,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "662 points in 9 games"
+   "d": "757 points in 10 games"
   },
   {
-   "v": "58.0",
+   "v": "56.7",
    "k": "Points allowed per game",
-   "rank": 2,
+   "rank": 1,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "522 allowed"
+   "d": "567 allowed"
   },
   {
-   "v": "+140",
+   "v": "+190",
    "k": "Point differential",
-   "rank": 54,
+   "rank": 24,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T07:59:06Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
+ "updated": "2026-12-09T01:57:00Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "MAN",
   "name": "Manhattan Jaspers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-7",
+ "record": "4-7",
  "divisionPlace": "T-10th in Metro (0-2 conference)",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Loyola Maryland",
-  "opponentRecord": "3-6",
+  "week": "Game 12",
+  "opponent": "City College NY",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-09T00:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-12T19:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "2:00 PM ET",
   "venue": "Draddy Gymnasium",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 70-81 at Fairfield",
-     "body": "Manhattan lost to Fairfield 70-81 on the road (Fri, Dec 4). That puts them at 3-7, T-10th in Metro (0-2 conference).",
+     "tag": "new",
+     "title": "Win, 74-63 vs. Loyola Maryland",
+     "body": "Manhattan beat Loyola Maryland 74-63 at home (Tue, Dec 8). That puts them at 4-7, T-10th in Metro (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Loyola Maryland",
-     "body": "Game 11: vs. Loyola Maryland (3-6), Tue, Dec 8 at 7:00 PM ET, Draddy Gymnasium.",
+     "title": "Up next: vs. City College NY",
+     "body": "Game 12: vs. City College NY, Sat, Dec 12 at 2:00 PM ET, Draddy Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -131,17 +131,6 @@
        "url": "https://gojaspers.com/news/2026/11/14/mens-basketball-mens-basketball-drops-saturday-evening-tilt-to-le-moyne.aspx"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Pearce, Sabino Use Strong Second Half to Propel Men’s Basketball Past Maine",
-     "body": "From the Manhattan athletics site · Sun, Nov 8. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Manhattan athletics",
-       "url": "https://gojaspers.com/news/2026/11/8/mens-basketball-pearce-sabino-use-strong-second-half-to-propel-mens-basketball-past-maine.aspx"
-      }
-     ]
     }
    ]
   }
@@ -220,6 +209,13 @@
    "me": false
   },
   {
+   "team": "Manhattan Jaspers",
+   "abbr": "MAN",
+   "w": 0,
+   "l": 2,
+   "me": true
+  },
+  {
    "team": "Marist Red Foxes",
    "abbr": "MRST",
    "w": 0,
@@ -232,13 +228,6 @@
    "w": 0,
    "l": 2,
    "me": false
-  },
-  {
-   "team": "Manhattan Jaspers",
-   "abbr": "MAN",
-   "w": 0,
-   "l": 2,
-   "me": true
   }
  ],
  "schedule": [
@@ -349,8 +338,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "74-63"
   },
   {
    "wk": "12",
@@ -359,7 +348,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -539,65 +529,30 @@
    "time": "7:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Loyola Maryland Greyhounds",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 8 · 7:00 PM ET · Draddy Gymnasium"
-   ],
-   [
-    "Record",
-    "3-6 · 8th in Patriot by overall record"
-   ],
-   [
-    "Last game",
-    "L 43-87 at Dayton"
-   ],
-   [
-    "Streak",
-    "L1"
-   ],
-   [
-    "Offense",
-    "64.3 points per game (346th of 365)"
-   ],
-   [
-    "Defense",
-    "73.7 points allowed per game (215th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "67.9",
+   "v": "68.5",
    "k": "Points per game",
-   "rank": 326,
+   "rank": 321,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "679 points in 10 games"
+   "d": "753 points in 11 games"
   },
   {
-   "v": "77.1",
+   "v": "75.8",
    "k": "Points allowed per game",
-   "rank": 279,
+   "rank": 261,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "771 allowed"
+   "d": "834 allowed"
   },
   {
-   "v": "-92",
+   "v": "-81",
    "k": "Point differential",
-   "rank": 335,
+   "rank": 328,
    "of": 365,
    "tie": false,
    "lowIsGood": false

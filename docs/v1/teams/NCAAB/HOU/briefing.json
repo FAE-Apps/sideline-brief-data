@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T19:40:23Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 2:40 PM ET",
+ "updated": "2026-12-09T01:57:00Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "HOU",
   "name": "Houston Cougars",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-0",
+ "record": "11-0",
  "divisionPlace": "1st in Big 12 by overall record",
- "streak": "W10",
+ "streak": "W11",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Alabama",
-  "opponentRecord": "6-3",
-  "home": false,
-  "kickoffISO": "2026-12-08T23:30:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "6:30 PM ET",
-  "venue": "Madison Square Garden",
+  "week": "Game 12",
+  "opponent": "No. 14 LSU",
+  "opponentRecord": "10-0",
+  "home": true,
+  "kickoffISO": "2026-12-13T20:30:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "3:30 PM ET",
+  "venue": "Toyota Center (Houston)",
   "note": "Neutral site"
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 73-51 vs. Texas State",
-     "body": "Houston beat Texas State 73-51 at home (Sat, Dec 5). That puts them at 10-0, 1st in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Win, 84-78 vs. Alabama",
+     "body": "Houston beat Alabama 84-78 on a neutral site (Tue, Dec 8). That puts them at 11-0, 1st in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Alabama",
-     "body": "Game 11: vs. Alabama (6-3), Tue, Dec 8 at 6:30 PM ET, Madison Square Garden.",
+     "title": "Up next: vs. LSU",
+     "body": "Game 12: vs. No. 14 LSU (10-0), Sun, Dec 13 at 3:30 PM ET, Toyota Center (Houston).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 1 in the AP Top 25",
-     "body": "Houston is ranked No. 1 in the latest AP Top 25, at 10-0.",
+     "body": "Houston is ranked No. 1 in the latest AP Top 25, at 11-0.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -124,7 +124,7 @@
   {
    "team": "Houston Cougars",
    "abbr": "HOU",
-   "w": 10,
+   "w": 11,
    "l": 0,
    "me": true
   },
@@ -342,8 +342,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "84-78"
   },
   {
    "wk": "12",
@@ -352,7 +352,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 13",
-   "time": "3:30 PM ET"
+   "time": "3:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -532,31 +533,35 @@
   }
  ],
  "scouting": {
-  "title": "Alabama Crimson Tide",
+  "title": "LSU Tigers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 6:30 PM ET · Madison Square Garden"
+    "Sun, Dec 13 · 3:30 PM ET · Toyota Center (Houston)"
    ],
    [
     "Record",
-    "6-3 · T-12th in SEC by overall record"
+    "10-0 · T-1st in SEC by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 14 in the AP Top 25"
    ],
    [
     "Last game",
-    "L 68-101 at Miami"
+    "W 86-63 vs. Hofstra"
    ],
    [
     "Streak",
-    "L2"
+    "W10"
    ],
    [
     "Offense",
-    "90.3 points per game (10th of 365)"
+    "90.7 points per game (8th of 365)"
    ],
    [
     "Defense",
-    "82.4 points allowed per game (342nd of 365)"
+    "70.1 points allowed per game (132nd of 365)"
    ]
   ],
   "keys": [],
@@ -569,29 +574,29 @@
  },
  "teamStats": [
   {
-   "v": "85.7",
+   "v": "85.5",
    "k": "Points per game",
-   "rank": 43,
+   "rank": 46,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "857 points in 10 games"
+   "d": "941 points in 11 games"
   },
   {
-   "v": "59.6",
+   "v": "61.3",
    "k": "Points allowed per game",
-   "rank": 7,
+   "rank": 12,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "596 allowed"
+   "d": "674 allowed"
   },
   {
-   "v": "+261",
+   "v": "+267",
    "k": "Point differential",
-   "rank": 4,
+   "rank": 3,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T19:40:23Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 2:40 PM ET",
+ "updated": "2026-12-09T01:57:00Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "LIN",
   "name": "Lindenwood Lions",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-7",
- "divisionPlace": "6th in OVC by overall record",
- "streak": "L1",
+ "record": "4-7",
+ "divisionPlace": "T-4th in OVC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Baptist Bible",
-  "opponentRecord": null,
+  "week": "Game 12",
+  "opponent": "Northern Illinois",
+  "opponentRecord": "8-3",
   "home": true,
-  "kickoffISO": "2026-12-09T00:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-12T19:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "2:00 PM ET",
   "venue": "Hyland Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 71-84 vs. Omaha",
-     "body": "Lindenwood lost to Omaha 71-84 at home (Sat, Dec 5). That puts them at 3-7, 6th in OVC by overall record.",
+     "tag": "new",
+     "title": "Win, 109-60 vs. Baptist Bible",
+     "body": "Lindenwood beat Baptist Bible 109-60 at home (Tue, Dec 8). That puts them at 4-7, T-4th in OVC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Baptist Bible",
-     "body": "Game 11: vs. Baptist Bible, Tue, Dec 8 at 7:00 PM ET, Hyland Arena.",
+     "title": "Up next: vs. Northern Illinois",
+     "body": "Game 12: vs. Northern Illinois (8-3), Sat, Dec 12 at 2:00 PM ET, Hyland Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -132,7 +132,7 @@
   {
    "team": "Lindenwood Lions",
    "abbr": "LIN",
-   "w": 3,
+   "w": 4,
    "l": 7,
    "me": true
   },
@@ -144,15 +144,15 @@
    "me": false
   },
   {
-   "team": "Eastern Illinois Panthers",
-   "abbr": "EIU",
-   "w": 2,
+   "team": "Western Illinois Leathernecks",
+   "abbr": "WIU",
+   "w": 3,
    "l": 9,
    "me": false
   },
   {
-   "team": "Western Illinois Leathernecks",
-   "abbr": "WIU",
+   "team": "Eastern Illinois Panthers",
+   "abbr": "EIU",
    "w": 2,
    "l": 9,
    "me": false
@@ -266,8 +266,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "109-60"
   },
   {
    "wk": "12",
@@ -276,7 +276,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -449,30 +450,65 @@
    "time": "4:30 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Northern Illinois Huskies",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 12 · 2:00 PM ET · Hyland Arena"
+   ],
+   [
+    "Record",
+    "8-3 · T-1st in Horizon (2-0 conference)"
+   ],
+   [
+    "Last game",
+    "W 84-66 vs. Milwaukee"
+   ],
+   [
+    "Streak",
+    "W5"
+   ],
+   [
+    "Offense",
+    "76.9 points per game (197th of 365)"
+   ],
+   [
+    "Defense",
+    "71.2 points allowed per game (161st of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "76.2",
+   "v": "79.2",
    "k": "Points per game",
-   "rank": 206,
+   "rank": 153,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "762 points in 10 games"
+   "d": "871 points in 11 games"
   },
   {
-   "v": "70.7",
+   "v": "69.7",
    "k": "Points allowed per game",
-   "rank": 146,
+   "rank": 120,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "707 allowed"
+   "d": "767 allowed"
   },
   {
-   "v": "+55",
+   "v": "+104",
    "k": "Point differential",
-   "rank": 183,
+   "rank": 105,
    "of": 365,
    "tie": false,
    "lowIsGood": false

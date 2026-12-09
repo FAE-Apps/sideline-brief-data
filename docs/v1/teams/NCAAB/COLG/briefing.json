@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T07:59:06Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
+ "updated": "2026-12-09T01:57:00Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "COLG",
   "name": "Colgate Raiders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
- "divisionPlace": "2nd in Patriot by overall record",
- "streak": "W6",
+ "record": "6-5",
+ "divisionPlace": "T-2nd in Patriot by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Syracuse",
-  "opponentRecord": "6-2",
+  "week": "Game 12",
+  "opponent": "Iona",
+  "opponentRecord": "5-6",
   "home": false,
-  "kickoffISO": "2026-12-09T00:00:00Z",
-  "dateLabel": "Tue, Dec 8",
+  "kickoffISO": "2026-12-13T00:00:00Z",
+  "dateLabel": "Sat, Dec 12",
   "timeLabel": "7:00 PM ET",
-  "venue": "JMA Wireless Dome",
+  "venue": "Hynes Athletics Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 82-74 vs. Cornell",
-     "body": "Colgate beat Cornell 82-74 at home (Sat, Dec 5). That puts them at 6-4, 2nd in Patriot by overall record.",
+     "tag": "new",
+     "title": "Loss, 57-81 at Syracuse",
+     "body": "Colgate lost to Syracuse 57-81 on the road (Tue, Dec 8). That puts them at 6-5, T-2nd in Patriot by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Syracuse",
-     "body": "Game 11: at Syracuse (6-2), Tue, Dec 8 at 7:00 PM ET, JMA Wireless Dome.",
+     "title": "Up next: at Iona",
+     "body": "Game 12: at Iona (5-6), Sat, Dec 12 at 7:00 PM ET, Hynes Athletics Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -64,13 +64,6 @@
    "me": false
   },
   {
-   "team": "Colgate Raiders",
-   "abbr": "COLG",
-   "w": 6,
-   "l": 4,
-   "me": true
-  },
-  {
    "team": "American University Eagles",
    "abbr": "AMER",
    "w": 6,
@@ -83,6 +76,13 @@
    "w": 6,
    "l": 5,
    "me": false
+  },
+  {
+   "team": "Colgate Raiders",
+   "abbr": "COLG",
+   "w": 6,
+   "l": 5,
+   "me": true
   },
   {
    "team": "Navy Midshipmen",
@@ -109,20 +109,20 @@
    "team": "Loyola Maryland Greyhounds",
    "abbr": "LMD",
    "w": 3,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
    "team": "Bucknell Bison",
    "abbr": "BUCK",
-   "w": 2,
+   "w": 3,
    "l": 9,
    "me": false
   },
   {
    "team": "Holy Cross Crusaders",
    "abbr": "HC",
-   "w": 1,
+   "w": 2,
    "l": 9,
    "me": false
   }
@@ -235,8 +235,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "57-81"
   },
   {
    "wk": "12",
@@ -245,7 +245,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -413,31 +414,31 @@
   }
  ],
  "scouting": {
-  "title": "Syracuse Orange",
+  "title": "Iona Gaels",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 7:00 PM ET · JMA Wireless Dome"
+    "Sat, Dec 12 · 7:00 PM ET · Hynes Athletics Center"
    ],
    [
     "Record",
-    "6-2 · 9th in ACC by overall record"
+    "5-6 · T-1st in Metro (2-0 conference)"
    ],
    [
     "Last game",
-    "W 66-62 at Oklahoma"
+    "W 57-55 vs. Marist"
    ],
    [
     "Streak",
-    "W4"
+    "W2"
    ],
    [
     "Offense",
-    "79.1 points per game (152nd of 365)"
+    "64.9 points per game (344th of 365)"
    ],
    [
     "Defense",
-    "68.4 points allowed per game (96th of 365)"
+    "68.5 points allowed per game (98th of 365)"
    ]
   ],
   "keys": [],
@@ -450,29 +451,29 @@
  },
  "teamStats": [
   {
-   "v": "74.4",
+   "v": "72.8",
    "k": "Points per game",
-   "rank": 245,
+   "rank": 268,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "744 points in 10 games"
+   "d": "801 points in 11 games"
   },
   {
-   "v": "66.1",
+   "v": "67.5",
    "k": "Points allowed per game",
-   "rank": 54,
+   "rank": 76,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "661 allowed"
+   "d": "742 allowed"
   },
   {
-   "v": "+83",
+   "v": "+59",
    "k": "Point differential",
-   "rank": 136,
+   "rank": 178,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

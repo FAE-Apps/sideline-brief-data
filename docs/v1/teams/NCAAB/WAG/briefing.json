@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T07:59:06Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
+ "updated": "2026-12-09T01:57:00Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "WAG",
   "name": "Wagner Seahawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-7",
+ "record": "2-8",
  "divisionPlace": "8th in NEC by overall record",
- "streak": "L2",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "No. 7 St. John's",
-  "opponentRecord": "9-1",
-  "home": false,
-  "kickoffISO": "2026-12-08T23:30:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "6:30 PM ET",
-  "venue": "Carnesecca Arena",
+  "week": "Game 11",
+  "opponent": "UMBC",
+  "opponentRecord": "6-7",
+  "home": true,
+  "kickoffISO": "2026-12-12T18:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Spiro Sports Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 46-79 at High Point",
-     "body": "Wagner lost to High Point 46-79 on the road (Fri, Dec 4). That puts them at 2-7, 8th in NEC by overall record.",
+     "tag": "new",
+     "title": "Loss, 55-85 at St. John's",
+     "body": "Wagner lost to No. 7 St. John's 55-85 on the road (Tue, Dec 8). That puts them at 2-8, 8th in NEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at St. John's",
-     "body": "Game 10: at No. 7 St. John's (9-1), Tue, Dec 8 at 6:30 PM ET, Carnesecca Arena.",
+     "title": "Up next: vs. UMBC",
+     "body": "Game 11: vs. UMBC (6-7), Sat, Dec 12 at 1:00 PM ET, Spiro Sports Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -169,14 +169,14 @@
    "team": "Wagner Seahawks",
    "abbr": "WAG",
    "w": 2,
-   "l": 7,
+   "l": 8,
    "me": true
   },
   {
    "team": "Long Island University Sharks",
    "abbr": "LIU",
    "w": 1,
-   "l": 9,
+   "l": 10,
    "me": false
   }
  ],
@@ -278,8 +278,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "55-85"
   },
   {
    "wk": "11",
@@ -288,7 +288,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -442,35 +443,31 @@
   }
  ],
  "scouting": {
-  "title": "St. John's Red Storm",
+  "title": "UMBC Retrievers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 6:30 PM ET · Carnesecca Arena"
+    "Sat, Dec 12 · 1:00 PM ET · Spiro Sports Center"
    ],
    [
     "Record",
-    "9-1 · T-1st in Big East by overall record"
-   ],
-   [
-    "Ranking",
-    "No. 7 in the AP Top 25"
+    "6-7 · 4th in Am. East by overall record"
    ],
    [
     "Last game",
-    "W 64-62 vs. Arizona"
+    "L 49-51 vs. Bucknell"
    ],
    [
     "Streak",
-    "W3"
+    "L1"
    ],
    [
     "Offense",
-    "88.6 points per game (23rd of 365)"
+    "66.3 points per game (339th of 365)"
    ],
    [
     "Defense",
-    "68.7 points allowed per game (102nd of 365)"
+    "72.2 points allowed per game (183rd of 365)"
    ]
   ],
   "keys": [],
@@ -483,27 +480,27 @@
  },
  "teamStats": [
   {
-   "v": "62.7",
+   "v": "61.9",
    "k": "Points per game",
-   "rank": 355,
+   "rank": 356,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "564 points in 9 games"
+   "d": "619 points in 10 games"
   },
   {
-   "v": "70.6",
+   "v": "72.0",
    "k": "Points allowed per game",
-   "rank": 142,
+   "rank": 174,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "635 allowed"
+   "d": "720 allowed"
   },
   {
-   "v": "-71",
+   "v": "-101",
    "k": "Point differential",
-   "rank": 323,
+   "rank": 340,
    "of": 365,
    "tie": false,
    "lowIsGood": false

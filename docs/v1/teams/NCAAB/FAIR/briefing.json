@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T19:40:23Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 2:40 PM ET",
+ "updated": "2026-12-09T01:57:00Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "FAIR",
   "name": "Fairfield Stags",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
+ "record": "7-4",
  "divisionPlace": "T-5th in Metro (1-1 conference)",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Providence",
-  "opponentRecord": "6-4",
-  "home": false,
-  "kickoffISO": "2026-12-09T00:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Amica Mutual Pavilion",
+  "week": "Game 12",
+  "opponent": "Le Moyne",
+  "opponentRecord": "4-8",
+  "home": true,
+  "kickoffISO": "2026-12-13T22:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Leo D. Mahoney Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 60-67 at Merrimack",
-     "body": "Fairfield lost to Merrimack 60-67 on the road (Sun, Dec 6). That puts them at 7-3, T-5th in Metro (1-1 conference).",
+     "tag": "new",
+     "title": "Loss, 56-93 at Providence",
+     "body": "Fairfield lost to Providence 56-93 on the road (Tue, Dec 8). That puts them at 7-4, T-5th in Metro (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Providence",
-     "body": "Game 11: at Providence (6-4), Tue, Dec 8 at 7:00 PM ET, Amica Mutual Pavilion.",
+     "title": "Up next: vs. Le Moyne",
+     "body": "Game 12: vs. Le Moyne (4-8), Sun, Dec 13 at 5:00 PM ET, Leo D. Mahoney Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "title": "Fairfield Resumes Non-Conference Action, Tuesday at Providence",
      "body": "From the Fairfield athletics site · Mon, Dec 7. Tap the source to read it there.",
      "sources": [
@@ -187,6 +187,13 @@
    "me": false
   },
   {
+   "team": "Manhattan Jaspers",
+   "abbr": "MAN",
+   "w": 0,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Marist Red Foxes",
    "abbr": "MRST",
    "w": 0,
@@ -196,13 +203,6 @@
   {
    "team": "Quinnipiac Bobcats",
    "abbr": "QUIN",
-   "w": 0,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Manhattan Jaspers",
-   "abbr": "MAN",
    "w": 0,
    "l": 2,
    "me": false
@@ -316,8 +316,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "56-93"
   },
   {
    "wk": "12",
@@ -326,7 +326,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 13",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -501,31 +502,31 @@
   }
  ],
  "scouting": {
-  "title": "Providence Friars",
+  "title": "Le Moyne Dolphins",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 7:00 PM ET · Amica Mutual Pavilion"
+    "Sun, Dec 13 · 5:00 PM ET · Leo D. Mahoney Arena"
    ],
    [
     "Record",
-    "6-4 · T-9th in Big East by overall record"
+    "4-8 · T-6th in NEC by overall record"
    ],
    [
     "Last game",
-    "L 71-75 at Rhode Island"
+    "L 40-64 at Clemson"
    ],
    [
     "Streak",
-    "L1"
+    "L3"
    ],
    [
     "Offense",
-    "72.4 points per game (274th of 365)"
+    "69.4 points per game (307th of 365)"
    ],
    [
     "Defense",
-    "66.0 points allowed per game (51st of 365)"
+    "73.5 points allowed per game (212th of 365)"
    ]
   ],
   "keys": [],
@@ -538,27 +539,27 @@
  },
  "teamStats": [
   {
-   "v": "69.4",
+   "v": "68.2",
    "k": "Points per game",
-   "rank": 310,
+   "rank": 324,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "694 points in 10 games"
+   "d": "750 points in 11 games"
   },
   {
-   "v": "66.2",
+   "v": "68.6",
    "k": "Points allowed per game",
-   "rank": 56,
+   "rank": 102,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "662 allowed"
+   "d": "755 allowed"
   },
   {
-   "v": "+32",
+   "v": "-5",
    "k": "Point differential",
-   "rank": 215,
+   "rank": 265,
    "of": 365,
    "tie": true,
    "lowIsGood": false

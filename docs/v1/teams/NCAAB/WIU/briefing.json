@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T07:59:06Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
+ "updated": "2026-12-09T01:57:00Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "WIU",
   "name": "Western Illinois Leathernecks",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-9",
- "divisionPlace": "T-8th in OVC by overall record",
- "streak": "L3",
+ "record": "3-9",
+ "divisionPlace": "8th in OVC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "St. Ambrose",
-  "opponentRecord": null,
+  "week": "Game 13",
+  "opponent": "Tennessee State",
+  "opponentRecord": "4-4",
   "home": true,
-  "kickoffISO": "2026-12-09T00:00:00Z",
-  "dateLabel": "Tue, Dec 8",
+  "kickoffISO": "2026-12-12T00:00:00Z",
+  "dateLabel": "Fri, Dec 11",
   "timeLabel": "7:00 PM ET",
   "venue": "Western Hall",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 57-88 at Indiana",
-     "body": "Western Illinois lost to No. 15 Indiana 57-88 on the road (Thu, Dec 3). That puts them at 2-9, T-8th in OVC by overall record.",
+     "tag": "new",
+     "title": "Win, 96-61 vs. St. Ambrose",
+     "body": "Western Illinois beat St. Ambrose 96-61 at home (Tue, Dec 8). That puts them at 3-9, 8th in OVC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. St. Ambrose",
-     "body": "Game 12: vs. St. Ambrose, Tue, Dec 8 at 7:00 PM ET, Western Hall.",
+     "title": "Up next: vs. Tennessee State",
+     "body": "Game 13: vs. Tennessee State (4-4), Fri, Dec 11 at 7:00 PM ET, Western Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "title": "Leathernecks return home for a matchup vs. St. Ambrose",
      "body": "From the Western Illinois athletics site · Mon, Dec 7. Tap the source to read it there.",
      "sources": [
@@ -132,7 +132,7 @@
   {
    "team": "Lindenwood Lions",
    "abbr": "LIN",
-   "w": 3,
+   "w": 4,
    "l": 7,
    "me": false
   },
@@ -144,18 +144,18 @@
    "me": false
   },
   {
+   "team": "Western Illinois Leathernecks",
+   "abbr": "WIU",
+   "w": 3,
+   "l": 9,
+   "me": true
+  },
+  {
    "team": "Eastern Illinois Panthers",
    "abbr": "EIU",
    "w": 2,
    "l": 9,
    "me": false
-  },
-  {
-   "team": "Western Illinois Leathernecks",
-   "abbr": "WIU",
-   "w": 2,
-   "l": 9,
-   "me": true
   }
  ],
  "schedule": [
@@ -276,8 +276,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "96-61"
   },
   {
    "wk": "13",
@@ -286,7 +286,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 11",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -451,32 +452,67 @@
    "time": "4:30 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Tennessee State Tigers",
+  "facts": [
+   [
+    "Game",
+    "Fri, Dec 11 · 7:00 PM ET · Western Hall"
+   ],
+   [
+    "Record",
+    "4-4 · 2nd in OVC by overall record"
+   ],
+   [
+    "Last game",
+    "W 93-56 vs. Florida A&M"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "86.4 points per game (36th of 365)"
+   ],
+   [
+    "Defense",
+    "75.8 points allowed per game (258th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "66.5",
+   "v": "68.9",
    "k": "Points per game",
-   "rank": 338,
+   "rank": 318,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": false,
+   "d": "827 points in 12 games"
+  },
+  {
+   "v": "71.7",
+   "k": "Points allowed per game",
+   "rank": 166,
    "of": 365,
    "tie": true,
-   "lowIsGood": false,
-   "d": "731 points in 11 games"
-  },
-  {
-   "v": "72.6",
-   "k": "Points allowed per game",
-   "rank": 189,
-   "of": 365,
-   "tie": false,
    "lowIsGood": true,
-   "d": "799 allowed"
+   "d": "860 allowed"
   },
   {
-   "v": "-68",
+   "v": "-33",
    "k": "Point differential",
-   "rank": 322,
+   "rank": 289,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

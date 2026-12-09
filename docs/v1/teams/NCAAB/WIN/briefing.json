@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T19:40:23Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 2:40 PM ET",
+ "updated": "2026-12-09T01:57:00Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "WIN",
   "name": "Winthrop Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-8",
+ "record": "3-8",
  "divisionPlace": "9th in Big South by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Bob Jones",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-08T23:30:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "6:30 PM ET",
-  "venue": "Winthrop Coliseum",
+  "week": "Game 12",
+  "opponent": "No. 25 Utah State",
+  "opponentRecord": "8-1",
+  "home": false,
+  "kickoffISO": "2026-12-13T03:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "10:00 PM ET",
+  "venue": "Dee Glen Smith Spectrum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 80-88 at Coastal Carolina",
-     "body": "Winthrop lost to Coastal Carolina 80-88 on the road (Sat, Dec 5). That puts them at 2-8, 9th in Big South by overall record.",
+     "tag": "new",
+     "title": "Win, 118-66 vs. Bob Jones",
+     "body": "Winthrop beat Bob Jones 118-66 at home (Tue, Dec 8). That puts them at 3-8, 9th in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bob Jones",
-     "body": "Game 11: vs. Bob Jones, Tue, Dec 8 at 6:30 PM ET, Winthrop Coliseum.",
+     "title": "Up next: at Utah State",
+     "body": "Game 12: at No. 25 Utah State (8-1), Sat, Dec 12 at 10:00 PM ET, Dee Glen Smith Spectrum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Natsvlishvili's Career-High 33 Points Leads Eagles In Win Over Bob Jones",
+     "body": "From the Winthrop athletics site · Tue, Dec 8. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Winthrop athletics",
+       "url": "https://winthropeagles.com/news/2026/12/8/mens-basketball-natsvlishvilis-career-high-33-points-leads-eagles-in-win-over-bob-jones.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Eagles Back In Action At Home Tuesday Night Against Bob Jones",
@@ -175,7 +186,7 @@
   {
    "team": "Winthrop Eagles",
    "abbr": "WIN",
-   "w": 2,
+   "w": 3,
    "l": 8,
    "me": true
   }
@@ -288,8 +299,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "118-66"
   },
   {
    "wk": "12",
@@ -298,7 +309,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -477,32 +489,71 @@
    "time": "6:30 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Utah State Aggies",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 12 · 10:00 PM ET · Dee Glen Smith Spectrum"
+   ],
+   [
+    "Record",
+    "8-1 · 3rd in Pac-12 by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 25 in the AP Top 25"
+   ],
+   [
+    "Last game",
+    "W 97-47 vs. Montana"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "95.8 points per game (3rd of 365)"
+   ],
+   [
+    "Defense",
+    "67.8 points allowed per game (88th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "85.5",
+   "v": "88.5",
    "k": "Points per game",
-   "rank": 46,
+   "rank": 24,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "855 points in 10 games"
+   "d": "973 points in 11 games"
   },
   {
-   "v": "91.0",
+   "v": "88.7",
    "k": "Points allowed per game",
-   "rank": 362,
+   "rank": 360,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "910 allowed"
+   "d": "976 allowed"
   },
   {
-   "v": "-55",
+   "v": "-3",
    "k": "Point differential",
-   "rank": 311,
+   "rank": 261,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

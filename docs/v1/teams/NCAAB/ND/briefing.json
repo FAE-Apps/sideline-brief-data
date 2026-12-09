@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T07:59:06Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
+ "updated": "2026-12-09T01:57:00Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "ND",
   "name": "Notre Dame Fighting Irish",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-3",
+ "record": "9-3",
  "divisionPlace": "10th in ACC by overall record",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Long Island University",
-  "opponentRecord": "1-9",
+  "week": "Game 13",
+  "opponent": "Ohio State",
+  "opponentRecord": "6-4",
   "home": true,
-  "kickoffISO": "2026-12-09T00:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-12T19:30:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "2:30 PM ET",
   "venue": "Purcell Pavilion",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 73-76 vs. TCU",
-     "body": "Notre Dame lost to TCU 73-76 at home (Sat, Dec 5). That puts them at 8-3, 10th in ACC by overall record.",
+     "tag": "new",
+     "title": "Win, 80-46 vs. Long Island University",
+     "body": "Notre Dame beat Long Island University 80-46 at home (Tue, Dec 8). That puts them at 9-3, 10th in ACC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Long Island University",
-     "body": "Game 12: vs. Long Island University (1-9), Tue, Dec 8 at 7:00 PM ET, Purcell Pavilion.",
+     "title": "Up next: vs. Ohio State",
+     "body": "Game 13: vs. Ohio State (6-4), Sat, Dec 12 at 2:30 PM ET, Purcell Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -115,14 +115,14 @@
   {
    "team": "Syracuse Orange",
    "abbr": "SYR",
-   "w": 6,
+   "w": 7,
    "l": 2,
    "me": false
   },
   {
    "team": "Notre Dame Fighting Irish",
    "abbr": "ND",
-   "w": 8,
+   "w": 9,
    "l": 3,
    "me": true
   },
@@ -301,8 +301,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "80-46"
   },
   {
    "wk": "13",
@@ -311,7 +311,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 12",
-   "time": "2:30 PM ET"
+   "time": "2:30 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -486,31 +487,31 @@
   }
  ],
  "scouting": {
-  "title": "Long Island University Sharks",
+  "title": "Ohio State Buckeyes",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 7:00 PM ET · Purcell Pavilion"
+    "Sat, Dec 12 · 2:30 PM ET · Purcell Pavilion"
    ],
    [
     "Record",
-    "1-9 · 9th in NEC by overall record"
+    "6-4 · T-8th in Big Ten (1-1 conference)"
    ],
    [
     "Last game",
-    "L 57-88 at George Washington"
+    "L 65-66 vs. Maryland"
    ],
    [
     "Streak",
-    "L3"
+    "L1"
    ],
    [
     "Offense",
-    "69.8 points per game (305th of 365)"
+    "82.0 points per game (100th of 365)"
    ],
    [
     "Defense",
-    "82.2 points allowed per game (340th of 365)"
+    "72.2 points allowed per game (181st of 365)"
    ]
   ],
   "keys": [],
@@ -523,29 +524,29 @@
  },
  "teamStats": [
   {
-   "v": "83.1",
+   "v": "82.8",
    "k": "Points per game",
-   "rank": 76,
+   "rank": 88,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "914 points in 11 games"
+   "d": "994 points in 12 games"
   },
   {
-   "v": "72.3",
+   "v": "70.1",
    "k": "Points allowed per game",
-   "rank": 181,
+   "rank": 131,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "795 allowed"
+   "d": "841 allowed"
   },
   {
-   "v": "+119",
+   "v": "+153",
    "k": "Point differential",
-   "rank": 84,
+   "rank": 46,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

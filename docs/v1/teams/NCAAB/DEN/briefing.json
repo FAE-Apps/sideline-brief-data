@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T07:59:06Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
+ "updated": "2026-12-09T01:57:00Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "DEN",
   "name": "Denver Pioneers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-7",
+ "record": "3-7",
  "divisionPlace": "10th in WCC by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Kansas City",
-  "opponentRecord": "6-5",
-  "home": false,
-  "kickoffISO": "2026-12-08T23:30:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "6:30 PM ET",
-  "venue": "Swinney Center",
+  "week": "Game 11",
+  "opponent": "Sam Houston",
+  "opponentRecord": "4-5",
+  "home": true,
+  "kickoffISO": "2026-12-09T21:00:00Z",
+  "dateLabel": "Wed, Dec 9",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Hamilton Gymnasium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 56-58 at SIU Edwardsville",
-     "body": "Denver lost to SIU Edwardsville 56-58 on the road (Sat, Dec 5). That puts them at 2-7, 10th in WCC by overall record.",
+     "tag": "new",
+     "title": "Win, 77-74 at Kansas City",
+     "body": "Denver beat Kansas City 77-74 on the road (Tue, Dec 8). That puts them at 3-7, 10th in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Kansas City",
-     "body": "Game 10: at Kansas City (6-5), Tue, Dec 8 at 6:30 PM ET, Swinney Center.",
+     "title": "Up next: vs. Sam Houston",
+     "body": "Game 11: vs. Sam Houston (4-5), Wed, Dec 9 at 4:00 PM ET, Hamilton Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -171,7 +171,7 @@
   {
    "team": "Denver Pioneers",
    "abbr": "DEN",
-   "w": 2,
+   "w": 3,
    "l": 7,
    "me": true
   }
@@ -274,8 +274,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "77-74"
   },
   {
    "wk": "11",
@@ -284,7 +284,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -460,31 +461,31 @@
   }
  ],
  "scouting": {
-  "title": "Kansas City Roos",
+  "title": "Sam Houston Bearkats",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 6:30 PM ET · Swinney Center"
+    "Wed, Dec 9 · 4:00 PM ET · Hamilton Gymnasium"
    ],
    [
     "Record",
-    "6-5 · T-4th in Summit by overall record"
+    "4-5 · 9th in CUSA by overall record"
    ],
    [
     "Last game",
-    "W 76-71 vs. Duquesne"
+    "L 71-79 at Rice"
    ],
    [
     "Streak",
-    "W3"
+    "L1"
    ],
    [
     "Offense",
-    "77.0 points per game (194th of 365)"
+    "80.7 points per game (127th of 365)"
    ],
    [
     "Defense",
-    "73.0 points allowed per game (200th of 365)"
+    "78.9 points allowed per game (308th of 365)"
    ]
   ],
   "keys": [],
@@ -497,25 +498,25 @@
  },
  "teamStats": [
   {
-   "v": "68.2",
+   "v": "69.1",
    "k": "Points per game",
-   "rank": 323,
+   "rank": 316,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "614 points in 9 games"
+   "d": "691 points in 10 games"
   },
   {
-   "v": "70.0",
+   "v": "70.4",
    "k": "Points allowed per game",
-   "rank": 130,
+   "rank": 138,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "630 allowed"
+   "d": "704 allowed"
   },
   {
-   "v": "-16",
+   "v": "-13",
    "k": "Point differential",
    "rank": 274,
    "of": 365,

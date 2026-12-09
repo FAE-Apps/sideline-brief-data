@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T07:59:06Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
+ "updated": "2026-12-09T01:57:00Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "BUCK",
   "name": "Bucknell Bison",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-9",
+ "record": "3-9",
  "divisionPlace": "9th in Patriot by overall record",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "UMBC",
-  "opponentRecord": "6-6",
-  "home": false,
-  "kickoffISO": "2026-12-08T23:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Chesapeake Employers Insurance Arena",
+  "week": "Game 13",
+  "opponent": "Immaculata",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-19T00:00:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Sojka Pavilion",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 79-69 vs. St. Thomas-Minnesota",
-     "body": "Bucknell beat St. Thomas-Minnesota 79-69 at home (Sat, Dec 5). That puts them at 2-9, 9th in Patriot by overall record.",
+     "tag": "new",
+     "title": "Win, 51-49 at UMBC",
+     "body": "Bucknell beat UMBC 51-49 on the road (Tue, Dec 8). That puts them at 3-9, 9th in Patriot by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at UMBC",
-     "body": "Game 12: at UMBC (6-6), Tue, Dec 8 at 6:00 PM ET, Chesapeake Employers Insurance Arena.",
+     "title": "Up next: vs. Immaculata",
+     "body": "Game 13: vs. Immaculata, Fri, Dec 18 at 7:00 PM ET, Sojka Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,17 @@
    "items": [
     {
      "tag": "new",
+     "title": "Big Plays at Both Ends in Final 10 Seconds Lift Bison Men to 51-49 Win at UMBC",
+     "body": "From the Bucknell athletics site · Tue, Dec 8. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Bucknell athletics",
+       "url": "https://bucknellbison.com/news/2026/12/8/mens-basketball-big-plays-at-both-ends-in-final-10-seconds-lift-bison-men-to-51-49-win-at-umbc"
+      }
+     ]
+    },
+    {
+     "tag": "",
      "title": "Men's Basketball Wraps up First Semester Tuesday at UMBC",
      "body": "From the Bucknell athletics site · Mon, Dec 7. Tap the source to read it there.",
      "sources": [
@@ -98,17 +109,6 @@
        "url": "https://bucknellbison.com/news/2026/12/2/mens-basketball-downed-by-delaware"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Men's Basketball Continues Road Stretch at Delaware Wednesday",
-     "body": "From the Bucknell athletics site · Tue, Dec 1. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Bucknell athletics",
-       "url": "https://bucknellbison.com/news/2026/12/1/mens-basketball-continues-road-stretch-at-delaware-wednesday"
-      }
-     ]
     }
    ]
   }
@@ -124,13 +124,6 @@
    "me": false
   },
   {
-   "team": "Colgate Raiders",
-   "abbr": "COLG",
-   "w": 6,
-   "l": 4,
-   "me": false
-  },
-  {
    "team": "American University Eagles",
    "abbr": "AMER",
    "w": 6,
@@ -140,6 +133,13 @@
   {
    "team": "Lehigh Mountain Hawks",
    "abbr": "LEH",
+   "w": 6,
+   "l": 5,
+   "me": false
+  },
+  {
+   "team": "Colgate Raiders",
+   "abbr": "COLG",
    "w": 6,
    "l": 5,
    "me": false
@@ -169,20 +169,20 @@
    "team": "Loyola Maryland Greyhounds",
    "abbr": "LMD",
    "w": 3,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
    "team": "Bucknell Bison",
    "abbr": "BUCK",
-   "w": 2,
+   "w": 3,
    "l": 9,
    "me": true
   },
   {
    "team": "Holy Cross Crusaders",
    "abbr": "HC",
-   "w": 1,
+   "w": 2,
    "l": 9,
    "me": false
   }
@@ -305,8 +305,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 8",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "51-49"
   },
   {
    "wk": "13",
@@ -315,7 +315,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -473,65 +474,30 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "UMBC Retrievers",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 8 · 6:00 PM ET · Chesapeake Employers Insurance Arena"
-   ],
-   [
-    "Record",
-    "6-6 · 4th in Am. East by overall record"
-   ],
-   [
-    "Last game",
-    "W 64-60 at Delaware State"
-   ],
-   [
-    "Streak",
-    "W2"
-   ],
-   [
-    "Offense",
-    "67.8 points per game (328th of 365)"
-   ],
-   [
-    "Defense",
-    "74.0 points allowed per game (222nd of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "67.9",
+   "v": "66.5",
    "k": "Points per game",
-   "rank": 325,
+   "rank": 337,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "747 points in 11 games"
+   "d": "798 points in 12 games"
   },
   {
-   "v": "82.2",
+   "v": "79.4",
    "k": "Points allowed per game",
-   "rank": 339,
+   "rank": 320,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "904 allowed"
+   "d": "953 allowed"
   },
   {
-   "v": "-157",
+   "v": "-155",
    "k": "Point differential",
-   "rank": 352,
+   "rank": 351,
    "of": 365,
    "tie": false,
    "lowIsGood": false

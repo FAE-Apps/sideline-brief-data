@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T07:59:06Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
+ "updated": "2026-12-09T01:57:00Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "KC",
   "name": "Kansas City Roos",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-5",
- "divisionPlace": "T-4th in Summit by overall record",
- "streak": "W3",
+ "record": "6-6",
+ "divisionPlace": "5th in Summit by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Denver",
-  "opponentRecord": "2-7",
+  "week": "Game 13",
+  "opponent": "Eastern Illinois",
+  "opponentRecord": "2-9",
   "home": true,
-  "kickoffISO": "2026-12-08T23:30:00Z",
-  "dateLabel": "Tue, Dec 8",
+  "kickoffISO": "2026-12-09T23:30:00Z",
+  "dateLabel": "Wed, Dec 9",
   "timeLabel": "6:30 PM ET",
   "venue": "Swinney Center",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 76-71 vs. Duquesne",
-     "body": "Kansas City beat Duquesne 76-71 on a neutral site (Sat, Dec 5). That puts them at 6-5, T-4th in Summit by overall record.",
+     "tag": "new",
+     "title": "Loss, 74-77 vs. Denver",
+     "body": "Kansas City lost to Denver 74-77 at home (Tue, Dec 8). That puts them at 6-6, 5th in Summit by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Denver",
-     "body": "Game 12: vs. Denver (2-7), Tue, Dec 8 at 6:30 PM ET, Swinney Center.",
+     "title": "Up next: vs. Eastern Illinois",
+     "body": "Game 13: vs. Eastern Illinois (2-9), Wed, Dec 9 at 6:30 PM ET, Swinney Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -171,18 +171,18 @@
    "me": false
   },
   {
-   "team": "Kansas City Roos",
-   "abbr": "KC",
-   "w": 6,
-   "l": 5,
-   "me": true
-  },
-  {
    "team": "Omaha Mavericks",
    "abbr": "OMA",
    "w": 6,
    "l": 5,
    "me": false
+  },
+  {
+   "team": "Kansas City Roos",
+   "abbr": "KC",
+   "w": 6,
+   "l": 6,
+   "me": true
   },
   {
    "team": "South Dakota Coyotes",
@@ -324,8 +324,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 8",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "74-77"
   },
   {
    "wk": "13",
@@ -334,7 +334,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 9",
-   "time": "6:30 PM ET"
+   "time": "6:30 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -500,31 +501,31 @@
   }
  ],
  "scouting": {
-  "title": "Denver Pioneers",
+  "title": "Eastern Illinois Panthers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 6:30 PM ET · Swinney Center"
+    "Wed, Dec 9 · 6:30 PM ET · Swinney Center"
    ],
    [
     "Record",
-    "2-7 · 10th in WCC by overall record"
+    "2-9 · 9th in OVC by overall record"
    ],
    [
     "Last game",
-    "L 56-58 at SIU Edwardsville"
+    "L 71-79 at Bellarmine"
    ],
    [
     "Streak",
-    "L1"
+    "L3"
    ],
    [
     "Offense",
-    "68.2 points per game (323rd of 365)"
+    "66.5 points per game (338th of 365)"
    ],
    [
     "Defense",
-    "70.0 points allowed per game (130th of 365)"
+    "82.5 points allowed per game (342nd of 365)"
    ]
   ],
   "keys": [],
@@ -537,29 +538,29 @@
  },
  "teamStats": [
   {
-   "v": "77.0",
+   "v": "76.8",
    "k": "Points per game",
-   "rank": 194,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "847 points in 11 games"
-  },
-  {
-   "v": "73.0",
-   "k": "Points allowed per game",
    "rank": 200,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "803 allowed"
+   "lowIsGood": false,
+   "d": "921 points in 12 games"
   },
   {
-   "v": "+44",
-   "k": "Point differential",
-   "rank": 198,
+   "v": "73.3",
+   "k": "Points allowed per game",
+   "rank": 206,
    "of": 365,
-   "tie": false,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "880 allowed"
+  },
+  {
+   "v": "+41",
+   "k": "Point differential",
+   "rank": 202,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

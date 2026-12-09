@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T13:51:51Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:51 AM ET",
+ "updated": "2026-12-09T01:57:00Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "EVAN",
   "name": "Evansville Purple Aces",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-4",
+ "record": "6-4",
  "divisionPlace": "T-2nd in MVC (0-0 conference)",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Ball State",
-  "opponentRecord": "4-5",
-  "home": false,
-  "kickoffISO": "2026-12-09T00:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Worthen Arena",
+  "week": "Game 11",
+  "opponent": "Brescia",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-11T16:00:00Z",
+  "dateLabel": "Fri, Dec 11",
+  "timeLabel": "11:00 AM ET",
+  "venue": "Ford Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 79-65 vs. Western Kentucky",
-     "body": "Evansville beat Western Kentucky 79-65 at home (Sat, Dec 5). That puts them at 5-4, T-2nd in MVC (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 76-67 at Ball State",
+     "body": "Evansville beat Ball State 76-67 on the road (Tue, Dec 8). That puts them at 6-4, T-2nd in MVC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Ball State",
-     "body": "Game 10: at Ball State (4-5), Tue, Dec 8 at 7:00 PM ET, Worthen Arena.",
+     "title": "Up next: vs. Brescia",
+     "body": "Game 11: vs. Brescia, Fri, Dec 11 at 11:00 AM ET, Ford Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "title": "Symons earns second MVC accolade as Aces prep for Ball State",
      "body": "From the Evansville athletics site · Mon, Dec 7. Tap the source to read it there.",
      "sources": [
@@ -116,18 +116,18 @@
    "me": false
   },
   {
-   "team": "Valparaiso Beacons",
-   "abbr": "VAL",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Evansville Purple Aces",
    "abbr": "EVAN",
    "w": 0,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "Valparaiso Beacons",
+   "abbr": "VAL",
+   "w": 0,
+   "l": 1,
+   "me": false
   },
   {
    "team": "Illinois State Redbirds",
@@ -270,8 +270,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "76-67"
   },
   {
    "wk": "11",
@@ -280,7 +280,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Fri, Dec 11",
-   "time": "11:00 AM ET"
+   "time": "11:00 AM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -445,65 +446,30 @@
    "date": "Sun, Feb 28"
   }
  ],
- "scouting": {
-  "title": "Ball State Cardinals",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 8 · 7:00 PM ET · Worthen Arena"
-   ],
-   [
-    "Record",
-    "4-5 · T-3rd in MAC (1-1 conference)"
-   ],
-   [
-    "Last game",
-    "W 87-83 vs. Eastern Michigan"
-   ],
-   [
-    "Streak",
-    "W1"
-   ],
-   [
-    "Offense",
-    "71.3 points per game (286th of 365)"
-   ],
-   [
-    "Defense",
-    "69.4 points allowed per game (114th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "75.1",
+   "v": "75.2",
    "k": "Points per game",
-   "rank": 235,
+   "rank": 236,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "676 points in 9 games"
+   "d": "752 points in 10 games"
   },
   {
-   "v": "75.1",
+   "v": "74.3",
    "k": "Points allowed per game",
-   "rank": 244,
+   "rank": 228,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "676 allowed"
+   "d": "743 allowed"
   },
   {
-   "v": "+0",
+   "v": "+9",
    "k": "Point differential",
-   "rank": 260,
+   "rank": 245,
    "of": 365,
    "tie": true,
    "lowIsGood": false

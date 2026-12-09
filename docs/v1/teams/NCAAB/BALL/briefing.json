@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T19:40:23Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 2:40 PM ET",
+ "updated": "2026-12-09T01:57:00Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "BALL",
   "name": "Ball State Cardinals",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-5",
+ "record": "4-6",
  "divisionPlace": "T-3rd in MAC (1-1 conference)",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Evansville",
-  "opponentRecord": "5-4",
+  "week": "Game 11",
+  "opponent": "Ohio",
+  "opponentRecord": "5-3",
   "home": true,
-  "kickoffISO": "2026-12-09T00:00:00Z",
-  "dateLabel": "Tue, Dec 8",
+  "kickoffISO": "2026-12-17T00:00:00Z",
+  "dateLabel": "Wed, Dec 16",
   "timeLabel": "7:00 PM ET",
   "venue": "Worthen Arena",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 87-83 vs. Eastern Michigan",
-     "body": "Ball State beat Eastern Michigan 87-83 at home (Sat, Dec 5). That puts them at 4-5, T-3rd in MAC (1-1 conference).",
+     "tag": "new",
+     "title": "Loss, 67-76 vs. Evansville",
+     "body": "Ball State lost to Evansville 67-76 at home (Tue, Dec 8). That puts them at 4-6, T-3rd in MAC (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Evansville",
-     "body": "Game 10: vs. Evansville (5-4), Tue, Dec 8 at 7:00 PM ET, Worthen Arena.",
+     "title": "Up next: vs. Ohio",
+     "body": "Game 11: vs. Ohio (5-3), Wed, Dec 16 at 7:00 PM ET, Worthen Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "title": "Men's Basketball Remains Home to Host Evansville on Tuesday Night",
      "body": "From the Ball State athletics site · Mon, Dec 7. Tap the source to read it there.",
      "sources": [
@@ -288,8 +288,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "67-76"
   },
   {
    "wk": "11",
@@ -298,7 +298,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -467,31 +468,31 @@
   }
  ],
  "scouting": {
-  "title": "Evansville Purple Aces",
+  "title": "Ohio Bobcats",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 7:00 PM ET · Worthen Arena"
+    "Wed, Dec 16 · 7:00 PM ET · Worthen Arena"
    ],
    [
     "Record",
-    "5-4 · T-2nd in MVC (0-0 conference)"
+    "5-3 · T-3rd in MAC (1-1 conference)"
    ],
    [
     "Last game",
-    "W 79-65 vs. Western Kentucky"
+    "W 91-77 at Central Michigan"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "75.1 points per game (235th of 365)"
+    "79.4 points per game (144th of 365)"
    ],
    [
     "Defense",
-    "75.1 points allowed per game (244th of 365)"
+    "77.0 points allowed per game (278th of 365)"
    ]
   ],
   "keys": [],
@@ -504,29 +505,29 @@
  },
  "teamStats": [
   {
-   "v": "71.3",
+   "v": "70.9",
    "k": "Points per game",
-   "rank": 286,
+   "rank": 294,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "642 points in 9 games"
+   "d": "709 points in 10 games"
   },
   {
-   "v": "69.4",
+   "v": "70.1",
    "k": "Points allowed per game",
-   "rank": 114,
+   "rank": 132,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "625 allowed"
+   "d": "701 allowed"
   },
   {
-   "v": "+17",
+   "v": "+8",
    "k": "Point differential",
-   "rank": 233,
+   "rank": 249,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

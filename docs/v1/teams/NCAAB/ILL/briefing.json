@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T19:40:23Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 2:40 PM ET",
+ "updated": "2026-12-09T01:57:00Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "ILL",
   "name": "Illinois Fighting Illini",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-1",
- "divisionPlace": "T-9th in Big Ten (0-0 conference)",
- "streak": "W6",
+ "record": "9-1",
+ "divisionPlace": "T-1st in Big Ten (1-0 conference)",
+ "streak": "W7",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Minnesota",
+  "week": "Game 11",
+  "opponent": "Penn State",
   "opponentRecord": "7-2",
-  "home": false,
-  "kickoffISO": "2026-12-09T00:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Williams Arena",
+  "home": true,
+  "kickoffISO": "2026-12-12T19:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "2:00 PM ET",
+  "venue": "State Farm Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 90-68 vs. UConn",
-     "body": "Illinois beat No. 20 UConn 90-68 on a neutral site (Fri, Dec 4). That puts them at 8-1, T-9th in Big Ten (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 91-77 at Minnesota",
+     "body": "Illinois beat Minnesota 91-77 on the road (Tue, Dec 8). That puts them at 9-1, T-1st in Big Ten (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Minnesota",
-     "body": "Game 10: at Minnesota (7-2), Tue, Dec 8 at 7:00 PM ET, Williams Arena.",
+     "title": "Up next: vs. Penn State",
+     "body": "Game 11: vs. Penn State (7-2), Sat, Dec 12 at 2:00 PM ET, State Farm Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 2 in the AP Top 25",
-     "body": "Illinois is ranked No. 2 in the latest AP Top 25, at 8-1.",
+     "body": "Illinois is ranked No. 2 in the latest AP Top 25, at 9-1.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -72,7 +72,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "title": "#2 Illinois Opens B1G Play Tuesday at Minnesota",
      "body": "From the Illinois athletics site · Mon, Dec 7. Tap the source to read it there.",
      "sources": [
@@ -132,6 +132,13 @@
    "me": false
   },
   {
+   "team": "Illinois Fighting Illini",
+   "abbr": "ILL",
+   "w": 1,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "Michigan State Spartans",
    "abbr": "MSU",
    "w": 1,
@@ -167,13 +174,6 @@
    "me": false
   },
   {
-   "team": "Illinois Fighting Illini",
-   "abbr": "ILL",
-   "w": 0,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "Nebraska Cornhuskers",
    "abbr": "NEB",
    "w": 0,
@@ -191,7 +191,7 @@
    "team": "Minnesota Golden Gophers",
    "abbr": "MINN",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -335,8 +335,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "91-77"
   },
   {
    "wk": "11",
@@ -345,7 +345,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -536,31 +537,31 @@
   }
  ],
  "scouting": {
-  "title": "Minnesota Golden Gophers",
+  "title": "Penn State Nittany Lions",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 7:00 PM ET · Williams Arena"
+    "Sat, Dec 12 · 2:00 PM ET · State Farm Center"
    ],
    [
     "Record",
-    "7-2 · T-9th in Big Ten (0-1 conference)"
+    "7-2 · T-10th in Big Ten (0-0 conference)"
    ],
    [
     "Last game",
-    "L 67-81 at Michigan State"
+    "W 97-64 vs. UAlbany"
    ],
    [
     "Streak",
-    "L2"
+    "W2"
    ],
    [
     "Offense",
-    "77.4 points per game (183rd of 365)"
+    "82.7 points per game (92nd of 365)"
    ],
    [
     "Defense",
-    "64.0 points allowed per game (34th of 365)"
+    "69.4 points allowed per game (114th of 365)"
    ]
   ],
   "keys": [],
@@ -573,25 +574,25 @@
  },
  "teamStats": [
   {
-   "v": "107.8",
+   "v": "106.1",
    "k": "Points per game",
    "rank": 1,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "970 points in 9 games"
+   "d": "1061 points in 10 games"
   },
   {
-   "v": "71.3",
+   "v": "71.9",
    "k": "Points allowed per game",
-   "rank": 163,
+   "rank": 172,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "642 allowed"
+   "d": "719 allowed"
   },
   {
-   "v": "+328",
+   "v": "+342",
    "k": "Point differential",
    "rank": 1,
    "of": 365,

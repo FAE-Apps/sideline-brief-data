@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T19:40:23Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 2:40 PM ET",
+ "updated": "2026-12-09T01:57:00Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "LIU",
   "name": "Long Island University Sharks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "1-9",
+ "record": "1-10",
  "divisionPlace": "9th in NEC by overall record",
- "streak": "L3",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Notre Dame",
-  "opponentRecord": "8-3",
-  "home": false,
-  "kickoffISO": "2026-12-09T00:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Purcell Pavilion",
+  "week": "Game 12",
+  "opponent": "Princeton",
+  "opponentRecord": "7-4",
+  "home": true,
+  "kickoffISO": "2026-12-12T18:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Steinberg Wellness Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 57-88 at George Washington",
-     "body": "Long Island University lost to George Washington 57-88 on the road (Sat, Dec 5). That puts them at 1-9, 9th in NEC by overall record.",
+     "tag": "new",
+     "title": "Loss, 46-80 at Notre Dame",
+     "body": "Long Island University lost to Notre Dame 46-80 on the road (Tue, Dec 8). That puts them at 1-10, 9th in NEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Notre Dame",
-     "body": "Game 11: at Notre Dame (8-3), Tue, Dec 8 at 7:00 PM ET, Purcell Pavilion.",
+     "title": "Up next: vs. Princeton",
+     "body": "Game 12: vs. Princeton (7-4), Sat, Dec 12 at 1:00 PM ET, Steinberg Wellness Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -202,14 +202,14 @@
    "team": "Wagner Seahawks",
    "abbr": "WAG",
    "w": 2,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
    "team": "Long Island University Sharks",
    "abbr": "LIU",
    "w": 1,
-   "l": 9,
+   "l": 10,
    "me": true
   }
  ],
@@ -321,8 +321,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "46-80"
   },
   {
    "wk": "12",
@@ -331,7 +331,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -493,31 +494,31 @@
   }
  ],
  "scouting": {
-  "title": "Notre Dame Fighting Irish",
+  "title": "Princeton Tigers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 7:00 PM ET · Purcell Pavilion"
+    "Sat, Dec 12 · 1:00 PM ET · Steinberg Wellness Center"
    ],
    [
     "Record",
-    "8-3 · 10th in ACC by overall record"
+    "7-4 · T-2nd in Ivy by overall record"
    ],
    [
     "Last game",
-    "L 73-76 vs. TCU"
+    "L 72-77 at Northeastern"
    ],
    [
     "Streak",
-    "L2"
+    "L1"
    ],
    [
     "Offense",
-    "83.1 points per game (76th of 365)"
+    "72.2 points per game (278th of 365)"
    ],
    [
     "Defense",
-    "72.3 points allowed per game (181st of 365)"
+    "68.5 points allowed per game (100th of 365)"
    ]
   ],
   "keys": [],
@@ -530,27 +531,27 @@
  },
  "teamStats": [
   {
-   "v": "69.8",
+   "v": "67.6",
    "k": "Points per game",
-   "rank": 305,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "698 points in 10 games"
-  },
-  {
-   "v": "82.2",
-   "k": "Points allowed per game",
-   "rank": 340,
+   "rank": 329,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "822 allowed"
+   "lowIsGood": false,
+   "d": "744 points in 11 games"
   },
   {
-   "v": "-124",
+   "v": "82.0",
+   "k": "Points allowed per game",
+   "rank": 339,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "902 allowed"
+  },
+  {
+   "v": "-158",
    "k": "Point differential",
-   "rank": 347,
+   "rank": 352,
    "of": 365,
    "tie": false,
    "lowIsGood": false

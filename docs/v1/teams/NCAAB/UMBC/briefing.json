@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T19:40:23Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 2:40 PM ET",
+ "updated": "2026-12-09T01:57:00Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "UMBC",
   "name": "UMBC Retrievers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
+ "record": "6-7",
  "divisionPlace": "4th in Am. East by overall record",
- "streak": "W2",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Bucknell",
-  "opponentRecord": "2-9",
-  "home": true,
-  "kickoffISO": "2026-12-08T23:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Chesapeake Employers Insurance Arena",
+  "week": "Game 14",
+  "opponent": "Wagner",
+  "opponentRecord": "2-8",
+  "home": false,
+  "kickoffISO": "2026-12-12T18:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Spiro Sports Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 64-60 at Delaware State",
-     "body": "UMBC beat Delaware State 64-60 on the road (Sat, Dec 5). That puts them at 6-6, 4th in Am. East by overall record.",
+     "tag": "new",
+     "title": "Loss, 49-51 vs. Bucknell",
+     "body": "UMBC lost to Bucknell 49-51 at home (Tue, Dec 8). That puts them at 6-7, 4th in Am. East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bucknell",
-     "body": "Game 13: vs. Bucknell (2-9), Tue, Dec 8 at 6:00 PM ET, Chesapeake Employers Insurance Arena.",
+     "title": "Up next: at Wagner",
+     "body": "Game 14: at Wagner (2-8), Sat, Dec 12 at 1:00 PM ET, Spiro Sports Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -141,7 +141,7 @@
    "team": "UMBC Retrievers",
    "abbr": "UMBC",
    "w": 6,
-   "l": 6,
+   "l": 7,
    "me": true
   },
   {
@@ -308,8 +308,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 8",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "49-51"
   },
   {
    "wk": "14",
@@ -318,7 +318,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 12",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -478,31 +479,31 @@
   }
  ],
  "scouting": {
-  "title": "Bucknell Bison",
+  "title": "Wagner Seahawks",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 6:00 PM ET · Chesapeake Employers Insurance Arena"
+    "Sat, Dec 12 · 1:00 PM ET · Spiro Sports Center"
    ],
    [
     "Record",
-    "2-9 · 9th in Patriot by overall record"
+    "2-8 · 8th in NEC by overall record"
    ],
    [
     "Last game",
-    "W 79-69 vs. St. Thomas-Minnesota"
+    "L 55-85 at St. John's"
    ],
    [
     "Streak",
-    "W1"
+    "L3"
    ],
    [
     "Offense",
-    "67.9 points per game (325th of 365)"
+    "61.9 points per game (356th of 365)"
    ],
    [
     "Defense",
-    "82.2 points allowed per game (339th of 365)"
+    "72.0 points allowed per game (174th of 365)"
    ]
   ],
   "keys": [],
@@ -515,25 +516,25 @@
  },
  "teamStats": [
   {
-   "v": "67.8",
+   "v": "66.3",
    "k": "Points per game",
-   "rank": 328,
+   "rank": 339,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "813 points in 12 games"
+   "d": "862 points in 13 games"
   },
   {
-   "v": "74.0",
+   "v": "72.2",
    "k": "Points allowed per game",
-   "rank": 222,
+   "rank": 183,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "888 allowed"
+   "d": "939 allowed"
   },
   {
-   "v": "-75",
+   "v": "-77",
    "k": "Point differential",
    "rank": 325,
    "of": 365,

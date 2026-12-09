@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T19:40:23Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 2:40 PM ET",
+ "updated": "2026-12-09T01:57:00Z",
+ "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
  "team": {
   "abbr": "HC",
   "name": "Holy Cross Crusaders",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "1-9",
+ "record": "2-9",
  "divisionPlace": "10th in Patriot by overall record",
- "streak": "L3",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Johnson & Wales (RI)",
+  "week": "Game 12",
+  "opponent": "Lesley University",
   "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-09T00:00:00Z",
-  "dateLabel": "Tue, Dec 8",
+  "kickoffISO": "2026-12-16T00:00:00Z",
+  "dateLabel": "Tue, Dec 15",
   "timeLabel": "7:00 PM ET",
   "venue": "Hart Center",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 68-70 at Stonehill",
-     "body": "Holy Cross lost to Stonehill 68-70 on the road (Sat, Dec 5). That puts them at 1-9, 10th in Patriot by overall record.",
+     "tag": "new",
+     "title": "Win, 89-67 vs. Johnson & Wales (RI)",
+     "body": "Holy Cross beat Johnson & Wales (RI) 89-67 at home (Tue, Dec 8). That puts them at 2-9, 10th in Patriot by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Johnson & Wales (RI)",
-     "body": "Game 11: vs. Johnson & Wales (RI), Tue, Dec 8 at 7:00 PM ET, Hart Center.",
+     "title": "Up next: vs. Lesley University",
+     "body": "Game 12: vs. Lesley University, Tue, Dec 15 at 7:00 PM ET, Hart Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -67,7 +67,7 @@
      ]
     },
     {
-     "tag": "new",
+     "tag": "",
      "title": "Livia Debnarova named Hilton Garden Inn Crusader of the Week",
      "body": "From the Holy Cross athletics site · Mon, Dec 7. Tap the source to read it there.",
      "sources": [
@@ -157,13 +157,6 @@
    "me": false
   },
   {
-   "team": "Colgate Raiders",
-   "abbr": "COLG",
-   "w": 6,
-   "l": 4,
-   "me": false
-  },
-  {
    "team": "American University Eagles",
    "abbr": "AMER",
    "w": 6,
@@ -173,6 +166,13 @@
   {
    "team": "Lehigh Mountain Hawks",
    "abbr": "LEH",
+   "w": 6,
+   "l": 5,
+   "me": false
+  },
+  {
+   "team": "Colgate Raiders",
+   "abbr": "COLG",
    "w": 6,
    "l": 5,
    "me": false
@@ -202,20 +202,20 @@
    "team": "Loyola Maryland Greyhounds",
    "abbr": "LMD",
    "w": 3,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
    "team": "Bucknell Bison",
    "abbr": "BUCK",
-   "w": 2,
+   "w": 3,
    "l": 9,
    "me": false
   },
   {
    "team": "Holy Cross Crusaders",
    "abbr": "HC",
-   "w": 1,
+   "w": 2,
    "l": 9,
    "me": true
   }
@@ -328,8 +328,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "89-67"
   },
   {
    "wk": "12",
@@ -338,7 +338,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -509,29 +510,29 @@
  "scouting": null,
  "teamStats": [
   {
-   "v": "63.3",
+   "v": "65.6",
    "k": "Points per game",
-   "rank": 350,
+   "rank": 342,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "633 points in 10 games"
+   "d": "722 points in 11 games"
   },
   {
-   "v": "78.5",
+   "v": "77.5",
    "k": "Points allowed per game",
-   "rank": 303,
+   "rank": 286,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "785 allowed"
+   "d": "852 allowed"
   },
   {
-   "v": "-152",
+   "v": "-130",
    "k": "Point differential",
-   "rank": 350,
+   "rank": 347,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],
