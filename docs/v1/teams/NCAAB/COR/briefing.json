@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "COR",
   "name": "Cornell Big Red",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
- "divisionPlace": "4th in Ivy by overall record",
- "streak": "L1",
+ "record": "7-4",
+ "divisionPlace": "T-3rd in Ivy by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "UAlbany",
-  "opponentRecord": "4-7",
+  "week": "Game 12",
+  "opponent": "Bryant & Stratton-Syracuse",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-09T00:00:00Z",
-  "dateLabel": "Tue, Dec 8",
+  "kickoffISO": "2026-12-10T00:00:00Z",
+  "dateLabel": "Wed, Dec 9",
   "timeLabel": "7:00 PM ET",
   "venue": "Newman Arena",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 74-82 at Colgate",
-     "body": "Cornell lost to Colgate 74-82 on the road (Sat, Dec 5). That puts them at 6-4, 4th in Ivy by overall record.",
+     "tag": "new",
+     "title": "Win, 89-70 vs. UAlbany",
+     "body": "Cornell beat UAlbany 89-70 at home (Tue, Dec 8). That puts them at 7-4, T-3rd in Ivy by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. UAlbany",
-     "body": "Game 11: vs. UAlbany (4-7), Tue, Dec 8 at 7:00 PM ET, Newman Arena.",
+     "title": "Up next: vs. Bryant & Stratton-Syracuse",
+     "body": "Game 12: vs. Bryant & Stratton-Syracuse, Wed, Dec 9 at 7:00 PM ET, Newman Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Bench Lifts Men's Basketball To 89-70 Win Over UAlbany",
+     "body": "From the Cornell athletics site · Tue, Dec 8. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Cornell athletics",
+       "url": "https://cornellbigred.com/news/2026/12/8/bench-lifts-mens-basketball-to-89-70-win-over-ualbany.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Men's Hoops Home For Two Before Exam Break",
@@ -115,9 +126,16 @@
   {
    "team": "Princeton Tigers",
    "abbr": "PRIN",
-   "w": 7,
+   "w": 8,
    "l": 4,
    "me": false
+  },
+  {
+   "team": "Cornell Big Red",
+   "abbr": "COR",
+   "w": 7,
+   "l": 4,
+   "me": true
   },
   {
    "team": "Columbia Lions",
@@ -125,13 +143,6 @@
    "w": 7,
    "l": 4,
    "me": false
-  },
-  {
-   "team": "Cornell Big Red",
-   "abbr": "COR",
-   "w": 6,
-   "l": 4,
-   "me": true
   },
   {
    "team": "Yale Bulldogs",
@@ -270,8 +281,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "89-70"
   },
   {
    "wk": "12",
@@ -280,7 +291,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -433,65 +445,30 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": {
-  "title": "UAlbany Great Danes",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 8 · 7:00 PM ET · Newman Arena"
-   ],
-   [
-    "Record",
-    "4-7 · 7th in Am. East by overall record"
-   ],
-   [
-    "Last game",
-    "L 86-93 vs. Army"
-   ],
-   [
-    "Streak",
-    "L5"
-   ],
-   [
-    "Offense",
-    "69.8 points per game (304th of 365)"
-   ],
-   [
-    "Defense",
-    "76.9 points allowed per game (275th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "81.9",
+   "v": "82.5",
    "k": "Points per game",
-   "rank": 102,
+   "rank": 90,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "819 points in 10 games"
+   "d": "908 points in 11 games"
   },
   {
-   "v": "74.0",
+   "v": "73.6",
    "k": "Points allowed per game",
-   "rank": 223,
+   "rank": 218,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "740 allowed"
+   "d": "810 allowed"
   },
   {
-   "v": "+79",
+   "v": "+98",
    "k": "Point differential",
-   "rank": 141,
+   "rank": 117,
    "of": 365,
    "tie": true,
    "lowIsGood": false

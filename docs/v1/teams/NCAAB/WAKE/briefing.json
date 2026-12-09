@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "WAKE",
   "name": "Wake Forest Demon Deacons",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
- "divisionPlace": "T-11th in ACC by overall record",
- "streak": "W1",
+ "record": "8-3",
+ "divisionPlace": "11th in ACC by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Hampton",
-  "opponentRecord": "1-8",
+  "week": "Game 12",
+  "opponent": "Gardner-Webb",
+  "opponentRecord": "3-7",
   "home": true,
-  "kickoffISO": "2026-12-09T00:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-16T02:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "9:00 PM ET",
   "venue": "LJVM Coliseum",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 88-59 vs. Massachusetts",
-     "body": "Wake Forest beat Massachusetts 88-59 on a neutral site (Sun, Dec 6). That puts them at 7-3, T-11th in ACC by overall record.",
+     "tag": "new",
+     "title": "Win, 106-64 vs. Hampton",
+     "body": "Wake Forest beat Hampton 106-64 at home (Tue, Dec 8). That puts them at 8-3, 11th in ACC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Hampton",
-     "body": "Game 11: vs. Hampton (1-8), Tue, Dec 8 at 7:00 PM ET, LJVM Coliseum.",
+     "title": "Up next: vs. Gardner-Webb",
+     "body": "Game 12: vs. Gardner-Webb (3-7), Tue, Dec 15 at 9:00 PM ET, LJVM Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Sixty-Four-Point First Half Powers Wake Forest to 106-64 Victory Over Hampton",
+     "body": "From the Wake Forest athletics site · Tue, Dec 8. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Wake Forest athletics",
+       "url": "https://godeacs.com/news/2026/12/8/mens-basketball-sixty-four-point-first-half-powers-wake-forest-to-106-64-victory-over-hampton"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Deacs Return Home Tuesday Night to Host Hampton",
@@ -98,17 +109,6 @@
        "url": "https://godeacs.com/news/2026/12/5/mens-basketball-wake-forest-takes-on-umass-in-basketball-hall-of-fame-classic-sunday"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Second-Half Surge Falls Short, Demon Deacons Drop ACC/SEC Challenge to No. 17 LSU",
-     "body": "From the Wake Forest athletics site · Wed, Dec 2. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Wake Forest athletics",
-       "url": "https://godeacs.com/news/2026/12/2/mens-basketball-second-half-surge-falls-short-demon-deacons-drop-acc-sec-challenge-to-no-17-lsu"
-      }
-     ]
     }
    ]
   }
@@ -126,8 +126,15 @@
   {
    "team": "Virginia Cavaliers",
    "abbr": "UVA",
-   "w": 9,
+   "w": 10,
    "l": 1,
+   "me": false
+  },
+  {
+   "team": "SMU Mustangs",
+   "abbr": "SMU",
+   "w": 9,
+   "l": 2,
    "me": false
   },
   {
@@ -145,15 +152,15 @@
    "me": false
   },
   {
-   "team": "Florida State Seminoles",
-   "abbr": "FSU",
+   "team": "Duke Blue Devils",
+   "abbr": "DUKE",
    "w": 8,
    "l": 2,
    "me": false
   },
   {
-   "team": "SMU Mustangs",
-   "abbr": "SMU",
+   "team": "Florida State Seminoles",
+   "abbr": "FSU",
    "w": 8,
    "l": 2,
    "me": false
@@ -162,13 +169,6 @@
    "team": "Boston College Eagles",
    "abbr": "BC",
    "w": 8,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Duke Blue Devils",
-   "abbr": "DUKE",
-   "w": 7,
    "l": 2,
    "me": false
   },
@@ -185,6 +185,13 @@
    "w": 9,
    "l": 3,
    "me": false
+  },
+  {
+   "team": "Wake Forest Demon Deacons",
+   "abbr": "WAKE",
+   "w": 8,
+   "l": 3,
+   "me": true
   },
   {
    "team": "California Golden Bears",
@@ -206,13 +213,6 @@
    "w": 7,
    "l": 3,
    "me": false
-  },
-  {
-   "team": "Wake Forest Demon Deacons",
-   "abbr": "WAKE",
-   "w": 7,
-   "l": 3,
-   "me": true
   },
   {
    "team": "North Carolina Tar Heels",
@@ -351,8 +351,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "106-64"
   },
   {
    "wk": "12",
@@ -361,7 +361,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -545,31 +546,31 @@
   }
  ],
  "scouting": {
-  "title": "Hampton Pirates",
+  "title": "Gardner-Webb Runnin' Bulldogs",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 7:00 PM ET · LJVM Coliseum"
+    "Tue, Dec 15 · 9:00 PM ET · LJVM Coliseum"
    ],
    [
     "Record",
-    "1-8 · T-12th in CAA by overall record"
+    "3-7 · T-7th in Big South by overall record"
    ],
    [
     "Last game",
-    "L 60-64 vs. Howard"
+    "L 75-86 vs. Queens University"
    ],
    [
     "Streak",
-    "L6"
+    "L1"
    ],
    [
     "Offense",
-    "58.7 points per game (362nd of 365)"
+    "70.8 points per game (294th of 365)"
    ],
    [
     "Defense",
-    "69.2 points allowed per game (111th of 365)"
+    "79.2 points allowed per game (313th of 365)"
    ]
   ],
   "keys": [],
@@ -582,29 +583,29 @@
  },
  "teamStats": [
   {
-   "v": "80.7",
+   "v": "83.0",
    "k": "Points per game",
-   "rank": 125,
+   "rank": 76,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "807 points in 10 games"
+   "d": "913 points in 11 games"
   },
   {
-   "v": "69.2",
+   "v": "68.7",
    "k": "Points allowed per game",
-   "rank": 110,
+   "rank": 105,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "692 allowed"
+   "d": "756 allowed"
   },
   {
-   "v": "+115",
+   "v": "+157",
    "k": "Point differential",
-   "rank": 91,
+   "rank": 50,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

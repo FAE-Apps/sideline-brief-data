@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "MORG",
   "name": "Morgan State Bears",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-6",
- "divisionPlace": "T-2nd in MEAC by overall record",
- "streak": "L5",
+ "record": "4-7",
+ "divisionPlace": "T-3rd in MEAC by overall record",
+ "streak": "L6",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "George Mason",
-  "opponentRecord": "7-2",
+  "week": "Game 12",
+  "opponent": "Maryland",
+  "opponentRecord": "5-5",
   "home": false,
-  "kickoffISO": "2026-12-09T00:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "7:00 PM ET",
-  "venue": "EagleBank Arena",
+  "kickoffISO": "2026-12-16T01:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "8:00 PM ET",
+  "venue": "XFINITY Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 69-71 vs. Mercyhurst",
-     "body": "Morgan State lost to Mercyhurst 69-71 at home (Sat, Dec 5). That puts them at 4-6, T-2nd in MEAC by overall record.",
+     "tag": "new",
+     "title": "Loss, 64-93 at George Mason",
+     "body": "Morgan State lost to George Mason 64-93 on the road (Tue, Dec 8). That puts them at 4-7, T-3rd in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at George Mason",
-     "body": "Game 11: at George Mason (7-2), Tue, Dec 8 at 7:00 PM ET, EagleBank Arena.",
+     "title": "Up next: at Maryland",
+     "body": "Game 12: at Maryland (5-5), Tue, Dec 15 at 8:00 PM ET, XFINITY Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Morgan State Fades Late as Patriots Run Away With 93-64 Win",
+     "body": "From the Morgan State athletics site · Tue, Dec 8. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Morgan State athletics",
+       "url": "https://morganstatebears.com/news/2026/12/8/mens-basketball-patriots-pull-away-in-second-half-to-defeat-morgan-state-93-64.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Game 11: George Mason",
@@ -113,13 +124,6 @@
    "me": false
   },
   {
-   "team": "Morgan State Bears",
-   "abbr": "MORG",
-   "w": 4,
-   "l": 6,
-   "me": true
-  },
-  {
    "team": "South Carolina State Bulldogs",
    "abbr": "SCST",
    "w": 4,
@@ -129,9 +133,16 @@
   {
    "team": "Delaware State Hornets",
    "abbr": "DSU",
-   "w": 3,
+   "w": 4,
    "l": 7,
    "me": false
+  },
+  {
+   "team": "Morgan State Bears",
+   "abbr": "MORG",
+   "w": 4,
+   "l": 7,
+   "me": true
   },
   {
    "team": "North Carolina Central Eagles",
@@ -270,8 +281,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "64-93"
   },
   {
    "wk": "12",
@@ -280,7 +291,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -429,31 +441,31 @@
   }
  ],
  "scouting": {
-  "title": "George Mason Patriots",
+  "title": "Maryland Terrapins",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 7:00 PM ET · EagleBank Arena"
+    "Tue, Dec 15 · 8:00 PM ET · XFINITY Center"
    ],
    [
     "Record",
-    "7-2 · T-6th in A-10 by overall record"
+    "5-5 · T-1st in Big Ten (1-0 conference)"
    ],
    [
     "Last game",
-    "L 49-72 at High Point"
+    "W 66-65 at Ohio State"
    ],
    [
     "Streak",
-    "L1"
+    "W2"
    ],
    [
     "Offense",
-    "73.3 points per game (259th of 365)"
+    "79.5 points per game (140th of 365)"
    ],
    [
     "Defense",
-    "58.8 points allowed per game (3rd of 365)"
+    "72.3 points allowed per game (188th of 365)"
    ]
   ],
   "keys": [],
@@ -466,29 +478,29 @@
  },
  "teamStats": [
   {
-   "v": "74.0",
+   "v": "73.1",
    "k": "Points per game",
-   "rank": 249,
+   "rank": 262,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "740 points in 10 games"
+   "d": "804 points in 11 games"
   },
   {
-   "v": "72.1",
+   "v": "74.0",
    "k": "Points allowed per game",
-   "rank": 179,
+   "rank": 225,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "721 allowed"
+   "d": "814 allowed"
   },
   {
-   "v": "+19",
+   "v": "-10",
    "k": "Point differential",
-   "rank": 230,
+   "rank": 269,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

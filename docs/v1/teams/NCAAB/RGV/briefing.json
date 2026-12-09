@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "RGV",
   "name": "UT Rio Grande Valley Vaqueros",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
+ "record": "6-4",
  "divisionPlace": "T-1st in Southland (2-0 conference)",
- "streak": "W2",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Texas State",
-  "opponentRecord": "11-1",
+  "week": "Game 11",
+  "opponent": "Dayton",
+  "opponentRecord": "5-5",
   "home": false,
-  "kickoffISO": "2026-12-09T01:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Strahan Arena at the University Events Center",
+  "kickoffISO": "2026-12-16T00:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "7:00 PM ET",
+  "venue": "UD Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 78-73 at New Orleans",
-     "body": "UT Rio Grande Valley beat New Orleans 78-73 on the road (Sat, Dec 5). That puts them at 6-3, T-1st in Southland (2-0 conference).",
+     "tag": "new",
+     "title": "Loss, 51-57 at Texas State",
+     "body": "UT Rio Grande Valley lost to Texas State 51-57 on the road (Tue, Dec 8). That puts them at 6-4, T-1st in Southland (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Texas State",
-     "body": "Game 10: at Texas State (11-1), Tue, Dec 8 at 8:00 PM ET, Strahan Arena at the University Events Center.",
+     "title": "Up next: at Dayton",
+     "body": "Game 11: at Dayton (5-5), Tue, Dec 15 at 7:00 PM ET, UD Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Men's Basketball Pushes Texas State to the Brink in Tight Loss",
+     "body": "From the UT Rio Grande Valley athletics site · Tue, Dec 8. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "UT Rio Grande Valley athletics",
+       "url": "https://goutrgv.com/news/2026/12/8/mens-basketball-pushes-texas-state-to-the-brink-in-tight-loss.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Men’s Basketball Ready for Rematch Tuesday at Texas State",
@@ -299,8 +310,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "51-57"
   },
   {
    "wk": "11",
@@ -309,7 +320,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 15",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -493,19 +505,19 @@
   }
  ],
  "scouting": {
-  "title": "Texas State Bobcats",
+  "title": "Dayton Flyers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 8:00 PM ET · Strahan Arena at the University Events Center"
+    "Tue, Dec 15 · 7:00 PM ET · UD Arena"
    ],
    [
     "Record",
-    "11-1 · 2nd in Pac-12 by overall record"
+    "5-5 · 14th in A-10 by overall record"
    ],
    [
     "Last game",
-    "L 51-73 at Houston"
+    "L 81-95 at Florida State"
    ],
    [
     "Streak",
@@ -513,11 +525,11 @@
    ],
    [
     "Offense",
-    "84.6 points per game (59th of 365)"
+    "77.8 points per game (176th of 365)"
    ],
    [
     "Defense",
-    "63.8 points allowed per game (30th of 365)"
+    "72.9 points allowed per game (203rd of 365)"
    ]
   ],
   "keys": [],
@@ -530,29 +542,29 @@
  },
  "teamStats": [
   {
-   "v": "77.7",
+   "v": "75.0",
    "k": "Points per game",
-   "rank": 178,
+   "rank": 239,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "699 points in 9 games"
+   "d": "750 points in 10 games"
   },
   {
-   "v": "69.8",
+   "v": "68.5",
    "k": "Points allowed per game",
-   "rank": 124,
+   "rank": 101,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "628 allowed"
+   "d": "685 allowed"
   },
   {
-   "v": "+71",
+   "v": "+65",
    "k": "Point differential",
-   "rank": 155,
+   "rank": 165,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

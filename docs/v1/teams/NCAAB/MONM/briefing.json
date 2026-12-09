@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "MONM",
   "name": "Monmouth Hawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "1-8",
+ "record": "1-9",
  "divisionPlace": "T-12th in CAA by overall record",
- "streak": "L6",
+ "streak": "L7",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "La Salle",
-  "opponentRecord": "6-4",
-  "home": true,
-  "kickoffISO": "2026-12-09T00:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "7:00 PM ET",
-  "venue": "OceanFirst Bank Center",
+  "week": "Game 11",
+  "opponent": "Robert Morris",
+  "opponentRecord": "2-8",
+  "home": false,
+  "kickoffISO": "2026-12-13T19:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "2:00 PM ET",
+  "venue": "UPMC Events Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 71-74 at Lehigh",
-     "body": "Monmouth lost to Lehigh 71-74 on the road (Sat, Dec 5). That puts them at 1-8, T-12th in CAA by overall record.",
+     "tag": "new",
+     "title": "Loss, 68-73 vs. La Salle",
+     "body": "Monmouth lost to La Salle 68-73 at home (Tue, Dec 8). That puts them at 1-9, T-12th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. La Salle",
-     "body": "Game 10: vs. La Salle (6-4), Tue, Dec 8 at 7:00 PM ET, OceanFirst Bank Center.",
+     "title": "Up next: at Robert Morris",
+     "body": "Game 11: at Robert Morris (2-8), Sun, Dec 13 at 2:00 PM ET, UPMC Events Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Spartalis Leads Monmouth Men's Basketball in Loss to La Salle",
+     "body": "From the Monmouth athletics site · Tue, Dec 8. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Monmouth athletics",
+       "url": "https://monmouthhawks.com/news/2026/12/8/spartalis-leads-monmouth-mens-basketball-in-loss-to-la-salle.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Monmouth Men's Basketball Returns Home to Host La Salle on Tuesday",
@@ -186,14 +197,14 @@
    "team": "Hampton Pirates",
    "abbr": "HAMP",
    "w": 1,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
    "team": "Monmouth Hawks",
    "abbr": "MONM",
    "w": 1,
-   "l": 8,
+   "l": 9,
    "me": true
   }
  ],
@@ -295,8 +306,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "68-73"
   },
   {
    "wk": "11",
@@ -305,7 +316,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sun, Dec 13",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -480,31 +492,31 @@
   }
  ],
  "scouting": {
-  "title": "La Salle Explorers",
+  "title": "Robert Morris Colonials",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 7:00 PM ET · OceanFirst Bank Center"
+    "Sun, Dec 13 · 2:00 PM ET · UPMC Events Center"
    ],
    [
     "Record",
-    "6-4 · T-11th in A-10 by overall record"
+    "2-8 · T-9th in Horizon (0-2 conference)"
    ],
    [
     "Last game",
-    "W 74-64 vs. Drexel"
+    "L 59-69 vs. Youngstown State"
    ],
    [
     "Streak",
-    "W4"
+    "L4"
    ],
    [
     "Offense",
-    "78.0 points per game (173rd of 365)"
+    "66.0 points per game (340th of 365)"
    ],
    [
     "Defense",
-    "76.0 points allowed per game (263rd of 365)"
+    "74.5 points allowed per game (233rd of 365)"
    ]
   ],
   "keys": [],
@@ -517,27 +529,27 @@
  },
  "teamStats": [
   {
-   "v": "64.4",
+   "v": "64.8",
    "k": "Points per game",
-   "rank": 346,
+   "rank": 344,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "580 points in 9 games"
+   "d": "648 points in 10 games"
   },
   {
-   "v": "77.9",
+   "v": "77.4",
    "k": "Points allowed per game",
-   "rank": 295,
+   "rank": 281,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "701 allowed"
+   "d": "774 allowed"
   },
   {
-   "v": "-121",
+   "v": "-126",
    "k": "Point differential",
-   "rank": 346,
+   "rank": 344,
    "of": 365,
    "tie": false,
    "lowIsGood": false

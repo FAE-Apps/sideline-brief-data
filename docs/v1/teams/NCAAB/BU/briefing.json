@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "BU",
   "name": "Boston University Terriers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
+ "record": "7-4",
  "divisionPlace": "1st in Patriot by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Saint Joseph's",
-  "opponentRecord": "7-2",
+  "week": "Game 12",
+  "opponent": "Maine",
+  "opponentRecord": "5-8",
   "home": false,
-  "kickoffISO": "2026-12-09T00:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Michael J. Hagan '85 Arena",
+  "kickoffISO": "2026-12-12T18:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "1:00 PM ET",
+  "venue": "The Pit in Memorial Gymnasium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 80-77 vs. New Hampshire",
-     "body": "Boston University beat New Hampshire 80-77 at home (Sat, Dec 5). That puts them at 7-3, 1st in Patriot by overall record.",
+     "tag": "new",
+     "title": "Loss, 63-74 at Saint Joseph's",
+     "body": "Boston University lost to Saint Joseph's 63-74 on the road (Tue, Dec 8). That puts them at 7-4, 1st in Patriot by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Saint Joseph's",
-     "body": "Game 11: at Saint Joseph's (7-2), Tue, Dec 8 at 7:00 PM ET, Michael J. Hagan '85 Arena.",
+     "title": "Up next: at Maine",
+     "body": "Game 12: at Maine (5-8), Sat, Dec 12 at 1:00 PM ET, The Pit in Memorial Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Terriers Fall at Saint Joseph's, 74-63",
+     "body": "From the Boston University athletics site · Tue, Dec 8. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Boston University athletics",
+       "url": "https://goterriers.com/news/2026/12/8/mens-basketball-terriers-fall-at-saint-josephs-74-63"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Men's Basketball Travels to Face Saint Joseph's on Tuesday",
@@ -87,17 +98,6 @@
        "url": "https://goterriers.com/news/2026/12/4/mens-basketball-to-host-unh-in-doubleheader-finale-saturday"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Terriers Fall at Fordham, 65-55",
-     "body": "From the Boston University athletics site · Tue, Dec 1. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Boston University athletics",
-       "url": "https://goterriers.com/news/2026/12/1/mens-basketball-terriers-fall-at-fordham-65-55"
-      }
-     ]
     }
    ]
   }
@@ -109,7 +109,7 @@
    "team": "Boston University Terriers",
    "abbr": "BU",
    "w": 7,
-   "l": 3,
+   "l": 4,
    "me": true
   },
   {
@@ -284,8 +284,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "63-74"
   },
   {
    "wk": "12",
@@ -294,7 +294,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -452,31 +453,31 @@
   }
  ],
  "scouting": {
-  "title": "Saint Joseph's Hawks",
+  "title": "Maine Black Bears",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 7:00 PM ET · Michael J. Hagan '85 Arena"
+    "Sat, Dec 12 · 1:00 PM ET · The Pit in Memorial Gymnasium"
    ],
    [
     "Record",
-    "7-2 · T-6th in A-10 by overall record"
+    "5-8 · 6th in Am. East by overall record"
    ],
    [
     "Last game",
-    "L 68-74 vs. Villanova"
+    "L 52-74 at DePaul"
    ],
    [
     "Streak",
-    "L1"
+    "L2"
    ],
    [
     "Offense",
-    "79.3 points per game (145th of 365)"
+    "68.1 points per game (323rd of 365)"
    ],
    [
     "Defense",
-    "68.6 points allowed per game (101st of 365)"
+    "73.1 points allowed per game (207th of 365)"
    ]
   ],
   "keys": [],
@@ -489,27 +490,27 @@
  },
  "teamStats": [
   {
-   "v": "76.2",
+   "v": "75.0",
    "k": "Points per game",
-   "rank": 208,
+   "rank": 239,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "762 points in 10 games"
+   "d": "825 points in 11 games"
   },
   {
-   "v": "72.7",
+   "v": "72.8",
    "k": "Points allowed per game",
-   "rank": 193,
+   "rank": 202,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "727 allowed"
+   "d": "801 allowed"
   },
   {
-   "v": "+35",
+   "v": "+24",
    "k": "Point differential",
-   "rank": 210,
+   "rank": 222,
    "of": 365,
    "tie": true,
    "lowIsGood": false

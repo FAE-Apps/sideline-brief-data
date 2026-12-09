@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "LAS",
   "name": "La Salle Explorers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
- "divisionPlace": "T-11th in A-10 by overall record",
- "streak": "W4",
+ "record": "7-4",
+ "divisionPlace": "T-10th in A-10 by overall record",
+ "streak": "W5",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Monmouth",
-  "opponentRecord": "1-8",
+  "week": "Game 12",
+  "opponent": "Stony Brook",
+  "opponentRecord": "8-2",
   "home": false,
-  "kickoffISO": "2026-12-09T00:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "7:00 PM ET",
-  "venue": "OceanFirst Bank Center",
+  "kickoffISO": "2026-12-12T19:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Stony Brook Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 74-64 vs. Drexel",
-     "body": "La Salle beat Drexel 74-64 on a neutral site (Sat, Dec 5). That puts them at 6-4, T-11th in A-10 by overall record.",
+     "tag": "new",
+     "title": "Win, 73-68 at Monmouth",
+     "body": "La Salle beat Monmouth 73-68 on the road (Tue, Dec 8). That puts them at 7-4, T-10th in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Monmouth",
-     "body": "Game 11: at Monmouth (1-8), Tue, Dec 8 at 7:00 PM ET, OceanFirst Bank Center.",
+     "title": "Up next: at Stony Brook",
+     "body": "Game 12: at Stony Brook (8-2), Sat, Dec 12 at 2:00 PM ET, Stony Brook Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Five Explorers Score In Double Figures As La Salle Tops Monmouth 73-68",
+     "body": "From the La Salle athletics site · Tue, Dec 8. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "La Salle athletics",
+       "url": "https://goexplorers.com/news/2026/12/8/mens-basketball-five-explorers-score-in-double-figures-as-la-salle-tops-monmouth-73-68.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "La Salle Looks To Keep Momentum Rolling At Monmouth",
@@ -85,17 +96,6 @@
       {
        "name": "La Salle athletics",
        "url": "https://goexplorers.com/news/2026/12/4/mens-basketball-explorers-set-for-big-5-classic-matchup-with-drexel.aspx"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "La Salle Outlasts Wofford 93-86 for Third Straight Win",
-     "body": "From the La Salle athletics site · Tue, Dec 1. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "La Salle athletics",
-       "url": "https://goexplorers.com/news/2026/12/1/mens-basketball-la-salle-outlasts-wofford-93-86-for-third-straight-win.aspx"
       }
      ]
     }
@@ -134,6 +134,20 @@
    "me": false
   },
   {
+   "team": "Saint Joseph's Hawks",
+   "abbr": "JOES",
+   "w": 8,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "George Mason Patriots",
+   "abbr": "GMU",
+   "w": 8,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Davidson Wildcats",
    "abbr": "DAV",
    "w": 8,
@@ -143,20 +157,6 @@
   {
    "team": "VCU Rams",
    "abbr": "VCU",
-   "w": 7,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Saint Joseph's Hawks",
-   "abbr": "JOES",
-   "w": 7,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "George Mason Patriots",
-   "abbr": "GMU",
    "w": 7,
    "l": 2,
    "me": false
@@ -176,18 +176,18 @@
    "me": false
   },
   {
+   "team": "La Salle Explorers",
+   "abbr": "LAS",
+   "w": 7,
+   "l": 4,
+   "me": true
+  },
+  {
    "team": "Saint Louis Billikens",
    "abbr": "SLU",
    "w": 6,
    "l": 4,
    "me": false
-  },
-  {
-   "team": "La Salle Explorers",
-   "abbr": "LAS",
-   "w": 6,
-   "l": 4,
-   "me": true
   },
   {
    "team": "Loyola Chicago Ramblers",
@@ -312,8 +312,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "73-68"
   },
   {
    "wk": "12",
@@ -322,7 +322,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -488,31 +489,31 @@
   }
  ],
  "scouting": {
-  "title": "Monmouth Hawks",
+  "title": "Stony Brook Seawolves",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 7:00 PM ET · OceanFirst Bank Center"
+    "Sat, Dec 12 · 2:00 PM ET · Stony Brook Arena"
    ],
    [
     "Record",
-    "1-8 · T-12th in CAA by overall record"
+    "8-2 · 2nd in CAA by overall record"
    ],
    [
     "Last game",
-    "L 71-74 at Lehigh"
+    "W 95-45 vs. SUNY-Canton"
    ],
    [
     "Streak",
-    "L6"
+    "W7"
    ],
    [
     "Offense",
-    "64.4 points per game (346th of 365)"
+    "75.7 points per game (217th of 365)"
    ],
    [
     "Defense",
-    "77.9 points allowed per game (295th of 365)"
+    "56.7 points allowed per game (2nd of 365)"
    ]
   ],
   "keys": [],
@@ -525,29 +526,29 @@
  },
  "teamStats": [
   {
-   "v": "78.0",
+   "v": "77.5",
    "k": "Points per game",
-   "rank": 173,
+   "rank": 180,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "780 points in 10 games"
+   "d": "853 points in 11 games"
   },
   {
-   "v": "76.0",
+   "v": "75.3",
    "k": "Points allowed per game",
-   "rank": 263,
+   "rank": 248,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "760 allowed"
+   "d": "828 allowed"
   },
   {
-   "v": "+20",
+   "v": "+25",
    "k": "Point differential",
-   "rank": 227,
+   "rank": 221,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

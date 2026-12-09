@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T07:59:06Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "MEM",
   "name": "Memphis Grizzlies",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "16-8",
- "divisionPlace": "5th in the Western Conference",
- "streak": "W1",
+ "record": "16-9",
+ "divisionPlace": "6th in the Western Conference",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 25",
-  "opponent": "Spurs",
-  "opponentRecord": "19-5",
+  "week": "Game 26",
+  "opponent": "Bucks",
+  "opponentRecord": "5-19",
   "home": true,
-  "kickoffISO": "2026-12-09T02:30:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "9:30 PM ET",
+  "kickoffISO": "2026-12-12T22:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "5:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 102-88 at Trail Blazers",
-     "body": "The Grizzlies beat the Trail Blazers 102-88 on the road (Sat, Dec 5). They are 16-8, 5th in the Western Conference.",
+     "tag": "new",
+     "title": "Loss, 91-109 vs. Spurs",
+     "body": "The Grizzlies lost to the Spurs 91-109 at home (Tue, Dec 8). They are 16-9, 6th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Spurs",
-     "body": "Game 25: vs. the Spurs (19-5), Tue, Dec 8 at 9:30 PM ET.",
+     "title": "Up next: vs. Bucks",
+     "body": "Game 26: vs. the Bucks (5-19), Sat, Dec 12 at 5:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -59,7 +59,7 @@
   {
    "team": "San Antonio Spurs",
    "abbr": "SAS",
-   "w": 19,
+   "w": 20,
    "l": 5,
    "me": false
   },
@@ -85,18 +85,18 @@
    "me": false
   },
   {
-   "team": "Memphis Grizzlies",
-   "abbr": "MEM",
-   "w": 16,
-   "l": 8,
-   "me": true
-  },
-  {
    "team": "Portland Trail Blazers",
    "abbr": "POR",
    "w": 15,
    "l": 8,
    "me": false
+  },
+  {
+   "team": "Memphis Grizzlies",
+   "abbr": "MEM",
+   "w": 16,
+   "l": 9,
+   "me": true
   },
   {
    "team": "Denver Nuggets",
@@ -410,8 +410,8 @@
    "label": "Gm 25",
    "labelSpoken": "Game 25",
    "date": "Tue, Dec 8",
-   "time": "9:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "91-109"
   },
   {
    "wk": "26",
@@ -420,7 +420,8 @@
    "label": "Gm 26",
    "labelSpoken": "Game 26",
    "date": "Sat, Dec 12",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "27",
@@ -928,31 +929,31 @@
   }
  ],
  "scouting": {
-  "title": "San Antonio Spurs",
+  "title": "Milwaukee Bucks",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 9:30 PM ET"
+    "Sat, Dec 12 · 5:00 PM ET"
    ],
    [
     "Record",
-    "19-5 · 1st in the Western Conference"
+    "5-19 · 15th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 129-122 at Mavericks"
+    "L 109-136 at Jazz"
    ],
    [
     "Streak",
-    "W2"
+    "L1"
    ],
    [
     "Offense",
-    "117.8 points per game (3rd of 30)"
+    "110.2 points per game (23rd of 30)"
    ],
    [
     "Defense",
-    "107.4 points allowed per game (5th of 30)"
+    "119.7 points allowed per game (28th of 30)"
    ]
   ],
   "keys": [],
@@ -965,13 +966,13 @@
  },
  "teamStats": [
   {
-   "v": "115.8",
+   "v": "114.8",
    "k": "Points per game",
-   "rank": 6,
+   "rank": 8,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2778 points in 24 games"
+   "d": "2869 points in 25 games"
   },
   {
    "v": "108.5",
@@ -980,10 +981,10 @@
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2603 allowed"
+   "d": "2712 allowed"
   },
   {
-   "v": "+175",
+   "v": "+157",
    "k": "Point differential",
    "rank": 5,
    "of": 30,

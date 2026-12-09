@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-08T07:59:06Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 2:59 AM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "BOS",
   "name": "Boston Celtics",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "15-8",
+ "record": "16-8",
  "divisionPlace": "2nd in the Eastern Conference",
- "streak": "W3",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 24",
-  "opponent": "Hawks",
-  "opponentRecord": "14-8",
-  "home": false,
-  "kickoffISO": "2026-12-09T00:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "7:00 PM ET",
+  "week": "Game 25",
+  "opponent": "Spurs",
+  "opponentRecord": "20-5",
+  "home": true,
+  "kickoffISO": "2026-12-12T01:00:00Z",
+  "dateLabel": "Fri, Dec 11",
+  "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 117-103 at Pistons",
-     "body": "The Celtics beat the Pistons 117-103 on the road (Sat, Dec 5). They are 15-8, 2nd in the Eastern Conference.",
+     "tag": "new",
+     "title": "Win, 111-97 at Hawks",
+     "body": "The Celtics beat the Hawks 111-97 on the road (Tue, Dec 8). They are 16-8, 2nd in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Hawks",
-     "body": "Game 24: at the Hawks (14-8), Tue, Dec 8 at 7:00 PM ET.",
+     "title": "Up next: vs. Spurs",
+     "body": "Game 25: vs. the Spurs (20-5), Fri, Dec 11 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -66,16 +66,9 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 15,
+   "w": 16,
    "l": 8,
    "me": true
-  },
-  {
-   "team": "Atlanta Hawks",
-   "abbr": "ATL",
-   "w": 14,
-   "l": 8,
-   "me": false
   },
   {
    "team": "Detroit Pistons",
@@ -89,6 +82,13 @@
    "abbr": "MIA",
    "w": 14,
    "l": 8,
+   "me": false
+  },
+  {
+   "team": "Atlanta Hawks",
+   "abbr": "ATL",
+   "w": 14,
+   "l": 9,
    "me": false
   },
   {
@@ -400,26 +400,27 @@
    "label": "Gm 24",
    "labelSpoken": "Game 24",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "111-97"
   },
   {
    "wk": "25",
-   "opp": "Nets",
-   "home": false,
+   "opp": "Spurs",
+   "home": true,
    "label": "Gm 25",
    "labelSpoken": "Game 25",
-   "date": "Sun, Dec 13",
-   "time": "3:00 PM ET"
+   "date": "Fri, Dec 11",
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "26",
-   "opp": "Wizards",
-   "home": true,
+   "opp": "Nets",
+   "home": false,
    "label": "Gm 26",
    "labelSpoken": "Game 26",
-   "date": "Mon, Dec 14",
-   "time": "7:30 PM ET"
+   "date": "Sun, Dec 13",
+   "time": "3:00 PM ET"
   },
   {
    "wk": "27",
@@ -427,531 +428,540 @@
    "home": true,
    "label": "Gm 27",
    "labelSpoken": "Game 27",
+   "date": "Mon, Dec 14",
+   "time": "7:30 PM ET"
+  },
+  {
+   "wk": "28",
+   "opp": "Wizards",
+   "home": true,
+   "label": "Gm 28",
+   "labelSpoken": "Game 28",
    "date": "Wed, Dec 16",
    "time": "7:00 PM ET"
   },
   {
-   "wk": "28",
+   "wk": "29",
    "opp": "Jazz",
    "home": true,
-   "label": "Gm 28",
-   "labelSpoken": "Game 28",
+   "label": "Gm 29",
+   "labelSpoken": "Game 29",
    "date": "Fri, Dec 18",
    "time": "7:30 PM ET"
   },
   {
-   "wk": "29",
+   "wk": "30",
    "opp": "Pistons",
    "home": true,
-   "label": "Gm 29",
-   "labelSpoken": "Game 29",
+   "label": "Gm 30",
+   "labelSpoken": "Game 30",
    "date": "Sun, Dec 20",
    "time": "8:00 PM ET"
   },
   {
-   "wk": "30",
+   "wk": "31",
    "opp": "Trail Blazers",
    "home": true,
-   "label": "Gm 30",
-   "labelSpoken": "Game 30",
+   "label": "Gm 31",
+   "labelSpoken": "Game 31",
    "date": "Wed, Dec 23",
    "time": "7:30 PM ET"
   },
   {
-   "wk": "31",
+   "wk": "32",
    "opp": "Heat",
    "home": true,
-   "label": "Gm 31",
-   "labelSpoken": "Game 31",
+   "label": "Gm 32",
+   "labelSpoken": "Game 32",
    "date": "Fri, Dec 25",
    "time": "2:30 PM ET"
   },
   {
-   "wk": "32",
+   "wk": "33",
    "opp": "Cavaliers",
    "home": true,
-   "label": "Gm 32",
-   "labelSpoken": "Game 32",
+   "label": "Gm 33",
+   "labelSpoken": "Game 33",
    "date": "Mon, Dec 28",
    "time": "8:00 PM ET"
   },
   {
-   "wk": "33",
+   "wk": "34",
    "opp": "Bulls",
    "home": false,
-   "label": "Gm 33",
-   "labelSpoken": "Game 33",
+   "label": "Gm 34",
+   "labelSpoken": "Game 34",
    "date": "Wed, Dec 30",
    "time": "8:00 PM ET"
   },
   {
-   "wk": "34",
+   "wk": "35",
    "opp": "Jazz",
    "home": false,
-   "label": "Gm 34",
-   "labelSpoken": "Game 34",
+   "label": "Gm 35",
+   "labelSpoken": "Game 35",
    "date": "Fri, Jan 1",
    "time": "9:30 PM ET"
   },
   {
-   "wk": "35",
+   "wk": "36",
    "opp": "Trail Blazers",
    "home": false,
-   "label": "Gm 35",
-   "labelSpoken": "Game 35",
+   "label": "Gm 36",
+   "labelSpoken": "Game 36",
    "date": "Sat, Jan 2",
    "time": "10:00 PM ET"
   },
   {
-   "wk": "36",
+   "wk": "37",
    "opp": "Suns",
    "home": false,
-   "label": "Gm 36",
-   "labelSpoken": "Game 36",
+   "label": "Gm 37",
+   "labelSpoken": "Game 37",
    "date": "Mon, Jan 4",
    "time": "9:00 PM ET"
   },
   {
-   "wk": "37",
+   "wk": "38",
    "opp": "Lakers",
    "home": false,
-   "label": "Gm 37",
-   "labelSpoken": "Game 37",
+   "label": "Gm 38",
+   "labelSpoken": "Game 38",
    "date": "Thu, Jan 7",
    "time": "10:00 PM ET"
   },
   {
-   "wk": "38",
+   "wk": "39",
    "opp": "Clippers",
    "home": false,
-   "label": "Gm 38",
-   "labelSpoken": "Game 38",
+   "label": "Gm 39",
+   "labelSpoken": "Game 39",
    "date": "Sat, Jan 9",
    "time": "10:30 PM ET"
   },
   {
-   "wk": "39",
+   "wk": "40",
    "opp": "Rockets",
    "home": true,
-   "label": "Gm 39",
-   "labelSpoken": "Game 39",
+   "label": "Gm 40",
+   "labelSpoken": "Game 40",
    "date": "Mon, Jan 11",
    "time": "7:30 PM ET"
   },
   {
-   "wk": "40",
+   "wk": "41",
    "opp": "Knicks",
    "home": true,
-   "label": "Gm 40",
-   "labelSpoken": "Game 40",
+   "label": "Gm 41",
+   "labelSpoken": "Game 41",
    "date": "Wed, Jan 13",
    "time": "7:00 PM ET"
   },
   {
-   "wk": "41",
+   "wk": "42",
    "opp": "Nets",
    "home": true,
-   "label": "Gm 41",
-   "labelSpoken": "Game 41",
+   "label": "Gm 42",
+   "labelSpoken": "Game 42",
    "date": "Sat, Jan 16",
    "time": "7:00 PM ET"
   },
   {
-   "wk": "42",
+   "wk": "43",
    "opp": "Wizards",
    "home": false,
-   "label": "Gm 42",
-   "labelSpoken": "Game 42",
+   "label": "Gm 43",
+   "labelSpoken": "Game 43",
    "date": "Mon, Jan 18",
    "time": "3:00 PM ET"
   },
   {
-   "wk": "43",
+   "wk": "44",
    "opp": "Pacers",
    "home": true,
-   "label": "Gm 43",
-   "labelSpoken": "Game 43",
+   "label": "Gm 44",
+   "labelSpoken": "Game 44",
    "date": "Wed, Jan 20",
    "time": "7:30 PM ET"
   },
   {
-   "wk": "44",
+   "wk": "45",
    "opp": "76ers",
    "home": true,
-   "label": "Gm 44",
-   "labelSpoken": "Game 44",
+   "label": "Gm 45",
+   "labelSpoken": "Game 45",
    "date": "Thu, Jan 21",
    "time": "7:30 PM ET"
   },
   {
-   "wk": "45",
+   "wk": "46",
    "opp": "Hornets",
    "home": true,
-   "label": "Gm 45",
-   "labelSpoken": "Game 45",
+   "label": "Gm 46",
+   "labelSpoken": "Game 46",
    "date": "Sat, Jan 23",
    "time": "7:00 PM ET"
   },
   {
-   "wk": "46",
+   "wk": "47",
    "opp": "Raptors",
    "home": true,
-   "label": "Gm 46",
-   "labelSpoken": "Game 46",
+   "label": "Gm 47",
+   "labelSpoken": "Game 47",
    "date": "Mon, Jan 25",
    "time": "7:00 PM ET"
   },
   {
-   "wk": "47",
+   "wk": "48",
    "opp": "Clippers",
    "home": true,
-   "label": "Gm 47",
-   "labelSpoken": "Game 47",
+   "label": "Gm 48",
+   "labelSpoken": "Game 48",
    "date": "Wed, Jan 27",
    "time": "7:30 PM ET"
   },
   {
-   "wk": "48",
+   "wk": "49",
    "opp": "Suns",
    "home": true,
-   "label": "Gm 48",
-   "labelSpoken": "Game 48",
+   "label": "Gm 49",
+   "labelSpoken": "Game 49",
    "date": "Fri, Jan 29",
    "time": "7:30 PM ET"
   },
   {
-   "wk": "49",
+   "wk": "50",
    "opp": "Raptors",
    "home": false,
-   "label": "Gm 49",
-   "labelSpoken": "Game 49",
+   "label": "Gm 50",
+   "labelSpoken": "Game 50",
    "date": "Sun, Jan 31",
    "time": "6:00 PM ET"
   },
   {
-   "wk": "50",
+   "wk": "51",
    "opp": "Lakers",
    "home": true,
-   "label": "Gm 50",
-   "labelSpoken": "Game 50",
+   "label": "Gm 51",
+   "labelSpoken": "Game 51",
    "date": "Tue, Feb 2",
    "time": "8:00 PM ET"
   },
   {
-   "wk": "51",
+   "wk": "52",
    "opp": "Hornets",
    "home": false,
-   "label": "Gm 51",
-   "labelSpoken": "Game 51",
+   "label": "Gm 52",
+   "labelSpoken": "Game 52",
    "date": "Thu, Feb 4",
    "time": "7:30 PM ET"
   },
   {
-   "wk": "52",
+   "wk": "53",
    "opp": "Hawks",
    "home": false,
-   "label": "Gm 52",
-   "labelSpoken": "Game 52",
+   "label": "Gm 53",
+   "labelSpoken": "Game 53",
    "date": "Fri, Feb 5",
    "time": "7:00 PM ET"
   },
   {
-   "wk": "53",
+   "wk": "54",
    "opp": "76ers",
    "home": false,
-   "label": "Gm 53",
-   "labelSpoken": "Game 53",
+   "label": "Gm 54",
+   "labelSpoken": "Game 54",
    "date": "Sun, Feb 7",
    "time": "7:00 PM ET"
   },
   {
-   "wk": "54",
+   "wk": "55",
    "opp": "Nuggets",
    "home": true,
-   "label": "Gm 54",
-   "labelSpoken": "Game 54",
+   "label": "Gm 55",
+   "labelSpoken": "Game 55",
    "date": "Tue, Feb 9",
    "time": "7:30 PM ET"
   },
   {
-   "wk": "55",
+   "wk": "56",
    "opp": "Warriors",
    "home": true,
-   "label": "Gm 55",
-   "labelSpoken": "Game 55",
+   "label": "Gm 56",
+   "labelSpoken": "Game 56",
    "date": "Wed, Feb 10",
    "time": "7:30 PM ET"
   },
   {
-   "wk": "56",
+   "wk": "57",
    "opp": "Timberwolves",
    "home": true,
-   "label": "Gm 56",
-   "labelSpoken": "Game 56",
+   "label": "Gm 57",
+   "labelSpoken": "Game 57",
    "date": "Fri, Feb 12",
    "time": "8:00 PM ET"
   },
   {
-   "wk": "57",
+   "wk": "58",
    "opp": "Raptors",
    "home": true,
-   "label": "Gm 57",
-   "labelSpoken": "Game 57",
+   "label": "Gm 58",
+   "labelSpoken": "Game 58",
    "date": "Sun, Feb 14",
    "time": "1:00 PM ET"
   },
   {
-   "wk": "58",
+   "wk": "59",
    "opp": "Thunder",
    "home": false,
-   "label": "Gm 58",
-   "labelSpoken": "Game 58",
+   "label": "Gm 59",
+   "labelSpoken": "Game 59",
    "date": "Wed, Feb 17",
    "time": "9:30 PM ET"
   },
   {
-   "wk": "59",
+   "wk": "60",
    "opp": "Grizzlies",
    "home": false,
-   "label": "Gm 59",
-   "labelSpoken": "Game 59",
+   "label": "Gm 60",
+   "labelSpoken": "Game 60",
    "date": "Thu, Feb 18",
    "time": "8:00 PM ET"
   },
   {
-   "wk": "60",
+   "wk": "61",
    "opp": "Cavaliers",
    "home": true,
-   "label": "Gm 60",
-   "labelSpoken": "Game 60",
+   "label": "Gm 61",
+   "labelSpoken": "Game 61",
    "date": "Fri, Feb 26",
    "time": "7:30 PM ET"
   },
   {
-   "wk": "61",
+   "wk": "62",
    "opp": "Timberwolves",
    "home": false,
-   "label": "Gm 61",
-   "labelSpoken": "Game 61",
+   "label": "Gm 62",
+   "labelSpoken": "Game 62",
    "date": "Sun, Feb 28",
    "time": "7:00 PM ET"
   },
   {
-   "wk": "62",
+   "wk": "63",
    "opp": "Pacers",
    "home": false,
-   "label": "Gm 62",
-   "labelSpoken": "Game 62",
+   "label": "Gm 63",
+   "labelSpoken": "Game 63",
    "date": "Tue, Mar 2",
    "time": "7:00 PM ET"
   },
   {
-   "wk": "63",
+   "wk": "64",
    "opp": "Pistons",
    "home": false,
-   "label": "Gm 63",
-   "labelSpoken": "Game 63",
+   "label": "Gm 64",
+   "labelSpoken": "Game 64",
    "date": "Fri, Mar 5",
    "time": "7:00 PM ET"
   },
   {
-   "wk": "64",
+   "wk": "65",
    "opp": "76ers",
    "home": true,
-   "label": "Gm 64",
-   "labelSpoken": "Game 64",
+   "label": "Gm 65",
+   "labelSpoken": "Game 65",
    "date": "Sun, Mar 7",
    "time": "1:00 PM ET"
   },
   {
-   "wk": "65",
+   "wk": "66",
    "opp": "Bulls",
    "home": false,
-   "label": "Gm 65",
-   "labelSpoken": "Game 65",
+   "label": "Gm 66",
+   "labelSpoken": "Game 66",
    "date": "Tue, Mar 9",
    "time": "8:00 PM ET"
   },
   {
-   "wk": "66",
+   "wk": "67",
    "opp": "Grizzlies",
    "home": true,
-   "label": "Gm 66",
-   "labelSpoken": "Game 66",
+   "label": "Gm 67",
+   "labelSpoken": "Game 67",
    "date": "Thu, Mar 11",
    "time": "7:30 PM ET"
   },
   {
-   "wk": "67",
+   "wk": "68",
    "opp": "Thunder",
    "home": true,
-   "label": "Gm 67",
-   "labelSpoken": "Game 67",
+   "label": "Gm 68",
+   "labelSpoken": "Game 68",
    "date": "Fri, Mar 12",
    "time": "7:30 PM ET"
   },
   {
-   "wk": "68",
+   "wk": "69",
    "opp": "Knicks",
    "home": false,
-   "label": "Gm 68",
-   "labelSpoken": "Game 68",
+   "label": "Gm 69",
+   "labelSpoken": "Game 69",
    "date": "Sun, Mar 14",
    "time": "12:00 PM ET"
   },
   {
-   "wk": "69",
+   "wk": "70",
    "opp": "Kings",
    "home": true,
-   "label": "Gm 69",
-   "labelSpoken": "Game 69",
+   "label": "Gm 70",
+   "labelSpoken": "Game 70",
    "date": "Tue, Mar 16",
    "time": "7:30 PM ET"
   },
   {
-   "wk": "70",
+   "wk": "71",
    "opp": "Magic",
    "home": true,
-   "label": "Gm 70",
-   "labelSpoken": "Game 70",
+   "label": "Gm 71",
+   "labelSpoken": "Game 71",
    "date": "Thu, Mar 18",
    "time": "7:30 PM ET"
   },
   {
-   "wk": "71",
+   "wk": "72",
    "opp": "Pelicans",
    "home": true,
-   "label": "Gm 71",
-   "labelSpoken": "Game 71",
+   "label": "Gm 72",
+   "labelSpoken": "Game 72",
    "date": "Sun, Mar 21",
    "time": "3:00 PM ET"
   },
   {
-   "wk": "72",
+   "wk": "73",
    "opp": "Nets",
    "home": false,
-   "label": "Gm 72",
-   "labelSpoken": "Game 72",
+   "label": "Gm 73",
+   "labelSpoken": "Game 73",
    "date": "Tue, Mar 23",
    "time": "7:30 PM ET"
   },
   {
-   "wk": "73",
+   "wk": "74",
    "opp": "Spurs",
    "home": true,
-   "label": "Gm 73",
-   "labelSpoken": "Game 73",
+   "label": "Gm 74",
+   "labelSpoken": "Game 74",
    "date": "Wed, Mar 24",
    "time": "7:30 PM ET"
   },
   {
-   "wk": "74",
+   "wk": "75",
    "opp": "Heat",
    "home": false,
-   "label": "Gm 74",
-   "labelSpoken": "Game 74",
+   "label": "Gm 75",
+   "labelSpoken": "Game 75",
    "date": "Sat, Mar 27",
    "time": "8:00 PM ET"
   },
   {
-   "wk": "75",
+   "wk": "76",
    "opp": "Pelicans",
    "home": false,
-   "label": "Gm 75",
-   "labelSpoken": "Game 75",
+   "label": "Gm 76",
+   "labelSpoken": "Game 76",
    "date": "Sun, Mar 28",
    "time": "7:00 PM ET"
   },
   {
-   "wk": "76",
+   "wk": "77",
    "opp": "Pacers",
    "home": false,
-   "label": "Gm 76",
-   "labelSpoken": "Game 76",
+   "label": "Gm 77",
+   "labelSpoken": "Game 77",
    "date": "Tue, Mar 30",
    "time": "8:00 PM ET"
   },
   {
-   "wk": "77",
+   "wk": "78",
    "opp": "Cavaliers",
    "home": false,
-   "label": "Gm 77",
-   "labelSpoken": "Game 77",
+   "label": "Gm 78",
+   "labelSpoken": "Game 78",
    "date": "Thu, Apr 1",
    "time": "7:00 PM ET"
   },
   {
-   "wk": "78",
+   "wk": "79",
    "opp": "Heat",
    "home": true,
-   "label": "Gm 78",
-   "labelSpoken": "Game 78",
+   "label": "Gm 79",
+   "labelSpoken": "Game 79",
    "date": "Fri, Apr 2",
    "time": "7:30 PM ET"
   },
   {
-   "wk": "79",
+   "wk": "80",
    "opp": "Knicks",
    "home": false,
-   "label": "Gm 79",
-   "labelSpoken": "Game 79",
+   "label": "Gm 80",
+   "labelSpoken": "Game 80",
    "date": "Sun, Apr 4",
    "time": "7:30 PM ET"
   },
   {
-   "wk": "80",
+   "wk": "81",
    "opp": "Magic",
    "home": false,
-   "label": "Gm 80",
-   "labelSpoken": "Game 80",
+   "label": "Gm 81",
+   "labelSpoken": "Game 81",
    "date": "Wed, Apr 7",
    "time": "7:00 PM ET"
   },
   {
-   "wk": "81",
+   "wk": "82",
    "opp": "Hawks",
    "home": false,
-   "label": "Gm 81",
-   "labelSpoken": "Game 81",
+   "label": "Gm 82",
+   "labelSpoken": "Game 82",
    "date": "Fri, Apr 9",
    "time": "7:00 PM ET"
   },
   {
-   "wk": "82",
+   "wk": "83",
    "opp": "Bucks",
    "home": true,
-   "label": "Gm 82",
-   "labelSpoken": "Game 82",
+   "label": "Gm 83",
+   "labelSpoken": "Game 83",
    "date": "Sun, Apr 11",
    "time": "6:00 PM ET"
   }
  ],
  "scouting": {
-  "title": "Atlanta Hawks",
+  "title": "San Antonio Spurs",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 7:00 PM ET"
+    "Fri, Dec 11 · 8:00 PM ET"
    ],
    [
     "Record",
-    "14-8 · T-3rd in the Eastern Conference"
+    "20-5 · 1st in the Western Conference"
    ],
    [
     "Last game",
-    "W 107-98 vs. 76ers"
+    "W 109-91 at Grizzlies"
    ],
    [
     "Streak",
-    "W1"
+    "W3"
    ],
    [
     "Offense",
-    "115.0 points per game (8th of 30)"
+    "117.4 points per game (3rd of 30)"
    ],
    [
     "Defense",
-    "111.6 points allowed per game (14th of 30)"
+    "106.8 points allowed per game (5th of 30)"
    ]
   ],
   "keys": [],
@@ -970,19 +980,19 @@
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2560 points in 23 games"
+   "d": "2671 points in 24 games"
   },
   {
-   "v": "103.0",
+   "v": "102.7",
    "k": "Points allowed per game",
    "rank": 1,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2368 allowed"
+   "d": "2465 allowed"
   },
   {
-   "v": "+192",
+   "v": "+206",
    "k": "Point differential",
    "rank": 4,
    "of": 30,

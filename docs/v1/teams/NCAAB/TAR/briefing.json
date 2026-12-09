@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "TAR",
   "name": "Tarleton State Texans",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
- "divisionPlace": "T-2nd in UAC by overall record",
- "streak": "L1",
+ "record": "7-4",
+ "divisionPlace": "2nd in UAC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "UNT Dallas",
-  "opponentRecord": null,
+  "week": "Game 12",
+  "opponent": "Missouri State",
+  "opponentRecord": "5-4",
   "home": true,
-  "kickoffISO": "2026-12-09T01:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2026-12-12T18:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "1:00 PM ET",
   "venue": "ECCU Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 50-70 at Pittsburgh",
-     "body": "Tarleton State lost to No. 23 Pittsburgh 50-70 on the road (Sat, Dec 5). That puts them at 6-4, T-2nd in UAC by overall record.",
+     "tag": "new",
+     "title": "Win, 81-64 vs. UNT Dallas",
+     "body": "Tarleton State beat UNT Dallas 81-64 at home (Tue, Dec 8). That puts them at 7-4, 2nd in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. UNT Dallas",
-     "body": "Game 11: vs. UNT Dallas, Tue, Dec 8 at 8:00 PM ET, ECCU Center.",
+     "title": "Up next: vs. Missouri State",
+     "body": "Game 12: vs. Missouri State (5-4), Sat, Dec 12 at 1:00 PM ET, ECCU Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Tarleton State Men’s Basketball knocks off UNT Dallas for fifth-straight home victory",
+     "body": "From the Tarleton State athletics site · Tue, Dec 8. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Tarleton State athletics",
+       "url": "https://tarletonsports.com/news/2026/12/8/mens-basketball-tarleton-state-mens-basketball-knocks-off-unt-dallas-for-fifth-straight-home-victory.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Tarleton State Men's Basketball returns home for tilt against UNT Dallas",
@@ -135,6 +146,13 @@
    "me": false
   },
   {
+   "team": "Tarleton State Texans",
+   "abbr": "TAR",
+   "w": 7,
+   "l": 4,
+   "me": true
+  },
+  {
    "team": "Central Arkansas Bears",
    "abbr": "CARK",
    "w": 6,
@@ -147,13 +165,6 @@
    "w": 6,
    "l": 4,
    "me": false
-  },
-  {
-   "team": "Tarleton State Texans",
-   "abbr": "TAR",
-   "w": 6,
-   "l": 4,
-   "me": true
   },
   {
    "team": "North Alabama Lions",
@@ -299,8 +310,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "81-64"
   },
   {
    "wk": "12",
@@ -309,7 +320,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -492,32 +504,67 @@
    "time": "7:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Missouri State Bears",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 12 · 1:00 PM ET · ECCU Center"
+   ],
+   [
+    "Record",
+    "5-4 · 7th in CUSA by overall record"
+   ],
+   [
+    "Last game",
+    "L 50-75 vs. Tulsa"
+   ],
+   [
+    "Streak",
+    "L4"
+   ],
+   [
+    "Offense",
+    "71.3 points per game (285th of 365)"
+   ],
+   [
+    "Defense",
+    "70.3 points allowed per game (136th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "76.5",
+   "v": "76.9",
    "k": "Points per game",
-   "rank": 204,
+   "rank": 198,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "765 points in 10 games"
+   "d": "846 points in 11 games"
   },
   {
-   "v": "72.0",
+   "v": "71.3",
    "k": "Points allowed per game",
-   "rank": 174,
+   "rank": 165,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "720 allowed"
+   "d": "784 allowed"
   },
   {
-   "v": "+45",
+   "v": "+62",
    "k": "Point differential",
-   "rank": 194,
+   "rank": 173,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

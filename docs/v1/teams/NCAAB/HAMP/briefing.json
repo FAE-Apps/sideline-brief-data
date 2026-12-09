@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "HAMP",
   "name": "Hampton Pirates",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "1-8",
+ "record": "1-9",
  "divisionPlace": "T-12th in CAA by overall record",
- "streak": "L6",
+ "streak": "L7",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Wake Forest",
-  "opponentRecord": "7-3",
-  "home": false,
-  "kickoffISO": "2026-12-09T00:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "7:00 PM ET",
-  "venue": "LJVM Coliseum",
+  "week": "Game 11",
+  "opponent": "Norfolk State",
+  "opponentRecord": "3-9",
+  "home": true,
+  "kickoffISO": "2026-12-12T21:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Convocation Center (VA)",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 60-64 vs. Howard",
-     "body": "Hampton lost to Howard 60-64 on a neutral site (Sat, Dec 5). That puts them at 1-8, T-12th in CAA by overall record.",
+     "tag": "new",
+     "title": "Loss, 64-106 at Wake Forest",
+     "body": "Hampton lost to Wake Forest 64-106 on the road (Tue, Dec 8). That puts them at 1-9, T-12th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Wake Forest",
-     "body": "Game 10: at Wake Forest (7-3), Tue, Dec 8 at 7:00 PM ET, LJVM Coliseum.",
+     "title": "Up next: vs. Norfolk State",
+     "body": "Game 11: vs. Norfolk State (3-9), Sat, Dec 12 at 4:00 PM ET, Convocation Center (VA).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Men's Basketball Falls at Wake Forest",
+     "body": "From the Hampton athletics site · Tue, Dec 8. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Hampton athletics",
+       "url": "https://hamptonpirates.com/news/2026/12/8/mens-basketball-falls-at-wake-forest"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Pirates Travel to Wake Forest Tuesday",
@@ -175,14 +186,14 @@
    "team": "Hampton Pirates",
    "abbr": "HAMP",
    "w": 1,
-   "l": 8,
+   "l": 9,
    "me": true
   },
   {
    "team": "Monmouth Hawks",
    "abbr": "MONM",
    "w": 1,
-   "l": 8,
+   "l": 9,
    "me": false
   }
  ],
@@ -284,8 +295,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "64-106"
   },
   {
    "wk": "11",
@@ -294,7 +305,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -470,31 +482,31 @@
   }
  ],
  "scouting": {
-  "title": "Wake Forest Demon Deacons",
+  "title": "Norfolk State Spartans",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 7:00 PM ET · LJVM Coliseum"
+    "Sat, Dec 12 · 4:00 PM ET · Convocation Center (VA)"
    ],
    [
     "Record",
-    "7-3 · T-11th in ACC by overall record"
+    "3-9 · 6th in MEAC by overall record"
    ],
    [
     "Last game",
-    "W 88-59 vs. Massachusetts"
+    "L 72-84 at Campbell"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "80.7 points per game (125th of 365)"
+    "64.9 points per game (342nd of 365)"
    ],
    [
     "Defense",
-    "69.2 points allowed per game (110th of 365)"
+    "77.6 points allowed per game (288th of 365)"
    ]
   ],
   "keys": [],
@@ -507,29 +519,29 @@
  },
  "teamStats": [
   {
-   "v": "58.7",
+   "v": "59.2",
    "k": "Points per game",
    "rank": 362,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "528 points in 9 games"
+   "d": "592 points in 10 games"
   },
   {
-   "v": "69.2",
+   "v": "72.9",
    "k": "Points allowed per game",
-   "rank": 111,
+   "rank": 203,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "623 allowed"
+   "d": "729 allowed"
   },
   {
-   "v": "-95",
+   "v": "-137",
    "k": "Point differential",
-   "rank": 335,
+   "rank": 347,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

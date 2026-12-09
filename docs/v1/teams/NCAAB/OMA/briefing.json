@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "OMA",
   "name": "Omaha Mavericks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-5",
- "divisionPlace": "4th in Summit by overall record",
- "streak": "W3",
+ "record": "6-6",
+ "divisionPlace": "T-4th in Summit by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "No. 8 Texas Tech",
-  "opponentRecord": "7-1",
-  "home": false,
-  "kickoffISO": "2026-12-09T00:30:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "7:30 PM ET",
-  "venue": "United Supermarkets Arena",
+  "week": "Game 13",
+  "opponent": "Sam Houston",
+  "opponentRecord": "4-5",
+  "home": true,
+  "kickoffISO": "2026-12-16T01:45:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "8:45 PM ET",
+  "venue": "Baxter Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 84-71 at Lindenwood",
-     "body": "Omaha beat Lindenwood 84-71 on the road (Sat, Dec 5). That puts them at 6-5, 4th in Summit by overall record.",
+     "tag": "new",
+     "title": "Loss, 38-79 at Texas Tech",
+     "body": "Omaha lost to No. 8 Texas Tech 38-79 on the road (Tue, Dec 8). That puts them at 6-6, T-4th in Summit by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Texas Tech",
-     "body": "Game 12: at No. 8 Texas Tech (7-1), Tue, Dec 8 at 7:30 PM ET, United Supermarkets Arena.",
+     "title": "Up next: vs. Sam Houston",
+     "body": "Game 13: vs. Sam Houston (4-5), Tue, Dec 15 at 8:45 PM ET, Baxter Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -66,7 +66,7 @@
   {
    "team": "South Dakota State Jackrabbits",
    "abbr": "SDST",
-   "w": 6,
+   "w": 7,
    "l": 4,
    "me": false
   },
@@ -78,11 +78,11 @@
    "me": false
   },
   {
-   "team": "Omaha Mavericks",
-   "abbr": "OMA",
-   "w": 6,
-   "l": 5,
-   "me": true
+   "team": "South Dakota Coyotes",
+   "abbr": "SDAK",
+   "w": 7,
+   "l": 7,
+   "me": false
   },
   {
    "team": "Kansas City Roos",
@@ -92,11 +92,11 @@
    "me": false
   },
   {
-   "team": "South Dakota Coyotes",
-   "abbr": "SDAK",
+   "team": "Omaha Mavericks",
+   "abbr": "OMA",
    "w": 6,
-   "l": 7,
-   "me": false
+   "l": 6,
+   "me": true
   },
   {
    "team": "St. Thomas-Minnesota Tommies",
@@ -109,7 +109,7 @@
    "team": "North Dakota State Bison",
    "abbr": "NDSU",
    "w": 4,
-   "l": 9,
+   "l": 10,
    "me": false
   }
  ],
@@ -231,8 +231,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 8",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "38-79"
   },
   {
    "wk": "13",
@@ -241,7 +241,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 15",
-   "time": "8:45 PM ET"
+   "time": "8:45 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -395,35 +396,31 @@
   }
  ],
  "scouting": {
-  "title": "Texas Tech Red Raiders",
+  "title": "Sam Houston Bearkats",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 7:30 PM ET · United Supermarkets Arena"
+    "Tue, Dec 15 · 8:45 PM ET · Baxter Arena"
    ],
    [
     "Record",
-    "7-1 · 5th in Big 12 by overall record"
-   ],
-   [
-    "Ranking",
-    "No. 8 in the AP Top 25"
+    "4-5 · 9th in CUSA by overall record"
    ],
    [
     "Last game",
-    "W 78-75 vs. San Diego State"
+    "L 71-79 at Rice"
    ],
    [
     "Streak",
-    "W2"
+    "L1"
    ],
    [
     "Offense",
-    "76.8 points per game (200th of 365)"
+    "80.7 points per game (127th of 365)"
    ],
    [
     "Defense",
-    "57.8 points allowed per game (2nd of 365)"
+    "78.9 points allowed per game (305th of 365)"
    ]
   ],
   "keys": [],
@@ -436,27 +433,27 @@
  },
  "teamStats": [
   {
-   "v": "73.1",
+   "v": "70.2",
    "k": "Points per game",
-   "rank": 264,
+   "rank": 299,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "804 points in 11 games"
+   "d": "842 points in 12 games"
   },
   {
-   "v": "75.5",
+   "v": "75.8",
    "k": "Points allowed per game",
-   "rank": 252,
+   "rank": 257,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "830 allowed"
+   "d": "909 allowed"
   },
   {
-   "v": "-26",
+   "v": "-67",
    "k": "Point differential",
-   "rank": 285,
+   "rank": 319,
    "of": 365,
    "tie": true,
    "lowIsGood": false

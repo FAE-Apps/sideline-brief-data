@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "SMU",
   "name": "SMU Mustangs",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-2",
- "divisionPlace": "T-4th in ACC by overall record",
- "streak": "W2",
+ "record": "9-2",
+ "divisionPlace": "T-3rd in ACC by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "UTSA",
-  "opponentRecord": "4-5",
-  "home": true,
-  "kickoffISO": "2026-12-09T01:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Moody Coliseum",
-  "note": null
+  "week": "Game 12",
+  "opponent": "Minnesota",
+  "opponentRecord": "7-3",
+  "home": false,
+  "kickoffISO": "2026-12-12T18:30:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "1:30 PM ET",
+  "venue": "Comerica Center",
+  "note": "Neutral site"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 61-57 at DePaul",
-     "body": "SMU beat DePaul 61-57 on the road (Sat, Dec 5). That puts them at 8-2, T-4th in ACC by overall record.",
+     "tag": "new",
+     "title": "Win, 103-46 vs. UTSA",
+     "body": "SMU beat UTSA 103-46 at home (Tue, Dec 8). That puts them at 9-2, T-3rd in ACC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. UTSA",
-     "body": "Game 11: vs. UTSA (4-5), Tue, Dec 8 at 8:00 PM ET, Moody Coliseum.",
+     "title": "Up next: vs. Minnesota",
+     "body": "Game 12: vs. Minnesota (7-3), Sat, Dec 12 at 1:30 PM ET, Comerica Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Mustangs Win Big Over UTSA, 103-46",
+     "body": "From the SMU athletics site · Tue, Dec 8. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "SMU athletics",
+       "url": "https://smumustangs.com/news/2026/12/8/mens-basketball-mustangs-win-big-over-utsa-103-46"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "SMU (8-2) Hosts UTSA at Moody Coliseum | Tuesday 7pm",
@@ -87,17 +98,6 @@
        "url": "https://smumustangs.com/news/2026/12/3/mens-basketball-smu-7-2-at-depaul-7-1-saturday-4-30pm-tnt"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Sellers, Szumert Lead SMU To 98-92 Shootout Win Over SFA",
-     "body": "From the SMU athletics site · Tue, Dec 1. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "SMU athletics",
-       "url": "https://smumustangs.com/news/2026/12/1/mens-basketball-sellers-szumert-lead-smu-to-98-92-shootout-win-over-sfa"
-      }
-     ]
     }
    ]
   }
@@ -115,9 +115,16 @@
   {
    "team": "Virginia Cavaliers",
    "abbr": "UVA",
-   "w": 9,
+   "w": 10,
    "l": 1,
    "me": false
+  },
+  {
+   "team": "SMU Mustangs",
+   "abbr": "SMU",
+   "w": 9,
+   "l": 2,
+   "me": true
   },
   {
    "team": "Miami Hurricanes",
@@ -134,6 +141,13 @@
    "me": false
   },
   {
+   "team": "Duke Blue Devils",
+   "abbr": "DUKE",
+   "w": 8,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Florida State Seminoles",
    "abbr": "FSU",
    "w": 8,
@@ -141,23 +155,9 @@
    "me": false
   },
   {
-   "team": "SMU Mustangs",
-   "abbr": "SMU",
-   "w": 8,
-   "l": 2,
-   "me": true
-  },
-  {
    "team": "Boston College Eagles",
    "abbr": "BC",
    "w": 8,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Duke Blue Devils",
-   "abbr": "DUKE",
-   "w": 7,
    "l": 2,
    "me": false
   },
@@ -172,6 +172,13 @@
    "team": "Notre Dame Fighting Irish",
    "abbr": "ND",
    "w": 9,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "Wake Forest Demon Deacons",
+   "abbr": "WAKE",
+   "w": 8,
    "l": 3,
    "me": false
   },
@@ -192,13 +199,6 @@
   {
    "team": "Virginia Tech Hokies",
    "abbr": "VT",
-   "w": 7,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Wake Forest Demon Deacons",
-   "abbr": "WAKE",
    "w": 7,
    "l": 3,
    "me": false
@@ -340,8 +340,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "103-46"
   },
   {
    "wk": "12",
@@ -350,7 +350,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "1:30 PM ET"
+   "time": "1:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -534,19 +535,19 @@
   }
  ],
  "scouting": {
-  "title": "UTSA Roadrunners",
+  "title": "Minnesota Golden Gophers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 8:00 PM ET · Moody Coliseum"
+    "Sat, Dec 12 · 1:30 PM ET · Comerica Center"
    ],
    [
     "Record",
-    "4-5 · 11th in American by overall record"
+    "7-3 · T-12th in Big Ten (0-2 conference)"
    ],
    [
     "Last game",
-    "L 65-75 at South Alabama"
+    "L 77-91 vs. Illinois"
    ],
    [
     "Streak",
@@ -554,11 +555,11 @@
    ],
    [
     "Offense",
-    "75.1 points per game (238th of 365)"
+    "77.4 points per game (183rd of 365)"
    ],
    [
     "Defense",
-    "76.7 points allowed per game (271st of 365)"
+    "66.7 points allowed per game (64th of 365)"
    ]
   ],
   "keys": [],
@@ -571,29 +572,29 @@
  },
  "teamStats": [
   {
-   "v": "84.9",
+   "v": "86.5",
    "k": "Points per game",
-   "rank": 54,
+   "rank": 33,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "849 points in 10 games"
+   "d": "952 points in 11 games"
   },
   {
-   "v": "73.4",
+   "v": "70.9",
    "k": "Points allowed per game",
-   "rank": 211,
+   "rank": 157,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "734 allowed"
+   "d": "780 allowed"
   },
   {
-   "v": "+115",
+   "v": "+172",
    "k": "Point differential",
-   "rank": 91,
+   "rank": 38,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

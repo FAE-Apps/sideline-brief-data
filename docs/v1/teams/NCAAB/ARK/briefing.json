@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "ARK",
   "name": "Arkansas Razorbacks",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
- "divisionPlace": "T-12th in SEC by overall record",
- "streak": "W2",
+ "record": "7-3",
+ "divisionPlace": "T-9th in SEC by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Oakland",
-  "opponentRecord": "1-10",
+  "week": "Game 11",
+  "opponent": "UT Arlington",
+  "opponentRecord": "6-3",
   "home": true,
-  "kickoffISO": "2026-12-09T02:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "9:00 PM ET",
+  "kickoffISO": "2026-12-13T22:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "5:00 PM ET",
   "venue": "Bud Walton Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 80-69 vs. Oral Roberts",
-     "body": "Arkansas beat Oral Roberts 80-69 at home (Sat, Dec 5). That puts them at 6-3, T-12th in SEC by overall record.",
+     "tag": "new",
+     "title": "Win, 91-64 vs. Oakland",
+     "body": "Arkansas beat Oakland 91-64 at home (Tue, Dec 8). That puts them at 7-3, T-9th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Oakland",
-     "body": "Game 10: vs. Oakland (1-10), Tue, Dec 8 at 9:00 PM ET, Bud Walton Arena.",
+     "title": "Up next: vs. UT Arlington",
+     "body": "Game 11: vs. UT Arlington (6-3), Sun, Dec 13 at 5:00 PM ET, Bud Walton Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -166,7 +166,7 @@
   {
    "team": "Texas Longhorns",
    "abbr": "TEX",
-   "w": 9,
+   "w": 10,
    "l": 0,
    "me": false
   },
@@ -206,15 +206,15 @@
    "me": false
   },
   {
-   "team": "Georgia Bulldogs",
-   "abbr": "UGA",
+   "team": "Missouri Tigers",
+   "abbr": "MIZ",
    "w": 7,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
-   "team": "Missouri Tigers",
-   "abbr": "MIZ",
+   "team": "Georgia Bulldogs",
+   "abbr": "UGA",
    "w": 7,
    "l": 3,
    "me": false
@@ -227,22 +227,22 @@
    "me": false
   },
   {
-   "team": "Auburn Tigers",
-   "abbr": "AUB",
-   "w": 6,
-   "l": 3,
-   "me": false
-  },
-  {
    "team": "Arkansas Razorbacks",
    "abbr": "ARK",
-   "w": 6,
+   "w": 7,
    "l": 3,
    "me": true
   },
   {
    "team": "Kentucky Wildcats",
    "abbr": "UK",
+   "w": 7,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "Auburn Tigers",
+   "abbr": "AUB",
    "w": 6,
    "l": 3,
    "me": false
@@ -360,8 +360,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "91-64"
   },
   {
    "wk": "11",
@@ -370,7 +370,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sun, Dec 13",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -560,31 +561,31 @@
   }
  ],
  "scouting": {
-  "title": "Oakland Golden Grizzlies",
+  "title": "UT Arlington Mavericks",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 9:00 PM ET · Bud Walton Arena"
+    "Sun, Dec 13 · 5:00 PM ET · Bud Walton Arena"
    ],
    [
     "Record",
-    "1-10 · T-9th in Horizon (0-2 conference)"
+    "6-3 · 1st in UAC by overall record"
    ],
    [
     "Last game",
-    "L 101-104 at IU Indianapolis"
+    "L 74-95 at Colorado State"
    ],
    [
     "Streak",
-    "L5"
+    "L2"
    ],
    [
     "Offense",
-    "69.2 points per game (315th of 365)"
+    "83.0 points per game (76th of 365)"
    ],
    [
     "Defense",
-    "89.0 points allowed per game (361st of 365)"
+    "74.1 points allowed per game (227th of 365)"
    ]
   ],
   "keys": [],
@@ -597,27 +598,27 @@
  },
  "teamStats": [
   {
-   "v": "81.2",
+   "v": "82.2",
    "k": "Points per game",
-   "rank": 112,
+   "rank": 99,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "731 points in 9 games"
+   "d": "822 points in 10 games"
   },
   {
-   "v": "69.0",
+   "v": "68.5",
    "k": "Points allowed per game",
-   "rank": 107,
+   "rank": 101,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "621 allowed"
+   "d": "685 allowed"
   },
   {
-   "v": "+110",
+   "v": "+137",
    "k": "Point differential",
-   "rank": 96,
+   "rank": 65,
    "of": 365,
    "tie": true,
    "lowIsGood": false

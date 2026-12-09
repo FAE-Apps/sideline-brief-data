@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "ASU",
   "name": "Arizona State Sun Devils",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-2",
- "divisionPlace": "T-8th in Big 12 by overall record",
- "streak": "W2",
+ "record": "8-2",
+ "divisionPlace": "T-6th in Big 12 by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Mercer",
-  "opponentRecord": "6-5",
-  "home": true,
-  "kickoffISO": "2026-12-09T03:00:00Z",
-  "dateLabel": "Tue, Dec 8",
+  "week": "Game 11",
+  "opponent": "Oregon State",
+  "opponentRecord": "10-0",
+  "home": false,
+  "kickoffISO": "2026-12-15T03:00:00Z",
+  "dateLabel": "Mon, Dec 14",
   "timeLabel": "10:00 PM ET",
-  "venue": "Desert Financial Arena",
+  "venue": "Gill Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 59-54 vs. Oklahoma",
-     "body": "Arizona State beat Oklahoma 59-54 on a neutral site (Sat, Dec 5). That puts them at 7-2, T-8th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Win, 88-63 vs. Mercer",
+     "body": "Arizona State beat Mercer 88-63 at home (Tue, Dec 8). That puts them at 8-2, T-6th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Mercer",
-     "body": "Game 10: vs. Mercer (6-5), Tue, Dec 8 at 10:00 PM ET, Desert Financial Arena.",
+     "title": "Up next: at Oregon State",
+     "body": "Game 11: at Oregon State (10-0), Mon, Dec 14 at 10:00 PM ET, Gill Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -78,6 +78,13 @@
    "me": false
   },
   {
+   "team": "Texas Tech Red Raiders",
+   "abbr": "TTU",
+   "w": 8,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "BYU Cougars",
    "abbr": "BYU",
    "w": 8,
@@ -85,11 +92,11 @@
    "me": false
   },
   {
-   "team": "Texas Tech Red Raiders",
-   "abbr": "TTU",
-   "w": 7,
-   "l": 1,
-   "me": false
+   "team": "Arizona State Sun Devils",
+   "abbr": "ASU",
+   "w": 8,
+   "l": 2,
+   "me": true
   },
   {
    "team": "Arizona Wildcats",
@@ -106,16 +113,9 @@
    "me": false
   },
   {
-   "team": "Arizona State Sun Devils",
-   "abbr": "ASU",
-   "w": 7,
-   "l": 2,
-   "me": true
-  },
-  {
    "team": "TCU Horned Frogs",
    "abbr": "TCU",
-   "w": 7,
+   "w": 8,
    "l": 2,
    "me": false
   },
@@ -164,7 +164,7 @@
   {
    "team": "Kansas State Wildcats",
    "abbr": "KSU",
-   "w": 3,
+   "w": 4,
    "l": 6,
    "me": false
   }
@@ -267,8 +267,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "88-63"
   },
   {
    "wk": "11",
@@ -277,7 +277,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Mon, Dec 14",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -294,7 +295,8 @@
    "home": true,
    "label": "Gm 13",
    "labelSpoken": "Game 13",
-   "date": "Wed, Dec 23"
+   "date": "Wed, Dec 23",
+   "time": "8:00 PM ET"
   },
   {
    "wk": "14",
@@ -466,31 +468,31 @@
   }
  ],
  "scouting": {
-  "title": "Mercer Bears",
+  "title": "Oregon State Beavers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 10:00 PM ET · Desert Financial Arena"
+    "Mon, Dec 14 · 10:00 PM ET · Gill Coliseum"
    ],
    [
     "Record",
-    "6-5 · T-1st in SoCon (1-0 conference)"
+    "10-0 · 1st in Pac-12 by overall record"
    ],
    [
     "Last game",
-    "W 74-70 vs. Wofford"
+    "W 99-85 vs. Southern Miss"
    ],
    [
     "Streak",
-    "W3"
+    "W10"
    ],
    [
     "Offense",
-    "80.4 points per game (131st of 365)"
+    "90.4 points per game (9th of 365)"
    ],
    [
     "Defense",
-    "78.4 points allowed per game (302nd of 365)"
+    "72.0 points allowed per game (179th of 365)"
    ]
   ],
   "keys": [],
@@ -503,27 +505,27 @@
  },
  "teamStats": [
   {
-   "v": "78.4",
+   "v": "79.4",
    "k": "Points per game",
-   "rank": 166,
+   "rank": 144,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "706 points in 9 games"
+   "d": "794 points in 10 games"
   },
   {
-   "v": "67.0",
+   "v": "66.6",
    "k": "Points allowed per game",
-   "rank": 66,
+   "rank": 60,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "603 allowed"
+   "d": "666 allowed"
   },
   {
-   "v": "+103",
+   "v": "+128",
    "k": "Point differential",
-   "rank": 106,
+   "rank": 79,
    "of": 365,
    "tie": true,
    "lowIsGood": false

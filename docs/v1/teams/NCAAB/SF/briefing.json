@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "SF",
   "name": "San Francisco Dons",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
- "divisionPlace": "7th in WCC by overall record",
- "streak": "W1",
+ "record": "7-4",
+ "divisionPlace": "T-5th in WCC by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Grace University",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-09T03:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "10:00 PM ET",
-  "venue": "The Sobrato Center",
+  "week": "Game 12",
+  "opponent": "Fresno State",
+  "opponentRecord": "7-3",
+  "home": false,
+  "kickoffISO": "2026-12-12T21:30:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "4:30 PM ET",
+  "venue": "Save Mart Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 79-58 vs. South Dakota",
-     "body": "San Francisco beat South Dakota 79-58 at home (Sat, Dec 5). That puts them at 6-4, 7th in WCC by overall record.",
+     "tag": "new",
+     "title": "Win, 111-50 vs. Grace University",
+     "body": "San Francisco beat Grace University 111-50 at home (Tue, Dec 8). That puts them at 7-4, T-5th in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Grace University",
-     "body": "Game 11: vs. Grace University, Tue, Dec 8 at 10:00 PM ET, The Sobrato Center.",
+     "title": "Up next: at Fresno State",
+     "body": "Game 12: at Fresno State (7-3), Sat, Dec 12 at 4:30 PM ET, Save Mart Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,17 @@
    "items": [
     {
      "tag": "new",
+     "title": "USF Takes Care Of Business Against Grace University, 111-50",
+     "body": "From the San Francisco athletics site · Wed, Dec 9. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "San Francisco athletics",
+       "url": "https://usfdons.com/news/2026/12/8/mens-basketball-usf-takes-care-of-business-against-grace-university-111-50"
+      }
+     ]
+    },
+    {
+     "tag": "",
      "title": "USF Closes Out Homestand Against Grace University",
      "body": "From the San Francisco athletics site · Mon, Dec 7. Tap the source to read it there.",
      "sources": [
@@ -128,15 +139,15 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "San Diego Toreros",
-   "abbr": "USD",
+   "team": "Saint Mary's Gaels",
+   "abbr": "SMC",
    "w": 8,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
-   "team": "Saint Mary's Gaels",
-   "abbr": "SMC",
+   "team": "San Diego Toreros",
+   "abbr": "USD",
    "w": 8,
    "l": 3,
    "me": false
@@ -163,18 +174,18 @@
    "me": false
   },
   {
+   "team": "San Francisco Dons",
+   "abbr": "SF",
+   "w": 7,
+   "l": 4,
+   "me": true
+  },
+  {
    "team": "Pepperdine Waves",
    "abbr": "PEPP",
    "w": 7,
    "l": 4,
    "me": false
-  },
-  {
-   "team": "San Francisco Dons",
-   "abbr": "SF",
-   "w": 6,
-   "l": 4,
-   "me": true
   },
   {
    "team": "Loyola Marymount Lions",
@@ -306,8 +317,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "111-50"
   },
   {
    "wk": "12",
@@ -316,7 +327,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "4:30 PM ET"
+   "time": "4:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -483,30 +495,65 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Fresno State Bulldogs",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 12 · 4:30 PM ET · Save Mart Center"
+   ],
+   [
+    "Record",
+    "7-3 · T-5th in Pac-12 by overall record"
+   ],
+   [
+    "Last game",
+    "W 87-69 vs. Southern"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "82.8 points per game (89th of 365)"
+   ],
+   [
+    "Defense",
+    "80.2 points allowed per game (327th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "71.0",
+   "v": "74.6",
    "k": "Points per game",
-   "rank": 292,
+   "rank": 243,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "710 points in 10 games"
+   "d": "821 points in 11 games"
   },
   {
-   "v": "69.5",
+   "v": "67.7",
    "k": "Points allowed per game",
-   "rank": 115,
+   "rank": 89,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "695 allowed"
+   "d": "745 allowed"
   },
   {
-   "v": "+15",
+   "v": "+76",
    "k": "Point differential",
-   "rank": 234,
+   "rank": 154,
    "of": 365,
    "tie": true,
    "lowIsGood": false

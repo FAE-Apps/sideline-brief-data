@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "USD",
   "name": "San Diego Toreros",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-2",
- "divisionPlace": "1st in WCC by overall record",
- "streak": "L1",
+ "record": "8-3",
+ "divisionPlace": "T-1st in WCC by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "No. 22 USC",
-  "opponentRecord": "9-1",
+  "week": "Game 12",
+  "opponent": "Prairie View A&M",
+  "opponentRecord": "3-6",
   "home": true,
-  "kickoffISO": "2026-12-09T02:30:00Z",
-  "dateLabel": "Tue, Dec 8",
+  "kickoffISO": "2026-12-12T02:30:00Z",
+  "dateLabel": "Fri, Dec 11",
   "timeLabel": "9:30 PM ET",
   "venue": "Jenny Craig Pavilion",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 62-65 at Wyoming",
-     "body": "San Diego lost to Wyoming 62-65 on the road (Sat, Dec 5). That puts them at 8-2, 1st in WCC by overall record.",
+     "tag": "new",
+     "title": "Loss, 59-66 vs. USC",
+     "body": "San Diego lost to No. 22 USC 59-66 at home (Tue, Dec 8). That puts them at 8-3, T-1st in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. USC",
-     "body": "Game 11: vs. No. 22 USC (9-1), Tue, Dec 8 at 9:30 PM ET, Jenny Craig Pavilion.",
+     "title": "Up next: vs. Prairie View A&M",
+     "body": "Game 12: vs. Prairie View A&M (3-6), Fri, Dec 11 at 9:30 PM ET, Jenny Craig Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Toreros Go Toe-to-Toe With No. 22 USC, Fall 66-59",
+     "body": "From the San Diego athletics site · Wed, Dec 9. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "San Diego athletics",
+       "url": "https://usdtoreros.com/news/2026/12/8/mens-basketball-toreros-go-toe-to-toe-with-no-22-usc-fall-66-59.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Toreros Set to Host No. 22 USC on ESPN2",
@@ -87,17 +98,6 @@
        "url": "https://usdtoreros.com/news/2026/12/4/mens-basketball-toreros-take-8-1-start-to-wyoming.aspx"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Toreros Rally Past Hawai'i, 69-68, for First 8-1 Start Since 1977-78",
-     "body": "From the San Diego athletics site · Wed, Dec 2. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "San Diego athletics",
-       "url": "https://usdtoreros.com/news/2026/12/1/mens-basketball-toreros-rally-past-hawai-i-69-68-for-first-8-1-start-since-1977-78.aspx"
-      }
-     ]
     }
    ]
   }
@@ -106,18 +106,18 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "San Diego Toreros",
-   "abbr": "USD",
-   "w": 8,
-   "l": 2,
-   "me": true
-  },
-  {
    "team": "Saint Mary's Gaels",
    "abbr": "SMC",
    "w": 8,
    "l": 3,
    "me": false
+  },
+  {
+   "team": "San Diego Toreros",
+   "abbr": "USD",
+   "w": 8,
+   "l": 3,
+   "me": true
   },
   {
    "team": "Santa Clara Broncos",
@@ -141,16 +141,16 @@
    "me": false
   },
   {
-   "team": "Pepperdine Waves",
-   "abbr": "PEPP",
+   "team": "San Francisco Dons",
+   "abbr": "SF",
    "w": 7,
    "l": 4,
    "me": false
   },
   {
-   "team": "San Francisco Dons",
-   "abbr": "SF",
-   "w": 6,
+   "team": "Pepperdine Waves",
+   "abbr": "PEPP",
+   "w": 7,
    "l": 4,
    "me": false
   },
@@ -284,8 +284,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "9:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "59-66"
   },
   {
    "wk": "12",
@@ -294,7 +294,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Fri, Dec 11",
-   "time": "9:30 PM ET"
+   "time": "9:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -445,35 +446,31 @@
   }
  ],
  "scouting": {
-  "title": "USC Trojans",
+  "title": "Prairie View A&M Panthers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 9:30 PM ET · Jenny Craig Pavilion"
+    "Fri, Dec 11 · 9:30 PM ET · Jenny Craig Pavilion"
    ],
    [
     "Record",
-    "9-1 · T-1st in Big Ten (2-0 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 22 in the AP Top 25"
+    "3-6 · 3rd in SWAC by overall record"
    ],
    [
     "Last game",
-    "W 81-75 at Oregon"
+    "W 87-38 vs. Jarvis Christian"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "86.8 points per game (31st of 365)"
+    "69.8 points per game (305th of 365)"
    ],
    [
     "Defense",
-    "66.1 points allowed per game (54th of 365)"
+    "76.2 points allowed per game (267th of 365)"
    ]
   ],
   "keys": [],
@@ -486,27 +483,27 @@
  },
  "teamStats": [
   {
-   "v": "76.4",
+   "v": "74.8",
    "k": "Points per game",
-   "rank": 206,
+   "rank": 241,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "764 points in 10 games"
+   "d": "823 points in 11 games"
   },
   {
-   "v": "68.5",
+   "v": "68.3",
    "k": "Points allowed per game",
-   "rank": 99,
+   "rank": 96,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "685 allowed"
+   "d": "751 allowed"
   },
   {
-   "v": "+79",
+   "v": "+72",
    "k": "Point differential",
-   "rank": 141,
+   "rank": 158,
    "of": 365,
    "tie": true,
    "lowIsGood": false

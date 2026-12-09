@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "KSU",
   "name": "Kansas State Wildcats",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-6",
+ "record": "4-6",
  "divisionPlace": "16th in Big 12 by overall record",
- "streak": "L5",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "IU Indianapolis",
-  "opponentRecord": "6-4",
+  "week": "Game 11",
+  "opponent": "Wichita State",
+  "opponentRecord": "9-1",
   "home": true,
-  "kickoffISO": "2026-12-09T02:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "9:00 PM ET",
-  "venue": "Bramlage Coliseum",
-  "note": null
+  "kickoffISO": "2026-12-12T01:30:00Z",
+  "dateLabel": "Fri, Dec 11",
+  "timeLabel": "8:30 PM ET",
+  "venue": "T-Mobile Center",
+  "note": "Neutral site"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 57-72 at Seton Hall",
-     "body": "Kansas State lost to Seton Hall 57-72 on the road (Fri, Dec 4). That puts them at 3-6, 16th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Win, 81-66 vs. IU Indianapolis",
+     "body": "Kansas State beat IU Indianapolis 81-66 at home (Tue, Dec 8). That puts them at 4-6, 16th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. IU Indianapolis",
-     "body": "Game 10: vs. IU Indianapolis (6-4), Tue, Dec 8 at 9:00 PM ET, Bramlage Coliseum.",
+     "title": "Up next: vs. Wichita State",
+     "body": "Game 11: vs. Wichita State (9-1), Fri, Dec 11 at 8:30 PM ET, T-Mobile Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -78,6 +78,13 @@
    "me": false
   },
   {
+   "team": "Texas Tech Red Raiders",
+   "abbr": "TTU",
+   "w": 8,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "BYU Cougars",
    "abbr": "BYU",
    "w": 8,
@@ -85,10 +92,10 @@
    "me": false
   },
   {
-   "team": "Texas Tech Red Raiders",
-   "abbr": "TTU",
-   "w": 7,
-   "l": 1,
+   "team": "Arizona State Sun Devils",
+   "abbr": "ASU",
+   "w": 8,
+   "l": 2,
    "me": false
   },
   {
@@ -106,16 +113,9 @@
    "me": false
   },
   {
-   "team": "Arizona State Sun Devils",
-   "abbr": "ASU",
-   "w": 7,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "TCU Horned Frogs",
    "abbr": "TCU",
-   "w": 7,
+   "w": 8,
    "l": 2,
    "me": false
   },
@@ -164,7 +164,7 @@
   {
    "team": "Kansas State Wildcats",
    "abbr": "KSU",
-   "w": 3,
+   "w": 4,
    "l": 6,
    "me": true
   }
@@ -267,8 +267,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "81-66"
   },
   {
    "wk": "11",
@@ -277,7 +277,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Fri, Dec 11",
-   "time": "8:30 PM ET"
+   "time": "8:30 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -464,31 +465,31 @@
   }
  ],
  "scouting": {
-  "title": "IU Indianapolis Jaguars",
+  "title": "Wichita State Shockers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 9:00 PM ET · Bramlage Coliseum"
+    "Fri, Dec 11 · 8:30 PM ET · T-Mobile Center"
    ],
    [
     "Record",
-    "6-4 · T-1st in Horizon (2-0 conference)"
+    "9-1 · 1st in American by overall record"
    ],
    [
     "Last game",
-    "W 104-101 vs. Oakland"
+    "W 93-75 vs. Boise State"
    ],
    [
     "Streak",
-    "W2"
+    "W8"
    ],
    [
     "Offense",
-    "81.0 points per game (117th of 365)"
+    "87.2 points per game (27th of 365)"
    ],
    [
     "Defense",
-    "78.9 points allowed per game (309th of 365)"
+    "70.4 points allowed per game (137th of 365)"
    ]
   ],
   "keys": [],
@@ -501,29 +502,29 @@
  },
  "teamStats": [
   {
-   "v": "76.0",
+   "v": "76.5",
    "k": "Points per game",
-   "rank": 213,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "684 points in 9 games"
-  },
-  {
-   "v": "80.9",
-   "k": "Points allowed per game",
-   "rank": 335,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "728 allowed"
-  },
-  {
-   "v": "-44",
-   "k": "Point differential",
-   "rank": 302,
+   "rank": 205,
    "of": 365,
    "tie": true,
+   "lowIsGood": false,
+   "d": "765 points in 10 games"
+  },
+  {
+   "v": "79.4",
+   "k": "Points allowed per game",
+   "rank": 316,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "794 allowed"
+  },
+  {
+   "v": "-29",
+   "k": "Point differential",
+   "rank": 285,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

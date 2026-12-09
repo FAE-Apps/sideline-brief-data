@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "UVA",
   "name": "Virginia Cavaliers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-1",
+ "record": "10-1",
  "divisionPlace": "2nd in ACC by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Bethune-Cookman",
-  "opponentRecord": "1-8",
+  "week": "Game 12",
+  "opponent": "Western Carolina",
+  "opponentRecord": "6-5",
   "home": true,
-  "kickoffISO": "2026-12-09T00:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-13T17:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "12:00 PM ET",
   "venue": "John Paul Jones Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 73-76 vs. Kentucky",
-     "body": "Virginia lost to Kentucky 73-76 at home (Wed, Dec 2). That puts them at 9-1, 2nd in ACC by overall record.",
+     "tag": "new",
+     "title": "Win, 70-42 vs. Bethune-Cookman",
+     "body": "Virginia beat Bethune-Cookman 70-42 at home (Tue, Dec 8). That puts them at 10-1, 2nd in ACC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bethune-Cookman",
-     "body": "Game 11: vs. Bethune-Cookman (1-8), Tue, Dec 8 at 7:00 PM ET, John Paul Jones Arena.",
+     "title": "Up next: vs. Western Carolina",
+     "body": "Game 12: vs. Western Carolina (6-5), Sun, Dec 13 at 12:00 PM ET, John Paul Jones Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 11 in the AP Top 25",
-     "body": "Virginia is ranked No. 11 in the latest AP Top 25, at 9-1.",
+     "body": "Virginia is ranked No. 11 in the latest AP Top 25, at 10-1.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -82,9 +82,16 @@
   {
    "team": "Virginia Cavaliers",
    "abbr": "UVA",
-   "w": 9,
+   "w": 10,
    "l": 1,
    "me": true
+  },
+  {
+   "team": "SMU Mustangs",
+   "abbr": "SMU",
+   "w": 9,
+   "l": 2,
+   "me": false
   },
   {
    "team": "Miami Hurricanes",
@@ -101,15 +108,15 @@
    "me": false
   },
   {
-   "team": "Florida State Seminoles",
-   "abbr": "FSU",
+   "team": "Duke Blue Devils",
+   "abbr": "DUKE",
    "w": 8,
    "l": 2,
    "me": false
   },
   {
-   "team": "SMU Mustangs",
-   "abbr": "SMU",
+   "team": "Florida State Seminoles",
+   "abbr": "FSU",
    "w": 8,
    "l": 2,
    "me": false
@@ -118,13 +125,6 @@
    "team": "Boston College Eagles",
    "abbr": "BC",
    "w": 8,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Duke Blue Devils",
-   "abbr": "DUKE",
-   "w": 7,
    "l": 2,
    "me": false
   },
@@ -139,6 +139,13 @@
    "team": "Notre Dame Fighting Irish",
    "abbr": "ND",
    "w": 9,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "Wake Forest Demon Deacons",
+   "abbr": "WAKE",
+   "w": 8,
    "l": 3,
    "me": false
   },
@@ -159,13 +166,6 @@
   {
    "team": "Virginia Tech Hokies",
    "abbr": "VT",
-   "w": 7,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Wake Forest Demon Deacons",
-   "abbr": "WAKE",
    "w": 7,
    "l": 3,
    "me": false
@@ -307,8 +307,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "70-42"
   },
   {
    "wk": "12",
@@ -317,7 +317,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 13",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -491,31 +492,31 @@
   }
  ],
  "scouting": {
-  "title": "Bethune-Cookman Wildcats",
+  "title": "Western Carolina Catamounts",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 7:00 PM ET · John Paul Jones Arena"
+    "Sun, Dec 13 · 12:00 PM ET · John Paul Jones Arena"
    ],
    [
     "Record",
-    "1-8 · T-7th in SWAC by overall record"
+    "6-5 · T-1st in SoCon (1-0 conference)"
    ],
    [
     "Last game",
-    "L 74-86 at Marshall"
+    "W 87-45 vs. Southern Virginia"
    ],
    [
     "Streak",
-    "L4"
+    "W3"
    ],
    [
     "Offense",
-    "73.8 points per game (254th of 365)"
+    "85.1 points per game (52nd of 365)"
    ],
    [
     "Defense",
-    "82.3 points allowed per game (341st of 365)"
+    "67.7 points allowed per game (89th of 365)"
    ]
   ],
   "keys": [],
@@ -528,29 +529,29 @@
  },
  "teamStats": [
   {
-   "v": "86.3",
+   "v": "84.8",
    "k": "Points per game",
-   "rank": 37,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "863 points in 10 games"
-  },
-  {
-   "v": "67.5",
-   "k": "Points allowed per game",
-   "rank": 79,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "675 allowed"
-  },
-  {
-   "v": "+188",
-   "k": "Point differential",
-   "rank": 25,
+   "rank": 55,
    "of": 365,
    "tie": false,
+   "lowIsGood": false,
+   "d": "933 points in 11 games"
+  },
+  {
+   "v": "65.2",
+   "k": "Points allowed per game",
+   "rank": 44,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "717 allowed"
+  },
+  {
+   "v": "+216",
+   "k": "Point differential",
+   "rank": 15,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

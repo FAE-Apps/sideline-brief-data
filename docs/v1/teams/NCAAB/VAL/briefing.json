@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "VAL",
   "name": "Valparaiso Beacons",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-4",
+ "record": "6-4",
  "divisionPlace": "T-2nd in MVC (0-1 conference)",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "St. Xavier  (IL)",
-  "opponentRecord": null,
+  "week": "Game 11",
+  "opponent": "Chicago State",
+  "opponentRecord": "4-8",
   "home": true,
-  "kickoffISO": "2026-12-09T01:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2026-12-12T20:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "3:00 PM ET",
   "venue": "Athletics-Recreation Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 77-87 at UNC Wilmington",
-     "body": "Valparaiso lost to UNC Wilmington 77-87 on the road (Sat, Dec 5). That puts them at 5-4, T-2nd in MVC (0-1 conference).",
+     "tag": "new",
+     "title": "Win, 96-53 vs. St. Xavier  (IL)",
+     "body": "Valparaiso beat St. Xavier  (IL) 96-53 at home (Tue, Dec 8). That puts them at 6-4, T-2nd in MVC (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. St. Xavier  (IL)",
-     "body": "Game 10: vs. St. Xavier  (IL), Tue, Dec 8 at 8:00 PM ET, Athletics-Recreation Center.",
+     "title": "Up next: vs. Chicago State",
+     "body": "Game 11: vs. Chicago State (4-8), Sat, Dec 12 at 3:00 PM ET, Athletics-Recreation Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Valpo Cruises to Home Victory on Tuesday",
+     "body": "From the Valparaiso athletics site · Wed, Dec 9. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Valparaiso athletics",
+       "url": "https://valpoathletics.com/news/2026/12/8/mens-basketball-valpo-cruises-to-home-victory-on-tuesday.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Cougars, Cougars, Cougars Up Next as Men's Basketball Begins Four-Game Homestand",
@@ -127,18 +138,18 @@
    "me": false
   },
   {
-   "team": "Evansville Purple Aces",
-   "abbr": "EVAN",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Valparaiso Beacons",
    "abbr": "VAL",
    "w": 0,
    "l": 1,
    "me": true
+  },
+  {
+   "team": "Evansville Purple Aces",
+   "abbr": "EVAN",
+   "w": 0,
+   "l": 0,
+   "me": false
   },
   {
    "team": "Illinois State Redbirds",
@@ -281,8 +292,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "96-53"
   },
   {
    "wk": "11",
@@ -291,7 +302,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -456,30 +468,65 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Chicago State Cougars",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 12 · 3:00 PM ET · Athletics-Recreation Center"
+   ],
+   [
+    "Record",
+    "4-8 · T-6th in NEC by overall record"
+   ],
+   [
+    "Last game",
+    "W 63-54 vs. Illinois State"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "63.1 points per game (352nd of 365)"
+   ],
+   [
+    "Defense",
+    "76.9 points allowed per game (275th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "80.6",
+   "v": "82.1",
    "k": "Points per game",
-   "rank": 130,
+   "rank": 100,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "725 points in 9 games"
+   "d": "821 points in 10 games"
   },
   {
-   "v": "72.8",
+   "v": "70.8",
    "k": "Points allowed per game",
-   "rank": 195,
+   "rank": 149,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "655 allowed"
+   "d": "708 allowed"
   },
   {
-   "v": "+70",
+   "v": "+113",
    "k": "Point differential",
-   "rank": 156,
+   "rank": 95,
    "of": 365,
    "tie": true,
    "lowIsGood": false

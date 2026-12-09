@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "LBSU",
   "name": "Long Beach State Beach",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-5",
+ "record": "4-6",
  "divisionPlace": "T-1st in Big West (2-0 conference)",
- "streak": "W3",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "San José State",
-  "opponentRecord": "5-4",
+  "week": "Game 11",
+  "opponent": "Illinois State",
+  "opponentRecord": "5-5",
   "home": false,
-  "kickoffISO": "2026-12-09T03:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "10:00 PM ET",
-  "venue": "Provident Credit Union Event Center",
+  "kickoffISO": "2026-12-11T00:00:00Z",
+  "dateLabel": "Thu, Dec 10",
+  "timeLabel": "7:00 PM ET",
+  "venue": "CEFCU Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 91-84 at Cal State Fullerton",
-     "body": "Long Beach State beat Cal State Fullerton 91-84 on the road (Sat, Dec 5). That puts them at 4-5, T-1st in Big West (2-0 conference).",
+     "tag": "new",
+     "title": "Loss, 71-80 at San José State",
+     "body": "Long Beach State lost to San José State 71-80 on the road (Tue, Dec 8). That puts them at 4-6, T-1st in Big West (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at San José State",
-     "body": "Game 10: at San José State (5-4), Tue, Dec 8 at 10:00 PM ET, Provident Credit Union Event Center.",
+     "title": "Up next: at Illinois State",
+     "body": "Game 11: at Illinois State (5-5), Thu, Dec 10 at 7:00 PM ET, CEFCU Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Win Streak Snapped For Men’s Basketball At San Jose State",
+     "body": "From the Long Beach State athletics site · Wed, Dec 9. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Long Beach State athletics",
+       "url": "https://longbeachstate.com/news/2026/12/8/mens-basketball-win-streak-snapped-for-mens-basketball-at-san-jose-state"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Non-Conference Play Resumes For Men's Basketball At San Jose State",
@@ -142,18 +153,18 @@
    "me": false
   },
   {
-   "team": "Long Beach State Beach",
-   "abbr": "LBSU",
-   "w": 2,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "California Baptist Lancers",
    "abbr": "CBU",
    "w": 2,
    "l": 0,
    "me": false
+  },
+  {
+   "team": "Long Beach State Beach",
+   "abbr": "LBSU",
+   "w": 2,
+   "l": 0,
+   "me": true
   },
   {
    "team": "UC Santa Barbara Gauchos",
@@ -310,8 +321,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "71-80"
   },
   {
    "wk": "11",
@@ -320,7 +331,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -512,19 +524,19 @@
   }
  ],
  "scouting": {
-  "title": "San José State Spartans",
+  "title": "Illinois State Redbirds",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 10:00 PM ET · Provident Credit Union Event Center"
+    "Thu, Dec 10 · 7:00 PM ET · CEFCU Arena"
    ],
    [
     "Record",
-    "5-4 · 10th in Mountain West by overall record"
+    "5-5 · T-2nd in MVC (0-0 conference)"
    ],
    [
     "Last game",
-    "L 62-73 vs. Seattle U"
+    "L 54-63 at Chicago State"
    ],
    [
     "Streak",
@@ -532,11 +544,11 @@
    ],
    [
     "Offense",
-    "79.4 points per game (143rd of 365)"
+    "83.0 points per game (76th of 365)"
    ],
    [
     "Defense",
-    "76.6 points allowed per game (269th of 365)"
+    "69.9 points allowed per game (127th of 365)"
    ]
   ],
   "keys": [],
@@ -549,29 +561,29 @@
  },
  "teamStats": [
   {
-   "v": "72.6",
+   "v": "72.4",
    "k": "Points per game",
    "rank": 272,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "653 points in 9 games"
+   "d": "724 points in 10 games"
   },
   {
-   "v": "79.3",
+   "v": "79.4",
    "k": "Points allowed per game",
    "rank": 316,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "714 allowed"
+   "d": "794 allowed"
   },
   {
-   "v": "-61",
+   "v": "-70",
    "k": "Point differential",
-   "rank": 317,
+   "rank": 321,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "DSU",
   "name": "Delaware State Hornets",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-7",
- "divisionPlace": "4th in MEAC by overall record",
- "streak": "L1",
+ "record": "4-7",
+ "divisionPlace": "T-3rd in MEAC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Binghamton",
+  "week": "Game 12",
+  "opponent": "Longwood",
   "opponentRecord": "7-4",
   "home": true,
-  "kickoffISO": "2026-12-09T00:30:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "7:30 PM ET",
+  "kickoffISO": "2026-12-12T19:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "2:00 PM ET",
   "venue": "Memorial Hall (DE)",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 60-64 vs. UMBC",
-     "body": "Delaware State lost to UMBC 60-64 at home (Sat, Dec 5). That puts them at 3-7, 4th in MEAC by overall record.",
+     "tag": "new",
+     "title": "Win, 74-57 vs. Binghamton",
+     "body": "Delaware State beat Binghamton 74-57 at home (Tue, Dec 8). That puts them at 4-7, T-3rd in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Binghamton",
-     "body": "Game 11: vs. Binghamton (7-4), Tue, Dec 8 at 7:30 PM ET, Memorial Hall (DE).",
+     "title": "Up next: vs. Longwood",
+     "body": "Game 12: vs. Longwood (7-4), Sat, Dec 12 at 2:00 PM ET, Memorial Hall (DE).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -120,17 +120,6 @@
        "url": "https://dsuhornets.com/news/2026/12/2/womens-basketball-delaware-state-shoots-56-7-percent-from-deep-beats-washington-adventist-95-51.aspx"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "Defensive effort leads Delaware State past New Haven 72-68 in overtime",
-     "body": "From the Delaware State athletics site · Tue, Dec 1. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Delaware State athletics",
-       "url": "https://dsuhornets.com/news/2026/12/1/mens-basketball-defensive-effort-leads-delaware-state-past-new-haven-72-68-in-overtime.aspx"
-      }
-     ]
     }
    ]
   }
@@ -146,13 +135,6 @@
    "me": false
   },
   {
-   "team": "Morgan State Bears",
-   "abbr": "MORG",
-   "w": 4,
-   "l": 6,
-   "me": false
-  },
-  {
    "team": "South Carolina State Bulldogs",
    "abbr": "SCST",
    "w": 4,
@@ -162,9 +144,16 @@
   {
    "team": "Delaware State Hornets",
    "abbr": "DSU",
-   "w": 3,
+   "w": 4,
    "l": 7,
    "me": true
+  },
+  {
+   "team": "Morgan State Bears",
+   "abbr": "MORG",
+   "w": 4,
+   "l": 7,
+   "me": false
   },
   {
    "team": "North Carolina Central Eagles",
@@ -303,8 +292,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "74-57"
   },
   {
    "wk": "12",
@@ -313,7 +302,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -462,31 +452,31 @@
   }
  ],
  "scouting": {
-  "title": "Binghamton Bearcats",
+  "title": "Longwood Lancers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 7:30 PM ET · Memorial Hall (DE)"
+    "Sat, Dec 12 · 2:00 PM ET · Memorial Hall (DE)"
    ],
    [
     "Record",
-    "7-4 · 1st in Am. East by overall record"
+    "7-4 · 2nd in Big South by overall record"
    ],
    [
     "Last game",
-    "W 81-76 vs. Alfred State"
+    "W 81-79 at James Madison"
    ],
    [
     "Streak",
-    "W2"
+    "W3"
    ],
    [
     "Offense",
-    "70.1 points per game (300th of 365)"
+    "82.3 points per game (96th of 365)"
    ],
    [
     "Defense",
-    "68.8 points allowed per game (106th of 365)"
+    "74.1 points allowed per game (226th of 365)"
    ]
   ],
   "keys": [],
@@ -499,27 +489,27 @@
  },
  "teamStats": [
   {
-   "v": "72.2",
+   "v": "72.4",
    "k": "Points per game",
-   "rank": 277,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "722 points in 10 games"
-  },
-  {
-   "v": "72.9",
-   "k": "Points allowed per game",
-   "rank": 198,
+   "rank": 273,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "729 allowed"
+   "lowIsGood": false,
+   "d": "796 points in 11 games"
   },
   {
-   "v": "-7",
+   "v": "71.5",
+   "k": "Points allowed per game",
+   "rank": 168,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "786 allowed"
+  },
+  {
+   "v": "+10",
    "k": "Point differential",
-   "rank": 268,
+   "rank": 240,
    "of": 365,
    "tie": true,
    "lowIsGood": false

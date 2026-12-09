@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "NWST",
   "name": "Northwestern State Demons",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-5",
+ "record": "4-6",
  "divisionPlace": "T-1st in Southland (1-0 conference)",
- "streak": "W3",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Grand Canyon",
-  "opponentRecord": "8-1",
+  "week": "Game 11",
+  "opponent": "UT Martin",
+  "opponentRecord": "7-4",
   "home": false,
-  "kickoffISO": "2026-12-09T02:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "9:00 PM ET",
-  "venue": "Global Credit Union Arena",
+  "kickoffISO": "2026-12-15T00:00:00Z",
+  "dateLabel": "Mon, Dec 14",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Kathleen and Tom Elam Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 70-69 at Lamar",
-     "body": "Northwestern State beat Lamar 70-69 on the road (Sat, Dec 5). That puts them at 4-5, T-1st in Southland (1-0 conference).",
+     "tag": "new",
+     "title": "Loss, 54-70 at Grand Canyon",
+     "body": "Northwestern State lost to Grand Canyon 54-70 on the road (Tue, Dec 8). That puts them at 4-6, T-1st in Southland (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Grand Canyon",
-     "body": "Game 10: at Grand Canyon (8-1), Tue, Dec 8 at 9:00 PM ET, Global Credit Union Arena.",
+     "title": "Up next: at UT Martin",
+     "body": "Game 11: at UT Martin (7-4), Mon, Dec 14 at 7:00 PM ET, Kathleen and Tom Elam Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "GCU pulls away late to down Demons",
+     "body": "From the Northwestern State athletics site · Tue, Dec 8. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Northwestern State athletics",
+       "url": "https://nsudemons.com/news/2026/12/8/demon-basketball-gcu-pulls-away-late-to-down-demons.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Demons resume road trip with matchup at GCU",
@@ -85,17 +96,6 @@
       {
        "name": "Northwestern State athletics",
        "url": "https://nsudemons.com/news/2026/12/4/demon-basketball-demons-ready-to-open-southland-play-at-lamar.aspx"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "Demons dethrone Royals",
-     "body": "From the Northwestern State athletics site · Tue, Dec 1. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Northwestern State athletics",
-       "url": "https://nsudemons.com/news/2026/12/1/demon-basketball-demons-dethrone-royals.aspx"
       }
      ]
     }
@@ -288,8 +288,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "54-70"
   },
   {
    "wk": "11",
@@ -298,7 +298,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Mon, Dec 14",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -483,31 +484,31 @@
   }
  ],
  "scouting": {
-  "title": "Grand Canyon Lopes",
+  "title": "UT Martin Skyhawks",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 9:00 PM ET · Global Credit Union Arena"
+    "Mon, Dec 14 · 7:00 PM ET · Kathleen and Tom Elam Center"
    ],
    [
     "Record",
-    "8-1 · 1st in Mountain West by overall record"
+    "7-4 · 1st in OVC by overall record"
    ],
    [
     "Last game",
-    "W 83-78 vs. Santa Clara"
+    "L 57-64 at South Carolina"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "87.9 points per game (26th of 365)"
+    "86.1 points per game (40th of 365)"
    ],
    [
     "Defense",
-    "74.4 points allowed per game (230th of 365)"
+    "69.9 points allowed per game (129th of 365)"
    ]
   ],
   "keys": [],
@@ -520,29 +521,29 @@
  },
  "teamStats": [
   {
-   "v": "74.3",
+   "v": "72.3",
    "k": "Points per game",
-   "rank": 246,
+   "rank": 275,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "669 points in 9 games"
+   "d": "723 points in 10 games"
   },
   {
-   "v": "71.6",
+   "v": "71.4",
    "k": "Points allowed per game",
-   "rank": 165,
+   "rank": 167,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "644 allowed"
+   "d": "714 allowed"
   },
   {
-   "v": "+25",
+   "v": "+9",
    "k": "Point differential",
-   "rank": 222,
+   "rank": 242,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

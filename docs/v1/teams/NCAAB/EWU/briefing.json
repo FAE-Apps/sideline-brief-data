@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "EWU",
   "name": "Eastern Washington Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-8",
+ "record": "3-8",
  "divisionPlace": "T-8th in Big Sky (0-2 conference)",
- "streak": "L5",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Northwest University",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-09T02:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "9:00 PM ET",
-  "venue": "Reese Court",
+  "week": "Game 12",
+  "opponent": "Portland",
+  "opponentRecord": "5-5",
+  "home": false,
+  "kickoffISO": "2026-12-13T21:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Chiles Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 73-82 at Northern Colorado",
-     "body": "Eastern Washington lost to Northern Colorado 73-82 on the road (Sat, Dec 5). That puts them at 2-8, T-8th in Big Sky (0-2 conference).",
+     "tag": "new",
+     "title": "Win, 111-84 vs. Northwest University",
+     "body": "Eastern Washington beat Northwest University 111-84 at home (Tue, Dec 8). That puts them at 3-8, T-8th in Big Sky (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Northwest University",
-     "body": "Game 11: vs. Northwest University, Tue, Dec 8 at 9:00 PM ET, Reese Court.",
+     "title": "Up next: at Portland",
+     "body": "Game 12: at Portland (5-5), Sun, Dec 13 at 4:00 PM ET, Chiles Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Eagles Soar Past Northwest Behind Efficient Offensive Performance",
+     "body": "From the Eastern Washington athletics site · Tue, Dec 8. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Eastern Washington athletics",
+       "url": "https://goeags.com/news/2026/12/8/mens-basketball-eagles-soar-past-northwest-behind-efficient-offensive-performance.aspx"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "This Week in Eastern Athletics: December 7 - 13",
@@ -158,18 +169,18 @@
    "me": false
   },
   {
-   "team": "Southern Utah Thunderbirds",
-   "abbr": "SUU",
-   "w": 0,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "Eastern Washington Eagles",
    "abbr": "EWU",
    "w": 0,
    "l": 2,
    "me": true
+  },
+  {
+   "team": "Southern Utah Thunderbirds",
+   "abbr": "SUU",
+   "w": 0,
+   "l": 2,
+   "me": false
   }
  ],
  "schedule": [
@@ -280,8 +291,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 8",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "111-84"
   },
   {
    "wk": "12",
@@ -290,7 +301,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 13",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -461,30 +473,65 @@
    "date": "Mon, Mar 1"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Portland Pilots",
+  "facts": [
+   [
+    "Game",
+    "Sun, Dec 13 · 4:00 PM ET · Chiles Center"
+   ],
+   [
+    "Record",
+    "5-5 · 9th in WCC by overall record"
+   ],
+   [
+    "Last game",
+    "W 66-60 at UC Davis"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "85.2 points per game (51st of 365)"
+   ],
+   [
+    "Defense",
+    "77.5 points allowed per game (286th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "71.5",
+   "v": "75.1",
    "k": "Points per game",
-   "rank": 285,
+   "rank": 238,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "715 points in 10 games"
+   "d": "826 points in 11 games"
   },
   {
-   "v": "82.0",
+   "v": "82.2",
    "k": "Points allowed per game",
-   "rank": 339,
+   "rank": 341,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "820 allowed"
+   "d": "904 allowed"
   },
   {
-   "v": "-105",
+   "v": "-78",
    "k": "Point differential",
-   "rank": 341,
+   "rank": 326,
    "of": 365,
    "tie": false,
    "lowIsGood": false

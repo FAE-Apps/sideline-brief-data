@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "DUKE",
   "name": "Duke Blue Devils",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-2",
- "divisionPlace": "T-8th in ACC by overall record",
- "streak": "W4",
+ "record": "8-2",
+ "divisionPlace": "T-5th in ACC by overall record",
+ "streak": "W5",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Georgia",
-  "opponentRecord": "7-2",
-  "home": false,
-  "kickoffISO": "2026-12-09T02:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "9:00 PM ET",
-  "venue": "Madison Square Garden",
-  "note": "Neutral site"
+  "week": "Game 11",
+  "opponent": "Campbell",
+  "opponentRecord": "4-5",
+  "home": true,
+  "kickoffISO": "2026-12-16T00:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Cameron Indoor Stadium",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 78-46 vs. Harvard",
-     "body": "Duke beat Harvard 78-46 at home (Fri, Dec 4). That puts them at 7-2, T-8th in ACC by overall record.",
+     "tag": "new",
+     "title": "Win, 74-63 vs. Georgia",
+     "body": "Duke beat Georgia 74-63 on a neutral site (Tue, Dec 8). That puts them at 8-2, T-5th in ACC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Georgia",
-     "body": "Game 10: vs. Georgia (7-2), Tue, Dec 8 at 9:00 PM ET, Madison Square Garden.",
+     "title": "Up next: vs. Campbell",
+     "body": "Game 11: vs. Campbell (4-5), Tue, Dec 15 at 7:00 PM ET, Cameron Indoor Stadium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 6 in the AP Top 25",
-     "body": "Duke is ranked No. 6 in the latest AP Top 25, at 7-2.",
+     "body": "Duke is ranked No. 6 in the latest AP Top 25, at 8-2.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -71,6 +71,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Boumtje Boumtje, Sarr Record Double-Doubles for No. 6 Duke in 74-63 Victory over Georgia",
+     "body": "From the Duke athletics site · Tue, Dec 8. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Duke athletics",
+       "url": "https://goduke.com/news/2026/12/8/mens-basketball-boumtje-boumtje-and-sarr-record-double-doubles-for-no-6-duke-in-74-63-victory-over-georgia"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Duke Returns to MSG for Jimmy V Classic Against Georgia",
@@ -114,17 +125,6 @@
        "url": "https://goduke.com/news/2026/12/3/mens-basketball-no-13-duke-welcomes-amaker-harvard-for-brotherhood-run"
       }
      ]
-    },
-    {
-     "tag": "",
-     "title": "No. 13 Duke Defeats No. 3 Florida, 74-63, Behind Boozer's Career Night",
-     "body": "From the Duke athletics site · Tue, Dec 1. Tap the source to read it there.",
-     "sources": [
-      {
-       "name": "Duke athletics",
-       "url": "https://goduke.com/news/2026/12/1/mens-basketball-no-13-duke-defeats-no-3-florida-74-63-behind-boozers-career-night"
-      }
-     ]
     }
    ]
   }
@@ -142,8 +142,15 @@
   {
    "team": "Virginia Cavaliers",
    "abbr": "UVA",
-   "w": 9,
+   "w": 10,
    "l": 1,
+   "me": false
+  },
+  {
+   "team": "SMU Mustangs",
+   "abbr": "SMU",
+   "w": 9,
+   "l": 2,
    "me": false
   },
   {
@@ -161,15 +168,15 @@
    "me": false
   },
   {
-   "team": "Florida State Seminoles",
-   "abbr": "FSU",
+   "team": "Duke Blue Devils",
+   "abbr": "DUKE",
    "w": 8,
    "l": 2,
-   "me": false
+   "me": true
   },
   {
-   "team": "SMU Mustangs",
-   "abbr": "SMU",
+   "team": "Florida State Seminoles",
+   "abbr": "FSU",
    "w": 8,
    "l": 2,
    "me": false
@@ -182,13 +189,6 @@
    "me": false
   },
   {
-   "team": "Duke Blue Devils",
-   "abbr": "DUKE",
-   "w": 7,
-   "l": 2,
-   "me": true
-  },
-  {
    "team": "Syracuse Orange",
    "abbr": "SYR",
    "w": 7,
@@ -199,6 +199,13 @@
    "team": "Notre Dame Fighting Irish",
    "abbr": "ND",
    "w": 9,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "Wake Forest Demon Deacons",
+   "abbr": "WAKE",
+   "w": 8,
    "l": 3,
    "me": false
   },
@@ -219,13 +226,6 @@
   {
    "team": "Virginia Tech Hokies",
    "abbr": "VT",
-   "w": 7,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Wake Forest Demon Deacons",
-   "abbr": "WAKE",
    "w": 7,
    "l": 3,
    "me": false
@@ -357,8 +357,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "74-63"
   },
   {
    "wk": "11",
@@ -367,7 +367,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 15",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -556,19 +557,19 @@
   }
  ],
  "scouting": {
-  "title": "Georgia Bulldogs",
+  "title": "Campbell Fighting Camels",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 9:00 PM ET · Madison Square Garden"
+    "Tue, Dec 15 · 7:00 PM ET · Cameron Indoor Stadium"
    ],
    [
     "Record",
-    "7-2 · 9th in SEC by overall record"
+    "4-5 · T-8th in CAA by overall record"
    ],
    [
     "Last game",
-    "W 68-61 vs. Boston College"
+    "W 84-72 vs. Norfolk State"
    ],
    [
     "Streak",
@@ -576,11 +577,11 @@
    ],
    [
     "Offense",
-    "83.0 points per game (77th of 365)"
+    "74.3 points per game (248th of 365)"
    ],
    [
     "Defense",
-    "73.0 points allowed per game (201st of 365)"
+    "76.6 points allowed per game (270th of 365)"
    ]
   ],
   "keys": [],
@@ -593,27 +594,27 @@
  },
  "teamStats": [
   {
-   "v": "82.8",
+   "v": "81.9",
    "k": "Points per game",
-   "rank": 91,
+   "rank": 103,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "745 points in 9 games"
+   "d": "819 points in 10 games"
   },
   {
-   "v": "63.7",
+   "v": "63.6",
    "k": "Points allowed per game",
-   "rank": 29,
+   "rank": 31,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "573 allowed"
+   "d": "636 allowed"
   },
   {
-   "v": "+172",
+   "v": "+183",
    "k": "Point differential",
-   "rank": 34,
+   "rank": 33,
    "of": 365,
    "tie": false,
    "lowIsGood": false

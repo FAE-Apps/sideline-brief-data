@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T01:57:00Z",
- "updatedLabel": "Tue, Dec 8, 2026 · 8:57 PM ET",
+ "updated": "2026-12-09T08:40:03Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
  "team": {
   "abbr": "MONT",
   "name": "Montana Grizzlies",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-5",
+ "record": "4-6",
  "divisionPlace": "T-1st in Big Sky (1-0 conference)",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "South Dakota",
-  "opponentRecord": "6-7",
-  "home": true,
-  "kickoffISO": "2026-12-09T02:00:00Z",
-  "dateLabel": "Tue, Dec 8",
-  "timeLabel": "9:00 PM ET",
-  "venue": "Dahlberg Arena",
+  "week": "Game 11",
+  "opponent": "Cal Poly",
+  "opponentRecord": "3-5",
+  "home": false,
+  "kickoffISO": "2026-12-12T22:30:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "5:30 PM ET",
+  "venue": "Mott Athletics Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 47-97 at Utah State",
-     "body": "Montana lost to No. 25 Utah State 47-97 on the road (Sat, Dec 5). That puts them at 4-5, T-1st in Big Sky (1-0 conference).",
+     "tag": "new",
+     "title": "Loss, 58-65 vs. South Dakota",
+     "body": "Montana lost to South Dakota 58-65 at home (Tue, Dec 8). That puts them at 4-6, T-1st in Big Sky (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. South Dakota",
-     "body": "Game 10: vs. South Dakota (6-7), Tue, Dec 8 at 9:00 PM ET, Dahlberg Arena.",
+     "title": "Up next: at Cal Poly",
+     "body": "Game 11: at Cal Poly (3-5), Sat, Dec 12 at 5:30 PM ET, Mott Athletics Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,17 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "title": "Offense struggles in loss to South Dakota",
+     "body": "From the Montana athletics site · Wed, Dec 9. Tap the source to read it there.",
+     "sources": [
+      {
+       "name": "Montana athletics",
+       "url": "https://gogriz.com/news/2026/12/8/mens-basketball-offense-struggles-in-loss-to-south-dakota"
+      }
+     ]
+    },
     {
      "tag": "",
      "title": "Griz back home against South Dakota",
@@ -169,15 +180,15 @@
    "me": false
   },
   {
-   "team": "Southern Utah Thunderbirds",
-   "abbr": "SUU",
+   "team": "Eastern Washington Eagles",
+   "abbr": "EWU",
    "w": 0,
    "l": 2,
    "me": false
   },
   {
-   "team": "Eastern Washington Eagles",
-   "abbr": "EWU",
+   "team": "Southern Utah Thunderbirds",
+   "abbr": "SUU",
    "w": 0,
    "l": 2,
    "me": false
@@ -281,8 +292,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Tue, Dec 8",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "58-65"
   },
   {
    "wk": "11",
@@ -291,7 +302,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "5:30 PM ET"
+   "time": "5:30 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -470,31 +482,31 @@
   }
  ],
  "scouting": {
-  "title": "South Dakota Coyotes",
+  "title": "Cal Poly Mustangs",
   "facts": [
    [
     "Game",
-    "Tue, Dec 8 · 9:00 PM ET · Dahlberg Arena"
+    "Sat, Dec 12 · 5:30 PM ET · Mott Athletics Center"
    ],
    [
     "Record",
-    "6-7 · T-6th in Summit by overall record"
+    "3-5 · T-9th in Big West (0-2 conference)"
    ],
    [
     "Last game",
-    "L 58-79 at San Francisco"
+    "L 56-72 at UC Santa Barbara"
    ],
    [
     "Streak",
-    "L1"
+    "L2"
    ],
    [
     "Offense",
-    "78.2 points per game (170th of 365)"
+    "75.6 points per game (221st of 365)"
    ],
    [
     "Defense",
-    "72.6 points allowed per game (189th of 365)"
+    "84.0 points allowed per game (348th of 365)"
    ]
   ],
   "keys": [],
@@ -507,29 +519,29 @@
  },
  "teamStats": [
   {
-   "v": "69.2",
+   "v": "68.1",
    "k": "Points per game",
-   "rank": 314,
+   "rank": 322,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "623 points in 9 games"
+   "d": "681 points in 10 games"
   },
   {
-   "v": "70.2",
+   "v": "69.7",
    "k": "Points allowed per game",
-   "rank": 136,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "632 allowed"
-  },
-  {
-   "v": "-9",
-   "k": "Point differential",
-   "rank": 270,
+   "rank": 117,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "697 allowed"
+  },
+  {
+   "v": "-16",
+   "k": "Point differential",
+   "rank": 273,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],
