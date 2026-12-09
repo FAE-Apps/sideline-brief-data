@@ -522,6 +522,12 @@ def _clean_text(raw):
 def story_teaser(it, title, limit=320):
     """Publisher teaser, trimmed to a sentence-ending snippet. '' when missing or just the headline."""
     txt = _clean_text(it.findtext("description"))
+    # Feed boilerplate: WordPress footers, "read more" tails, ellipsis brackets, the headline repeated up front.
+    txt = re.sub(r"\s*The post .{0,300}? appeared first on .{0,120}?\.?$", "", txt)
+    txt = re.sub(r"\s*(\[(…|\.\.\.|&hellip;)\]|(Read|Continue reading)( more| the full story)?\s*(»|→|\.\.\.|…)?)\s*$", "", txt, flags=re.I)
+    if title and txt.lower().startswith(title.lower()):
+        txt = txt[len(title):].lstrip(" .:-–—|")
+    txt = txt.strip()
     if len(txt) < 25 or txt.lower().rstrip(".") == title.lower().rstrip("."):
         return ""
     if len(txt) <= limit:
