@@ -9,8 +9,10 @@ Standard library only, so the GitHub Actions job needs no installs.
 """
 import csv
 import io
+import html
 import json
 import os
+import re
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -201,6 +203,60 @@ def pfr_link(g):
     return None
 
 
+
+# ---------------------------------------------------------------- story extras from the feed itself
+# The publisher's own teaser (<description>) and lead image (media:content / enclosure) from its public feed.
+# Teasers are cut to a short snippet; the full story is read on the publisher's site.
+MRSS = "{http://search.yahoo.com/mrss/}"
+
+
+def _clean_text(raw):
+    if not raw:
+        return ""
+    txt = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", raw)
+    txt = re.sub(r"(?s)<[^>]+>", " ", txt)
+    txt = html.unescape(txt)
+    return re.sub(r"\s+", " ", txt).strip()
+
+
+def story_teaser(it, title, limit=320):
+    """Publisher teaser, trimmed to a sentence-ending snippet. '' when missing or just the headline."""
+    txt = _clean_text(it.findtext("description"))
+    if len(txt) < 25 or txt.lower().rstrip(".") == title.lower().rstrip("."):
+        return ""
+    if len(txt) <= limit:
+        return txt
+    cut = txt[:limit]
+    end = max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "))
+    return cut[:end + 1] if end > 80 else cut.rsplit(" ", 1)[0] + "…"
+
+
+def story_image(it):
+    """https lead image from media:content, media:thumbnail or an image enclosure; None if absent."""
+    cands = [e.get("url") for e in it.findall(MRSS + "content")]
+    cands += [e.get("url") for e in it.findall(MRSS + "thumbnail")]
+    cands += [e.get("url") for e in it.findall("enclosure") if (e.get("type") or "image").startswith("image")]
+    for u in cands:
+        u = (u or "").strip()
+        if u.startswith("http://"):
+            u = "https://" + u[7:]
+        if u.startswith("https://"):
+            return u
+    return None
+
+
+def news_entry(title, link, when, teaser, image, site_name, source_name):
+    when_txt = when.astimezone(ET_TZ).strftime("%a, %b %-d") if when else ""
+    item = {"tag": "new" if when and NOW - when < timedelta(hours=24) else "", "kind": "article", "title": title,
+            "body": teaser or f"From the {site_name}{(' · ' + when_txt) if when_txt else ''}.",
+            "sources": [{"name": source_name, "url": link}]}
+    if image:
+        item["image"] = image
+    if when:
+        item["published"] = when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    return item
+
+
 def fetch_headlines(t):
     """Title + link + date from the team's public feed. Returns (items, feed_url or None)."""
     site = SITES.get(t)
@@ -222,7 +278,7 @@ def fetch_headlines(t):
             except Exception:
                 when = None
             if title and link.startswith("http"):
-                out.append((title, link, when))
+                out.append((title, link, when, story_teaser(it, title), story_image(it)))
         if out:
             return out, url
     return [], None
@@ -418,7 +474,7 @@ def build_team(s, t, inj, pstats, tstats, headlines):
         scouting = {"title": orow["team_name"], "facts": facts, "keys": [],
                     "sources": [NFLVERSE, {"name": f"{orow['team_name']} official site", "url": f"https://www.{SITES[o]}"}]}
 
-    # Briefing (facts and headlines only, no AI)
+    # Briefing (facts, headlines and the publisher's own teasers; no AI)
     briefing = []
     game_items = []
     if last:
@@ -464,16 +520,13 @@ def build_team(s, t, inj, pstats, tstats, headlines):
     window = timedelta(days=7)
     if sum(1 for h in ordered if h[2] and NOW - h[2] <= window) < 3:
         window = timedelta(days=30)
-    for title, link, when in ordered:
+    for title, link, when, teaser, image in ordered:
         if when and NOW - when > window:
             continue
         if title in seen_titles:
             continue
         seen_titles.add(title)
-        when_txt = when.astimezone(ET_TZ).strftime("%a, %b %-d") if when else ""
-        news.append({"tag": "new" if when and NOW - when < timedelta(hours=24) else "", "title": title,
-                     "body": f"From the {name} official site{(' · ' + when_txt) if when_txt else ''}. Tap the source to read it there.",
-                     "sources": [{"name": f"{name} official site", "url": link}]})
+        news.append(news_entry(title, link, when, teaser, image, f"{name} official site", f"{name} official site"))
         if len(news) >= 8:
             break
     if news:

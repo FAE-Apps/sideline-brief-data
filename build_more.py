@@ -18,6 +18,7 @@ docs/v1/app-config.json ("teams"). Whether a league shows in the app is still de
 
 Standard library only. MOCK_DIR=<dir> reads <dir>/<name>.json instead of calling the APIs (tests).
 """
+import html
 import json
 import os
 import re
@@ -498,8 +499,62 @@ def _read_feed(url, domain):
         except Exception:
             when = None
         if title and link.startswith("http") and _host_ok(link, domain):
-            out.append((title, link, when))
+            out.append((title, link, when, story_teaser(it, title), story_image(it)))
     return out or None
+
+
+
+# ---------------------------------------------------------------- story extras from the feed itself
+# The publisher's own teaser (<description>) and lead image (media:content / enclosure) from its public feed.
+# Teasers are cut to a short snippet; the full story is read on the publisher's site.
+MRSS = "{http://search.yahoo.com/mrss/}"
+
+
+def _clean_text(raw):
+    if not raw:
+        return ""
+    txt = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", raw)
+    txt = re.sub(r"(?s)<[^>]+>", " ", txt)
+    txt = html.unescape(txt)
+    return re.sub(r"\s+", " ", txt).strip()
+
+
+def story_teaser(it, title, limit=320):
+    """Publisher teaser, trimmed to a sentence-ending snippet. '' when missing or just the headline."""
+    txt = _clean_text(it.findtext("description"))
+    if len(txt) < 25 or txt.lower().rstrip(".") == title.lower().rstrip("."):
+        return ""
+    if len(txt) <= limit:
+        return txt
+    cut = txt[:limit]
+    end = max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "))
+    return cut[:end + 1] if end > 80 else cut.rsplit(" ", 1)[0] + "…"
+
+
+def story_image(it):
+    """https lead image from media:content, media:thumbnail or an image enclosure; None if absent."""
+    cands = [e.get("url") for e in it.findall(MRSS + "content")]
+    cands += [e.get("url") for e in it.findall(MRSS + "thumbnail")]
+    cands += [e.get("url") for e in it.findall("enclosure") if (e.get("type") or "image").startswith("image")]
+    for u in cands:
+        u = (u or "").strip()
+        if u.startswith("http://"):
+            u = "https://" + u[7:]
+        if u.startswith("https://"):
+            return u
+    return None
+
+
+def news_entry(title, link, when, teaser, image, site_name, source_name):
+    when_txt = when.astimezone(ET_TZ).strftime("%a, %b %-d") if when else ""
+    item = {"tag": "new" if when and NOW - when < timedelta(hours=24) else "", "kind": "article", "title": title,
+            "body": teaser or f"From the {site_name}{(' · ' + when_txt) if when_txt else ''}.",
+            "sources": [{"name": source_name, "url": link}]}
+    if image:
+        item["image"] = image
+    if when:
+        item["published"] = when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    return item
 
 
 def college_news(L, sport):
@@ -541,14 +596,11 @@ def news_items(headlines, team_name):
     if sum(1 for h in ordered if h[2] and NOW - h[2] <= window) < 3:
         window = timedelta(days=30)
     out, seen = [], set()
-    for title, link, when in ordered:
+    for title, link, when, teaser, image in ordered:
         if (when and NOW - when > window) or title in seen:
             continue
         seen.add(title)
-        when_txt = when.astimezone(ET_TZ).strftime("%a, %b %-d") if when else ""
-        out.append({"tag": "new" if when and NOW - when < timedelta(hours=24) else "", "title": title,
-                    "body": f"From the {team_name} athletics site{(' · ' + when_txt) if when_txt else ''}. Tap the source to read it there.",
-                    "sources": [{"name": f"{team_name} athletics", "url": link}]})
+        out.append(news_entry(title, link, when, teaser, image, f"{team_name} athletics site", f"{team_name} athletics"))
         if len(out) >= 8:
             break
     return out
