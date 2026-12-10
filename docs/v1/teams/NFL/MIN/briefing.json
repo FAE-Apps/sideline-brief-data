@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T04:59:36Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 11:59 PM ET",
+ "updated": "2026-12-10T08:12:07Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:12 AM ET",
  "team": {
   "abbr": "MIN",
   "name": "Minnesota Vikings",
@@ -23,7 +23,7 @@
   "timeLabel": "8:15 PM ET",
   "venue": "Gillette Stadium",
   "line": "MIN -4.5 · O/U 39.5",
-  "moneyline": "MIN -228 · NE +189"
+  "moneyline": "MIN -228 · NE +190"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "4 Q",
+     "tag": "out",
+     "tagText": "3 OUT",
      "title": "Week 14 injury report",
-     "body": "Questionable or limited: Andrew Van Ginkel (LB), Blake Cashman (LB), Isaiah Rodgers (CB), Myles Price (WR).",
+     "body": "Out: Andrew Van Ginkel (LB), Isaiah Rodgers (CB), Myles Price (WR). Questionable or limited: Blake Cashman (LB).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -197,33 +197,33 @@
    "player": "Andrew Van Ginkel",
    "pos": "LB",
    "injury": "Shoulder",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
-  },
-  {
-   "player": "Blake Cashman",
-   "pos": "LB",
-   "injury": "Back",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Isaiah Rodgers",
    "pos": "CB",
    "injury": "Thigh",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Myles Price",
    "pos": "WR",
    "injury": "Groin",
-   "status": "Did Not Participate In Practice",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Blake Cashman",
+   "pos": "LB",
+   "injury": "Back",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 14 report"
+   "note": "Week 14 report · practice: Full Participation in Practice"
   }
  ],
  "injuryNote": "From the official Week 14 injury report (via nflverse).",
@@ -408,7 +408,7 @@
    ],
    [
     "Line",
-    "MIN -4.5 · O/U 39.5 · MIN -228 · NE +189"
+    "MIN -4.5 · O/U 39.5 · MIN -228 · NE +190"
    ],
    [
     "Last game",
@@ -428,7 +428,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 0 ruled out"
+    "Week 14: 1 ruled out (Drake Maye)"
    ]
   ],
   "keys": [],
