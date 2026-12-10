@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-10T08:49:59Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
  "team": {
   "abbr": "GONZ",
   "name": "Gonzaga Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
- "divisionPlace": "7th in Pac-12 by overall record",
- "streak": "L1",
+ "record": "7-3",
+ "divisionPlace": "T-6th in Pac-12 by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Incarnate Word",
-  "opponentRecord": "1-9",
-  "home": true,
-  "kickoffISO": "2026-12-10T02:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "9:00 PM ET",
-  "venue": "McCarthey Athletic Center",
+  "week": "Game 11",
+  "opponent": "Creighton",
+  "opponentRecord": "7-3",
+  "home": false,
+  "kickoffISO": "2026-12-13T03:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "10:00 PM ET",
+  "venue": "CHI Health Center Omaha",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 81-89 vs. UCLA",
-     "body": "Gonzaga lost to No. 12 UCLA 81-89 on a neutral site (Sat, Dec 5). That puts them at 6-3, 7th in Pac-12 by overall record.",
+     "tag": "new",
+     "title": "Win, 88-55 vs. Incarnate Word",
+     "body": "Gonzaga beat Incarnate Word 88-55 at home (Wed, Dec 9). That puts them at 7-3, T-6th in Pac-12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Incarnate Word",
-     "body": "Game 10: vs. Incarnate Word (1-9), Wed, Dec 9 at 9:00 PM ET, McCarthey Athletic Center.",
+     "title": "Up next: at Creighton",
+     "body": "Game 11: at Creighton (7-3), Sat, Dec 12 at 10:00 PM ET, CHI Health Center Omaha.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Huff Leads Gonzaga to 88-55 Win over UIW",
+     "body": "SPOKANE, Wash. — Braden Huff scored 19 points and Gonzaga beat Incarnate Word 88-55 on Wednesday.",
+     "sources": [
+      {
+       "name": "Gonzaga athletics",
+       "url": "https://gozags.com/news/2026/12/9/mens-basketball-huff-leads-gonzaga-to-88-55-win-over-uiw"
+      }
+     ],
+     "image": "https://gozags.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/DSC00902.JPG",
+     "published": "2026-12-10T05:19:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -96,20 +110,6 @@
      ],
      "image": "https://gozags.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/3/1F2A1348.jpg",
      "published": "2026-12-03T22:03:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Almansa Scores 23 in Rout Win over EOU, 113-70",
-     "body": "SPOKANE, Wash. (AP) — Izan Almansa totaled 23 points and seven rebounds off the bench and Gonzaga cruised to a 113-70 victory over Eastern Oregon on Wednesday night.",
-     "sources": [
-      {
-       "name": "Gonzaga athletics",
-       "url": "https://gozags.com/news/2026/12/2/mens-basketball-almansa-scores-23-in-rout-win-over-eou-113-70"
-      }
-     ],
-     "image": "https://gozags.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/DSC00066.jpg",
-     "published": "2026-12-03T05:40:00Z"
     }
    ]
   }
@@ -134,7 +134,7 @@
   {
    "team": "Utah State Aggies",
    "abbr": "USU",
-   "w": 8,
+   "w": 9,
    "l": 1,
    "me": false
   },
@@ -148,9 +148,16 @@
   {
    "team": "Fresno State Bulldogs",
    "abbr": "FRES",
-   "w": 7,
+   "w": 8,
    "l": 3,
    "me": false
+  },
+  {
+   "team": "Gonzaga Bulldogs",
+   "abbr": "GONZ",
+   "w": 7,
+   "l": 3,
+   "me": true
   },
   {
    "team": "Boise State Broncos",
@@ -158,13 +165,6 @@
    "w": 7,
    "l": 3,
    "me": false
-  },
-  {
-   "team": "Gonzaga Bulldogs",
-   "abbr": "GONZ",
-   "w": 6,
-   "l": 3,
-   "me": true
   },
   {
    "team": "Colorado State Rams",
@@ -279,8 +279,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "88-55"
   },
   {
    "wk": "11",
@@ -289,7 +289,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -455,31 +456,31 @@
   }
  ],
  "scouting": {
-  "title": "Incarnate Word Cardinals",
+  "title": "Creighton Bluejays",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 9:00 PM ET · McCarthey Athletic Center"
+    "Sat, Dec 12 · 10:00 PM ET · CHI Health Center Omaha"
    ],
    [
     "Record",
-    "1-9 · T-8th in Southland (0-2 conference)"
+    "7-3 · T-6th in Big East by overall record"
    ],
    [
     "Last game",
-    "L 64-70 at McNeese"
+    "L 73-78 vs. Nebraska"
    ],
    [
     "Streak",
-    "L4"
+    "L2"
    ],
    [
     "Offense",
-    "69.3 points per game (308th of 365)"
+    "83.2 points per game (76th of 365)"
    ],
    [
     "Defense",
-    "78.4 points allowed per game (303rd of 365)"
+    "76.2 points allowed per game (271st of 365)"
    ]
   ],
   "keys": [],
@@ -492,29 +493,29 @@
  },
  "teamStats": [
   {
-   "v": "88.6",
+   "v": "88.5",
    "k": "Points per game",
-   "rank": 24,
+   "rank": 25,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "797 points in 9 games"
+   "d": "885 points in 10 games"
   },
   {
-   "v": "73.8",
+   "v": "71.9",
    "k": "Points allowed per game",
-   "rank": 222,
+   "rank": 177,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "664 allowed"
+   "d": "719 allowed"
   },
   {
-   "v": "+133",
+   "v": "+166",
    "k": "Point differential",
-   "rank": 76,
+   "rank": 47,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

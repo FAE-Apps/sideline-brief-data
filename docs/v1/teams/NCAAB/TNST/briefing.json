@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-10T08:49:59Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
  "team": {
   "abbr": "TNST",
   "name": "Tennessee State Tigers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-4",
- "divisionPlace": "T-2nd in OVC by overall record",
- "streak": "W2",
+ "record": "5-4",
+ "divisionPlace": "2nd in OVC by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Oakwood",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-10T01:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Gentry Center",
+  "week": "Game 10",
+  "opponent": "Western Illinois",
+  "opponentRecord": "3-9",
+  "home": false,
+  "kickoffISO": "2026-12-12T00:00:00Z",
+  "dateLabel": "Fri, Dec 11",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Western Hall",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 93-56 vs. Florida A&M",
-     "body": "Tennessee State beat Florida A&M 93-56 on a neutral site (Sat, Dec 5). That puts them at 4-4, T-2nd in OVC by overall record.",
+     "tag": "new",
+     "title": "Win, 114-60 vs. Oakwood",
+     "body": "Tennessee State beat Oakwood 114-60 at home (Wed, Dec 9). That puts them at 5-4, 2nd in OVC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Oakwood",
-     "body": "Game 9: vs. Oakwood, Wed, Dec 9 at 8:00 PM ET, Gentry Center.",
+     "title": "Up next: at Western Illinois",
+     "body": "Game 10: at Western Illinois (3-9), Fri, Dec 11 at 7:00 PM ET, Western Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men’s Basketball Records Three Double-Doubles in 114-60 Win Over Oakwood",
+     "body": "NASHVILLE, Tenn. — Jayden Jones, Deondrea Lindsey and Ty-Laur Johnson recorded double-doubles as the Tennessee State men's basketball team defeated Oakwood 114-60 Wednesday at the Gentry Center.",
+     "sources": [
+      {
+       "name": "Tennessee State athletics",
+       "url": "https://tsutigers.com/news/2026/12/9/mens-basketball-jones-lindsey-and-johnson-have-double-doubles-in-tennessee-states-114-60-win-over-oakwood"
+      }
+     ],
+     "image": "https://tsutigers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/_KEV8491.jpg",
+     "published": "2026-12-10T03:23:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -134,29 +148,22 @@
   {
    "team": "UT Martin Skyhawks",
    "abbr": "UTM",
-   "w": 7,
+   "w": 8,
    "l": 4,
    "me": false
+  },
+  {
+   "team": "Tennessee State Tigers",
+   "abbr": "TNST",
+   "w": 5,
+   "l": 4,
+   "me": true
   },
   {
    "team": "SIU Edwardsville Cougars",
    "abbr": "SIUE",
    "w": 6,
    "l": 6,
-   "me": false
-  },
-  {
-   "team": "Tennessee State Tigers",
-   "abbr": "TNST",
-   "w": 4,
-   "l": 4,
-   "me": true
-  },
-  {
-   "team": "Southeast Missouri State Redhawks",
-   "abbr": "SEMO",
-   "w": 4,
-   "l": 7,
    "me": false
   },
   {
@@ -171,6 +178,13 @@
    "abbr": "LIN",
    "w": 4,
    "l": 7,
+   "me": false
+  },
+  {
+   "team": "Southeast Missouri State Redhawks",
+   "abbr": "SEMO",
+   "w": 4,
+   "l": 8,
    "me": false
   },
   {
@@ -283,8 +297,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Wed, Dec 9",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "114-60"
   },
   {
    "wk": "10",
@@ -293,7 +307,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Fri, Dec 11",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -440,30 +455,65 @@
    "time": "4:30 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Western Illinois Leathernecks",
+  "facts": [
+   [
+    "Game",
+    "Fri, Dec 11 · 7:00 PM ET · Western Hall"
+   ],
+   [
+    "Record",
+    "3-9 · 8th in OVC by overall record"
+   ],
+   [
+    "Last game",
+    "W 96-61 vs. St. Ambrose"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "68.9 points per game (312th of 365)"
+   ],
+   [
+    "Defense",
+    "71.7 points allowed per game (172nd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "86.4",
+   "v": "89.4",
    "k": "Points per game",
-   "rank": 36,
+   "rank": 14,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "691 points in 8 games"
+   "d": "805 points in 9 games"
   },
   {
-   "v": "75.8",
+   "v": "74.0",
    "k": "Points allowed per game",
-   "rank": 261,
+   "rank": 226,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "606 allowed"
+   "d": "666 allowed"
   },
   {
-   "v": "+85",
+   "v": "+139",
    "k": "Point differential",
-   "rank": 139,
+   "rank": 69,
    "of": 365,
    "tie": true,
    "lowIsGood": false

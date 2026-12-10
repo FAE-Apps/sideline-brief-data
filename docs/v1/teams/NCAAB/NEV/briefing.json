@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-10T08:49:59Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
  "team": {
   "abbr": "NEV",
   "name": "Nevada Wolf Pack",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-2",
- "divisionPlace": "3rd in Mountain West by overall record",
- "streak": "W5",
+ "record": "8-2",
+ "divisionPlace": "T-2nd in Mountain West by overall record",
+ "streak": "W6",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Loyola Marymount",
-  "opponentRecord": "6-5",
+  "week": "Game 11",
+  "opponent": "Sam Houston",
+  "opponentRecord": "5-5",
   "home": true,
-  "kickoffISO": "2026-12-10T03:00:00Z",
-  "dateLabel": "Wed, Dec 9",
+  "kickoffISO": "2026-12-13T03:00:00Z",
+  "dateLabel": "Sat, Dec 12",
   "timeLabel": "10:00 PM ET",
   "venue": "Lawlor Events Center",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 79-64 vs. Pacific",
-     "body": "Nevada beat Pacific 79-64 at home (Wed, Dec 2). That puts them at 7-2, 3rd in Mountain West by overall record.",
+     "tag": "new",
+     "title": "Win, 78-68 vs. Loyola Marymount",
+     "body": "Nevada beat Loyola Marymount 78-68 at home (Wed, Dec 9). That puts them at 8-2, T-2nd in Mountain West by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Loyola Marymount",
-     "body": "Game 10: vs. Loyola Marymount (6-5), Wed, Dec 9 at 10:00 PM ET, Lawlor Events Center.",
+     "title": "Up next: vs. Sam Houston",
+     "body": "Game 11: vs. Sam Houston (5-5), Sat, Dec 12 at 10:00 PM ET, Lawlor Events Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Bench powers Nevada to secure win over LMU",
+     "body": "Nevada's bench played a key role in the Wolf Pack's 78-68 victory over the Lions on Wednesday evening at Lawlor Events Center.",
+     "sources": [
+      {
+       "name": "Nevada athletics",
+       "url": "https://nevadawolfpack.com/news/2026/12/9/mens-basketball-bench-powers-nevada-to-secure-win-over-lmu.aspx"
+      }
+     ],
+     "image": "https://nevadawolfpack.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/IMG_4917.JPG",
+     "published": "2026-12-10T07:20:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://nevadawolfpack.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/ACL00059.png",
      "published": "2026-11-28T00:14:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Nevada dominates Santa Clara in the Acrisure Series",
-     "body": "Nevada Wolf Pack dominated from start to finish, securing an 85-66 win over the Santa Clara Broncos on Tuesday evening at Acrisure Arena to improve their record to 5-2.",
-     "sources": [
-      {
-       "name": "Nevada athletics",
-       "url": "https://nevadawolfpack.com/news/2026/11/24/mens-basketball-nevada-dominates-santa-clara-in-the-acrisure-series.aspx"
-      }
-     ],
-     "image": "https://nevadawolfpack.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/ACL00342.png",
-     "published": "2026-11-25T05:25:00Z"
     }
    ]
   }
@@ -181,18 +181,18 @@
    "me": false
   },
   {
+   "team": "Nevada Wolf Pack",
+   "abbr": "NEV",
+   "w": 8,
+   "l": 2,
+   "me": true
+  },
+  {
    "team": "Wyoming Cowboys",
    "abbr": "WYO",
    "w": 8,
    "l": 2,
    "me": false
-  },
-  {
-   "team": "Nevada Wolf Pack",
-   "abbr": "NEV",
-   "w": 7,
-   "l": 2,
-   "me": true
   },
   {
    "team": "New Mexico Lobos",
@@ -202,16 +202,16 @@
    "me": false
   },
   {
-   "team": "UTEP Miners",
-   "abbr": "UTEP",
+   "team": "Hawai'i Rainbow Warriors",
+   "abbr": "HAW",
    "w": 6,
    "l": 3,
    "me": false
   },
   {
-   "team": "Hawai'i Rainbow Warriors",
-   "abbr": "HAW",
-   "w": 5,
+   "team": "UTEP Miners",
+   "abbr": "UTEP",
+   "w": 6,
    "l": 3,
    "me": false
   },
@@ -342,8 +342,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "78-68"
   },
   {
    "wk": "11",
@@ -352,7 +352,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -530,19 +531,19 @@
   }
  ],
  "scouting": {
-  "title": "Loyola Marymount Lions",
+  "title": "Sam Houston Bearkats",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 10:00 PM ET · Lawlor Events Center"
+    "Sat, Dec 12 · 10:00 PM ET · Lawlor Events Center"
    ],
    [
     "Record",
-    "6-5 · 8th in WCC by overall record"
+    "5-5 · 8th in CUSA by overall record"
    ],
    [
     "Last game",
-    "W 73-69 vs. Florida Gulf Coast"
+    "W 77-64 at Denver"
    ],
    [
     "Streak",
@@ -550,11 +551,11 @@
    ],
    [
     "Offense",
-    "78.5 points per game (162nd of 365)"
+    "80.3 points per game (128th of 365)"
    ],
    [
     "Defense",
-    "70.5 points allowed per game (141st of 365)"
+    "77.4 points allowed per game (287th of 365)"
    ]
   ],
   "keys": [],
@@ -567,27 +568,27 @@
  },
  "teamStats": [
   {
-   "v": "81.0",
+   "v": "80.7",
    "k": "Points per game",
-   "rank": 117,
+   "rank": 124,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "729 points in 9 games"
+   "d": "807 points in 10 games"
   },
   {
    "v": "67.8",
    "k": "Points allowed per game",
-   "rank": 88,
+   "rank": 87,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "610 allowed"
+   "d": "678 allowed"
   },
   {
-   "v": "+119",
+   "v": "+129",
    "k": "Point differential",
-   "rank": 92,
+   "rank": 83,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-10T08:49:59Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
  "team": {
   "abbr": "NE",
   "name": "Northeastern Huskies",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-6",
- "divisionPlace": "10th in CAA by overall record",
- "streak": "W2",
+ "record": "4-7",
+ "divisionPlace": "T-10th in CAA by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Boston College",
-  "opponentRecord": "8-2",
+  "week": "Game 12",
+  "opponent": "Vermont",
+  "opponentRecord": "3-9",
   "home": false,
-  "kickoffISO": "2026-12-10T02:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "9:00 PM ET",
-  "venue": "Conte Forum",
+  "kickoffISO": "2026-12-13T21:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Patrick Gymnasium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 77-72 vs. Princeton",
-     "body": "Northeastern beat Princeton 77-72 at home (Sun, Dec 6). That puts them at 4-6, 10th in CAA by overall record.",
+     "tag": "new",
+     "title": "Loss, 58-80 at Boston College",
+     "body": "Northeastern lost to Boston College 58-80 on the road (Wed, Dec 9). That puts them at 4-7, T-10th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Boston College",
-     "body": "Game 11: at Boston College (8-2), Wed, Dec 9 at 9:00 PM ET, Conte Forum.",
+     "title": "Up next: at Vermont",
+     "body": "Game 12: at Vermont (3-9), Sun, Dec 13 at 4:00 PM ET, Patrick Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -116,14 +116,14 @@
    "team": "Campbell Fighting Camels",
    "abbr": "CAM",
    "w": 4,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
    "team": "Northeastern Huskies",
    "abbr": "NE",
    "w": 4,
-   "l": 6,
+   "l": 7,
    "me": true
   },
   {
@@ -256,8 +256,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "58-80"
   },
   {
    "wk": "12",
@@ -266,7 +266,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 13",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -432,31 +433,31 @@
   }
  ],
  "scouting": {
-  "title": "Boston College Eagles",
+  "title": "Vermont Catamounts",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 9:00 PM ET · Conte Forum"
+    "Sun, Dec 13 · 4:00 PM ET · Patrick Gymnasium"
    ],
    [
     "Record",
-    "8-2 · T-5th in ACC by overall record"
+    "3-9 · 8th in Am. East by overall record"
    ],
    [
     "Last game",
-    "W 75-59 vs. UMass Lowell"
+    "L 47-87 at Florida"
    ],
    [
     "Streak",
-    "W1"
+    "L6"
    ],
    [
     "Offense",
-    "71.9 points per game (280th of 365)"
+    "71.6 points per game (284th of 365)"
    ],
    [
     "Defense",
-    "61.2 points allowed per game (11th of 365)"
+    "74.2 points allowed per game (233rd of 365)"
    ]
   ],
   "keys": [],
@@ -469,29 +470,29 @@
  },
  "teamStats": [
   {
-   "v": "75.5",
+   "v": "73.9",
    "k": "Points per game",
-   "rank": 225,
+   "rank": 250,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "755 points in 10 games"
+   "d": "813 points in 11 games"
   },
   {
-   "v": "79.4",
+   "v": "79.5",
    "k": "Points allowed per game",
-   "rank": 316,
+   "rank": 321,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "794 allowed"
+   "d": "874 allowed"
   },
   {
-   "v": "-39",
+   "v": "-61",
    "k": "Point differential",
-   "rank": 294,
+   "rank": 312,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

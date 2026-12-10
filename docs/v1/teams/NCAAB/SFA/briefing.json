@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-10T08:49:59Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
  "team": {
   "abbr": "SFA",
   "name": "Stephen F. Austin Lumberjacks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-2",
+ "record": "8-2",
  "divisionPlace": "T-1st in Southland (1-0 conference)",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "UT Arlington",
-  "opponentRecord": "6-3",
-  "home": true,
-  "kickoffISO": "2026-12-10T00:30:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "7:30 PM ET",
-  "venue": "William R. Johnson Coliseum",
+  "week": "Game 11",
+  "opponent": "Louisiana Tech",
+  "opponentRecord": "6-4",
+  "home": false,
+  "kickoffISO": "2026-12-12T21:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Thomas Assembly Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 73-66 vs. East Texas A&M",
-     "body": "Stephen F. Austin beat East Texas A&M 73-66 at home (Sat, Dec 5). That puts them at 7-2, T-1st in Southland (1-0 conference).",
+     "tag": "new",
+     "title": "Win, 90-79 vs. UT Arlington",
+     "body": "Stephen F. Austin beat UT Arlington 90-79 at home (Wed, Dec 9). That puts them at 8-2, T-1st in Southland (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. UT Arlington",
-     "body": "Game 10: vs. UT Arlington (6-3), Wed, Dec 9 at 7:30 PM ET, William R. Johnson Coliseum.",
+     "title": "Up next: at Louisiana Tech",
+     "body": "Game 11: at Louisiana Tech (6-4), Sat, Dec 12 at 4:00 PM ET, Thomas Assembly Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Jacks Bounce UTA on Wednesday Night",
+     "body": "From the Stephen F. Austin athletics site · Wed, Dec 9.",
+     "sources": [
+      {
+       "name": "Stephen F. Austin athletics",
+       "url": "https://sfajacks.com/news/2026/12/9/mens-basketball"
+      }
+     ],
+     "image": "https://sfajacks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/MBBvsUTA-17.png",
+     "published": "2026-12-10T00:33:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -286,8 +300,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "90-79"
   },
   {
    "wk": "11",
@@ -296,7 +310,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -480,31 +495,31 @@
   }
  ],
  "scouting": {
-  "title": "UT Arlington Mavericks",
+  "title": "Louisiana Tech Bulldogs",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 7:30 PM ET · William R. Johnson Coliseum"
+    "Sat, Dec 12 · 4:00 PM ET · Thomas Assembly Center"
    ],
    [
     "Record",
-    "6-3 · 1st in UAC by overall record"
+    "6-4 · T-2nd in Sun Belt (0-0 conference)"
    ],
    [
     "Last game",
-    "L 74-95 at Colorado State"
+    "W 74-55 at Jacksonville State"
    ],
    [
     "Streak",
-    "L2"
+    "W1"
    ],
    [
     "Offense",
-    "83.0 points per game (78th of 365)"
+    "70.2 points per game (300th of 365)"
    ],
    [
     "Defense",
-    "74.1 points allowed per game (228th of 365)"
+    "63.9 points allowed per game (30th of 365)"
    ]
   ],
   "keys": [],
@@ -517,29 +532,29 @@
  },
  "teamStats": [
   {
-   "v": "84.8",
+   "v": "85.3",
    "k": "Points per game",
-   "rank": 56,
+   "rank": 46,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "763 points in 9 games"
+   "d": "853 points in 10 games"
   },
   {
-   "v": "69.7",
+   "v": "70.6",
    "k": "Points allowed per game",
-   "rank": 118,
+   "rank": 144,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "627 allowed"
+   "d": "706 allowed"
   },
   {
-   "v": "+136",
+   "v": "+147",
    "k": "Point differential",
-   "rank": 70,
+   "rank": 60,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

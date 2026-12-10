@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-10T08:49:59Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
  "team": {
   "abbr": "NMSU",
   "name": "New Mexico State Aggies",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-7",
+ "record": "2-8",
  "divisionPlace": "10th in CUSA by overall record",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Saint Mary's",
-  "opponentRecord": "8-3",
-  "home": false,
-  "kickoffISO": "2026-12-10T03:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "10:00 PM ET",
-  "venue": "University Credit Union Pavilion",
+  "week": "Game 11",
+  "opponent": "Pacific",
+  "opponentRecord": "7-4",
+  "home": true,
+  "kickoffISO": "2026-12-16T01:30:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "8:30 PM ET",
+  "venue": "Pan American Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 64-72 at New Mexico",
-     "body": "New Mexico State lost to New Mexico 64-72 on the road (Sat, Dec 5). That puts them at 2-7, 10th in CUSA by overall record.",
+     "tag": "new",
+     "title": "Loss, 73-77 at Saint Mary's",
+     "body": "New Mexico State lost to Saint Mary's 73-77 on the road (Wed, Dec 9). That puts them at 2-8, 10th in CUSA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Saint Mary's",
-     "body": "Game 10: at Saint Mary's (8-3), Wed, Dec 9 at 10:00 PM ET, University Credit Union Pavilion.",
+     "title": "Up next: vs. Pacific",
+     "body": "Game 11: vs. Pacific (7-4), Tue, Dec 15 at 8:30 PM ET, Pan American Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Aggies’ Late Comeback Falls Short at Saint Mary’s",
+     "body": "MORAGA, Calif. – Despite four Aggies scoring in double figures and a late comeback effort, NM State (2-8) fell to Saint Mary's (9-3), 77-73, Wednesday night inside UCU Pavilion.",
+     "sources": [
+      {
+       "name": "New Mexico State athletics",
+       "url": "https://nmstatesports.com/news/2026/12/10/mens-basketball-aggies-late-comeback-falls-short-at-saint-mary-s.aspx"
+      }
+     ],
+     "image": "https://nmstatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/BSB_3459.jpg",
+     "published": "2026-12-10T07:27:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -170,7 +184,7 @@
    "team": "New Mexico State Aggies",
    "abbr": "NMSU",
    "w": 2,
-   "l": 7,
+   "l": 8,
    "me": true
   }
  ],
@@ -272,8 +286,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "73-77"
   },
   {
    "wk": "11",
@@ -282,7 +296,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 15",
-   "time": "8:30 PM ET"
+   "time": "8:30 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -442,31 +457,31 @@
   }
  ],
  "scouting": {
-  "title": "Saint Mary's Gaels",
+  "title": "Pacific Tigers",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 10:00 PM ET · University Credit Union Pavilion"
+    "Tue, Dec 15 · 8:30 PM ET · Pan American Center"
    ],
    [
     "Record",
-    "8-3 · T-1st in WCC by overall record"
+    "7-4 · T-6th in WCC by overall record"
    ],
    [
     "Last game",
-    "L 65-87 at Oklahoma State"
+    "L 49-62 at Stanford"
    ],
    [
     "Streak",
-    "L1"
+    "L2"
    ],
    [
     "Offense",
-    "87.4 points per game (27th of 365)"
+    "74.0 points per game (248th of 365)"
    ],
    [
     "Defense",
-    "76.7 points allowed per game (276th of 365)"
+    "61.8 points allowed per game (13th of 365)"
    ]
   ],
   "keys": [],
@@ -479,27 +494,27 @@
  },
  "teamStats": [
   {
-   "v": "67.2",
+   "v": "67.8",
    "k": "Points per game",
-   "rank": 329,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "605 points in 9 games"
-  },
-  {
-   "v": "74.6",
-   "k": "Points allowed per game",
-   "rank": 236,
+   "rank": 327,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "671 allowed"
+   "lowIsGood": false,
+   "d": "678 points in 10 games"
   },
   {
-   "v": "-66",
+   "v": "74.8",
+   "k": "Points allowed per game",
+   "rank": 241,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "748 allowed"
+  },
+  {
+   "v": "-70",
    "k": "Point differential",
-   "rank": 317,
+   "rank": 320,
    "of": 365,
    "tie": true,
    "lowIsGood": false

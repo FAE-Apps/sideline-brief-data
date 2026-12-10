@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-10T08:49:59Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
  "team": {
   "abbr": "ACU",
   "name": "Abilene Christian Wildcats",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
- "divisionPlace": "T-3rd in UAC by overall record",
- "streak": "L1",
+ "record": "7-4",
+ "divisionPlace": "T-1st in UAC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Hardin-Simmons",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-10T01:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Moody Coliseum (Abilene)",
+  "week": "Game 12",
+  "opponent": "Utah",
+  "opponentRecord": "4-5",
+  "home": false,
+  "kickoffISO": "2026-12-13T20:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "3:00 PM ET",
+  "venue": "Jon M. Huntsman Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 58-75 vs. South Dakota State",
-     "body": "Abilene Christian lost to South Dakota State 58-75 at home (Sat, Dec 5). That puts them at 6-4, T-3rd in UAC by overall record.",
+     "tag": "new",
+     "title": "Win, 85-61 vs. Hardin-Simmons",
+     "body": "Abilene Christian beat Hardin-Simmons 85-61 at home (Wed, Dec 9). That puts them at 7-4, T-1st in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Hardin-Simmons",
-     "body": "Game 11: vs. Hardin-Simmons, Wed, Dec 9 at 8:00 PM ET, Moody Coliseum (Abilene).",
+     "title": "Up next: at Utah",
+     "body": "Game 12: at Utah (4-5), Sun, Dec 13 at 3:00 PM ET, Jon M. Huntsman Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Hornecker Breaks Career-High in ACU Win over Hardin-Simmons",
+     "body": "Abilene Christian improved to 6-0 when scoring at least 80 points this season with an 85-61 home victory over Hardin-Simmons in Wednesday's Salute to Service presented by Chick-Fil-A North Abilene.",
+     "sources": [
+      {
+       "name": "Abilene Christian athletics",
+       "url": "https://acusports.com/news/2026/12/9/mens-basketball-hornecker-breaks-career-high-in-acu-win-over-hardin-simmons"
+      }
+     ],
+     "image": "https://acusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/AKA07400.jpg",
+     "published": "2026-12-10T04:44:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -118,11 +132,11 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "UT Arlington Mavericks",
-   "abbr": "UTA",
-   "w": 6,
-   "l": 3,
-   "me": false
+   "team": "Abilene Christian Wildcats",
+   "abbr": "ACU",
+   "w": 7,
+   "l": 4,
+   "me": true
   },
   {
    "team": "Tarleton State Texans",
@@ -139,17 +153,17 @@
    "me": false
   },
   {
-   "team": "Abilene Christian Wildcats",
-   "abbr": "ACU",
+   "team": "UT Arlington Mavericks",
+   "abbr": "UTA",
    "w": 6,
    "l": 4,
-   "me": true
+   "me": false
   },
   {
    "team": "North Alabama Lions",
    "abbr": "UNA",
    "w": 5,
-   "l": 4,
+   "l": 5,
    "me": false
   },
   {
@@ -289,8 +303,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "85-61"
   },
   {
    "wk": "12",
@@ -299,7 +313,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 13",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -473,30 +488,65 @@
    "time": "8:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Utah Utes",
+  "facts": [
+   [
+    "Game",
+    "Sun, Dec 13 · 3:00 PM ET · Jon M. Huntsman Center"
+   ],
+   [
+    "Record",
+    "4-5 · 15th in Big 12 by overall record"
+   ],
+   [
+    "Last game",
+    "L 77-80 vs. California Baptist"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "68.9 points per game (314th of 365)"
+   ],
+   [
+    "Defense",
+    "68.9 points allowed per game (110th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "80.3",
+   "v": "80.7",
    "k": "Points per game",
-   "rank": 128,
+   "rank": 123,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "803 points in 10 games"
+   "d": "888 points in 11 games"
   },
   {
-   "v": "72.7",
+   "v": "71.6",
    "k": "Points allowed per game",
-   "rank": 198,
+   "rank": 171,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "727 allowed"
+   "d": "788 allowed"
   },
   {
-   "v": "+76",
+   "v": "+100",
    "k": "Point differential",
-   "rank": 154,
+   "rank": 118,
    "of": 365,
    "tie": true,
    "lowIsGood": false

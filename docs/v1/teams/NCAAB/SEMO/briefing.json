@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-10T08:49:59Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
  "team": {
   "abbr": "SEMO",
   "name": "Southeast Missouri State Redhawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-7",
- "divisionPlace": "T-4th in OVC by overall record",
- "streak": "L1",
+ "record": "4-8",
+ "divisionPlace": "6th in OVC by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Southern Illinois",
-  "opponentRecord": "4-5",
-  "home": false,
-  "kickoffISO": "2026-12-10T01:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Banterra Center",
+  "week": "Game 13",
+  "opponent": "Kansas City",
+  "opponentRecord": "7-6",
+  "home": true,
+  "kickoffISO": "2026-12-12T21:30:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "4:30 PM ET",
+  "venue": "Show Me Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 73-98 at Saint Louis",
-     "body": "Southeast Missouri State lost to Saint Louis 73-98 on the road (Sun, Dec 6). That puts them at 4-7, T-4th in OVC by overall record.",
+     "tag": "new",
+     "title": "Loss, 55-77 at Southern Illinois",
+     "body": "Southeast Missouri State lost to Southern Illinois 55-77 on the road (Wed, Dec 9). That puts them at 4-8, 6th in OVC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Southern Illinois",
-     "body": "Game 12: at Southern Illinois (4-5), Wed, Dec 9 at 8:00 PM ET, Banterra Center.",
+     "title": "Up next: vs. Kansas City",
+     "body": "Game 13: vs. Kansas City (7-6), Sat, Dec 12 at 4:30 PM ET, Show Me Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Redhawks Lose to Southern Illinois in First Matchup After Five-Year Hiatus",
+     "body": "CARBONDALE, Ill. – Southern Illinois (5-5) shot 60 percent from the field in the second half to key a 77-55 win over Southeast Missouri (4-8) Wednesday night at the Banterra Center.",
+     "sources": [
+      {
+       "name": "Southeast Missouri State athletics",
+       "url": "https://semoredhawks.com/news/2026/12/9/mens-basketball-redhawks-lose-to-southern-illinois-in-first-matchup-after-five-year-hiatus"
+      }
+     ],
+     "image": "https://semoredhawks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/SuttonSIU2.jpg",
+     "published": "2026-12-10T03:43:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -120,7 +134,14 @@
   {
    "team": "UT Martin Skyhawks",
    "abbr": "UTM",
-   "w": 7,
+   "w": 8,
+   "l": 4,
+   "me": false
+  },
+  {
+   "team": "Tennessee State Tigers",
+   "abbr": "TNST",
+   "w": 5,
    "l": 4,
    "me": false
   },
@@ -130,20 +151,6 @@
    "w": 6,
    "l": 6,
    "me": false
-  },
-  {
-   "team": "Tennessee State Tigers",
-   "abbr": "TNST",
-   "w": 4,
-   "l": 4,
-   "me": false
-  },
-  {
-   "team": "Southeast Missouri State Redhawks",
-   "abbr": "SEMO",
-   "w": 4,
-   "l": 7,
-   "me": true
   },
   {
    "team": "Morehead State Eagles",
@@ -158,6 +165,13 @@
    "w": 4,
    "l": 7,
    "me": false
+  },
+  {
+   "team": "Southeast Missouri State Redhawks",
+   "abbr": "SEMO",
+   "w": 4,
+   "l": 8,
+   "me": true
   },
   {
    "team": "Southern Indiana Screaming Eagles",
@@ -299,8 +313,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 9",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "55-77"
   },
   {
    "wk": "13",
@@ -309,7 +323,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 12",
-   "time": "4:30 PM ET"
+   "time": "4:30 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -467,19 +482,19 @@
   }
  ],
  "scouting": {
-  "title": "Southern Illinois Salukis",
+  "title": "Kansas City Roos",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 8:00 PM ET · Banterra Center"
+    "Sat, Dec 12 · 4:30 PM ET · Show Me Center"
    ],
    [
     "Record",
-    "4-5 · T-2nd in MVC (0-0 conference)"
+    "7-6 · 4th in Summit by overall record"
    ],
    [
     "Last game",
-    "W 84-69 vs. Washington State"
+    "W 82-69 vs. Eastern Illinois"
    ],
    [
     "Streak",
@@ -487,11 +502,11 @@
    ],
    [
     "Offense",
-    "81.2 points per game (114th of 365)"
+    "77.2 points per game (188th of 365)"
    ],
    [
     "Defense",
-    "74.8 points allowed per game (240th of 365)"
+    "73.0 points allowed per game (204th of 365)"
    ]
   ],
   "keys": [],
@@ -504,27 +519,27 @@
  },
  "teamStats": [
   {
-   "v": "81.2",
+   "v": "79.0",
    "k": "Points per game",
-   "rank": 115,
+   "rank": 153,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "893 points in 11 games"
+   "d": "948 points in 12 games"
   },
   {
-   "v": "80.4",
+   "v": "80.1",
    "k": "Points allowed per game",
-   "rank": 329,
+   "rank": 327,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "884 allowed"
+   "d": "961 allowed"
   },
   {
-   "v": "+9",
+   "v": "-13",
    "k": "Point differential",
-   "rank": 246,
+   "rank": 271,
    "of": 365,
    "tie": true,
    "lowIsGood": false

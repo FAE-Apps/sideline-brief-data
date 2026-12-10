@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-10T08:49:59Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
  "team": {
   "abbr": "USF",
   "name": "South Florida Bulls",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
- "divisionPlace": "8th in American by overall record",
- "streak": "W3",
+ "record": "7-3",
+ "divisionPlace": "T-3rd in American by overall record",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Jacksonville",
-  "opponentRecord": "3-7",
-  "home": true,
-  "kickoffISO": "2026-12-10T00:00:00Z",
-  "dateLabel": "Wed, Dec 9",
+  "week": "Game 11",
+  "opponent": "Dayton",
+  "opponentRecord": "5-5",
+  "home": false,
+  "kickoffISO": "2026-12-13T00:00:00Z",
+  "dateLabel": "Sat, Dec 12",
   "timeLabel": "7:00 PM ET",
-  "venue": "Yuengling Center",
+  "venue": "UD Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 94-60 vs. West Florida",
-     "body": "South Florida beat West Florida 94-60 at home (Wed, Dec 2). That puts them at 6-3, 8th in American by overall record.",
+     "tag": "new",
+     "title": "Win, 85-82 vs. Jacksonville",
+     "body": "South Florida beat Jacksonville 85-82 at home (Wed, Dec 9). That puts them at 7-3, T-3rd in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Jacksonville",
-     "body": "Game 10: vs. Jacksonville (3-7), Wed, Dec 9 at 7:00 PM ET, Yuengling Center.",
+     "title": "Up next: at Dayton",
+     "body": "Game 11: at Dayton (5-5), Sat, Dec 12 at 7:00 PM ET, UD Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "High Leads USF Basketball Past Jacksonville for 6-0 Start at Home",
+     "body": "High posts career-bests of 24 points and three steals to go with 13 rebounds.",
+     "sources": [
+      {
+       "name": "South Florida athletics",
+       "url": "https://gousfbulls.com/news/2026/12/9/mens-basketball-high-leads-usf-basketball-past-jacksonville-for-6-0-start-at-home"
+      }
+     ],
+     "image": "https://gousfbulls.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/261209-MBBVJU0227-LS.jpg",
+     "published": "2026-12-10T03:44:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://gousfbulls.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/261202-MBBvWF-KB_0191.jpg",
      "published": "2026-12-08T15:03:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "USF Basketball Improves to 5-0 at Home for the Second Straight Season",
-     "body": "Chris Davis Jr. posts career highs in points and threes for second straight game.",
-     "sources": [
-      {
-       "name": "South Florida athletics",
-       "url": "https://gousfbulls.com/news/2026/12/2/mens-basketball-usf-basketball-improves-to-5-0-at-home-for-the-second-straight-season"
-      }
-     ],
-     "image": "https://gousfbulls.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/261202-MBBvWF-KB_0233.jpg",
-     "published": "2026-12-03T02:57:00Z"
     }
    ]
   }
@@ -139,6 +139,13 @@
    "me": false
   },
   {
+   "team": "South Florida Bulls",
+   "abbr": "USF",
+   "w": 7,
+   "l": 3,
+   "me": true
+  },
+  {
    "team": "Tulsa Golden Hurricane",
    "abbr": "TLSA",
    "w": 7,
@@ -151,13 +158,6 @@
    "w": 7,
    "l": 3,
    "me": false
-  },
-  {
-   "team": "South Florida Bulls",
-   "abbr": "USF",
-   "w": 6,
-   "l": 3,
-   "me": true
   },
   {
    "team": "UAB Blazers",
@@ -293,8 +293,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "85-82"
   },
   {
    "wk": "11",
@@ -303,7 +303,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -478,31 +479,31 @@
   }
  ],
  "scouting": {
-  "title": "Jacksonville Dolphins",
+  "title": "Dayton Flyers",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 7:00 PM ET · Yuengling Center"
+    "Sat, Dec 12 · 7:00 PM ET · UD Arena"
    ],
    [
     "Record",
-    "3-7 · T-7th in ASUN by overall record"
+    "5-5 · 14th in A-10 by overall record"
    ],
    [
     "Last game",
-    "L 77-79 vs. Florida International"
+    "L 81-95 at Florida State"
    ],
    [
     "Streak",
-    "L2"
+    "L1"
    ],
    [
     "Offense",
-    "75.1 points per game (237th of 365)"
+    "77.8 points per game (175th of 365)"
    ],
    [
     "Defense",
-    "79.5 points allowed per game (321st of 365)"
+    "72.9 points allowed per game (201st of 365)"
    ]
   ],
   "keys": [],
@@ -515,27 +516,27 @@
  },
  "teamStats": [
   {
-   "v": "85.8",
+   "v": "85.7",
    "k": "Points per game",
    "rank": 42,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "772 points in 9 games"
+   "d": "857 points in 10 games"
   },
   {
-   "v": "72.7",
+   "v": "73.6",
    "k": "Points allowed per game",
-   "rank": 196,
+   "rank": 216,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "654 allowed"
+   "d": "736 allowed"
   },
   {
-   "v": "+118",
+   "v": "+121",
    "k": "Point differential",
-   "rank": 94,
+   "rank": 93,
    "of": 365,
    "tie": true,
    "lowIsGood": false

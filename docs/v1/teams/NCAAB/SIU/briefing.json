@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-10T08:49:59Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
  "team": {
   "abbr": "SIU",
   "name": "Southern Illinois Salukis",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-5",
+ "record": "5-5",
  "divisionPlace": "T-2nd in MVC (0-0 conference)",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Southeast Missouri State",
-  "opponentRecord": "4-7",
-  "home": true,
-  "kickoffISO": "2026-12-10T01:00:00Z",
-  "dateLabel": "Wed, Dec 9",
+  "week": "Game 11",
+  "opponent": "Little Rock",
+  "opponentRecord": "4-6",
+  "home": false,
+  "kickoffISO": "2026-12-13T01:00:00Z",
+  "dateLabel": "Sat, Dec 12",
   "timeLabel": "8:00 PM ET",
-  "venue": "Banterra Center",
+  "venue": "Jack Stephens Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 84-69 vs. Washington State",
-     "body": "Southern Illinois beat Washington State 84-69 at home (Thu, Dec 3). That puts them at 4-5, T-2nd in MVC (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 77-55 vs. Southeast Missouri State",
+     "body": "Southern Illinois beat Southeast Missouri State 77-55 at home (Wed, Dec 9). That puts them at 5-5, T-2nd in MVC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Southeast Missouri State",
-     "body": "Game 10: vs. Southeast Missouri State (4-7), Wed, Dec 9 at 8:00 PM ET, Banterra Center.",
+     "title": "Up next: at Little Rock",
+     "body": "Game 11: at Little Rock (4-6), Sat, Dec 12 at 8:00 PM ET, Jack Stephens Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Salukis Cruise to 77-55 Win Over SEMO",
+     "body": "CARBONDALE, Ill. — Southern Illinois used balanced scoring and a strong second half on defense to beat rival Southeast Missouri State 77-55 on Wednesday night. The Salukis have defeated the Redhawks six straight times, dating to 2017.",
+     "sources": [
+      {
+       "name": "Southern Illinois athletics",
+       "url": "https://siusalukis.com/news/2026/12/9/mens-basketball-salukis-cruise-to-77-55-win-over-semo"
+      }
+     ],
+     "image": "https://siusalukis.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/Haynes_C8LDT.jpg",
+     "published": "2026-12-10T05:50:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -160,18 +174,18 @@
    "me": false
   },
   {
-   "team": "Northern Iowa Panthers",
-   "abbr": "UNI",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Southern Illinois Salukis",
    "abbr": "SIU",
    "w": 0,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "Northern Iowa Panthers",
+   "abbr": "UNI",
+   "w": 0,
+   "l": 0,
+   "me": false
   },
   {
    "team": "Bradley Braves",
@@ -279,8 +293,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "77-55"
   },
   {
    "wk": "11",
@@ -289,7 +303,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -463,31 +478,31 @@
   }
  ],
  "scouting": {
-  "title": "Southeast Missouri State Redhawks",
+  "title": "Little Rock Trojans",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 8:00 PM ET · Banterra Center"
+    "Sat, Dec 12 · 8:00 PM ET · Jack Stephens Center"
    ],
    [
     "Record",
-    "4-7 · T-4th in OVC by overall record"
+    "4-6 · T-7th in UAC by overall record"
    ],
    [
     "Last game",
-    "L 73-98 at Saint Louis"
+    "L 77-88 at Arkansas State"
    ],
    [
     "Streak",
-    "L1"
+    "L2"
    ],
    [
     "Offense",
-    "81.2 points per game (115th of 365)"
+    "77.5 points per game (181st of 365)"
    ],
    [
     "Defense",
-    "80.4 points allowed per game (329th of 365)"
+    "77.9 points allowed per game (298th of 365)"
    ]
   ],
   "keys": [],
@@ -500,27 +515,27 @@
  },
  "teamStats": [
   {
-   "v": "81.2",
+   "v": "80.8",
    "k": "Points per game",
-   "rank": 114,
+   "rank": 120,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "731 points in 9 games"
+   "d": "808 points in 10 games"
   },
   {
-   "v": "74.8",
+   "v": "72.8",
    "k": "Points allowed per game",
-   "rank": 240,
+   "rank": 198,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "673 allowed"
+   "d": "728 allowed"
   },
   {
-   "v": "+58",
+   "v": "+80",
    "k": "Point differential",
-   "rank": 180,
+   "rank": 146,
    "of": 365,
    "tie": true,
    "lowIsGood": false

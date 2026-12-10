@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-10T08:49:59Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
  "team": {
   "abbr": "UTAH",
   "name": "Utah Utes",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-4",
+ "record": "4-5",
  "divisionPlace": "15th in Big 12 by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "California Baptist",
-  "opponentRecord": "4-5",
+  "week": "Game 10",
+  "opponent": "Abilene Christian",
+  "opponentRecord": "7-4",
   "home": true,
-  "kickoffISO": "2026-12-10T02:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "9:00 PM ET",
+  "kickoffISO": "2026-12-13T20:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "3:00 PM ET",
   "venue": "Jon M. Huntsman Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 76-67 vs. Washington",
-     "body": "Utah beat Washington 76-67 at home (Sat, Dec 5). That puts them at 4-4, 15th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Loss, 77-80 vs. California Baptist",
+     "body": "Utah lost to California Baptist 77-80 at home (Wed, Dec 9). That puts them at 4-5, 15th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. California Baptist",
-     "body": "Game 9: vs. California Baptist (4-5), Wed, Dec 9 at 9:00 PM ET, Jon M. Huntsman Center.",
+     "title": "Up next: vs. Abilene Christian",
+     "body": "Game 10: vs. Abilene Christian (7-4), Sun, Dec 13 at 3:00 PM ET, Jon M. Huntsman Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Runnin' Utes Fall Short Against California Baptist, 80-77",
+     "body": "Utah's second-half comeback falls short Wednesday night inside the Jon M. Huntsman Center.",
+     "sources": [
+      {
+       "name": "Utah athletics",
+       "url": "https://utahutes.com/news/2026/12/9/mens-basketball-runnin-utes-fall-short-against-california-baptist-80-77"
+      }
+     ],
+     "image": "https://utahutes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/EC1_4495.jpg",
+     "published": "2026-12-10T04:29:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -110,20 +124,6 @@
      ],
      "image": "https://utahutes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/3/8_-_Washington.jpg",
      "published": "2026-12-03T22:27:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Runnin' Utes Fall Short Against California, 78-74",
-     "body": "Utah led by six at halftime before falling to California in a close contest Wednesday night.",
-     "sources": [
-      {
-       "name": "Utah athletics",
-       "url": "https://utahutes.com/news/2026/12/2/mens-basketball-runnin-utes-fall-short-against-california-78-74"
-      }
-     ],
-     "image": "https://utahutes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/AKF_2785.jpeg",
-     "published": "2026-12-03T04:57:00Z"
     }
    ]
   }
@@ -160,13 +160,6 @@
    "me": false
   },
   {
-   "team": "BYU Cougars",
-   "abbr": "BYU",
-   "w": 8,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Arizona State Sun Devils",
    "abbr": "ASU",
    "w": 8,
@@ -183,6 +176,13 @@
   {
    "team": "Oklahoma State Cowboys",
    "abbr": "OKST",
+   "w": 8,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "BYU Cougars",
+   "abbr": "BYU",
    "w": 8,
    "l": 2,
    "me": false
@@ -209,15 +209,15 @@
    "me": false
   },
   {
-   "team": "Iowa State Cyclones",
-   "abbr": "ISU",
-   "w": 6,
+   "team": "Baylor Bears",
+   "abbr": "BAY",
+   "w": 7,
    "l": 3,
    "me": false
   },
   {
-   "team": "Baylor Bears",
-   "abbr": "BAY",
+   "team": "Iowa State Cyclones",
+   "abbr": "ISU",
    "w": 6,
    "l": 3,
    "me": false
@@ -233,7 +233,7 @@
    "team": "Utah Utes",
    "abbr": "UTAH",
    "w": 4,
-   "l": 4,
+   "l": 5,
    "me": true
   },
   {
@@ -332,8 +332,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Wed, Dec 9",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "77-80"
   },
   {
    "wk": "10",
@@ -342,7 +342,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 13",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -536,31 +537,31 @@
   }
  ],
  "scouting": {
-  "title": "California Baptist Lancers",
+  "title": "Abilene Christian Wildcats",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 9:00 PM ET · Jon M. Huntsman Center"
+    "Sun, Dec 13 · 3:00 PM ET · Jon M. Huntsman Center"
    ],
    [
     "Record",
-    "4-5 · T-1st in Big West (2-0 conference)"
+    "7-4 · T-1st in UAC by overall record"
    ],
    [
     "Last game",
-    "W 73-62 at UC Riverside"
+    "W 85-61 vs. Hardin-Simmons"
    ],
    [
     "Streak",
-    "W3"
+    "W1"
    ],
    [
     "Offense",
-    "69.9 points per game (301st of 365)"
+    "80.7 points per game (123rd of 365)"
    ],
    [
     "Defense",
-    "75.7 points allowed per game (258th of 365)"
+    "71.6 points allowed per game (171st of 365)"
    ]
   ],
   "keys": [],
@@ -573,29 +574,29 @@
  },
  "teamStats": [
   {
-   "v": "67.9",
+   "v": "68.9",
    "k": "Points per game",
-   "rank": 326,
+   "rank": 314,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "543 points in 8 games"
+   "d": "620 points in 9 games"
   },
   {
-   "v": "67.5",
+   "v": "68.9",
    "k": "Points allowed per game",
-   "rank": 78,
+   "rank": 110,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "540 allowed"
+   "d": "620 allowed"
   },
   {
-   "v": "+3",
+   "v": "+0",
    "k": "Point differential",
    "rank": 258,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

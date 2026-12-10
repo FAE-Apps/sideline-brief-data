@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-10T08:49:59Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
  "team": {
   "abbr": "MD",
   "name": "Maryland Terrapins",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-5",
- "divisionPlace": "T-1st in Big Ten (1-0 conference)",
- "streak": "W2",
+ "record": "5-6",
+ "divisionPlace": "T-6th in Big Ten (1-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "No. 4 Michigan State",
-  "opponentRecord": "8-1",
+  "week": "Game 12",
+  "opponent": "Morgan State",
+  "opponentRecord": "4-7",
   "home": true,
-  "kickoffISO": "2026-12-10T01:30:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "8:30 PM ET",
+  "kickoffISO": "2026-12-16T01:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "8:00 PM ET",
   "venue": "XFINITY Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 66-65 at Ohio State",
-     "body": "Maryland beat Ohio State 66-65 on the road (Sun, Dec 6). That puts them at 5-5, T-1st in Big Ten (1-0 conference).",
+     "tag": "new",
+     "title": "Loss, 66-76 vs. Michigan State",
+     "body": "Maryland lost to No. 4 Michigan State 66-76 at home (Wed, Dec 9). That puts them at 5-6, T-6th in Big Ten (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Michigan State",
-     "body": "Game 11: vs. No. 4 Michigan State (8-1), Wed, Dec 9 at 8:30 PM ET, XFINITY Center.",
+     "title": "Up next: vs. Morgan State",
+     "body": "Game 12: vs. Morgan State (4-7), Tue, Dec 15 at 8:00 PM ET, XFINITY Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Maryland Tests No. 4 Michigan State in 76-66 Decision",
+     "body": "Pharrel Payne and Tomislav Buljan both recorded double-doubles on Wednesday night in the Terps' Gold Rush game.",
+     "sources": [
+      {
+       "name": "Maryland athletics",
+       "url": "https://umterps.com/news/2026/12/9/mens-basketball-mbb-vs-michigan-state-reacp"
+      }
+     ],
+     "image": "https://umterps.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/BabaGoldRush2.png",
+     "published": "2026-12-10T01:30:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -167,25 +181,18 @@
    "me": false
   },
   {
+   "team": "Michigan State Spartans",
+   "abbr": "MSU",
+   "w": 2,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Illinois Fighting Illini",
    "abbr": "ILL",
    "w": 1,
    "l": 0,
    "me": false
-  },
-  {
-   "team": "Michigan State Spartans",
-   "abbr": "MSU",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Maryland Terrapins",
-   "abbr": "MD",
-   "w": 1,
-   "l": 0,
-   "me": true
   },
   {
    "team": "Nebraska Cornhuskers",
@@ -230,6 +237,13 @@
    "me": false
   },
   {
+   "team": "Maryland Terrapins",
+   "abbr": "MD",
+   "w": 1,
+   "l": 1,
+   "me": true
+  },
+  {
    "team": "Penn State Nittany Lions",
    "abbr": "PSU",
    "w": 0,
@@ -258,17 +272,17 @@
    "me": false
   },
   {
-   "team": "Northwestern Wildcats",
-   "abbr": "NU",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Oregon Ducks",
    "abbr": "ORE",
    "w": 0,
    "l": 2,
+   "me": false
+  },
+  {
+   "team": "Northwestern Wildcats",
+   "abbr": "NU",
+   "w": 0,
+   "l": 1,
    "me": false
   }
  ],
@@ -380,8 +394,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "8:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "66-76"
   },
   {
    "wk": "12",
@@ -390,7 +404,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -574,35 +589,31 @@
   }
  ],
  "scouting": {
-  "title": "Michigan State Spartans",
+  "title": "Morgan State Bears",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 8:30 PM ET · XFINITY Center"
+    "Tue, Dec 15 · 8:00 PM ET · XFINITY Center"
    ],
    [
     "Record",
-    "8-1 · T-1st in Big Ten (1-0 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 4 in the AP Top 25"
+    "4-7 · T-3rd in MEAC by overall record"
    ],
    [
     "Last game",
-    "W 77-67 vs. Drake"
+    "L 64-93 at George Mason"
    ],
    [
     "Streak",
-    "W4"
+    "L6"
    ],
    [
     "Offense",
-    "81.9 points per game (105th of 365)"
+    "73.1 points per game (264th of 365)"
    ],
    [
     "Defense",
-    "66.3 points allowed per game (55th of 365)"
+    "74.0 points allowed per game (226th of 365)"
    ]
   ],
   "keys": [],
@@ -615,27 +626,27 @@
  },
  "teamStats": [
   {
-   "v": "79.5",
+   "v": "78.3",
    "k": "Points per game",
-   "rank": 141,
+   "rank": 167,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "795 points in 10 games"
+   "d": "861 points in 11 games"
   },
   {
-   "v": "72.3",
+   "v": "72.6",
    "k": "Points allowed per game",
-   "rank": 187,
+   "rank": 196,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "723 allowed"
+   "d": "799 allowed"
   },
   {
-   "v": "+72",
+   "v": "+62",
    "k": "Point differential",
-   "rank": 156,
+   "rank": 171,
    "of": 365,
    "tie": true,
    "lowIsGood": false

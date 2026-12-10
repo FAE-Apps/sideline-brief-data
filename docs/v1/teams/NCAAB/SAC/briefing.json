@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-10T08:49:59Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
  "team": {
   "abbr": "SAC",
   "name": "Sacramento State Hornets",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "1-6",
+ "record": "2-6",
  "divisionPlace": "T-9th in Big West (0-2 conference)",
- "streak": "L6",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 8",
-  "opponent": "Bethesda University",
-  "opponentRecord": null,
+  "week": "Game 9",
+  "opponent": "Pepperdine",
+  "opponentRecord": "8-4",
   "home": true,
-  "kickoffISO": "2026-12-10T03:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "10:00 PM ET",
+  "kickoffISO": "2026-12-13T22:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "5:00 PM ET",
   "venue": "The Well",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 59-86 at Utah Valley",
-     "body": "Sacramento State lost to Utah Valley 59-86 on the road (Sat, Dec 5). That puts them at 1-6, T-9th in Big West (0-2 conference).",
+     "tag": "new",
+     "title": "Win, 116-55 vs. Bethesda University",
+     "body": "Sacramento State beat Bethesda University 116-55 at home (Wed, Dec 9). That puts them at 2-6, T-9th in Big West (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bethesda University",
-     "body": "Game 8: vs. Bethesda University, Wed, Dec 9 at 10:00 PM ET, The Well.",
+     "title": "Up next: vs. Pepperdine",
+     "body": "Game 9: vs. Pepperdine (8-4), Sun, Dec 13 at 5:00 PM ET, The Well.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "MEN’S BASKETBALL HANDLES BUSINESS, DEFEATS BETHESDA, 116-55",
+     "body": "Sacramento State scored 76 points in the paint, never trailed, and cruised to a 116-55 victory over Bethesda on Wednesday evening at Hornet Pavilion.",
+     "sources": [
+      {
+       "name": "Sacramento State athletics",
+       "url": "https://hornetsports.com/news/2026/12/9/mens-basketball-mens-basketball-handles-business-defeats-bethesda-116-55.aspx"
+      }
+     ],
+     "image": "https://hornetsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/2627_Grady_layup.jpg",
+     "published": "2026-12-10T06:11:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -125,15 +139,15 @@
    "me": false
   },
   {
-   "team": "Cal State Northridge Matadors",
-   "abbr": "CSUN",
+   "team": "California Baptist Lancers",
+   "abbr": "CBU",
    "w": 2,
    "l": 0,
    "me": false
   },
   {
-   "team": "California Baptist Lancers",
-   "abbr": "CBU",
+   "team": "Cal State Northridge Matadors",
+   "abbr": "CSUN",
    "w": 2,
    "l": 0,
    "me": false
@@ -280,8 +294,8 @@
    "label": "Gm 8",
    "labelSpoken": "Game 8",
    "date": "Wed, Dec 9",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "116-55"
   },
   {
    "wk": "9",
@@ -290,7 +304,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Sun, Dec 13",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "10",
@@ -490,32 +505,67 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Pepperdine Waves",
+  "facts": [
+   [
+    "Game",
+    "Sun, Dec 13 · 5:00 PM ET · The Well"
+   ],
+   [
+    "Record",
+    "8-4 · 5th in WCC by overall record"
+   ],
+   [
+    "Last game",
+    "W 75-68 vs. Prairie View A&M"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "88.6 points per game (24th of 365)"
+   ],
+   [
+    "Defense",
+    "70.0 points allowed per game (131st of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "71.9",
+   "v": "77.4",
    "k": "Points per game",
-   "rank": 282,
+   "rank": 184,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "503 points in 7 games"
+   "d": "619 points in 8 games"
   },
   {
-   "v": "80.6",
+   "v": "77.4",
    "k": "Points allowed per game",
-   "rank": 332,
+   "rank": 286,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "564 allowed"
+   "d": "619 allowed"
   },
   {
-   "v": "-61",
+   "v": "+0",
    "k": "Point differential",
-   "rank": 313,
+   "rank": 258,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

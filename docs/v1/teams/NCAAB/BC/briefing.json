@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-10T08:49:59Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
  "team": {
   "abbr": "BC",
   "name": "Boston College Eagles",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-2",
- "divisionPlace": "T-5th in ACC by overall record",
- "streak": "W1",
+ "record": "9-2",
+ "divisionPlace": "T-3rd in ACC by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Northeastern",
-  "opponentRecord": "4-6",
+  "week": "Game 12",
+  "opponent": "George Washington",
+  "opponentRecord": "9-2",
   "home": true,
-  "kickoffISO": "2026-12-10T02:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "9:00 PM ET",
+  "kickoffISO": "2026-12-12T17:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "12:00 PM ET",
   "venue": "Conte Forum",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 75-59 vs. UMass Lowell",
-     "body": "Boston College beat UMass Lowell 75-59 at home (Sat, Dec 5). That puts them at 8-2, T-5th in ACC by overall record.",
+     "tag": "new",
+     "title": "Win, 80-58 vs. Northeastern",
+     "body": "Boston College beat Northeastern 80-58 at home (Wed, Dec 9). That puts them at 9-2, T-3rd in ACC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Northeastern",
-     "body": "Game 11: vs. Northeastern (4-6), Wed, Dec 9 at 9:00 PM ET, Conte Forum.",
+     "title": "Up next: vs. George Washington",
+     "body": "Game 12: vs. George Washington (9-2), Sat, Dec 12 at 12:00 PM ET, Conte Forum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Eagles Roll Past Huskies, 80-58, in Late Night Contest",
+     "body": "Armoni Zeigler paces offense with season-high 28 points as BC improves to 9-2",
+     "sources": [
+      {
+       "name": "Boston College athletics",
+       "url": "https://bceagles.com/news/2026/12/9/mens-basketball-eagles-roll-past-huskies-80-58-in-late-night-showdown"
+      }
+     ],
+     "image": "https://bceagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/MBB_Recap_Photo.png",
+     "published": "2026-12-10T04:45:00Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -174,6 +188,13 @@
    "me": false
   },
   {
+   "team": "Boston College Eagles",
+   "abbr": "BC",
+   "w": 9,
+   "l": 2,
+   "me": true
+  },
+  {
    "team": "NC State Wolfpack",
    "abbr": "NCSU",
    "w": 8,
@@ -193,13 +214,6 @@
    "w": 8,
    "l": 2,
    "me": false
-  },
-  {
-   "team": "Boston College Eagles",
-   "abbr": "BC",
-   "w": 8,
-   "l": 2,
-   "me": true
   },
   {
    "team": "Syracuse Orange",
@@ -380,8 +394,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "80-58"
   },
   {
    "wk": "12",
@@ -390,7 +404,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -574,31 +589,31 @@
   }
  ],
  "scouting": {
-  "title": "Northeastern Huskies",
+  "title": "George Washington Revolutionaries",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 9:00 PM ET · Conte Forum"
+    "Sat, Dec 12 · 12:00 PM ET · Conte Forum"
    ],
    [
     "Record",
-    "4-6 · 10th in CAA by overall record"
+    "9-2 · T-3rd in A-10 by overall record"
    ],
    [
     "Last game",
-    "W 77-72 vs. Princeton"
+    "W 88-67 vs. American University"
    ],
    [
     "Streak",
-    "W2"
+    "W4"
    ],
    [
     "Offense",
-    "75.5 points per game (225th of 365)"
+    "83.0 points per game (78th of 365)"
    ],
    [
     "Defense",
-    "79.4 points allowed per game (316th of 365)"
+    "60.6 points allowed per game (9th of 365)"
    ]
   ],
   "keys": [],
@@ -611,27 +626,27 @@
  },
  "teamStats": [
   {
-   "v": "71.9",
+   "v": "72.6",
    "k": "Points per game",
-   "rank": 280,
+   "rank": 272,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "719 points in 10 games"
+   "d": "799 points in 11 games"
   },
   {
-   "v": "61.2",
+   "v": "60.9",
    "k": "Points allowed per game",
    "rank": 11,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "612 allowed"
+   "d": "670 allowed"
   },
   {
-   "v": "+107",
+   "v": "+129",
    "k": "Point differential",
-   "rank": 106,
+   "rank": 83,
    "of": 365,
    "tie": true,
    "lowIsGood": false

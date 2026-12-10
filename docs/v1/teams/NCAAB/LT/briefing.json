@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-10T08:49:59Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
  "team": {
   "abbr": "LT",
   "name": "Louisiana Tech Bulldogs",
@@ -14,13 +14,13 @@
  "divisionPlace": "T-2nd in Sun Belt (0-0 conference)",
  "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Arlington Baptist",
-  "opponentRecord": null,
+  "week": "Game 12",
+  "opponent": "Stephen F. Austin",
+  "opponentRecord": "8-2",
   "home": true,
-  "kickoffISO": "2026-12-10T00:30:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "7:30 PM ET",
+  "kickoffISO": "2026-12-12T21:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "4:00 PM ET",
   "venue": "Thomas Assembly Center",
   "note": null
  },
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Arlington Baptist",
-     "body": "Game 11: vs. Arlington Baptist, Wed, Dec 9 at 7:30 PM ET, Thomas Assembly Center.",
+     "title": "Up next: vs. Stephen F. Austin",
+     "body": "Game 12: vs. Stephen F. Austin (8-2), Sat, Dec 12 at 4:00 PM ET, Thomas Assembly Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Strong Shooting Catapults 'Dogs to Win over Buffaloes",
+     "body": "RUSTON – The Louisiana Tech men's basketball team won Wednesday night inside the Thomas Assembly Center by a score of 81-63 against Arkansas-Baptist.",
+     "sources": [
+      {
+       "name": "Louisiana Tech athletics",
+       "url": "https://latechsports.com/news/2026/12/9/mens-basketball-strong-shooting-catapults-dogs-to-win-over-buffaloes"
+      }
+     ],
+     "image": "https://latechsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/image00001.jpeg",
+     "published": "2026-12-10T05:08:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -96,20 +110,6 @@
      ],
      "image": "https://latechsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/_DSC0421.JPG",
      "published": "2026-12-05T21:26:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Bulldogs Fall to Scorching Bobcats",
-     "body": "SAN MARCOS, TEXAS – The Louisiana Tech men's basketball team fell 54-82 Wednesday night inside Strahan Arena in San Marcos, Texas.",
-     "sources": [
-      {
-       "name": "Louisiana Tech athletics",
-       "url": "https://latechsports.com/news/2026/12/2/mens-basketball-bulldogs-fall-to-scorching-bobcats"
-      }
-     ],
-     "image": "https://latechsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/_DSC0410.JPG",
-     "published": "2026-12-03T04:39:00Z"
     }
    ]
   }
@@ -324,8 +324,7 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "7:30 PM ET",
-   "next": true
+   "time": "7:30 PM ET"
   },
   {
    "wk": "12",
@@ -334,7 +333,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -506,12 +506,47 @@
    "date": "Fri, Feb 26"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Stephen F. Austin Lumberjacks",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 12 · 4:00 PM ET · Thomas Assembly Center"
+   ],
+   [
+    "Record",
+    "8-2 · T-1st in Southland (1-0 conference)"
+   ],
+   [
+    "Last game",
+    "W 90-79 vs. UT Arlington"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "85.3 points per game (46th of 365)"
+   ],
+   [
+    "Defense",
+    "70.6 points allowed per game (144th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "70.2",
    "k": "Points per game",
-   "rank": 299,
+   "rank": 300,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
@@ -529,7 +564,7 @@
   {
    "v": "+63",
    "k": "Point differential",
-   "rank": 167,
+   "rank": 168,
    "of": 365,
    "tie": true,
    "lowIsGood": false

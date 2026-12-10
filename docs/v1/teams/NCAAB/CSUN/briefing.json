@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-10T08:49:59Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
  "team": {
   "abbr": "CSUN",
   "name": "Cal State Northridge Matadors",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-4",
+ "record": "4-5",
  "divisionPlace": "T-1st in Big West (2-0 conference)",
- "streak": "W3",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Fresno State",
-  "opponentRecord": "7-3",
-  "home": false,
-  "kickoffISO": "2026-12-10T02:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "9:00 PM ET",
-  "venue": "Save Mart Center",
+  "week": "Game 10",
+  "opponent": "North Dakota",
+  "opponentRecord": "7-5",
+  "home": true,
+  "kickoffISO": "2026-12-13T03:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "10:00 PM ET",
+  "venue": "Premier America Credit Union Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 90-84 at Cal State Bakersfield",
-     "body": "Cal State Northridge beat Cal State Bakersfield 90-84 on the road (Sat, Dec 5). That puts them at 4-4, T-1st in Big West (2-0 conference).",
+     "tag": "new",
+     "title": "Loss, 75-89 at Fresno State",
+     "body": "Cal State Northridge lost to Fresno State 75-89 on the road (Wed, Dec 9). That puts them at 4-5, T-1st in Big West (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Fresno State",
-     "body": "Game 9: at Fresno State (7-3), Wed, Dec 9 at 9:00 PM ET, Save Mart Center.",
+     "title": "Up next: vs. North Dakota",
+     "body": "Game 10: vs. North Dakota (7-5), Sat, Dec 12 at 10:00 PM ET, Premier America Credit Union Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "CSUN's Win Streak Snapped at Fresno State",
+     "body": "CSUN Men's Basketball had its three-game win streak snapped in an 89-75 defeat to Fresno State on Wednesday evening at the Save Mart Center. Jael Martin led the Matadors in scoring with 12 points to go with two blocks and four rebounds while Mikah Ballew added 10 points and two steals.",
+     "sources": [
+      {
+       "name": "Cal State Northridge athletics",
+       "url": "https://gomatadors.com/news/2026/12/9/mens-basketball-csuns-win-streak-snapped-at-fresno-state"
+      }
+     ],
+     "image": "https://gomatadors.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/_8_Jael_Martin_4_1_.jpg",
+     "published": "2026-12-10T04:38:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -111,18 +125,18 @@
    "me": false
   },
   {
-   "team": "Cal State Northridge Matadors",
-   "abbr": "CSUN",
-   "w": 2,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "California Baptist Lancers",
    "abbr": "CBU",
    "w": 2,
    "l": 0,
    "me": false
+  },
+  {
+   "team": "Cal State Northridge Matadors",
+   "abbr": "CSUN",
+   "w": 2,
+   "l": 0,
+   "me": true
   },
   {
    "team": "Long Beach State Beach",
@@ -276,8 +290,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Wed, Dec 9",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "75-89"
   },
   {
    "wk": "10",
@@ -286,7 +300,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 12",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -488,31 +503,31 @@
   }
  ],
  "scouting": {
-  "title": "Fresno State Bulldogs",
+  "title": "North Dakota Fighting Hawks",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 9:00 PM ET · Save Mart Center"
+    "Sat, Dec 12 · 10:00 PM ET · Premier America Credit Union Arena"
    ],
    [
     "Record",
-    "7-3 · T-5th in Pac-12 by overall record"
+    "7-5 · 2nd in Summit by overall record"
    ],
    [
     "Last game",
-    "W 87-69 vs. Southern"
+    "L 62-72 at SIU Edwardsville"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "82.8 points per game (92nd of 365)"
+    "78.0 points per game (171st of 365)"
    ],
    [
     "Defense",
-    "80.2 points allowed per game (326th of 365)"
+    "76.5 points allowed per game (275th of 365)"
    ]
   ],
   "keys": [],
@@ -525,27 +540,27 @@
  },
  "teamStats": [
   {
-   "v": "86.8",
+   "v": "85.4",
    "k": "Points per game",
-   "rank": 34,
+   "rank": 45,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "694 points in 8 games"
+   "d": "769 points in 9 games"
   },
   {
-   "v": "83.4",
+   "v": "84.0",
    "k": "Points allowed per game",
-   "rank": 346,
+   "rank": 347,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "667 allowed"
+   "d": "756 allowed"
   },
   {
-   "v": "+27",
+   "v": "+13",
    "k": "Point differential",
-   "rank": 221,
+   "rank": 238,
    "of": 365,
    "tie": false,
    "lowIsGood": false

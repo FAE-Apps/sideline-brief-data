@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-10T08:49:59Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
  "team": {
   "abbr": "UNA",
   "name": "North Alabama Lions",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-4",
+ "record": "5-5",
  "divisionPlace": "5th in UAC by overall record",
- "streak": "L2",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "UT Martin",
-  "opponentRecord": "7-4",
+  "week": "Game 11",
+  "opponent": "Cumberland (TN)",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-10T00:30:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "7:30 PM ET",
+  "kickoffISO": "2026-12-12T00:00:00Z",
+  "dateLabel": "Fri, Dec 11",
+  "timeLabel": "7:00 PM ET",
   "venue": "Flowers Hall",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 78-89 at Charlotte",
-     "body": "North Alabama lost to Charlotte 78-89 on the road (Sun, Dec 6). That puts them at 5-4, 5th in UAC by overall record.",
+     "tag": "new",
+     "title": "Loss, 67-83 vs. UT Martin",
+     "body": "North Alabama lost to UT Martin 67-83 at home (Wed, Dec 9). That puts them at 5-5, 5th in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. UT Martin",
-     "body": "Game 10: vs. UT Martin (7-4), Wed, Dec 9 at 7:30 PM ET, Flowers Hall.",
+     "title": "Up next: vs. Cumberland (TN)",
+     "body": "Game 11: vs. Cumberland (TN), Fri, Dec 11 at 7:00 PM ET, Flowers Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men’s Basketball falls to UT Martin for first home loss, 83-67",
+     "body": "FLORENCE, Ala. (December 9, 2026) – The University of North Alabama men's basketball team fell in a non-conference home game for just the sixth time in nine years on Wednesday, as one of the top mid-major teams in the country, UT Martin, defeated the Lions 83-67 inside CB&S Bank Arena.",
+     "sources": [
+      {
+       "name": "North Alabama athletics",
+       "url": "https://roarlions.com/news/2026/12/9/mens-basketball-mens-basketball-falls-to-ut-martin-for-first-home-loss-83-67.aspx"
+      }
+     ],
+     "image": "https://roarlions.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/Jacobe.jpg",
+     "published": "2026-12-10T04:00:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -104,10 +118,10 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "UT Arlington Mavericks",
-   "abbr": "UTA",
-   "w": 6,
-   "l": 3,
+   "team": "Abilene Christian Wildcats",
+   "abbr": "ACU",
+   "w": 7,
+   "l": 4,
    "me": false
   },
   {
@@ -125,8 +139,8 @@
    "me": false
   },
   {
-   "team": "Abilene Christian Wildcats",
-   "abbr": "ACU",
+   "team": "UT Arlington Mavericks",
+   "abbr": "UTA",
    "w": 6,
    "l": 4,
    "me": false
@@ -135,7 +149,7 @@
    "team": "North Alabama Lions",
    "abbr": "UNA",
    "w": 5,
-   "l": 4,
+   "l": 5,
    "me": true
   },
   {
@@ -265,8 +279,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "67-83"
   },
   {
    "wk": "11",
@@ -275,7 +289,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Fri, Dec 11",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -462,65 +477,30 @@
    "time": "7:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "UT Martin Skyhawks",
-  "facts": [
-   [
-    "Game",
-    "Wed, Dec 9 · 7:30 PM ET · Flowers Hall"
-   ],
-   [
-    "Record",
-    "7-4 · 1st in OVC by overall record"
-   ],
-   [
-    "Last game",
-    "L 57-64 at South Carolina"
-   ],
-   [
-    "Streak",
-    "L1"
-   ],
-   [
-    "Offense",
-    "86.1 points per game (39th of 365)"
-   ],
-   [
-    "Defense",
-    "69.9 points allowed per game (130th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "74.4",
+   "v": "73.7",
    "k": "Points per game",
-   "rank": 247,
+   "rank": 253,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "670 points in 9 games"
+   "d": "737 points in 10 games"
   },
   {
-   "v": "77.4",
+   "v": "78.0",
    "k": "Points allowed per game",
-   "rank": 289,
+   "rank": 300,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "697 allowed"
+   "d": "780 allowed"
   },
   {
-   "v": "-27",
+   "v": "-43",
    "k": "Point differential",
-   "rank": 284,
+   "rank": 298,
    "of": 365,
    "tie": false,
    "lowIsGood": false

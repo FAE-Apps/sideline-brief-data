@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-10T08:49:59Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
  "team": {
   "abbr": "CAM",
   "name": "Campbell Fighting Camels",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-5",
- "divisionPlace": "T-8th in CAA by overall record",
- "streak": "W1",
+ "record": "4-6",
+ "divisionPlace": "9th in CAA by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Davidson",
-  "opponentRecord": "8-2",
+  "week": "Game 11",
+  "opponent": "Gardner-Webb",
+  "opponentRecord": "3-7",
   "home": false,
-  "kickoffISO": "2026-12-10T00:30:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "7:30 PM ET",
-  "venue": "John M. Belk Arena",
+  "kickoffISO": "2026-12-12T18:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Paul Porter Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 84-72 vs. Norfolk State",
-     "body": "Campbell beat Norfolk State 84-72 at home (Sat, Dec 5). That puts them at 4-5, T-8th in CAA by overall record.",
+     "tag": "new",
+     "title": "Loss, 70-80 at Davidson",
+     "body": "Campbell lost to Davidson 70-80 on the road (Wed, Dec 9). That puts them at 4-6, 9th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Davidson",
-     "body": "Game 10: at Davidson (8-2), Wed, Dec 9 at 7:30 PM ET, John M. Belk Arena.",
+     "title": "Up next: at Gardner-Webb",
+     "body": "Game 11: at Gardner-Webb (3-7), Sat, Dec 12 at 1:00 PM ET, Paul Porter Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Camels beaten at Davidson",
+     "body": "DAVIDSON, NC – Hot shooting led Davidson past Campbell 80-70 Wednesday night inside Belk Arena. The Wildcats shot 11-25 (44%) from distance, with Sam Brown connecting for seven of those three-pointers.",
+     "sources": [
+      {
+       "name": "Campbell athletics",
+       "url": "https://gocamels.com/news/2026/12/9/mens-basketball-camels-beaten-at-davidson.aspx"
+      }
+     ],
+     "image": "https://gocamels.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/MooreDavidsonCover.jpg",
+     "published": "2026-12-10T02:46:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -124,20 +138,6 @@
      ],
      "image": "https://gocamels.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/3/Spinks_Joe_actn3c.png",
      "published": "2026-12-04T15:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Camels lose at Longwood",
-     "body": "FARMVILLE, VA. – Campbell's second-half comeback effort came up a point short in a 79-76 loss Wednesday night at Longwood. The Camels cut a 16-point deficit with 7:22 to go down to one, and saw a shot to tie on the final play go off the iron.",
-     "sources": [
-      {
-       "name": "Campbell athletics",
-       "url": "https://gocamels.com/news/2026/12/2/mens-basketball-camels-lose-at-longwood.aspx"
-      }
-     ],
-     "image": "https://gocamels.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/BrowderLongwoodCover_VU4mN.jpg",
-     "published": "2026-12-03T02:45:00Z"
     }
    ]
   }
@@ -205,14 +205,14 @@
    "team": "Campbell Fighting Camels",
    "abbr": "CAM",
    "w": 4,
-   "l": 5,
+   "l": 6,
    "me": true
   },
   {
    "team": "Northeastern Huskies",
    "abbr": "NE",
    "w": 4,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
@@ -335,8 +335,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "70-80"
   },
   {
    "wk": "11",
@@ -345,7 +345,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -519,31 +520,31 @@
   }
  ],
  "scouting": {
-  "title": "Davidson Wildcats",
+  "title": "Gardner-Webb Runnin' Bulldogs",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 7:30 PM ET · John M. Belk Arena"
+    "Sat, Dec 12 · 1:00 PM ET · Paul Porter Arena"
    ],
    [
     "Record",
-    "8-2 · T-4th in A-10 by overall record"
+    "3-7 · T-7th in Big South by overall record"
    ],
    [
     "Last game",
-    "W 98-79 at Charleston"
+    "L 75-86 vs. Queens University"
    ],
    [
     "Streak",
-    "W5"
+    "L1"
    ],
    [
     "Offense",
-    "75.3 points per game (228th of 365)"
+    "70.8 points per game (296th of 365)"
    ],
    [
     "Defense",
-    "62.4 points allowed per game (18th of 365)"
+    "79.2 points allowed per game (313th of 365)"
    ]
   ],
   "keys": [],
@@ -556,27 +557,27 @@
  },
  "teamStats": [
   {
-   "v": "74.3",
+   "v": "73.9",
    "k": "Points per game",
-   "rank": 248,
+   "rank": 251,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "669 points in 9 games"
+   "d": "739 points in 10 games"
   },
   {
-   "v": "76.6",
+   "v": "76.9",
    "k": "Points allowed per game",
-   "rank": 275,
+   "rank": 278,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "689 allowed"
+   "d": "769 allowed"
   },
   {
-   "v": "-20",
+   "v": "-30",
    "k": "Point differential",
-   "rank": 276,
+   "rank": 285,
    "of": 365,
    "tie": false,
    "lowIsGood": false

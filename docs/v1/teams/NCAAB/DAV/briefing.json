@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-10T08:49:59Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
  "team": {
   "abbr": "DAV",
   "name": "Davidson Wildcats",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-2",
- "divisionPlace": "T-4th in A-10 by overall record",
- "streak": "W5",
+ "record": "9-2",
+ "divisionPlace": "T-3rd in A-10 by overall record",
+ "streak": "W6",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Campbell",
-  "opponentRecord": "4-5",
+  "week": "Game 12",
+  "opponent": "South Carolina Upstate",
+  "opponentRecord": "5-7",
   "home": true,
-  "kickoffISO": "2026-12-10T00:30:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "7:30 PM ET",
+  "kickoffISO": "2026-12-12T21:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "4:00 PM ET",
   "venue": "John M. Belk Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 98-79 at Charleston",
-     "body": "Davidson beat Charleston 98-79 on the road (Sun, Dec 6). That puts them at 8-2, T-4th in A-10 by overall record.",
+     "tag": "new",
+     "title": "Win, 80-70 vs. Campbell",
+     "body": "Davidson beat Campbell 80-70 at home (Wed, Dec 9). That puts them at 9-2, T-3rd in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Campbell",
-     "body": "Game 11: vs. Campbell (4-5), Wed, Dec 9 at 7:30 PM ET, John M. Belk Arena.",
+     "title": "Up next: vs. South Carolina Upstate",
+     "body": "Game 12: vs. South Carolina Upstate (5-7), Sat, Dec 12 at 4:00 PM ET, John M. Belk Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Brown, 'Cats Roll Past Campbell",
+     "body": "DAVIDSON — Sam Brown scored 26 points for the second straight game, and Davidson utilized a 26-6 second-half run to pull away from Campbell 80-70 Wednesday night in Belk Arena.",
+     "sources": [
+      {
+       "name": "Davidson athletics",
+       "url": "https://davidsonwildcats.com/news/2026/12/9/mens-basketball-brown-cats-roll-past-campbell"
+      }
+     ],
+     "image": "https://davidsonwildcats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/DSC_8590.jpg",
+     "published": "2026-12-10T03:28:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -96,20 +110,6 @@
      ],
      "image": "https://davidsonwildcats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/DSC00780__1_.jpg",
      "published": "2026-12-05T14:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Wildcats Roll by Dartmouth, Win Fourth Straight",
-     "body": "DAVIDSON — Nick Janowski scored a game-high 24 points and Davidson forced Dartmouth into a season-high 20 turnovers in a 74-59 win Wednesday night in Belk Arena.",
-     "sources": [
-      {
-       "name": "Davidson athletics",
-       "url": "https://davidsonwildcats.com/news/2026/12/2/mens-basketball-wildcats-roll-by-dartmouth-win-fourth-straight"
-      }
-     ],
-     "image": "https://davidsonwildcats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/TJC_0825.jpg",
-     "published": "2026-12-03T02:53:00Z"
     }
    ]
   }
@@ -139,6 +139,13 @@
    "me": false
   },
   {
+   "team": "Davidson Wildcats",
+   "abbr": "DAV",
+   "w": 9,
+   "l": 2,
+   "me": true
+  },
+  {
    "team": "St. Bonaventure Bonnies",
    "abbr": "SBU",
    "w": 8,
@@ -160,13 +167,6 @@
    "me": false
   },
   {
-   "team": "Davidson Wildcats",
-   "abbr": "DAV",
-   "w": 8,
-   "l": 2,
-   "me": true
-  },
-  {
    "team": "VCU Rams",
    "abbr": "VCU",
    "w": 7,
@@ -176,7 +176,7 @@
   {
    "team": "Duquesne Dukes",
    "abbr": "DUQ",
-   "w": 6,
+   "w": 7,
    "l": 3,
    "me": false
   },
@@ -324,8 +324,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "80-70"
   },
   {
    "wk": "12",
@@ -334,7 +334,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -500,31 +501,31 @@
   }
  ],
  "scouting": {
-  "title": "Campbell Fighting Camels",
+  "title": "South Carolina Upstate Spartans",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 7:30 PM ET · John M. Belk Arena"
+    "Sat, Dec 12 · 4:00 PM ET · John M. Belk Arena"
    ],
    [
     "Record",
-    "4-5 · T-8th in CAA by overall record"
+    "5-7 · 6th in Big South by overall record"
    ],
    [
     "Last game",
-    "W 84-72 vs. Norfolk State"
+    "W 56-53 at North Carolina Central"
    ],
    [
     "Streak",
-    "W1"
+    "W4"
    ],
    [
     "Offense",
-    "74.3 points per game (248th of 365)"
+    "72.8 points per game (269th of 365)"
    ],
    [
     "Defense",
-    "76.6 points allowed per game (275th of 365)"
+    "73.6 points allowed per game (214th of 365)"
    ]
   ],
   "keys": [],
@@ -537,29 +538,29 @@
  },
  "teamStats": [
   {
-   "v": "75.3",
+   "v": "75.7",
    "k": "Points per game",
-   "rank": 228,
+   "rank": 218,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "753 points in 10 games"
+   "d": "833 points in 11 games"
   },
   {
-   "v": "62.4",
+   "v": "63.1",
    "k": "Points allowed per game",
-   "rank": 18,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "624 allowed"
-  },
-  {
-   "v": "+129",
-   "k": "Point differential",
-   "rank": 81,
+   "rank": 22,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "694 allowed"
+  },
+  {
+   "v": "+139",
+   "k": "Point differential",
+   "rank": 69,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

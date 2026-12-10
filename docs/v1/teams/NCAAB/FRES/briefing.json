@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-10T08:49:59Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
  "team": {
   "abbr": "FRES",
   "name": "Fresno State Bulldogs",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
- "divisionPlace": "T-5th in Pac-12 by overall record",
- "streak": "W1",
+ "record": "8-3",
+ "divisionPlace": "5th in Pac-12 by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Cal State Northridge",
-  "opponentRecord": "4-4",
+  "week": "Game 12",
+  "opponent": "San Francisco",
+  "opponentRecord": "7-4",
   "home": true,
-  "kickoffISO": "2026-12-10T02:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "9:00 PM ET",
+  "kickoffISO": "2026-12-12T21:30:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "4:30 PM ET",
   "venue": "Save Mart Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 87-69 vs. Southern",
-     "body": "Fresno State beat Southern 87-69 at home (Sat, Dec 5). That puts them at 7-3, T-5th in Pac-12 by overall record.",
+     "tag": "new",
+     "title": "Win, 89-75 vs. Cal State Northridge",
+     "body": "Fresno State beat Cal State Northridge 89-75 at home (Wed, Dec 9). That puts them at 8-3, 5th in Pac-12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Cal State Northridge",
-     "body": "Game 11: vs. Cal State Northridge (4-4), Wed, Dec 9 at 9:00 PM ET, Save Mart Center.",
+     "title": "Up next: vs. San Francisco",
+     "body": "Game 12: vs. San Francisco (7-4), Sat, Dec 12 at 4:30 PM ET, Save Mart Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Bulldogs tame Matadors at the Save Mart Center",
+     "body": "FRESNO, Calif. – Fresno State erased an early eight-point deficit behind a pair of 20-point performances from Brian Amuneke and Roger Fabrega Urpina to secure an 89-75 victory over CSUN on Wednesday night at the Save Mart Center.",
+     "sources": [
+      {
+       "name": "Fresno State athletics",
+       "url": "https://gobulldogs.com/news/2026/12/9/mens-basketball-bulldogs-tame-matadors-at-the-save-mart-center"
+      }
+     ],
+     "image": "https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/2026-9-12-NC-MBB-vs-CSUN-10.jpg",
+     "published": "2026-12-10T05:48:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -110,20 +124,6 @@
      ],
      "image": "https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/_DSC1243.jpeg",
      "published": "2026-12-04T23:15:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Bulldogs fall to Santa Clara on the road",
-     "body": "SANTA CLARA, Calif. – Despite a combined 43 points from Brian Amuneke and Ross Candelino, the Fresno State men's basketball team saw its three-game winning streak come to an end with a 101-76 loss to Santa Clara on Wednesday evening at the Leavey Center.",
-     "sources": [
-      {
-       "name": "Fresno State athletics",
-       "url": "https://gobulldogs.com/news/2026/12/2/mens-basketball-bulldogs-fall-to-santa-clara-on-the-road"
-      }
-     ],
-     "image": "https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/IMG_1644.JPG",
-     "published": "2026-12-03T05:03:00Z"
     }
    ]
   }
@@ -148,7 +148,7 @@
   {
    "team": "Utah State Aggies",
    "abbr": "USU",
-   "w": 8,
+   "w": 9,
    "l": 1,
    "me": false
   },
@@ -162,21 +162,21 @@
   {
    "team": "Fresno State Bulldogs",
    "abbr": "FRES",
-   "w": 7,
+   "w": 8,
    "l": 3,
    "me": true
   },
   {
-   "team": "Boise State Broncos",
-   "abbr": "BOIS",
+   "team": "Gonzaga Bulldogs",
+   "abbr": "GONZ",
    "w": 7,
    "l": 3,
    "me": false
   },
   {
-   "team": "Gonzaga Bulldogs",
-   "abbr": "GONZ",
-   "w": 6,
+   "team": "Boise State Broncos",
+   "abbr": "BOIS",
+   "w": 7,
    "l": 3,
    "me": false
   },
@@ -303,8 +303,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "89-75"
   },
   {
    "wk": "12",
@@ -313,7 +313,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "4:30 PM ET"
+   "time": "4:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -472,31 +473,31 @@
   }
  ],
  "scouting": {
-  "title": "Cal State Northridge Matadors",
+  "title": "San Francisco Dons",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 9:00 PM ET · Save Mart Center"
+    "Sat, Dec 12 · 4:30 PM ET · Save Mart Center"
    ],
    [
     "Record",
-    "4-4 · T-1st in Big West (2-0 conference)"
+    "7-4 · T-6th in WCC by overall record"
    ],
    [
     "Last game",
-    "W 90-84 at Cal State Bakersfield"
+    "W 111-50 vs. Grace University"
    ],
    [
     "Streak",
-    "W3"
+    "W2"
    ],
    [
     "Offense",
-    "86.8 points per game (34th of 365)"
+    "74.6 points per game (243rd of 365)"
    ],
    [
     "Defense",
-    "83.4 points allowed per game (346th of 365)"
+    "67.7 points allowed per game (85th of 365)"
    ]
   ],
   "keys": [],
@@ -509,27 +510,27 @@
  },
  "teamStats": [
   {
-   "v": "82.8",
+   "v": "83.4",
    "k": "Points per game",
-   "rank": 92,
+   "rank": 74,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "828 points in 10 games"
+   "d": "917 points in 11 games"
   },
   {
-   "v": "80.2",
+   "v": "79.7",
    "k": "Points allowed per game",
-   "rank": 326,
+   "rank": 322,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "802 allowed"
+   "d": "877 allowed"
   },
   {
-   "v": "+26",
+   "v": "+40",
    "k": "Point differential",
-   "rank": 222,
+   "rank": 210,
    "of": 365,
    "tie": false,
    "lowIsGood": false

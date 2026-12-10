@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-10T08:49:59Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
  "team": {
   "abbr": "ORE",
   "name": "Oregon Ducks",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-5",
+ "record": "5-5",
  "divisionPlace": "T-13th in Big Ten (0-2 conference)",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Western Oregon",
-  "opponentRecord": null,
+  "week": "Game 11",
+  "opponent": "Indiana State",
+  "opponentRecord": "5-5",
   "home": true,
-  "kickoffISO": "2026-12-10T02:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "9:00 PM ET",
+  "kickoffISO": "2026-12-12T21:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "4:00 PM ET",
   "venue": "Matthew Knight Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 75-81 vs. USC",
-     "body": "Oregon lost to No. 22 USC 75-81 at home (Sat, Dec 5). That puts them at 4-5, T-13th in Big Ten (0-2 conference).",
+     "tag": "new",
+     "title": "Win, 92-59 vs. Western Oregon",
+     "body": "Oregon beat Western Oregon 92-59 at home (Wed, Dec 9). That puts them at 5-5, T-13th in Big Ten (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Western Oregon",
-     "body": "Game 10: vs. Western Oregon, Wed, Dec 9 at 9:00 PM ET, Matthew Knight Arena.",
+     "title": "Up next: vs. Indiana State",
+     "body": "Game 11: vs. Indiana State (5-5), Sat, Dec 12 at 4:00 PM ET, Matthew Knight Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Ducks Show Progress With Midweek Victory",
+     "body": "Oregon hosted Western Oregon on Wednesday and showed signs of progress on the defensive end.",
+     "sources": [
+      {
+       "name": "Oregon athletics",
+       "url": "https://goducks.com/news/2026/12/9/mens-basketball-ducks-show-progress-with-midweek-victory"
+      }
+     ],
+     "image": "https://goducks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/ROB_8059.jpg",
+     "published": "2026-12-10T04:50:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -125,22 +139,15 @@
    "me": false
   },
   {
-   "team": "Illinois Fighting Illini",
-   "abbr": "ILL",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Michigan State Spartans",
    "abbr": "MSU",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
-   "team": "Maryland Terrapins",
-   "abbr": "MD",
+   "team": "Illinois Fighting Illini",
+   "abbr": "ILL",
    "w": 1,
    "l": 0,
    "me": false
@@ -188,6 +195,13 @@
    "me": false
   },
   {
+   "team": "Maryland Terrapins",
+   "abbr": "MD",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Penn State Nittany Lions",
    "abbr": "PSU",
    "w": 0,
@@ -216,18 +230,18 @@
    "me": false
   },
   {
-   "team": "Northwestern Wildcats",
-   "abbr": "NU",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Oregon Ducks",
    "abbr": "ORE",
    "w": 0,
    "l": 2,
    "me": true
+  },
+  {
+   "team": "Northwestern Wildcats",
+   "abbr": "NU",
+   "w": 0,
+   "l": 1,
+   "me": false
   }
  ],
  "schedule": [
@@ -328,8 +342,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "92-59"
   },
   {
    "wk": "11",
@@ -338,7 +352,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -529,32 +544,67 @@
    "time": "10:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Indiana State Sycamores",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 12 · 4:00 PM ET · Matthew Knight Arena"
+   ],
+   [
+    "Record",
+    "5-5 · T-2nd in MVC (0-0 conference)"
+   ],
+   [
+    "Last game",
+    "L 64-65 vs. Southern Indiana"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "75.7 points per game (222nd of 365)"
+   ],
+   [
+    "Defense",
+    "65.5 points allowed per game (48th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "81.1",
+   "v": "82.2",
    "k": "Points per game",
-   "rank": 116,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "730 points in 9 games"
-  },
-  {
-   "v": "75.8",
-   "k": "Points allowed per game",
-   "rank": 263,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "682 allowed"
-  },
-  {
-   "v": "+48",
-   "k": "Point differential",
-   "rank": 199,
+   "rank": 99,
    "of": 365,
    "tie": true,
+   "lowIsGood": false,
+   "d": "822 points in 10 games"
+  },
+  {
+   "v": "74.1",
+   "k": "Points allowed per game",
+   "rank": 230,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "741 allowed"
+  },
+  {
+   "v": "+81",
+   "k": "Point differential",
+   "rank": 145,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

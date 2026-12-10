@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-10T08:49:59Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
  "team": {
   "abbr": "UTM",
   "name": "UT Martin Skyhawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
+ "record": "8-4",
  "divisionPlace": "1st in OVC by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "North Alabama",
-  "opponentRecord": "5-4",
-  "home": false,
-  "kickoffISO": "2026-12-10T00:30:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "7:30 PM ET",
-  "venue": "Flowers Hall",
+  "week": "Game 13",
+  "opponent": "Northwestern State",
+  "opponentRecord": "4-6",
+  "home": true,
+  "kickoffISO": "2026-12-15T00:00:00Z",
+  "dateLabel": "Mon, Dec 14",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Kathleen and Tom Elam Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 57-64 at South Carolina",
-     "body": "UT Martin lost to South Carolina 57-64 on the road (Sun, Dec 6). That puts them at 7-4, 1st in OVC by overall record.",
+     "tag": "new",
+     "title": "Win, 83-67 at North Alabama",
+     "body": "UT Martin beat North Alabama 83-67 on the road (Wed, Dec 9). That puts them at 8-4, 1st in OVC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at North Alabama",
-     "body": "Game 12: at North Alabama (5-4), Wed, Dec 9 at 7:30 PM ET, Flowers Hall.",
+     "title": "Up next: vs. Northwestern State",
+     "body": "Game 13: vs. Northwestern State (4-6), Mon, Dec 14 at 7:00 PM ET, Kathleen and Tom Elam Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Savkov’s Career-Best Scoring Output Helps UT Martin Tame North Alabama",
+     "body": "FLORENCE, Ala. – The University of Tennessee at Martin men's basketball team picked up its first win at North Alabama since 1988 tonight, earning a convincing 83-67 triumph at CB&S Bank Arena at Flowers Hall.",
+     "sources": [
+      {
+       "name": "UT Martin athletics",
+       "url": "https://utmsports.com/news/2026/12/9/mens-basketball-savkovs-career-best-scoring-output-helps-ut-martin-tame-north-alabama"
+      }
+     ],
+     "image": "https://utmsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/north_alabama_recap.jpg",
+     "published": "2026-12-10T04:15:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -124,20 +138,6 @@
      ],
      "image": "https://utmsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/south_carolina_preview.jpg",
      "published": "2026-12-05T14:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Skyhawks Knock Off Eastern Kentucky For Another Road Victory",
-     "body": "RICHMOND, Ky. – The University of Tennessee at Martin men's basketball team muscled up for a road win at Eastern Kentucky tonight, defeating its former Ohio Valley Conference rival by a 72-67 margin at Baptist Health Arena.",
-     "sources": [
-      {
-       "name": "UT Martin athletics",
-       "url": "https://utmsports.com/news/2026/12/2/mens-basketball-skyhawks-knock-off-eastern-kentucky-for-another-road-victory"
-      }
-     ],
-     "image": "https://utmsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/eastern_kentucky_recap.jpg",
-     "published": "2026-12-03T03:39:00Z"
     }
    ]
   }
@@ -148,29 +148,22 @@
   {
    "team": "UT Martin Skyhawks",
    "abbr": "UTM",
-   "w": 7,
+   "w": 8,
    "l": 4,
    "me": true
+  },
+  {
+   "team": "Tennessee State Tigers",
+   "abbr": "TNST",
+   "w": 5,
+   "l": 4,
+   "me": false
   },
   {
    "team": "SIU Edwardsville Cougars",
    "abbr": "SIUE",
    "w": 6,
    "l": 6,
-   "me": false
-  },
-  {
-   "team": "Tennessee State Tigers",
-   "abbr": "TNST",
-   "w": 4,
-   "l": 4,
-   "me": false
-  },
-  {
-   "team": "Southeast Missouri State Redhawks",
-   "abbr": "SEMO",
-   "w": 4,
-   "l": 7,
    "me": false
   },
   {
@@ -185,6 +178,13 @@
    "abbr": "LIN",
    "w": 4,
    "l": 7,
+   "me": false
+  },
+  {
+   "team": "Southeast Missouri State Redhawks",
+   "abbr": "SEMO",
+   "w": 4,
+   "l": 8,
    "me": false
   },
   {
@@ -327,8 +327,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 9",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "83-67"
   },
   {
    "wk": "13",
@@ -337,7 +337,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 14",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -512,31 +513,31 @@
   }
  ],
  "scouting": {
-  "title": "North Alabama Lions",
+  "title": "Northwestern State Demons",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 7:30 PM ET · Flowers Hall"
+    "Mon, Dec 14 · 7:00 PM ET · Kathleen and Tom Elam Center"
    ],
    [
     "Record",
-    "5-4 · 5th in UAC by overall record"
+    "4-6 · T-1st in Southland (1-0 conference)"
    ],
    [
     "Last game",
-    "L 78-89 at Charlotte"
+    "L 54-70 at Grand Canyon"
    ],
    [
     "Streak",
-    "L2"
+    "L1"
    ],
    [
     "Offense",
-    "74.4 points per game (247th of 365)"
+    "72.3 points per game (278th of 365)"
    ],
    [
     "Defense",
-    "77.4 points allowed per game (289th of 365)"
+    "71.4 points allowed per game (167th of 365)"
    ]
   ],
   "keys": [],
@@ -549,29 +550,29 @@
  },
  "teamStats": [
   {
-   "v": "86.1",
+   "v": "85.8",
    "k": "Points per game",
-   "rank": 39,
+   "rank": 40,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "947 points in 11 games"
+   "d": "1030 points in 12 games"
   },
   {
-   "v": "69.9",
+   "v": "69.7",
    "k": "Points allowed per game",
-   "rank": 130,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "769 allowed"
-  },
-  {
-   "v": "+178",
-   "k": "Point differential",
-   "rank": 38,
+   "rank": 118,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "836 allowed"
+  },
+  {
+   "v": "+194",
+   "k": "Point differential",
+   "rank": 25,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],
