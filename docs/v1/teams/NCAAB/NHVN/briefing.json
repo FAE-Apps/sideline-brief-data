@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T16:35:42Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 11:35 AM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "NHVN",
   "name": "New Haven Chargers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-5",
- "divisionPlace": "3rd in NEC by overall record",
- "streak": "W1",
+ "record": "6-6",
+ "divisionPlace": "T-3rd in NEC by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "NJIT",
-  "opponentRecord": "2-10",
-  "home": true,
-  "kickoffISO": "2026-12-10T00:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Jeffery P. Hazell Athletics Center",
+  "week": "Game 13",
+  "opponent": "Stony Brook",
+  "opponentRecord": "8-2",
+  "home": false,
+  "kickoffISO": "2026-12-18T23:30:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "6:30 PM ET",
+  "venue": "Stony Brook Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 88-45 vs. Medgar Evers",
-     "body": "New Haven beat Medgar Evers 88-45 at home (Sun, Dec 6). That puts them at 6-5, 3rd in NEC by overall record.",
+     "tag": "new",
+     "title": "Loss, 60-63 vs. NJIT",
+     "body": "New Haven lost to NJIT 60-63 at home (Wed, Dec 9). That puts them at 6-6, T-3rd in NEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. NJIT",
-     "body": "Game 12: vs. NJIT (2-10), Wed, Dec 9 at 7:00 PM ET, Jeffery P. Hazell Athletics Center.",
+     "title": "Up next: at Stony Brook",
+     "body": "Game 13: at Stony Brook (8-2), Fri, Dec 18 at 6:30 PM ET, Stony Brook Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -146,18 +146,18 @@
    "me": false
   },
   {
-   "team": "New Haven Chargers",
-   "abbr": "NHVN",
-   "w": 6,
-   "l": 5,
-   "me": true
-  },
-  {
    "team": "Mercyhurst Lakers",
    "abbr": "MERC",
    "w": 6,
    "l": 6,
    "me": false
+  },
+  {
+   "team": "New Haven Chargers",
+   "abbr": "NHVN",
+   "w": 6,
+   "l": 6,
+   "me": true
   },
   {
    "team": "Stonehill Skyhawks",
@@ -313,8 +313,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "60-63"
   },
   {
    "wk": "13",
@@ -323,7 +323,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "6:30 PM ET"
+   "time": "6:30 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -478,31 +479,31 @@
   }
  ],
  "scouting": {
-  "title": "NJIT Highlanders",
+  "title": "Stony Brook Seawolves",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 7:00 PM ET · Jeffery P. Hazell Athletics Center"
+    "Fri, Dec 18 · 6:30 PM ET · Stony Brook Arena"
    ],
    [
     "Record",
-    "2-10 · 9th in Am. East by overall record"
+    "8-2 · 2nd in CAA by overall record"
    ],
    [
     "Last game",
-    "L 33-70 at Seton Hall"
+    "W 95-45 vs. SUNY-Canton"
    ],
    [
     "Streak",
-    "L1"
+    "W7"
    ],
    [
     "Offense",
-    "61.6 points per game (356th of 365)"
+    "75.7 points per game (218th of 365)"
    ],
    [
     "Defense",
-    "78.2 points allowed per game (298th of 365)"
+    "56.7 points allowed per game (2nd of 365)"
    ]
   ],
   "keys": [],
@@ -515,27 +516,27 @@
  },
  "teamStats": [
   {
-   "v": "67.3",
+   "v": "66.7",
    "k": "Points per game",
-   "rank": 329,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "740 points in 11 games"
-  },
-  {
-   "v": "63.5",
-   "k": "Points allowed per game",
-   "rank": 29,
+   "rank": 334,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "698 allowed"
+   "lowIsGood": false,
+   "d": "800 points in 12 games"
   },
   {
-   "v": "+42",
+   "v": "63.4",
+   "k": "Points allowed per game",
+   "rank": 27,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "761 allowed"
+  },
+  {
+   "v": "+39",
    "k": "Point differential",
-   "rank": 201,
+   "rank": 208,
    "of": 365,
    "tie": true,
    "lowIsGood": false

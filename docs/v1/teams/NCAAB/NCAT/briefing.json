@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T19:45:17Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 2:45 PM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "NCAT",
   "name": "North Carolina A&T Aggies",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-2",
+ "record": "7-3",
  "divisionPlace": "3rd in CAA by overall record",
- "streak": "W6",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "James Madison",
-  "opponentRecord": "6-4",
-  "home": true,
-  "kickoffISO": "2026-12-10T00:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Corbett Sports Center",
+  "week": "Game 11",
+  "opponent": "Furman",
+  "opponentRecord": "9-2",
+  "home": false,
+  "kickoffISO": "2026-12-12T21:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Timmons Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 72-41 at Maryland Eastern Shore",
-     "body": "North Carolina A&T beat Maryland Eastern Shore 72-41 on the road (Sat, Dec 5). That puts them at 7-2, 3rd in CAA by overall record.",
+     "tag": "new",
+     "title": "Loss, 65-78 vs. James Madison",
+     "body": "North Carolina A&T lost to James Madison 65-78 at home (Wed, Dec 9). That puts them at 7-3, 3rd in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. James Madison",
-     "body": "Game 10: vs. James Madison (6-4), Wed, Dec 9 at 7:00 PM ET, Corbett Sports Center.",
+     "title": "Up next: at Furman",
+     "body": "Game 11: at Furman (9-2), Sat, Dec 12 at 4:00 PM ET, Timmons Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -107,20 +107,20 @@
    "team": "North Carolina A&T Aggies",
    "abbr": "NCAT",
    "w": 7,
-   "l": 2,
+   "l": 3,
    "me": true
   },
   {
-   "team": "William & Mary Tribe",
-   "abbr": "WM",
+   "team": "Charleston Cougars",
+   "abbr": "COFC",
    "w": 7,
    "l": 4,
    "me": false
   },
   {
-   "team": "Charleston Cougars",
-   "abbr": "COFC",
-   "w": 6,
+   "team": "William & Mary Tribe",
+   "abbr": "WM",
+   "w": 7,
    "l": 4,
    "me": false
   },
@@ -279,8 +279,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "65-78"
   },
   {
    "wk": "11",
@@ -289,7 +289,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -455,31 +456,31 @@
   }
  ],
  "scouting": {
-  "title": "James Madison Dukes",
+  "title": "Furman Paladins",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 7:00 PM ET · Corbett Sports Center"
+    "Sat, Dec 12 · 4:00 PM ET · Timmons Arena"
    ],
    [
     "Record",
-    "6-4 · T-2nd in Sun Belt (0-0 conference)"
+    "9-2 · T-1st in SoCon (1-0 conference)"
    ],
    [
     "Last game",
-    "L 79-81 vs. Longwood"
+    "W 78-73 at UNC Greensboro"
    ],
    [
     "Streak",
-    "L2"
+    "W1"
    ],
    [
     "Offense",
-    "83.5 points per game (67th of 365)"
+    "86.0 points per game (40th of 365)"
    ],
    [
     "Defense",
-    "70.7 points allowed per game (147th of 365)"
+    "70.8 points allowed per game (151st of 365)"
    ]
   ],
   "keys": [],
@@ -492,27 +493,27 @@
  },
  "teamStats": [
   {
-   "v": "79.0",
+   "v": "77.6",
    "k": "Points per game",
-   "rank": 155,
+   "rank": 178,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "711 points in 9 games"
+   "d": "776 points in 10 games"
   },
   {
-   "v": "64.4",
+   "v": "65.8",
    "k": "Points allowed per game",
-   "rank": 36,
+   "rank": 51,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "580 allowed"
+   "d": "658 allowed"
   },
   {
-   "v": "+131",
+   "v": "+118",
    "k": "Point differential",
-   "rank": 76,
+   "rank": 94,
    "of": 365,
    "tie": true,
    "lowIsGood": false

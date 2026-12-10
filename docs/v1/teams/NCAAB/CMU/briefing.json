@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T19:45:17Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 2:45 PM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "CMU",
   "name": "Central Michigan Chippewas",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-5",
- "divisionPlace": "T-11th in MAC (0-2 conference)",
- "streak": "L5",
+ "record": "4-6",
+ "divisionPlace": "12th in MAC (0-3 conference)",
+ "streak": "L6",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Kent State",
-  "opponentRecord": "6-3",
-  "home": true,
-  "kickoffISO": "2026-12-10T00:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "7:00 PM ET",
-  "venue": "McGuirk Arena",
+  "week": "Game 11",
+  "opponent": "Eastern Michigan",
+  "opponentRecord": "6-4",
+  "home": false,
+  "kickoffISO": "2026-12-12T19:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Gervin GameAbove Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 77-91 vs. Ohio",
-     "body": "Central Michigan lost to Ohio 77-91 at home (Sat, Dec 5). That puts them at 4-5, T-11th in MAC (0-2 conference).",
+     "tag": "new",
+     "title": "Loss, 71-86 vs. Kent State",
+     "body": "Central Michigan lost to Kent State 71-86 at home (Wed, Dec 9). That puts them at 4-6, 12th in MAC (0-3 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Kent State",
-     "body": "Game 10: vs. Kent State (6-3), Wed, Dec 9 at 7:00 PM ET, McGuirk Arena.",
+     "title": "Up next: at Eastern Michigan",
+     "body": "Game 11: at Eastern Michigan (6-4), Sat, Dec 12 at 2:00 PM ET, Gervin GameAbove Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "2026-27 Men's Basketball Game Promotions Schedule Announced",
      "body": "MOUNT PLEASANT, Mich. – Central Michigan's 2026-27 Men's Basketball schedule features 15 games at McGuirk Arena, each with a promotional theme. Here is a look at the 2026-27 season's promotional schedule for the rest of the season:",
@@ -134,7 +134,7 @@
   {
    "team": "Kent State Golden Flashes",
    "abbr": "KENT",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
@@ -146,6 +146,13 @@
    "me": false
   },
   {
+   "team": "Toledo Rockets",
+   "abbr": "TOL",
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Miami (OH) RedHawks",
    "abbr": "MOH",
    "w": 1,
@@ -153,22 +160,15 @@
    "me": false
   },
   {
-   "team": "Western Michigan Broncos",
-   "abbr": "WMU",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Eastern Michigan Eagles",
-   "abbr": "EMU",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Ohio Bobcats",
    "abbr": "OHIO",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Massachusetts Minutemen",
+   "abbr": "MASS",
    "w": 1,
    "l": 1,
    "me": false
@@ -188,13 +188,6 @@
    "me": false
   },
   {
-   "team": "Toledo Rockets",
-   "abbr": "TOL",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Ball State Cardinals",
    "abbr": "BALL",
    "w": 1,
@@ -202,17 +195,24 @@
    "me": false
   },
   {
-   "team": "Massachusetts Minutemen",
-   "abbr": "MASS",
-   "w": 0,
-   "l": 1,
+   "team": "Western Michigan Broncos",
+   "abbr": "WMU",
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Eastern Michigan Eagles",
+   "abbr": "EMU",
+   "w": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Central Michigan Chippewas",
    "abbr": "CMU",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": true
   }
  ],
@@ -314,8 +314,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "71-86"
   },
   {
    "wk": "11",
@@ -324,7 +324,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -497,31 +498,31 @@
   }
  ],
  "scouting": {
-  "title": "Kent State Golden Flashes",
+  "title": "Eastern Michigan Eagles",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 7:00 PM ET · McGuirk Arena"
+    "Sat, Dec 12 · 2:00 PM ET · Gervin GameAbove Center"
    ],
    [
     "Record",
-    "6-3 · T-1st in MAC (2-0 conference)"
+    "6-4 · T-10th in MAC (1-2 conference)"
    ],
    [
     "Last game",
-    "W 72-56 at Toledo"
+    "L 67-80 at Toledo"
    ],
    [
     "Streak",
-    "W5"
+    "L2"
    ],
    [
     "Offense",
-    "77.0 points per game (192nd of 365)"
+    "73.3 points per game (258th of 365)"
    ],
    [
     "Defense",
-    "67.7 points allowed per game (85th of 365)"
+    "67.9 points allowed per game (91st of 365)"
    ]
   ],
   "keys": [],
@@ -534,27 +535,27 @@
  },
  "teamStats": [
   {
-   "v": "78.9",
+   "v": "78.1",
    "k": "Points per game",
-   "rank": 158,
+   "rank": 169,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "710 points in 9 games"
+   "d": "781 points in 10 games"
   },
   {
-   "v": "80.8",
+   "v": "81.3",
    "k": "Points allowed per game",
-   "rank": 334,
+   "rank": 337,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "727 allowed"
+   "d": "813 allowed"
   },
   {
-   "v": "-17",
+   "v": "-32",
    "k": "Point differential",
-   "rank": 274,
+   "rank": 286,
    "of": 365,
    "tie": true,
    "lowIsGood": false

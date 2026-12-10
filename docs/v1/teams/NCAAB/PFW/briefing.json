@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T19:45:17Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 2:45 PM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "PFW",
   "name": "Purdue Fort Wayne Mastodons",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
+ "record": "6-5",
  "divisionPlace": "T-9th in Horizon (0-2 conference)",
- "streak": "L2",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Xavier",
-  "opponentRecord": "7-3",
+  "week": "Game 12",
+  "opponent": "Buffalo",
+  "opponentRecord": "4-5",
   "home": false,
-  "kickoffISO": "2026-12-10T00:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Cintas Center",
+  "kickoffISO": "2026-12-12T19:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Alumni Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 67-68 vs. Cleveland State",
-     "body": "Purdue Fort Wayne lost to Cleveland State 67-68 at home (Sat, Dec 5). That puts them at 6-4, T-9th in Horizon (0-2 conference).",
+     "tag": "new",
+     "title": "Loss, 55-95 at Xavier",
+     "body": "Purdue Fort Wayne lost to Xavier 55-95 on the road (Wed, Dec 9). That puts them at 6-5, T-9th in Horizon (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Xavier",
-     "body": "Game 11: at Xavier (7-3), Wed, Dec 9 at 7:00 PM ET, Cintas Center.",
+     "title": "Up next: at Buffalo",
+     "body": "Game 12: at Buffalo (4-5), Sat, Dec 12 at 2:00 PM ET, Alumni Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Mastodon Men's Basketball Visits Xavier for Non-League Tilt",
      "body": "FORT WAYNE, Ind. - Purdue Fort Wayne men's basketball will hit the road to play at Xavier on Wednesday (Dec. 9) for a game at 7 p.m. in the Cintas Center.",
@@ -310,8 +310,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "55-95"
   },
   {
    "wk": "12",
@@ -320,7 +320,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -502,31 +503,31 @@
   }
  ],
  "scouting": {
-  "title": "Xavier Musketeers",
+  "title": "Buffalo Bulls",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 7:00 PM ET · Cintas Center"
+    "Sat, Dec 12 · 2:00 PM ET · Alumni Arena"
    ],
    [
     "Record",
-    "7-3 · T-5th in Big East by overall record"
+    "4-5 · T-4th in MAC (1-1 conference)"
    ],
    [
     "Last game",
-    "L 81-95 at Cincinnati"
+    "W 75-72 vs. Miami (OH)"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "83.0 points per game (76th of 365)"
+    "75.8 points per game (214th of 365)"
    ],
    [
     "Defense",
-    "70.2 points allowed per game (135th of 365)"
+    "70.8 points allowed per game (147th of 365)"
    ]
   ],
   "keys": [],
@@ -539,29 +540,29 @@
  },
  "teamStats": [
   {
-   "v": "79.3",
+   "v": "77.1",
    "k": "Points per game",
-   "rank": 149,
+   "rank": 189,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "793 points in 10 games"
+   "d": "848 points in 11 games"
   },
   {
-   "v": "71.9",
+   "v": "74.0",
    "k": "Points allowed per game",
-   "rank": 177,
+   "rank": 225,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "719 allowed"
+   "d": "814 allowed"
   },
   {
-   "v": "+74",
+   "v": "+34",
    "k": "Point differential",
-   "rank": 157,
+   "rank": 216,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

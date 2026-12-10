@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T19:45:17Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 2:45 PM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "KENT",
   "name": "Kent State Golden Flashes",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
- "divisionPlace": "T-1st in MAC (2-0 conference)",
- "streak": "W5",
+ "record": "7-3",
+ "divisionPlace": "T-1st in MAC (3-0 conference)",
+ "streak": "W6",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Central Michigan",
-  "opponentRecord": "4-5",
-  "home": false,
-  "kickoffISO": "2026-12-10T00:00:00Z",
-  "dateLabel": "Wed, Dec 9",
+  "week": "Game 11",
+  "opponent": "Massachusetts",
+  "opponentRecord": "5-4",
+  "home": true,
+  "kickoffISO": "2026-12-13T00:00:00Z",
+  "dateLabel": "Sat, Dec 12",
   "timeLabel": "7:00 PM ET",
-  "venue": "McGuirk Arena",
+  "venue": "M.A.C. Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 72-56 at Toledo",
-     "body": "Kent State beat Toledo 72-56 on the road (Sat, Dec 5). That puts them at 6-3, T-1st in MAC (2-0 conference).",
+     "tag": "new",
+     "title": "Win, 86-71 at Central Michigan",
+     "body": "Kent State beat Central Michigan 86-71 on the road (Wed, Dec 9). That puts them at 7-3, T-1st in MAC (3-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Central Michigan",
-     "body": "Game 10: at Central Michigan (4-5), Wed, Dec 9 at 7:00 PM ET, McGuirk Arena.",
+     "title": "Up next: vs. Massachusetts",
+     "body": "Game 11: vs. Massachusetts (5-4), Sat, Dec 12 at 7:00 PM ET, M.A.C. Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -134,7 +134,7 @@
   {
    "team": "Kent State Golden Flashes",
    "abbr": "KENT",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": true
   },
@@ -146,6 +146,13 @@
    "me": false
   },
   {
+   "team": "Toledo Rockets",
+   "abbr": "TOL",
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Miami (OH) RedHawks",
    "abbr": "MOH",
    "w": 1,
@@ -153,22 +160,15 @@
    "me": false
   },
   {
-   "team": "Western Michigan Broncos",
-   "abbr": "WMU",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Eastern Michigan Eagles",
-   "abbr": "EMU",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Ohio Bobcats",
    "abbr": "OHIO",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Massachusetts Minutemen",
+   "abbr": "MASS",
    "w": 1,
    "l": 1,
    "me": false
@@ -188,13 +188,6 @@
    "me": false
   },
   {
-   "team": "Toledo Rockets",
-   "abbr": "TOL",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Ball State Cardinals",
    "abbr": "BALL",
    "w": 1,
@@ -202,17 +195,24 @@
    "me": false
   },
   {
-   "team": "Massachusetts Minutemen",
-   "abbr": "MASS",
-   "w": 0,
-   "l": 1,
+   "team": "Western Michigan Broncos",
+   "abbr": "WMU",
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Eastern Michigan Eagles",
+   "abbr": "EMU",
+   "w": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Central Michigan Chippewas",
    "abbr": "CMU",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   }
  ],
@@ -314,8 +314,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "86-71"
   },
   {
    "wk": "11",
@@ -324,7 +324,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -483,31 +484,31 @@
   }
  ],
  "scouting": {
-  "title": "Central Michigan Chippewas",
+  "title": "Massachusetts Minutemen",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 7:00 PM ET · McGuirk Arena"
+    "Sat, Dec 12 · 7:00 PM ET · M.A.C. Center"
    ],
    [
     "Record",
-    "4-5 · T-11th in MAC (0-2 conference)"
+    "5-4 · T-4th in MAC (1-1 conference)"
    ],
    [
     "Last game",
-    "L 77-91 vs. Ohio"
+    "W 77-74 vs. Western Michigan"
    ],
    [
     "Streak",
-    "L5"
+    "W1"
    ],
    [
     "Offense",
-    "78.9 points per game (158th of 365)"
+    "68.8 points per game (316th of 365)"
    ],
    [
     "Defense",
-    "80.8 points allowed per game (334th of 365)"
+    "68.0 points allowed per game (93rd of 365)"
    ]
   ],
   "keys": [],
@@ -520,29 +521,29 @@
  },
  "teamStats": [
   {
-   "v": "77.0",
+   "v": "77.9",
    "k": "Points per game",
-   "rank": 192,
+   "rank": 174,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "693 points in 9 games"
+   "d": "779 points in 10 games"
   },
   {
-   "v": "67.7",
+   "v": "68.0",
    "k": "Points allowed per game",
-   "rank": 85,
+   "rank": 93,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "609 allowed"
+   "d": "680 allowed"
   },
   {
-   "v": "+84",
+   "v": "+99",
    "k": "Point differential",
-   "rank": 140,
+   "rank": 118,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

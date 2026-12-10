@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T16:35:42Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 11:35 AM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "DEN",
   "name": "Denver Pioneers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-7",
+ "record": "3-8",
  "divisionPlace": "10th in WCC by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Sam Houston",
-  "opponentRecord": "4-5",
-  "home": true,
-  "kickoffISO": "2026-12-09T21:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Hamilton Gymnasium",
+  "week": "Game 12",
+  "opponent": "UTSA",
+  "opponentRecord": "4-6",
+  "home": false,
+  "kickoffISO": "2026-12-11T17:00:00Z",
+  "dateLabel": "Fri, Dec 11",
+  "timeLabel": "12:00 PM ET",
+  "venue": "UTSA Convocation Center",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Win, 77-74 at Kansas City",
-     "body": "Denver beat Kansas City 77-74 on the road (Tue, Dec 8). That puts them at 3-7, 10th in WCC by overall record.",
+     "title": "Loss, 64-77 vs. Sam Houston",
+     "body": "Denver lost to Sam Houston 64-77 at home (Wed, Dec 9). That puts them at 3-8, 10th in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Sam Houston",
-     "body": "Game 11: vs. Sam Houston (4-5), Wed, Dec 9 at 4:00 PM ET, Hamilton Gymnasium.",
+     "title": "Up next: at UTSA",
+     "body": "Game 12: at UTSA (4-6), Fri, Dec 11 at 12:00 PM ET, UTSA Convocation Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Denver Falls to Sam Houston State",
+     "body": "KANSAS CITY, Mo. – The University of Denver men's basketball program dropped a 77-64 decision to Sam Houston State on Wednesday afternoon inside Municipal Auditorium.",
+     "sources": [
+      {
+       "name": "Denver athletics",
+       "url": "https://denverpioneers.com/news/2026/12/9/mens-basketball-denver-falls-to-sam-houston-state"
+      }
+     ],
+     "image": "https://denverpioneers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/21/Johnson_Carson_20261102_Wisconsin_DS__10_.jpg",
+     "published": "2026-12-09T23:06:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "Denver Makes Key Plays Down the Stretch in 77-74 Win at Kansas City",
      "body": "KANSAS CITY, Mo. – The University of Denver men's basketball program got 23 points apiece from its starting backcourt duo of Kam Martin and Carson Johnson, and the pair went 6-for-6 from the line in the final 17 seconds in Denver's 77-74 win over Kansas City on Tuesday night inside Municipal Auditorium.",
@@ -184,7 +198,7 @@
    "team": "Denver Pioneers",
    "abbr": "DEN",
    "w": 3,
-   "l": 7,
+   "l": 8,
    "me": true
   }
  ],
@@ -296,8 +310,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "64-77"
   },
   {
    "wk": "12",
@@ -306,7 +320,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Fri, Dec 11",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -473,31 +488,31 @@
   }
  ],
  "scouting": {
-  "title": "Sam Houston Bearkats",
+  "title": "UTSA Roadrunners",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 4:00 PM ET · Hamilton Gymnasium"
+    "Fri, Dec 11 · 12:00 PM ET · UTSA Convocation Center"
    ],
    [
     "Record",
-    "4-5 · 9th in CUSA by overall record"
+    "4-6 · T-12th in American by overall record"
    ],
    [
     "Last game",
-    "L 71-79 at Rice"
+    "L 46-103 at SMU"
    ],
    [
     "Streak",
-    "L1"
+    "L4"
    ],
    [
     "Offense",
-    "80.7 points per game (127th of 365)"
+    "72.2 points per game (278th of 365)"
    ],
    [
     "Defense",
-    "78.9 points allowed per game (305th of 365)"
+    "79.3 points allowed per game (314th of 365)"
    ]
   ],
   "keys": [],
@@ -510,29 +525,29 @@
  },
  "teamStats": [
   {
-   "v": "69.1",
+   "v": "68.6",
    "k": "Points per game",
-   "rank": 312,
+   "rank": 318,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "691 points in 10 games"
+   "d": "755 points in 11 games"
   },
   {
-   "v": "70.4",
+   "v": "71.0",
    "k": "Points allowed per game",
-   "rank": 137,
+   "rank": 157,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "704 allowed"
+   "d": "781 allowed"
   },
   {
-   "v": "-13",
+   "v": "-26",
    "k": "Point differential",
-   "rank": 272,
+   "rank": 281,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

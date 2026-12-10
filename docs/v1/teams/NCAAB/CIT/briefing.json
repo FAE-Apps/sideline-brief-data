@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T16:35:42Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 11:35 AM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "CIT",
   "name": "The Citadel Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-5",
+ "record": "5-6",
  "divisionPlace": "T-7th in SoCon (0-1 conference)",
- "streak": "L3",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Georgia Tech",
-  "opponentRecord": "6-4",
-  "home": false,
-  "kickoffISO": "2026-12-10T00:00:00Z",
-  "dateLabel": "Wed, Dec 9",
+  "week": "Game 12",
+  "opponent": "Toccoa Falls",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-17T00:00:00Z",
+  "dateLabel": "Wed, Dec 16",
   "timeLabel": "7:00 PM ET",
-  "venue": "McCamish Pavilion",
+  "venue": "McAlister Field House",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 48-69 at Western Carolina",
-     "body": "The Citadel lost to Western Carolina 48-69 on the road (Sat, Dec 5). That puts them at 5-5, T-7th in SoCon (0-1 conference).",
+     "tag": "new",
+     "title": "Loss, 62-71 at Georgia Tech",
+     "body": "The Citadel lost to Georgia Tech 62-71 on the road (Wed, Dec 9). That puts them at 5-6, T-7th in SoCon (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Georgia Tech",
-     "body": "Game 11: at Georgia Tech (6-4), Wed, Dec 9 at 7:00 PM ET, McCamish Pavilion.",
+     "title": "Up next: vs. Toccoa Falls",
+     "body": "Game 12: vs. Toccoa Falls, Wed, Dec 16 at 7:00 PM ET, McAlister Field House.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -289,8 +289,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "62-71"
   },
   {
    "wk": "12",
@@ -299,7 +299,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -466,67 +467,32 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "Georgia Tech Yellow Jackets",
-  "facts": [
-   [
-    "Game",
-    "Wed, Dec 9 · 7:00 PM ET · McCamish Pavilion"
-   ],
-   [
-    "Record",
-    "6-4 · 17th in ACC by overall record"
-   ],
-   [
-    "Last game",
-    "L 77-88 vs. Murray State"
-   ],
-   [
-    "Streak",
-    "L2"
-   ],
-   [
-    "Offense",
-    "84.0 points per game (62nd of 365)"
-   ],
-   [
-    "Defense",
-    "79.7 points allowed per game (322nd of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "77.4",
+   "v": "76.0",
    "k": "Points per game",
-   "rank": 183,
+   "rank": 210,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "774 points in 10 games"
+   "d": "836 points in 11 games"
   },
   {
    "v": "70.9",
    "k": "Points allowed per game",
-   "rank": 154,
+   "rank": 155,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "709 allowed"
+   "d": "780 allowed"
   },
   {
-   "v": "+65",
+   "v": "+56",
    "k": "Point differential",
-   "rank": 165,
+   "rank": 184,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T16:35:42Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 11:35 AM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "GAST",
   "name": "Georgia State Panthers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-6",
+ "record": "4-7",
  "divisionPlace": "1st in Sun Belt (1-0 conference)",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Kennesaw State",
-  "opponentRecord": "7-3",
+  "week": "Game 12",
+  "opponent": "Texas Southern",
+  "opponentRecord": "1-8",
   "home": true,
-  "kickoffISO": "2026-12-10T00:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-12T20:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "3:00 PM ET",
   "venue": "GSU Convocation Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 80-75 at UL Monroe",
-     "body": "Georgia State beat UL Monroe 80-75 on the road (Sat, Dec 5). That puts them at 4-6, 1st in Sun Belt (1-0 conference).",
+     "tag": "new",
+     "title": "Loss, 73-75 vs. Kennesaw State",
+     "body": "Georgia State lost to Kennesaw State 73-75 at home (Wed, Dec 9). That puts them at 4-7, 1st in Sun Belt (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Kennesaw State",
-     "body": "Game 11: vs. Kennesaw State (7-3), Wed, Dec 9 at 7:00 PM ET, GSU Convocation Center.",
+     "title": "Up next: vs. Texas Southern",
+     "body": "Game 12: vs. Texas Southern (1-8), Sat, Dec 12 at 3:00 PM ET, GSU Convocation Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -132,15 +132,15 @@
    "me": false
   },
   {
-   "team": "Louisiana Tech Bulldogs",
-   "abbr": "LT",
+   "team": "James Madison Dukes",
+   "abbr": "JMU",
    "w": 0,
    "l": 0,
    "me": false
   },
   {
-   "team": "James Madison Dukes",
-   "abbr": "JMU",
+   "team": "Louisiana Tech Bulldogs",
+   "abbr": "LT",
    "w": 0,
    "l": 0,
    "me": false
@@ -174,15 +174,15 @@
    "me": false
   },
   {
-   "team": "Troy Trojans",
-   "abbr": "TROY",
+   "team": "Georgia Southern Eagles",
+   "abbr": "GASO",
    "w": 0,
    "l": 0,
    "me": false
   },
   {
-   "team": "Georgia Southern Eagles",
-   "abbr": "GASO",
+   "team": "Troy Trojans",
+   "abbr": "TROY",
    "w": 0,
    "l": 0,
    "me": false
@@ -310,8 +310,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "73-75"
   },
   {
    "wk": "12",
@@ -320,7 +320,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -484,31 +485,31 @@
   }
  ],
  "scouting": {
-  "title": "Kennesaw State Owls",
+  "title": "Texas Southern Tigers",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 7:00 PM ET · GSU Convocation Center"
+    "Sat, Dec 12 · 3:00 PM ET · GSU Convocation Center"
    ],
    [
     "Record",
-    "7-3 · 1st in CUSA by overall record"
+    "1-8 · 7th in SWAC by overall record"
    ],
    [
     "Last game",
-    "W 84-66 at Austin Peay"
+    "L 68-96 at Xavier"
    ],
    [
     "Streak",
-    "W2"
+    "L6"
    ],
    [
     "Offense",
-    "85.6 points per game (45th of 365)"
+    "71.3 points per game (287th of 365)"
    ],
    [
     "Defense",
-    "69.8 points allowed per game (124th of 365)"
+    "90.3 points allowed per game (362nd of 365)"
    ]
   ],
   "keys": [],
@@ -521,27 +522,27 @@
  },
  "teamStats": [
   {
-   "v": "80.9",
+   "v": "80.2",
    "k": "Points per game",
-   "rank": 121,
+   "rank": 133,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "809 points in 10 games"
+   "d": "882 points in 11 games"
   },
   {
    "v": "74.6",
    "k": "Points allowed per game",
-   "rank": 235,
+   "rank": 237,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "746 allowed"
+   "d": "821 allowed"
   },
   {
-   "v": "+63",
+   "v": "+61",
    "k": "Point differential",
-   "rank": 170,
+   "rank": 171,
    "of": 365,
    "tie": true,
    "lowIsGood": false

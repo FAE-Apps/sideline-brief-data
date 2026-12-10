@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T16:35:42Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 11:35 AM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "COR",
   "name": "Cornell Big Red",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
- "divisionPlace": "T-3rd in Ivy by overall record",
- "streak": "W1",
+ "record": "8-4",
+ "divisionPlace": "T-1st in Ivy by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Bryant & Stratton-Syracuse",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-10T00:00:00Z",
-  "dateLabel": "Wed, Dec 9",
+  "week": "Game 13",
+  "opponent": "Monmouth",
+  "opponentRecord": "1-9",
+  "home": false,
+  "kickoffISO": "2026-12-22T00:00:00Z",
+  "dateLabel": "Mon, Dec 21",
   "timeLabel": "7:00 PM ET",
-  "venue": "Newman Arena",
+  "venue": "OceanFirst Bank Center",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Win, 89-70 vs. UAlbany",
-     "body": "Cornell beat UAlbany 89-70 at home (Tue, Dec 8). That puts them at 7-4, T-3rd in Ivy by overall record.",
+     "title": "Win, 99-82 vs. Bryant & Stratton-Syracuse",
+     "body": "Cornell beat Bryant & Stratton-Syracuse 99-82 at home (Wed, Dec 9). That puts them at 8-4, T-1st in Ivy by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bryant & Stratton-Syracuse",
-     "body": "Game 12: vs. Bryant & Stratton-Syracuse, Wed, Dec 9 at 7:00 PM ET, Newman Arena.",
+     "title": "Up next: at Monmouth",
+     "body": "Game 13: at Monmouth (1-9), Mon, Dec 21 at 7:00 PM ET, OceanFirst Bank Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Bench Lifts Men's Basketball To 89-70 Win Over UAlbany",
      "body": "ITHACA, N.Y. -- Cornell's bench scored 58 points as the Big Red men's basketball team topped UAlbany, 89-70, on Tuesday evening at Newman Arena. The Big Red won for the fifth time in six outings (7-4), while the Great Danes slipped to 4-8 with its sixth consecutive loss.",
@@ -110,20 +110,6 @@
      ],
      "image": "https://cornellbigred.com/common/controls/image_handler.aspx?thumb_prefix=rp_rss&image_path=/images/2026/12/3/BF8I6843.JPG",
      "published": "2026-12-03T18:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Seniors, Balanced Attack Spurs Men's Hoops To Fourth Straight Win",
-     "body": "BROOKLYN, N.Y. -- Seniors Kaspar Sepp and Jacob Beccles scored 17 points apiece to lead six Cornell players in double figures as the Big Red beat LIU 92-81 on Wednesday night at the Steinberg Wellness Center. Cornell (6-3) won its fourth straight contest, while the Sharks slipped to 1-8 on the year.",
-     "sources": [
-      {
-       "name": "Cornell athletics",
-       "url": "https://cornellbigred.com/news/2026/12/2/mens-basketball-seniors-balanced-attack-spurs-mens-hoops-to-fourth-straight-win.aspx"
-      }
-     ],
-     "image": "https://cornellbigred.com/common/controls/image_handler.aspx?thumb_prefix=rp_rss&image_path=/images/2026/12/2/BF8I6487.JPG",
-     "published": "2026-12-03T02:02:00Z"
     }
    ]
   }
@@ -148,7 +134,7 @@
   {
    "team": "Cornell Big Red",
    "abbr": "COR",
-   "w": 7,
+   "w": 8,
    "l": 4,
    "me": true
   },
@@ -162,7 +148,7 @@
   {
    "team": "Yale Bulldogs",
    "abbr": "YALE",
-   "w": 6,
+   "w": 7,
    "l": 5,
    "me": false
   },
@@ -176,7 +162,7 @@
   {
    "team": "Brown Bears",
    "abbr": "BRWN",
-   "w": 4,
+   "w": 5,
    "l": 8,
    "me": false
   },
@@ -306,8 +292,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "99-82"
   },
   {
    "wk": "13",
@@ -316,7 +302,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -460,32 +447,67 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Monmouth Hawks",
+  "facts": [
+   [
+    "Game",
+    "Mon, Dec 21 · 7:00 PM ET · OceanFirst Bank Center"
+   ],
+   [
+    "Record",
+    "1-9 · T-12th in CAA by overall record"
+   ],
+   [
+    "Last game",
+    "L 68-73 vs. La Salle"
+   ],
+   [
+    "Streak",
+    "L7"
+   ],
+   [
+    "Offense",
+    "64.8 points per game (344th of 365)"
+   ],
+   [
+    "Defense",
+    "77.4 points allowed per game (285th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "82.5",
+   "v": "83.9",
    "k": "Points per game",
-   "rank": 90,
+   "rank": 67,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "908 points in 11 games"
+   "d": "1007 points in 12 games"
   },
   {
-   "v": "73.6",
+   "v": "74.3",
    "k": "Points allowed per game",
-   "rank": 218,
+   "rank": 232,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "810 allowed"
+   "d": "892 allowed"
   },
   {
-   "v": "+98",
+   "v": "+115",
    "k": "Point differential",
-   "rank": 117,
+   "rank": 97,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

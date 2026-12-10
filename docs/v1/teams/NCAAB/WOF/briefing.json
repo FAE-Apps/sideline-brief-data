@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T16:35:42Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 11:35 AM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "WOF",
   "name": "Wofford Terriers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-6",
+ "record": "5-7",
  "divisionPlace": "T-7th in SoCon (0-1 conference)",
- "streak": "L3",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Georgia Southern",
-  "opponentRecord": "4-7",
+  "week": "Game 13",
+  "opponent": "Virginia-Lynchburg",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-09T23:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "6:00 PM ET",
+  "kickoffISO": "2026-12-12T18:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "1:00 PM ET",
   "venue": "Jerry Richardson Indoor Stadium",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 70-74 at Mercer",
-     "body": "Wofford lost to Mercer 70-74 on the road (Sat, Dec 5). That puts them at 5-6, T-7th in SoCon (0-1 conference).",
+     "tag": "new",
+     "title": "Loss, 71-76 vs. Georgia Southern",
+     "body": "Wofford lost to Georgia Southern 71-76 at home (Wed, Dec 9). That puts them at 5-7, T-7th in SoCon (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Georgia Southern",
-     "body": "Game 12: vs. Georgia Southern (4-7), Wed, Dec 9 at 6:00 PM ET, Jerry Richardson Indoor Stadium.",
+     "title": "Up next: vs. Virginia-Lynchburg",
+     "body": "Game 13: vs. Virginia-Lynchburg, Sat, Dec 12 at 1:00 PM ET, Jerry Richardson Indoor Stadium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -369,8 +369,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 9",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "71-76"
   },
   {
    "wk": "13",
@@ -379,7 +379,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 12",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -538,67 +539,32 @@
    "date": "Wed, Feb 24"
   }
  ],
- "scouting": {
-  "title": "Georgia Southern Eagles",
-  "facts": [
-   [
-    "Game",
-    "Wed, Dec 9 · 6:00 PM ET · Jerry Richardson Indoor Stadium"
-   ],
-   [
-    "Record",
-    "4-7 · T-2nd in Sun Belt (0-0 conference)"
-   ],
-   [
-    "Last game",
-    "W 103-62 vs. Johnson C Smith"
-   ],
-   [
-    "Streak",
-    "W1"
-   ],
-   [
-    "Offense",
-    "81.3 points per game (111th of 365)"
-   ],
-   [
-    "Defense",
-    "81.5 points allowed per game (338th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "82.8",
+   "v": "81.8",
    "k": "Points per game",
-   "rank": 88,
+   "rank": 108,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "911 points in 11 games"
+   "d": "982 points in 12 games"
   },
   {
-   "v": "82.6",
+   "v": "82.1",
    "k": "Points allowed per game",
-   "rank": 344,
+   "rank": 341,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "909 allowed"
+   "d": "985 allowed"
   },
   {
-   "v": "+2",
+   "v": "-3",
    "k": "Point differential",
-   "rank": 256,
+   "rank": 260,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T16:35:42Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 11:35 AM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "BRWN",
   "name": "Brown Bears",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-8",
+ "record": "5-8",
  "divisionPlace": "7th in Ivy by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Wheaton (MA)",
-  "opponentRecord": null,
+  "week": "Game 14",
+  "opponent": "Stony Brook",
+  "opponentRecord": "8-2",
   "home": true,
-  "kickoffISO": "2026-12-09T23:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "6:00 PM ET",
+  "kickoffISO": "2026-12-22T21:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "4:00 PM ET",
   "venue": "Pizzitola Sports Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 65-76 vs. Central Connecticut",
-     "body": "Brown lost to Central Connecticut 65-76 on a neutral site (Sun, Dec 6). That puts them at 4-8, 7th in Ivy by overall record.",
+     "tag": "new",
+     "title": "Win, 91-59 vs. Wheaton (MA)",
+     "body": "Brown beat Wheaton (MA) 91-59 at home (Wed, Dec 9). That puts them at 5-8, 7th in Ivy by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Wheaton (MA)",
-     "body": "Game 13: vs. Wheaton (MA), Wed, Dec 9 at 6:00 PM ET, Pizzitola Sports Center.",
+     "title": "Up next: vs. Stony Brook",
+     "body": "Game 14: vs. Stony Brook (8-2), Tue, Dec 22 at 4:00 PM ET, Pizzitola Sports Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Cuevas Scores 20 as Men’s Basketball Tops Wheaton, 91–59",
+     "body": "PROVIDENCE, R.I. - Ray Cuevas scored a game-high 20 points and went 4-for-4 from three-point range as the Brown men's basketball team defeated Wheaton, 91–59, on Wednesday night inside the Pizzitola Sports Center.",
+     "sources": [
+      {
+       "name": "Brown athletics",
+       "url": "https://brownbears.com/news/2026/12/9/mens-basketball-cuevas-scores-20-as-mens-basketball-tops-wheaton-91-59"
+      }
+     ],
+     "image": "https://brownbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/MBB_VS_JWU_11-24-2026_42_RAY_CUEVAS__17_.jpg",
+     "published": "2026-12-10T01:41:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -134,7 +148,7 @@
   {
    "team": "Cornell Big Red",
    "abbr": "COR",
-   "w": 7,
+   "w": 8,
    "l": 4,
    "me": false
   },
@@ -148,7 +162,7 @@
   {
    "team": "Yale Bulldogs",
    "abbr": "YALE",
-   "w": 6,
+   "w": 7,
    "l": 5,
    "me": false
   },
@@ -162,7 +176,7 @@
   {
    "team": "Brown Bears",
    "abbr": "BRWN",
-   "w": 4,
+   "w": 5,
    "l": 8,
    "me": true
   },
@@ -302,8 +316,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 9",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "91-59"
   },
   {
    "wk": "14",
@@ -312,7 +326,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -447,30 +462,65 @@
    "time": "7:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Stony Brook Seawolves",
+  "facts": [
+   [
+    "Game",
+    "Tue, Dec 22 · 4:00 PM ET · Pizzitola Sports Center"
+   ],
+   [
+    "Record",
+    "8-2 · 2nd in CAA by overall record"
+   ],
+   [
+    "Last game",
+    "W 95-45 vs. SUNY-Canton"
+   ],
+   [
+    "Streak",
+    "W7"
+   ],
+   [
+    "Offense",
+    "75.7 points per game (218th of 365)"
+   ],
+   [
+    "Defense",
+    "56.7 points allowed per game (2nd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "71.0",
+   "v": "72.5",
    "k": "Points per game",
-   "rank": 290,
+   "rank": 271,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "852 points in 12 games"
+   "d": "943 points in 13 games"
   },
   {
-   "v": "70.9",
+   "v": "70.0",
    "k": "Points allowed per game",
-   "rank": 158,
+   "rank": 132,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "851 allowed"
+   "d": "910 allowed"
   },
   {
-   "v": "+1",
+   "v": "+33",
    "k": "Point differential",
-   "rank": 257,
+   "rank": 218,
    "of": 365,
    "tie": false,
    "lowIsGood": false

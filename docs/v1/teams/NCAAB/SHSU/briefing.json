@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T16:35:42Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 11:35 AM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "SHSU",
   "name": "Sam Houston Bearkats",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-5",
- "divisionPlace": "9th in CUSA by overall record",
- "streak": "L1",
+ "record": "5-5",
+ "divisionPlace": "8th in CUSA by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Denver",
-  "opponentRecord": "3-7",
+  "week": "Game 11",
+  "opponent": "Nevada",
+  "opponentRecord": "7-2",
   "home": false,
-  "kickoffISO": "2026-12-09T21:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Hamilton Gymnasium",
+  "kickoffISO": "2026-12-13T03:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "10:00 PM ET",
+  "venue": "Lawlor Events Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 71-79 at Rice",
-     "body": "Sam Houston lost to Rice 71-79 on the road (Fri, Dec 4). That puts them at 4-5, 9th in CUSA by overall record.",
+     "tag": "new",
+     "title": "Win, 77-64 at Denver",
+     "body": "Sam Houston beat Denver 77-64 on the road (Wed, Dec 9). That puts them at 5-5, 8th in CUSA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Denver",
-     "body": "Game 10: at Denver (3-7), Wed, Dec 9 at 4:00 PM ET, Hamilton Gymnasium.",
+     "title": "Up next: at Nevada",
+     "body": "Game 11: at Nevada (7-2), Sat, Dec 12 at 10:00 PM ET, Lawlor Events Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Kats put away Pioneers in second half",
+     "body": "KANSAS CITY, Mo. — Sam Houston mashed the gas pedal in the second half to coast to a 77-64 victory over Denver at the Fountain City Happy Hour Classic on Wednesday at Municipal Auditorium.",
+     "sources": [
+      {
+       "name": "Sam Houston athletics",
+       "url": "https://gobearkats.com/news/2026/12/9/mens-basketball-kats-put-away-pioneers-in-second-half"
+      }
+     ],
+     "image": "https://gobearkats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/_DSC0305_KEHFU.jpg",
+     "published": "2026-12-09T23:27:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://gobearkats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/17/Sam_Houston_Shot_.jpg",
      "published": "2026-11-18T03:43:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "No. 3 Illini hold off upset-minded Bearkats",
-     "body": "CHAMPAIGN, Ill. — Sam Houston gave No. 3 Illinois all it could handle for much of the game, but the Illini widened the gap late to come away with a 108-86 victory Friday evening at the State Farm Center.",
-     "sources": [
-      {
-       "name": "Sam Houston athletics",
-       "url": "https://gobearkats.com/news/2026/11/13/mens-basketball-no-3-illini-hold-off-upset-minded-bearkats"
-      }
-     ],
-     "image": "https://gobearkats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/13/114A2136.jpg",
-     "published": "2026-11-14T02:14:00Z"
     }
    ]
   }
@@ -176,7 +176,7 @@
   {
    "team": "Kennesaw State Owls",
    "abbr": "KENN",
-   "w": 7,
+   "w": 8,
    "l": 3,
    "me": false
   },
@@ -223,18 +223,18 @@
    "me": false
   },
   {
+   "team": "Sam Houston Bearkats",
+   "abbr": "SHSU",
+   "w": 5,
+   "l": 5,
+   "me": true
+  },
+  {
    "team": "Jacksonville State Gamecocks",
    "abbr": "JVST",
    "w": 5,
    "l": 6,
    "me": false
-  },
-  {
-   "team": "Sam Houston Bearkats",
-   "abbr": "SHSU",
-   "w": 4,
-   "l": 5,
-   "me": true
   },
   {
    "team": "New Mexico State Aggies",
@@ -342,8 +342,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "77-64"
   },
   {
    "wk": "11",
@@ -352,7 +352,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -530,31 +531,31 @@
   }
  ],
  "scouting": {
-  "title": "Denver Pioneers",
+  "title": "Nevada Wolf Pack",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 4:00 PM ET · Hamilton Gymnasium"
+    "Sat, Dec 12 · 10:00 PM ET · Lawlor Events Center"
    ],
    [
     "Record",
-    "3-7 · 10th in WCC by overall record"
+    "7-2 · 3rd in Mountain West by overall record"
    ],
    [
     "Last game",
-    "W 77-74 at Kansas City"
+    "W 79-64 vs. Pacific"
    ],
    [
     "Streak",
-    "W1"
+    "W5"
    ],
    [
     "Offense",
-    "69.1 points per game (312th of 365)"
+    "81.0 points per game (117th of 365)"
    ],
    [
     "Defense",
-    "70.4 points allowed per game (137th of 365)"
+    "67.8 points allowed per game (88th of 365)"
    ]
   ],
   "keys": [],
@@ -567,29 +568,29 @@
  },
  "teamStats": [
   {
-   "v": "80.7",
+   "v": "80.3",
    "k": "Points per game",
-   "rank": 127,
+   "rank": 128,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "726 points in 9 games"
+   "d": "803 points in 10 games"
   },
   {
-   "v": "78.9",
+   "v": "77.4",
    "k": "Points allowed per game",
-   "rank": 305,
+   "rank": 285,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "710 allowed"
+   "d": "774 allowed"
   },
   {
-   "v": "+16",
+   "v": "+29",
    "k": "Point differential",
-   "rank": 230,
+   "rank": 219,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T08:40:03Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "GT",
   "name": "Georgia Tech Yellow Jackets",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
- "divisionPlace": "17th in ACC by overall record",
- "streak": "L2",
+ "record": "7-4",
+ "divisionPlace": "T-16th in ACC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "The Citadel",
-  "opponentRecord": "5-5",
-  "home": true,
-  "kickoffISO": "2026-12-10T00:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "7:00 PM ET",
-  "venue": "McCamish Pavilion",
-  "note": null
+  "week": "Game 12",
+  "opponent": "No. 9 Florida",
+  "opponentRecord": "8-2",
+  "home": false,
+  "kickoffISO": "2026-12-12T17:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "12:00 PM ET",
+  "venue": "Kia Center",
+  "note": "Neutral site"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 77-88 vs. Murray State",
-     "body": "Georgia Tech lost to Murray State 77-88 on a neutral site (Sun, Dec 6). That puts them at 6-4, 17th in ACC by overall record.",
+     "tag": "new",
+     "title": "Win, 71-62 vs. The Citadel",
+     "body": "Georgia Tech beat The Citadel 71-62 at home (Wed, Dec 9). That puts them at 7-4, T-16th in ACC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. The Citadel",
-     "body": "Game 11: vs. The Citadel (5-5), Wed, Dec 9 at 7:00 PM ET, McCamish Pavilion.",
+     "title": "Up next: vs. Florida",
+     "body": "Game 12: vs. No. 9 Florida (8-2), Sat, Dec 12 at 12:00 PM ET, Kia Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,15 +57,15 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Pittsburgh Panthers",
-   "abbr": "PITT",
+   "team": "Virginia Cavaliers",
+   "abbr": "UVA",
    "w": 10,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
-   "team": "Virginia Cavaliers",
-   "abbr": "UVA",
+   "team": "Pittsburgh Panthers",
+   "abbr": "PITT",
    "w": 10,
    "l": 1,
    "me": false
@@ -171,7 +171,7 @@
   {
    "team": "Georgia Tech Yellow Jackets",
    "abbr": "GT",
-   "w": 6,
+   "w": 7,
    "l": 4,
    "me": true
   },
@@ -291,8 +291,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "71-62"
   },
   {
    "wk": "12",
@@ -301,7 +301,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -484,31 +485,35 @@
   }
  ],
  "scouting": {
-  "title": "The Citadel Bulldogs",
+  "title": "Florida Gators",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 7:00 PM ET · McCamish Pavilion"
+    "Sat, Dec 12 · 12:00 PM ET · Kia Center"
    ],
    [
     "Record",
-    "5-5 · T-7th in SoCon (0-1 conference)"
+    "8-2 · T-7th in SEC by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 9 in the AP Top 25"
    ],
    [
     "Last game",
-    "L 48-69 at Western Carolina"
+    "W 87-47 vs. Vermont"
    ],
    [
     "Streak",
-    "L3"
+    "W1"
    ],
    [
     "Offense",
-    "77.4 points per game (183rd of 365)"
+    "80.2 points per game (131st of 365)"
    ],
    [
     "Defense",
-    "70.9 points allowed per game (154th of 365)"
+    "67.4 points allowed per game (72nd of 365)"
    ]
   ],
   "keys": [],
@@ -521,29 +526,29 @@
  },
  "teamStats": [
   {
-   "v": "84.0",
+   "v": "82.8",
    "k": "Points per game",
-   "rank": 62,
+   "rank": 91,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "840 points in 10 games"
+   "d": "911 points in 11 games"
   },
   {
-   "v": "79.7",
+   "v": "78.1",
    "k": "Points allowed per game",
-   "rank": 322,
+   "rank": 300,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "797 allowed"
+   "d": "859 allowed"
   },
   {
-   "v": "+43",
+   "v": "+52",
    "k": "Point differential",
-   "rank": 200,
+   "rank": 192,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

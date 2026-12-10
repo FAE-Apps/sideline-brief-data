@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T19:45:17Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 2:45 PM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "TOL",
   "name": "Toledo Rockets",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-5",
- "divisionPlace": "T-3rd in MAC (1-1 conference)",
- "streak": "L1",
+ "record": "5-5",
+ "divisionPlace": "3rd in MAC (2-1 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Eastern Michigan",
-  "opponentRecord": "6-3",
-  "home": true,
-  "kickoffISO": "2026-12-10T00:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Savage Arena",
+  "week": "Game 11",
+  "opponent": "Western Michigan",
+  "opponentRecord": "7-3",
+  "home": false,
+  "kickoffISO": "2026-12-12T19:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "2:00 PM ET",
+  "venue": "University Arena (MI)",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 56-72 vs. Kent State",
-     "body": "Toledo lost to Kent State 56-72 at home (Sat, Dec 5). That puts them at 4-5, T-3rd in MAC (1-1 conference).",
+     "tag": "new",
+     "title": "Win, 80-67 vs. Eastern Michigan",
+     "body": "Toledo beat Eastern Michigan 80-67 at home (Wed, Dec 9). That puts them at 5-5, 3rd in MAC (2-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Eastern Michigan",
-     "body": "Game 10: vs. Eastern Michigan (6-3), Wed, Dec 9 at 7:00 PM ET, Savage Arena.",
+     "title": "Up next: at Western Michigan",
+     "body": "Game 11: at Western Michigan (7-3), Sat, Dec 12 at 2:00 PM ET, University Arena (MI).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -120,7 +120,7 @@
   {
    "team": "Kent State Golden Flashes",
    "abbr": "KENT",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
@@ -132,6 +132,13 @@
    "me": false
   },
   {
+   "team": "Toledo Rockets",
+   "abbr": "TOL",
+   "w": 2,
+   "l": 1,
+   "me": true
+  },
+  {
    "team": "Miami (OH) RedHawks",
    "abbr": "MOH",
    "w": 1,
@@ -139,22 +146,15 @@
    "me": false
   },
   {
-   "team": "Western Michigan Broncos",
-   "abbr": "WMU",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Eastern Michigan Eagles",
-   "abbr": "EMU",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Ohio Bobcats",
    "abbr": "OHIO",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Massachusetts Minutemen",
+   "abbr": "MASS",
    "w": 1,
    "l": 1,
    "me": false
@@ -174,13 +174,6 @@
    "me": false
   },
   {
-   "team": "Toledo Rockets",
-   "abbr": "TOL",
-   "w": 1,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Ball State Cardinals",
    "abbr": "BALL",
    "w": 1,
@@ -188,17 +181,24 @@
    "me": false
   },
   {
-   "team": "Massachusetts Minutemen",
-   "abbr": "MASS",
-   "w": 0,
-   "l": 1,
+   "team": "Western Michigan Broncos",
+   "abbr": "WMU",
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Eastern Michigan Eagles",
+   "abbr": "EMU",
+   "w": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Central Michigan Chippewas",
    "abbr": "CMU",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   }
  ],
@@ -300,8 +300,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "80-67"
   },
   {
    "wk": "11",
@@ -310,7 +310,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -479,31 +480,31 @@
   }
  ],
  "scouting": {
-  "title": "Eastern Michigan Eagles",
+  "title": "Western Michigan Broncos",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 7:00 PM ET · Savage Arena"
+    "Sat, Dec 12 · 2:00 PM ET · University Arena (MI)"
    ],
    [
     "Record",
-    "6-3 · T-3rd in MAC (1-1 conference)"
+    "7-3 · T-10th in MAC (1-2 conference)"
    ],
    [
     "Last game",
-    "L 83-87 at Ball State"
+    "L 74-77 at Massachusetts"
    ],
    [
     "Streak",
-    "L1"
+    "L2"
    ],
    [
     "Offense",
-    "74.0 points per game (250th of 365)"
+    "78.6 points per game (161st of 365)"
    ],
    [
     "Defense",
-    "66.6 points allowed per game (59th of 365)"
+    "64.6 points allowed per game (35th of 365)"
    ]
   ],
   "keys": [],
@@ -516,27 +517,27 @@
  },
  "teamStats": [
   {
-   "v": "72.6",
+   "v": "73.3",
    "k": "Points per game",
-   "rank": 270,
+   "rank": 258,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "653 points in 9 games"
+   "d": "733 points in 10 games"
   },
   {
-   "v": "76.7",
+   "v": "75.7",
    "k": "Points allowed per game",
-   "rank": 272,
+   "rank": 259,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "690 allowed"
+   "d": "757 allowed"
   },
   {
-   "v": "-37",
+   "v": "-24",
    "k": "Point differential",
-   "rank": 292,
+   "rank": 280,
    "of": 365,
    "tie": false,
    "lowIsGood": false

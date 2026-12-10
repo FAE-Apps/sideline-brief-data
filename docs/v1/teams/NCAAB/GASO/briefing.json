@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T19:45:17Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 2:45 PM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "GASO",
   "name": "Georgia Southern Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-7",
+ "record": "5-7",
  "divisionPlace": "T-2nd in Sun Belt (0-0 conference)",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Wofford",
-  "opponentRecord": "5-6",
-  "home": false,
-  "kickoffISO": "2026-12-09T23:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Jerry Richardson Indoor Stadium",
+  "week": "Game 13",
+  "opponent": "UNC Wilmington",
+  "opponentRecord": "10-1",
+  "home": true,
+  "kickoffISO": "2026-12-12T22:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Jack and Ruth Ann Hill Convocation Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 103-62 vs. Johnson C Smith",
-     "body": "Georgia Southern beat Johnson C Smith 103-62 at home (Sat, Dec 5). That puts them at 4-7, T-2nd in Sun Belt (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 76-71 at Wofford",
+     "body": "Georgia Southern beat Wofford 76-71 on the road (Wed, Dec 9). That puts them at 5-7, T-2nd in Sun Belt (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Wofford",
-     "body": "Game 12: at Wofford (5-6), Wed, Dec 9 at 6:00 PM ET, Jerry Richardson Indoor Stadium.",
+     "title": "Up next: vs. UNC Wilmington",
+     "body": "Game 13: vs. UNC Wilmington (10-1), Sat, Dec 12 at 5:00 PM ET, Jack and Ruth Ann Hill Convocation Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Strong Second Half Lifts Eagles Over Wofford Wednesday",
+     "body": "Georgia Southern (5-7) used a 13-0 second-half run and defeated Wofford (5-7) 76-71 on Wednesday night. Georgia Southern converted 19 Wofford turnovers into 18 points and committed only three turnovers.",
+     "sources": [
+      {
+       "name": "Georgia Southern athletics",
+       "url": "https://gseagles.com/news/2026/12/9/mens-basketball-strong-second-half-lifts-eagles-over-wofford-wednesday"
+      }
+     ],
+     "image": "https://gseagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/AJS08401.jpg",
+     "published": "2026-12-10T01:45:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -146,15 +160,15 @@
    "me": false
   },
   {
-   "team": "Louisiana Tech Bulldogs",
-   "abbr": "LT",
+   "team": "James Madison Dukes",
+   "abbr": "JMU",
    "w": 0,
    "l": 0,
    "me": false
   },
   {
-   "team": "James Madison Dukes",
-   "abbr": "JMU",
+   "team": "Louisiana Tech Bulldogs",
+   "abbr": "LT",
    "w": 0,
    "l": 0,
    "me": false
@@ -188,18 +202,18 @@
    "me": false
   },
   {
-   "team": "Troy Trojans",
-   "abbr": "TROY",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Georgia Southern Eagles",
    "abbr": "GASO",
    "w": 0,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "Troy Trojans",
+   "abbr": "TROY",
+   "w": 0,
+   "l": 0,
+   "me": false
   },
   {
    "team": "Louisiana Ragin' Cajuns",
@@ -334,8 +348,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 9",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "76-71"
   },
   {
    "wk": "13",
@@ -344,7 +358,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 12",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -500,31 +515,31 @@
   }
  ],
  "scouting": {
-  "title": "Wofford Terriers",
+  "title": "UNC Wilmington Seahawks",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 6:00 PM ET · Jerry Richardson Indoor Stadium"
+    "Sat, Dec 12 · 5:00 PM ET · Jack and Ruth Ann Hill Convocation Center"
    ],
    [
     "Record",
-    "5-6 · T-7th in SoCon (0-1 conference)"
+    "10-1 · 1st in CAA by overall record"
    ],
    [
     "Last game",
-    "L 70-74 at Mercer"
+    "W 87-77 vs. Valparaiso"
    ],
    [
     "Streak",
-    "L3"
+    "W6"
    ],
    [
     "Offense",
-    "82.8 points per game (88th of 365)"
+    "89.4 points per game (16th of 365)"
    ],
    [
     "Defense",
-    "82.6 points allowed per game (344th of 365)"
+    "74.9 points allowed per game (243rd of 365)"
    ]
   ],
   "keys": [],
@@ -537,29 +552,29 @@
  },
  "teamStats": [
   {
-   "v": "81.3",
+   "v": "80.8",
    "k": "Points per game",
-   "rank": 111,
+   "rank": 122,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "894 points in 11 games"
+   "d": "970 points in 12 games"
   },
   {
-   "v": "81.5",
+   "v": "80.7",
    "k": "Points allowed per game",
-   "rank": 338,
+   "rank": 334,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "897 allowed"
+   "d": "968 allowed"
   },
   {
-   "v": "-3",
+   "v": "+2",
    "k": "Point differential",
-   "rank": 258,
+   "rank": 259,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

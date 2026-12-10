@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T19:45:17Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 2:45 PM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "JMU",
   "name": "James Madison Dukes",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
+ "record": "7-4",
  "divisionPlace": "T-2nd in Sun Belt (0-0 conference)",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "North Carolina A&T",
-  "opponentRecord": "7-2",
-  "home": false,
-  "kickoffISO": "2026-12-10T00:00:00Z",
-  "dateLabel": "Wed, Dec 9",
+  "week": "Game 12",
+  "opponent": "Georgia State",
+  "opponentRecord": "4-7",
+  "home": true,
+  "kickoffISO": "2026-12-17T00:00:00Z",
+  "dateLabel": "Wed, Dec 16",
   "timeLabel": "7:00 PM ET",
-  "venue": "Corbett Sports Center",
+  "venue": "Atlantic Union Bank Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 79-81 vs. Longwood",
-     "body": "James Madison lost to Longwood 79-81 at home (Sun, Dec 6). That puts them at 6-4, T-2nd in Sun Belt (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 78-65 at North Carolina A&T",
+     "body": "James Madison beat North Carolina A&T 78-65 on the road (Wed, Dec 9). That puts them at 7-4, T-2nd in Sun Belt (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at North Carolina A&T",
-     "body": "Game 11: at North Carolina A&T (7-2), Wed, Dec 9 at 7:00 PM ET, Corbett Sports Center.",
+     "title": "Up next: vs. Georgia State",
+     "body": "Game 12: vs. Georgia State (4-7), Wed, Dec 16 at 7:00 PM ET, Atlantic Union Bank Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -146,18 +146,18 @@
    "me": false
   },
   {
-   "team": "Louisiana Tech Bulldogs",
-   "abbr": "LT",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "James Madison Dukes",
    "abbr": "JMU",
    "w": 0,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "Louisiana Tech Bulldogs",
+   "abbr": "LT",
+   "w": 0,
+   "l": 0,
+   "me": false
   },
   {
    "team": "South Alabama Jaguars",
@@ -188,15 +188,15 @@
    "me": false
   },
   {
-   "team": "Troy Trojans",
-   "abbr": "TROY",
+   "team": "Georgia Southern Eagles",
+   "abbr": "GASO",
    "w": 0,
    "l": 0,
    "me": false
   },
   {
-   "team": "Georgia Southern Eagles",
-   "abbr": "GASO",
+   "team": "Troy Trojans",
+   "abbr": "TROY",
    "w": 0,
    "l": 0,
    "me": false
@@ -324,8 +324,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "78-65"
   },
   {
    "wk": "12",
@@ -334,7 +334,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -507,31 +508,31 @@
   }
  ],
  "scouting": {
-  "title": "North Carolina A&T Aggies",
+  "title": "Georgia State Panthers",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 7:00 PM ET · Corbett Sports Center"
+    "Wed, Dec 16 · 7:00 PM ET · Atlantic Union Bank Center"
    ],
    [
     "Record",
-    "7-2 · 3rd in CAA by overall record"
+    "4-7 · 1st in Sun Belt (1-0 conference)"
    ],
    [
     "Last game",
-    "W 72-41 at Maryland Eastern Shore"
+    "L 73-75 vs. Kennesaw State"
    ],
    [
     "Streak",
-    "W6"
+    "L1"
    ],
    [
     "Offense",
-    "79.0 points per game (155th of 365)"
+    "80.2 points per game (133rd of 365)"
    ],
    [
     "Defense",
-    "64.4 points allowed per game (36th of 365)"
+    "74.6 points allowed per game (237th of 365)"
    ]
   ],
   "keys": [],
@@ -544,29 +545,29 @@
  },
  "teamStats": [
   {
-   "v": "83.5",
+   "v": "83.0",
    "k": "Points per game",
-   "rank": 67,
+   "rank": 78,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "835 points in 10 games"
+   "d": "913 points in 11 games"
   },
   {
-   "v": "70.7",
+   "v": "70.2",
    "k": "Points allowed per game",
-   "rank": 147,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "707 allowed"
-  },
-  {
-   "v": "+128",
-   "k": "Point differential",
-   "rank": 79,
+   "rank": 137,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "772 allowed"
+  },
+  {
+   "v": "+141",
+   "k": "Point differential",
+   "rank": 64,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

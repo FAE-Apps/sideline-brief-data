@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T19:45:17Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 2:45 PM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "NORF",
   "name": "Norfolk State Spartans",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-9",
- "divisionPlace": "6th in MEAC by overall record",
- "streak": "L1",
+ "record": "4-9",
+ "divisionPlace": "5th in MEAC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Apprentice School",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-10T00:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Joseph G. Echols Hall",
+  "week": "Game 14",
+  "opponent": "Hampton",
+  "opponentRecord": "1-9",
+  "home": false,
+  "kickoffISO": "2026-12-12T21:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Convocation Center (VA)",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 72-84 at Campbell",
-     "body": "Norfolk State lost to Campbell 72-84 on the road (Sat, Dec 5). That puts them at 3-9, 6th in MEAC by overall record.",
+     "tag": "new",
+     "title": "Win, 92-47 vs. Apprentice School",
+     "body": "Norfolk State beat Apprentice School 92-47 at home (Wed, Dec 9). That puts them at 4-9, 5th in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Apprentice School",
-     "body": "Game 13: vs. Apprentice School, Wed, Dec 9 at 7:00 PM ET, Joseph G. Echols Hall.",
+     "title": "Up next: at Hampton",
+     "body": "Game 14: at Hampton (1-9), Sat, Dec 12 at 4:00 PM ET, Convocation Center (VA).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Norfolk State Men’s Basketball Set to Face Apprentice",
      "body": "NORFOLK, Va. – The Norfolk State men's basketball team (3-9) returns home to face Apprentice (4-6) on Wednesday, Dec. 9 at 7 p.m. at Joseph G. Echols Memorial Hall.",
@@ -70,7 +70,7 @@
      "published": "2026-12-08T22:20:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Norfolk State Men’s Basketball Hosts Ugly Christmas Sweater Night on Wednesday",
      "body": "NORFOLK, Va. — The Norfolk State men's basketball team returns to Joseph G. Echols Memorial Hall on Wednesday, Dec. 9, to host Apprentice in a special holiday-themed matchup. The Spartans will celebrate Ugly Christmas Sweater Night and host a toy drive, with tip-off set for 7 p.m.",
@@ -174,18 +174,18 @@
    "me": false
   },
   {
+   "team": "Norfolk State Spartans",
+   "abbr": "NORF",
+   "w": 4,
+   "l": 9,
+   "me": true
+  },
+  {
    "team": "North Carolina Central Eagles",
    "abbr": "NCCU",
    "w": 3,
    "l": 8,
    "me": false
-  },
-  {
-   "team": "Norfolk State Spartans",
-   "abbr": "NORF",
-   "w": 3,
-   "l": 9,
-   "me": true
   },
   {
    "team": "Coppin State Eagles",
@@ -330,8 +330,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "92-47"
   },
   {
    "wk": "14",
@@ -340,7 +340,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 12",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -504,30 +505,65 @@
    "time": "8:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Hampton Pirates",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 12 · 4:00 PM ET · Convocation Center (VA)"
+   ],
+   [
+    "Record",
+    "1-9 · T-12th in CAA by overall record"
+   ],
+   [
+    "Last game",
+    "L 64-106 at Wake Forest"
+   ],
+   [
+    "Streak",
+    "L7"
+   ],
+   [
+    "Offense",
+    "59.2 points per game (362nd of 365)"
+   ],
+   [
+    "Defense",
+    "72.9 points allowed per game (201st of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "64.9",
+   "v": "67.0",
    "k": "Points per game",
-   "rank": 342,
+   "rank": 331,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "779 points in 12 games"
+   "d": "871 points in 13 games"
   },
   {
-   "v": "77.6",
+   "v": "75.2",
    "k": "Points allowed per game",
-   "rank": 289,
+   "rank": 251,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "931 allowed"
+   "d": "978 allowed"
   },
   {
-   "v": "-152",
+   "v": "-107",
    "k": "Point differential",
-   "rank": 349,
+   "rank": 341,
    "of": 365,
    "tie": true,
    "lowIsGood": false

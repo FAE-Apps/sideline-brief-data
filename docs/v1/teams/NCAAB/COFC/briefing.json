@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T16:35:42Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 11:35 AM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "COFC",
   "name": "Charleston Cougars",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
- "divisionPlace": "T-5th in CAA by overall record",
- "streak": "L2",
+ "record": "7-4",
+ "divisionPlace": "T-4th in CAA by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Voorhees",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-10T00:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "7:00 PM ET",
-  "venue": "TD Arena",
+  "week": "Game 12",
+  "opponent": "Belmont",
+  "opponentRecord": "7-4",
+  "home": false,
+  "kickoffISO": "2026-12-15T00:30:00Z",
+  "dateLabel": "Mon, Dec 14",
+  "timeLabel": "7:30 PM ET",
+  "venue": "Curb Event Center Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 79-98 vs. Davidson",
-     "body": "Charleston lost to Davidson 79-98 at home (Sun, Dec 6). That puts them at 6-4, T-5th in CAA by overall record.",
+     "tag": "new",
+     "title": "Win, 126-65 vs. Voorhees",
+     "body": "Charleston beat Voorhees 126-65 at home (Wed, Dec 9). That puts them at 7-4, T-4th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Voorhees",
-     "body": "Game 11: vs. Voorhees, Wed, Dec 9 at 7:00 PM ET, TD Arena.",
+     "title": "Up next: at Belmont",
+     "body": "Game 12: at Belmont (7-4), Mon, Dec 14 at 7:30 PM ET, Curb Event Center Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Cougars Host Tigers",
      "body": "College of Charleston men's basketball faces Voorhees Dec. 9.",
@@ -163,8 +163,15 @@
    "team": "North Carolina A&T Aggies",
    "abbr": "NCAT",
    "w": 7,
-   "l": 2,
+   "l": 3,
    "me": false
+  },
+  {
+   "team": "Charleston Cougars",
+   "abbr": "COFC",
+   "w": 7,
+   "l": 4,
+   "me": true
   },
   {
    "team": "William & Mary Tribe",
@@ -172,13 +179,6 @@
    "w": 7,
    "l": 4,
    "me": false
-  },
-  {
-   "team": "Charleston Cougars",
-   "abbr": "COFC",
-   "w": 6,
-   "l": 4,
-   "me": true
   },
   {
    "team": "Towson Tigers",
@@ -345,8 +345,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "126-65"
   },
   {
    "wk": "12",
@@ -355,7 +355,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Mon, Dec 14",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -520,32 +521,67 @@
    "date": "Tue, Mar 2"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Belmont Bruins",
+  "facts": [
+   [
+    "Game",
+    "Mon, Dec 14 · 7:30 PM ET · Curb Event Center Arena"
+   ],
+   [
+    "Record",
+    "7-4 · T-2nd in MVC (0-0 conference)"
+   ],
+   [
+    "Last game",
+    "W 68-62 at UAB"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "71.0 points per game (292nd of 365)"
+   ],
+   [
+    "Defense",
+    "64.7 points allowed per game (37th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "86.4",
+   "v": "90.0",
    "k": "Points per game",
-   "rank": 34,
+   "rank": 11,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "864 points in 10 games"
+   "d": "990 points in 11 games"
   },
   {
-   "v": "76.2",
+   "v": "75.2",
    "k": "Points allowed per game",
-   "rank": 265,
+   "rank": 249,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "762 allowed"
+   "d": "827 allowed"
   },
   {
-   "v": "+102",
+   "v": "+163",
    "k": "Point differential",
-   "rank": 109,
+   "rank": 47,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

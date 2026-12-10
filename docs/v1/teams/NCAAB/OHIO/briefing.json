@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T19:45:17Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 2:45 PM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "OHIO",
   "name": "Ohio Bobcats",
@@ -11,7 +11,7 @@
  },
  "season": "2026-27",
  "record": "5-3",
- "divisionPlace": "T-3rd in MAC (1-1 conference)",
+ "divisionPlace": "T-4th in MAC (1-1 conference)",
  "streak": "W1",
  "nextGame": {
   "week": "Game 9",
@@ -31,7 +31,7 @@
     {
      "tag": "",
      "title": "Win, 91-77 at Central Michigan",
-     "body": "Ohio beat Central Michigan 91-77 on the road (Sat, Dec 5). That puts them at 5-3, T-3rd in MAC (1-1 conference).",
+     "body": "Ohio beat Central Michigan 91-77 on the road (Sat, Dec 5). That puts them at 5-3, T-4th in MAC (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -120,7 +120,7 @@
   {
    "team": "Kent State Golden Flashes",
    "abbr": "KENT",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
@@ -132,22 +132,15 @@
    "me": false
   },
   {
+   "team": "Toledo Rockets",
+   "abbr": "TOL",
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Miami (OH) RedHawks",
    "abbr": "MOH",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Western Michigan Broncos",
-   "abbr": "WMU",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Eastern Michigan Eagles",
-   "abbr": "EMU",
    "w": 1,
    "l": 1,
    "me": false
@@ -158,6 +151,13 @@
    "w": 1,
    "l": 1,
    "me": true
+  },
+  {
+   "team": "Massachusetts Minutemen",
+   "abbr": "MASS",
+   "w": 1,
+   "l": 1,
+   "me": false
   },
   {
    "team": "Bowling Green Falcons",
@@ -174,13 +174,6 @@
    "me": false
   },
   {
-   "team": "Toledo Rockets",
-   "abbr": "TOL",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Ball State Cardinals",
    "abbr": "BALL",
    "w": 1,
@@ -188,17 +181,24 @@
    "me": false
   },
   {
-   "team": "Massachusetts Minutemen",
-   "abbr": "MASS",
-   "w": 0,
-   "l": 1,
+   "team": "Western Michigan Broncos",
+   "abbr": "WMU",
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Eastern Michigan Eagles",
+   "abbr": "EMU",
+   "w": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Central Michigan Chippewas",
    "abbr": "CMU",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   }
  ],
@@ -482,7 +482,7 @@
   {
    "v": "79.4",
    "k": "Points per game",
-   "rank": 145,
+   "rank": 146,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
@@ -491,18 +491,18 @@
   {
    "v": "77.0",
    "k": "Points allowed per game",
-   "rank": 277,
+   "rank": 281,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
    "d": "616 allowed"
   },
   {
    "v": "+19",
    "k": "Point differential",
-   "rank": 227,
+   "rank": 230,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

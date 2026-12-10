@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T16:35:42Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 11:35 AM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "SBU",
   "name": "St. Bonaventure Bonnies",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-1",
- "divisionPlace": "2nd in A-10 by overall record",
- "streak": "W8",
+ "record": "8-2",
+ "divisionPlace": "T-4th in A-10 by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Siena",
-  "opponentRecord": "7-3",
+  "week": "Game 11",
+  "opponent": "Temple",
+  "opponentRecord": "4-6",
   "home": false,
-  "kickoffISO": "2026-12-10T00:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "7:00 PM ET",
-  "venue": "MVP Arena",
-  "note": null
+  "kickoffISO": "2026-12-12T19:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "2:00 PM ET",
+  "venue": "The Palestra",
+  "note": "Neutral site"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 77-72 vs. Florida Atlantic",
-     "body": "St. Bonaventure beat Florida Atlantic 77-72 at home (Sat, Dec 5). That puts them at 8-1, 2nd in A-10 by overall record.",
+     "tag": "new",
+     "title": "Loss, 90-92 at Siena",
+     "body": "St. Bonaventure lost to Siena 90-92 on the road (Wed, Dec 9). That puts them at 8-2, T-4th in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Siena",
-     "body": "Game 10: at Siena (7-3), Wed, Dec 9 at 7:00 PM ET, MVP Arena.",
+     "title": "Up next: vs. Temple",
+     "body": "Game 11: vs. Temple (4-6), Sat, Dec 12 at 2:00 PM ET, The Palestra.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Men’s Basketball Visits Siena to Battle for Br. Ed Coughlin Franciscan Cup Wednesday",
      "body": "The St. Bonaventure University men's basketball team heads back out on the road to battle Siena for the Br. Ed Coughlin Franciscan Cup Wednesday, Dec. 9. Tipoff is set for 7:00 p.m. at MVP Arena in Albany, N.Y.",
@@ -139,13 +139,6 @@
    "me": false
   },
   {
-   "team": "St. Bonaventure Bonnies",
-   "abbr": "SBU",
-   "w": 8,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Fordham Rams",
    "abbr": "FOR",
    "w": 10,
@@ -155,9 +148,16 @@
   {
    "team": "George Washington Revolutionaries",
    "abbr": "GW",
-   "w": 8,
+   "w": 9,
    "l": 2,
    "me": false
+  },
+  {
+   "team": "St. Bonaventure Bonnies",
+   "abbr": "SBU",
+   "w": 8,
+   "l": 2,
+   "me": true
   },
   {
    "team": "Saint Joseph's Hawks",
@@ -328,8 +328,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "90-92"
   },
   {
    "wk": "11",
@@ -338,7 +338,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -512,31 +513,31 @@
   }
  ],
  "scouting": {
-  "title": "Siena Saints",
+  "title": "Temple Owls",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 7:00 PM ET · MVP Arena"
+    "Sat, Dec 12 · 2:00 PM ET · The Palestra"
    ],
    [
     "Record",
-    "7-3 · T-1st in Metro (2-0 conference)"
+    "4-6 · T-12th in American by overall record"
    ],
    [
     "Last game",
-    "W 99-78 at Quinnipiac"
+    "W 142-54 vs. Cheyney (PA)"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "86.4 points per game (34th of 365)"
+    "82.8 points per game (92nd of 365)"
    ],
    [
     "Defense",
-    "85.0 points allowed per game (351st of 365)"
+    "76.5 points allowed per game (273rd of 365)"
    ]
   ],
   "keys": [],
@@ -549,29 +550,29 @@
  },
  "teamStats": [
   {
-   "v": "77.4",
+   "v": "78.7",
    "k": "Points per game",
-   "rank": 182,
+   "rank": 159,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "697 points in 9 games"
+   "d": "787 points in 10 games"
   },
   {
-   "v": "66.0",
+   "v": "68.6",
    "k": "Points allowed per game",
-   "rank": 54,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "594 allowed"
-  },
-  {
-   "v": "+103",
-   "k": "Point differential",
-   "rank": 108,
+   "rank": 104,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "686 allowed"
+  },
+  {
+   "v": "+101",
+   "k": "Point differential",
+   "rank": 113,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

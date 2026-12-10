@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T16:35:42Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 11:35 AM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "WRST",
   "name": "Wright State Raiders",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
+ "record": "8-3",
  "divisionPlace": "T-5th in Horizon (1-1 conference)",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Cornerstone University",
-  "opponentRecord": null,
+  "week": "Game 12",
+  "opponent": "Stetson",
+  "opponentRecord": "3-7",
   "home": true,
-  "kickoffISO": "2026-12-10T00:00:00Z",
-  "dateLabel": "Wed, Dec 9",
+  "kickoffISO": "2026-12-17T00:00:00Z",
+  "dateLabel": "Wed, Dec 16",
   "timeLabel": "7:00 PM ET",
   "venue": "Nutter Center",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 75-83 at Green Bay",
-     "body": "Wright State lost to Green Bay 75-83 on the road (Sat, Dec 5). That puts them at 7-3, T-5th in Horizon (1-1 conference).",
+     "tag": "new",
+     "title": "Win, 121-53 vs. Cornerstone University",
+     "body": "Wright State beat Cornerstone University 121-53 at home (Wed, Dec 9). That puts them at 8-3, T-5th in Horizon (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Cornerstone University",
-     "body": "Game 11: vs. Cornerstone University, Wed, Dec 9 at 7:00 PM ET, Nutter Center.",
+     "title": "Up next: vs. Stetson",
+     "body": "Game 12: vs. Stetson (3-7), Wed, Dec 16 at 7:00 PM ET, Nutter Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -310,8 +310,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "121-53"
   },
   {
    "wk": "12",
@@ -320,7 +320,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -492,32 +493,67 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Stetson Hatters",
+  "facts": [
+   [
+    "Game",
+    "Wed, Dec 16 · 7:00 PM ET · Nutter Center"
+   ],
+   [
+    "Record",
+    "3-7 · T-7th in ASUN by overall record"
+   ],
+   [
+    "Last game",
+    "L 61-102 at Miami"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "72.9 points per game (267th of 365)"
+   ],
+   [
+    "Defense",
+    "77.4 points allowed per game (285th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "80.9",
+   "v": "84.5",
    "k": "Points per game",
-   "rank": 121,
+   "rank": 59,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "809 points in 10 games"
+   "d": "930 points in 11 games"
   },
   {
-   "v": "69.4",
+   "v": "67.9",
    "k": "Points allowed per game",
-   "rank": 113,
+   "rank": 92,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "694 allowed"
+   "d": "747 allowed"
   },
   {
-   "v": "+115",
+   "v": "+183",
    "k": "Point differential",
-   "rank": 94,
+   "rank": 33,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T19:45:17Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 2:45 PM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "MARQ",
   "name": "Marquette Golden Eagles",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
- "divisionPlace": "T-10th in Big East by overall record",
- "streak": "W2",
+ "record": "7-4",
+ "divisionPlace": "T-9th in Big East by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "New Hampshire",
-  "opponentRecord": "6-5",
+  "week": "Game 12",
+  "opponent": "Mississippi State",
+  "opponentRecord": "7-3",
   "home": true,
-  "kickoffISO": "2026-12-10T00:30:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "7:30 PM ET",
+  "kickoffISO": "2026-12-12T23:30:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "6:30 PM ET",
   "venue": "Fiserv Forum",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 85-52 vs. Wisconsin",
-     "body": "Marquette beat Wisconsin 85-52 at home (Sat, Dec 5). That puts them at 6-4, T-10th in Big East by overall record.",
+     "tag": "new",
+     "title": "Win, 96-45 vs. New Hampshire",
+     "body": "Marquette beat New Hampshire 96-45 at home (Wed, Dec 9). That puts them at 7-4, T-9th in Big East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. New Hampshire",
-     "body": "Game 11: vs. New Hampshire (6-5), Wed, Dec 9 at 7:30 PM ET, Fiserv Forum.",
+     "title": "Up next: vs. Mississippi State",
+     "body": "Game 12: vs. Mississippi State (7-3), Sat, Dec 12 at 6:30 PM ET, Fiserv Forum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -160,6 +160,13 @@
    "me": false
   },
   {
+   "team": "Georgetown Hoyas",
+   "abbr": "GTWN",
+   "w": 8,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "DePaul Blue Demons",
    "abbr": "DEP",
    "w": 8,
@@ -167,22 +174,15 @@
    "me": false
   },
   {
-   "team": "Georgetown Hoyas",
-   "abbr": "GTWN",
-   "w": 7,
-   "l": 2,
+   "team": "Xavier Musketeers",
+   "abbr": "XAV",
+   "w": 8,
+   "l": 3,
    "me": false
   },
   {
    "team": "Villanova Wildcats",
    "abbr": "VILL",
-   "w": 7,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Xavier Musketeers",
-   "abbr": "XAV",
    "w": 7,
    "l": 3,
    "me": false
@@ -209,18 +209,18 @@
    "me": false
   },
   {
+   "team": "Marquette Golden Eagles",
+   "abbr": "MARQ",
+   "w": 7,
+   "l": 4,
+   "me": true
+  },
+  {
    "team": "Butler Bulldogs",
    "abbr": "BUT",
    "w": 6,
    "l": 4,
    "me": false
-  },
-  {
-   "team": "Marquette Golden Eagles",
-   "abbr": "MARQ",
-   "w": 6,
-   "l": 4,
-   "me": true
   }
  ],
  "schedule": [
@@ -331,8 +331,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "96-45"
   },
   {
    "wk": "12",
@@ -341,7 +341,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "6:30 PM ET"
+   "time": "6:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -524,31 +525,31 @@
   }
  ],
  "scouting": {
-  "title": "New Hampshire Wildcats",
+  "title": "Mississippi State Bulldogs",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 7:30 PM ET · Fiserv Forum"
+    "Sat, Dec 12 · 6:30 PM ET · Fiserv Forum"
    ],
    [
     "Record",
-    "6-5 · 3rd in Am. East by overall record"
+    "7-3 · T-9th in SEC by overall record"
    ],
    [
     "Last game",
-    "L 77-80 at Boston University"
+    "W 89-57 vs. Alabama A&M"
    ],
    [
     "Streak",
-    "L1"
+    "W2"
    ],
    [
     "Offense",
-    "66.9 points per game (333rd of 365)"
+    "82.0 points per game (102nd of 365)"
    ],
    [
     "Defense",
-    "63.5 points allowed per game (29th of 365)"
+    "69.7 points allowed per game (119th of 365)"
    ]
   ],
   "keys": [],
@@ -561,27 +562,27 @@
  },
  "teamStats": [
   {
-   "v": "77.8",
+   "v": "79.5",
    "k": "Points per game",
-   "rank": 175,
+   "rank": 143,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "778 points in 10 games"
+   "d": "874 points in 11 games"
   },
   {
-   "v": "59.2",
+   "v": "57.9",
    "k": "Points allowed per game",
-   "rank": 4,
+   "rank": 3,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "592 allowed"
+   "d": "637 allowed"
   },
   {
-   "v": "+186",
+   "v": "+237",
    "k": "Point differential",
-   "rank": 30,
+   "rank": 11,
    "of": 365,
    "tie": false,
    "lowIsGood": false

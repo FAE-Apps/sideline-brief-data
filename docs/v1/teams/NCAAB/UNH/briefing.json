@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T19:45:17Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 2:45 PM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "UNH",
   "name": "New Hampshire Wildcats",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-5",
+ "record": "6-6",
  "divisionPlace": "3rd in Am. East by overall record",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Marquette",
-  "opponentRecord": "6-4",
-  "home": false,
-  "kickoffISO": "2026-12-10T00:30:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "7:30 PM ET",
-  "venue": "Fiserv Forum",
+  "week": "Game 13",
+  "opponent": "Dartmouth",
+  "opponentRecord": "5-5",
+  "home": true,
+  "kickoffISO": "2026-12-12T18:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Lundholm Gymnasium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 77-80 at Boston University",
-     "body": "New Hampshire lost to Boston University 77-80 on the road (Sat, Dec 5). That puts them at 6-5, 3rd in Am. East by overall record.",
+     "tag": "new",
+     "title": "Loss, 45-96 at Marquette",
+     "body": "New Hampshire lost to Marquette 45-96 on the road (Wed, Dec 9). That puts them at 6-6, 3rd in Am. East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Marquette",
-     "body": "Game 12: at Marquette (6-4), Wed, Dec 9 at 7:30 PM ET, Fiserv Forum.",
+     "title": "Up next: vs. Dartmouth",
+     "body": "Game 13: vs. Dartmouth (5-5), Sat, Dec 12 at 1:00 PM ET, Lundholm Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Wildcats Take Flight to Play Marquette Golden Eagles in Milwaukee (Dec. 9)",
      "body": "DURHAM, N.H. -- The UNH men's basketball team travels to Milwaukee to play Marquette University of the Big East conference on Wednesday, Dec. 9. Opening tipoff is 7:30pm Eastern.",
@@ -135,7 +135,7 @@
    "team": "New Hampshire Wildcats",
    "abbr": "UNH",
    "w": 6,
-   "l": 5,
+   "l": 6,
    "me": true
   },
   {
@@ -176,7 +176,7 @@
   {
    "team": "NJIT Highlanders",
    "abbr": "NJIT",
-   "w": 2,
+   "w": 3,
    "l": 10,
    "me": false
   }
@@ -299,8 +299,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 9",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "45-96"
   },
   {
    "wk": "13",
@@ -309,7 +309,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 12",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -472,31 +473,31 @@
   }
  ],
  "scouting": {
-  "title": "Marquette Golden Eagles",
+  "title": "Dartmouth Big Green",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 7:30 PM ET · Fiserv Forum"
+    "Sat, Dec 12 · 1:00 PM ET · Lundholm Gymnasium"
    ],
    [
     "Record",
-    "6-4 · T-10th in Big East by overall record"
+    "5-5 · 6th in Ivy by overall record"
    ],
    [
     "Last game",
-    "W 85-52 vs. Wisconsin"
+    "W 98-61 vs. Maine Maritime"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "77.8 points per game (175th of 365)"
+    "83.0 points per game (78th of 365)"
    ],
    [
     "Defense",
-    "59.2 points allowed per game (4th of 365)"
+    "71.0 points allowed per game (157th of 365)"
    ]
   ],
   "keys": [],
@@ -509,29 +510,29 @@
  },
  "teamStats": [
   {
-   "v": "66.9",
+   "v": "65.1",
    "k": "Points per game",
-   "rank": 333,
+   "rank": 342,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "736 points in 11 games"
+   "d": "781 points in 12 games"
   },
   {
-   "v": "63.5",
+   "v": "66.2",
    "k": "Points allowed per game",
-   "rank": 29,
+   "rank": 53,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "698 allowed"
+   "d": "794 allowed"
   },
   {
-   "v": "+38",
+   "v": "-13",
    "k": "Point differential",
-   "rank": 209,
+   "rank": 271,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

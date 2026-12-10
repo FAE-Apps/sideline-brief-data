@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T19:45:17Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 2:45 PM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "NJIT",
   "name": "NJIT Highlanders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-10",
+ "record": "3-10",
  "divisionPlace": "9th in Am. East by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "New Haven",
-  "opponentRecord": "6-5",
-  "home": false,
-  "kickoffISO": "2026-12-10T00:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Jeffery P. Hazell Athletics Center",
+  "week": "Game 14",
+  "opponent": "Drexel",
+  "opponentRecord": "4-5",
+  "home": true,
+  "kickoffISO": "2026-12-13T21:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Joel & Diane Bloom Wellness and Events Center",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Loss, 33-70 at Seton Hall",
-     "body": "NJIT lost to Seton Hall 33-70 on the road (Mon, Dec 7). That puts them at 2-10, 9th in Am. East by overall record.",
+     "title": "Win, 63-60 at New Haven",
+     "body": "NJIT beat New Haven 63-60 on the road (Wed, Dec 9). That puts them at 3-10, 9th in Am. East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at New Haven",
-     "body": "Game 13: at New Haven (6-5), Wed, Dec 9 at 7:00 PM ET, Jeffery P. Hazell Athletics Center.",
+     "title": "Up next: vs. Drexel",
+     "body": "Game 14: vs. Drexel (4-5), Sun, Dec 13 at 4:00 PM ET, Joel & Diane Bloom Wellness and Events Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -135,7 +135,7 @@
    "team": "New Hampshire Wildcats",
    "abbr": "UNH",
    "w": 6,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
@@ -176,7 +176,7 @@
   {
    "team": "NJIT Highlanders",
    "abbr": "NJIT",
-   "w": 2,
+   "w": 3,
    "l": 10,
    "me": true
   }
@@ -309,8 +309,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "63-60"
   },
   {
    "wk": "14",
@@ -319,7 +319,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 13",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -471,31 +472,31 @@
   }
  ],
  "scouting": {
-  "title": "New Haven Chargers",
+  "title": "Drexel Dragons",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 7:00 PM ET · Jeffery P. Hazell Athletics Center"
+    "Sun, Dec 13 · 4:00 PM ET · Joel & Diane Bloom Wellness and Events Center"
    ],
    [
     "Record",
-    "6-5 · 3rd in NEC by overall record"
+    "4-5 · T-8th in CAA by overall record"
    ],
    [
     "Last game",
-    "W 88-45 vs. Medgar Evers"
+    "L 64-74 vs. La Salle"
    ],
    [
     "Streak",
-    "W1"
+    "L2"
    ],
    [
     "Offense",
-    "67.3 points per game (329th of 365)"
+    "67.2 points per game (329th of 365)"
    ],
    [
     "Defense",
-    "63.5 points allowed per game (29th of 365)"
+    "71.7 points allowed per game (171st of 365)"
    ]
   ],
   "keys": [],
@@ -508,29 +509,29 @@
  },
  "teamStats": [
   {
-   "v": "61.6",
+   "v": "61.7",
    "k": "Points per game",
    "rank": 356,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "739 points in 12 games"
+   "d": "802 points in 13 games"
   },
   {
-   "v": "78.2",
+   "v": "76.8",
    "k": "Points allowed per game",
-   "rank": 298,
+   "rank": 277,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "938 allowed"
+   "d": "998 allowed"
   },
   {
-   "v": "-199",
+   "v": "-196",
    "k": "Point differential",
-   "rank": 359,
+   "rank": 357,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

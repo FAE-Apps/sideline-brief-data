@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T16:35:42Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 11:35 AM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "KC",
   "name": "Kansas City Roos",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
- "divisionPlace": "T-4th in Summit by overall record",
- "streak": "L1",
+ "record": "7-6",
+ "divisionPlace": "4th in Summit by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Eastern Illinois",
-  "opponentRecord": "2-9",
-  "home": true,
-  "kickoffISO": "2026-12-09T23:30:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "6:30 PM ET",
-  "venue": "Swinney Center",
+  "week": "Game 14",
+  "opponent": "Southeast Missouri State",
+  "opponentRecord": "4-7",
+  "home": false,
+  "kickoffISO": "2026-12-12T21:30:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "4:30 PM ET",
+  "venue": "Show Me Center",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Loss, 74-77 vs. Denver",
-     "body": "Kansas City lost to Denver 74-77 at home (Tue, Dec 8). That puts them at 6-6, T-4th in Summit by overall record.",
+     "title": "Win, 82-69 vs. Eastern Illinois",
+     "body": "Kansas City beat Eastern Illinois 82-69 at home (Wed, Dec 9). That puts them at 7-6, 4th in Summit by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Eastern Illinois",
-     "body": "Game 13: vs. Eastern Illinois (2-9), Wed, Dec 9 at 6:30 PM ET, Swinney Center.",
+     "title": "Up next: at Southeast Missouri State",
+     "body": "Game 14: at Southeast Missouri State (4-7), Sat, Dec 12 at 4:30 PM ET, Show Me Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -174,17 +174,17 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "North Dakota Fighting Hawks",
-   "abbr": "UND",
+   "team": "South Dakota State Jackrabbits",
+   "abbr": "SDST",
    "w": 7,
    "l": 4,
    "me": false
   },
   {
-   "team": "South Dakota State Jackrabbits",
-   "abbr": "SDST",
+   "team": "North Dakota Fighting Hawks",
+   "abbr": "UND",
    "w": 7,
-   "l": 4,
+   "l": 5,
    "me": false
   },
   {
@@ -195,18 +195,18 @@
    "me": false
   },
   {
+   "team": "Kansas City Roos",
+   "abbr": "KC",
+   "w": 7,
+   "l": 6,
+   "me": true
+  },
+  {
    "team": "South Dakota Coyotes",
    "abbr": "SDAK",
    "w": 7,
    "l": 7,
    "me": false
-  },
-  {
-   "team": "Kansas City Roos",
-   "abbr": "KC",
-   "w": 6,
-   "l": 6,
-   "me": true
   },
   {
    "team": "Omaha Mavericks",
@@ -358,8 +358,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 9",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "82-69"
   },
   {
    "wk": "14",
@@ -368,7 +368,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 12",
-   "time": "4:30 PM ET"
+   "time": "4:30 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -525,31 +526,31 @@
   }
  ],
  "scouting": {
-  "title": "Eastern Illinois Panthers",
+  "title": "Southeast Missouri State Redhawks",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 6:30 PM ET · Swinney Center"
+    "Sat, Dec 12 · 4:30 PM ET · Show Me Center"
    ],
    [
     "Record",
-    "2-9 · 9th in OVC by overall record"
+    "4-7 · T-4th in OVC by overall record"
    ],
    [
     "Last game",
-    "L 71-79 at Bellarmine"
+    "L 73-98 at Saint Louis"
    ],
    [
     "Streak",
-    "L3"
+    "L1"
    ],
    [
     "Offense",
-    "66.5 points per game (337th of 365)"
+    "81.2 points per game (115th of 365)"
    ],
    [
     "Defense",
-    "82.5 points allowed per game (342nd of 365)"
+    "80.4 points allowed per game (329th of 365)"
    ]
   ],
   "keys": [],
@@ -562,27 +563,27 @@
  },
  "teamStats": [
   {
-   "v": "76.8",
+   "v": "77.2",
    "k": "Points per game",
-   "rank": 202,
+   "rank": 187,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "921 points in 12 games"
+   "d": "1003 points in 13 games"
   },
   {
-   "v": "73.3",
+   "v": "73.0",
    "k": "Points allowed per game",
-   "rank": 210,
+   "rank": 204,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "880 allowed"
+   "d": "949 allowed"
   },
   {
-   "v": "+41",
+   "v": "+54",
    "k": "Point differential",
-   "rank": 204,
+   "rank": 185,
    "of": 365,
    "tie": true,
    "lowIsGood": false

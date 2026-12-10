@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T19:45:17Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 2:45 PM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "MASS",
   "name": "Massachusetts Minutemen",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-4",
- "divisionPlace": "T-11th in MAC (0-1 conference)",
- "streak": "L2",
+ "record": "5-4",
+ "divisionPlace": "T-4th in MAC (1-1 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Western Michigan",
-  "opponentRecord": "7-2",
-  "home": true,
-  "kickoffISO": "2026-12-10T00:00:00Z",
-  "dateLabel": "Wed, Dec 9",
+  "week": "Game 10",
+  "opponent": "Kent State",
+  "opponentRecord": "7-3",
+  "home": false,
+  "kickoffISO": "2026-12-13T00:00:00Z",
+  "dateLabel": "Sat, Dec 12",
   "timeLabel": "7:00 PM ET",
-  "venue": "Mullins Center",
+  "venue": "M.A.C. Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 59-88 vs. Wake Forest",
-     "body": "Massachusetts lost to Wake Forest 59-88 on a neutral site (Sun, Dec 6). That puts them at 4-4, T-11th in MAC (0-1 conference).",
+     "tag": "new",
+     "title": "Win, 77-74 vs. Western Michigan",
+     "body": "Massachusetts beat Western Michigan 77-74 at home (Wed, Dec 9). That puts them at 5-4, T-4th in MAC (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Western Michigan",
-     "body": "Game 9: vs. Western Michigan (7-2), Wed, Dec 9 at 7:00 PM ET, Mullins Center.",
+     "title": "Up next: at Kent State",
+     "body": "Game 10: at Kent State (7-3), Sat, Dec 12 at 7:00 PM ET, M.A.C. Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Minutemen Set for First MAC Home Game Wednesday vs. Western Michigan",
      "body": "UMass returns to conference play as the Minutemen welcome Western Michigan on Wednesday. Gametime is set for 7 p.m. at the Mullins Center in Amherst and will be streamed on ESPN+.",
@@ -110,20 +110,6 @@
      ],
      "image": "https://umassathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/MBB___11_17_26___Bryant_DD_92.jpg",
      "published": "2026-12-04T18:24:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Eastern Michigan Charges Back to Down Minutemen, 68-64",
-     "body": "The Massachusetts men's basketball team led for much of the first half, but Eastern Michigan surged back in the second to defeat the Minutemen, 68-64, in the MAC opener for both sides on Wednesday evening at the George Gervin GameAbove Center.",
-     "sources": [
-      {
-       "name": "Massachusetts athletics",
-       "url": "https://umassathletics.com/news/2026/12/2/mens-basketball-eastern-michigan-charges-back-to-down-minutemen-68-64"
-      }
-     ],
-     "image": "https://umassathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/UMA00561.png",
-     "published": "2026-12-03T02:15:00Z"
     }
    ]
   }
@@ -134,7 +120,7 @@
   {
    "team": "Kent State Golden Flashes",
    "abbr": "KENT",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
@@ -146,22 +132,15 @@
    "me": false
   },
   {
+   "team": "Toledo Rockets",
+   "abbr": "TOL",
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Miami (OH) RedHawks",
    "abbr": "MOH",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Western Michigan Broncos",
-   "abbr": "WMU",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Eastern Michigan Eagles",
-   "abbr": "EMU",
    "w": 1,
    "l": 1,
    "me": false
@@ -172,6 +151,13 @@
    "w": 1,
    "l": 1,
    "me": false
+  },
+  {
+   "team": "Massachusetts Minutemen",
+   "abbr": "MASS",
+   "w": 1,
+   "l": 1,
+   "me": true
   },
   {
    "team": "Bowling Green Falcons",
@@ -188,13 +174,6 @@
    "me": false
   },
   {
-   "team": "Toledo Rockets",
-   "abbr": "TOL",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Ball State Cardinals",
    "abbr": "BALL",
    "w": 1,
@@ -202,17 +181,24 @@
    "me": false
   },
   {
-   "team": "Massachusetts Minutemen",
-   "abbr": "MASS",
-   "w": 0,
-   "l": 1,
-   "me": true
+   "team": "Western Michigan Broncos",
+   "abbr": "WMU",
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Eastern Michigan Eagles",
+   "abbr": "EMU",
+   "w": 1,
+   "l": 2,
+   "me": false
   },
   {
    "team": "Central Michigan Chippewas",
    "abbr": "CMU",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   }
  ],
@@ -304,8 +290,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "77-74"
   },
   {
    "wk": "10",
@@ -314,7 +300,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 12",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -493,31 +480,31 @@
   }
  ],
  "scouting": {
-  "title": "Western Michigan Broncos",
+  "title": "Kent State Golden Flashes",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 7:00 PM ET · Mullins Center"
+    "Sat, Dec 12 · 7:00 PM ET · M.A.C. Center"
    ],
    [
     "Record",
-    "7-2 · T-3rd in MAC (1-1 conference)"
+    "7-3 · T-1st in MAC (3-0 conference)"
    ],
    [
     "Last game",
-    "L 64-84 at Bowling Green"
+    "W 86-71 at Central Michigan"
    ],
    [
     "Streak",
-    "L1"
+    "W6"
    ],
    [
     "Offense",
-    "79.1 points per game (153rd of 365)"
+    "77.9 points per game (174th of 365)"
    ],
    [
     "Defense",
-    "63.2 points allowed per game (25th of 365)"
+    "68.0 points allowed per game (93rd of 365)"
    ]
   ],
   "keys": [],
@@ -530,29 +517,29 @@
  },
  "teamStats": [
   {
-   "v": "67.8",
+   "v": "68.8",
    "k": "Points per game",
-   "rank": 326,
+   "rank": 316,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "542 points in 8 games"
+   "d": "619 points in 9 games"
   },
   {
-   "v": "67.2",
+   "v": "68.0",
    "k": "Points allowed per game",
-   "rank": 74,
+   "rank": 93,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "538 allowed"
+   "d": "612 allowed"
   },
   {
-   "v": "+4",
+   "v": "+7",
    "k": "Point differential",
-   "rank": 254,
+   "rank": 251,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

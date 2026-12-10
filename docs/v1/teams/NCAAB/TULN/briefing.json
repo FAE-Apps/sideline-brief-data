@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T19:45:17Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 2:45 PM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "TULN",
   "name": "Tulane Green Wave",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-6",
- "divisionPlace": "T-11th in American by overall record",
- "streak": "L1",
+ "record": "5-6",
+ "divisionPlace": "T-10th in American by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Dillard",
-  "opponentRecord": null,
+  "week": "Game 12",
+  "opponent": "Rhode Island",
+  "opponentRecord": "9-1",
   "home": true,
-  "kickoffISO": "2026-12-09T22:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "5:00 PM ET",
+  "kickoffISO": "2026-12-12T19:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "2:00 PM ET",
   "venue": "Devlin Fieldhouse",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 73-78 vs. Louisiana",
-     "body": "Tulane lost to Louisiana 73-78 at home (Sun, Dec 6). That puts them at 4-6, T-11th in American by overall record.",
+     "tag": "new",
+     "title": "Win, 78-46 vs. Dillard",
+     "body": "Tulane beat Dillard 78-46 at home (Wed, Dec 9). That puts them at 5-6, T-10th in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Dillard",
-     "body": "Game 11: vs. Dillard, Wed, Dec 9 at 5:00 PM ET, Devlin Fieldhouse.",
+     "title": "Up next: vs. Rhode Island",
+     "body": "Game 12: vs. Rhode Island (9-1), Sat, Dec 12 at 2:00 PM ET, Devlin Fieldhouse.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Wave Bounces Back with Dominant Win Over Dillard",
+     "body": "Tulane men's basketball (5-6) flexed its muscles defensively to rebound into the win column with a convincing 78-46 victory over Dillard (3-4) inside Avron B. Fogelman Arena in the Devlin Fieldhouse.",
+     "sources": [
+      {
+       "name": "Tulane athletics",
+       "url": "https://tulanegreenwave.com/news/2026/12/9/mens-basketball-wave-bounces-back-with-dominant-win-over-dillard"
+      }
+     ],
+     "image": "https://tulanegreenwave.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/Ryan_Meltzer_v_Dillard.jpg",
+     "published": "2026-12-10T01:31:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "Green Wave Hosts Dillard for Wednesday Matinee",
      "body": "Tulane University men's basketball (4-6) aims to rebound into the win column on Wednesday afternoon as it welcomes Dillard (3-4) inside Avron B. Fogelman in the Devlin Fieldhouse.",
@@ -160,15 +174,15 @@
    "me": false
   },
   {
-   "team": "South Florida Bulls",
-   "abbr": "USF",
-   "w": 6,
+   "team": "Florida Atlantic Owls",
+   "abbr": "FAU",
+   "w": 7,
    "l": 3,
    "me": false
   },
   {
-   "team": "Florida Atlantic Owls",
-   "abbr": "FAU",
+   "team": "South Florida Bulls",
+   "abbr": "USF",
    "w": 6,
    "l": 3,
    "me": false
@@ -181,30 +195,30 @@
    "me": false
   },
   {
-   "team": "East Carolina Pirates",
-   "abbr": "ECU",
-   "w": 5,
-   "l": 5,
-   "me": false
-  },
-  {
    "team": "Tulane Green Wave",
    "abbr": "TULN",
-   "w": 4,
+   "w": 5,
    "l": 6,
    "me": true
   },
   {
-   "team": "UTSA Roadrunners",
-   "abbr": "UTSA",
-   "w": 4,
+   "team": "East Carolina Pirates",
+   "abbr": "ECU",
+   "w": 5,
    "l": 6,
    "me": false
   },
   {
    "team": "Temple Owls",
    "abbr": "TEM",
-   "w": 3,
+   "w": 4,
+   "l": 6,
+   "me": false
+  },
+  {
+   "team": "UTSA Roadrunners",
+   "abbr": "UTSA",
+   "w": 4,
    "l": 6,
    "me": false
   }
@@ -317,8 +331,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "78-46"
   },
   {
    "wk": "12",
@@ -327,7 +341,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -492,32 +507,67 @@
    "date": "Sun, Mar 7"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Rhode Island Rams",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 12 · 2:00 PM ET · Devlin Fieldhouse"
+   ],
+   [
+    "Record",
+    "9-1 · 1st in A-10 by overall record"
+   ],
+   [
+    "Last game",
+    "W 75-71 vs. Providence"
+   ],
+   [
+    "Streak",
+    "W4"
+   ],
+   [
+    "Offense",
+    "80.2 points per game (131st of 365)"
+   ],
+   [
+    "Defense",
+    "66.7 points allowed per game (61st of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "75.7",
+   "v": "75.9",
    "k": "Points per game",
-   "rank": 217,
+   "rank": 211,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "757 points in 10 games"
+   "d": "835 points in 11 games"
   },
   {
-   "v": "76.4",
+   "v": "73.6",
    "k": "Points allowed per game",
-   "rank": 268,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "764 allowed"
-  },
-  {
-   "v": "-7",
-   "k": "Point differential",
-   "rank": 267,
+   "rank": 217,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "810 allowed"
+  },
+  {
+   "v": "+25",
+   "k": "Point differential",
+   "rank": 223,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

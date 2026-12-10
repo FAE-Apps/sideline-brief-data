@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T19:45:17Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 2:45 PM ET",
+ "updated": "2026-12-10T02:28:20Z",
+ "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
  "team": {
   "abbr": "GW",
   "name": "George Washington Revolutionaries",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-2",
- "divisionPlace": "T-4th in A-10 by overall record",
- "streak": "W3",
+ "record": "9-2",
+ "divisionPlace": "3rd in A-10 by overall record",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "American University",
-  "opponentRecord": "6-5",
-  "home": true,
-  "kickoffISO": "2026-12-10T00:00:00Z",
-  "dateLabel": "Wed, Dec 9",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Charles E. Smith Center",
+  "week": "Game 12",
+  "opponent": "Boston College",
+  "opponentRecord": "8-2",
+  "home": false,
+  "kickoffISO": "2026-12-12T17:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "12:00 PM ET",
+  "venue": "Conte Forum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 88-57 vs. Long Island University",
-     "body": "George Washington beat Long Island University 88-57 at home (Sat, Dec 5). That puts them at 8-2, T-4th in A-10 by overall record.",
+     "tag": "new",
+     "title": "Win, 88-67 vs. American University",
+     "body": "George Washington beat American University 88-67 at home (Wed, Dec 9). That puts them at 9-2, 3rd in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. American University",
-     "body": "Game 11: vs. American University (6-5), Wed, Dec 9 at 7:00 PM ET, Charles E. Smith Center.",
+     "title": "Up next: at Boston College",
+     "body": "Game 12: at Boston College (8-2), Sat, Dec 12 at 12:00 PM ET, Conte Forum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -139,13 +139,6 @@
    "me": false
   },
   {
-   "team": "St. Bonaventure Bonnies",
-   "abbr": "SBU",
-   "w": 8,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Fordham Rams",
    "abbr": "FOR",
    "w": 10,
@@ -155,9 +148,16 @@
   {
    "team": "George Washington Revolutionaries",
    "abbr": "GW",
-   "w": 8,
+   "w": 9,
    "l": 2,
    "me": true
+  },
+  {
+   "team": "St. Bonaventure Bonnies",
+   "abbr": "SBU",
+   "w": 8,
+   "l": 2,
+   "me": false
   },
   {
    "team": "Saint Joseph's Hawks",
@@ -338,8 +338,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 9",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "88-67"
   },
   {
    "wk": "12",
@@ -348,7 +348,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -514,31 +515,31 @@
   }
  ],
  "scouting": {
-  "title": "American University Eagles",
+  "title": "Boston College Eagles",
   "facts": [
    [
     "Game",
-    "Wed, Dec 9 · 7:00 PM ET · Charles E. Smith Center"
+    "Sat, Dec 12 · 12:00 PM ET · Conte Forum"
    ],
    [
     "Record",
-    "6-5 · T-2nd in Patriot by overall record"
+    "8-2 · T-5th in ACC by overall record"
    ],
    [
     "Last game",
-    "L 58-86 at UCF"
+    "W 75-59 vs. UMass Lowell"
    ],
    [
     "Streak",
-    "L2"
+    "W1"
    ],
    [
     "Offense",
-    "70.1 points per game (300th of 365)"
+    "71.9 points per game (280th of 365)"
    ],
    [
     "Defense",
-    "70.5 points allowed per game (144th of 365)"
+    "61.2 points allowed per game (11th of 365)"
    ]
   ],
   "keys": [],
@@ -551,27 +552,27 @@
  },
  "teamStats": [
   {
-   "v": "82.5",
+   "v": "83.0",
    "k": "Points per game",
-   "rank": 91,
+   "rank": 78,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "825 points in 10 games"
+   "d": "913 points in 11 games"
   },
   {
-   "v": "60.0",
+   "v": "60.6",
    "k": "Points allowed per game",
-   "rank": 6,
+   "rank": 9,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "600 allowed"
+   "d": "667 allowed"
   },
   {
-   "v": "+225",
+   "v": "+246",
    "k": "Point differential",
-   "rank": 12,
+   "rank": 9,
    "of": 365,
    "tie": false,
    "lowIsGood": false
