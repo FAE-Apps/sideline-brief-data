@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T08:33:31Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 3:33 AM ET",
+ "updated": "2026-12-11T20:00:52Z",
+ "updatedLabel": "Fri, Dec 11, 2026 · 3:00 PM ET",
  "team": {
   "abbr": "EVAN",
   "name": "Evansville Purple Aces",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
+ "record": "7-4",
  "divisionPlace": "T-2nd in MVC (0-0 conference)",
- "streak": "W3",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Brescia",
-  "opponentRecord": null,
+  "week": "Game 12",
+  "opponent": "Drake",
+  "opponentRecord": "5-5",
   "home": true,
-  "kickoffISO": "2026-12-11T17:00:00Z",
-  "dateLabel": "Fri, Dec 11",
-  "timeLabel": "12:00 PM ET",
+  "kickoffISO": "2026-12-16T01:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "8:00 PM ET",
   "venue": "Ford Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 76-67 at Ball State",
-     "body": "Evansville beat Ball State 76-67 on the road (Tue, Dec 8). That puts them at 6-4, T-2nd in MVC (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 105-62 vs. Brescia",
+     "body": "Evansville beat Brescia 105-62 at home (Fri, Dec 11). That puts them at 7-4, T-2nd in MVC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Brescia",
-     "body": "Game 11: vs. Brescia, Fri, Dec 11 at 12:00 PM ET, Ford Center.",
+     "title": "Up next: vs. Drake",
+     "body": "Game 12: vs. Drake (5-5), Tue, Dec 15 at 8:00 PM ET, Ford Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -110,20 +110,6 @@
      ],
      "image": "https://gopurpleaces.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/0.jpg",
      "published": "2026-12-05T21:57:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Aces play host to Western Kentucky on Saturday",
-     "body": "Another home game is on the docket when the University of Evansville men's basketball team welcomes Western Kentucky to the Ford Center on Saturday afternoon.",
-     "sources": [
-      {
-       "name": "Evansville athletics",
-       "url": "https://gopurpleaces.com/news/2026/12/4/mens-basketball-aces-play-host-to-western-kentucky-on-saturday.aspx"
-      }
-     ],
-     "image": "https://gopurpleaces.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/Brycee.png",
-     "published": "2026-12-04T16:37:00Z"
     }
    ]
   }
@@ -153,18 +139,18 @@
    "me": false
   },
   {
-   "team": "Valparaiso Beacons",
-   "abbr": "VAL",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Evansville Purple Aces",
    "abbr": "EVAN",
    "w": 0,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "Valparaiso Beacons",
+   "abbr": "VAL",
+   "w": 0,
+   "l": 1,
+   "me": false
   },
   {
    "team": "Illinois State Redbirds",
@@ -317,8 +303,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Fri, Dec 11",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "105-62"
   },
   {
    "wk": "12",
@@ -327,7 +313,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -483,30 +470,65 @@
    "date": "Sun, Feb 28"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Drake Bulldogs",
+  "facts": [
+   [
+    "Game",
+    "Tue, Dec 15 · 8:00 PM ET · Ford Center"
+   ],
+   [
+    "Record",
+    "5-5 · T-2nd in MVC (0-0 conference)"
+   ],
+   [
+    "Last game",
+    "L 67-77 at Michigan State"
+   ],
+   [
+    "Streak",
+    "L2"
+   ],
+   [
+    "Offense",
+    "75.4 points per game (229th of 365)"
+   ],
+   [
+    "Defense",
+    "70.5 points allowed per game (143rd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "75.2",
+   "v": "77.9",
    "k": "Points per game",
-   "rank": 233,
+   "rank": 173,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "752 points in 10 games"
+   "d": "857 points in 11 games"
   },
   {
-   "v": "74.3",
+   "v": "73.2",
    "k": "Points allowed per game",
-   "rank": 235,
+   "rank": 209,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "743 allowed"
+   "d": "805 allowed"
   },
   {
-   "v": "+9",
+   "v": "+52",
    "k": "Point differential",
-   "rank": 245,
+   "rank": 194,
    "of": 365,
    "tie": true,
    "lowIsGood": false

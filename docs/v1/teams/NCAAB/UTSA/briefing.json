@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T08:33:31Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 3:33 AM ET",
+ "updated": "2026-12-11T20:00:52Z",
+ "updatedLabel": "Fri, Dec 11, 2026 · 3:00 PM ET",
  "team": {
   "abbr": "UTSA",
   "name": "UTSA Roadrunners",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-6",
- "divisionPlace": "T-12th in American by overall record",
- "streak": "L4",
+ "record": "4-7",
+ "divisionPlace": "13th in American by overall record",
+ "streak": "L5",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Denver",
-  "opponentRecord": "3-8",
+  "week": "Game 12",
+  "opponent": "Our Lady Of The Lake",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-11T17:00:00Z",
-  "dateLabel": "Fri, Dec 11",
-  "timeLabel": "12:00 PM ET",
+  "kickoffISO": "2026-12-16T00:30:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "7:30 PM ET",
   "venue": "UTSA Convocation Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 46-103 at SMU",
-     "body": "UTSA lost to SMU 46-103 on the road (Tue, Dec 8). That puts them at 4-6, T-12th in American by overall record.",
+     "tag": "new",
+     "title": "Loss, 73-81 vs. Denver",
+     "body": "UTSA lost to Denver 73-81 at home (Fri, Dec 11). That puts them at 4-7, 13th in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Denver",
-     "body": "Game 11: vs. Denver (3-8), Fri, Dec 11 at 12:00 PM ET, UTSA Convocation Center.",
+     "title": "Up next: vs. Our Lady Of The Lake",
+     "body": "Game 12: vs. Our Lady Of The Lake, Tue, Dec 15 at 7:30 PM ET, UTSA Convocation Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -144,7 +144,7 @@
    "team": "UTSA Roadrunners",
    "abbr": "UTSA",
    "w": 4,
-   "l": 6,
+   "l": 7,
    "me": true
   }
  ],
@@ -256,8 +256,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Fri, Dec 11",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "73-81"
   },
   {
    "wk": "12",
@@ -266,7 +266,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -430,65 +431,30 @@
    "date": "Sun, Mar 7"
   }
  ],
- "scouting": {
-  "title": "Denver Pioneers",
-  "facts": [
-   [
-    "Game",
-    "Fri, Dec 11 · 12:00 PM ET · UTSA Convocation Center"
-   ],
-   [
-    "Record",
-    "3-8 · 10th in WCC by overall record"
-   ],
-   [
-    "Last game",
-    "L 64-77 vs. Sam Houston"
-   ],
-   [
-    "Streak",
-    "L1"
-   ],
-   [
-    "Offense",
-    "68.6 points per game (317th of 365)"
-   ],
-   [
-    "Defense",
-    "71.0 points allowed per game (160th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "72.2",
+   "v": "72.3",
    "k": "Points per game",
-   "rank": 281,
+   "rank": 280,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "722 points in 10 games"
+   "d": "795 points in 11 games"
   },
   {
-   "v": "79.3",
+   "v": "79.5",
    "k": "Points allowed per game",
-   "rank": 316,
+   "rank": 320,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "793 allowed"
+   "d": "874 allowed"
   },
   {
-   "v": "-71",
+   "v": "-79",
    "k": "Point differential",
-   "rank": 321,
+   "rank": 324,
    "of": 365,
    "tie": false,
    "lowIsGood": false
