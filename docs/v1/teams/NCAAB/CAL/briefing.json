@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T02:21:28Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
+ "updated": "2026-12-11T08:33:31Z",
+ "updatedLabel": "Fri, Dec 11, 2026 · 3:33 AM ET",
  "team": {
   "abbr": "CAL",
   "name": "California Golden Bears",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
- "divisionPlace": "T-13th in ACC by overall record",
- "streak": "L1",
+ "record": "8-3",
+ "divisionPlace": "T-11th in ACC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "SE Louisiana",
-  "opponentRecord": "5-5",
+  "week": "Game 12",
+  "opponent": "UC Riverside",
+  "opponentRecord": "4-5",
   "home": true,
-  "kickoffISO": "2026-12-11T03:00:00Z",
-  "dateLabel": "Thu, Dec 10",
-  "timeLabel": "10:00 PM ET",
+  "kickoffISO": "2026-12-12T20:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "3:00 PM ET",
   "venue": "Haas Pavilion",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 70-87 vs. Vanderbilt",
-     "body": "California lost to No. 10 Vanderbilt 70-87 at home (Sun, Dec 6). That puts them at 7-3, T-13th in ACC by overall record.",
+     "tag": "new",
+     "title": "Win, 77-62 vs. SE Louisiana",
+     "body": "California beat SE Louisiana 77-62 at home (Thu, Dec 10). That puts them at 8-3, T-11th in ACC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. SE Louisiana",
-     "body": "Game 11: vs. SE Louisiana (5-5), Thu, Dec 10 at 10:00 PM ET, Haas Pavilion.",
+     "title": "Up next: vs. UC Riverside",
+     "body": "Game 12: vs. UC Riverside (4-5), Sat, Dec 12 at 3:00 PM ET, Haas Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Balanced Bears Beat Visiting Lions 77-62",
+     "body": "9 Cal Player Score, Lee Dort Records First-Ever Double-Double",
+     "sources": [
+      {
+       "name": "California athletics",
+       "url": "https://calbears.com/news/2026/12/10/mens-basketball-balanced-bears-beat-visiting-lions-77-62"
+      }
+     ],
+     "image": "https://calbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/DSC09519.jpg",
+     "published": "2026-12-11T05:52:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -174,6 +188,13 @@
    "me": false
   },
   {
+   "team": "California Golden Bears",
+   "abbr": "CAL",
+   "w": 8,
+   "l": 3,
+   "me": true
+  },
+  {
    "team": "Virginia Tech Hokies",
    "abbr": "VT",
    "w": 8,
@@ -186,13 +207,6 @@
    "w": 8,
    "l": 3,
    "me": false
-  },
-  {
-   "team": "California Golden Bears",
-   "abbr": "CAL",
-   "w": 7,
-   "l": 3,
-   "me": true
   },
   {
    "team": "Louisville Cardinals",
@@ -338,8 +352,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Thu, Dec 10",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "77-62"
   },
   {
    "wk": "12",
@@ -348,7 +362,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -532,31 +547,31 @@
   }
  ],
  "scouting": {
-  "title": "SE Louisiana Lions",
+  "title": "UC Riverside Highlanders",
   "facts": [
    [
     "Game",
-    "Thu, Dec 10 · 10:00 PM ET · Haas Pavilion"
+    "Sat, Dec 12 · 3:00 PM ET · Haas Pavilion"
    ],
    [
     "Record",
-    "5-5 · T-1st in Southland (2-0 conference)"
+    "4-5 · T-9th in Big West (0-2 conference)"
    ],
    [
     "Last game",
-    "W 84-77 vs. Houston Christian"
+    "L 62-73 vs. California Baptist"
    ],
    [
     "Streak",
-    "W2"
+    "L2"
    ],
    [
     "Offense",
-    "67.7 points per game (328th of 365)"
+    "77.3 points per game (185th of 365)"
    ],
    [
     "Defense",
-    "80.9 points allowed per game (335th of 365)"
+    "68.8 points allowed per game (107th of 365)"
    ]
   ],
   "keys": [],
@@ -569,29 +584,29 @@
  },
  "teamStats": [
   {
-   "v": "80.7",
+   "v": "80.4",
    "k": "Points per game",
-   "rank": 125,
+   "rank": 127,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "807 points in 10 games"
+   "d": "884 points in 11 games"
   },
   {
-   "v": "71.5",
+   "v": "70.6",
    "k": "Points allowed per game",
-   "rank": 171,
+   "rank": 147,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "715 allowed"
+   "d": "777 allowed"
   },
   {
-   "v": "+92",
+   "v": "+107",
    "k": "Point differential",
-   "rank": 130,
+   "rank": 111,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

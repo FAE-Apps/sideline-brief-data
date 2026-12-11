@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T02:21:28Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
+ "updated": "2026-12-11T08:33:31Z",
+ "updatedLabel": "Fri, Dec 11, 2026 · 3:33 AM ET",
  "team": {
   "abbr": "USM",
   "name": "Southern Miss Golden Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-6",
+ "record": "5-7",
  "divisionPlace": "T-2nd in Sun Belt (0-0 conference)",
- "streak": "L3",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "McNeese",
-  "opponentRecord": "6-2",
-  "home": false,
-  "kickoffISO": "2026-12-11T00:30:00Z",
-  "dateLabel": "Thu, Dec 10",
-  "timeLabel": "7:30 PM ET",
-  "venue": "Legacy Center",
+  "week": "Game 13",
+  "opponent": "Tuskegee",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-15T01:00:00Z",
+  "dateLabel": "Mon, Dec 14",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Reed Green Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 85-99 at Oregon State",
-     "body": "Southern Miss lost to Oregon State 85-99 on the road (Sat, Dec 5). That puts them at 5-6, T-2nd in Sun Belt (0-0 conference).",
+     "tag": "new",
+     "title": "Loss, 68-83 at McNeese",
+     "body": "Southern Miss lost to McNeese 68-83 on the road (Thu, Dec 10). That puts them at 5-7, T-2nd in Sun Belt (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at McNeese",
-     "body": "Game 12: at McNeese (6-2), Thu, Dec 10 at 7:30 PM ET, Legacy Center.",
+     "title": "Up next: vs. Tuskegee",
+     "body": "Game 13: vs. Tuskegee, Mon, Dec 14 at 8:00 PM ET, Reed Green Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "McNeese Uses Strong Finish to Defeat Southern Miss Thursday",
+     "body": "LAKE CHARLES, La. – The Southern Miss Golden Eagles fought back from a double-digit halftime deficit to cut McNeese's lead to one in the second half, but the Cowboys pushed ahead late to defeat USM, 83-68.",
+     "sources": [
+      {
+       "name": "Southern Miss athletics",
+       "url": "https://southernmiss.com/news/2026/12/10/mens-basketball-mcneese-uses-strong-finish-to-down-southern-miss-thursday"
+      }
+     ],
+     "image": "https://southernmiss.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/12.10.26_MBB_vs_McNeese_Recap.jpg",
+     "published": "2026-12-11T03:23:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -160,18 +174,18 @@
    "me": false
   },
   {
-   "team": "Southern Miss Golden Eagles",
-   "abbr": "USM",
-   "w": 0,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "Coastal Carolina Chanticleers",
    "abbr": "CCU",
    "w": 0,
    "l": 0,
    "me": false
+  },
+  {
+   "team": "Southern Miss Golden Eagles",
+   "abbr": "USM",
+   "w": 0,
+   "l": 0,
+   "me": true
   },
   {
    "team": "Georgia Southern Eagles",
@@ -320,8 +334,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Thu, Dec 10",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "68-83"
   },
   {
    "wk": "13",
@@ -330,7 +344,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 14",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -500,67 +515,32 @@
    "time": "9:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "McNeese Cowboys",
-  "facts": [
-   [
-    "Game",
-    "Thu, Dec 10 · 7:30 PM ET · Legacy Center"
-   ],
-   [
-    "Record",
-    "6-2 · T-1st in Southland (2-0 conference)"
-   ],
-   [
-    "Last game",
-    "W 70-64 vs. Incarnate Word"
-   ],
-   [
-    "Streak",
-    "W4"
-   ],
-   [
-    "Offense",
-    "84.0 points per game (64th of 365)"
-   ],
-   [
-    "Defense",
-    "73.2 points allowed per game (208th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "79.1",
+   "v": "78.2",
    "k": "Points per game",
-   "rank": 151,
+   "rank": 166,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "870 points in 11 games"
+   "d": "938 points in 12 games"
   },
   {
-   "v": "80.6",
+   "v": "80.8",
    "k": "Points allowed per game",
-   "rank": 333,
+   "rank": 336,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "887 allowed"
+   "d": "970 allowed"
   },
   {
-   "v": "-17",
+   "v": "-32",
    "k": "Point differential",
-   "rank": 274,
+   "rank": 286,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

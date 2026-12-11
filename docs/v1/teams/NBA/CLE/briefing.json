@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T02:21:28Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
+ "updated": "2026-12-11T08:33:31Z",
+ "updatedLabel": "Fri, Dec 11, 2026 · 3:33 AM ET",
  "team": {
   "abbr": "CLE",
   "name": "Cleveland Cavaliers",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "10-13",
- "divisionPlace": "8th in the Eastern Conference",
- "streak": "L1",
+ "record": "10-14",
+ "divisionPlace": "9th in the Eastern Conference",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 24",
-  "opponent": "Heat",
-  "opponentRecord": "14-8",
-  "home": false,
-  "kickoffISO": "2026-12-11T00:30:00Z",
-  "dateLabel": "Thu, Dec 10",
-  "timeLabel": "7:30 PM ET",
+  "week": "Game 25",
+  "opponent": "Warriors",
+  "opponentRecord": "13-10",
+  "home": true,
+  "kickoffISO": "2026-12-13T01:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 105-118 vs. Magic",
-     "body": "The Cavaliers lost to the Magic 105-118 at home (Sun, Dec 6). They are 10-13, 8th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Loss, 89-139 at Heat",
+     "body": "The Cavaliers lost to the Heat 89-139 on the road (Thu, Dec 10). They are 10-14, 9th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Heat",
-     "body": "Game 24: at the Heat (14-8), Thu, Dec 10 at 7:30 PM ET.",
+     "title": "Up next: vs. Warriors",
+     "body": "Game 25: vs. the Warriors (13-10), Sat, Dec 12 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -80,7 +80,7 @@
   {
    "team": "Miami Heat",
    "abbr": "MIA",
-   "w": 14,
+   "w": 15,
    "l": 8,
    "me": false
   },
@@ -92,58 +92,58 @@
    "me": false
   },
   {
-   "team": "Orlando Magic",
-   "abbr": "ORL",
-   "w": 11,
-   "l": 10,
+   "team": "New York Knicks",
+   "abbr": "NYK",
+   "w": 13,
+   "l": 11,
    "me": false
   },
   {
-   "team": "New York Knicks",
-   "abbr": "NYK",
-   "w": 12,
+   "team": "Orlando Magic",
+   "abbr": "ORL",
+   "w": 11,
    "l": 11,
+   "me": false
+  },
+  {
+   "team": "Toronto Raptors",
+   "abbr": "TOR",
+   "w": 10,
+   "l": 13,
    "me": false
   },
   {
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
    "w": 10,
-   "l": 13,
+   "l": 14,
    "me": true
   },
   {
-   "team": "Toronto Raptors",
-   "abbr": "TOR",
+   "team": "Chicago Bulls",
+   "abbr": "CHI",
    "w": 9,
-   "l": 13,
+   "l": 14,
    "me": false
   },
   {
    "team": "Indiana Pacers",
    "abbr": "IND",
    "w": 9,
-   "l": 14,
-   "me": false
-  },
-  {
-   "team": "Chicago Bulls",
-   "abbr": "CHI",
-   "w": 8,
-   "l": 14,
+   "l": 15,
    "me": false
   },
   {
    "team": "Washington Wizards",
    "abbr": "WAS",
-   "w": 8,
+   "w": 9,
    "l": 15,
    "me": false
   },
   {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
-   "w": 7,
+   "w": 8,
    "l": 15,
    "me": false
   },
@@ -151,14 +151,14 @@
    "team": "Charlotte Hornets",
    "abbr": "CHA",
    "w": 5,
-   "l": 16,
+   "l": 17,
    "me": false
   },
   {
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 19,
+   "l": 20,
    "me": false
   }
  ],
@@ -400,8 +400,8 @@
    "label": "Gm 24",
    "labelSpoken": "Game 24",
    "date": "Thu, Dec 10",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "89-139"
   },
   {
    "wk": "25",
@@ -410,7 +410,8 @@
    "label": "Gm 25",
    "labelSpoken": "Game 25",
    "date": "Sat, Dec 12",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "26",
@@ -927,31 +928,31 @@
   }
  ],
  "scouting": {
-  "title": "Miami Heat",
+  "title": "Golden State Warriors",
   "facts": [
    [
     "Game",
-    "Thu, Dec 10 · 7:30 PM ET"
+    "Sat, Dec 12 · 8:00 PM ET"
    ],
    [
     "Record",
-    "14-8 · 4th in the Eastern Conference"
+    "13-10 · T-7th in the Western Conference"
    ],
    [
     "Last game",
-    "L 110-138 at Pacers"
+    "W 142-117 vs. Nuggets"
    ],
    [
     "Streak",
-    "L1"
+    "W2"
    ],
    [
     "Offense",
-    "118.5 points per game (1st of 30)"
+    "112.7 points per game (17th of 30)"
    ],
    [
     "Defense",
-    "118.4 points allowed per game (26th of 30)"
+    "112.3 points allowed per game (17th of 30)"
    ]
   ],
   "keys": [],
@@ -964,27 +965,27 @@
  },
  "teamStats": [
   {
-   "v": "116.4",
+   "v": "115.2",
    "k": "Points per game",
    "rank": 5,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2677 points in 23 games"
+   "d": "2766 points in 24 games"
   },
   {
-   "v": "117.1",
+   "v": "118.0",
    "k": "Points allowed per game",
-   "rank": 25,
+   "rank": 26,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2693 allowed"
+   "d": "2832 allowed"
   },
   {
-   "v": "-16",
+   "v": "-66",
    "k": "Point differential",
-   "rank": 16,
+   "rank": 21,
    "of": 30,
    "tie": false,
    "lowIsGood": false

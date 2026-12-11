@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T02:21:28Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
+ "updated": "2026-12-11T08:33:31Z",
+ "updatedLabel": "Fri, Dec 11, 2026 · 3:33 AM ET",
  "team": {
   "abbr": "CHI",
   "name": "Chicago Bulls",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "8-14",
- "divisionPlace": "11th in the Eastern Conference",
- "streak": "L2",
+ "record": "9-14",
+ "divisionPlace": "10th in the Eastern Conference",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 23",
-  "opponent": "Magic",
-  "opponentRecord": "11-10",
-  "home": false,
-  "kickoffISO": "2026-12-11T00:00:00Z",
-  "dateLabel": "Thu, Dec 10",
-  "timeLabel": "7:00 PM ET",
+  "week": "Game 24",
+  "opponent": "Rockets",
+  "opponentRecord": "19-5",
+  "home": true,
+  "kickoffISO": "2026-12-13T23:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "6:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 91-118 vs. Nets",
-     "body": "The Bulls lost to the Nets 91-118 at home (Mon, Dec 7). They are 8-14, 11th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Win, 106-101 at Magic",
+     "body": "The Bulls beat the Magic 106-101 on the road (Thu, Dec 10). They are 9-14, 10th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Magic",
-     "body": "Game 23: at the Magic (11-10), Thu, Dec 10 at 7:00 PM ET.",
+     "title": "Up next: vs. Rockets",
+     "body": "Game 24: vs. the Rockets (19-5), Sun, Dec 13 at 6:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -80,7 +80,7 @@
   {
    "team": "Miami Heat",
    "abbr": "MIA",
-   "w": 14,
+   "w": 15,
    "l": 8,
    "me": false
   },
@@ -92,58 +92,58 @@
    "me": false
   },
   {
-   "team": "Orlando Magic",
-   "abbr": "ORL",
-   "w": 11,
-   "l": 10,
+   "team": "New York Knicks",
+   "abbr": "NYK",
+   "w": 13,
+   "l": 11,
    "me": false
   },
   {
-   "team": "New York Knicks",
-   "abbr": "NYK",
-   "w": 12,
+   "team": "Orlando Magic",
+   "abbr": "ORL",
+   "w": 11,
    "l": 11,
+   "me": false
+  },
+  {
+   "team": "Toronto Raptors",
+   "abbr": "TOR",
+   "w": 10,
+   "l": 13,
    "me": false
   },
   {
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
    "w": 10,
-   "l": 13,
-   "me": false
-  },
-  {
-   "team": "Toronto Raptors",
-   "abbr": "TOR",
-   "w": 9,
-   "l": 13,
-   "me": false
-  },
-  {
-   "team": "Indiana Pacers",
-   "abbr": "IND",
-   "w": 9,
    "l": 14,
    "me": false
   },
   {
    "team": "Chicago Bulls",
    "abbr": "CHI",
-   "w": 8,
+   "w": 9,
    "l": 14,
    "me": true
   },
   {
+   "team": "Indiana Pacers",
+   "abbr": "IND",
+   "w": 9,
+   "l": 15,
+   "me": false
+  },
+  {
    "team": "Washington Wizards",
    "abbr": "WAS",
-   "w": 8,
+   "w": 9,
    "l": 15,
    "me": false
   },
   {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
-   "w": 7,
+   "w": 8,
    "l": 15,
    "me": false
   },
@@ -151,14 +151,14 @@
    "team": "Charlotte Hornets",
    "abbr": "CHA",
    "w": 5,
-   "l": 16,
+   "l": 17,
    "me": false
   },
   {
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 19,
+   "l": 20,
    "me": false
   }
  ],
@@ -390,8 +390,8 @@
    "label": "Gm 23",
    "labelSpoken": "Game 23",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "106-101"
   },
   {
    "wk": "24",
@@ -400,7 +400,8 @@
    "label": "Gm 24",
    "labelSpoken": "Game 24",
    "date": "Sun, Dec 13",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "25",
@@ -926,31 +927,31 @@
   }
  ],
  "scouting": {
-  "title": "Orlando Magic",
+  "title": "Houston Rockets",
   "facts": [
    [
     "Game",
-    "Thu, Dec 10 · 7:00 PM ET"
+    "Sun, Dec 13 · 6:00 PM ET"
    ],
    [
     "Record",
-    "11-10 · 6th in the Eastern Conference"
+    "19-5 · 2nd in the Western Conference"
    ],
    [
     "Last game",
-    "W 118-105 at Cavaliers"
+    "W 127-113 at Clippers"
    ],
    [
     "Streak",
-    "W4"
+    "W7"
    ],
    [
     "Offense",
-    "108.2 points per game (28th of 30)"
+    "118.8 points per game (2nd of 30)"
    ],
    [
     "Defense",
-    "109.7 points allowed per game (9th of 30)"
+    "109.3 points allowed per game (7th of 30)"
    ]
   ],
   "keys": [],
@@ -963,25 +964,25 @@
  },
  "teamStats": [
   {
-   "v": "114.6",
+   "v": "114.2",
    "k": "Points per game",
-   "rank": 9,
+   "rank": 10,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2521 points in 22 games"
+   "d": "2627 points in 23 games"
   },
   {
-   "v": "121.1",
+   "v": "120.2",
    "k": "Points allowed per game",
-   "rank": 30,
+   "rank": 29,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2664 allowed"
+   "d": "2765 allowed"
   },
   {
-   "v": "-143",
+   "v": "-138",
    "k": "Point differential",
    "rank": 25,
    "of": 30,

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T02:21:28Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
+ "updated": "2026-12-11T08:33:31Z",
+ "updatedLabel": "Fri, Dec 11, 2026 · 3:33 AM ET",
  "team": {
   "abbr": "RICE",
   "name": "Rice Owls",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
- "divisionPlace": "T-3rd in American by overall record",
- "streak": "W1",
+ "record": "8-3",
+ "divisionPlace": "3rd in American by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Nicholls",
-  "opponentRecord": "2-8",
+  "week": "Game 12",
+  "opponent": "College Of Biblical Studies",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-11T01:00:00Z",
-  "dateLabel": "Thu, Dec 10",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2026-12-16T17:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "12:00 PM ET",
   "venue": "Tudor Fieldhouse",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 79-71 vs. Sam Houston",
-     "body": "Rice beat Sam Houston 79-71 at home (Fri, Dec 4). That puts them at 7-3, T-3rd in American by overall record.",
+     "tag": "new",
+     "title": "Win, 88-59 vs. Nicholls",
+     "body": "Rice beat Nicholls 88-59 at home (Thu, Dec 10). That puts them at 8-3, 3rd in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Nicholls",
-     "body": "Game 11: vs. Nicholls (2-8), Thu, Dec 10 at 8:00 PM ET, Tudor Fieldhouse.",
+     "title": "Up next: vs. College Of Biblical Studies",
+     "body": "Game 12: vs. College Of Biblical Studies, Wed, Dec 16 at 12:00 PM ET, Tudor Fieldhouse.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Strong Shooting Leads Rice to Dominating Win over Nicholls",
+     "body": "Rice made its first seven shots of the game and never looked back, on its way to a dominating 88-59 win over Nicholls Thursday night from Tudor Fieldhouse.",
+     "sources": [
+      {
+       "name": "Rice athletics",
+       "url": "https://riceowls.com/news/2026/12/10/mens-basketball-strong-shooting-leads-rice-to-dominating-win-over-nicholls"
+      }
+     ],
+     "image": "https://riceowls.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/EGUAGIE_ETERNITY_8_20261210_MBB_NCAA_NICHOLLS_RICE_MLC_7140.jpg",
+     "published": "2026-12-11T05:44:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -118,18 +132,18 @@
    "me": false
   },
   {
+   "team": "Rice Owls",
+   "abbr": "RICE",
+   "w": 8,
+   "l": 3,
+   "me": true
+  },
+  {
    "team": "Memphis Tigers",
    "abbr": "MEM",
    "w": 7,
    "l": 3,
    "me": false
-  },
-  {
-   "team": "Rice Owls",
-   "abbr": "RICE",
-   "w": 7,
-   "l": 3,
-   "me": true
   },
   {
    "team": "North Texas Mean Green",
@@ -303,8 +317,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Thu, Dec 10",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "88-59"
   },
   {
    "wk": "12",
@@ -313,7 +327,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -478,65 +493,30 @@
    "date": "Sun, Mar 7"
   }
  ],
- "scouting": {
-  "title": "Nicholls Colonels",
-  "facts": [
-   [
-    "Game",
-    "Thu, Dec 10 · 8:00 PM ET · Tudor Fieldhouse"
-   ],
-   [
-    "Record",
-    "2-8 · T-8th in Southland (0-2 conference)"
-   ],
-   [
-    "Last game",
-    "L 66-86 vs. Texas A&M-Corpus Christi"
-   ],
-   [
-    "Streak",
-    "L6"
-   ],
-   [
-    "Offense",
-    "69.3 points per game (309th of 365)"
-   ],
-   [
-    "Defense",
-    "75.0 points allowed per game (247th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "83.5",
+   "v": "83.9",
    "k": "Points per game",
-   "rank": 69,
+   "rank": 65,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "835 points in 10 games"
+   "d": "923 points in 11 games"
   },
   {
-   "v": "78.1",
+   "v": "76.4",
    "k": "Points allowed per game",
-   "rank": 302,
+   "rank": 273,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "781 allowed"
+   "d": "840 allowed"
   },
   {
-   "v": "+54",
+   "v": "+83",
    "k": "Point differential",
-   "rank": 186,
+   "rank": 144,
    "of": 365,
    "tie": true,
    "lowIsGood": false

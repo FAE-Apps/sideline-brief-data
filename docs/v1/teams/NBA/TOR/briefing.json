@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T02:21:28Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
+ "updated": "2026-12-11T08:33:31Z",
+ "updatedLabel": "Fri, Dec 11, 2026 · 3:33 AM ET",
  "team": {
   "abbr": "TOR",
   "name": "Toronto Raptors",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "9-13",
- "divisionPlace": "9th in the Eastern Conference",
- "streak": "W1",
+ "record": "10-13",
+ "divisionPlace": "8th in the Eastern Conference",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 23",
-  "opponent": "Bucks",
-  "opponentRecord": "5-19",
+  "week": "Game 24",
+  "opponent": "Thunder",
+  "opponentRecord": "12-12",
   "home": false,
-  "kickoffISO": "2026-12-11T01:00:00Z",
-  "dateLabel": "Thu, Dec 10",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2026-12-13T20:30:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "3:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 117-111 vs. Hornets",
-     "body": "The Raptors beat the Hornets 117-111 at home (Mon, Dec 7). They are 9-13, 9th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Win, 130-119 at Bucks",
+     "body": "The Raptors beat the Bucks 130-119 on the road (Thu, Dec 10). They are 10-13, 8th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Bucks",
-     "body": "Game 23: at the Bucks (5-19), Thu, Dec 10 at 8:00 PM ET.",
+     "title": "Up next: at Thunder",
+     "body": "Game 24: at the Thunder (12-12), Sun, Dec 13 at 3:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -80,7 +80,7 @@
   {
    "team": "Miami Heat",
    "abbr": "MIA",
-   "w": 14,
+   "w": 15,
    "l": 8,
    "me": false
   },
@@ -92,58 +92,58 @@
    "me": false
   },
   {
-   "team": "Orlando Magic",
-   "abbr": "ORL",
-   "w": 11,
-   "l": 10,
-   "me": false
-  },
-  {
    "team": "New York Knicks",
    "abbr": "NYK",
-   "w": 12,
+   "w": 13,
    "l": 11,
    "me": false
   },
   {
-   "team": "Cleveland Cavaliers",
-   "abbr": "CLE",
-   "w": 10,
-   "l": 13,
+   "team": "Orlando Magic",
+   "abbr": "ORL",
+   "w": 11,
+   "l": 11,
    "me": false
   },
   {
    "team": "Toronto Raptors",
    "abbr": "TOR",
-   "w": 9,
+   "w": 10,
    "l": 13,
    "me": true
   },
   {
-   "team": "Indiana Pacers",
-   "abbr": "IND",
-   "w": 9,
+   "team": "Cleveland Cavaliers",
+   "abbr": "CLE",
+   "w": 10,
    "l": 14,
    "me": false
   },
   {
    "team": "Chicago Bulls",
    "abbr": "CHI",
-   "w": 8,
+   "w": 9,
    "l": 14,
+   "me": false
+  },
+  {
+   "team": "Indiana Pacers",
+   "abbr": "IND",
+   "w": 9,
+   "l": 15,
    "me": false
   },
   {
    "team": "Washington Wizards",
    "abbr": "WAS",
-   "w": 8,
+   "w": 9,
    "l": 15,
    "me": false
   },
   {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
-   "w": 7,
+   "w": 8,
    "l": 15,
    "me": false
   },
@@ -151,14 +151,14 @@
    "team": "Charlotte Hornets",
    "abbr": "CHA",
    "w": 5,
-   "l": 16,
+   "l": 17,
    "me": false
   },
   {
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 19,
+   "l": 20,
    "me": false
   }
  ],
@@ -390,8 +390,8 @@
    "label": "Gm 23",
    "labelSpoken": "Game 23",
    "date": "Thu, Dec 10",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "130-119"
   },
   {
    "wk": "24",
@@ -400,7 +400,8 @@
    "label": "Gm 24",
    "labelSpoken": "Game 24",
    "date": "Sun, Dec 13",
-   "time": "3:30 PM ET"
+   "time": "3:30 PM ET",
+   "next": true
   },
   {
    "wk": "25",
@@ -926,31 +927,31 @@
   }
  ],
  "scouting": {
-  "title": "Milwaukee Bucks",
+  "title": "Oklahoma City Thunder",
   "facts": [
    [
     "Game",
-    "Thu, Dec 10 · 8:00 PM ET"
+    "Sun, Dec 13 · 3:30 PM ET"
    ],
    [
     "Record",
-    "5-19 · 15th in the Eastern Conference"
+    "12-12 · 10th in the Western Conference"
    ],
    [
     "Last game",
-    "L 109-136 at Jazz"
+    "W 123-104 at Suns"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "110.2 points per game (23rd of 30)"
+    "113.1 points per game (14th of 30)"
    ],
    [
     "Defense",
-    "119.7 points allowed per game (28th of 30)"
+    "110.7 points allowed per game (10th of 30)"
    ]
   ],
   "keys": [],
@@ -963,27 +964,27 @@
  },
  "teamStats": [
   {
-   "v": "112.6",
+   "v": "113.4",
    "k": "Points per game",
-   "rank": 15,
-   "of": 30,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "2478 points in 22 games"
-  },
-  {
-   "v": "111.5",
-   "k": "Points allowed per game",
    "rank": 13,
    "of": 30,
    "tie": false,
-   "lowIsGood": true,
-   "d": "2453 allowed"
+   "lowIsGood": false,
+   "d": "2608 points in 23 games"
   },
   {
-   "v": "+25",
+   "v": "111.8",
+   "k": "Points allowed per game",
+   "rank": 14,
+   "of": 30,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "2572 allowed"
+  },
+  {
+   "v": "+36",
    "k": "Point differential",
-   "rank": 12,
+   "rank": 13,
    "of": 30,
    "tie": false,
    "lowIsGood": false

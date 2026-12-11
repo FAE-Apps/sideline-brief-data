@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T02:21:28Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
+ "updated": "2026-12-11T08:33:31Z",
+ "updatedLabel": "Fri, Dec 11, 2026 · 3:33 AM ET",
  "team": {
   "abbr": "WAS",
   "name": "Washington Wizards",
@@ -10,16 +10,16 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "8-15",
- "divisionPlace": "12th in the Eastern Conference",
- "streak": "W1",
+ "record": "9-15",
+ "divisionPlace": "T-11th in the Eastern Conference",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 24",
-  "opponent": "Pacers",
-  "opponentRecord": "9-14",
+  "week": "Game 25",
+  "opponent": "Hornets",
+  "opponentRecord": "5-17",
   "home": true,
-  "kickoffISO": "2026-12-11T00:00:00Z",
-  "dateLabel": "Thu, Dec 10",
+  "kickoffISO": "2026-12-13T00:00:00Z",
+  "dateLabel": "Sat, Dec 12",
   "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 115-112 at Knicks",
-     "body": "The Wizards beat the Knicks 115-112 on the road (Sun, Dec 6). They are 8-15, 12th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Win, 106-105 vs. Pacers",
+     "body": "The Wizards beat the Pacers 106-105 at home (Thu, Dec 10). They are 9-15, T-11th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Pacers",
-     "body": "Game 24: vs. the Pacers (9-14), Thu, Dec 10 at 7:00 PM ET.",
+     "title": "Up next: vs. Hornets",
+     "body": "Game 25: vs. the Hornets (5-17), Sat, Dec 12 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -80,7 +80,7 @@
   {
    "team": "Miami Heat",
    "abbr": "MIA",
-   "w": 14,
+   "w": 15,
    "l": 8,
    "me": false
   },
@@ -92,58 +92,58 @@
    "me": false
   },
   {
-   "team": "Orlando Magic",
-   "abbr": "ORL",
-   "w": 11,
-   "l": 10,
+   "team": "New York Knicks",
+   "abbr": "NYK",
+   "w": 13,
+   "l": 11,
    "me": false
   },
   {
-   "team": "New York Knicks",
-   "abbr": "NYK",
-   "w": 12,
+   "team": "Orlando Magic",
+   "abbr": "ORL",
+   "w": 11,
    "l": 11,
+   "me": false
+  },
+  {
+   "team": "Toronto Raptors",
+   "abbr": "TOR",
+   "w": 10,
+   "l": 13,
    "me": false
   },
   {
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
    "w": 10,
-   "l": 13,
-   "me": false
-  },
-  {
-   "team": "Toronto Raptors",
-   "abbr": "TOR",
-   "w": 9,
-   "l": 13,
-   "me": false
-  },
-  {
-   "team": "Indiana Pacers",
-   "abbr": "IND",
-   "w": 9,
    "l": 14,
    "me": false
   },
   {
    "team": "Chicago Bulls",
    "abbr": "CHI",
-   "w": 8,
+   "w": 9,
    "l": 14,
+   "me": false
+  },
+  {
+   "team": "Indiana Pacers",
+   "abbr": "IND",
+   "w": 9,
+   "l": 15,
    "me": false
   },
   {
    "team": "Washington Wizards",
    "abbr": "WAS",
-   "w": 8,
+   "w": 9,
    "l": 15,
    "me": true
   },
   {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
-   "w": 7,
+   "w": 8,
    "l": 15,
    "me": false
   },
@@ -151,14 +151,14 @@
    "team": "Charlotte Hornets",
    "abbr": "CHA",
    "w": 5,
-   "l": 16,
+   "l": 17,
    "me": false
   },
   {
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 19,
+   "l": 20,
    "me": false
   }
  ],
@@ -400,8 +400,8 @@
    "label": "Gm 24",
    "labelSpoken": "Game 24",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "106-105"
   },
   {
    "wk": "25",
@@ -410,7 +410,8 @@
    "label": "Gm 25",
    "labelSpoken": "Game 25",
    "date": "Sat, Dec 12",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "26",
@@ -927,31 +928,31 @@
   }
  ],
  "scouting": {
-  "title": "Indiana Pacers",
+  "title": "Charlotte Hornets",
   "facts": [
    [
     "Game",
-    "Thu, Dec 10 · 7:00 PM ET"
+    "Sat, Dec 12 · 7:00 PM ET"
    ],
    [
     "Record",
-    "9-14 · 10th in the Eastern Conference"
+    "5-17 · 14th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 138-110 vs. Heat"
+    "L 103-114 vs. Knicks"
    ],
    [
     "Streak",
-    "W3"
+    "L3"
    ],
    [
     "Offense",
-    "113.3 points per game (13th of 30)"
+    "102.7 points per game (30th of 30)"
    ],
    [
     "Defense",
-    "114.7 points allowed per game (20th of 30)"
+    "110.8 points allowed per game (11th of 30)"
    ]
   ],
   "keys": [],
@@ -964,25 +965,25 @@
  },
  "teamStats": [
   {
-   "v": "110.1",
+   "v": "109.9",
    "k": "Points per game",
    "rank": 24,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2532 points in 23 games"
+   "d": "2638 points in 24 games"
   },
   {
-   "v": "116.3",
+   "v": "115.9",
    "k": "Points allowed per game",
    "rank": 23,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2676 allowed"
+   "d": "2781 allowed"
   },
   {
-   "v": "-144",
+   "v": "-143",
    "k": "Point differential",
    "rank": 26,
    "of": 30,

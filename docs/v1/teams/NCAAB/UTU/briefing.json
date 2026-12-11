@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T02:21:28Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
+ "updated": "2026-12-11T08:33:31Z",
+ "updatedLabel": "Fri, Dec 11, 2026 · 3:33 AM ET",
  "team": {
   "abbr": "UTU",
   "name": "Utah Tech Trailblazers",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-6",
+ "record": "5-6",
  "divisionPlace": "T-1st in Big Sky (2-0 conference)",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Justice College",
-  "opponentRecord": null,
+  "week": "Game 12",
+  "opponent": "Denver",
+  "opponentRecord": "3-8",
   "home": true,
-  "kickoffISO": "2026-12-11T02:00:00Z",
-  "dateLabel": "Thu, Dec 10",
+  "kickoffISO": "2026-12-15T02:00:00Z",
+  "dateLabel": "Mon, Dec 14",
   "timeLabel": "9:00 PM ET",
   "venue": "Burns Arena",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 84-74 vs. Idaho State",
-     "body": "Utah Tech beat Idaho State 84-74 at home (Sat, Dec 5). That puts them at 4-6, T-1st in Big Sky (2-0 conference).",
+     "tag": "new",
+     "title": "Win, 110-79 vs. Justice College",
+     "body": "Utah Tech beat Justice College 110-79 at home (Thu, Dec 10). That puts them at 5-6, T-1st in Big Sky (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Justice College",
-     "body": "Game 11: vs. Justice College, Thu, Dec 10 at 9:00 PM ET, Burns Arena.",
+     "title": "Up next: vs. Denver",
+     "body": "Game 12: vs. Denver (3-8), Mon, Dec 14 at 9:00 PM ET, Burns Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Balanced Scoring Attack Powers Trailblazers Past Lions, 110-79 on Thursday Night",
+     "body": "The Trailblazers saw a balanced scoring attack with all 14 players scoring at least two points in a 110-79 victory over Justice University on Thursday night in Burns Arena.",
+     "sources": [
+      {
+       "name": "Utah Tech athletics",
+       "url": "https://utahtechtrailblazers.com/news/2026/12/10/mens-basketball-trailblazers-vs-justice.aspx"
+      }
+     ],
+     "image": "https://utahtechtrailblazers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/UTech_MBB_2026_08667.jpg",
+     "published": "2026-12-11T04:45:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -110,20 +124,6 @@
      ],
      "image": "https://utahtechtrailblazers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/mbb.Throwbacks_-147.jpg",
      "published": "2026-12-04T17:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Trailblazers Outlast Weber State in Big Sky Debut Win on Thursday Night, 82-77",
-     "body": "Behind 21 points from both Mark Brown Jr. and Christian Gibson, Utah Tech made its Big Sky Conference debut a successful one with hard-fought 82-77 home victory over in-state rival Weber State on Thursday night in the Burns Arena.",
-     "sources": [
-      {
-       "name": "Utah Tech athletics",
-       "url": "https://utahtechtrailblazers.com/news/2026/12/3/mens-basketball-trailblazers-outlast-weber-state-in-big-sky-debut-win-on-thursday-night-82-77.aspx"
-      }
-     ],
-     "image": "https://utahtechtrailblazers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/3/utmbb_weberhmwrap.jpg",
-     "published": "2026-12-04T05:57:00Z"
     }
    ]
   }
@@ -146,6 +146,13 @@
    "me": false
   },
   {
+   "team": "Utah Tech Trailblazers",
+   "abbr": "UTU",
+   "w": 2,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "Montana Grizzlies",
    "abbr": "MONT",
    "w": 1,
@@ -153,11 +160,11 @@
    "me": false
   },
   {
-   "team": "Utah Tech Trailblazers",
-   "abbr": "UTU",
-   "w": 2,
-   "l": 0,
-   "me": true
+   "team": "Northern Arizona Lumberjacks",
+   "abbr": "NAU",
+   "w": 1,
+   "l": 1,
+   "me": false
   },
   {
    "team": "Weber State Wildcats",
@@ -169,13 +176,6 @@
   {
    "team": "Idaho State Bengals",
    "abbr": "IDST",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Northern Arizona Lumberjacks",
-   "abbr": "NAU",
    "w": 1,
    "l": 1,
    "me": false
@@ -317,8 +317,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Thu, Dec 10",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "110-79"
   },
   {
    "wk": "12",
@@ -327,7 +327,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Mon, Dec 14",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -510,32 +511,67 @@
    "time": "9:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Denver Pioneers",
+  "facts": [
+   [
+    "Game",
+    "Mon, Dec 14 · 9:00 PM ET · Burns Arena"
+   ],
+   [
+    "Record",
+    "3-8 · 10th in WCC by overall record"
+   ],
+   [
+    "Last game",
+    "L 64-77 vs. Sam Houston"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "68.6 points per game (317th of 365)"
+   ],
+   [
+    "Defense",
+    "71.0 points allowed per game (160th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "80.6",
+   "v": "83.3",
    "k": "Points per game",
-   "rank": 127,
+   "rank": 74,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "806 points in 10 games"
+   "d": "916 points in 11 games"
   },
   {
    "v": "78.9",
    "k": "Points allowed per game",
-   "rank": 305,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "789 allowed"
-  },
-  {
-   "v": "+17",
-   "k": "Point differential",
-   "rank": 234,
+   "rank": 306,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "868 allowed"
+  },
+  {
+   "v": "+48",
+   "k": "Point differential",
+   "rank": 201,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

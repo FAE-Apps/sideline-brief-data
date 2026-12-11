@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T02:21:28Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
+ "updated": "2026-12-11T08:33:31Z",
+ "updatedLabel": "Fri, Dec 11, 2026 · 3:33 AM ET",
  "team": {
   "abbr": "NAU",
   "name": "Northern Arizona Lumberjacks",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-6",
+ "record": "4-6",
  "divisionPlace": "T-5th in Big Sky (1-1 conference)",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Nelson American Indian",
+  "week": "Game 11",
+  "opponent": "Justice College",
   "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-11T01:00:00Z",
-  "dateLabel": "Thu, Dec 10",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2026-12-14T17:00:00Z",
+  "dateLabel": "Mon, Dec 14",
+  "timeLabel": "12:00 PM ET",
   "venue": "Rolle Activity Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 80-61 vs. Montana State",
-     "body": "Northern Arizona beat Montana State 80-61 at home (Sat, Dec 5). That puts them at 3-6, T-5th in Big Sky (1-1 conference).",
+     "tag": "new",
+     "title": "Win, 82-68 vs. Nelson American Indian",
+     "body": "Northern Arizona beat Nelson American Indian 82-68 at home (Thu, Dec 10). That puts them at 4-6, T-5th in Big Sky (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Nelson American Indian",
-     "body": "Game 10: vs. Nelson American Indian, Thu, Dec 10 at 8:00 PM ET, Rolle Activity Center.",
+     "title": "Up next: vs. Justice College",
+     "body": "Game 11: vs. Justice College, Mon, Dec 14 at 12:00 PM ET, Rolle Activity Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men’s Basketball Locks Down Nelson University for Second Consecutive Win",
+     "body": "FLAGSTAFF, Ariz. (December 10, 2026) – The Northern Arizona men's basketball team locked down defensively in the second half, holding Nelson University to 24 points, as the Lumberjacks won their second consecutive game, 82-68, on Thursday.",
+     "sources": [
+      {
+       "name": "Northern Arizona athletics",
+       "url": "https://nauathletics.com/news/2026/12/10/mens-basketball-mens-basketball-locks-down-nelson-university-for-second-consecutive-win.aspx"
+      }
+     ],
+     "image": "https://nauathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/Wieskamp.png",
+     "published": "2026-12-11T05:29:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://nauathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/261205_MBB_VS_MSU_1ST_LJ-8.jpg",
      "published": "2026-12-06T04:53:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Montana Pulls Away in Second Half to Defeat NAU in Big Sky Opener",
-     "body": "FLAGSTAFF, Ariz. (December 3, 2026) – Northern Arizona men's basketball fell to Montana 80-62 on Thursday night at Findlay Toyota Court inside the Rolle Activity Center, as the Griz used a strong second half performance and an efficient showing from beyond the arc to pull away in the Lumberjacks' Big Sky Conference…",
-     "sources": [
-      {
-       "name": "Northern Arizona athletics",
-       "url": "https://nauathletics.com/news/2026/12/3/mens-basketball-montana-pulls-away-in-second-half-to-defeat-nau-in-big-sky-opener.aspx"
-      }
-     ],
-     "image": "https://nauathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/3/Ryan_Abelman.png",
-     "published": "2026-12-04T04:55:00Z"
     }
    ]
   }
@@ -118,6 +118,13 @@
    "me": false
   },
   {
+   "team": "Utah Tech Trailblazers",
+   "abbr": "UTU",
+   "w": 2,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Montana Grizzlies",
    "abbr": "MONT",
    "w": 1,
@@ -125,11 +132,11 @@
    "me": false
   },
   {
-   "team": "Utah Tech Trailblazers",
-   "abbr": "UTU",
-   "w": 2,
-   "l": 0,
-   "me": false
+   "team": "Northern Arizona Lumberjacks",
+   "abbr": "NAU",
+   "w": 1,
+   "l": 1,
+   "me": true
   },
   {
    "team": "Weber State Wildcats",
@@ -144,13 +151,6 @@
    "w": 1,
    "l": 1,
    "me": false
-  },
-  {
-   "team": "Northern Arizona Lumberjacks",
-   "abbr": "NAU",
-   "w": 1,
-   "l": 1,
-   "me": true
   },
   {
    "team": "Montana State Bobcats",
@@ -279,8 +279,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Thu, Dec 10",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "82-68"
   },
   {
    "wk": "11",
@@ -289,7 +289,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Mon, Dec 14",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -471,29 +472,29 @@
  "scouting": null,
  "teamStats": [
   {
-   "v": "71.9",
+   "v": "72.9",
    "k": "Points per game",
-   "rank": 282,
+   "rank": 268,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "647 points in 9 games"
+   "d": "729 points in 10 games"
   },
   {
-   "v": "77.9",
+   "v": "76.9",
    "k": "Points allowed per game",
-   "rank": 297,
+   "rank": 279,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "701 allowed"
+   "d": "769 allowed"
   },
   {
-   "v": "-54",
+   "v": "-40",
    "k": "Point differential",
-   "rank": 311,
+   "rank": 295,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

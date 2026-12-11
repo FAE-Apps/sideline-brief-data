@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-11T08:33:31Z",
+ "updatedLabel": "Fri, Dec 11, 2026 · 3:33 AM ET",
  "team": {
   "abbr": "NOP",
   "name": "New Orleans Pelicans",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "7-17",
- "divisionPlace": "12th in the Western Conference",
- "streak": "L2",
+ "record": "7-18",
+ "divisionPlace": "T-12th in the Western Conference",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 25",
-  "opponent": "Nets",
-  "opponentRecord": "7-15",
+  "week": "Game 26",
+  "opponent": "Kings",
+  "opponentRecord": "3-20",
   "home": false,
-  "kickoffISO": "2026-12-11T00:30:00Z",
-  "dateLabel": "Thu, Dec 10",
-  "timeLabel": "7:30 PM ET",
+  "kickoffISO": "2026-12-14T02:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "9:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 119-120 vs. Warriors",
-     "body": "The Pelicans lost to the Warriors 119-120 at home (Mon, Dec 7). They are 7-17, 12th in the Western Conference.",
+     "tag": "new",
+     "title": "Loss, 116-121 at Nets",
+     "body": "The Pelicans lost to the Nets 116-121 on the road (Thu, Dec 10). They are 7-18, T-12th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Nets",
-     "body": "Game 25: at the Nets (7-15), Thu, Dec 10 at 7:30 PM ET.",
+     "title": "Up next: at Kings",
+     "body": "Game 26: at the Kings (3-20), Sun, Dec 13 at 9:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -66,7 +66,7 @@
   {
    "team": "Houston Rockets",
    "abbr": "HOU",
-   "w": 18,
+   "w": 19,
    "l": 5,
    "me": false
   },
@@ -74,21 +74,14 @@
    "team": "Los Angeles Lakers",
    "abbr": "LAL",
    "w": 18,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
    "team": "Minnesota Timberwolves",
    "abbr": "MIN",
    "w": 18,
-   "l": 6,
-   "me": false
-  },
-  {
-   "team": "Portland Trail Blazers",
-   "abbr": "POR",
-   "w": 15,
-   "l": 8,
+   "l": 7,
    "me": false
   },
   {
@@ -99,22 +92,29 @@
    "me": false
   },
   {
-   "team": "Denver Nuggets",
-   "abbr": "DEN",
-   "w": 12,
+   "team": "Portland Trail Blazers",
+   "abbr": "POR",
+   "w": 15,
    "l": 9,
    "me": false
   },
   {
    "team": "Dallas Mavericks",
    "abbr": "DAL",
-   "w": 12,
+   "w": 13,
    "l": 10,
    "me": false
   },
   {
    "team": "Golden State Warriors",
    "abbr": "GSW",
+   "w": 13,
+   "l": 10,
+   "me": false
+  },
+  {
+   "team": "Denver Nuggets",
+   "abbr": "DEN",
    "w": 12,
    "l": 10,
    "me": false
@@ -122,7 +122,7 @@
   {
    "team": "Oklahoma City Thunder",
    "abbr": "OKC",
-   "w": 11,
+   "w": 12,
    "l": 12,
    "me": false
   },
@@ -130,20 +130,20 @@
    "team": "Phoenix Suns",
    "abbr": "PHX",
    "w": 10,
-   "l": 12,
+   "l": 13,
    "me": false
   },
   {
    "team": "New Orleans Pelicans",
    "abbr": "NOP",
    "w": 7,
-   "l": 17,
+   "l": 18,
    "me": true
   },
   {
    "team": "Utah Jazz",
    "abbr": "UTA",
-   "w": 6,
+   "w": 7,
    "l": 18,
    "me": false
   },
@@ -151,13 +151,13 @@
    "team": "LA Clippers",
    "abbr": "LAC",
    "w": 5,
-   "l": 17,
+   "l": 18,
    "me": false
   },
   {
    "team": "Sacramento Kings",
    "abbr": "SAC",
-   "w": 2,
+   "w": 3,
    "l": 20,
    "me": false
   }
@@ -410,8 +410,8 @@
    "label": "Gm 25",
    "labelSpoken": "Game 25",
    "date": "Thu, Dec 10",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "116-121"
   },
   {
    "wk": "26",
@@ -420,7 +420,8 @@
    "label": "Gm 26",
    "labelSpoken": "Game 26",
    "date": "Sun, Dec 13",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "27",
@@ -928,31 +929,31 @@
   }
  ],
  "scouting": {
-  "title": "Brooklyn Nets",
+  "title": "Sacramento Kings",
   "facts": [
    [
     "Game",
-    "Thu, Dec 10 · 7:30 PM ET"
+    "Sun, Dec 13 · 9:00 PM ET"
    ],
    [
     "Record",
-    "7-15 · 13th in the Eastern Conference"
+    "3-20 · 15th in the Western Conference"
    ],
    [
     "Last game",
-    "W 118-91 at Bulls"
+    "W 109-106 vs. Timberwolves"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "110.9 points per game (22nd of 30)"
+    "106.1 points per game (29th of 30)"
    ],
    [
     "Defense",
-    "116.9 points allowed per game (24th of 30)"
+    "118.4 points allowed per game (27th of 30)"
    ]
   ],
   "keys": [],
@@ -967,23 +968,23 @@
   {
    "v": "114.4",
    "k": "Points per game",
-   "rank": 10,
+   "rank": 8,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2745 points in 24 games"
+   "d": "2861 points in 25 games"
   },
   {
    "v": "120.8",
    "k": "Points allowed per game",
-   "rank": 29,
+   "rank": 30,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2898 allowed"
+   "d": "3019 allowed"
   },
   {
-   "v": "-153",
+   "v": "-158",
    "k": "Point differential",
    "rank": 27,
    "of": 30,

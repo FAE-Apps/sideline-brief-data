@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T02:21:28Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
+ "updated": "2026-12-11T08:33:31Z",
+ "updatedLabel": "Fri, Dec 11, 2026 · 3:33 AM ET",
  "team": {
   "abbr": "CSUF",
   "name": "Cal State Fullerton Titans",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-3",
+ "record": "6-3",
  "divisionPlace": "T-5th in Big West (1-1 conference)",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 9",
-  "opponent": "Idaho State",
-  "opponentRecord": "3-6",
+  "week": "Game 10",
+  "opponent": "No. 19 BYU",
+  "opponentRecord": "8-2",
   "home": false,
-  "kickoffISO": "2026-12-11T02:00:00Z",
-  "dateLabel": "Thu, Dec 10",
-  "timeLabel": "9:00 PM ET",
-  "venue": "Reed Gym",
+  "kickoffISO": "2026-12-12T21:30:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "4:30 PM ET",
+  "venue": "Marriott Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 84-91 vs. Long Beach State",
-     "body": "Cal State Fullerton lost to Long Beach State 84-91 at home (Sat, Dec 5). That puts them at 5-3, T-5th in Big West (1-1 conference).",
+     "tag": "new",
+     "title": "Win, 81-51 at Idaho State",
+     "body": "Cal State Fullerton beat Idaho State 81-51 on the road (Thu, Dec 10). That puts them at 6-3, T-5th in Big West (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Idaho State",
-     "body": "Game 9: at Idaho State (3-6), Thu, Dec 10 at 9:00 PM ET, Reed Gym.",
+     "title": "Up next: at BYU",
+     "body": "Game 10: at No. 19 BYU (8-2), Sat, Dec 12 at 4:30 PM ET, Marriott Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Titans Earn 81-51 Victory at Idaho State",
+     "body": "Ward reaches 2,000 career points as Williams and Willenborg lead team with double doubles.",
+     "sources": [
+      {
+       "name": "Cal State Fullerton athletics",
+       "url": "https://fullertontitans.com/news/2026/12/10/mens-basketball-titans-earn-81-51-victory-at-idaho-state.aspx"
+      }
+     ],
+     "image": "https://fullertontitans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/11.18_at_UCLA-4.jpg",
+     "published": "2026-12-11T05:24:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://fullertontitans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/12/11.7_at_SDSU-6.jpg",
      "published": "2026-11-13T05:15:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Dedrique Taylor Joins Latest Episdode of Beyond the Tusks",
-     "body": "Titans men's basketball head coach Dedrique Taylor joined the latest episode of Beyond the Tusks, the official podcast of Titans Athleticc",
-     "sources": [
-      {
-       "name": "Cal State Fullerton athletics",
-       "url": "https://fullertontitans.com/news/2026/11/11/mens-basketball-dedrique-taylor-joins-latest-episdode-of-beyond-the-tusks.aspx"
-      }
-     ],
-     "image": "https://fullertontitans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/9/Screenshot_2026-11-09_at_1.56.34_PM.png",
-     "published": "2026-11-11T15:30:00Z"
     }
    ]
   }
@@ -209,18 +209,18 @@
    "me": false
   },
   {
-   "team": "Utah Valley Wolverines",
-   "abbr": "UVU",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Cal State Fullerton Titans",
    "abbr": "CSUF",
    "w": 1,
    "l": 1,
    "me": true
+  },
+  {
+   "team": "Utah Valley Wolverines",
+   "abbr": "UVU",
+   "w": 1,
+   "l": 1,
+   "me": false
   },
   {
    "team": "Cal State Bakersfield Roadrunners",
@@ -346,8 +346,8 @@
    "label": "Gm 9",
    "labelSpoken": "Game 9",
    "date": "Thu, Dec 10",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "81-51"
   },
   {
    "wk": "10",
@@ -356,7 +356,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 12",
-   "time": "4:30 PM ET"
+   "time": "4:30 PM ET",
+   "next": true
   },
   {
    "wk": "11",
@@ -555,19 +556,23 @@
   }
  ],
  "scouting": {
-  "title": "Idaho State Bengals",
+  "title": "BYU Cougars",
   "facts": [
    [
     "Game",
-    "Thu, Dec 10 · 9:00 PM ET · Reed Gym"
+    "Sat, Dec 12 · 4:30 PM ET · Marriott Center"
    ],
    [
     "Record",
-    "3-6 · T-5th in Big Sky (1-1 conference)"
+    "8-2 · T-5th in Big 12 by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 19 in the AP Top 25"
    ],
    [
     "Last game",
-    "L 74-84 at Utah Tech"
+    "L 82-95 vs. Utah State"
    ],
    [
     "Streak",
@@ -575,11 +580,11 @@
    ],
    [
     "Offense",
-    "76.8 points per game (202nd of 365)"
+    "88.8 points per game (22nd of 365)"
    ],
    [
     "Defense",
-    "80.6 points allowed per game (332nd of 365)"
+    "74.1 points allowed per game (231st of 365)"
    ]
   ],
   "keys": [],
@@ -592,27 +597,27 @@
  },
  "teamStats": [
   {
-   "v": "88.6",
+   "v": "87.8",
    "k": "Points per game",
-   "rank": 23,
+   "rank": 28,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "709 points in 8 games"
+   "d": "790 points in 9 games"
   },
   {
-   "v": "84.4",
+   "v": "80.7",
    "k": "Points allowed per game",
-   "rank": 350,
+   "rank": 334,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "675 allowed"
+   "d": "726 allowed"
   },
   {
-   "v": "+34",
+   "v": "+64",
    "k": "Point differential",
-   "rank": 218,
+   "rank": 168,
    "of": 365,
    "tie": true,
    "lowIsGood": false

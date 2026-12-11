@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T02:21:28Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
+ "updated": "2026-12-11T08:33:31Z",
+ "updatedLabel": "Fri, Dec 11, 2026 · 3:33 AM ET",
  "team": {
   "abbr": "APSU",
   "name": "Austin Peay Governors",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-6",
- "divisionPlace": "9th in UAC by overall record",
- "streak": "L4",
+ "record": "4-6",
+ "divisionPlace": "T-7th in UAC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Air Force",
-  "opponentRecord": "6-4",
-  "home": true,
-  "kickoffISO": "2026-12-11T01:00:00Z",
-  "dateLabel": "Thu, Dec 10",
-  "timeLabel": "8:00 PM ET",
-  "venue": "F&M Bank Arena",
+  "week": "Game 11",
+  "opponent": "Seattle U",
+  "opponentRecord": "7-3",
+  "home": false,
+  "kickoffISO": "2026-12-16T03:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "10:00 PM ET",
+  "venue": "Redhawk Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 66-84 vs. Kennesaw State",
-     "body": "Austin Peay lost to Kennesaw State 66-84 at home (Sat, Dec 5). That puts them at 3-6, 9th in UAC by overall record.",
+     "tag": "new",
+     "title": "Win, 76-68 vs. Air Force",
+     "body": "Austin Peay beat Air Force 76-68 at home (Thu, Dec 10). That puts them at 4-6, T-7th in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Air Force",
-     "body": "Game 10: vs. Air Force (6-4), Thu, Dec 10 at 8:00 PM ET, F&M Bank Arena.",
+     "title": "Up next: at Seattle U",
+     "body": "Game 11: at Seattle U (7-3), Tue, Dec 15 at 10:00 PM ET, Redhawk Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Collins Erupts for 25 in the Second Half, Govs Down Falcons",
+     "body": "One of the nation's premier scorers, Collins scored 25 points across the final 20 minutes of play alone to finish the day with a career-high 34 in Austin Peay basketball's 76-68 win against Air Force, Thursday, on Gary Mathews Court at F&M Bank Arena.",
+     "sources": [
+      {
+       "name": "Austin Peay athletics",
+       "url": "https://letsgopeay.com/news/2026/12/10/mens-basketball-collins-erupts-for-25-in-the-second-half-govs-down-falcons.aspx"
+      }
+     ],
+     "image": "https://letsgopeay.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/Photo_Dec_10_2026__7_35_08_PM.png",
+     "published": "2026-12-11T05:29:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -167,18 +181,18 @@
    "me": false
   },
   {
+   "team": "Austin Peay Governors",
+   "abbr": "APSU",
+   "w": 4,
+   "l": 6,
+   "me": true
+  },
+  {
    "team": "West Georgia Wolves",
    "abbr": "WGA",
    "w": 4,
    "l": 6,
    "me": false
-  },
-  {
-   "team": "Austin Peay Governors",
-   "abbr": "APSU",
-   "w": 3,
-   "l": 6,
-   "me": true
   }
  ],
  "schedule": [
@@ -279,8 +293,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Thu, Dec 10",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "76-68"
   },
   {
    "wk": "11",
@@ -289,7 +303,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 15",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -471,31 +486,31 @@
   }
  ],
  "scouting": {
-  "title": "Air Force Falcons",
+  "title": "Seattle U Redhawks",
   "facts": [
    [
     "Game",
-    "Thu, Dec 10 · 8:00 PM ET · F&M Bank Arena"
+    "Tue, Dec 15 · 10:00 PM ET · Redhawk Center"
    ],
    [
     "Record",
-    "6-4 · T-7th in Mountain West by overall record"
+    "7-3 · 4th in WCC by overall record"
    ],
    [
     "Last game",
-    "W 88-74 vs. Navy"
+    "W 73-62 at San José State"
    ],
    [
     "Streak",
-    "W1"
+    "W2"
    ],
    [
     "Offense",
-    "84.5 points per game (60th of 365)"
+    "77.9 points per game (173rd of 365)"
    ],
    [
     "Defense",
-    "83.0 points allowed per game (345th of 365)"
+    "65.4 points allowed per game (43rd of 365)"
    ]
   ],
   "keys": [],
@@ -510,27 +525,27 @@
   {
    "v": "75.8",
    "k": "Points per game",
-   "rank": 217,
+   "rank": 215,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "682 points in 9 games"
+   "d": "758 points in 10 games"
   },
   {
-   "v": "75.1",
+   "v": "74.4",
    "k": "Points allowed per game",
-   "rank": 252,
+   "rank": 238,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "676 allowed"
+   "d": "744 allowed"
   },
   {
-   "v": "+6",
+   "v": "+14",
    "k": "Point differential",
-   "rank": 252,
+   "rank": 237,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

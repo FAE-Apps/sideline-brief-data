@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T02:21:28Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
+ "updated": "2026-12-11T08:33:31Z",
+ "updatedLabel": "Fri, Dec 11, 2026 · 3:33 AM ET",
  "team": {
   "abbr": "IDST",
   "name": "Idaho State Bengals",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-6",
+ "record": "3-7",
  "divisionPlace": "T-5th in Big Sky (1-1 conference)",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Cal State Fullerton",
-  "opponentRecord": "5-3",
+  "week": "Game 11",
+  "opponent": "Justice College",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-11T02:00:00Z",
-  "dateLabel": "Thu, Dec 10",
-  "timeLabel": "9:00 PM ET",
+  "kickoffISO": "2026-12-12T23:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "6:00 PM ET",
   "venue": "Reed Gym",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 74-84 at Utah Tech",
-     "body": "Idaho State lost to Utah Tech 74-84 on the road (Sat, Dec 5). That puts them at 3-6, T-5th in Big Sky (1-1 conference).",
+     "tag": "new",
+     "title": "Loss, 51-81 vs. Cal State Fullerton",
+     "body": "Idaho State lost to Cal State Fullerton 51-81 at home (Thu, Dec 10). That puts them at 3-7, T-5th in Big Sky (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Cal State Fullerton",
-     "body": "Game 10: vs. Cal State Fullerton (5-3), Thu, Dec 10 at 9:00 PM ET, Reed Gym.",
+     "title": "Up next: vs. Justice College",
+     "body": "Game 11: vs. Justice College, Sat, Dec 12 at 6:00 PM ET, Reed Gym.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Bengals Drop 51-81 Decision to Cal State Fullerton",
+     "body": "POCATELLO, Idaho – Idaho State fell 51-81 to Cal State Fullerton on Wednesday night at Reed Gym. The Bengals moved to 3-7 overall and 1-1 in Big Sky Conference play, while the Titans improved to 6-3 and 1-1 in Big West Conference action.",
+     "sources": [
+      {
+       "name": "Idaho State athletics",
+       "url": "https://isubengals.com/news/2026/12/10/mens-basketball-bengals-drop-51-81-decision-to-cal-state-fullerton.aspx"
+      }
+     ],
+     "image": "https://isubengals.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/_DSC8952.jpg",
+     "published": "2026-12-11T05:23:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://isubengals.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/CB_A2940.jpeg",
      "published": "2026-12-06T04:59:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Bengals Open Big Sky Play with 86-70 Win at Southern Utah",
-     "body": "CEDAR CITY, Utah – Idaho State opened Big Sky Conference play with an 86-70 road victory over Southern Utah on Thursday night at the America First Event Center in Cedar City, Utah. The Bengals improved to 3-5 overall and 1-0 in conference play.",
-     "sources": [
-      {
-       "name": "Idaho State athletics",
-       "url": "https://isubengals.com/news/2026/12/3/mens-basketball-bengals-open-big-sky-play-with-86-70-win-at-southern-utah.aspx"
-      }
-     ],
-     "image": "https://isubengals.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/3/DSC05534.jpg",
-     "published": "2026-12-04T05:19:00Z"
     }
    ]
   }
@@ -118,6 +118,13 @@
    "me": false
   },
   {
+   "team": "Utah Tech Trailblazers",
+   "abbr": "UTU",
+   "w": 2,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Montana Grizzlies",
    "abbr": "MONT",
    "w": 1,
@@ -125,10 +132,10 @@
    "me": false
   },
   {
-   "team": "Utah Tech Trailblazers",
-   "abbr": "UTU",
-   "w": 2,
-   "l": 0,
+   "team": "Northern Arizona Lumberjacks",
+   "abbr": "NAU",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
@@ -144,13 +151,6 @@
    "w": 1,
    "l": 1,
    "me": true
-  },
-  {
-   "team": "Northern Arizona Lumberjacks",
-   "abbr": "NAU",
-   "w": 1,
-   "l": 1,
-   "me": false
   },
   {
    "team": "Montana State Bobcats",
@@ -279,8 +279,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Thu, Dec 10",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "51-81"
   },
   {
    "wk": "11",
@@ -289,7 +289,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -467,65 +468,30 @@
    "date": "Mon, Mar 1"
   }
  ],
- "scouting": {
-  "title": "Cal State Fullerton Titans",
-  "facts": [
-   [
-    "Game",
-    "Thu, Dec 10 · 9:00 PM ET · Reed Gym"
-   ],
-   [
-    "Record",
-    "5-3 · T-5th in Big West (1-1 conference)"
-   ],
-   [
-    "Last game",
-    "L 84-91 vs. Long Beach State"
-   ],
-   [
-    "Streak",
-    "L1"
-   ],
-   [
-    "Offense",
-    "88.6 points per game (23rd of 365)"
-   ],
-   [
-    "Defense",
-    "84.4 points allowed per game (350th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "76.8",
+   "v": "74.2",
    "k": "Points per game",
-   "rank": 202,
+   "rank": 246,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "691 points in 9 games"
+   "d": "742 points in 10 games"
   },
   {
    "v": "80.6",
    "k": "Points allowed per game",
-   "rank": 332,
+   "rank": 333,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "725 allowed"
+   "d": "806 allowed"
   },
   {
-   "v": "-34",
+   "v": "-64",
    "k": "Point differential",
-   "rank": 291,
+   "rank": 314,
    "of": 365,
    "tie": false,
    "lowIsGood": false

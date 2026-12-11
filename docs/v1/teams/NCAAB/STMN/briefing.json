@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T02:21:28Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
+ "updated": "2026-12-11T08:33:31Z",
+ "updatedLabel": "Fri, Dec 11, 2026 · 3:33 AM ET",
  "team": {
   "abbr": "STMN",
   "name": "St. Thomas-Minnesota Tommies",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-7",
- "divisionPlace": "7th in Summit by overall record",
- "streak": "L1",
+ "record": "7-7",
+ "divisionPlace": "T-5th in Summit by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "UNC Asheville",
-  "opponentRecord": "5-6",
+  "week": "Game 15",
+  "opponent": "Arkansas State",
+  "opponentRecord": "9-2",
   "home": true,
-  "kickoffISO": "2026-12-11T01:00:00Z",
-  "dateLabel": "Thu, Dec 10",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2026-12-12T20:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "3:00 PM ET",
   "venue": "Lee & Penny Anderson Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 69-79 at Bucknell",
-     "body": "St. Thomas-Minnesota lost to Bucknell 69-79 on the road (Sat, Dec 5). That puts them at 6-7, 7th in Summit by overall record.",
+     "tag": "new",
+     "title": "Win, 82-75 vs. UNC Asheville",
+     "body": "St. Thomas-Minnesota beat UNC Asheville 82-75 at home (Thu, Dec 10). That puts them at 7-7, T-5th in Summit by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. UNC Asheville",
-     "body": "Game 14: vs. UNC Asheville (5-6), Thu, Dec 10 at 8:00 PM ET, Lee & Penny Anderson Arena.",
+     "title": "Up next: vs. Arkansas State",
+     "body": "Game 15: vs. Arkansas State (9-2), Sat, Dec 12 at 3:00 PM ET, Lee & Penny Anderson Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Big men help Tommies outlast Bulldogs on Thursday, 82-75",
+     "body": "Carter Bjerke and Jeremy Lorenz combine for 36 points, 13 rebounds on 73.6 percent shooting",
+     "sources": [
+      {
+       "name": "St. Thomas-Minnesota athletics",
+       "url": "https://tommiesports.com/news/2026/12/10/mens-basketball-big-men-help-tommies-outlast-bulldogs-on-thursday-82-75"
+      }
+     ],
+     "image": "https://tommiesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/7A8A1156.jpg",
+     "published": "2026-12-11T04:11:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://tommiesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/Lorenz_20261114_MBB_atArmy_125.jpg",
      "published": "2026-12-05T21:42:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "St. Thomas sets largest margin of victory since 1994 in 106-44 win over North Central",
-     "body": "Ten Tommies score at least five points while limiting Rams to 30.8% shooting",
-     "sources": [
-      {
-       "name": "St. Thomas-Minnesota athletics",
-       "url": "https://tommiesports.com/news/2026/12/3/mens-basketball-st-thomas-sets-largest-margin-of-victory-ever-in-106-44-win-over-north-central"
-      }
-     ],
-     "image": "https://tommiesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/3/IMG_20261203_203005__1_.jpg",
-     "published": "2026-12-04T03:35:00Z"
     }
    ]
   }
@@ -139,18 +139,18 @@
    "me": false
   },
   {
+   "team": "St. Thomas-Minnesota Tommies",
+   "abbr": "STMN",
+   "w": 7,
+   "l": 7,
+   "me": true
+  },
+  {
    "team": "Omaha Mavericks",
    "abbr": "OMA",
    "w": 6,
    "l": 6,
    "me": false
-  },
-  {
-   "team": "St. Thomas-Minnesota Tommies",
-   "abbr": "STMN",
-   "w": 6,
-   "l": 7,
-   "me": true
   },
   {
    "team": "North Dakota State Bison",
@@ -298,8 +298,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Thu, Dec 10",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "82-75"
   },
   {
    "wk": "15",
@@ -308,7 +308,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -463,31 +464,31 @@
   }
  ],
  "scouting": {
-  "title": "UNC Asheville Bulldogs",
+  "title": "Arkansas State Red Wolves",
   "facts": [
    [
     "Game",
-    "Thu, Dec 10 · 8:00 PM ET · Lee & Penny Anderson Arena"
+    "Sat, Dec 12 · 3:00 PM ET · Lee & Penny Anderson Arena"
    ],
    [
     "Record",
-    "5-6 · T-4th in Big South by overall record"
+    "9-2 · T-2nd in Sun Belt (0-0 conference)"
    ],
    [
     "Last game",
-    "W 109-59 vs. Alice Lloyd College"
+    "W 88-77 vs. Little Rock"
    ],
    [
     "Streak",
-    "W3"
+    "W8"
    ],
    [
     "Offense",
-    "80.9 points per game (117th of 365)"
+    "92.5 points per game (6th of 365)"
    ],
    [
     "Defense",
-    "80.0 points allowed per game (324th of 365)"
+    "83.5 points allowed per game (347th of 365)"
    ]
   ],
   "keys": [],
@@ -502,27 +503,27 @@
   {
    "v": "82.8",
    "k": "Points per game",
-   "rank": 86,
+   "rank": 92,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1077 points in 13 games"
+   "d": "1159 points in 14 games"
   },
   {
-   "v": "73.4",
+   "v": "73.5",
    "k": "Points allowed per game",
    "rank": 212,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "954 allowed"
+   "d": "1029 allowed"
   },
   {
-   "v": "+123",
+   "v": "+130",
    "k": "Point differential",
-   "rank": 91,
+   "rank": 82,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

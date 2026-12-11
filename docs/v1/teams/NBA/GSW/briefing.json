@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T02:28:20Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 9:28 PM ET",
+ "updated": "2026-12-11T08:33:31Z",
+ "updatedLabel": "Fri, Dec 11, 2026 · 3:33 AM ET",
  "team": {
   "abbr": "GSW",
   "name": "Golden State Warriors",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "12-10",
- "divisionPlace": "T-8th in the Western Conference",
- "streak": "W1",
+ "record": "13-10",
+ "divisionPlace": "T-7th in the Western Conference",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 23",
-  "opponent": "Nuggets",
-  "opponentRecord": "12-9",
-  "home": true,
-  "kickoffISO": "2026-12-11T03:00:00Z",
-  "dateLabel": "Thu, Dec 10",
-  "timeLabel": "10:00 PM ET",
+  "week": "Game 24",
+  "opponent": "Cavaliers",
+  "opponentRecord": "10-14",
+  "home": false,
+  "kickoffISO": "2026-12-13T01:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 120-119 at Pelicans",
-     "body": "The Warriors beat the Pelicans 120-119 on the road (Mon, Dec 7). They are 12-10, T-8th in the Western Conference.",
+     "tag": "new",
+     "title": "Win, 142-117 vs. Nuggets",
+     "body": "The Warriors beat the Nuggets 142-117 at home (Thu, Dec 10). They are 13-10, T-7th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Nuggets",
-     "body": "Game 23: vs. the Nuggets (12-9), Thu, Dec 10 at 10:00 PM ET.",
+     "title": "Up next: at Cavaliers",
+     "body": "Game 24: at the Cavaliers (10-14), Sat, Dec 12 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -66,7 +66,7 @@
   {
    "team": "Houston Rockets",
    "abbr": "HOU",
-   "w": 18,
+   "w": 19,
    "l": 5,
    "me": false
   },
@@ -74,21 +74,14 @@
    "team": "Los Angeles Lakers",
    "abbr": "LAL",
    "w": 18,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
    "team": "Minnesota Timberwolves",
    "abbr": "MIN",
    "w": 18,
-   "l": 6,
-   "me": false
-  },
-  {
-   "team": "Portland Trail Blazers",
-   "abbr": "POR",
-   "w": 15,
-   "l": 8,
+   "l": 7,
    "me": false
   },
   {
@@ -99,30 +92,37 @@
    "me": false
   },
   {
-   "team": "Denver Nuggets",
-   "abbr": "DEN",
-   "w": 12,
+   "team": "Portland Trail Blazers",
+   "abbr": "POR",
+   "w": 15,
    "l": 9,
    "me": false
   },
   {
    "team": "Dallas Mavericks",
    "abbr": "DAL",
-   "w": 12,
+   "w": 13,
    "l": 10,
    "me": false
   },
   {
    "team": "Golden State Warriors",
    "abbr": "GSW",
-   "w": 12,
+   "w": 13,
    "l": 10,
    "me": true
   },
   {
+   "team": "Denver Nuggets",
+   "abbr": "DEN",
+   "w": 12,
+   "l": 10,
+   "me": false
+  },
+  {
    "team": "Oklahoma City Thunder",
    "abbr": "OKC",
-   "w": 11,
+   "w": 12,
    "l": 12,
    "me": false
   },
@@ -130,20 +130,20 @@
    "team": "Phoenix Suns",
    "abbr": "PHX",
    "w": 10,
-   "l": 12,
+   "l": 13,
    "me": false
   },
   {
    "team": "New Orleans Pelicans",
    "abbr": "NOP",
    "w": 7,
-   "l": 17,
+   "l": 18,
    "me": false
   },
   {
    "team": "Utah Jazz",
    "abbr": "UTA",
-   "w": 6,
+   "w": 7,
    "l": 18,
    "me": false
   },
@@ -151,13 +151,13 @@
    "team": "LA Clippers",
    "abbr": "LAC",
    "w": 5,
-   "l": 17,
+   "l": 18,
    "me": false
   },
   {
    "team": "Sacramento Kings",
    "abbr": "SAC",
-   "w": 2,
+   "w": 3,
    "l": 20,
    "me": false
   }
@@ -390,8 +390,8 @@
    "label": "Gm 23",
    "labelSpoken": "Game 23",
    "date": "Thu, Dec 10",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "142-117"
   },
   {
    "wk": "24",
@@ -400,7 +400,8 @@
    "label": "Gm 24",
    "labelSpoken": "Game 24",
    "date": "Sat, Dec 12",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "25",
@@ -926,31 +927,31 @@
   }
  ],
  "scouting": {
-  "title": "Denver Nuggets",
+  "title": "Cleveland Cavaliers",
   "facts": [
    [
     "Game",
-    "Thu, Dec 10 · 10:00 PM ET"
+    "Sat, Dec 12 · 8:00 PM ET"
    ],
    [
     "Record",
-    "12-9 · 7th in the Western Conference"
+    "10-14 · 9th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 115-102 vs. Kings"
+    "L 89-139 at Heat"
    ],
    [
     "Streak",
-    "W1"
+    "L2"
    ],
    [
     "Offense",
-    "114.2 points per game (11th of 30)"
+    "115.2 points per game (5th of 30)"
    ],
    [
     "Defense",
-    "114.6 points allowed per game (19th of 30)"
+    "118.0 points allowed per game (26th of 30)"
    ]
   ],
   "keys": [],
@@ -963,27 +964,27 @@
  },
  "teamStats": [
   {
-   "v": "111.3",
+   "v": "112.7",
    "k": "Points per game",
-   "rank": 19,
+   "rank": 17,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2449 points in 22 games"
+   "d": "2591 points in 23 games"
   },
   {
-   "v": "112.1",
+   "v": "112.3",
    "k": "Points allowed per game",
-   "rank": 16,
+   "rank": 17,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2467 allowed"
+   "d": "2584 allowed"
   },
   {
-   "v": "-18",
+   "v": "+7",
    "k": "Point differential",
-   "rank": 18,
+   "rank": 16,
    "of": 30,
    "tie": false,
    "lowIsGood": false
