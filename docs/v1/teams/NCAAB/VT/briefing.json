@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T20:03:27Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 3:03 PM ET",
+ "updated": "2026-12-11T02:21:28Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
  "team": {
   "abbr": "VT",
   "name": "Virginia Tech Hokies",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
- "divisionPlace": "T-12th in ACC by overall record",
- "streak": "L2",
+ "record": "8-3",
+ "divisionPlace": "T-11th in ACC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Maryland Eastern Shore",
-  "opponentRecord": "2-10",
+  "week": "Game 12",
+  "opponent": "Radford",
+  "opponentRecord": "5-6",
   "home": true,
-  "kickoffISO": "2026-12-11T00:00:00Z",
-  "dateLabel": "Thu, Dec 10",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-13T18:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "1:00 PM ET",
   "venue": "Cassell Coliseum",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 59-64 at West Virginia",
-     "body": "Virginia Tech lost to West Virginia 59-64 on the road (Sat, Dec 5). That puts them at 7-3, T-12th in ACC by overall record.",
+     "tag": "new",
+     "title": "Win, 83-51 vs. Maryland Eastern Shore",
+     "body": "Virginia Tech beat Maryland Eastern Shore 83-51 at home (Thu, Dec 10). That puts them at 8-3, T-11th in ACC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Maryland Eastern Shore",
-     "body": "Game 11: vs. Maryland Eastern Shore (2-10), Thu, Dec 10 at 7:00 PM ET, Cassell Coliseum.",
+     "title": "Up next: vs. Radford",
+     "body": "Game 12: vs. Radford (5-6), Sun, Dec 13 at 1:00 PM ET, Cassell Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -127,6 +127,13 @@
    "me": false
   },
   {
+   "team": "Virginia Tech Hokies",
+   "abbr": "VT",
+   "w": 8,
+   "l": 3,
+   "me": true
+  },
+  {
    "team": "Wake Forest Demon Deacons",
    "abbr": "WAKE",
    "w": 8,
@@ -146,13 +153,6 @@
    "w": 7,
    "l": 3,
    "me": false
-  },
-  {
-   "team": "Virginia Tech Hokies",
-   "abbr": "VT",
-   "w": 7,
-   "l": 3,
-   "me": true
   },
   {
    "team": "North Carolina Tar Heels",
@@ -291,8 +291,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "83-51"
   },
   {
    "wk": "12",
@@ -301,7 +301,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 13",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -485,31 +486,31 @@
   }
  ],
  "scouting": {
-  "title": "Maryland Eastern Shore Hawks",
+  "title": "Radford Highlanders",
   "facts": [
    [
     "Game",
-    "Thu, Dec 10 · 7:00 PM ET · Cassell Coliseum"
+    "Sun, Dec 13 · 1:00 PM ET · Cassell Coliseum"
    ],
    [
     "Record",
-    "2-10 · 8th in MEAC by overall record"
+    "5-6 · T-4th in Big South by overall record"
    ],
    [
     "Last game",
-    "L 41-72 vs. North Carolina A&T"
+    "L 79-85 at East Carolina"
    ],
    [
     "Streak",
-    "L5"
+    "L1"
    ],
    [
     "Offense",
-    "58.4 points per game (363rd of 365)"
+    "78.5 points per game (160th of 365)"
    ],
    [
     "Defense",
-    "73.3 points allowed per game (209th of 365)"
+    "69.7 points allowed per game (124th of 365)"
    ]
   ],
   "keys": [],
@@ -522,27 +523,27 @@
  },
  "teamStats": [
   {
-   "v": "80.6",
+   "v": "80.8",
    "k": "Points per game",
-   "rank": 126,
+   "rank": 120,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "806 points in 10 games"
+   "d": "889 points in 11 games"
   },
   {
-   "v": "71.2",
+   "v": "69.4",
    "k": "Points allowed per game",
-   "rank": 163,
+   "rank": 116,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "712 allowed"
+   "d": "763 allowed"
   },
   {
-   "v": "+94",
+   "v": "+126",
    "k": "Point differential",
-   "rank": 126,
+   "rank": 89,
    "of": 365,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T08:49:59Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 3:49 AM ET",
+ "updated": "2026-12-11T02:21:28Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
  "team": {
   "abbr": "FOR",
   "name": "Fordham Rams",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-2",
+ "record": "11-2",
  "divisionPlace": "2nd in A-10 by overall record",
- "streak": "W5",
+ "streak": "W6",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Bryant",
-  "opponentRecord": "5-7",
+  "week": "Game 14",
+  "opponent": "Central Connecticut",
+  "opponentRecord": "6-4",
   "home": true,
-  "kickoffISO": "2026-12-11T00:00:00Z",
-  "dateLabel": "Thu, Dec 10",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-20T19:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "2:00 PM ET",
   "venue": "Rose Hill Gym",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 89-88 vs. Fairleigh Dickinson",
-     "body": "Fordham beat Fairleigh Dickinson 89-88 at home (Mon, Dec 7). That puts them at 10-2, 2nd in A-10 by overall record.",
+     "tag": "new",
+     "title": "Win, 77-60 vs. Bryant",
+     "body": "Fordham beat Bryant 77-60 at home (Thu, Dec 10). That puts them at 11-2, 2nd in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bryant",
-     "body": "Game 13: vs. Bryant (5-7), Thu, Dec 10 at 7:00 PM ET, Rose Hill Gym.",
+     "title": "Up next: vs. Central Connecticut",
+     "body": "Game 14: vs. Central Connecticut (6-4), Sun, Dec 20 at 2:00 PM ET, Rose Hill Gym.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Men’s Basketball Hosts Bryant on Thursday",
      "body": "The Fordham University Rams continue the 2026-27 season, Fordham's 124th season of basketball, on Thursday, December 10, as they host the Bryant University Bulldogs in the historic Rose Hill Gym at 7:00 p.m.",
@@ -127,7 +127,7 @@
   {
    "team": "Fordham Rams",
    "abbr": "FOR",
-   "w": 10,
+   "w": 11,
    "l": 2,
    "me": true
   },
@@ -344,8 +344,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "77-60"
   },
   {
    "wk": "14",
@@ -354,7 +354,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 20",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -502,31 +503,31 @@
   }
  ],
  "scouting": {
-  "title": "Bryant Bulldogs",
+  "title": "Central Connecticut Blue Devils",
   "facts": [
    [
     "Game",
-    "Thu, Dec 10 · 7:00 PM ET · Rose Hill Gym"
+    "Sun, Dec 20 · 2:00 PM ET · Rose Hill Gym"
    ],
    [
     "Record",
-    "5-7 · 5th in Am. East by overall record"
+    "6-4 · 2nd in NEC by overall record"
    ],
    [
     "Last game",
-    "L 42-75 at Kentucky"
+    "W 76-65 vs. Brown"
    ],
    [
     "Streak",
-    "L2"
+    "W2"
    ],
    [
     "Offense",
-    "66.1 points per game (339th of 365)"
+    "69.4 points per game (307th of 365)"
    ],
    [
     "Defense",
-    "68.8 points allowed per game (109th of 365)"
+    "67.1 points allowed per game (70th of 365)"
    ]
   ],
   "keys": [],
@@ -539,29 +540,29 @@
  },
  "teamStats": [
   {
-   "v": "78.7",
+   "v": "78.5",
    "k": "Points per game",
    "rank": 159,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "944 points in 12 games"
+   "d": "1021 points in 13 games"
   },
   {
-   "v": "66.7",
+   "v": "66.2",
    "k": "Points allowed per game",
-   "rank": 60,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "800 allowed"
-  },
-  {
-   "v": "+144",
-   "k": "Point differential",
-   "rank": 62,
+   "rank": 53,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "860 allowed"
+  },
+  {
+   "v": "+161",
+   "k": "Point differential",
+   "rank": 50,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

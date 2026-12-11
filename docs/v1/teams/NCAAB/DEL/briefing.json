@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T20:03:27Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 3:03 PM ET",
+ "updated": "2026-12-11T02:21:28Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
  "team": {
   "abbr": "DEL",
   "name": "Delaware Blue Hens",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
- "divisionPlace": "T-4th in CUSA by overall record",
- "streak": "W2",
+ "record": "7-4",
+ "divisionPlace": "T-3rd in CUSA by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "William & Mary",
-  "opponentRecord": "7-4",
-  "home": true,
-  "kickoffISO": "2026-12-11T00:00:00Z",
-  "dateLabel": "Thu, Dec 10",
+  "week": "Game 12",
+  "opponent": "Duquesne",
+  "opponentRecord": "7-3",
+  "home": false,
+  "kickoffISO": "2026-12-16T00:00:00Z",
+  "dateLabel": "Tue, Dec 15",
   "timeLabel": "7:00 PM ET",
-  "venue": "Bob Carpenter Center",
+  "venue": "UPMC Cooper Fieldhouse",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 76-58 vs. Yale",
-     "body": "Delaware beat Yale 76-58 at home (Sat, Dec 5). That puts them at 6-4, T-4th in CUSA by overall record.",
+     "tag": "new",
+     "title": "Win, 84-69 vs. William & Mary",
+     "body": "Delaware beat William & Mary 84-69 at home (Thu, Dec 10). That puts them at 7-4, T-3rd in CUSA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. William & Mary",
-     "body": "Game 11: vs. William & Mary (7-4), Thu, Dec 10 at 7:00 PM ET, Bob Carpenter Center.",
+     "title": "Up next: at Duquesne",
+     "body": "Game 12: at Duquesne (7-3), Tue, Dec 15 at 7:00 PM ET, UPMC Cooper Fieldhouse.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -84,7 +84,7 @@
      "published": "2026-12-10T14:20:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Men's Basketball to Host Former CAA Opponent William & Mary",
      "body": "From the Delaware athletics site · Wed, Dec 9.",
@@ -167,18 +167,18 @@
    "me": false
   },
   {
+   "team": "Delaware Blue Hens",
+   "abbr": "DEL",
+   "w": 7,
+   "l": 4,
+   "me": true
+  },
+  {
    "team": "Western Kentucky Hilltoppers",
    "abbr": "WKU",
    "w": 6,
    "l": 4,
    "me": false
-  },
-  {
-   "team": "Delaware Blue Hens",
-   "abbr": "DEL",
-   "w": 6,
-   "l": 4,
-   "me": true
   },
   {
    "team": "Liberty Flames",
@@ -324,8 +324,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "84-69"
   },
   {
    "wk": "12",
@@ -334,7 +334,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -503,31 +504,31 @@
   }
  ],
  "scouting": {
-  "title": "William & Mary Tribe",
+  "title": "Duquesne Dukes",
   "facts": [
    [
     "Game",
-    "Thu, Dec 10 · 7:00 PM ET · Bob Carpenter Center"
+    "Tue, Dec 15 · 7:00 PM ET · UPMC Cooper Fieldhouse"
    ],
    [
     "Record",
-    "7-4 · T-4th in CAA by overall record"
+    "7-3 · 9th in A-10 by overall record"
    ],
    [
     "Last game",
-    "L 72-93 at Ole Miss"
+    "W 66-43 vs. Robert Morris"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "84.2 points per game (62nd of 365)"
+    "71.0 points per game (290th of 365)"
    ],
    [
     "Defense",
-    "78.7 points allowed per game (305th of 365)"
+    "65.2 points allowed per game (41st of 365)"
    ]
   ],
   "keys": [],
@@ -540,27 +541,27 @@
  },
  "teamStats": [
   {
-   "v": "75.6",
+   "v": "76.4",
    "k": "Points per game",
-   "rank": 226,
+   "rank": 208,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "756 points in 10 games"
+   "d": "840 points in 11 games"
   },
   {
-   "v": "65.6",
+   "v": "65.9",
    "k": "Points allowed per game",
-   "rank": 50,
+   "rank": 51,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "656 allowed"
+   "d": "725 allowed"
   },
   {
-   "v": "+100",
+   "v": "+115",
    "k": "Point differential",
-   "rank": 118,
+   "rank": 101,
    "of": 365,
    "tie": true,
    "lowIsGood": false

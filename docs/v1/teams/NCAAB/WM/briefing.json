@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T20:03:27Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 3:03 PM ET",
+ "updated": "2026-12-11T02:21:28Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
  "team": {
   "abbr": "WM",
   "name": "William & Mary Tribe",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
- "divisionPlace": "T-4th in CAA by overall record",
- "streak": "L1",
+ "record": "7-5",
+ "divisionPlace": "6th in CAA by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Delaware",
-  "opponentRecord": "6-4",
+  "week": "Game 13",
+  "opponent": "Richmond",
+  "opponentRecord": "7-4",
   "home": false,
-  "kickoffISO": "2026-12-11T00:00:00Z",
-  "dateLabel": "Thu, Dec 10",
+  "kickoffISO": "2026-12-19T00:00:00Z",
+  "dateLabel": "Fri, Dec 18",
   "timeLabel": "7:00 PM ET",
-  "venue": "Bob Carpenter Center",
+  "venue": "Robins Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 72-93 at Ole Miss",
-     "body": "William & Mary lost to No. 21 Ole Miss 72-93 on the road (Mon, Dec 7). That puts them at 7-4, T-4th in CAA by overall record.",
+     "tag": "new",
+     "title": "Loss, 69-84 at Delaware",
+     "body": "William & Mary lost to Delaware 69-84 on the road (Thu, Dec 10). That puts them at 7-5, 6th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Delaware",
-     "body": "Game 12: at Delaware (6-4), Thu, Dec 10 at 7:00 PM ET, Bob Carpenter Center.",
+     "title": "Up next: at Richmond",
+     "body": "Game 13: at Richmond (7-4), Fri, Dec 18 at 7:00 PM ET, Robins Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -132,18 +132,18 @@
    "me": false
   },
   {
-   "team": "William & Mary Tribe",
-   "abbr": "WM",
-   "w": 7,
-   "l": 4,
-   "me": true
-  },
-  {
    "team": "Towson Tigers",
    "abbr": "TOW",
    "w": 6,
    "l": 4,
    "me": false
+  },
+  {
+   "team": "William & Mary Tribe",
+   "abbr": "WM",
+   "w": 7,
+   "l": 5,
+   "me": true
   },
   {
    "team": "Elon Phoenix",
@@ -313,8 +313,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "69-84"
   },
   {
    "wk": "13",
@@ -323,7 +323,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -480,31 +481,31 @@
   }
  ],
  "scouting": {
-  "title": "Delaware Blue Hens",
+  "title": "Richmond Spiders",
   "facts": [
    [
     "Game",
-    "Thu, Dec 10 · 7:00 PM ET · Bob Carpenter Center"
+    "Fri, Dec 18 · 7:00 PM ET · Robins Center"
    ],
    [
     "Record",
-    "6-4 · T-4th in CUSA by overall record"
+    "7-4 · T-10th in A-10 by overall record"
    ],
    [
     "Last game",
-    "W 76-58 vs. Yale"
+    "L 59-66 at Old Dominion"
    ],
    [
     "Streak",
-    "W2"
+    "L1"
    ],
    [
     "Offense",
-    "75.6 points per game (226th of 365)"
+    "82.3 points per game (97th of 365)"
    ],
    [
     "Defense",
-    "65.6 points allowed per game (50th of 365)"
+    "74.7 points allowed per game (241st of 365)"
    ]
   ],
   "keys": [],
@@ -517,27 +518,27 @@
  },
  "teamStats": [
   {
-   "v": "84.2",
+   "v": "82.9",
    "k": "Points per game",
-   "rank": 62,
+   "rank": 84,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "926 points in 11 games"
+   "d": "995 points in 12 games"
   },
   {
-   "v": "78.7",
+   "v": "79.2",
    "k": "Points allowed per game",
-   "rank": 305,
+   "rank": 311,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "866 allowed"
+   "d": "950 allowed"
   },
   {
-   "v": "+60",
+   "v": "+45",
    "k": "Point differential",
-   "rank": 176,
+   "rank": 202,
    "of": 365,
    "tie": true,
    "lowIsGood": false

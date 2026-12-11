@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T20:03:27Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 3:03 PM ET",
+ "updated": "2026-12-11T02:21:28Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
  "team": {
   "abbr": "BELL",
   "name": "Bellarmine Knights",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
+ "record": "7-6",
  "divisionPlace": "2nd in ASUN by overall record",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Spalding",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-11T00:00:00Z",
-  "dateLabel": "Thu, Dec 10",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Knights Hall",
+  "week": "Game 14",
+  "opponent": "Southern Indiana",
+  "opponentRecord": "3-8",
+  "home": false,
+  "kickoffISO": "2026-12-17T01:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Screaming Eagles Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 79-71 vs. Eastern Illinois",
-     "body": "Bellarmine beat Eastern Illinois 79-71 at home (Sat, Dec 5). That puts them at 6-6, 2nd in ASUN by overall record.",
+     "tag": "new",
+     "title": "Win, 80-44 vs. Spalding",
+     "body": "Bellarmine beat Spalding 80-44 at home (Thu, Dec 10). That puts them at 7-6, 2nd in ASUN by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Spalding",
-     "body": "Game 13: vs. Spalding, Thu, Dec 10 at 7:00 PM ET, Knights Hall.",
+     "title": "Up next: at Southern Indiana",
+     "body": "Game 14: at Southern Indiana (3-8), Wed, Dec 16 at 8:00 PM ET, Screaming Eagles Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -183,7 +183,7 @@
   {
    "team": "Bellarmine Knights",
    "abbr": "BELL",
-   "w": 6,
+   "w": 7,
    "l": 6,
    "me": true
   },
@@ -358,8 +358,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "80-44"
   },
   {
    "wk": "14",
@@ -368,7 +368,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 16",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -517,30 +518,65 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Southern Indiana Screaming Eagles",
+  "facts": [
+   [
+    "Game",
+    "Wed, Dec 16 · 8:00 PM ET · Screaming Eagles Arena"
+   ],
+   [
+    "Record",
+    "3-8 · 7th in OVC by overall record"
+   ],
+   [
+    "Last game",
+    "W 65-64 at Indiana State"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "72.3 points per game (279th of 365)"
+   ],
+   [
+    "Defense",
+    "74.6 points allowed per game (239th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "69.2",
+   "v": "70.1",
    "k": "Points per game",
-   "rank": 309,
+   "rank": 302,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "831 points in 12 games"
+   "d": "911 points in 13 games"
   },
   {
-   "v": "75.3",
+   "v": "72.9",
    "k": "Points allowed per game",
-   "rank": 255,
+   "rank": 203,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "904 allowed"
+   "d": "948 allowed"
   },
   {
-   "v": "-73",
+   "v": "-37",
    "k": "Point differential",
-   "rank": 323,
+   "rank": 292,
    "of": 365,
    "tie": false,
    "lowIsGood": false

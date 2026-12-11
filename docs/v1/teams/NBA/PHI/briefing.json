@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T08:40:03Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
+ "updated": "2026-12-11T02:21:28Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
  "team": {
   "abbr": "PHI",
   "name": "Philadelphia 76ers",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "18-6",
+ "record": "18-7",
  "divisionPlace": "1st in the Eastern Conference",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 25",
-  "opponent": "Pistons",
-  "opponentRecord": "14-8",
+  "week": "Game 26",
+  "opponent": "Magic",
+  "opponentRecord": "11-10",
   "home": true,
-  "kickoffISO": "2026-12-11T00:00:00Z",
-  "dateLabel": "Thu, Dec 10",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-13T00:30:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "7:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 98-107 at Hawks",
-     "body": "The 76ers lost to the Hawks 98-107 on the road (Fri, Dec 4). They are 18-6, 1st in the Eastern Conference.",
+     "tag": "new",
+     "title": "Loss, 93-110 vs. Pistons",
+     "body": "The 76ers lost to the Pistons 93-110 at home (Thu, Dec 10). They are 18-7, 1st in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Pistons",
-     "body": "Game 25: vs. the Pistons (14-8), Thu, Dec 10 at 7:00 PM ET.",
+     "title": "Up next: vs. Magic",
+     "body": "Game 26: vs. the Magic (11-10), Sat, Dec 12 at 7:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -60,7 +60,7 @@
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
    "w": 18,
-   "l": 6,
+   "l": 7,
    "me": true
   },
   {
@@ -73,7 +73,7 @@
   {
    "team": "Detroit Pistons",
    "abbr": "DET",
-   "w": 14,
+   "w": 15,
    "l": 8,
    "me": false
   },
@@ -410,8 +410,8 @@
    "label": "Gm 25",
    "labelSpoken": "Game 25",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "93-110"
   },
   {
    "wk": "26",
@@ -420,7 +420,8 @@
    "label": "Gm 26",
    "labelSpoken": "Game 26",
    "date": "Sat, Dec 12",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "27",
@@ -928,31 +929,31 @@
   }
  ],
  "scouting": {
-  "title": "Detroit Pistons",
+  "title": "Orlando Magic",
   "facts": [
    [
     "Game",
-    "Thu, Dec 10 · 7:00 PM ET"
+    "Sat, Dec 12 · 7:30 PM ET"
    ],
    [
     "Record",
-    "14-8 · T-3rd in the Eastern Conference"
+    "11-10 · 6th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 103-117 vs. Celtics"
+    "W 118-105 at Cavaliers"
    ],
    [
     "Streak",
-    "L1"
+    "W4"
    ],
    [
     "Offense",
-    "111.1 points per game (21st of 30)"
+    "108.2 points per game (28th of 30)"
    ],
    [
     "Defense",
-    "106.1 points allowed per game (2nd of 30)"
+    "109.7 points allowed per game (9th of 30)"
    ]
   ],
   "keys": [],
@@ -965,27 +966,27 @@
  },
  "teamStats": [
   {
-   "v": "112.9",
+   "v": "112.1",
    "k": "Points per game",
-   "rank": 14,
+   "rank": 17,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2710 points in 24 games"
+   "d": "2803 points in 25 games"
   },
   {
-   "v": "111.3",
+   "v": "111.2",
    "k": "Points allowed per game",
    "rank": 12,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2671 allowed"
+   "d": "2781 allowed"
   },
   {
-   "v": "+39",
+   "v": "+22",
    "k": "Point differential",
-   "rank": 11,
+   "rank": 13,
    "of": 30,
    "tie": false,
    "lowIsGood": false

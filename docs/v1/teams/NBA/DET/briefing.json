@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-09T08:40:03Z",
- "updatedLabel": "Wed, Dec 9, 2026 · 3:40 AM ET",
+ "updated": "2026-12-11T02:21:28Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
  "team": {
   "abbr": "DET",
   "name": "Detroit Pistons",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "14-8",
- "divisionPlace": "T-3rd in the Eastern Conference",
- "streak": "L1",
+ "record": "15-8",
+ "divisionPlace": "3rd in the Eastern Conference",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 23",
-  "opponent": "76ers",
-  "opponentRecord": "18-6",
+  "week": "Game 24",
+  "opponent": "Pacers",
+  "opponentRecord": "9-14",
   "home": false,
-  "kickoffISO": "2026-12-11T00:00:00Z",
-  "dateLabel": "Thu, Dec 10",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-13T22:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "5:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 103-117 vs. Celtics",
-     "body": "The Pistons lost to the Celtics 103-117 at home (Sat, Dec 5). They are 14-8, T-3rd in the Eastern Conference.",
+     "tag": "new",
+     "title": "Win, 110-93 at 76ers",
+     "body": "The Pistons beat the 76ers 110-93 on the road (Thu, Dec 10). They are 15-8, 3rd in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at 76ers",
-     "body": "Game 23: at the 76ers (18-6), Thu, Dec 10 at 7:00 PM ET.",
+     "title": "Up next: at Pacers",
+     "body": "Game 24: at the Pacers (9-14), Sun, Dec 13 at 5:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -60,7 +60,7 @@
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
    "w": 18,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
@@ -73,7 +73,7 @@
   {
    "team": "Detroit Pistons",
    "abbr": "DET",
-   "w": 14,
+   "w": 15,
    "l": 8,
    "me": true
   },
@@ -390,8 +390,8 @@
    "label": "Gm 23",
    "labelSpoken": "Game 23",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "110-93"
   },
   {
    "wk": "24",
@@ -400,7 +400,8 @@
    "label": "Gm 24",
    "labelSpoken": "Game 24",
    "date": "Sun, Dec 13",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "25",
@@ -926,31 +927,31 @@
   }
  ],
  "scouting": {
-  "title": "Philadelphia 76ers",
+  "title": "Indiana Pacers",
   "facts": [
    [
     "Game",
-    "Thu, Dec 10 · 7:00 PM ET"
+    "Sun, Dec 13 · 5:00 PM ET"
    ],
    [
     "Record",
-    "18-6 · 1st in the Eastern Conference"
+    "9-14 · 10th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 98-107 at Hawks"
+    "W 138-110 vs. Heat"
    ],
    [
     "Streak",
-    "L1"
+    "W3"
    ],
    [
     "Offense",
-    "112.9 points per game (14th of 30)"
+    "113.3 points per game (13th of 30)"
    ],
    [
     "Defense",
-    "111.3 points allowed per game (12th of 30)"
+    "114.7 points allowed per game (20th of 30)"
    ]
   ],
   "keys": [],
@@ -963,27 +964,27 @@
  },
  "teamStats": [
   {
-   "v": "111.1",
+   "v": "111.0",
    "k": "Points per game",
    "rank": 21,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2444 points in 22 games"
+   "d": "2554 points in 23 games"
   },
   {
-   "v": "106.1",
+   "v": "105.5",
    "k": "Points allowed per game",
    "rank": 2,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2334 allowed"
+   "d": "2427 allowed"
   },
   {
-   "v": "+110",
+   "v": "+127",
    "k": "Point differential",
-   "rank": 8,
+   "rank": 7,
    "of": 30,
    "tie": false,
    "lowIsGood": false

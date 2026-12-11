@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T20:03:27Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 3:03 PM ET",
+ "updated": "2026-12-11T02:21:28Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
  "team": {
   "abbr": "MRMK",
   "name": "Merrimack Warriors",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-6",
+ "record": "4-7",
  "divisionPlace": "T-5th in Metro (1-1 conference)",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Vermont",
-  "opponentRecord": "3-9",
-  "home": true,
-  "kickoffISO": "2026-12-11T00:00:00Z",
-  "dateLabel": "Thu, Dec 10",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Lawler Arena",
+  "week": "Game 12",
+  "opponent": "No. 4 Michigan State",
+  "opponentRecord": "9-1",
+  "home": false,
+  "kickoffISO": "2026-12-12T19:00:00Z",
+  "dateLabel": "Sat, Dec 12",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Breslin Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 67-60 vs. Fairfield",
-     "body": "Merrimack beat Fairfield 67-60 at home (Sun, Dec 6). That puts them at 4-6, T-5th in Metro (1-1 conference).",
+     "tag": "new",
+     "title": "Loss, 74-84 vs. Vermont",
+     "body": "Merrimack lost to Vermont 74-84 at home (Thu, Dec 10). That puts them at 4-7, T-5th in Metro (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Vermont",
-     "body": "Game 11: vs. Vermont (3-9), Thu, Dec 10 at 7:00 PM ET, Lawler Arena.",
+     "title": "Up next: at Michigan State",
+     "body": "Game 12: at No. 4 Michigan State (9-1), Sat, Dec 12 at 2:00 PM ET, Breslin Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -317,8 +317,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "74-84"
   },
   {
    "wk": "12",
@@ -327,7 +327,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -495,31 +496,35 @@
   }
  ],
  "scouting": {
-  "title": "Vermont Catamounts",
+  "title": "Michigan State Spartans",
   "facts": [
    [
     "Game",
-    "Thu, Dec 10 · 7:00 PM ET · Lawler Arena"
+    "Sat, Dec 12 · 2:00 PM ET · Breslin Center"
    ],
    [
     "Record",
-    "3-9 · 8th in Am. East by overall record"
+    "9-1 · T-1st in Big Ten (2-0 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 4 in the AP Top 25"
    ],
    [
     "Last game",
-    "L 47-87 at Florida"
+    "W 76-66 at Maryland"
    ],
    [
     "Streak",
-    "L6"
+    "W5"
    ],
    [
     "Offense",
-    "71.6 points per game (284th of 365)"
+    "81.3 points per game (111th of 365)"
    ],
    [
     "Defense",
-    "74.2 points allowed per game (233rd of 365)"
+    "66.3 points allowed per game (56th of 365)"
    ]
   ],
   "keys": [],
@@ -532,29 +537,29 @@
  },
  "teamStats": [
   {
-   "v": "63.3",
+   "v": "64.3",
    "k": "Points per game",
-   "rank": 351,
+   "rank": 345,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "633 points in 10 games"
+   "d": "707 points in 11 games"
   },
   {
-   "v": "65.2",
+   "v": "66.9",
    "k": "Points allowed per game",
-   "rank": 42,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "652 allowed"
-  },
-  {
-   "v": "-19",
-   "k": "Point differential",
-   "rank": 276,
+   "rank": 67,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "736 allowed"
+  },
+  {
+   "v": "-29",
+   "k": "Point differential",
+   "rank": 284,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

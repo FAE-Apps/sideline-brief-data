@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T20:03:27Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 3:03 PM ET",
+ "updated": "2026-12-11T02:21:28Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
  "team": {
   "abbr": "VMI",
   "name": "VMI Keydets",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-5",
+ "record": "8-5",
  "divisionPlace": "6th in SoCon (1-1 conference)",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Bluefield University",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-10T23:00:00Z",
-  "dateLabel": "Thu, Dec 10",
+  "week": "Game 14",
+  "opponent": "Virginia Tech",
+  "opponentRecord": "8-3",
+  "home": false,
+  "kickoffISO": "2026-12-21T23:00:00Z",
+  "dateLabel": "Mon, Dec 21",
   "timeLabel": "6:00 PM ET",
-  "venue": "Cameron Hall",
+  "venue": "Cassell Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 90-41 vs. Christendom",
-     "body": "VMI beat Christendom 90-41 at home (Mon, Dec 7). That puts them at 7-5, 6th in SoCon (1-1 conference).",
+     "tag": "new",
+     "title": "Win, 89-46 vs. Bluefield University",
+     "body": "VMI beat Bluefield University 89-46 at home (Thu, Dec 10). That puts them at 8-5, 6th in SoCon (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bluefield University",
-     "body": "Game 13: vs. Bluefield University, Thu, Dec 10 at 6:00 PM ET, Cameron Hall.",
+     "title": "Up next: at Virginia Tech",
+     "body": "Game 14: at Virginia Tech (8-3), Mon, Dec 21 at 6:00 PM ET, Cassell Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -351,8 +351,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Thu, Dec 10",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "89-46"
   },
   {
    "wk": "14",
@@ -361,7 +361,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -512,30 +513,65 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Virginia Tech Hokies",
+  "facts": [
+   [
+    "Game",
+    "Mon, Dec 21 · 6:00 PM ET · Cassell Coliseum"
+   ],
+   [
+    "Record",
+    "8-3 · T-11th in ACC by overall record"
+   ],
+   [
+    "Last game",
+    "W 83-51 vs. Maryland Eastern Shore"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "80.8 points per game (120th of 365)"
+   ],
+   [
+    "Defense",
+    "69.4 points allowed per game (116th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "79.2",
+   "v": "80.0",
    "k": "Points per game",
-   "rank": 147,
+   "rank": 134,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "951 points in 12 games"
+   "d": "1040 points in 13 games"
   },
   {
-   "v": "72.1",
+   "v": "70.1",
    "k": "Points allowed per game",
-   "rank": 183,
+   "rank": 134,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "865 allowed"
+   "d": "911 allowed"
   },
   {
-   "v": "+86",
+   "v": "+129",
    "k": "Point differential",
-   "rank": 135,
+   "rank": 82,
    "of": 365,
    "tie": true,
    "lowIsGood": false

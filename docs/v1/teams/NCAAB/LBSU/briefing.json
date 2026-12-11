@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T20:03:27Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 3:03 PM ET",
+ "updated": "2026-12-11T02:21:28Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
  "team": {
   "abbr": "LBSU",
   "name": "Long Beach State Beach",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-6",
+ "record": "4-7",
  "divisionPlace": "T-1st in Big West (2-0 conference)",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Illinois State",
-  "opponentRecord": "5-5",
-  "home": false,
-  "kickoffISO": "2026-12-11T00:00:00Z",
-  "dateLabel": "Thu, Dec 10",
-  "timeLabel": "7:00 PM ET",
-  "venue": "CEFCU Arena",
+  "week": "Game 12",
+  "opponent": "Portland",
+  "opponentRecord": "6-5",
+  "home": true,
+  "kickoffISO": "2026-12-22T22:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Walter Pyramid",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Loss, 71-80 at San José State",
-     "body": "Long Beach State lost to San José State 71-80 on the road (Tue, Dec 8). That puts them at 4-6, T-1st in Big West (2-0 conference).",
+     "title": "Loss, 54-78 at Illinois State",
+     "body": "Long Beach State lost to Illinois State 54-78 on the road (Thu, Dec 10). That puts them at 4-7, T-1st in Big West (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Illinois State",
-     "body": "Game 11: at Illinois State (5-5), Thu, Dec 10 at 7:00 PM ET, CEFCU Arena.",
+     "title": "Up next: vs. Portland",
+     "body": "Game 12: vs. Portland (6-5), Tue, Dec 22 at 5:00 PM ET, Walter Pyramid.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -352,8 +352,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "54-78"
   },
   {
    "wk": "12",
@@ -362,7 +362,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 22",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -545,31 +546,31 @@
   }
  ],
  "scouting": {
-  "title": "Illinois State Redbirds",
+  "title": "Portland Pilots",
   "facts": [
    [
     "Game",
-    "Thu, Dec 10 · 7:00 PM ET · CEFCU Arena"
+    "Tue, Dec 22 · 5:00 PM ET · Walter Pyramid"
    ],
    [
     "Record",
-    "5-5 · T-2nd in MVC (0-0 conference)"
+    "6-5 · 8th in WCC by overall record"
    ],
    [
     "Last game",
-    "L 54-63 at Chicago State"
+    "W 88-79 vs. Lamar"
    ],
    [
     "Streak",
-    "L1"
+    "W2"
    ],
    [
     "Offense",
-    "83.0 points per game (78th of 365)"
+    "85.5 points per game (45th of 365)"
    ],
    [
     "Defense",
-    "69.9 points allowed per game (128th of 365)"
+    "77.6 points allowed per game (293rd of 365)"
    ]
   ],
   "keys": [],
@@ -582,27 +583,27 @@
  },
  "teamStats": [
   {
-   "v": "72.4",
+   "v": "70.7",
    "k": "Points per game",
-   "rank": 275,
+   "rank": 297,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "724 points in 10 games"
+   "d": "778 points in 11 games"
   },
   {
-   "v": "79.4",
+   "v": "79.3",
    "k": "Points allowed per game",
-   "rank": 317,
+   "rank": 314,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "794 allowed"
+   "d": "872 allowed"
   },
   {
-   "v": "-70",
+   "v": "-94",
    "k": "Point differential",
-   "rank": 320,
+   "rank": 329,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-10T20:03:27Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 3:03 PM ET",
+ "updated": "2026-12-11T02:21:28Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 9:21 PM ET",
  "team": {
   "abbr": "ISU",
   "name": "Iowa State Cyclones",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
- "divisionPlace": "13th in Big 12 by overall record",
- "streak": "W2",
+ "record": "7-3",
+ "divisionPlace": "T-11th in Big 12 by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Iowa",
-  "opponentRecord": "6-3",
-  "home": false,
-  "kickoffISO": "2026-12-11T00:00:00Z",
-  "dateLabel": "Thu, Dec 10",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Carver-Hawkeye Arena",
+  "week": "Game 11",
+  "opponent": "North Carolina Central",
+  "opponentRecord": "3-8",
+  "home": true,
+  "kickoffISO": "2026-12-13T23:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Hilton Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 69-43 vs. Purdue",
-     "body": "Iowa State beat Purdue 69-43 at home (Sat, Dec 5). That puts them at 6-3, 13th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Win, 73-61 at Iowa",
+     "body": "Iowa State beat Iowa 73-61 on the road (Thu, Dec 10). That puts them at 7-3, T-11th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Iowa",
-     "body": "Game 10: at Iowa (6-3), Thu, Dec 10 at 7:00 PM ET, Carver-Hawkeye Arena.",
+     "title": "Up next: vs. North Carolina Central",
+     "body": "Game 11: vs. North Carolina Central (3-8), Sun, Dec 13 at 6:00 PM ET, Hilton Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -188,6 +188,13 @@
    "me": false
   },
   {
+   "team": "Iowa State Cyclones",
+   "abbr": "ISU",
+   "w": 7,
+   "l": 3,
+   "me": true
+  },
+  {
    "team": "UCF Knights",
    "abbr": "UCF",
    "w": 7,
@@ -200,13 +207,6 @@
    "w": 7,
    "l": 3,
    "me": false
-  },
-  {
-   "team": "Iowa State Cyclones",
-   "abbr": "ISU",
-   "w": 6,
-   "l": 3,
-   "me": true
   },
   {
    "team": "Colorado Buffaloes",
@@ -328,8 +328,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Thu, Dec 10",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "73-61"
   },
   {
    "wk": "11",
@@ -338,7 +338,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sun, Dec 13",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -531,31 +532,31 @@
   }
  ],
  "scouting": {
-  "title": "Iowa Hawkeyes",
+  "title": "North Carolina Central Eagles",
   "facts": [
    [
     "Game",
-    "Thu, Dec 10 · 7:00 PM ET · Carver-Hawkeye Arena"
+    "Sun, Dec 13 · 6:00 PM ET · Hilton Coliseum"
    ],
    [
     "Record",
-    "6-3 · T-6th in Big Ten (1-1 conference)"
+    "3-8 · 6th in MEAC by overall record"
    ],
    [
     "Last game",
-    "L 71-91 vs. Indiana"
+    "L 63-93 at VCU"
    ],
    [
     "Streak",
-    "L1"
+    "L2"
    ],
    [
     "Offense",
-    "80.0 points per game (134th of 365)"
+    "73.3 points per game (261st of 365)"
    ],
    [
     "Defense",
-    "64.6 points allowed per game (34th of 365)"
+    "69.7 points allowed per game (124th of 365)"
    ]
   ],
   "keys": [],
@@ -568,13 +569,13 @@
  },
  "teamStats": [
   {
-   "v": "77.1",
+   "v": "76.7",
    "k": "Points per game",
-   "rank": 189,
+   "rank": 204,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "694 points in 9 games"
+   "d": "767 points in 10 games"
   },
   {
    "v": "60.6",
@@ -583,14 +584,14 @@
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "545 allowed"
+   "d": "606 allowed"
   },
   {
-   "v": "+149",
+   "v": "+161",
    "k": "Point differential",
-   "rank": 59,
+   "rank": 50,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],
