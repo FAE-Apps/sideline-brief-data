@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T01:55:53Z",
- "updatedLabel": "Thu, Dec 10, 2026 · 8:55 PM ET",
+ "updated": "2026-12-11T04:51:17Z",
+ "updatedLabel": "Thu, Dec 10, 2026 · 11:51 PM ET",
  "team": {
   "abbr": "NE",
   "name": "New England Patriots",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "7-5",
- "divisionPlace": "2nd in AFC East (3 games back)",
- "streak": "W2",
+ "record": "7-6",
+ "divisionPlace": "2nd in AFC East (3.5 games back)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Week 14",
-  "opponent": "Vikings",
+  "week": "Week 15",
+  "opponent": "Chiefs",
   "opponentRecord": "9-3",
-  "home": true,
-  "kickoffISO": "2026-12-11T01:15:00Z",
-  "dateLabel": "Thu, Dec 10",
+  "home": false,
+  "kickoffISO": "2026-12-22T01:15:00Z",
+  "dateLabel": "Mon, Dec 21",
   "timeLabel": "8:15 PM ET",
-  "venue": "Gillette Stadium",
-  "line": "MIN -4.5 · O/U 39.5",
-  "moneyline": "MIN -235 · NE +195"
+  "venue": "GEHA Field at Arrowhead Stadium",
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 26-24 vs. Bills",
-     "body": "The Patriots beat the Bills 26-24 at home in Week 13 (Sun, Dec 6). That puts them at 7-5, 2nd in AFC East (3 games back).",
+     "tag": "new",
+     "title": "Loss, 9-10 vs. Vikings",
+     "body": "The Patriots lost to the Vikings 9-10 at home in Week 14 (Thu, Dec 10). That puts them at 7-6, 2nd in AFC East (3.5 games back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202612060nwe.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612100nwe.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Vikings",
-     "body": "Week 14: vs. the Minnesota Vikings (9-3), Thu, Dec 10 at 8:15 PM ET, Gillette Stadium. Line: MIN -4.5 · O/U 39.5.",
+     "title": "Up next: at Chiefs",
+     "body": "Week 15: at the Kansas City Chiefs (9-3), Mon, Dec 21 at 8:15 PM ET, GEHA Field at Arrowhead Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -77,6 +77,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Gamebook: Vikings at Patriots Week 14",
+     "body": "Download the NFL Gamebook with all of the statistics from the Patriots Week 14 game against the Minnesota Vikings on Thursday, December 10, 2026.",
+     "sources": [
+      {
+       "name": "New England Patriots official site",
+       "url": "https://www.patriots.com/news/gamebook-vikings-at-patriots-week-14"
+      }
+     ],
+     "image": "https://static.clubs.nfl.com/image/private/t_editorial_landscape_12_desktop/patriots/syqek5apqijmwjvrl8y0.jpg",
+     "published": "2026-12-11T04:41:20Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -132,20 +146,6 @@
      ],
      "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/m0lechdaqxjd8dz2regm.jpg",
      "published": "2026-12-10T17:04:59Z"
-    },
-    {
-     "tag": "new",
-     "kind": "article",
-     "title": "Patriots Announce Marcus Jones as the 2026 Walter Payton NFL Man of the Year Club Winner Presented by Nationwide",
-     "body": "Recognized for Excellence on the Field and Exceptional Commitment to the Community National Award Winner to Be Announced at NFL Honors Ahead of Super Bowl LXI.",
-     "sources": [
-      {
-       "name": "New England Patriots official site",
-       "url": "https://www.patriots.com/news/marcus-jones-named-2026-club-winner-for-walter-payton-nfl-man-of-the-year-award-presented-by-nationwide"
-      }
-     ],
-     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/zodfwhty0sg3rpzqfgka.png",
-     "published": "2026-12-10T15:10:54Z"
     }
    ]
   }
@@ -160,7 +160,7 @@
    "note": "Week 14 report · practice: Did Not Participate In Practice"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse).",
+ "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "Buffalo Bills",
@@ -173,7 +173,7 @@
    "team": "New England Patriots",
    "abbr": "NE",
    "w": 7,
-   "l": 5,
+   "l": 6,
    "me": true
   },
   {
@@ -297,15 +297,16 @@
    "opp": "Minnesota Vikings",
    "home": true,
    "date": "Thu, Dec 10",
-   "time": "8:15 PM ET",
-   "next": true
+   "result": "L",
+   "score": "9-10"
   },
   {
    "wk": "15",
    "opp": "Kansas City Chiefs",
    "home": false,
    "date": "Mon, Dec 21",
-   "time": "8:15 PM ET"
+   "time": "8:15 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -330,39 +331,35 @@
   }
  ],
  "scouting": {
-  "title": "Minnesota Vikings",
+  "title": "Kansas City Chiefs",
   "facts": [
    [
     "Game",
-    "Thu, Dec 10 · 8:15 PM ET · Gillette Stadium"
+    "Mon, Dec 21 · 8:15 PM ET · GEHA Field at Arrowhead Stadium"
    ],
    [
     "Record",
-    "9-3 · T-2nd in NFC North (1 game back)"
-   ],
-   [
-    "Line",
-    "MIN -4.5 · O/U 39.5 · MIN -235 · NE +195"
+    "9-3 · T-1st in AFC West"
    ],
    [
     "Last game",
-    "W 30-17 vs. Panthers"
+    "W 17-10 at Rams"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "20.3 points per game (22nd of 32)"
+    "24.8 points per game (9th of 32)"
    ],
    [
     "Defense",
-    "16.0 points allowed per game (2nd of 32)"
+    "15.5 points allowed per game (2nd of 32)"
    ],
    [
     "Injuries",
-    "Week 14: 3 ruled out (Andrew Van Ginkel, Isaiah Rodgers, Myles Price)"
+    "Week 14: 0 ruled out"
    ]
   ],
   "keys": [],
@@ -372,34 +369,34 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Minnesota Vikings official site",
-    "url": "https://www.vikings.com"
+    "name": "Kansas City Chiefs official site",
+    "url": "https://www.chiefs.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "23.5",
+   "v": "22.4",
    "k": "Points per game",
-   "rank": 14,
-   "of": 32,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "282 points in 12 games"
-  },
-  {
-   "v": "23.0",
-   "k": "Points allowed per game",
    "rank": 17,
    "of": 32,
    "tie": false,
-   "lowIsGood": true,
-   "d": "276 allowed"
+   "lowIsGood": false,
+   "d": "291 points in 13 games"
   },
   {
-   "v": "+6",
+   "v": "22.0",
+   "k": "Points allowed per game",
+   "rank": 15,
+   "of": 32,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "286 allowed"
+  },
+  {
+   "v": "+5",
    "k": "Point differential",
-   "rank": 14,
+   "rank": 15,
    "of": 32,
    "tie": true,
    "lowIsGood": false
@@ -447,7 +444,7 @@
    "rankNote": "Outside top 10"
   }
  ],
- "statsNote": "Regular season stats and ranks through Week 13.",
+ "statsNote": "Regular season stats and ranks through Week 14.",
  "sources": [
   {
    "name": "nflverse (CC BY 4.0)",
