@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T04:43:41Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 11:43 PM ET",
+ "updated": "2026-12-12T07:50:47Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 2:50 AM ET",
  "team": {
   "abbr": "DET",
   "name": "Detroit Lions",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "6 Q",
+     "tag": "out",
+     "tagText": "3 OUT",
      "title": "Week 14 injury report",
-     "body": "Questionable or limited: Derrick Moore (DE), Ennis Rakestraw Jr. (CB), Jahmyr Gibbs (RB), Joe Bachie (LB), Penei Sewell (T), Tyler Lacy (DE).",
+     "body": "Out: Joe Bachie (LB), Penei Sewell (T), Tyler Lacy (DE). Questionable or limited: Derrick Moore (DE), Ennis Rakestraw Jr. (CB), Isiah Pacheco (RB), Jahmyr Gibbs (RB), Seth McLaughlin (C).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -194,10 +194,34 @@
  ],
  "injuries": [
   {
+   "player": "Joe Bachie",
+   "pos": "LB",
+   "injury": "Knee",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Penei Sewell",
+   "pos": "T",
+   "injury": "Knee",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Tyler Lacy",
+   "pos": "DE",
+   "injury": "Shoulder",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
    "player": "Derrick Moore",
    "pos": "DE",
    "injury": "Ankle",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 14 report · practice: Limited Participation in Practice"
   },
@@ -205,41 +229,33 @@
    "player": "Ennis Rakestraw Jr.",
    "pos": "CB",
    "injury": "Shoulder",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 14 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Isiah Pacheco",
+   "pos": "RB",
+   "injury": "Back",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 14 report · practice: Full Participation in Practice"
   },
   {
    "player": "Jahmyr Gibbs",
    "pos": "RB",
    "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
-  },
-  {
-   "player": "Joe Bachie",
-   "pos": "LB",
-   "injury": "Knee",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 14 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Penei Sewell",
-   "pos": "T",
-   "injury": "Knee",
-   "status": "Did Not Participate In Practice",
+   "player": "Seth McLaughlin",
+   "pos": "C",
+   "injury": "Back",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 14 report"
-  },
-  {
-   "player": "Tyler Lacy",
-   "pos": "DE",
-   "injury": "Shoulder",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   }
  ],
  "injuryNote": "From the official Week 14 injury report (via nflverse).",
@@ -444,7 +460,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 0 ruled out"
+    "Week 14: 2 ruled out (Dan Moore Jr., Truman Jones)"
    ]
   ],
   "keys": [],

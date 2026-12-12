@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T04:43:41Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 11:43 PM ET",
+ "updated": "2026-12-12T07:50:47Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 2:50 AM ET",
  "team": {
   "abbr": "NO",
   "name": "New Orleans Saints",
@@ -23,7 +23,7 @@
   "timeLabel": "1:00 PM ET",
   "venue": "Bank of America Stadium",
   "line": "CAR -5.5 · O/U 45.5",
-  "moneyline": "NO +205 · CAR -247"
+  "moneyline": "NO +203 · CAR -246"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "5 Q",
+     "tag": "out",
+     "tagText": "4 OUT",
      "title": "Week 14 injury report",
-     "body": "Questionable or limited: Barion Brown (WR), CJ Donaldson (RB), Charlie Smyth (K), Martin Emerson (CB), Tyler Shough (QB).",
+     "body": "Out: Barion Brown (WR), CJ Donaldson (RB), Martin Emerson (CB), Tyler Shough (QB). Questionable or limited: Carl Granderson (LB), Charlie Smyth (K).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -197,41 +197,49 @@
    "player": "Barion Brown",
    "pos": "WR",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "CJ Donaldson",
    "pos": "RB",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
-  },
-  {
-   "player": "Charlie Smyth",
-   "pos": "K",
-   "injury": "Hip",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Martin Emerson",
    "pos": "CB",
    "injury": "Shin",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Tyler Shough",
    "pos": "QB",
    "injury": "Shoulder",
-   "status": "Did Not Participate In Practice",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Carl Granderson",
+   "pos": "LB",
+   "injury": "Hip",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 14 report"
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Charlie Smyth",
+   "pos": "K",
+   "injury": "Hip",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 14 report · practice: Full Participation in Practice"
   }
  ],
  "injuryNote": "From the official Week 14 injury report (via nflverse).",
@@ -416,7 +424,7 @@
    ],
    [
     "Line",
-    "CAR -5.5 · O/U 45.5 · NO +205 · CAR -247"
+    "CAR -5.5 · O/U 45.5 · NO +203 · CAR -246"
    ],
    [
     "Last game",
@@ -436,7 +444,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 0 ruled out"
+    "Week 14: 1 ruled out (Patrick Jones II)"
    ]
   ],
   "keys": [],

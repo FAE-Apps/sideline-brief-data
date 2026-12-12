@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T22:18:12Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 5:18 PM ET",
+ "updated": "2026-12-12T07:50:47Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 2:50 AM ET",
  "team": {
   "abbr": "TB",
   "name": "Tampa Bay Buccaneers",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "4 Q",
+     "tag": "out",
+     "tagText": "2 OUT",
      "title": "Week 14 injury report",
-     "body": "Questionable or limited: Antoine Winfield Jr. (S), Chris Godwin Jr. (WR), Cody Mauch (G), Justin Skule (T).",
+     "body": "Out: Antoine Winfield Jr. (S), Justin Skule (T). Questionable or limited: Chris Godwin Jr. (WR), Cody Mauch (G).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -197,33 +197,33 @@
    "player": "Antoine Winfield Jr.",
    "pos": "S",
    "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
-  },
-  {
-   "player": "Chris Godwin Jr.",
-   "pos": "WR",
-   "injury": "Shoulder",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Cody Mauch",
-   "pos": "G",
-   "injury": "Knee",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Justin Skule",
    "pos": "T",
    "injury": "Calf",
-   "status": "Limited",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Chris Godwin Jr.",
+   "pos": "WR",
+   "injury": "Shoulder",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "note": "Week 14 report · practice: Full Participation in Practice"
+  },
+  {
+   "player": "Cody Mauch",
+   "pos": "G",
+   "injury": "Knee",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 14 report · practice: Full Participation in Practice"
   }
  ],
  "injuryNote": "From the official Week 14 injury report (via nflverse).",
@@ -428,7 +428,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 0 ruled out"
+    "Week 14: 1 ruled out (Trey Hendrickson)"
    ]
   ],
   "keys": [],

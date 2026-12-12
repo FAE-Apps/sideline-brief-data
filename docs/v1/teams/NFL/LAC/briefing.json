@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T04:43:41Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 11:43 PM ET",
+ "updated": "2026-12-12T07:50:47Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 2:50 AM ET",
  "team": {
   "abbr": "LAC",
   "name": "Los Angeles Chargers",
@@ -23,7 +23,7 @@
   "timeLabel": "4:05 PM ET",
   "venue": "Allegiant Stadium",
   "line": "LV -3 · O/U 43.5",
-  "moneyline": "LAC +143 · LV -170"
+  "moneyline": "LAC +144 · LV -170"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "7 Q",
+     "tag": "out",
+     "tagText": "2 OUT",
      "title": "Week 14 injury report",
-     "body": "Questionable or limited: Daiyan Henley (LB), David Njoku (TE), Kimani Vidal (RB), Teair Tart (DT), Theo Wease Jr. (WR), Travis Burke (T)….",
+     "body": "Out: Daiyan Henley (LB), Kimani Vidal (RB). Questionable or limited: David Njoku (TE), Theo Wease Jr. (WR), Travis Burke (T), Tre Harris (WR).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -197,9 +197,17 @@
    "player": "Daiyan Henley",
    "pos": "LB",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Kimani Vidal",
+   "pos": "RB",
+   "injury": "Knee",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "David Njoku",
@@ -210,34 +218,18 @@
    "note": "Week 14 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Kimani Vidal",
-   "pos": "RB",
-   "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
-  },
-  {
-   "player": "Teair Tart",
-   "pos": "DT",
-   "injury": "Illness",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
-  },
-  {
    "player": "Theo Wease Jr.",
    "pos": "WR",
    "injury": "Groin",
-   "status": "Did Not Participate In Practice",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 14 report"
+   "note": "Week 14 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Travis Burke",
    "pos": "T",
    "injury": "Shoulder",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 14 report · practice: Limited Participation in Practice"
   },
@@ -245,9 +237,9 @@
    "player": "Tre Harris",
    "pos": "WR",
    "injury": "Back",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   }
  ],
  "injuryNote": "From the official Week 14 injury report (via nflverse).",
@@ -432,7 +424,7 @@
    ],
    [
     "Line",
-    "LV -3 · O/U 43.5 · LAC +143 · LV -170"
+    "LV -3 · O/U 43.5 · LAC +144 · LV -170"
    ],
    [
     "Last game",
@@ -452,7 +444,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 0 ruled out"
+    "Week 14: 2 ruled out (Darrell Luter Jr., JJ Pegues)"
    ]
   ],
   "keys": [],

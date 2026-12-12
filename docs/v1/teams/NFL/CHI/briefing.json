@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T04:43:41Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 11:43 PM ET",
+ "updated": "2026-12-12T07:50:47Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 2:50 AM ET",
  "team": {
   "abbr": "CHI",
   "name": "Chicago Bears",
@@ -23,7 +23,7 @@
   "timeLabel": "1:00 PM ET",
   "venue": "Hard Rock Stadium",
   "line": "CHI -15.5 · O/U 40.5",
-  "moneyline": "CHI -1540 · MIA +880"
+  "moneyline": "CHI -1580 · MIA +890"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "3 Q",
+     "tag": "out",
+     "tagText": "2 OUT",
      "title": "Week 14 injury report",
-     "body": "Questionable or limited: Colston Loveland (TE), D'Andre Swift (RB), Josh Blackwell (CB).",
+     "body": "Out: Colston Loveland (TE), Josh Blackwell (CB). Questionable or limited: D'Andre Swift (RB), Hayden Large (TE).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -197,25 +197,33 @@
    "player": "Colston Loveland",
    "pos": "TE",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
-  },
-  {
-   "player": "D'Andre Swift",
-   "pos": "RB",
-   "injury": "Knee",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Josh Blackwell",
    "pos": "CB",
    "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "D'Andre Swift",
+   "pos": "RB",
+   "injury": "Knee",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 14 report"
+   "note": "Week 14 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Hayden Large",
+   "pos": "TE",
+   "injury": "Abdomen",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 14 report · practice: Full Participation in Practice"
   }
  ],
  "injuryNote": "From the official Week 14 injury report (via nflverse).",
@@ -400,7 +408,7 @@
    ],
    [
     "Line",
-    "CHI -15.5 · O/U 40.5 · CHI -1540 · MIA +880"
+    "CHI -15.5 · O/U 40.5 · CHI -1580 · MIA +890"
    ],
    [
     "Last game",
@@ -420,7 +428,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 0 ruled out"
+    "Week 14: 1 ruled out (Jared Wayne)"
    ]
   ],
   "keys": [],

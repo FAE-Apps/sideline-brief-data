@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T04:43:41Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 11:43 PM ET",
+ "updated": "2026-12-12T07:50:47Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 2:50 AM ET",
  "team": {
   "abbr": "PHI",
   "name": "Philadelphia Eagles",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "13 Q",
+     "tag": "out",
+     "tagText": "5 OUT",
      "title": "Week 14 injury report",
-     "body": "Questionable or limited: Byron Young (DT), Dallas Goedert (TE), DeVonta Smith (WR), Drew Kendall (C), Jeremiah Trotter Jr. (LB), Jihaad Campbell (LB)….",
+     "body": "Out: Dallas Goedert (TE), Jeremiah Trotter Jr. (LB), Jonathan Jones (CB), Kelee Ringo (CB), Riq Woolen (CB). Questionable or limited: Jalen Carter (DT), Jonathan Greenard (LB), Kenny Moore II (CB), Marcus Epps (S), Tank Bigsby (RB).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -194,7 +194,47 @@
  ],
  "injuries": [
   {
-   "player": "Byron Young",
+   "player": "Dallas Goedert",
+   "pos": "TE",
+   "injury": "Shoulder",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Jeremiah Trotter Jr.",
+   "pos": "LB",
+   "injury": "Concussion",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Jonathan Jones",
+   "pos": "CB",
+   "injury": "Ankle",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Kelee Ringo",
+   "pos": "CB",
+   "injury": "Hamstring",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Riq Woolen",
+   "pos": "CB",
+   "injury": "Quadricep",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Jalen Carter",
    "pos": "DT",
    "injury": "Knee",
    "status": "Limited",
@@ -202,74 +242,18 @@
    "note": "Week 14 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Dallas Goedert",
-   "pos": "TE",
-   "injury": "Shoulder",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
-  },
-  {
-   "player": "DeVonta Smith",
-   "pos": "WR",
-   "injury": "Glute",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Drew Kendall",
-   "pos": "C",
-   "injury": "Heel",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Jeremiah Trotter Jr.",
+   "player": "Jonathan Greenard",
    "pos": "LB",
-   "injury": "Concussion",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
-  },
-  {
-   "player": "Jihaad Campbell",
-   "pos": "LB",
-   "injury": "Knee",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Jonathan Jones",
-   "pos": "CB",
    "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 14 report"
-  },
-  {
-   "player": "Kelee Ringo",
-   "pos": "CB",
-   "injury": "Hamstring",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
+   "note": "Week 14 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Kenny Moore II",
    "pos": "CB",
    "injury": "Foot",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Landon Dickerson",
-   "pos": "G",
-   "injury": "Knee",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 14 report · practice: Limited Participation in Practice"
   },
@@ -282,20 +266,12 @@
    "note": "Week 14 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Quinyon Mitchell",
-   "pos": "CB",
-   "injury": "Quadricep",
-   "status": "Limited",
+   "player": "Tank Bigsby",
+   "pos": "RB",
+   "injury": "Abdomen",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Riq Woolen",
-   "pos": "CB",
-   "injury": "Quadricep",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
+   "note": "Week 14 report · practice: Full Participation in Practice"
   }
  ],
  "injuryNote": "From the official Week 14 injury report (via nflverse).",
@@ -502,7 +478,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 0 ruled out"
+    "Week 14: 2 ruled out (Arden Key, Will Mallory)"
    ]
   ],
   "keys": [],

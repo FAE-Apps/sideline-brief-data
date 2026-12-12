@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T01:52:59Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 8:52 PM ET",
+ "updated": "2026-12-12T07:50:47Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 2:50 AM ET",
  "team": {
   "abbr": "DEN",
   "name": "Denver Broncos",
@@ -48,6 +48,23 @@
      "tag": "",
      "title": "Up next: at Jets",
      "body": "Week 14: at the New York Jets (4-8), Sun, Dec 13 at 1:00 PM ET, MetLife Stadium. Line: DEN -3 · O/U 42.5.",
+     "sources": [
+      {
+       "name": "nflverse (CC BY 4.0)",
+       "url": "https://github.com/nflverse/nflverse-data"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Injuries",
+   "items": [
+    {
+     "tag": "q",
+     "tagText": "1 Q",
+     "title": "Week 14 injury report",
+     "body": "Questionable or limited: Eyioma Uwazurike (DE).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -175,7 +192,16 @@
    ]
   }
  ],
- "injuries": [],
+ "injuries": [
+  {
+   "player": "Eyioma Uwazurike",
+   "pos": "DE",
+   "injury": "Shoulder",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 14 report · practice: Full Participation in Practice"
+  }
+ ],
  "injuryNote": "From the official Week 14 injury report (via nflverse).",
  "standings": [
   {
@@ -378,7 +404,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 0 ruled out"
+    "Week 14: 1 ruled out (Blake Freeland)"
    ]
   ],
   "keys": [],

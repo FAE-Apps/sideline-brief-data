@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T01:52:59Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 8:52 PM ET",
+ "updated": "2026-12-12T07:50:47Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 2:50 AM ET",
  "team": {
   "abbr": "BAL",
   "name": "Baltimore Ravens",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "4 Q",
+     "tag": "out",
+     "tagText": "1 OUT",
      "title": "Week 14 injury report",
-     "body": "Questionable or limited: Nnamdi Madubuike (DT), Rashod Bateman (WR), Trey Hendrickson (LB), Tyler Loop (K).",
+     "body": "Out: Trey Hendrickson (LB). Questionable or limited: Bilhal Kone (CB), Olaivavega Ioane (G), Rashod Bateman (WR), Tyler Loop (K).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -194,34 +194,42 @@
  ],
  "injuries": [
   {
-   "player": "Nnamdi Madubuike",
-   "pos": "DT",
-   "injury": "Hamstring",
-   "status": "Limited",
+   "player": "Trey Hendrickson",
+   "pos": "LB",
+   "injury": "Elbow",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Bilhal Kone",
+   "pos": "CB",
+   "injury": "Quadricep",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "note": "Week 14 report · practice: Full Participation in Practice"
+  },
+  {
+   "player": "Olaivavega Ioane",
+   "pos": "G",
+   "injury": "Hand",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Rashod Bateman",
    "pos": "WR",
    "injury": "Illness",
-   "status": "Did Not Participate In Practice",
+   "status": "Doubtful",
    "cls": "q",
-   "note": "Week 14 report"
-  },
-  {
-   "player": "Trey Hendrickson",
-   "pos": "LB",
-   "injury": "Elbow",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Tyler Loop",
    "pos": "K",
    "injury": "Groin",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 14 report · practice: Limited Participation in Practice"
   }
@@ -428,7 +436,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 0 ruled out"
+    "Week 14: 2 ruled out (Justin Skule, Antoine Winfield Jr.)"
    ]
   ],
   "keys": [],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T04:43:41Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 11:43 PM ET",
+ "updated": "2026-12-12T07:50:47Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 2:50 AM ET",
  "team": {
   "abbr": "ATL",
   "name": "Atlanta Falcons",
@@ -23,7 +23,7 @@
   "timeLabel": "1:00 PM ET",
   "venue": "Huntington Bank Field",
   "line": "CLE -3 · O/U 35.5",
-  "moneyline": "ATL +146 · CLE -173"
+  "moneyline": "ATL +146 · CLE -172"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "13 Q",
+     "tag": "out",
+     "tagText": "3 OUT",
      "title": "Week 14 injury report",
-     "body": "Questionable or limited: Beaux Collins (WR), Billy Bowman Jr. (CB), Cameron Williams (T), DeMarcco Hellams (S), Gervon Dexter Sr. (DT), Jahan Dotson (WR)….",
+     "body": "Out: Beaux Collins (WR), Billy Bowman Jr. (CB), LaCale London (DT). Questionable or limited: Cameron Thomas (DE), Cameron Williams (T), DeMarcco Hellams (S), Gervon Dexter Sr. (DT), Kyle Pitts (TE), Matthew Bergeron (G)….",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -197,25 +197,41 @@
    "player": "Beaux Collins",
    "pos": "WR",
    "injury": "Concussion",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Billy Bowman Jr.",
    "pos": "CB",
    "injury": "Hamstring",
-   "status": "Did Not Participate In Practice",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "LaCale London",
+   "pos": "DT",
+   "injury": "Hip",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Cameron Thomas",
+   "pos": "DE",
+   "injury": "Back",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 14 report"
+   "note": "Week 14 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Cameron Williams",
    "pos": "T",
    "injury": "Illness",
-   "status": "Did Not Participate In Practice",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 14 report"
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "DeMarcco Hellams",
@@ -229,23 +245,7 @@
    "player": "Gervon Dexter Sr.",
    "pos": "DT",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
-  },
-  {
-   "player": "Jahan Dotson",
-   "pos": "WR",
-   "injury": "Hamstring",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Kendal Daniels",
-   "pos": "LB",
-   "injury": "Achilles",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 14 report · practice: Limited Participation in Practice"
   },
@@ -253,17 +253,9 @@
    "player": "Kyle Pitts",
    "pos": "TE",
    "injury": "Foot",
-   "status": "Did Not Participate In Practice",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 14 report"
-  },
-  {
-   "player": "LaCale London",
-   "pos": "DT",
-   "injury": "Hip",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
+   "note": "Week 14 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Matthew Bergeron",
@@ -277,25 +269,17 @@
    "player": "Samson Ebukam",
    "pos": "DE",
    "injury": "Hamstring",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "note": "Week 14 report · practice: Full Participation in Practice"
   },
   {
    "player": "Sydney Brown",
    "pos": "S",
    "injury": "Calf",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Zachariah Branch",
-   "pos": "WR",
-   "injury": "Hamstring",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   }
  ],
  "injuryNote": "From the official Week 14 injury report (via nflverse).",
@@ -480,7 +464,7 @@
    ],
    [
     "Line",
-    "CLE -3 · O/U 35.5 · ATL +146 · CLE -173"
+    "CLE -3 · O/U 35.5 · ATL +146 · CLE -172"
    ],
    [
     "Last game",
@@ -500,7 +484,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 0 ruled out"
+    "Week 14: 1 ruled out (Quinshon Judkins)"
    ]
   ],
   "keys": [],

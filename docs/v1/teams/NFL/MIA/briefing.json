@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T04:43:41Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 11:43 PM ET",
+ "updated": "2026-12-12T07:50:47Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 2:50 AM ET",
  "team": {
   "abbr": "MIA",
   "name": "Miami Dolphins",
@@ -23,7 +23,7 @@
   "timeLabel": "1:00 PM ET",
   "venue": "Hard Rock Stadium",
   "line": "CHI -15.5 · O/U 40.5",
-  "moneyline": "CHI -1540 · MIA +880"
+  "moneyline": "CHI -1580 · MIA +890"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "9 Q",
+     "tag": "out",
+     "tagText": "1 OUT",
      "title": "Week 14 injury report",
-     "body": "Questionable or limited: Austin Jackson (T), Dante Trader Jr. (S), Jackson Woodard (LB), Jared Wayne (WR), Julius Brents (CB), Malik Willis (QB)….",
+     "body": "Out: Jared Wayne (WR). Questionable or limited: Austin Jackson (T), Dante Trader Jr. (S), Julius Brents (CB), Malik Willis (QB), Ollie Gordon II (RB), Trey Moore (LB).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -194,36 +194,28 @@
  ],
  "injuries": [
   {
+   "player": "Jared Wayne",
+   "pos": "WR",
+   "injury": "Quadricep",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
    "player": "Austin Jackson",
    "pos": "T",
    "injury": "Elbow",
-   "status": "Did Not Participate In Practice",
+   "status": "Doubtful",
    "cls": "q",
-   "note": "Week 14 report"
+   "note": "Week 14 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Dante Trader Jr.",
    "pos": "S",
    "injury": "Groin",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 14 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Jackson Woodard",
-   "pos": "LB",
-   "injury": "Shoulder",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Jared Wayne",
-   "pos": "WR",
-   "injury": "Quadricep",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
   },
   {
    "player": "Julius Brents",
@@ -237,7 +229,7 @@
    "player": "Malik Willis",
    "pos": "QB",
    "injury": "Groin",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 14 report · practice: Limited Participation in Practice"
   },
@@ -245,23 +237,15 @@
    "player": "Ollie Gordon II",
    "pos": "RB",
    "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
+   "status": "Doubtful",
    "cls": "q",
-   "note": "Week 14 report"
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Trey Moore",
    "pos": "LB",
    "injury": "Ankle",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Zayne Anderson",
-   "pos": "S",
-   "injury": "Neck",
-   "status": "Limited",
+   "status": "Doubtful",
    "cls": "q",
    "note": "Week 14 report · practice: Limited Participation in Practice"
   }
@@ -448,7 +432,7 @@
    ],
    [
     "Line",
-    "CHI -15.5 · O/U 40.5 · CHI -1540 · MIA +880"
+    "CHI -15.5 · O/U 40.5 · CHI -1580 · MIA +890"
    ],
    [
     "Last game",
@@ -468,7 +452,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 0 ruled out"
+    "Week 14: 2 ruled out (Josh Blackwell, Colston Loveland)"
    ]
   ],
   "keys": [],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T22:18:12Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 5:18 PM ET",
+ "updated": "2026-12-12T07:50:47Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 2:50 AM ET",
  "team": {
   "abbr": "WAS",
   "name": "Washington Commanders",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "6 Q",
+     "tag": "out",
+     "tagText": "3 OUT",
      "title": "Week 14 injury report",
-     "body": "Questionable or limited: Amik Robertson (CB), Antonio Williams (WR), Charles Omenihu (DE), Frankie Luvu (LB), Jordan Magee (LB), Luke McCaffrey (WR).",
+     "body": "Out: Antonio Williams (WR), Charles Omenihu (DE), Luke McCaffrey (WR). Questionable or limited: Jordan Magee (LB).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -96,52 +96,36 @@
  ],
  "injuries": [
   {
-   "player": "Amik Robertson",
-   "pos": "CB",
-   "injury": "Ankle",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
-  },
-  {
    "player": "Antonio Williams",
    "pos": "WR",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Charles Omenihu",
    "pos": "DE",
    "injury": "Calf",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Frankie Luvu",
-   "pos": "LB",
-   "injury": "Illness",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Jordan Magee",
-   "pos": "LB",
-   "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Luke McCaffrey",
    "pos": "WR",
    "injury": "Neck",
-   "status": "Did Not Participate In Practice",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Jordan Magee",
+   "pos": "LB",
+   "injury": "Ankle",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 14 report"
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   }
  ],
  "injuryNote": "From the official Week 14 injury report (via nflverse).",
@@ -348,7 +332,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 0 ruled out"
+    "Week 14: 4 ruled out (Trent Brown, Jake Hansen, Kayshon Boutte…)"
    ]
   ],
   "keys": [],

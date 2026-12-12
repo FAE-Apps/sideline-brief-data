@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T22:18:12Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 5:18 PM ET",
+ "updated": "2026-12-12T07:50:47Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 2:50 AM ET",
  "team": {
   "abbr": "GB",
   "name": "Green Bay Packers",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "10 Q",
+     "tag": "out",
+     "tagText": "2 OUT",
      "title": "Week 14 injury report",
-     "body": "Questionable or limited: Aaron Banks (G), Christian Watson (WR), Collin Oliver (LB), Jacob Monk (C), Jonathan Ford (DT), Josh Jacobs (RB)….",
+     "body": "Out: Collin Oliver (LB), Skyy Moore (WR). Questionable or limited: Aaron Banks (G), Christian Watson (WR), Jacob Monk (C), Jonathan Ford (DT), Josh Jacobs (RB), Lukas Van Ness (LB)….",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -194,10 +194,26 @@
  ],
  "injuries": [
   {
+   "player": "Collin Oliver",
+   "pos": "LB",
+   "injury": "Calf",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Skyy Moore",
+   "pos": "WR",
+   "injury": "Rib",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
    "player": "Aaron Banks",
    "pos": "G",
    "injury": "Elbow",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 14 report · practice: Limited Participation in Practice"
   },
@@ -210,18 +226,10 @@
    "note": "Week 14 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Collin Oliver",
-   "pos": "LB",
-   "injury": "Calf",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
-  },
-  {
    "player": "Jacob Monk",
    "pos": "C",
    "injury": "Quadricep",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 14 report · practice: Limited Participation in Practice"
   },
@@ -229,7 +237,7 @@
    "player": "Jonathan Ford",
    "pos": "DT",
    "injury": "Calf",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 14 report · practice: Limited Participation in Practice"
   },
@@ -237,7 +245,7 @@
    "player": "Josh Jacobs",
    "pos": "RB",
    "injury": "Finger",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 14 report · practice: Limited Participation in Practice"
   },
@@ -245,9 +253,9 @@
    "player": "Lukas Van Ness",
    "pos": "LB",
    "injury": "Toe",
-   "status": "Did Not Participate In Practice",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 14 report"
+   "note": "Week 14 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Matthew Golden",
@@ -266,12 +274,12 @@
    "note": "Week 14 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Skyy Moore",
-   "pos": "WR",
-   "injury": "Rib",
-   "status": "Did Not Participate In Practice",
+   "player": "Sean Rhyan",
+   "pos": "C",
+   "injury": "Ankle",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 14 report"
+   "note": "Week 14 report · practice: Limited Participation in Practice"
   }
  ],
  "injuryNote": "From the official Week 14 injury report (via nflverse).",
@@ -476,7 +484,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 0 ruled out"
+    "Week 14: 1 ruled out (Greg Rousseau)"
    ]
   ],
   "keys": [],

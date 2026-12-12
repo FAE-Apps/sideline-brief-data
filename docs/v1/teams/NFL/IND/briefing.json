@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T04:43:41Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 11:43 PM ET",
+ "updated": "2026-12-12T07:50:47Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 2:50 AM ET",
  "team": {
   "abbr": "IND",
   "name": "Indianapolis Colts",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "4 Q",
+     "tag": "out",
+     "tagText": "2 OUT",
      "title": "Week 14 injury report",
-     "body": "Questionable or limited: Andrew Ogletree (TE), Arden Key (DE), Seth McGowan (RB), Will Mallory (TE).",
+     "body": "Out: Arden Key (DE), Will Mallory (TE). Questionable or limited: Andrew Ogletree (TE), Charvarius Ward (CB), Micheal Clemons (DE), Seth McGowan (RB).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -194,36 +194,52 @@
  ],
  "injuries": [
   {
-   "player": "Andrew Ogletree",
-   "pos": "TE",
-   "injury": "Knee",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
-  },
-  {
    "player": "Arden Key",
    "pos": "DE",
    "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
-  },
-  {
-   "player": "Seth McGowan",
-   "pos": "RB",
-   "injury": "Hamstring",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Will Mallory",
    "pos": "TE",
    "injury": "Hamstring",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Andrew Ogletree",
+   "pos": "TE",
+   "injury": "Knee",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Charvarius Ward",
+   "pos": "CB",
+   "injury": "Knee",
    "status": "Did Not Participate In Practice",
    "cls": "q",
    "note": "Week 14 report"
+  },
+  {
+   "player": "Micheal Clemons",
+   "pos": "DE",
+   "injury": "Toe",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 14 report · practice: Full Participation in Practice"
+  },
+  {
+   "player": "Seth McGowan",
+   "pos": "RB",
+   "injury": "Hamstring",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   }
  ],
  "injuryNote": "From the official Week 14 injury report (via nflverse).",
@@ -428,7 +444,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 0 ruled out"
+    "Week 14: 5 ruled out (Jonathan Jones, Dallas Goedert, Riq Woolen…)"
    ]
   ],
   "keys": [],

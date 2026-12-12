@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T04:43:41Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 11:43 PM ET",
+ "updated": "2026-12-12T07:50:47Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 2:50 AM ET",
  "team": {
   "abbr": "TEN",
   "name": "Tennessee Titans",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "5 Q",
+     "tag": "out",
+     "tagText": "2 OUT",
      "title": "Week 14 injury report",
-     "body": "Questionable or limited: Chandler Zavala (G), Cordale Flott (CB), Dan Moore Jr. (T), John Franklin-Myers (DE), Truman Jones (DE).",
+     "body": "Out: Dan Moore Jr. (T), Truman Jones (DE). Questionable or limited: Chandler Zavala (G), Jackson Slater (G), John Franklin-Myers (DE), Micah Robinson (CB).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -194,44 +194,52 @@
  ],
  "injuries": [
   {
-   "player": "Chandler Zavala",
-   "pos": "G",
-   "injury": "Hamstring",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Cordale Flott",
-   "pos": "CB",
-   "injury": "Illness",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
-  },
-  {
    "player": "Dan Moore Jr.",
    "pos": "T",
    "injury": "Biceps",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
-  },
-  {
-   "player": "John Franklin-Myers",
-   "pos": "DE",
-   "injury": "Back",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Truman Jones",
    "pos": "DE",
    "injury": "Hamstring",
-   "status": "Did Not Participate In Practice",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Chandler Zavala",
+   "pos": "G",
+   "injury": "Hamstring",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 14 report"
+   "note": "Week 14 report · practice: Full Participation in Practice"
+  },
+  {
+   "player": "Jackson Slater",
+   "pos": "G",
+   "injury": "Foot",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 14 report · practice: Full Participation in Practice"
+  },
+  {
+   "player": "John Franklin-Myers",
+   "pos": "DE",
+   "injury": "Back",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 14 report · practice: Full Participation in Practice"
+  },
+  {
+   "player": "Micah Robinson",
+   "pos": "CB",
+   "injury": "Illness",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   }
  ],
  "injuryNote": "From the official Week 14 injury report (via nflverse).",
@@ -436,7 +444,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 0 ruled out"
+    "Week 14: 3 ruled out (Joe Bachie, Penei Sewell, Tyler Lacy)"
    ]
   ],
   "keys": [],
