@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T08:22:03Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 3:22 AM ET",
+ "updated": "2026-12-12T19:52:53Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
  "team": {
   "abbr": "GW",
   "name": "George Washington Revolutionaries",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-2",
- "divisionPlace": "T-3rd in A-10 by overall record",
- "streak": "W4",
+ "record": "10-2",
+ "divisionPlace": "3rd in A-10 by overall record",
+ "streak": "W5",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Boston College",
-  "opponentRecord": "9-2",
-  "home": false,
-  "kickoffISO": "2026-12-12T17:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Conte Forum",
-  "note": null
+  "week": "Game 13",
+  "opponent": "San Francisco",
+  "opponentRecord": "7-4",
+  "home": true,
+  "kickoffISO": "2026-12-19T23:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Comerica Center",
+  "note": "Neutral site"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 88-67 vs. American University",
-     "body": "George Washington beat American University 88-67 at home (Wed, Dec 9). That puts them at 9-2, T-3rd in A-10 by overall record.",
+     "tag": "new",
+     "title": "Win, 77-74 at Boston College",
+     "body": "George Washington beat Boston College 77-74 on the road (Sat, Dec 12). That puts them at 10-2, 3rd in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Boston College",
-     "body": "Game 12: at Boston College (9-2), Sat, Dec 12 at 12:00 PM ET, Conte Forum.",
+     "title": "Up next: vs. San Francisco",
+     "body": "Game 13: vs. San Francisco (7-4), Sat, Dec 19 at 6:00 PM ET, Comerica Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Men’s Basketball Shipping Up to Boston, Battle BC on Saturday",
      "body": "The George Washington men's basketball team eyes its only true road game of the non-conference slate, taking on Boston College on Saturday. Tipoff is slated for noon, with live coverage carried on ACC Network.",
@@ -148,7 +148,7 @@
   {
    "team": "George Washington Revolutionaries",
    "abbr": "GW",
-   "w": 9,
+   "w": 10,
    "l": 2,
    "me": true
   },
@@ -348,8 +348,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "77-74"
   },
   {
    "wk": "13",
@@ -358,7 +358,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -515,19 +516,19 @@
   }
  ],
  "scouting": {
-  "title": "Boston College Eagles",
+  "title": "San Francisco Dons",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 12:00 PM ET · Conte Forum"
+    "Sat, Dec 19 · 6:00 PM ET · Comerica Center"
    ],
    [
     "Record",
-    "9-2 · T-3rd in ACC by overall record"
+    "7-4 · T-6th in WCC by overall record"
    ],
    [
     "Last game",
-    "W 80-58 vs. Northeastern"
+    "W 111-50 vs. Grace University"
    ],
    [
     "Streak",
@@ -535,11 +536,11 @@
    ],
    [
     "Offense",
-    "72.6 points per game (274th of 365)"
+    "74.6 points per game (240th of 365)"
    ],
    [
     "Defense",
-    "60.9 points allowed per game (11th of 365)"
+    "67.7 points allowed per game (81st of 365)"
    ]
   ],
   "keys": [],
@@ -552,25 +553,25 @@
  },
  "teamStats": [
   {
-   "v": "83.0",
+   "v": "82.5",
    "k": "Points per game",
-   "rank": 77,
+   "rank": 95,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "913 points in 11 games"
+   "d": "990 points in 12 games"
   },
   {
-   "v": "60.6",
+   "v": "61.8",
    "k": "Points allowed per game",
-   "rank": 9,
+   "rank": 11,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "667 allowed"
+   "d": "741 allowed"
   },
   {
-   "v": "+246",
+   "v": "+249",
    "k": "Point differential",
    "rank": 9,
    "of": 365,

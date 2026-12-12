@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T02:22:33Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 9:22 PM ET",
+ "updated": "2026-12-12T19:52:53Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
  "team": {
   "abbr": "WOF",
   "name": "Wofford Terriers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-7",
+ "record": "6-7",
  "divisionPlace": "T-7th in SoCon (0-1 conference)",
- "streak": "L4",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Virginia-Lynchburg",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-12T18:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Jerry Richardson Indoor Stadium",
+  "week": "Game 14",
+  "opponent": "Samford",
+  "opponentRecord": "6-3",
+  "home": false,
+  "kickoffISO": "2026-12-19T22:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Pete Hanna Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 71-76 vs. Georgia Southern",
-     "body": "Wofford lost to Georgia Southern 71-76 at home (Wed, Dec 9). That puts them at 5-7, T-7th in SoCon (0-1 conference).",
+     "tag": "new",
+     "title": "Win, 128-41 vs. Virginia-Lynchburg",
+     "body": "Wofford beat Virginia-Lynchburg 128-41 at home (Sat, Dec 12). That puts them at 6-7, T-7th in SoCon (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Virginia-Lynchburg",
-     "body": "Game 13: vs. Virginia-Lynchburg, Sat, Dec 12 at 1:00 PM ET, Jerry Richardson Indoor Stadium.",
+     "title": "Up next: at Samford",
+     "body": "Game 14: at Samford (6-3), Sat, Dec 19 at 5:00 PM ET, Pete Hanna Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -230,18 +230,18 @@
    "me": false
   },
   {
-   "team": "The Citadel Bulldogs",
-   "abbr": "CIT",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Wofford Terriers",
    "abbr": "WOF",
    "w": 0,
    "l": 1,
    "me": true
+  },
+  {
+   "team": "The Citadel Bulldogs",
+   "abbr": "CIT",
+   "w": 0,
+   "l": 1,
+   "me": false
   },
   {
    "team": "UNC Greensboro Spartans",
@@ -379,8 +379,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 12",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "128-41"
   },
   {
    "wk": "14",
@@ -389,7 +389,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -539,30 +540,65 @@
    "date": "Wed, Feb 24"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Samford Bulldogs",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 19 · 5:00 PM ET · Pete Hanna Center"
+   ],
+   [
+    "Record",
+    "6-3 · T-7th in SoCon (0-1 conference)"
+   ],
+   [
+    "Last game",
+    "L 101-108 at Tennessee Tech"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "85.8 points per game (39th of 365)"
+   ],
+   [
+    "Defense",
+    "79.1 points allowed per game (309th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "81.8",
+   "v": "85.4",
    "k": "Points per game",
-   "rank": 109,
+   "rank": 46,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "982 points in 12 games"
+   "d": "1110 points in 13 games"
   },
   {
-   "v": "82.1",
+   "v": "78.9",
    "k": "Points allowed per game",
-   "rank": 342,
+   "rank": 306,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "985 allowed"
+   "d": "1026 allowed"
   },
   {
-   "v": "-3",
+   "v": "+84",
    "k": "Point differential",
-   "rank": 261,
+   "rank": 143,
    "of": 365,
    "tie": true,
    "lowIsGood": false

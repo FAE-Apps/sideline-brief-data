@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T08:22:03Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 3:22 AM ET",
+ "updated": "2026-12-12T19:52:53Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
  "team": {
   "abbr": "UCF",
   "name": "UCF Knights",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
- "divisionPlace": "T-11th in Big 12 by overall record",
- "streak": "W3",
+ "record": "7-4",
+ "divisionPlace": "13th in Big 12 by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "No. 15 Indiana",
-  "opponentRecord": "11-0",
-  "home": false,
-  "kickoffISO": "2026-12-12T17:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Simon Skjodt Assembly Hall",
+  "week": "Game 12",
+  "opponent": "Florida International",
+  "opponentRecord": "6-3",
+  "home": true,
+  "kickoffISO": "2026-12-17T00:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Addition Financial Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 86-58 vs. American University",
-     "body": "UCF beat American University 86-58 at home (Sun, Dec 6). That puts them at 7-3, T-11th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Loss, 80-82 at Indiana",
+     "body": "UCF lost to No. 15 Indiana 80-82 on the road (Sat, Dec 12). That puts them at 7-4, 13th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Indiana",
-     "body": "Game 11: at No. 15 Indiana (11-0), Sat, Dec 12 at 12:00 PM ET, Simon Skjodt Assembly Hall.",
+     "title": "Up next: vs. Florida International",
+     "body": "Game 12: vs. Florida International (6-3), Wed, Dec 16 at 7:00 PM ET, Addition Financial Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -134,18 +134,18 @@
    "me": false
   },
   {
-   "team": "UCF Knights",
-   "abbr": "UCF",
-   "w": 7,
-   "l": 3,
-   "me": true
-  },
-  {
    "team": "Baylor Bears",
    "abbr": "BAY",
    "w": 7,
    "l": 3,
    "me": false
+  },
+  {
+   "team": "UCF Knights",
+   "abbr": "UCF",
+   "w": 7,
+   "l": 4,
+   "me": true
   },
   {
    "team": "Colorado Buffaloes",
@@ -277,8 +277,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "80-82"
   },
   {
    "wk": "12",
@@ -287,7 +287,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -465,35 +466,31 @@
   }
  ],
  "scouting": {
-  "title": "Indiana Hoosiers",
+  "title": "Florida International Panthers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 12:00 PM ET · Simon Skjodt Assembly Hall"
+    "Wed, Dec 16 · 7:00 PM ET · Addition Financial Arena"
    ],
    [
     "Record",
-    "11-0 · T-1st in Big Ten (2-0 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 15 in the AP Top 25"
+    "6-3 · 2nd in CUSA by overall record"
    ],
    [
     "Last game",
-    "W 91-71 at Iowa"
+    "W 79-77 at Jacksonville"
    ],
    [
     "Streak",
-    "W11"
+    "W1"
    ],
    [
     "Offense",
-    "87.1 points per game (29th of 365)"
+    "85.2 points per game (50th of 365)"
    ],
    [
     "Defense",
-    "66.7 points allowed per game (62nd of 365)"
+    "79.3 points allowed per game (316th of 365)"
    ]
   ],
   "keys": [],
@@ -506,27 +503,27 @@
  },
  "teamStats": [
   {
-   "v": "84.4",
+   "v": "84.0",
    "k": "Points per game",
-   "rank": 60,
+   "rank": 64,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "844 points in 10 games"
+   "d": "924 points in 11 games"
   },
   {
-   "v": "75.8",
+   "v": "76.4",
    "k": "Points allowed per game",
-   "rank": 262,
+   "rank": 269,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "758 allowed"
+   "d": "840 allowed"
   },
   {
-   "v": "+86",
+   "v": "+84",
    "k": "Point differential",
-   "rank": 138,
+   "rank": 143,
    "of": 365,
    "tie": true,
    "lowIsGood": false

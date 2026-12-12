@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T08:22:03Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 3:22 AM ET",
+ "updated": "2026-12-12T19:52:53Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
  "team": {
   "abbr": "GT",
   "name": "Georgia Tech Yellow Jackets",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
- "divisionPlace": "T-16th in ACC by overall record",
- "streak": "W1",
+ "record": "7-5",
+ "divisionPlace": "17th in ACC by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "No. 9 Florida",
-  "opponentRecord": "8-2",
-  "home": false,
-  "kickoffISO": "2026-12-12T17:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Kia Center",
+  "week": "Game 13",
+  "opponent": "Butler",
+  "opponentRecord": "6-4",
+  "home": true,
+  "kickoffISO": "2026-12-19T20:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "3:00 PM ET",
+  "venue": "Gainbridge Fieldhouse",
   "note": "Neutral site"
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 71-62 vs. The Citadel",
-     "body": "Georgia Tech beat The Citadel 71-62 at home (Wed, Dec 9). That puts them at 7-4, T-16th in ACC by overall record.",
+     "tag": "new",
+     "title": "Loss, 77-92 vs. Florida",
+     "body": "Georgia Tech lost to No. 9 Florida 77-92 on a neutral site (Sat, Dec 12). That puts them at 7-5, 17th in ACC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Florida",
-     "body": "Game 12: vs. No. 9 Florida (8-2), Sat, Dec 12 at 12:00 PM ET, Kia Center.",
+     "title": "Up next: vs. Butler",
+     "body": "Game 13: vs. Butler (6-4), Sat, Dec 19 at 3:00 PM ET, Gainbridge Fieldhouse.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -92,13 +92,6 @@
    "me": false
   },
   {
-   "team": "Boston College Eagles",
-   "abbr": "BC",
-   "w": 9,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "Duke Blue Devils",
    "abbr": "DUKE",
    "w": 8,
@@ -117,6 +110,13 @@
    "abbr": "SYR",
    "w": 7,
    "l": 2,
+   "me": false
+  },
+  {
+   "team": "Boston College Eagles",
+   "abbr": "BC",
+   "w": 9,
+   "l": 3,
    "me": false
   },
   {
@@ -157,7 +157,7 @@
   {
    "team": "North Carolina Tar Heels",
    "abbr": "UNC",
-   "w": 6,
+   "w": 7,
    "l": 3,
    "me": false
   },
@@ -172,7 +172,7 @@
    "team": "Georgia Tech Yellow Jackets",
    "abbr": "GT",
    "w": 7,
-   "l": 4,
+   "l": 5,
    "me": true
   },
   {
@@ -301,8 +301,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "77-92"
   },
   {
    "wk": "13",
@@ -311,7 +311,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -485,35 +486,31 @@
   }
  ],
  "scouting": {
-  "title": "Florida Gators",
+  "title": "Butler Bulldogs",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 12:00 PM ET · Kia Center"
+    "Sat, Dec 19 · 3:00 PM ET · Gainbridge Fieldhouse"
    ],
    [
     "Record",
-    "8-2 · 7th in SEC by overall record"
-   ],
-   [
-    "Ranking",
-    "No. 9 in the AP Top 25"
+    "6-4 · 11th in Big East by overall record"
    ],
    [
     "Last game",
-    "W 87-47 vs. Vermont"
+    "L 80-84 at North Carolina"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "80.2 points per game (129th of 365)"
+    "83.3 points per game (75th of 365)"
    ],
    [
     "Defense",
-    "67.4 points allowed per game (74th of 365)"
+    "72.8 points allowed per game (197th of 365)"
    ]
   ],
   "keys": [],
@@ -526,29 +523,29 @@
  },
  "teamStats": [
   {
-   "v": "82.8",
+   "v": "82.3",
    "k": "Points per game",
-   "rank": 89,
+   "rank": 98,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "911 points in 11 games"
+   "d": "988 points in 12 games"
   },
   {
-   "v": "78.1",
+   "v": "79.2",
    "k": "Points allowed per game",
-   "rank": 302,
+   "rank": 313,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "859 allowed"
+   "d": "951 allowed"
   },
   {
-   "v": "+52",
+   "v": "+37",
    "k": "Point differential",
-   "rank": 196,
+   "rank": 216,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

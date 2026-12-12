@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T08:22:03Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 3:22 AM ET",
+ "updated": "2026-12-12T19:52:53Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
  "team": {
   "abbr": "VILL",
   "name": "Villanova Wildcats",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
- "divisionPlace": "T-6th in Big East by overall record",
- "streak": "W2",
+ "record": "8-3",
+ "divisionPlace": "T-4th in Big East by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Wisconsin",
-  "opponentRecord": "6-4",
+  "week": "Game 12",
+  "opponent": "Creighton",
+  "opponentRecord": "7-3",
   "home": false,
-  "kickoffISO": "2026-12-12T17:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Wells Fargo Center",
-  "note": "Neutral site"
+  "kickoffISO": "2026-12-20T01:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "8:00 PM ET",
+  "venue": "CHI Health Center Omaha",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 74-68 vs. Saint Joseph's",
-     "body": "Villanova beat Saint Joseph's 74-68 on a neutral site (Sat, Dec 5). That puts them at 7-3, T-6th in Big East by overall record.",
+     "tag": "new",
+     "title": "Win, 60-52 vs. Wisconsin",
+     "body": "Villanova beat Wisconsin 60-52 on a neutral site (Sat, Dec 12). That puts them at 8-3, T-4th in Big East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Wisconsin",
-     "body": "Game 11: vs. Wisconsin (6-4), Sat, Dec 12 at 12:00 PM ET, Wells Fargo Center.",
+     "title": "Up next: at Creighton",
+     "body": "Game 12: at Creighton (7-3), Sat, Dec 19 at 8:00 PM ET, CHI Health Center Omaha.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -118,13 +118,6 @@
    "me": false
   },
   {
-   "team": "Georgetown Hoyas",
-   "abbr": "GTWN",
-   "w": 8,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "DePaul Blue Demons",
    "abbr": "DEP",
    "w": 8,
@@ -132,8 +125,8 @@
    "me": false
   },
   {
-   "team": "Xavier Musketeers",
-   "abbr": "XAV",
+   "team": "Georgetown Hoyas",
+   "abbr": "GTWN",
    "w": 8,
    "l": 3,
    "me": false
@@ -141,9 +134,16 @@
   {
    "team": "Villanova Wildcats",
    "abbr": "VILL",
-   "w": 7,
+   "w": 8,
    "l": 3,
    "me": true
+  },
+  {
+   "team": "Xavier Musketeers",
+   "abbr": "XAV",
+   "w": 8,
+   "l": 3,
+   "me": false
   },
   {
    "team": "Creighton Bluejays",
@@ -289,8 +289,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "60-52"
   },
   {
    "wk": "12",
@@ -299,7 +299,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -481,19 +482,19 @@
   }
  ],
  "scouting": {
-  "title": "Wisconsin Badgers",
+  "title": "Creighton Bluejays",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 12:00 PM ET · Wells Fargo Center"
+    "Sat, Dec 19 · 8:00 PM ET · CHI Health Center Omaha"
    ],
    [
     "Record",
-    "6-4 · T-6th in Big Ten (1-1 conference)"
+    "7-3 · 7th in Big East by overall record"
    ],
    [
     "Last game",
-    "L 62-65 vs. Purdue"
+    "L 73-78 vs. Nebraska"
    ],
    [
     "Streak",
@@ -501,11 +502,11 @@
    ],
    [
     "Offense",
-    "73.5 points per game (256th of 365)"
+    "83.2 points per game (77th of 365)"
    ],
    [
     "Defense",
-    "67.6 points allowed per game (79th of 365)"
+    "76.2 points allowed per game (268th of 365)"
    ]
   ],
   "keys": [],
@@ -518,29 +519,29 @@
  },
  "teamStats": [
   {
-   "v": "76.2",
+   "v": "74.7",
    "k": "Points per game",
-   "rank": 211,
+   "rank": 239,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "762 points in 10 games"
+   "d": "822 points in 11 games"
   },
   {
-   "v": "67.6",
+   "v": "66.2",
    "k": "Points allowed per game",
-   "rank": 79,
+   "rank": 55,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "676 allowed"
+   "d": "728 allowed"
   },
   {
-   "v": "+86",
+   "v": "+94",
    "k": "Point differential",
-   "rank": 138,
+   "rank": 129,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

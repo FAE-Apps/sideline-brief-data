@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T13:57:28Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 8:57 AM ET",
+ "updated": "2026-12-12T19:52:53Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
  "team": {
   "abbr": "GTWN",
   "name": "Georgetown Hoyas",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-2",
- "divisionPlace": "T-3rd in Big East by overall record",
- "streak": "W2",
+ "record": "8-3",
+ "divisionPlace": "T-4th in Big East by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "North Carolina",
-  "opponentRecord": "6-3",
+  "week": "Game 12",
+  "opponent": "Sacred Heart",
+  "opponentRecord": "4-6",
   "home": true,
-  "kickoffISO": "2026-12-12T17:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "12:00 PM ET",
+  "kickoffISO": "2026-12-16T23:30:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "6:30 PM ET",
   "venue": "Capital One Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 119-87 vs. Rider",
-     "body": "Georgetown beat Rider 119-87 at home (Wed, Dec 9). That puts them at 8-2, T-3rd in Big East by overall record.",
+     "tag": "new",
+     "title": "Loss, 71-79 vs. North Carolina",
+     "body": "Georgetown lost to North Carolina 71-79 at home (Sat, Dec 12). That puts them at 8-3, T-4th in Big East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. North Carolina",
-     "body": "Game 11: vs. North Carolina (6-3), Sat, Dec 12 at 12:00 PM ET, Capital One Arena.",
+     "title": "Up next: vs. Sacred Heart",
+     "body": "Game 12: vs. Sacred Heart (4-6), Wed, Dec 16 at 6:30 PM ET, Capital One Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -132,13 +132,6 @@
    "me": false
   },
   {
-   "team": "Georgetown Hoyas",
-   "abbr": "GTWN",
-   "w": 8,
-   "l": 2,
-   "me": true
-  },
-  {
    "team": "DePaul Blue Demons",
    "abbr": "DEP",
    "w": 8,
@@ -146,16 +139,23 @@
    "me": false
   },
   {
-   "team": "Xavier Musketeers",
-   "abbr": "XAV",
+   "team": "Georgetown Hoyas",
+   "abbr": "GTWN",
+   "w": 8,
+   "l": 3,
+   "me": true
+  },
+  {
+   "team": "Villanova Wildcats",
+   "abbr": "VILL",
    "w": 8,
    "l": 3,
    "me": false
   },
   {
-   "team": "Villanova Wildcats",
-   "abbr": "VILL",
-   "w": 7,
+   "team": "Xavier Musketeers",
+   "abbr": "XAV",
+   "w": 8,
    "l": 3,
    "me": false
   },
@@ -303,8 +303,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "71-79"
   },
   {
    "wk": "12",
@@ -313,7 +313,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "6:30 PM ET"
+   "time": "6:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -497,31 +498,31 @@
   }
  ],
  "scouting": {
-  "title": "North Carolina Tar Heels",
+  "title": "Sacred Heart Pioneers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 12:00 PM ET · Capital One Arena"
+    "Wed, Dec 16 · 6:30 PM ET · Capital One Arena"
    ],
    [
     "Record",
-    "6-3 · 15th in ACC by overall record"
+    "4-6 · T-5th in Metro (1-1 conference)"
    ],
    [
     "Last game",
-    "W 84-80 vs. Butler"
+    "L 62-63 vs. UMass Lowell"
    ],
    [
     "Streak",
-    "W1"
+    "L2"
    ],
    [
     "Offense",
-    "81.4 points per game (111th of 365)"
+    "77.6 points per game (180th of 365)"
    ],
    [
     "Defense",
-    "70.6 points allowed per game (144th of 365)"
+    "76.4 points allowed per game (271st of 365)"
    ]
   ],
   "keys": [],
@@ -534,27 +535,27 @@
  },
  "teamStats": [
   {
-   "v": "86.0",
+   "v": "84.6",
    "k": "Points per game",
-   "rank": 36,
+   "rank": 57,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "860 points in 10 games"
+   "d": "931 points in 11 games"
   },
   {
-   "v": "73.7",
+   "v": "74.2",
    "k": "Points allowed per game",
-   "rank": 219,
+   "rank": 232,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "737 allowed"
+   "d": "816 allowed"
   },
   {
-   "v": "+123",
+   "v": "+115",
    "k": "Point differential",
-   "rank": 94,
+   "rank": 101,
    "of": 365,
    "tie": true,
    "lowIsGood": false

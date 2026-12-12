@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T08:22:03Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 3:22 AM ET",
+ "updated": "2026-12-12T19:52:53Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
  "team": {
   "abbr": "WIS",
   "name": "Wisconsin Badgers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
+ "record": "6-5",
  "divisionPlace": "T-6th in Big Ten (1-1 conference)",
- "streak": "L2",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Villanova",
-  "opponentRecord": "7-3",
-  "home": true,
-  "kickoffISO": "2026-12-12T17:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Wells Fargo Center",
+  "week": "Game 12",
+  "opponent": "Auburn",
+  "opponentRecord": "6-3",
+  "home": false,
+  "kickoffISO": "2026-12-19T21:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Bridgestone Arena",
   "note": "Neutral site"
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 62-65 vs. Purdue",
-     "body": "Wisconsin lost to Purdue 62-65 at home (Tue, Dec 8). That puts them at 6-4, T-6th in Big Ten (1-1 conference).",
+     "tag": "new",
+     "title": "Loss, 52-60 vs. Villanova",
+     "body": "Wisconsin lost to Villanova 52-60 on a neutral site (Sat, Dec 12). That puts them at 6-5, T-6th in Big Ten (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Villanova",
-     "body": "Game 11: vs. Villanova (7-3), Sat, Dec 12 at 12:00 PM ET, Wells Fargo Center.",
+     "title": "Up next: vs. Auburn",
+     "body": "Game 12: vs. Auburn (6-3), Sat, Dec 19 at 4:00 PM ET, Bridgestone Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Badgers to host three Greg Gard Shows live at Buck and Honey’s",
      "body": "MADISON, Wis. – Wisconsin men's basketball fans are invited to join the Badgers at Buck and Honey's as UW hosts three live editions of The Greg Gard Show at local area restaurants this season.",
@@ -188,18 +188,18 @@
    "me": false
   },
   {
-   "team": "Wisconsin Badgers",
-   "abbr": "WIS",
-   "w": 1,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Ohio State Buckeyes",
    "abbr": "OSU",
    "w": 1,
    "l": 1,
    "me": false
+  },
+  {
+   "team": "Wisconsin Badgers",
+   "abbr": "WIS",
+   "w": 1,
+   "l": 1,
+   "me": true
   },
   {
    "team": "Purdue Boilermakers",
@@ -366,8 +366,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "52-60"
   },
   {
    "wk": "12",
@@ -376,7 +376,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -559,31 +560,31 @@
   }
  ],
  "scouting": {
-  "title": "Villanova Wildcats",
+  "title": "Auburn Tigers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 12:00 PM ET · Wells Fargo Center"
+    "Sat, Dec 19 · 4:00 PM ET · Bridgestone Arena"
    ],
    [
     "Record",
-    "7-3 · T-6th in Big East by overall record"
+    "6-3 · 14th in SEC by overall record"
    ],
    [
     "Last game",
-    "W 74-68 vs. Saint Joseph's"
+    "W 95-60 vs. Eastern Kentucky"
    ],
    [
     "Streak",
-    "W2"
+    "W3"
    ],
    [
     "Offense",
-    "76.2 points per game (211th of 365)"
+    "81.9 points per game (108th of 365)"
    ],
    [
     "Defense",
-    "67.6 points allowed per game (79th of 365)"
+    "66.0 points allowed per game (51st of 365)"
    ]
   ],
   "keys": [],
@@ -596,27 +597,27 @@
  },
  "teamStats": [
   {
-   "v": "73.5",
+   "v": "71.5",
    "k": "Points per game",
-   "rank": 256,
+   "rank": 284,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "735 points in 10 games"
+   "d": "787 points in 11 games"
   },
   {
-   "v": "67.6",
+   "v": "66.9",
    "k": "Points allowed per game",
-   "rank": 79,
+   "rank": 66,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "676 allowed"
+   "d": "736 allowed"
   },
   {
-   "v": "+59",
+   "v": "+51",
    "k": "Point differential",
-   "rank": 182,
+   "rank": 198,
    "of": 365,
    "tie": true,
    "lowIsGood": false
