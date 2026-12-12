@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T20:00:52Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 3:00 PM ET",
+ "updated": "2026-12-12T02:22:33Z",
+ "updatedLabel": "Fri, Dec 11, 2026 · 9:22 PM ET",
  "team": {
   "abbr": "ARMY",
   "name": "Army Black Knights",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
- "divisionPlace": "T-4th in Patriot by overall record",
- "streak": "W2",
+ "record": "6-7",
+ "divisionPlace": "6th in Patriot by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Columbia",
-  "opponentRecord": "7-4",
+  "week": "Game 14",
+  "opponent": "Rutgers",
+  "opponentRecord": "6-3",
   "home": false,
-  "kickoffISO": "2026-12-12T00:00:00Z",
-  "dateLabel": "Fri, Dec 11",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Levien Gymnasium",
+  "kickoffISO": "2026-12-20T17:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "12:00 PM ET",
+  "venue": "Jersey Mike’s Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 88-36 vs. York (NY)",
-     "body": "Army beat York (NY) 88-36 at home (Mon, Dec 7). That puts them at 6-6, T-4th in Patriot by overall record.",
+     "tag": "new",
+     "title": "Loss, 82-88 at Columbia",
+     "body": "Army lost to Columbia 82-88 on the road (Fri, Dec 11). That puts them at 6-7, 6th in Patriot by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Columbia",
-     "body": "Game 13: at Columbia (7-4), Fri, Dec 11 at 7:00 PM ET, Levien Gymnasium.",
+     "title": "Up next: at Rutgers",
+     "body": "Game 14: at Rutgers (6-3), Sun, Dec 20 at 12:00 PM ET, Jersey Mike’s Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -170,7 +170,7 @@
    "team": "Army Black Knights",
    "abbr": "ARMY",
    "w": 6,
-   "l": 6,
+   "l": 7,
    "me": true
   },
   {
@@ -330,8 +330,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 11",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "82-88"
   },
   {
    "wk": "14",
@@ -340,7 +340,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 20",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -491,31 +492,31 @@
   }
  ],
  "scouting": {
-  "title": "Columbia Lions",
+  "title": "Rutgers Scarlet Knights",
   "facts": [
    [
     "Game",
-    "Fri, Dec 11 · 7:00 PM ET · Levien Gymnasium"
+    "Sun, Dec 20 · 12:00 PM ET · Jersey Mike’s Arena"
    ],
    [
     "Record",
-    "7-4 · 4th in Ivy by overall record"
+    "6-3 · T-6th in Big Ten (1-1 conference)"
    ],
    [
     "Last game",
-    "L 59-69 vs. Hofstra"
+    "W 83-73 vs. Michigan"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "77.0 points per game (195th of 365)"
+    "85.1 points per game (51st of 365)"
    ],
    [
     "Defense",
-    "67.5 points allowed per game (76th of 365)"
+    "73.0 points allowed per game (206th of 365)"
    ]
   ],
   "keys": [],
@@ -528,27 +529,27 @@
  },
  "teamStats": [
   {
-   "v": "73.2",
+   "v": "73.8",
    "k": "Points per game",
-   "rank": 262,
+   "rank": 254,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "878 points in 12 games"
+   "d": "960 points in 13 games"
   },
   {
-   "v": "67.7",
+   "v": "69.2",
    "k": "Points allowed per game",
-   "rank": 82,
+   "rank": 115,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "812 allowed"
+   "d": "900 allowed"
   },
   {
-   "v": "+66",
+   "v": "+60",
    "k": "Point differential",
-   "rank": 164,
+   "rank": 177,
    "of": 365,
    "tie": true,
    "lowIsGood": false

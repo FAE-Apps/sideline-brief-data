@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T20:00:52Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 3:00 PM ET",
+ "updated": "2026-12-12T02:22:33Z",
+ "updatedLabel": "Fri, Dec 11, 2026 · 9:22 PM ET",
  "team": {
   "abbr": "UNCG",
   "name": "UNC Greensboro Spartans",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-6",
+ "record": "4-7",
  "divisionPlace": "T-7th in SoCon (0-2 conference)",
- "streak": "L4",
+ "streak": "L5",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "NC State",
-  "opponentRecord": "8-2",
+  "week": "Game 12",
+  "opponent": "Seton Hall",
+  "opponentRecord": "9-1",
   "home": false,
-  "kickoffISO": "2026-12-12T00:00:00Z",
-  "dateLabel": "Fri, Dec 11",
+  "kickoffISO": "2026-12-16T00:00:00Z",
+  "dateLabel": "Tue, Dec 15",
   "timeLabel": "7:00 PM ET",
-  "venue": "Reynolds Coliseum",
+  "venue": "Prudential Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 73-78 vs. Furman",
-     "body": "UNC Greensboro lost to Furman 73-78 at home (Sat, Dec 5). That puts them at 4-6, T-7th in SoCon (0-2 conference).",
+     "tag": "new",
+     "title": "Loss, 49-80 at NC State",
+     "body": "UNC Greensboro lost to NC State 49-80 on the road (Fri, Dec 11). That puts them at 4-7, T-7th in SoCon (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at NC State",
-     "body": "Game 11: at NC State (8-2), Fri, Dec 11 at 7:00 PM ET, Reynolds Coliseum.",
+     "title": "Up next: at Seton Hall",
+     "body": "Game 12: at Seton Hall (9-1), Tue, Dec 15 at 7:00 PM ET, Prudential Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Men’s Basketball & NC State Face Off Friday",
      "body": "GREENSBORO, N.C. – The UNC Greensboro (UNCG) men's basketball team will travel east on I-40 to face in-state foe NC State on Friday at 7:00 p.m. at James T. Valvano Arena at William Neal Reynolds Coliseum.",
@@ -359,8 +359,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Fri, Dec 11",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "49-80"
   },
   {
    "wk": "12",
@@ -369,7 +369,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -529,31 +530,31 @@
   }
  ],
  "scouting": {
-  "title": "NC State Wolfpack",
+  "title": "Seton Hall Pirates",
   "facts": [
    [
     "Game",
-    "Fri, Dec 11 · 7:00 PM ET · Reynolds Coliseum"
+    "Tue, Dec 15 · 7:00 PM ET · Prudential Center"
    ],
    [
     "Record",
-    "8-2 · T-6th in ACC by overall record"
+    "9-1 · 2nd in Big East by overall record"
    ],
    [
     "Last game",
-    "W 79-78 vs. Tennessee"
+    "W 70-33 vs. NJIT"
    ],
    [
     "Streak",
-    "W1"
+    "W6"
    ],
    [
     "Offense",
-    "83.2 points per game (75th of 365)"
+    "74.5 points per game (244th of 365)"
    ],
    [
     "Defense",
-    "69.0 points allowed per game (111th of 365)"
+    "60.2 points allowed per game (6th of 365)"
    ]
   ],
   "keys": [],
@@ -566,29 +567,29 @@
  },
  "teamStats": [
   {
-   "v": "76.7",
+   "v": "74.2",
    "k": "Points per game",
-   "rank": 204,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "767 points in 10 games"
-  },
-  {
-   "v": "75.6",
-   "k": "Points allowed per game",
-   "rank": 259,
+   "rank": 247,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "756 allowed"
+   "lowIsGood": false,
+   "d": "816 points in 11 games"
   },
   {
-   "v": "+11",
-   "k": "Point differential",
-   "rank": 242,
+   "v": "76.0",
+   "k": "Points allowed per game",
+   "rank": 267,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "836 allowed"
+  },
+  {
+   "v": "-20",
+   "k": "Point differential",
+   "rank": 276,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],
