@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T02:22:33Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 9:22 PM ET",
+ "updated": "2026-12-12T08:22:03Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 3:22 AM ET",
  "team": {
   "abbr": "TENN",
   "name": "Tennessee Volunteers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-2",
- "divisionPlace": "T-7th in SEC by overall record",
- "streak": "L1",
+ "record": "8-3",
+ "divisionPlace": "8th in SEC by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Purdue",
-  "opponentRecord": "5-6",
-  "home": false,
-  "kickoffISO": "2026-12-12T01:00:00Z",
-  "dateLabel": "Fri, Dec 11",
+  "week": "Game 12",
+  "opponent": "Morehead State",
+  "opponentRecord": "4-7",
+  "home": true,
+  "kickoffISO": "2026-12-17T01:00:00Z",
+  "dateLabel": "Wed, Dec 16",
   "timeLabel": "8:00 PM ET",
-  "venue": "Mackey Arena",
+  "venue": "Food City Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 78-79 vs. NC State",
-     "body": "Tennessee lost to NC State 78-79 on a neutral site (Sun, Dec 6). That puts them at 8-2, T-7th in SEC by overall record.",
+     "tag": "new",
+     "title": "Loss, 63-90 at Purdue",
+     "body": "Tennessee lost to Purdue 63-90 on the road (Fri, Dec 11). That puts them at 8-3, 8th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Purdue",
-     "body": "Game 11: at Purdue (5-6), Fri, Dec 11 at 8:00 PM ET, Mackey Arena.",
+     "title": "Up next: vs. Morehead State",
+     "body": "Game 12: vs. Morehead State (4-7), Wed, Dec 16 at 8:00 PM ET, Food City Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 17 in the AP Top 25",
-     "body": "Tennessee is ranked No. 17 in the latest AP Top 25, at 8-2.",
+     "body": "Tennessee is ranked No. 17 in the latest AP Top 25, at 8-3.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -71,6 +71,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "#17 Vols Fall at Purdue in Road Opener",
+     "body": "The No. 17 Tennessee men's basketball dropped its first road contest of the season, 90-63, Friday night against Purdue at Mackey Arena.",
+     "sources": [
+      {
+       "name": "Tennessee athletics",
+       "url": "https://utsports.com/news/2026/12/11/mens-basketball-17-vols-fall-at-purdue"
+      }
+     ],
+     "image": "https://utsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/AF2_1065.JPG",
+     "published": "2026-12-12T02:51:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -186,7 +200,7 @@
    "team": "Tennessee Volunteers",
    "abbr": "TENN",
    "w": 8,
-   "l": 2,
+   "l": 3,
    "me": true
   },
   {
@@ -354,8 +368,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Fri, Dec 11",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "63-90"
   },
   {
    "wk": "12",
@@ -364,7 +378,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -545,19 +560,19 @@
   }
  ],
  "scouting": {
-  "title": "Purdue Boilermakers",
+  "title": "Morehead State Eagles",
   "facts": [
    [
     "Game",
-    "Fri, Dec 11 · 8:00 PM ET · Mackey Arena"
+    "Wed, Dec 16 · 8:00 PM ET · Food City Center"
    ],
    [
     "Record",
-    "5-6 · T-6th in Big Ten (1-1 conference)"
+    "4-7 · T-2nd in OVC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 65-62 at Wisconsin"
+    "W 69-60 vs. Presbyterian"
    ],
    [
     "Streak",
@@ -565,11 +580,11 @@
    ],
    [
     "Offense",
-    "71.9 points per game (282nd of 365)"
+    "75.7 points per game (220th of 365)"
    ],
    [
     "Defense",
-    "67.5 points allowed per game (77th of 365)"
+    "77.8 points allowed per game (298th of 365)"
    ]
   ],
   "keys": [],
@@ -582,29 +597,29 @@
  },
  "teamStats": [
   {
-   "v": "75.8",
+   "v": "74.6",
    "k": "Points per game",
-   "rank": 216,
+   "rank": 240,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "758 points in 10 games"
+   "d": "821 points in 11 games"
   },
   {
-   "v": "64.7",
+   "v": "67.0",
    "k": "Points allowed per game",
-   "rank": 35,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "647 allowed"
-  },
-  {
-   "v": "+111",
-   "k": "Point differential",
-   "rank": 106,
+   "rank": 67,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "737 allowed"
+  },
+  {
+   "v": "+84",
+   "k": "Point differential",
+   "rank": 144,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

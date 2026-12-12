@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T02:22:33Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 9:22 PM ET",
+ "updated": "2026-12-12T08:22:03Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 3:22 AM ET",
  "team": {
   "abbr": "SDSU",
   "name": "San Diego State Aztecs",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-2",
+ "record": "8-2",
  "divisionPlace": "4th in Pac-12 by overall record",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Montana State",
-  "opponentRecord": "5-5",
+  "week": "Game 11",
+  "opponent": "No. 19 BYU",
+  "opponentRecord": "8-2",
   "home": true,
-  "kickoffISO": "2026-12-12T03:00:00Z",
-  "dateLabel": "Fri, Dec 11",
+  "kickoffISO": "2026-12-20T03:00:00Z",
+  "dateLabel": "Sat, Dec 19",
   "timeLabel": "10:00 PM ET",
-  "venue": "Viejas Arena",
-  "note": null
+  "venue": "Acrisure Arena",
+  "note": "Neutral site"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 87-62 vs. UNLV",
-     "body": "San Diego State beat UNLV 87-62 at home (Sat, Dec 5). That puts them at 7-2, 4th in Pac-12 by overall record.",
+     "tag": "new",
+     "title": "Win, 81-60 vs. Montana State",
+     "body": "San Diego State beat Montana State 81-60 at home (Fri, Dec 11). That puts them at 8-2, 4th in Pac-12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Montana State",
-     "body": "Game 10: vs. Montana State (5-5), Fri, Dec 11 at 10:00 PM ET, Viejas Arena.",
+     "title": "Up next: vs. BYU",
+     "body": "Game 11: vs. No. 19 BYU (8-2), Sat, Dec 19 at 10:00 PM ET, Acrisure Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -59,7 +59,7 @@
   {
    "team": "Oregon State Beavers",
    "abbr": "ORST",
-   "w": 10,
+   "w": 11,
    "l": 0,
    "me": false
   },
@@ -80,7 +80,7 @@
   {
    "team": "San Diego State Aztecs",
    "abbr": "SDSU",
-   "w": 7,
+   "w": 8,
    "l": 2,
    "me": true
   },
@@ -108,7 +108,7 @@
   {
    "team": "Colorado State Rams",
    "abbr": "CSU",
-   "w": 7,
+   "w": 8,
    "l": 4,
    "me": false
   },
@@ -218,8 +218,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Fri, Dec 11",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "81-60"
   },
   {
    "wk": "11",
@@ -228,7 +228,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 19",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -386,31 +387,35 @@
   }
  ],
  "scouting": {
-  "title": "Montana State Bobcats",
+  "title": "BYU Cougars",
   "facts": [
    [
     "Game",
-    "Fri, Dec 11 · 10:00 PM ET · Viejas Arena"
+    "Sat, Dec 19 · 10:00 PM ET · Acrisure Arena"
    ],
    [
     "Record",
-    "5-5 · T-8th in Big Sky (0-1 conference)"
+    "8-2 · T-5th in Big 12 by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 19 in the AP Top 25"
    ],
    [
     "Last game",
-    "W 121-49 vs. West Coast Baptist"
+    "L 82-95 vs. Utah State"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "81.7 points per game (110th of 365)"
+    "88.8 points per game (21st of 365)"
    ],
    [
     "Defense",
-    "69.5 points allowed per game (119th of 365)"
+    "74.1 points allowed per game (230th of 365)"
    ]
   ],
   "keys": [],
@@ -423,29 +428,29 @@
  },
  "teamStats": [
   {
-   "v": "82.4",
+   "v": "82.3",
    "k": "Points per game",
    "rank": 98,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "742 points in 9 games"
+   "d": "823 points in 10 games"
   },
   {
-   "v": "69.2",
+   "v": "68.3",
    "k": "Points allowed per game",
-   "rank": 114,
+   "rank": 94,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "623 allowed"
+   "d": "683 allowed"
   },
   {
-   "v": "+119",
+   "v": "+140",
    "k": "Point differential",
-   "rank": 100,
+   "rank": 72,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

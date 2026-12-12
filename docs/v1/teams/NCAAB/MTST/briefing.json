@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T02:22:33Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 9:22 PM ET",
+ "updated": "2026-12-12T08:22:03Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 3:22 AM ET",
  "team": {
   "abbr": "MTST",
   "name": "Montana State Bobcats",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-5",
+ "record": "5-6",
  "divisionPlace": "T-8th in Big Sky (0-1 conference)",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "San Diego State",
-  "opponentRecord": "7-2",
-  "home": false,
-  "kickoffISO": "2026-12-12T03:00:00Z",
-  "dateLabel": "Fri, Dec 11",
-  "timeLabel": "10:00 PM ET",
-  "venue": "Viejas Arena",
+  "week": "Game 12",
+  "opponent": "North Dakota",
+  "opponentRecord": "7-5",
+  "home": true,
+  "kickoffISO": "2026-12-20T23:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Worthington Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 121-49 vs. West Coast Baptist",
-     "body": "Montana State beat West Coast Baptist 121-49 at home (Mon, Dec 7). That puts them at 5-5, T-8th in Big Sky (0-1 conference).",
+     "tag": "new",
+     "title": "Loss, 60-81 at San Diego State",
+     "body": "Montana State lost to San Diego State 60-81 on the road (Fri, Dec 11). That puts them at 5-6, T-8th in Big Sky (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at San Diego State",
-     "body": "Game 11: at San Diego State (7-2), Fri, Dec 11 at 10:00 PM ET, Viejas Arena.",
+     "title": "Up next: vs. North Dakota",
+     "body": "Game 12: vs. North Dakota (7-5), Sun, Dec 20 at 6:00 PM ET, Worthington Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Montana State Falls to San Diego State, 81-60, on the Road on Friday",
+     "body": "The Montana State men's basketball team dropped its final road contest of nonconference play, 81-60, to San Diego State in Viejas Arena on Friday despite double-digit scoring efforts from a trio of Bobcats.",
+     "sources": [
+      {
+       "name": "Montana State athletics",
+       "url": "https://msubobcats.com/news/2026/12/11/mens-basketball-montana-state-falls-to-san-diego-state-81-60-on-the-road-on-friday"
+      }
+     ],
+     "image": "https://msubobcats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/Jed_Miller_at_SDSU_yKk9r.jpg",
+     "published": "2026-12-12T05:52:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "Bobcats Set for Final Road Test of 2026 at San Diego State on Friday",
      "body": "Montana State faces San Diego State on Friday (8 p.m. MT) in the final road game of 2026.",
@@ -303,8 +317,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Fri, Dec 11",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "60-81"
   },
   {
    "wk": "12",
@@ -313,7 +327,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 20",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -494,31 +509,31 @@
   }
  ],
  "scouting": {
-  "title": "San Diego State Aztecs",
+  "title": "North Dakota Fighting Hawks",
   "facts": [
    [
     "Game",
-    "Fri, Dec 11 · 10:00 PM ET · Viejas Arena"
+    "Sun, Dec 20 · 6:00 PM ET · Worthington Arena"
    ],
    [
     "Record",
-    "7-2 · 4th in Pac-12 by overall record"
+    "7-5 · 2nd in Summit by overall record"
    ],
    [
     "Last game",
-    "W 87-62 vs. UNLV"
+    "L 62-72 at SIU Edwardsville"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "82.4 points per game (98th of 365)"
+    "78.0 points per game (171st of 365)"
    ],
    [
     "Defense",
-    "69.2 points allowed per game (114th of 365)"
+    "76.5 points allowed per game (273rd of 365)"
    ]
   ],
   "keys": [],
@@ -531,29 +546,29 @@
  },
  "teamStats": [
   {
-   "v": "81.7",
+   "v": "79.7",
    "k": "Points per game",
-   "rank": 110,
+   "rank": 138,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "817 points in 10 games"
+   "d": "877 points in 11 games"
   },
   {
-   "v": "69.5",
+   "v": "70.5",
    "k": "Points allowed per game",
-   "rank": 119,
+   "rank": 143,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "695 allowed"
+   "d": "776 allowed"
   },
   {
-   "v": "+122",
+   "v": "+101",
    "k": "Point differential",
-   "rank": 95,
+   "rank": 117,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

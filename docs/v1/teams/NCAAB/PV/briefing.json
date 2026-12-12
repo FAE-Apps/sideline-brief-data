@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T02:22:33Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 9:22 PM ET",
+ "updated": "2026-12-12T08:22:03Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 3:22 AM ET",
  "team": {
   "abbr": "PV",
   "name": "Prairie View A&M Panthers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-7",
- "divisionPlace": "T-3rd in SWAC by overall record",
- "streak": "L1",
+ "record": "3-8",
+ "divisionPlace": "4th in SWAC by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "San Diego",
-  "opponentRecord": "8-3",
-  "home": false,
-  "kickoffISO": "2026-12-12T02:30:00Z",
-  "dateLabel": "Fri, Dec 11",
-  "timeLabel": "9:30 PM ET",
-  "venue": "Jenny Craig Pavilion",
+  "week": "Game 12",
+  "opponent": "Texas College",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-15T22:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "5:00 PM ET",
+  "venue": "William Nicks Building",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Loss, 68-75 at Pepperdine",
-     "body": "Prairie View A&M lost to Pepperdine 68-75 on the road (Wed, Dec 9). That puts them at 3-7, T-3rd in SWAC by overall record.",
+     "title": "Loss, 66-87 at San Diego",
+     "body": "Prairie View A&M lost to San Diego 66-87 on the road (Fri, Dec 11). That puts them at 3-8, 4th in SWAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at San Diego",
-     "body": "Game 11: at San Diego (8-3), Fri, Dec 11 at 9:30 PM ET, Jenny Craig Pavilion.",
+     "title": "Up next: vs. Texas College",
+     "body": "Game 12: vs. Texas College, Tue, Dec 15 at 5:00 PM ET, William Nicks Building.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Prairie View A&M comes up short in loss to San Diego",
+     "body": "From the Prairie View A&M athletics site · Fri, Dec 11.",
+     "sources": [
+      {
+       "name": "Prairie View A&M athletics",
+       "url": "https://pvpanthers.com/news/2026/12/11/mens-basketball-prairie-view-am-comes-up-short-in-87-66-loss-to-san-diego.aspx"
+      }
+     ],
+     "image": "https://pvpanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/_S0A2358.jpg",
+     "published": "2026-12-12T04:53:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -109,20 +123,6 @@
      ],
      "image": "https://pvpanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/_S0A4427.jpg",
      "published": "2026-12-06T01:22:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Carr secures double-double in Prairie View A&M's loss to Hofstra",
-     "body": "From the Prairie View A&M athletics site · Fri, Dec 4.",
-     "sources": [
-      {
-       "name": "Prairie View A&M athletics",
-       "url": "https://pvpanthers.com/news/2026/12/4/womens-basketball-carr-secures-double-double-in-prairie-view-ams-58-51-loss-to-hofstra.aspx"
-      }
-     ],
-     "image": "https://pvpanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/DSC08989.jpg",
-     "published": "2026-12-05T02:28:00Z"
     }
    ]
   }
@@ -145,18 +145,18 @@
    "me": false
   },
   {
-   "team": "Prairie View A&M Panthers",
-   "abbr": "PV",
-   "w": 3,
-   "l": 7,
-   "me": true
-  },
-  {
    "team": "Alabama State Hornets",
    "abbr": "ALST",
    "w": 3,
    "l": 7,
    "me": false
+  },
+  {
+   "team": "Prairie View A&M Panthers",
+   "abbr": "PV",
+   "w": 3,
+   "l": 8,
+   "me": true
   },
   {
    "team": "Jackson State Tigers",
@@ -323,8 +323,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Fri, Dec 11",
-   "time": "9:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "66-87"
   },
   {
    "wk": "12",
@@ -333,7 +333,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -502,65 +503,30 @@
    "date": "Thu, Mar 4"
   }
  ],
- "scouting": {
-  "title": "San Diego Toreros",
-  "facts": [
-   [
-    "Game",
-    "Fri, Dec 11 · 9:30 PM ET · Jenny Craig Pavilion"
-   ],
-   [
-    "Record",
-    "8-3 · T-2nd in WCC by overall record"
-   ],
-   [
-    "Last game",
-    "L 59-66 vs. USC"
-   ],
-   [
-    "Streak",
-    "L2"
-   ],
-   [
-    "Offense",
-    "74.8 points per game (238th of 365)"
-   ],
-   [
-    "Defense",
-    "68.3 points allowed per game (93rd of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "69.6",
+   "v": "69.3",
    "k": "Points per game",
-   "rank": 307,
+   "rank": 309,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "696 points in 10 games"
+   "d": "762 points in 11 games"
   },
   {
-   "v": "76.1",
+   "v": "77.1",
    "k": "Points allowed per game",
-   "rank": 269,
+   "rank": 284,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "761 allowed"
+   "d": "848 allowed"
   },
   {
-   "v": "-65",
+   "v": "-86",
    "k": "Point differential",
-   "rank": 315,
+   "rank": 326,
    "of": 365,
    "tie": true,
    "lowIsGood": false

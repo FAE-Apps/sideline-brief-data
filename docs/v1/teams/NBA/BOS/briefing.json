@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T08:33:31Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 3:33 AM ET",
+ "updated": "2026-12-12T08:22:03Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 3:22 AM ET",
  "team": {
   "abbr": "BOS",
   "name": "Boston Celtics",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "16-8",
+ "record": "17-8",
  "divisionPlace": "2nd in the Eastern Conference",
- "streak": "W4",
+ "streak": "W5",
  "nextGame": {
-  "week": "Game 25",
-  "opponent": "Spurs",
-  "opponentRecord": "20-5",
-  "home": true,
-  "kickoffISO": "2026-12-12T01:00:00Z",
-  "dateLabel": "Fri, Dec 11",
-  "timeLabel": "8:00 PM ET",
+  "week": "Game 26",
+  "opponent": "Nets",
+  "opponentRecord": "8-15",
+  "home": false,
+  "kickoffISO": "2026-12-13T20:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "3:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 111-97 at Hawks",
-     "body": "The Celtics beat the Hawks 111-97 on the road (Tue, Dec 8). They are 16-8, 2nd in the Eastern Conference.",
+     "tag": "new",
+     "title": "Win, 94-84 vs. Spurs",
+     "body": "The Celtics beat the Spurs 94-84 at home (Fri, Dec 11). They are 17-8, 2nd in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Spurs",
-     "body": "Game 25: vs. the Spurs (20-5), Fri, Dec 11 at 8:00 PM ET.",
+     "title": "Up next: at Nets",
+     "body": "Game 26: at the Nets (8-15), Sun, Dec 13 at 3:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -66,7 +66,7 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 16,
+   "w": 17,
    "l": 8,
    "me": true
   },
@@ -410,8 +410,8 @@
    "label": "Gm 25",
    "labelSpoken": "Game 25",
    "date": "Fri, Dec 11",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "94-84"
   },
   {
    "wk": "26",
@@ -420,7 +420,8 @@
    "label": "Gm 26",
    "labelSpoken": "Game 26",
    "date": "Sun, Dec 13",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "27",
@@ -937,19 +938,19 @@
   }
  ],
  "scouting": {
-  "title": "San Antonio Spurs",
+  "title": "Brooklyn Nets",
   "facts": [
    [
     "Game",
-    "Fri, Dec 11 · 8:00 PM ET"
+    "Sun, Dec 13 · 3:00 PM ET"
    ],
    [
     "Record",
-    "20-5 · 1st in the Western Conference"
+    "8-15 · 13th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 109-91 at Grizzlies"
+    "W 121-116 vs. Pelicans"
    ],
    [
     "Streak",
@@ -957,11 +958,11 @@
    ],
    [
     "Offense",
-    "117.4 points per game (3rd of 30)"
+    "111.3 points per game (20th of 30)"
    ],
    [
     "Defense",
-    "106.8 points allowed per game (5th of 30)"
+    "116.9 points allowed per game (24th of 30)"
    ]
   ],
   "keys": [],
@@ -974,25 +975,25 @@
  },
  "teamStats": [
   {
-   "v": "111.3",
+   "v": "110.6",
    "k": "Points per game",
-   "rank": 21,
+   "rank": 22,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2671 points in 24 games"
+   "d": "2765 points in 25 games"
   },
   {
-   "v": "102.7",
+   "v": "102.0",
    "k": "Points allowed per game",
    "rank": 1,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2465 allowed"
+   "d": "2549 allowed"
   },
   {
-   "v": "+206",
+   "v": "+216",
    "k": "Point differential",
    "rank": 4,
    "of": 30,

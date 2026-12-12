@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-11T08:33:31Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 3:33 AM ET",
+ "updated": "2026-12-12T08:22:03Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 3:22 AM ET",
  "team": {
   "abbr": "SAS",
   "name": "San Antonio Spurs",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "20-5",
- "divisionPlace": "1st in the Western Conference",
- "streak": "W3",
+ "record": "20-6",
+ "divisionPlace": "2nd in the Western Conference",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 26",
-  "opponent": "Celtics",
-  "opponentRecord": "16-8",
-  "home": false,
-  "kickoffISO": "2026-12-12T01:00:00Z",
-  "dateLabel": "Fri, Dec 11",
-  "timeLabel": "8:00 PM ET",
+  "week": "Game 27",
+  "opponent": "Clippers",
+  "opponentRecord": "5-18",
+  "home": true,
+  "kickoffISO": "2026-12-14T00:00:00Z",
+  "dateLabel": "Sun, Dec 13",
+  "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 109-91 at Grizzlies",
-     "body": "The Spurs beat the Grizzlies 109-91 on the road (Tue, Dec 8). They are 20-5, 1st in the Western Conference.",
+     "tag": "new",
+     "title": "Loss, 84-94 at Celtics",
+     "body": "The Spurs lost to the Celtics 84-94 on the road (Fri, Dec 11). They are 20-6, 2nd in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Celtics",
-     "body": "Game 26: at the Celtics (16-8), Fri, Dec 11 at 8:00 PM ET.",
+     "title": "Up next: vs. Clippers",
+     "body": "Game 27: vs. the Clippers (5-18), Sun, Dec 13 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -57,18 +57,18 @@
  "injuryNote": "Injury reports aren't available for NBA teams yet.",
  "standings": [
   {
-   "team": "San Antonio Spurs",
-   "abbr": "SAS",
-   "w": 20,
-   "l": 5,
-   "me": true
-  },
-  {
    "team": "Houston Rockets",
    "abbr": "HOU",
    "w": 19,
    "l": 5,
    "me": false
+  },
+  {
+   "team": "San Antonio Spurs",
+   "abbr": "SAS",
+   "w": 20,
+   "l": 6,
+   "me": true
   },
   {
    "team": "Los Angeles Lakers",
@@ -420,8 +420,8 @@
    "label": "Gm 26",
    "labelSpoken": "Game 26",
    "date": "Fri, Dec 11",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "84-94"
   },
   {
    "wk": "27",
@@ -430,7 +430,8 @@
    "label": "Gm 27",
    "labelSpoken": "Game 27",
    "date": "Sun, Dec 13",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "28",
@@ -938,31 +939,31 @@
   }
  ],
  "scouting": {
-  "title": "Boston Celtics",
+  "title": "LA Clippers",
   "facts": [
    [
     "Game",
-    "Fri, Dec 11 · 8:00 PM ET"
+    "Sun, Dec 13 · 7:00 PM ET"
    ],
    [
     "Record",
-    "16-8 · 2nd in the Eastern Conference"
+    "5-18 · 14th in the Western Conference"
    ],
    [
     "Last game",
-    "W 111-97 at Hawks"
+    "L 113-127 vs. Rockets"
    ],
    [
     "Streak",
-    "W4"
+    "L3"
    ],
    [
     "Offense",
-    "111.3 points per game (21st of 30)"
+    "109.5 points per game (27th of 30)"
    ],
    [
     "Defense",
-    "102.7 points allowed per game (1st of 30)"
+    "115.4 points allowed per game (21st of 30)"
    ]
   ],
   "keys": [],
@@ -975,25 +976,25 @@
  },
  "teamStats": [
   {
-   "v": "117.4",
+   "v": "116.2",
    "k": "Points per game",
-   "rank": 3,
+   "rank": 4,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2936 points in 25 games"
+   "d": "3020 points in 26 games"
   },
   {
-   "v": "106.8",
+   "v": "106.3",
    "k": "Points allowed per game",
-   "rank": 5,
+   "rank": 3,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2669 allowed"
+   "d": "2763 allowed"
   },
   {
-   "v": "+267",
+   "v": "+257",
    "k": "Point differential",
    "rank": 1,
    "of": 30,

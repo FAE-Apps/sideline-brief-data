@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T02:22:33Z",
- "updatedLabel": "Fri, Dec 11, 2026 · 9:22 PM ET",
+ "updated": "2026-12-12T08:22:03Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 3:22 AM ET",
  "team": {
   "abbr": "KSU",
   "name": "Kansas State Wildcats",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-6",
- "divisionPlace": "16th in Big 12 by overall record",
- "streak": "W1",
+ "record": "5-6",
+ "divisionPlace": "15th in Big 12 by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Wichita State",
-  "opponentRecord": "9-1",
+  "week": "Game 12",
+  "opponent": "Little Rock",
+  "opponentRecord": "4-6",
   "home": true,
-  "kickoffISO": "2026-12-12T01:30:00Z",
-  "dateLabel": "Fri, Dec 11",
-  "timeLabel": "8:30 PM ET",
-  "venue": "T-Mobile Center",
-  "note": "Neutral site"
+  "kickoffISO": "2026-12-19T01:00:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Bramlage Coliseum",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 81-66 vs. IU Indianapolis",
-     "body": "Kansas State beat IU Indianapolis 81-66 at home (Tue, Dec 8). That puts them at 4-6, 16th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Win, 75-69 vs. Wichita State",
+     "body": "Kansas State beat Wichita State 75-69 on a neutral site (Fri, Dec 11). That puts them at 5-6, 15th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Wichita State",
-     "body": "Game 11: vs. Wichita State (9-1), Fri, Dec 11 at 8:30 PM ET, T-Mobile Center.",
+     "title": "Up next: vs. Little Rock",
+     "body": "Game 12: vs. Little Rock (4-6), Fri, Dec 18 at 8:00 PM ET, Bramlage Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -155,18 +155,18 @@
    "me": false
   },
   {
+   "team": "Kansas State Wildcats",
+   "abbr": "KSU",
+   "w": 5,
+   "l": 6,
+   "me": true
+  },
+  {
    "team": "Utah Utes",
    "abbr": "UTAH",
    "w": 4,
    "l": 5,
    "me": false
-  },
-  {
-   "team": "Kansas State Wildcats",
-   "abbr": "KSU",
-   "w": 4,
-   "l": 6,
-   "me": true
   }
  ],
  "schedule": [
@@ -277,8 +277,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Fri, Dec 11",
-   "time": "8:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "75-69"
   },
   {
    "wk": "12",
@@ -287,7 +287,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Fri, Dec 18",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -465,31 +466,31 @@
   }
  ],
  "scouting": {
-  "title": "Wichita State Shockers",
+  "title": "Little Rock Trojans",
   "facts": [
    [
     "Game",
-    "Fri, Dec 11 · 8:30 PM ET · T-Mobile Center"
+    "Fri, Dec 18 · 8:00 PM ET · Bramlage Coliseum"
    ],
    [
     "Record",
-    "9-1 · 1st in American by overall record"
+    "4-6 · T-7th in UAC by overall record"
    ],
    [
     "Last game",
-    "W 93-75 vs. Boise State"
+    "L 77-88 at Arkansas State"
    ],
    [
     "Streak",
-    "W8"
+    "L2"
    ],
    [
     "Offense",
-    "87.2 points per game (29th of 365)"
+    "77.5 points per game (184th of 365)"
    ],
    [
     "Defense",
-    "70.4 points allowed per game (142nd of 365)"
+    "77.9 points allowed per game (300th of 365)"
    ]
   ],
   "keys": [],
@@ -502,27 +503,27 @@
  },
  "teamStats": [
   {
-   "v": "76.5",
+   "v": "76.4",
    "k": "Points per game",
-   "rank": 206,
+   "rank": 207,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "765 points in 10 games"
+   "d": "840 points in 11 games"
   },
   {
-   "v": "79.4",
+   "v": "78.5",
    "k": "Points allowed per game",
-   "rank": 317,
+   "rank": 305,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "794 allowed"
+   "d": "863 allowed"
   },
   {
-   "v": "-29",
+   "v": "-23",
    "k": "Point differential",
-   "rank": 284,
+   "rank": 280,
    "of": 365,
    "tie": true,
    "lowIsGood": false
