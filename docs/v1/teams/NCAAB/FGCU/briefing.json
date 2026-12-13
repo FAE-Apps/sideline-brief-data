@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T08:37:22Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
+ "updated": "2026-12-13T19:52:51Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 2:52 PM ET",
  "team": {
   "abbr": "FGCU",
   "name": "Florida Gulf Coast Eagles",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-7",
- "divisionPlace": "T-5th in ASUN by overall record",
- "streak": "L2",
+ "record": "5-7",
+ "divisionPlace": "T-3rd in ASUN by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Alcorn State",
-  "opponentRecord": "0-10",
+  "week": "Game 13",
+  "opponent": "Tarleton State",
+  "opponentRecord": "8-4",
   "home": true,
-  "kickoffISO": "2026-12-13T17:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "12:00 PM ET",
+  "kickoffISO": "2026-12-19T19:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "2:00 PM ET",
   "venue": "Alico Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 69-73 at Loyola Marymount",
-     "body": "Florida Gulf Coast lost to Loyola Marymount 69-73 on the road (Mon, Dec 7). That puts them at 4-7, T-5th in ASUN by overall record.",
+     "tag": "new",
+     "title": "Win, 87-76 vs. Alcorn State",
+     "body": "Florida Gulf Coast beat Alcorn State 87-76 at home (Sun, Dec 13). That puts them at 5-7, T-3rd in ASUN by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Alcorn State",
-     "body": "Game 12: vs. Alcorn State (0-10), Sun, Dec 13 at 12:00 PM ET, Alico Arena.",
+     "title": "Up next: vs. Tarleton State",
+     "body": "Game 13: vs. Tarleton State (8-4), Sat, Dec 19 at 2:00 PM ET, Alico Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -139,18 +139,18 @@
    "me": false
   },
   {
+   "team": "Florida Gulf Coast Eagles",
+   "abbr": "FGCU",
+   "w": 5,
+   "l": 7,
+   "me": true
+  },
+  {
    "team": "Queens University Royals",
    "abbr": "QUC",
    "w": 5,
    "l": 7,
    "me": false
-  },
-  {
-   "team": "Florida Gulf Coast Eagles",
-   "abbr": "FGCU",
-   "w": 4,
-   "l": 7,
-   "me": true
   },
   {
    "team": "West Florida Argonauts",
@@ -292,8 +292,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 13",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "87-76"
   },
   {
    "wk": "13",
@@ -302,7 +302,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -462,31 +463,31 @@
   }
  ],
  "scouting": {
-  "title": "Alcorn State Braves",
+  "title": "Tarleton State Texans",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 12:00 PM ET · Alico Arena"
+    "Sat, Dec 19 · 2:00 PM ET · Alico Arena"
    ],
    [
     "Record",
-    "0-10 · T-9th in SWAC by overall record"
+    "8-4 · 1st in UAC by overall record"
    ],
    [
     "Last game",
-    "L 50-96 at Iowa State"
+    "W 66-58 vs. Missouri State"
    ],
    [
     "Streak",
-    "L10"
+    "W2"
    ],
    [
     "Offense",
-    "60.3 points per game (362nd of 365)"
+    "76.0 points per game (211th of 365)"
    ],
    [
     "Defense",
-    "95.2 points allowed per game (364th of 365)"
+    "70.2 points allowed per game (140th of 365)"
    ]
   ],
   "keys": [],
@@ -499,27 +500,27 @@
  },
  "teamStats": [
   {
-   "v": "79.7",
+   "v": "80.3",
    "k": "Points per game",
-   "rank": 135,
+   "rank": 129,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "877 points in 11 games"
+   "d": "964 points in 12 games"
   },
   {
-   "v": "75.1",
+   "v": "75.2",
    "k": "Points allowed per game",
-   "rank": 242,
+   "rank": 246,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "826 allowed"
+   "d": "902 allowed"
   },
   {
-   "v": "+51",
+   "v": "+62",
    "k": "Point differential",
-   "rank": 192,
+   "rank": 178,
    "of": 365,
    "tie": true,
    "lowIsGood": false

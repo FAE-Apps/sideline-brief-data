@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T08:37:22Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
+ "updated": "2026-12-13T19:52:51Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 2:52 PM ET",
  "team": {
   "abbr": "UVA",
   "name": "Virginia Cavaliers",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-1",
- "divisionPlace": "T-1st in ACC by overall record",
- "streak": "W1",
+ "record": "11-1",
+ "divisionPlace": "1st in ACC by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Western Carolina",
-  "opponentRecord": "6-5",
-  "home": true,
-  "kickoffISO": "2026-12-13T17:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "12:00 PM ET",
-  "venue": "John Paul Jones Arena",
-  "note": null
+  "week": "Game 13",
+  "opponent": "No. 20 UConn",
+  "opponentRecord": "7-3",
+  "home": false,
+  "kickoffISO": "2026-12-20T20:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "3:00 PM ET",
+  "venue": "Madison Square Garden",
+  "note": "Neutral site"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 70-42 vs. Bethune-Cookman",
-     "body": "Virginia beat Bethune-Cookman 70-42 at home (Tue, Dec 8). That puts them at 10-1, T-1st in ACC by overall record.",
+     "tag": "new",
+     "title": "Win, 92-54 vs. Western Carolina",
+     "body": "Virginia beat Western Carolina 92-54 at home (Sun, Dec 13). That puts them at 11-1, 1st in ACC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Western Carolina",
-     "body": "Game 12: vs. Western Carolina (6-5), Sun, Dec 13 at 12:00 PM ET, John Paul Jones Arena.",
+     "title": "Up next: vs. UConn",
+     "body": "Game 13: vs. No. 20 UConn (7-3), Sun, Dec 20 at 3:00 PM ET, Madison Square Garden.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 11 in the AP Top 25",
-     "body": "Virginia is ranked No. 11 in the latest AP Top 25, at 10-1.",
+     "body": "Virginia is ranked No. 11 in the latest AP Top 25, at 11-1.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -75,7 +75,7 @@
   {
    "team": "Virginia Cavaliers",
    "abbr": "UVA",
-   "w": 10,
+   "w": 11,
    "l": 1,
    "me": true
   },
@@ -317,8 +317,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 13",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "92-54"
   },
   {
    "wk": "13",
@@ -327,7 +327,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -492,31 +493,35 @@
   }
  ],
  "scouting": {
-  "title": "Western Carolina Catamounts",
+  "title": "UConn Huskies",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 12:00 PM ET · John Paul Jones Arena"
+    "Sun, Dec 20 · 3:00 PM ET · Madison Square Garden"
    ],
    [
     "Record",
-    "6-5 · T-1st in SoCon (1-0 conference)"
+    "7-3 · T-2nd in Big East (0-0 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 20 in the AP Top 25"
    ],
    [
     "Last game",
-    "W 87-45 vs. Southern Virginia"
+    "W 84-77 vs. Kansas"
    ],
    [
     "Streak",
-    "W3"
+    "W2"
    ],
    [
     "Offense",
-    "85.1 points per game (47th of 365)"
+    "82.1 points per game (98th of 365)"
    ],
    [
     "Defense",
-    "67.7 points allowed per game (76th of 365)"
+    "66.0 points allowed per game (52nd of 365)"
    ]
   ],
   "keys": [],
@@ -529,29 +534,29 @@
  },
  "teamStats": [
   {
-   "v": "84.8",
+   "v": "85.4",
    "k": "Points per game",
-   "rank": 49,
+   "rank": 44,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "933 points in 11 games"
+   "d": "1025 points in 12 games"
   },
   {
-   "v": "65.2",
+   "v": "64.2",
    "k": "Points allowed per game",
-   "rank": 36,
+   "rank": 31,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "717 allowed"
+   "d": "771 allowed"
   },
   {
-   "v": "+216",
+   "v": "+254",
    "k": "Point differential",
-   "rank": 21,
+   "rank": 8,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],
