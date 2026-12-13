@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "KENT",
   "name": "Kent State Golden Flashes",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
- "divisionPlace": "T-1st in MAC (3-0 conference)",
- "streak": "W6",
+ "record": "8-3",
+ "divisionPlace": "T-1st in MAC (4-0 conference)",
+ "streak": "W7",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Massachusetts",
-  "opponentRecord": "5-4",
-  "home": true,
-  "kickoffISO": "2026-12-13T00:00:00Z",
-  "dateLabel": "Sat, Dec 12",
+  "week": "Game 12",
+  "opponent": "Omaha",
+  "opponentRecord": "6-6",
+  "home": false,
+  "kickoffISO": "2026-12-21T00:00:00Z",
+  "dateLabel": "Sun, Dec 20",
   "timeLabel": "7:00 PM ET",
-  "venue": "M.A.C. Center",
-  "note": null
+  "venue": "Don Haskins Center",
+  "note": "Neutral site"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 86-71 at Central Michigan",
-     "body": "Kent State beat Central Michigan 86-71 on the road (Wed, Dec 9). That puts them at 7-3, T-1st in MAC (3-0 conference).",
+     "tag": "new",
+     "title": "Win, 75-71 vs. Massachusetts",
+     "body": "Kent State beat Massachusetts 75-71 at home (Sat, Dec 12). That puts them at 8-3, T-1st in MAC (4-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Massachusetts",
-     "body": "Game 11: vs. Massachusetts (5-4), Sat, Dec 12 at 7:00 PM ET, M.A.C. Center.",
+     "title": "Up next: vs. Omaha",
+     "body": "Game 12: vs. Omaha (6-6), Sun, Dec 20 at 7:00 PM ET, Don Haskins Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -134,7 +134,7 @@
   {
    "team": "Kent State Golden Flashes",
    "abbr": "KENT",
-   "w": 3,
+   "w": 4,
    "l": 0,
    "me": true
   },
@@ -146,13 +146,6 @@
    "me": false
   },
   {
-   "team": "Toledo Rockets",
-   "abbr": "TOL",
-   "w": 2,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Miami (OH) RedHawks",
    "abbr": "MOH",
    "w": 1,
@@ -160,15 +153,22 @@
    "me": false
   },
   {
-   "team": "Ohio Bobcats",
-   "abbr": "OHIO",
-   "w": 1,
-   "l": 1,
+   "team": "Western Michigan Broncos",
+   "abbr": "WMU",
+   "w": 2,
+   "l": 2,
    "me": false
   },
   {
-   "team": "Massachusetts Minutemen",
-   "abbr": "MASS",
+   "team": "Eastern Michigan Eagles",
+   "abbr": "EMU",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Ohio Bobcats",
+   "abbr": "OHIO",
    "w": 1,
    "l": 1,
    "me": false
@@ -188,6 +188,13 @@
    "me": false
   },
   {
+   "team": "Toledo Rockets",
+   "abbr": "TOL",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Ball State Cardinals",
    "abbr": "BALL",
    "w": 1,
@@ -195,15 +202,8 @@
    "me": false
   },
   {
-   "team": "Western Michigan Broncos",
-   "abbr": "WMU",
-   "w": 1,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Eastern Michigan Eagles",
-   "abbr": "EMU",
+   "team": "Massachusetts Minutemen",
+   "abbr": "MASS",
    "w": 1,
    "l": 2,
    "me": false
@@ -212,7 +212,7 @@
    "team": "Central Michigan Chippewas",
    "abbr": "CMU",
    "w": 0,
-   "l": 3,
+   "l": 4,
    "me": false
   }
  ],
@@ -324,8 +324,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "75-71"
   },
   {
    "wk": "12",
@@ -334,7 +334,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 20",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -484,31 +485,31 @@
   }
  ],
  "scouting": {
-  "title": "Massachusetts Minutemen",
+  "title": "Omaha Mavericks",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 7:00 PM ET · M.A.C. Center"
+    "Sun, Dec 20 · 7:00 PM ET · Don Haskins Center"
    ],
    [
     "Record",
-    "5-4 · T-4th in MAC (1-1 conference)"
+    "6-6 · T-5th in Summit by overall record"
    ],
    [
     "Last game",
-    "W 77-74 vs. Western Michigan"
+    "L 38-79 at Texas Tech"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "68.8 points per game (315th of 365)"
+    "70.2 points per game (300th of 365)"
    ],
    [
     "Defense",
-    "68.0 points allowed per game (88th of 365)"
+    "75.8 points allowed per game (258th of 365)"
    ]
   ],
   "keys": [],
@@ -521,27 +522,27 @@
  },
  "teamStats": [
   {
-   "v": "77.9",
+   "v": "77.6",
    "k": "Points per game",
-   "rank": 175,
+   "rank": 178,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "779 points in 10 games"
+   "d": "854 points in 11 games"
   },
   {
-   "v": "68.0",
+   "v": "68.3",
    "k": "Points allowed per game",
-   "rank": 88,
+   "rank": 90,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "680 allowed"
+   "d": "751 allowed"
   },
   {
-   "v": "+99",
+   "v": "+103",
    "k": "Point differential",
-   "rank": 124,
+   "rank": 116,
    "of": 365,
    "tie": true,
    "lowIsGood": false

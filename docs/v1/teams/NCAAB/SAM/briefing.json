@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "SAM",
   "name": "Samford Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
+ "record": "6-4",
  "divisionPlace": "T-7th in SoCon (0-1 conference)",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Presbyterian",
-  "opponentRecord": "3-7",
-  "home": false,
-  "kickoffISO": "2026-12-13T00:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Templeton Center",
+  "week": "Game 11",
+  "opponent": "Bryan (TN)",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-15T17:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "12:00 PM ET",
+  "venue": "Pete Hanna Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 101-108 at Tennessee Tech",
-     "body": "Samford lost to Tennessee Tech 101-108 on the road (Sat, Dec 5). That puts them at 6-3, T-7th in SoCon (0-1 conference).",
+     "tag": "new",
+     "title": "Loss, 57-73 at Presbyterian",
+     "body": "Samford lost to Presbyterian 57-73 on the road (Sat, Dec 12). That puts them at 6-4, T-7th in SoCon (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Presbyterian",
-     "body": "Game 10: at Presbyterian (3-7), Sat, Dec 12 at 7:00 PM ET, Templeton Center.",
+     "title": "Up next: vs. Bryan (TN)",
+     "body": "Game 11: vs. Bryan (TN), Tue, Dec 15 at 12:00 PM ET, Pete Hanna Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -104,15 +104,15 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Tennessee Tech Golden Eagles",
-   "abbr": "TNTC",
+   "team": "Furman Paladins",
+   "abbr": "FUR",
    "w": 1,
    "l": 0,
    "me": false
   },
   {
-   "team": "Furman Paladins",
-   "abbr": "FUR",
+   "team": "Tennessee Tech Golden Eagles",
+   "abbr": "TNTC",
    "w": 1,
    "l": 0,
    "me": false
@@ -146,18 +146,18 @@
    "me": false
   },
   {
-   "team": "Samford Bulldogs",
-   "abbr": "SAM",
-   "w": 0,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Chattanooga Mocs",
    "abbr": "UTC",
    "w": 0,
    "l": 0,
    "me": false
+  },
+  {
+   "team": "Samford Bulldogs",
+   "abbr": "SAM",
+   "w": 0,
+   "l": 1,
+   "me": true
   },
   {
    "team": "Wofford Terriers",
@@ -279,8 +279,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 12",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "57-73"
   },
   {
    "wk": "11",
@@ -289,7 +289,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 15",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -466,67 +467,32 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "Presbyterian Blue Hose",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 12 · 7:00 PM ET · Templeton Center"
-   ],
-   [
-    "Record",
-    "3-7 · T-7th in Big South by overall record"
-   ],
-   [
-    "Last game",
-    "L 82-88 at East Tennessee State"
-   ],
-   [
-    "Streak",
-    "L3"
-   ],
-   [
-    "Offense",
-    "78.1 points per game (167th of 365)"
-   ],
-   [
-    "Defense",
-    "80.2 points allowed per game (330th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "85.8",
+   "v": "82.9",
    "k": "Points per game",
-   "rank": 39,
+   "rank": 85,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "772 points in 9 games"
+   "d": "829 points in 10 games"
   },
   {
-   "v": "79.1",
+   "v": "78.5",
    "k": "Points allowed per game",
-   "rank": 309,
+   "rank": 306,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "712 allowed"
+   "d": "785 allowed"
   },
   {
-   "v": "+60",
+   "v": "+44",
    "k": "Point differential",
-   "rank": 180,
+   "rank": 204,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "TAM",
   "name": "Texas A&M Aggies",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-1",
+ "record": "10-1",
  "divisionPlace": "4th in SEC by overall record",
- "streak": "W3",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Florida State",
-  "opponentRecord": "8-2",
-  "home": false,
-  "kickoffISO": "2026-12-12T20:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "3:00 PM ET",
-  "venue": "Toyota Center (Houston)",
-  "note": "Neutral site"
+  "week": "Game 12",
+  "opponent": "Holy Cross",
+  "opponentRecord": "2-9",
+  "home": true,
+  "kickoffISO": "2026-12-18T00:00:00Z",
+  "dateLabel": "Thu, Dec 17",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Reed Arena",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 120-42 vs. Arkansas-Pine Bluff",
-     "body": "Texas A&M beat Arkansas-Pine Bluff 120-42 at home (Sun, Dec 6). That puts them at 9-1, 4th in SEC by overall record.",
+     "tag": "new",
+     "title": "Win, 95-90 vs. Florida State",
+     "body": "Texas A&M beat Florida State 95-90 on a neutral site (Sat, Dec 12). That puts them at 10-1, 4th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Florida State",
-     "body": "Game 11: vs. Florida State (8-2), Sat, Dec 12 at 3:00 PM ET, Toyota Center (Houston).",
+     "title": "Up next: vs. Holy Cross",
+     "body": "Game 12: vs. Holy Cross (2-9), Thu, Dec 17 at 7:00 PM ET, Reed Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Vanderbilt Commodores",
+   "abbr": "VAN",
+   "w": 11,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Texas Longhorns",
+   "abbr": "TEX",
+   "w": 11,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "LSU Tigers",
    "abbr": "LSU",
    "w": 10,
@@ -64,37 +78,23 @@
    "me": false
   },
   {
-   "team": "Vanderbilt Commodores",
-   "abbr": "VAN",
-   "w": 10,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Texas Longhorns",
-   "abbr": "TEX",
-   "w": 10,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Texas A&M Aggies",
    "abbr": "TAM",
-   "w": 9,
+   "w": 10,
    "l": 1,
    "me": true
   },
   {
    "team": "South Carolina Gamecocks",
    "abbr": "SC",
-   "w": 8,
+   "w": 9,
    "l": 1,
    "me": false
   },
   {
    "team": "Ole Miss Rebels",
    "abbr": "MISS",
-   "w": 8,
+   "w": 9,
    "l": 1,
    "me": false
   },
@@ -108,6 +108,13 @@
   {
    "team": "Tennessee Volunteers",
    "abbr": "TENN",
+   "w": 8,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "Kentucky Wildcats",
+   "abbr": "UK",
    "w": 8,
    "l": 3,
    "me": false
@@ -127,22 +134,8 @@
    "me": false
   },
   {
-   "team": "Mississippi State Bulldogs",
-   "abbr": "MSST",
-   "w": 7,
-   "l": 3,
-   "me": false
-  },
-  {
    "team": "Arkansas Razorbacks",
    "abbr": "ARK",
-   "w": 7,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Kentucky Wildcats",
-   "abbr": "UK",
    "w": 7,
    "l": 3,
    "me": false
@@ -157,14 +150,21 @@
   {
    "team": "Alabama Crimson Tide",
    "abbr": "ALA",
-   "w": 6,
+   "w": 7,
    "l": 4,
    "me": false
   },
   {
    "team": "Oklahoma Sooners",
    "abbr": "OU",
-   "w": 6,
+   "w": 7,
+   "l": 4,
+   "me": false
+  },
+  {
+   "team": "Mississippi State Bulldogs",
+   "abbr": "MSST",
+   "w": 7,
    "l": 4,
    "me": false
   }
@@ -277,8 +277,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "95-90"
   },
   {
    "wk": "12",
@@ -287,7 +287,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Thu, Dec 17",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -469,19 +470,19 @@
   }
  ],
  "scouting": {
-  "title": "Florida State Seminoles",
+  "title": "Holy Cross Crusaders",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 3:00 PM ET · Toyota Center (Houston)"
+    "Thu, Dec 17 · 7:00 PM ET · Reed Arena"
    ],
    [
     "Record",
-    "8-2 · T-6th in ACC by overall record"
+    "2-9 · 10th in Patriot by overall record"
    ],
    [
     "Last game",
-    "W 95-81 vs. Dayton"
+    "W 89-67 vs. Johnson & Wales (RI)"
    ],
    [
     "Streak",
@@ -489,11 +490,11 @@
    ],
    [
     "Offense",
-    "89.2 points per game (15th of 365)"
+    "65.6 points per game (339th of 365)"
    ],
    [
     "Defense",
-    "71.3 points allowed per game (169th of 365)"
+    "77.5 points allowed per game (293rd of 365)"
    ]
   ],
   "keys": [],
@@ -512,19 +513,19 @@
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "951 points in 10 games"
+   "d": "1046 points in 11 games"
   },
   {
-   "v": "70.8",
+   "v": "72.5",
    "k": "Points allowed per game",
-   "rank": 150,
+   "rank": 187,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "708 allowed"
+   "d": "798 allowed"
   },
   {
-   "v": "+243",
+   "v": "+248",
    "k": "Point differential",
    "rank": 10,
    "of": 365,

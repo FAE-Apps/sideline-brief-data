@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "NU",
   "name": "Northwestern Wildcats",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-5",
- "divisionPlace": "T-13th in Big Ten (0-1 conference)",
- "streak": "L2",
+ "record": "5-6",
+ "divisionPlace": "T-14th in Big Ten (0-2 conference)",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Michigan",
-  "opponentRecord": "6-5",
-  "home": false,
-  "kickoffISO": "2026-12-12T21:30:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "4:30 PM ET",
-  "venue": "Crisler Center",
+  "week": "Game 12",
+  "opponent": "Mercyhurst",
+  "opponentRecord": "6-7",
+  "home": true,
+  "kickoffISO": "2026-12-17T01:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Welsh-Ryan Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 57-91 vs. BYU",
-     "body": "Northwestern lost to No. 19 BYU 57-91 on a neutral site (Sat, Dec 5). That puts them at 5-5, T-13th in Big Ten (0-1 conference).",
+     "tag": "new",
+     "title": "Loss, 74-90 at Michigan",
+     "body": "Northwestern lost to Michigan 74-90 on the road (Sat, Dec 12). That puts them at 5-6, T-14th in Big Ten (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Michigan",
-     "body": "Game 11: at Michigan (6-5), Sat, Dec 12 at 4:30 PM ET, Crisler Center.",
+     "title": "Up next: vs. Mercyhurst",
+     "body": "Game 12: vs. Mercyhurst (6-7), Wed, Dec 16 at 8:00 PM ET, Welsh-Ryan Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -71,13 +71,6 @@
    "me": false
   },
   {
-   "team": "UCLA Bruins",
-   "abbr": "UCLA",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Michigan State Spartans",
    "abbr": "MSU",
    "w": 2,
@@ -87,6 +80,13 @@
   {
    "team": "Illinois Fighting Illini",
    "abbr": "ILL",
+   "w": 2,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "UCLA Bruins",
+   "abbr": "UCLA",
    "w": 1,
    "l": 0,
    "me": false
@@ -99,13 +99,6 @@
    "me": false
   },
   {
-   "team": "Rutgers Scarlet Knights",
-   "abbr": "RUTG",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Iowa Hawkeyes",
    "abbr": "IOWA",
    "w": 1,
@@ -113,8 +106,15 @@
    "me": false
   },
   {
-   "team": "Ohio State Buckeyes",
-   "abbr": "OSU",
+   "team": "Rutgers Scarlet Knights",
+   "abbr": "RUTG",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Michigan Wolverines",
+   "abbr": "MICH",
    "w": 1,
    "l": 1,
    "me": false
@@ -122,6 +122,13 @@
   {
    "team": "Wisconsin Badgers",
    "abbr": "WIS",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Ohio State Buckeyes",
+   "abbr": "OSU",
    "w": 1,
    "l": 1,
    "me": false
@@ -141,20 +148,6 @@
    "me": false
   },
   {
-   "team": "Penn State Nittany Lions",
-   "abbr": "PSU",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Minnesota Golden Gophers",
-   "abbr": "MINN",
-   "w": 0,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "Washington Huskies",
    "abbr": "WASH",
    "w": 0,
@@ -162,10 +155,17 @@
    "me": false
   },
   {
-   "team": "Michigan Wolverines",
-   "abbr": "MICH",
+   "team": "Penn State Nittany Lions",
+   "abbr": "PSU",
    "w": 0,
-   "l": 1,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Minnesota Golden Gophers",
+   "abbr": "MINN",
+   "w": 0,
+   "l": 2,
    "me": false
   },
   {
@@ -179,7 +179,7 @@
    "team": "Northwestern Wildcats",
    "abbr": "NU",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": true
   }
  ],
@@ -291,8 +291,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "4:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "74-90"
   },
   {
    "wk": "12",
@@ -301,7 +301,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -485,19 +486,19 @@
   }
  ],
  "scouting": {
-  "title": "Michigan Wolverines",
+  "title": "Mercyhurst Lakers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 4:30 PM ET · Crisler Center"
+    "Wed, Dec 16 · 8:00 PM ET · Welsh-Ryan Arena"
    ],
    [
     "Record",
-    "6-5 · T-13th in Big Ten (0-1 conference)"
+    "6-7 · 4th in NEC by overall record"
    ],
    [
     "Last game",
-    "L 73-83 at Rutgers"
+    "L 51-91 at Syracuse"
    ],
    [
     "Streak",
@@ -505,11 +506,11 @@
    ],
    [
     "Offense",
-    "85.1 points per game (52nd of 365)"
+    "66.9 points per game (330th of 365)"
    ],
    [
     "Defense",
-    "79.1 points allowed per game (307th of 365)"
+    "73.5 points allowed per game (209th of 365)"
    ]
   ],
   "keys": [],
@@ -522,29 +523,29 @@
  },
  "teamStats": [
   {
-   "v": "68.0",
+   "v": "68.5",
    "k": "Points per game",
-   "rank": 324,
+   "rank": 319,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "680 points in 10 games"
+   "d": "754 points in 11 games"
   },
   {
-   "v": "69.8",
+   "v": "71.6",
    "k": "Points allowed per game",
-   "rank": 127,
+   "rank": 171,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "698 allowed"
+   "d": "788 allowed"
   },
   {
-   "v": "-18",
+   "v": "-34",
    "k": "Point differential",
-   "rank": 274,
+   "rank": 289,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

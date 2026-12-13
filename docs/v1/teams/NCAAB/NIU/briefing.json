@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "NIU",
   "name": "Northern Illinois Huskies",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-3",
+ "record": "8-4",
  "divisionPlace": "T-1st in Horizon (2-0 conference)",
- "streak": "W5",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Lindenwood",
-  "opponentRecord": "4-7",
-  "home": false,
-  "kickoffISO": "2026-12-12T19:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Hyland Arena",
+  "week": "Game 13",
+  "opponent": "Eastern Illinois",
+  "opponentRecord": "3-10",
+  "home": true,
+  "kickoffISO": "2026-12-19T20:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "3:00 PM ET",
+  "venue": "NIU Convocation Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 84-66 vs. Milwaukee",
-     "body": "Northern Illinois beat Milwaukee 84-66 at home (Sat, Dec 5). That puts them at 8-3, T-1st in Horizon (2-0 conference).",
+     "tag": "new",
+     "title": "Loss, 61-67 at Lindenwood",
+     "body": "Northern Illinois lost to Lindenwood 61-67 on the road (Sat, Dec 12). That puts them at 8-4, T-1st in Horizon (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Lindenwood",
-     "body": "Game 12: at Lindenwood (4-7), Sat, Dec 12 at 2:00 PM ET, Hyland Arena.",
+     "title": "Up next: vs. Eastern Illinois",
+     "body": "Game 13: vs. Eastern Illinois (3-10), Sat, Dec 19 at 3:00 PM ET, NIU Convocation Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Huskies Fall at Lindenwood",
+     "body": "ST. CHARLES, Mo. – The Northern Illinois University men's basketball team saw its five-game win streak ended at Lindenwood on Saturday afternoon (Dec. 12) as the Huskies fell to the Lions, 67-61.",
+     "sources": [
+      {
+       "name": "Northern Illinois athletics",
+       "url": "https://niuhuskies.com/news/2026/12/12/mens-basketball-huskies-fall-at-lindenwood.aspx"
+      }
+     ],
+     "image": "https://niuhuskies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/IMG_6525_copy.jpg",
+     "published": "2026-12-12T22:23:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://niuhuskies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/14-IAMB-MVS-1216-SW-088_copy.jpg",
      "published": "2026-12-01T19:56:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "NIU Wins Third Straight At Eastern Illinois 72-68",
-     "body": "CHARLESTON, Ill. - Senior guard David Douglas Jr. (Park Forest, Ill./Fresno State) posted his fourth 20-point game of the season Saturday afternoon as the Northern Illinois University men's basketball team held off the Eastern Illinois Panthers 72-68 at Groninger Arena.",
-     "sources": [
-      {
-       "name": "Northern Illinois athletics",
-       "url": "https://niuhuskies.com/news/2026/11/28/mens-basketball-niu-wins-third-straight-at-eastern-illinois-72-68.aspx"
-      }
-     ],
-     "image": "https://niuhuskies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/16/44.jpg",
-     "published": "2026-11-28T22:52:00Z"
     }
    ]
   }
@@ -181,15 +181,15 @@
    "me": true
   },
   {
-   "team": "Youngstown State Penguins",
-   "abbr": "YSU",
+   "team": "Northern Kentucky Norse",
+   "abbr": "NKU",
    "w": 2,
    "l": 0,
    "me": false
   },
   {
-   "team": "Northern Kentucky Norse",
-   "abbr": "NKU",
+   "team": "Youngstown State Penguins",
+   "abbr": "YSU",
    "w": 2,
    "l": 0,
    "me": false
@@ -237,15 +237,15 @@
    "me": false
   },
   {
-   "team": "Milwaukee Panthers",
-   "abbr": "MILW",
+   "team": "Robert Morris Colonials",
+   "abbr": "RMU",
    "w": 0,
    "l": 2,
    "me": false
   },
   {
-   "team": "Robert Morris Colonials",
-   "abbr": "RMU",
+   "team": "Milwaukee Panthers",
+   "abbr": "MILW",
    "w": 0,
    "l": 2,
    "me": false
@@ -376,8 +376,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "61-67"
   },
   {
    "wk": "13",
@@ -386,7 +386,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -549,19 +550,19 @@
   }
  ],
  "scouting": {
-  "title": "Lindenwood Lions",
+  "title": "Eastern Illinois Panthers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 2:00 PM ET · Hyland Arena"
+    "Sat, Dec 19 · 3:00 PM ET · NIU Convocation Center"
    ],
    [
     "Record",
-    "4-7 · T-2nd in OVC (0-0 conference)"
+    "3-10 · T-2nd in OVC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 109-60 vs. Baptist Bible"
+    "W 68-47 vs. Arkansas-Pine Bluff"
    ],
    [
     "Streak",
@@ -569,11 +570,11 @@
    ],
    [
     "Offense",
-    "79.2 points per game (149th of 365)"
+    "66.8 points per game (332nd of 365)"
    ],
    [
     "Defense",
-    "69.7 points allowed per game (124th of 365)"
+    "79.7 points allowed per game (323rd of 365)"
    ]
   ],
   "keys": [],
@@ -586,29 +587,29 @@
  },
  "teamStats": [
   {
-   "v": "76.9",
+   "v": "75.6",
    "k": "Points per game",
-   "rank": 201,
+   "rank": 222,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "846 points in 11 games"
+   "d": "907 points in 12 games"
   },
   {
-   "v": "71.2",
+   "v": "70.8",
    "k": "Points allowed per game",
-   "rank": 165,
+   "rank": 153,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "783 allowed"
+   "d": "850 allowed"
   },
   {
-   "v": "+63",
+   "v": "+57",
    "k": "Point differential",
-   "rank": 172,
+   "rank": 183,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

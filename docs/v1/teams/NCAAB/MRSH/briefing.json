@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T08:22:03Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 3:22 AM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "MRSH",
   "name": "Marshall Thundering Herd",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-5",
+ "record": "6-5",
  "divisionPlace": "T-2nd in Sun Belt (0-0 conference)",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Kentucky Christian",
-  "opponentRecord": null,
+  "week": "Game 12",
+  "opponent": "Old Dominion",
+  "opponentRecord": "8-3",
   "home": true,
-  "kickoffISO": "2026-12-13T00:00:00Z",
-  "dateLabel": "Sat, Dec 12",
+  "kickoffISO": "2026-12-17T00:00:00Z",
+  "dateLabel": "Wed, Dec 16",
   "timeLabel": "7:00 PM ET",
   "venue": "Cam Henderson Center",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 86-74 vs. Bethune-Cookman",
-     "body": "Marshall beat Bethune-Cookman 86-74 at home (Sat, Dec 5). That puts them at 5-5, T-2nd in Sun Belt (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 115-70 vs. Kentucky Christian",
+     "body": "Marshall beat Kentucky Christian 115-70 at home (Sat, Dec 12). That puts them at 6-5, T-2nd in Sun Belt (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Kentucky Christian",
-     "body": "Game 11: vs. Kentucky Christian, Sat, Dec 12 at 7:00 PM ET, Cam Henderson Center.",
+     "title": "Up next: vs. Old Dominion",
+     "body": "Game 12: vs. Old Dominion (8-3), Wed, Dec 16 at 7:00 PM ET, Cam Henderson Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -195,6 +195,13 @@
    "me": false
   },
   {
+   "team": "Louisiana Tech Bulldogs",
+   "abbr": "LT",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "App State Mountaineers",
    "abbr": "APP",
    "w": 0,
@@ -204,13 +211,6 @@
   {
    "team": "James Madison Dukes",
    "abbr": "JMU",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Louisiana Tech Bulldogs",
-   "abbr": "LT",
    "w": 0,
    "l": 0,
    "me": false
@@ -237,6 +237,13 @@
    "me": false
   },
   {
+   "team": "Troy Trojans",
+   "abbr": "TROY",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Southern Miss Golden Eagles",
    "abbr": "USM",
    "w": 0,
@@ -246,13 +253,6 @@
   {
    "team": "Georgia Southern Eagles",
    "abbr": "GASO",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Troy Trojans",
-   "abbr": "TROY",
    "w": 0,
    "l": 0,
    "me": false
@@ -380,8 +380,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "115-70"
   },
   {
    "wk": "12",
@@ -390,7 +390,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -553,30 +554,65 @@
    "time": "9:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Old Dominion Monarchs",
+  "facts": [
+   [
+    "Game",
+    "Wed, Dec 16 · 7:00 PM ET · Cam Henderson Center"
+   ],
+   [
+    "Record",
+    "8-3 · T-2nd in Sun Belt (0-0 conference)"
+   ],
+   [
+    "Last game",
+    "L 70-79 at George Mason"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "71.2 points per game (287th of 365)"
+   ],
+   [
+    "Defense",
+    "63.5 points allowed per game (25th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "76.5",
+   "v": "80.0",
    "k": "Points per game",
-   "rank": 206,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "765 points in 10 games"
-  },
-  {
-   "v": "72.4",
-   "k": "Points allowed per game",
-   "rank": 189,
+   "rank": 132,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "724 allowed"
+   "lowIsGood": false,
+   "d": "880 points in 11 games"
   },
   {
-   "v": "+41",
+   "v": "72.2",
+   "k": "Points allowed per game",
+   "rank": 183,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "794 allowed"
+  },
+  {
+   "v": "+86",
    "k": "Point differential",
-   "rank": 210,
+   "rank": 139,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "ME",
   "name": "Maine Black Bears",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-8",
- "divisionPlace": "T-5th in Am. East by overall record",
- "streak": "L2",
+ "record": "5-9",
+ "divisionPlace": "6th in Am. East by overall record",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Boston University",
-  "opponentRecord": "7-4",
+  "week": "Game 15",
+  "opponent": "Merrimack",
+  "opponentRecord": "4-8",
   "home": true,
-  "kickoffISO": "2026-12-12T18:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "1:00 PM ET",
+  "kickoffISO": "2026-12-21T19:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "2:00 PM ET",
   "venue": "The Pit in Memorial Gymnasium",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 52-74 at DePaul",
-     "body": "Maine lost to DePaul 52-74 on the road (Tue, Dec 8). That puts them at 5-8, T-5th in Am. East by overall record.",
+     "tag": "new",
+     "title": "Loss, 49-75 vs. Boston University",
+     "body": "Maine lost to Boston University 49-75 at home (Sat, Dec 12). That puts them at 5-9, 6th in Am. East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Boston University",
-     "body": "Game 14: vs. Boston University (7-4), Sat, Dec 12 at 1:00 PM ET, The Pit in Memorial Gymnasium.",
+     "title": "Up next: vs. Merrimack",
+     "body": "Game 15: vs. Merrimack (4-8), Mon, Dec 21 at 2:00 PM ET, The Pit in Memorial Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men's basketball falls against Boston University on Saturday afternoon",
+     "body": "The University of Maine men's basketball program was defeated by Boston University of Saturday afternoon.",
+     "sources": [
+      {
+       "name": "Maine athletics",
+       "url": "https://goblackbears.com/news/2026/12/12/mens-basketball-mens-basketball-falls-against-boston-university-on-saturday-afternoon"
+      }
+     ],
+     "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/DSC00223.jpg",
+     "published": "2026-12-12T21:10:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -96,20 +110,6 @@
      ],
      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/DSC00221__1_.jpg",
      "published": "2026-12-07T18:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men's basketball falls against Stony Brook on Saturday afternoon",
-     "body": "The University of Maine men's basketball program was defeated by Stony Brook on Saturday afternoon.",
-     "sources": [
-      {
-       "name": "Maine athletics",
-       "url": "https://goblackbears.com/news/2026/12/5/mens-basketball-mens-basketball-falls-against-stony-brook-on-saturday-afternoon"
-      }
-     ],
-     "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/DSC00248.jpg",
-     "published": "2026-12-05T22:44:00Z"
     }
    ]
   }
@@ -128,21 +128,21 @@
    "team": "UMass Lowell River Hawks",
    "abbr": "UML",
    "w": 7,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
    "team": "New Hampshire Wildcats",
    "abbr": "UNH",
    "w": 6,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
    "team": "UMBC Retrievers",
    "abbr": "UMBC",
    "w": 6,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
@@ -156,14 +156,14 @@
    "team": "Maine Black Bears",
    "abbr": "ME",
    "w": 5,
-   "l": 8,
+   "l": 9,
    "me": true
   },
   {
    "team": "UAlbany Great Danes",
    "abbr": "ALB",
    "w": 4,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
@@ -319,8 +319,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 12",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "49-75"
   },
   {
    "wk": "15",
@@ -329,7 +329,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Mon, Dec 21",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -474,31 +475,31 @@
   }
  ],
  "scouting": {
-  "title": "Boston University Terriers",
+  "title": "Merrimack Warriors",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 1:00 PM ET · The Pit in Memorial Gymnasium"
+    "Mon, Dec 21 · 2:00 PM ET · The Pit in Memorial Gymnasium"
    ],
    [
     "Record",
-    "7-4 · 1st in Patriot by overall record"
+    "4-8 · T-5th in Metro (1-1 conference)"
    ],
    [
     "Last game",
-    "L 63-74 at Saint Joseph's"
+    "L 55-83 at Michigan State"
    ],
    [
     "Streak",
-    "L1"
+    "L2"
    ],
    [
     "Offense",
-    "75.0 points per game (235th of 365)"
+    "63.5 points per game (351st of 365)"
    ],
    [
     "Defense",
-    "72.8 points allowed per game (199th of 365)"
+    "68.2 points allowed per game (89th of 365)"
    ]
   ],
   "keys": [],
@@ -511,27 +512,27 @@
  },
  "teamStats": [
   {
-   "v": "68.1",
+   "v": "66.7",
    "k": "Points per game",
-   "rank": 323,
+   "rank": 333,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "885 points in 13 games"
+   "d": "934 points in 14 games"
   },
   {
-   "v": "73.1",
+   "v": "73.2",
    "k": "Points allowed per game",
-   "rank": 207,
+   "rank": 203,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "950 allowed"
+   "d": "1025 allowed"
   },
   {
-   "v": "-65",
+   "v": "-91",
    "k": "Point differential",
-   "rank": 315,
+   "rank": 329,
    "of": 365,
    "tie": false,
    "lowIsGood": false

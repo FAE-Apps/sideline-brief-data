@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "WMU",
   "name": "Western Michigan Broncos",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
- "divisionPlace": "T-10th in MAC (1-2 conference)",
- "streak": "L2",
+ "record": "8-3",
+ "divisionPlace": "T-3rd in MAC (2-2 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Toledo",
-  "opponentRecord": "5-5",
+  "week": "Game 12",
+  "opponent": "Great Lakes Christian",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-12T19:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "2:00 PM ET",
+  "kickoffISO": "2026-12-19T00:00:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "7:00 PM ET",
   "venue": "University Arena (MI)",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 74-77 at Massachusetts",
-     "body": "Western Michigan lost to Massachusetts 74-77 on the road (Wed, Dec 9). That puts them at 7-3, T-10th in MAC (1-2 conference).",
+     "tag": "new",
+     "title": "Win, 75-66 vs. Toledo",
+     "body": "Western Michigan beat Toledo 75-66 at home (Sat, Dec 12). That puts them at 8-3, T-3rd in MAC (2-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Toledo",
-     "body": "Game 11: vs. Toledo (5-5), Sat, Dec 12 at 2:00 PM ET, University Arena (MI).",
+     "title": "Up next: vs. Great Lakes Christian",
+     "body": "Game 12: vs. Great Lakes Christian, Fri, Dec 18 at 7:00 PM ET, University Arena (MI).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Western Michigan Claims First Victory Over Toledo Since 2017 to Remain Unbeaten at Home",
+     "body": "KALAMAZOO, Mich. – The Western Michigan men's basketball team beat Toledo for the first time since the 2016-17 season on Saturday, knocking off the Rockets by a score of 75-66 at University Arena. The victory improves the Broncos to 5-0 at home this season.",
+     "sources": [
+      {
+       "name": "Western Michigan athletics",
+       "url": "https://wmubroncos.com/news/2026/12/12/mens-basketball-western-michigan-claims-first-victory-over-toledo-since-2017-to-remain-unbeaten-at-home.aspx"
+      }
+     ],
+     "image": "https://wmubroncos.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/AJ8I6336.jpg",
+     "published": "2026-12-12T22:42:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -96,20 +110,6 @@
      ],
      "image": "https://wmubroncos.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/10_Adam_Harakow__30_.jpg",
      "published": "2026-12-08T19:34:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "WMU Stumbles in First MAC Road Tilt at Bowling Green",
-     "body": "BOWLING GREEN, Ohio – The Western Michigan men's basketball team dropped its first MAC road game of the season at Bowling Green, 84-64, on Saturday afternoon.",
-     "sources": [
-      {
-       "name": "Western Michigan athletics",
-       "url": "https://wmubroncos.com/news/2026/12/5/mens-basketball-wmu-stumbles-in-first-mac-road-tilt-at-bowling-green.aspx"
-      }
-     ],
-     "image": "https://wmubroncos.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/IMG_0514_Jake_Neary.jpeg",
-     "published": "2026-12-05T22:42:00Z"
     }
    ]
   }
@@ -120,7 +120,7 @@
   {
    "team": "Kent State Golden Flashes",
    "abbr": "KENT",
-   "w": 3,
+   "w": 4,
    "l": 0,
    "me": false
   },
@@ -132,13 +132,6 @@
    "me": false
   },
   {
-   "team": "Toledo Rockets",
-   "abbr": "TOL",
-   "w": 2,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Miami (OH) RedHawks",
    "abbr": "MOH",
    "w": 1,
@@ -146,15 +139,22 @@
    "me": false
   },
   {
-   "team": "Ohio Bobcats",
-   "abbr": "OHIO",
-   "w": 1,
-   "l": 1,
+   "team": "Western Michigan Broncos",
+   "abbr": "WMU",
+   "w": 2,
+   "l": 2,
+   "me": true
+  },
+  {
+   "team": "Eastern Michigan Eagles",
+   "abbr": "EMU",
+   "w": 2,
+   "l": 2,
    "me": false
   },
   {
-   "team": "Massachusetts Minutemen",
-   "abbr": "MASS",
+   "team": "Ohio Bobcats",
+   "abbr": "OHIO",
    "w": 1,
    "l": 1,
    "me": false
@@ -174,6 +174,13 @@
    "me": false
   },
   {
+   "team": "Toledo Rockets",
+   "abbr": "TOL",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Ball State Cardinals",
    "abbr": "BALL",
    "w": 1,
@@ -181,15 +188,8 @@
    "me": false
   },
   {
-   "team": "Western Michigan Broncos",
-   "abbr": "WMU",
-   "w": 1,
-   "l": 2,
-   "me": true
-  },
-  {
-   "team": "Eastern Michigan Eagles",
-   "abbr": "EMU",
+   "team": "Massachusetts Minutemen",
+   "abbr": "MASS",
    "w": 1,
    "l": 2,
    "me": false
@@ -198,7 +198,7 @@
    "team": "Central Michigan Chippewas",
    "abbr": "CMU",
    "w": 0,
-   "l": 3,
+   "l": 4,
    "me": false
   }
  ],
@@ -310,8 +310,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "75-66"
   },
   {
    "wk": "12",
@@ -320,7 +320,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Fri, Dec 18",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -478,67 +479,32 @@
    "date": "Fri, Mar 5"
   }
  ],
- "scouting": {
-  "title": "Toledo Rockets",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 12 · 2:00 PM ET · University Arena (MI)"
-   ],
-   [
-    "Record",
-    "5-5 · 3rd in MAC (2-1 conference)"
-   ],
-   [
-    "Last game",
-    "W 80-67 vs. Eastern Michigan"
-   ],
-   [
-    "Streak",
-    "W1"
-   ],
-   [
-    "Offense",
-    "73.3 points per game (260th of 365)"
-   ],
-   [
-    "Defense",
-    "75.7 points allowed per game (258th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "78.6",
+   "v": "78.3",
    "k": "Points per game",
-   "rank": 158,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "786 points in 10 games"
-  },
-  {
-   "v": "64.6",
-   "k": "Points allowed per game",
-   "rank": 33,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "646 allowed"
-  },
-  {
-   "v": "+140",
-   "k": "Point differential",
-   "rank": 73,
+   "rank": 159,
    "of": 365,
    "tie": true,
+   "lowIsGood": false,
+   "d": "861 points in 11 games"
+  },
+  {
+   "v": "64.7",
+   "k": "Points allowed per game",
+   "rank": 31,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "712 allowed"
+  },
+  {
+   "v": "+149",
+   "k": "Point differential",
+   "rank": 70,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

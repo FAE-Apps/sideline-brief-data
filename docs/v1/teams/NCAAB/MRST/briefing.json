@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "MRST",
   "name": "Marist Red Foxes",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-6",
+ "record": "4-6",
  "divisionPlace": "T-10th in Metro (0-2 conference)",
- "streak": "L3",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "SUNY-Oneonta",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-13T00:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "7:00 PM ET",
-  "venue": "McCann Arena",
+  "week": "Game 11",
+  "opponent": "No. 17 Tennessee",
+  "opponentRecord": "8-3",
+  "home": false,
+  "kickoffISO": "2026-12-20T21:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Food City Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 55-57 at Iona",
-     "body": "Marist lost to Iona 55-57 on the road (Sun, Dec 6). That puts them at 3-6, T-10th in Metro (0-2 conference).",
+     "tag": "new",
+     "title": "Win, 77-49 vs. SUNY-Oneonta",
+     "body": "Marist beat SUNY-Oneonta 77-49 at home (Sat, Dec 12). That puts them at 4-6, T-10th in Metro (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. SUNY-Oneonta",
-     "body": "Game 10: vs. SUNY-Oneonta, Sat, Dec 12 at 7:00 PM ET, McCann Arena.",
+     "title": "Up next: at Tennessee",
+     "body": "Game 11: at No. 17 Tennessee (8-3), Sun, Dec 20 at 4:00 PM ET, Food City Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Men’s Basketball Hosts Oneonta Saturday Night",
      "body": "Tip-Off Set for 7 p.m. at McCann Arena",
@@ -70,7 +70,7 @@
      "published": "2026-12-11T21:45:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Season 6 Ep. 11 of the Student Section Podcast Released",
      "body": "POUGHKEEPSIE, New York - Right out of Marist University in Poughkeepsie, New York, The Student Section: A Marist University Sports Podcast features students, sports media professionals, and athletes coming together!",
@@ -96,20 +96,6 @@
      ],
      "image": "https://goredfoxes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/M1808-090.jpg",
      "published": "2026-12-06T22:02:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Watch Sunday’s Marist-Iona Game on SNY & ESPN+",
-     "body": "Coverage on the Red Fox & Varsity Networks Begins at 12:40 p.m.",
-     "sources": [
-      {
-       "name": "Marist athletics",
-       "url": "https://goredfoxes.com/news/2026/12/5/mens-basketball-watch-sundays-marist-iona-game-on-sny-espn.aspx"
-      }
-     ],
-     "image": "https://goredfoxes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/M1808-035.jpg",
-     "published": "2026-12-05T20:45:00Z"
     }
    ]
   }
@@ -181,13 +167,6 @@
    "me": false
   },
   {
-   "team": "Canisius Golden Griffins",
-   "abbr": "CAN",
-   "w": 0,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "Manhattan Jaspers",
    "abbr": "MAN",
    "w": 0,
@@ -204,6 +183,13 @@
   {
    "team": "Quinnipiac Bobcats",
    "abbr": "QUIN",
+   "w": 0,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Canisius Golden Griffins",
+   "abbr": "CAN",
    "w": 0,
    "l": 2,
    "me": false
@@ -307,8 +293,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 12",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "77-49"
   },
   {
    "wk": "11",
@@ -317,7 +303,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sun, Dec 20",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -491,30 +478,69 @@
    "time": "2:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Tennessee Volunteers",
+  "facts": [
+   [
+    "Game",
+    "Sun, Dec 20 · 4:00 PM ET · Food City Center"
+   ],
+   [
+    "Record",
+    "8-3 · T-8th in SEC by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 17 in the AP Top 25"
+   ],
+   [
+    "Last game",
+    "L 63-90 at Purdue"
+   ],
+   [
+    "Streak",
+    "L2"
+   ],
+   [
+    "Offense",
+    "74.6 points per game (238th of 365)"
+   ],
+   [
+    "Defense",
+    "67.0 points allowed per game (66th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "61.4",
+   "v": "63.0",
    "k": "Points per game",
-   "rank": 358,
+   "rank": 353,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "553 points in 9 games"
+   "d": "630 points in 10 games"
   },
   {
-   "v": "66.3",
+   "v": "64.6",
    "k": "Points allowed per game",
-   "rank": 58,
+   "rank": 30,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "597 allowed"
+   "d": "646 allowed"
   },
   {
-   "v": "-44",
+   "v": "-16",
    "k": "Point differential",
-   "rank": 297,
+   "rank": 273,
    "of": 365,
    "tie": true,
    "lowIsGood": false

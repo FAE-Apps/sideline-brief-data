@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "MICH",
   "name": "Michigan Wolverines",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-5",
- "divisionPlace": "T-13th in Big Ten (0-1 conference)",
- "streak": "L1",
+ "record": "7-5",
+ "divisionPlace": "T-6th in Big Ten (1-1 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Northwestern",
-  "opponentRecord": "5-5",
+  "week": "Game 13",
+  "opponent": "Detroit Mercy",
+  "opponentRecord": "1-8",
   "home": true,
-  "kickoffISO": "2026-12-12T21:30:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "4:30 PM ET",
+  "kickoffISO": "2026-12-21T21:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "4:00 PM ET",
   "venue": "Crisler Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 73-83 at Rutgers",
-     "body": "Michigan lost to Rutgers 73-83 on the road (Wed, Dec 9). That puts them at 6-5, T-13th in Big Ten (0-1 conference).",
+     "tag": "new",
+     "title": "Win, 90-74 vs. Northwestern",
+     "body": "Michigan beat Northwestern 90-74 at home (Sat, Dec 12). That puts them at 7-5, T-6th in Big Ten (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Northwestern",
-     "body": "Game 12: vs. Northwestern (5-5), Sat, Dec 12 at 4:30 PM ET, Crisler Center.",
+     "title": "Up next: vs. Detroit Mercy",
+     "body": "Game 13: vs. Detroit Mercy (1-8), Mon, Dec 21 at 4:00 PM ET, Crisler Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Cadeau Paces U-M Past Northwestern with Career-High 23 Points",
+     "body": "Elliot Cadeau scored a career-high 23 points and Trey McKenny added 20 to help the Wolverines defeat the Wildcats and earn their first Big Ten win of the season.",
+     "sources": [
+      {
+       "name": "Michigan athletics",
+       "url": "https://mgoblue.com/news/2026/12/12/mens-basketball-cadeau-paces-michigan-past-northwestern-with-career-high-23-points"
+      }
+     ],
+     "image": "https://mgoblue.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/20261212-bkm-cadeau.jpg",
+     "published": "2026-12-13T00:45:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -96,20 +110,6 @@
      ],
      "image": "https://mgoblue.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/20261206-bkm-pregame.jpg",
      "published": "2026-12-06T18:40:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Thiam Hits Season High as Michigan Rolls Past No. 7 Louisville",
-     "body": "Moustapha Thiam scored a season-high 25 points and Elliot Cadeau recorded a double-double as Michigan rolled past No. 7 Louisville at Little Caesars Arena.",
-     "sources": [
-      {
-       "name": "Michigan athletics",
-       "url": "https://mgoblue.com/news/2026/12/5/mens-basketball-thiam-hits-season-high-as-michigan-rolls-past-no-7-louisville"
-      }
-     ],
-     "image": "https://mgoblue.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/MPHOTO_BKM27_Louisville_GAL_014.jpg",
-     "published": "2026-12-05T19:59:00Z"
     }
    ]
   }
@@ -132,13 +132,6 @@
    "me": false
   },
   {
-   "team": "UCLA Bruins",
-   "abbr": "UCLA",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Michigan State Spartans",
    "abbr": "MSU",
    "w": 2,
@@ -148,6 +141,13 @@
   {
    "team": "Illinois Fighting Illini",
    "abbr": "ILL",
+   "w": 2,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "UCLA Bruins",
+   "abbr": "UCLA",
    "w": 1,
    "l": 0,
    "me": false
@@ -160,13 +160,6 @@
    "me": false
   },
   {
-   "team": "Rutgers Scarlet Knights",
-   "abbr": "RUTG",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Iowa Hawkeyes",
    "abbr": "IOWA",
    "w": 1,
@@ -174,15 +167,29 @@
    "me": false
   },
   {
-   "team": "Ohio State Buckeyes",
-   "abbr": "OSU",
+   "team": "Rutgers Scarlet Knights",
+   "abbr": "RUTG",
    "w": 1,
    "l": 1,
    "me": false
   },
   {
+   "team": "Michigan Wolverines",
+   "abbr": "MICH",
+   "w": 1,
+   "l": 1,
+   "me": true
+  },
+  {
    "team": "Wisconsin Badgers",
    "abbr": "WIS",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Ohio State Buckeyes",
+   "abbr": "OSU",
    "w": 1,
    "l": 1,
    "me": false
@@ -202,10 +209,17 @@
    "me": false
   },
   {
+   "team": "Washington Huskies",
+   "abbr": "WASH",
+   "w": 0,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Penn State Nittany Lions",
    "abbr": "PSU",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -214,20 +228,6 @@
    "w": 0,
    "l": 2,
    "me": false
-  },
-  {
-   "team": "Washington Huskies",
-   "abbr": "WASH",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Michigan Wolverines",
-   "abbr": "MICH",
-   "w": 0,
-   "l": 1,
-   "me": true
   },
   {
    "team": "Oregon Ducks",
@@ -240,7 +240,7 @@
    "team": "Northwestern Wildcats",
    "abbr": "NU",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -362,8 +362,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "4:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "90-74"
   },
   {
    "wk": "13",
@@ -372,7 +372,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 21",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -545,31 +546,31 @@
   }
  ],
  "scouting": {
-  "title": "Northwestern Wildcats",
+  "title": "Detroit Mercy Titans",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 4:30 PM ET · Crisler Center"
+    "Mon, Dec 21 · 4:00 PM ET · Crisler Center"
    ],
    [
     "Record",
-    "5-5 · T-13th in Big Ten (0-1 conference)"
+    "1-8 · T-5th in Horizon (1-1 conference)"
    ],
    [
     "Last game",
-    "L 57-91 vs. BYU"
+    "L 63-69 vs. Northern Kentucky"
    ],
    [
     "Streak",
-    "L2"
+    "L1"
    ],
    [
     "Offense",
-    "68.0 points per game (324th of 365)"
+    "63.2 points per game (352nd of 365)"
    ],
    [
     "Defense",
-    "69.8 points allowed per game (127th of 365)"
+    "85.0 points allowed per game (352nd of 365)"
    ]
   ],
   "keys": [],
@@ -582,27 +583,27 @@
  },
  "teamStats": [
   {
-   "v": "85.1",
+   "v": "85.5",
    "k": "Points per game",
-   "rank": 52,
+   "rank": 42,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "936 points in 11 games"
+   "d": "1026 points in 12 games"
   },
   {
-   "v": "79.1",
+   "v": "78.7",
    "k": "Points allowed per game",
    "rank": 307,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "870 allowed"
+   "d": "944 allowed"
   },
   {
-   "v": "+66",
+   "v": "+82",
    "k": "Point differential",
-   "rank": 167,
+   "rank": 149,
    "of": 365,
    "tie": false,
    "lowIsGood": false

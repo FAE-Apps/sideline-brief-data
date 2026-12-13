@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "SDAK",
   "name": "South Dakota Coyotes",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-7",
- "divisionPlace": "T-5th in Summit by overall record",
- "streak": "W1",
+ "record": "7-8",
+ "divisionPlace": "7th in Summit by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "North Florida",
-  "opponentRecord": "6-5",
+  "week": "Game 16",
+  "opponent": "Chicago State",
+  "opponentRecord": "4-9",
   "home": true,
-  "kickoffISO": "2026-12-12T19:00:00Z",
-  "dateLabel": "Sat, Dec 12",
+  "kickoffISO": "2026-12-19T19:00:00Z",
+  "dateLabel": "Sat, Dec 19",
   "timeLabel": "2:00 PM ET",
   "venue": "Sanford Coyote Sports Center",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 65-58 at Montana",
-     "body": "South Dakota beat Montana 65-58 on the road (Tue, Dec 8). That puts them at 7-7, T-5th in Summit by overall record.",
+     "tag": "new",
+     "title": "Loss, 82-89 vs. North Florida",
+     "body": "South Dakota lost to North Florida 82-89 at home (Sat, Dec 12). That puts them at 7-8, 7th in Summit by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. North Florida",
-     "body": "Game 15: vs. North Florida (6-5), Sat, Dec 12 at 2:00 PM ET, Sanford Coyote Sports Center.",
+     "title": "Up next: vs. Chicago State",
+     "body": "Game 16: vs. Chicago State (4-9), Sat, Dec 19 at 2:00 PM ET, Sanford Coyote Sports Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Coyotes drop second meeting with Ospreys, 89-82",
+     "body": "VERMILLION, S.D. – After South Dakota basketball picked up a win in Jacksonville over North Florida just nine days ago, the Ospreys evened the season series at 1-1 with an 89-82 win over the Coyotes in the Sanford Coyote Sports Center Saturday afternoon.",
+     "sources": [
+      {
+       "name": "South Dakota athletics",
+       "url": "https://goyotes.com/news/2026/12/12/mens-basketball-coyotes-drop-second-meeting-with-ospreys-89-82.aspx"
+      }
+     ],
+     "image": "https://goyotes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/DSC_2934-3.jpg",
+     "published": "2026-12-12T22:51:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -120,7 +134,14 @@
   {
    "team": "South Dakota State Jackrabbits",
    "abbr": "SDST",
-   "w": 7,
+   "w": 8,
+   "l": 4,
+   "me": false
+  },
+  {
+   "team": "Oral Roberts Golden Eagles",
+   "abbr": "ORU",
+   "w": 6,
    "l": 4,
    "me": false
   },
@@ -132,29 +153,15 @@
    "me": false
   },
   {
-   "team": "Oral Roberts Golden Eagles",
-   "abbr": "ORU",
-   "w": 5,
-   "l": 4,
+   "team": "St. Thomas-Minnesota Tommies",
+   "abbr": "STMN",
+   "w": 8,
+   "l": 7,
    "me": false
   },
   {
    "team": "Kansas City Roos",
    "abbr": "KC",
-   "w": 7,
-   "l": 6,
-   "me": false
-  },
-  {
-   "team": "South Dakota Coyotes",
-   "abbr": "SDAK",
-   "w": 7,
-   "l": 7,
-   "me": true
-  },
-  {
-   "team": "St. Thomas-Minnesota Tommies",
-   "abbr": "STMN",
    "w": 7,
    "l": 7,
    "me": false
@@ -165,6 +172,13 @@
    "w": 6,
    "l": 6,
    "me": false
+  },
+  {
+   "team": "South Dakota Coyotes",
+   "abbr": "SDAK",
+   "w": 7,
+   "l": 8,
+   "me": true
   },
   {
    "team": "North Dakota State Bison",
@@ -322,8 +336,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "82-89"
   },
   {
    "wk": "16",
@@ -332,7 +346,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Sat, Dec 19",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -470,31 +485,31 @@
   }
  ],
  "scouting": {
-  "title": "North Florida Ospreys",
+  "title": "Chicago State Cougars",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 2:00 PM ET · Sanford Coyote Sports Center"
+    "Sat, Dec 19 · 2:00 PM ET · Sanford Coyote Sports Center"
    ],
    [
     "Record",
-    "6-5 · 1st in ASUN by overall record"
+    "4-9 · 7th in NEC by overall record"
    ],
    [
     "Last game",
-    "W 85-75 vs. Florida Polytechnic"
+    "L 57-87 at Valparaiso"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "78.8 points per game (155th of 365)"
+    "62.6 points per game (354th of 365)"
    ],
    [
     "Defense",
-    "79.9 points allowed per game (323rd of 365)"
+    "77.7 points allowed per game (297th of 365)"
    ]
   ],
   "keys": [],
@@ -507,27 +522,27 @@
  },
  "teamStats": [
   {
-   "v": "77.3",
+   "v": "77.6",
    "k": "Points per game",
-   "rank": 190,
+   "rank": 180,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1082 points in 14 games"
+   "d": "1164 points in 15 games"
   },
   {
-   "v": "71.6",
+   "v": "72.7",
    "k": "Points allowed per game",
-   "rank": 173,
+   "rank": 193,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1002 allowed"
+   "d": "1091 allowed"
   },
   {
-   "v": "+80",
+   "v": "+73",
    "k": "Point differential",
-   "rank": 151,
+   "rank": 162,
    "of": 365,
    "tie": true,
    "lowIsGood": false

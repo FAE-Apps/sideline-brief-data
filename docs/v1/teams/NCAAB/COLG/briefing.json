@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "COLG",
   "name": "Colgate Raiders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-5",
- "divisionPlace": "T-2nd in Patriot by overall record",
- "streak": "L1",
+ "record": "6-6",
+ "divisionPlace": "T-3rd in Patriot by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Iona",
-  "opponentRecord": "5-6",
-  "home": false,
-  "kickoffISO": "2026-12-13T00:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Hynes Athletics Center",
+  "week": "Game 13",
+  "opponent": "Siena",
+  "opponentRecord": "9-3",
+  "home": true,
+  "kickoffISO": "2026-12-20T17:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "12:00 PM ET",
+  "venue": "Cotterell Court",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 57-81 at Syracuse",
-     "body": "Colgate lost to Syracuse 57-81 on the road (Tue, Dec 8). That puts them at 6-5, T-2nd in Patriot by overall record.",
+     "tag": "new",
+     "title": "Loss, 48-69 at Iona",
+     "body": "Colgate lost to Iona 48-69 on the road (Sat, Dec 12). That puts them at 6-6, T-3rd in Patriot by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Iona",
-     "body": "Game 12: at Iona (5-6), Sat, Dec 12 at 7:00 PM ET, Hynes Athletics Center.",
+     "title": "Up next: vs. Siena",
+     "body": "Game 13: vs. Siena (9-3), Sun, Dec 20 at 12:00 PM ET, Cotterell Court.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -59,7 +59,7 @@
   {
    "team": "Boston University Terriers",
    "abbr": "BU",
-   "w": 7,
+   "w": 8,
    "l": 4,
    "me": false
   },
@@ -69,13 +69,6 @@
    "w": 6,
    "l": 5,
    "me": false
-  },
-  {
-   "team": "Colgate Raiders",
-   "abbr": "COLG",
-   "w": 6,
-   "l": 5,
-   "me": true
   },
   {
    "team": "American University Eagles",
@@ -90,6 +83,13 @@
    "w": 6,
    "l": 6,
    "me": false
+  },
+  {
+   "team": "Colgate Raiders",
+   "abbr": "COLG",
+   "w": 6,
+   "l": 6,
+   "me": true
   },
   {
    "team": "Army Black Knights",
@@ -245,8 +245,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "48-69"
   },
   {
    "wk": "13",
@@ -255,7 +255,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -414,31 +415,31 @@
   }
  ],
  "scouting": {
-  "title": "Iona Gaels",
+  "title": "Siena Saints",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 7:00 PM ET · Hynes Athletics Center"
+    "Sun, Dec 20 · 12:00 PM ET · Cotterell Court"
    ],
    [
     "Record",
-    "5-6 · T-1st in Metro (2-0 conference)"
+    "9-3 · T-1st in Metro (2-0 conference)"
    ],
    [
     "Last game",
-    "W 57-55 vs. Marist"
+    "W 104-72 at UAlbany"
    ],
    [
     "Streak",
-    "W2"
+    "W4"
    ],
    [
     "Offense",
-    "64.9 points per game (342nd of 365)"
+    "88.3 points per game (24th of 365)"
    ],
    [
     "Defense",
-    "68.5 points allowed per game (98th of 365)"
+    "84.3 points allowed per game (350th of 365)"
    ]
   ],
   "keys": [],
@@ -451,27 +452,27 @@
  },
  "teamStats": [
   {
-   "v": "72.8",
+   "v": "70.8",
    "k": "Points per game",
-   "rank": 270,
+   "rank": 295,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "801 points in 11 games"
+   "d": "849 points in 12 games"
   },
   {
-   "v": "67.5",
+   "v": "67.6",
    "k": "Points allowed per game",
-   "rank": 77,
+   "rank": 75,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "742 allowed"
+   "d": "811 allowed"
   },
   {
-   "v": "+59",
+   "v": "+38",
    "k": "Point differential",
-   "rank": 183,
+   "rank": 209,
    "of": 365,
    "tie": true,
    "lowIsGood": false

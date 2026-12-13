@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "SLU",
   "name": "Saint Louis Billikens",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
- "divisionPlace": "T-12th in A-10 by overall record",
- "streak": "W2",
+ "record": "7-4",
+ "divisionPlace": "11th in A-10 by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "DePaul",
-  "opponentRecord": "8-2",
+  "week": "Game 12",
+  "opponent": "Florida A&M",
+  "opponentRecord": "0-11",
   "home": true,
-  "kickoffISO": "2026-12-12T23:30:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "6:30 PM ET",
+  "kickoffISO": "2026-12-16T01:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "8:00 PM ET",
   "venue": "Chaifetz Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 98-73 vs. Southeast Missouri State",
-     "body": "Saint Louis beat Southeast Missouri State 98-73 at home (Sun, Dec 6). That puts them at 6-4, T-12th in A-10 by overall record.",
+     "tag": "new",
+     "title": "Win, 86-84 vs. DePaul",
+     "body": "Saint Louis beat DePaul 86-84 at home (Sat, Dec 12). That puts them at 7-4, 11th in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. DePaul",
-     "body": "Game 11: vs. DePaul (8-2), Sat, Dec 12 at 6:30 PM ET, Chaifetz Arena.",
+     "title": "Up next: vs. Florida A&M",
+     "body": "Game 12: vs. Florida A&M (0-11), Tue, Dec 15 at 8:00 PM ET, Chaifetz Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -174,13 +174,6 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Rhode Island Rams",
-   "abbr": "URI",
-   "w": 9,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Fordham Rams",
    "abbr": "FOR",
    "w": 11,
@@ -197,13 +190,27 @@
   {
    "team": "Davidson Wildcats",
    "abbr": "DAV",
+   "w": 10,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "George Mason Patriots",
+   "abbr": "GMU",
    "w": 9,
    "l": 2,
    "me": false
   },
   {
-   "team": "St. Bonaventure Bonnies",
-   "abbr": "SBU",
+   "team": "Rhode Island Rams",
+   "abbr": "URI",
+   "w": 9,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "VCU Rams",
+   "abbr": "VCU",
    "w": 8,
    "l": 2,
    "me": false
@@ -216,17 +223,10 @@
    "me": false
   },
   {
-   "team": "George Mason Patriots",
-   "abbr": "GMU",
+   "team": "St. Bonaventure Bonnies",
+   "abbr": "SBU",
    "w": 8,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "VCU Rams",
-   "abbr": "VCU",
-   "w": 7,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
@@ -239,16 +239,16 @@
   {
    "team": "Richmond Spiders",
    "abbr": "RICH",
-   "w": 7,
+   "w": 8,
    "l": 4,
    "me": false
   },
   {
-   "team": "La Salle Explorers",
-   "abbr": "LAS",
+   "team": "Saint Louis Billikens",
+   "abbr": "SLU",
    "w": 7,
    "l": 4,
-   "me": false
+   "me": true
   },
   {
    "team": "Loyola Chicago Ramblers",
@@ -258,17 +258,17 @@
    "me": false
   },
   {
-   "team": "Saint Louis Billikens",
-   "abbr": "SLU",
-   "w": 6,
-   "l": 4,
-   "me": true
+   "team": "La Salle Explorers",
+   "abbr": "LAS",
+   "w": 7,
+   "l": 5,
+   "me": false
   },
   {
    "team": "Dayton Flyers",
    "abbr": "DAY",
    "w": 5,
-   "l": 5,
+   "l": 6,
    "me": false
   }
  ],
@@ -380,8 +380,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "86-84"
   },
   {
    "wk": "12",
@@ -390,7 +390,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -555,31 +556,31 @@
   }
  ],
  "scouting": {
-  "title": "DePaul Blue Demons",
+  "title": "Florida A&M Rattlers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 6:30 PM ET · Chaifetz Arena"
+    "Tue, Dec 15 · 8:00 PM ET · Chaifetz Arena"
    ],
    [
     "Record",
-    "8-2 · 3rd in Big East by overall record"
+    "0-11 · T-9th in SWAC by overall record"
    ],
    [
     "Last game",
-    "W 74-52 vs. Maine"
+    "L 64-85 at Tulsa"
    ],
    [
     "Streak",
-    "W1"
+    "L11"
    ],
    [
     "Offense",
-    "75.3 points per game (230th of 365)"
+    "61.3 points per game (361st of 365)"
    ],
    [
     "Defense",
-    "58.6 points allowed per game (4th of 365)"
+    "85.1 points allowed per game (353rd of 365)"
    ]
   ],
   "keys": [],
@@ -592,27 +593,27 @@
  },
  "teamStats": [
   {
-   "v": "88.9",
+   "v": "88.6",
    "k": "Points per game",
-   "rank": 20,
+   "rank": 19,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "889 points in 10 games"
+   "d": "975 points in 11 games"
   },
   {
-   "v": "75.7",
+   "v": "76.5",
    "k": "Points allowed per game",
-   "rank": 258,
+   "rank": 274,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "757 allowed"
+   "d": "841 allowed"
   },
   {
-   "v": "+132",
+   "v": "+134",
    "k": "Point differential",
-   "rank": 83,
+   "rank": 82,
    "of": 365,
    "tie": true,
    "lowIsGood": false

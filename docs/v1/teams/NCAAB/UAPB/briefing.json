@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T08:22:03Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 3:22 AM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "UAPB",
   "name": "Arkansas-Pine Bluff Golden Lions",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "0-11",
+ "record": "0-12",
  "divisionPlace": "T-9th in SWAC by overall record",
- "streak": "L11",
+ "streak": "L12",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Eastern Illinois",
-  "opponentRecord": "2-10",
-  "home": false,
-  "kickoffISO": "2026-12-12T20:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "3:00 PM ET",
-  "venue": "Groniger Arena",
+  "week": "Game 13",
+  "opponent": "Ecclesia",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-16T17:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "12:00 PM ET",
+  "venue": "H.O. Clemmons Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 67-103 at Murray State",
-     "body": "Arkansas-Pine Bluff lost to Murray State 67-103 on the road (Wed, Dec 9). That puts them at 0-11, T-9th in SWAC by overall record.",
+     "tag": "new",
+     "title": "Loss, 47-68 at Eastern Illinois",
+     "body": "Arkansas-Pine Bluff lost to Eastern Illinois 47-68 on the road (Sat, Dec 12). That puts them at 0-12, T-9th in SWAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Eastern Illinois",
-     "body": "Game 12: at Eastern Illinois (2-10), Sat, Dec 12 at 3:00 PM ET, Groniger Arena.",
+     "title": "Up next: vs. Ecclesia",
+     "body": "Game 13: vs. Ecclesia, Wed, Dec 16 at 12:00 PM ET, H.O. Clemmons Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -118,15 +118,15 @@
    "me": false
   },
   {
-   "team": "Texas Southern Tigers",
-   "abbr": "TXSO",
+   "team": "Bethune-Cookman Wildcats",
+   "abbr": "BCU",
    "w": 1,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
-   "team": "Bethune-Cookman Wildcats",
-   "abbr": "BCU",
+   "team": "Texas Southern Tigers",
+   "abbr": "TXSO",
    "w": 1,
    "l": 9,
    "me": false
@@ -149,14 +149,14 @@
    "team": "Arkansas-Pine Bluff Golden Lions",
    "abbr": "UAPB",
    "w": 0,
-   "l": 11,
+   "l": 12,
    "me": true
   },
   {
    "team": "Florida A&M Rattlers",
    "abbr": "FAMU",
    "w": 0,
-   "l": 10,
+   "l": 11,
    "me": false
   }
  ],
@@ -278,8 +278,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "47-68"
   },
   {
    "wk": "13",
@@ -288,7 +288,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 16",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -441,63 +442,28 @@
    "time": "8:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Eastern Illinois Panthers",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 12 · 3:00 PM ET · Groniger Arena"
-   ],
-   [
-    "Record",
-    "2-10 · T-2nd in OVC (0-0 conference)"
-   ],
-   [
-    "Last game",
-    "L 69-82 at Kansas City"
-   ],
-   [
-    "Streak",
-    "L4"
-   ],
-   [
-    "Offense",
-    "66.7 points per game (334th of 365)"
-   ],
-   [
-    "Defense",
-    "82.4 points allowed per game (345th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "55.5",
+   "v": "54.8",
    "k": "Points per game",
-   "rank": 364,
+   "rank": 365,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "611 points in 11 games"
+   "d": "658 points in 12 games"
   },
   {
-   "v": "103.0",
+   "v": "100.1",
    "k": "Points allowed per game",
    "rank": 365,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1133 allowed"
+   "d": "1201 allowed"
   },
   {
-   "v": "-522",
+   "v": "-543",
    "k": "Point differential",
    "rank": 365,
    "of": 365,

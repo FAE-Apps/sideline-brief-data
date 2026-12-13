@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "SYR",
   "name": "Syracuse Orange",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-2",
- "divisionPlace": "8th in ACC by overall record",
- "streak": "W5",
+ "record": "8-2",
+ "divisionPlace": "T-5th in ACC by overall record",
+ "streak": "W6",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Mercyhurst",
-  "opponentRecord": "6-6",
+  "week": "Game 11",
+  "opponent": "Canisius",
+  "opponentRecord": "4-7",
   "home": true,
-  "kickoffISO": "2026-12-12T22:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "5:00 PM ET",
+  "kickoffISO": "2026-12-17T00:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "7:00 PM ET",
   "venue": "JMA Wireless Dome",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 81-57 vs. Colgate",
-     "body": "Syracuse beat Colgate 81-57 at home (Tue, Dec 8). That puts them at 7-2, 8th in ACC by overall record.",
+     "tag": "new",
+     "title": "Win, 91-51 vs. Mercyhurst",
+     "body": "Syracuse beat Mercyhurst 91-51 at home (Sat, Dec 12). That puts them at 8-2, T-5th in ACC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Mercyhurst",
-     "body": "Game 10: vs. Mercyhurst (6-6), Sat, Dec 12 at 5:00 PM ET, JMA Wireless Dome.",
+     "title": "Up next: vs. Canisius",
+     "body": "Game 11: vs. Canisius (4-7), Wed, Dec 16 at 7:00 PM ET, JMA Wireless Dome.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Five in Double Figures Power Syracuse to Sixth Straight Victory",
+     "body": "Led by five players scoring in double figures, the Orange cruised to a 91-51 win over Mercyhurst on Saturday evening in the JMA Wireless Dome for their sixth-straight victory.",
+     "sources": [
+      {
+       "name": "Syracuse athletics",
+       "url": "https://cuse.com/news/2026/12/12/mens-basketball-five-in-double-figures-power-syracuse-to-sixth-straight-victory"
+      }
+     ],
+     "image": "https://cuse.com/common/controls/image_handler.aspx?thumb_prefix=player&image_path=/images/2026/12/12/1920x1080_NoTag__0_01.png",
+     "published": "2026-12-13T00:29:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://cuse.com/common/controls/image_handler.aspx?thumb_prefix=player&image_path=/images/2026/12/9/story-Recovered.png",
      "published": "2026-12-09T15:12:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Orange Pull Away from Colgate, 81-57",
-     "body": "Luke Wilson had a career-high 22 points, which included an 8-for-8 effort from the field, and Syracuse (7-2) pulled away from Colgate (6-5), 81-57, to earn a victory in the JMA Wireless Dome on Tuesday night.",
-     "sources": [
-      {
-       "name": "Syracuse athletics",
-       "url": "https://cuse.com/news/2026/12/8/mens-basketball-orange-pull-away-from-colgate-81-57"
-      }
-     ],
-     "image": "https://cuse.com/common/controls/image_handler.aspx?thumb_prefix=player&image_path=/images/2026/12/8/1920x1080_NoTag_25-101.jpg",
-     "published": "2026-12-09T02:30:00Z"
     }
    ]
   }
@@ -188,22 +188,15 @@
    "me": false
   },
   {
-   "team": "NC State Wolfpack",
-   "abbr": "NCSU",
-   "w": 9,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "SMU Mustangs",
    "abbr": "SMU",
-   "w": 9,
+   "w": 10,
    "l": 2,
    "me": false
   },
   {
-   "team": "Miami Hurricanes",
-   "abbr": "MIA",
+   "team": "NC State Wolfpack",
+   "abbr": "NCSU",
    "w": 9,
    "l": 2,
    "me": false
@@ -216,18 +209,32 @@
    "me": false
   },
   {
-   "team": "Florida State Seminoles",
-   "abbr": "FSU",
+   "team": "Syracuse Orange",
+   "abbr": "SYR",
    "w": 8,
    "l": 2,
+   "me": true
+  },
+  {
+   "team": "Notre Dame Fighting Irish",
+   "abbr": "ND",
+   "w": 10,
+   "l": 3,
    "me": false
   },
   {
-   "team": "Syracuse Orange",
-   "abbr": "SYR",
-   "w": 7,
-   "l": 2,
-   "me": true
+   "team": "California Golden Bears",
+   "abbr": "CAL",
+   "w": 9,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "Miami Hurricanes",
+   "abbr": "MIA",
+   "w": 9,
+   "l": 3,
+   "me": false
   },
   {
    "team": "Boston College Eagles",
@@ -237,15 +244,8 @@
    "me": false
   },
   {
-   "team": "Notre Dame Fighting Irish",
-   "abbr": "ND",
-   "w": 9,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "California Golden Bears",
-   "abbr": "CAL",
+   "team": "Florida State Seminoles",
+   "abbr": "FSU",
    "w": 8,
    "l": 3,
    "me": false
@@ -265,13 +265,6 @@
    "me": false
   },
   {
-   "team": "Louisville Cardinals",
-   "abbr": "LOU",
-   "w": 7,
-   "l": 3,
-   "me": false
-  },
-  {
    "team": "North Carolina Tar Heels",
    "abbr": "UNC",
    "w": 7,
@@ -281,6 +274,13 @@
   {
    "team": "Stanford Cardinal",
    "abbr": "STAN",
+   "w": 7,
+   "l": 4,
+   "me": false
+  },
+  {
+   "team": "Louisville Cardinals",
+   "abbr": "LOU",
    "w": 7,
    "l": 4,
    "me": false
@@ -296,7 +296,7 @@
    "team": "Clemson Tigers",
    "abbr": "CLEM",
    "w": 5,
-   "l": 5,
+   "l": 6,
    "me": false
   }
  ],
@@ -398,8 +398,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 12",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "91-51"
   },
   {
    "wk": "11",
@@ -408,7 +408,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -601,31 +602,31 @@
   }
  ],
  "scouting": {
-  "title": "Mercyhurst Lakers",
+  "title": "Canisius Golden Griffins",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 5:00 PM ET · JMA Wireless Dome"
+    "Wed, Dec 16 · 7:00 PM ET · JMA Wireless Dome"
    ],
    [
     "Record",
-    "6-6 · T-3rd in NEC by overall record"
+    "4-7 · T-10th in Metro (0-2 conference)"
    ],
    [
     "Last game",
-    "W 89-87 at Coppin State"
+    "L 65-68 vs. Mount St. Mary's"
    ],
    [
     "Streak",
-    "W2"
+    "L4"
    ],
    [
     "Offense",
-    "68.2 points per game (320th of 365)"
+    "68.5 points per game (319th of 365)"
    ],
    [
     "Defense",
-    "72.1 points allowed per game (182nd of 365)"
+    "75.4 points allowed per game (249th of 365)"
    ]
   ],
   "keys": [],
@@ -638,29 +639,29 @@
  },
  "teamStats": [
   {
-   "v": "79.3",
+   "v": "80.5",
    "k": "Points per game",
-   "rank": 146,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "714 points in 9 games"
-  },
-  {
-   "v": "67.1",
-   "k": "Points allowed per game",
-   "rank": 73,
+   "rank": 126,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "604 allowed"
+   "lowIsGood": false,
+   "d": "805 points in 10 games"
   },
   {
-   "v": "+110",
-   "k": "Point differential",
-   "rank": 107,
+   "v": "65.5",
+   "k": "Points allowed per game",
+   "rank": 47,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "655 allowed"
+  },
+  {
+   "v": "+150",
+   "k": "Point differential",
+   "rank": 69,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

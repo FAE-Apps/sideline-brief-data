@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "CHST",
   "name": "Chicago State Cougars",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-8",
- "divisionPlace": "T-6th in NEC by overall record",
- "streak": "W1",
+ "record": "4-9",
+ "divisionPlace": "7th in NEC by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Valparaiso",
-  "opponentRecord": "6-4",
+  "week": "Game 14",
+  "opponent": "South Dakota",
+  "opponentRecord": "7-8",
   "home": false,
-  "kickoffISO": "2026-12-12T20:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "3:00 PM ET",
-  "venue": "Athletics-Recreation Center",
+  "kickoffISO": "2026-12-19T19:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Sanford Coyote Sports Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 63-54 vs. Illinois State",
-     "body": "Chicago State beat Illinois State 63-54 at home (Sat, Dec 5). That puts them at 4-8, T-6th in NEC by overall record.",
+     "tag": "new",
+     "title": "Loss, 57-87 at Valparaiso",
+     "body": "Chicago State lost to Valparaiso 57-87 on the road (Sat, Dec 12). That puts them at 4-9, 7th in NEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Valparaiso",
-     "body": "Game 13: at Valparaiso (6-4), Sat, Dec 12 at 3:00 PM ET, Athletics-Recreation Center.",
+     "title": "Up next: at South Dakota",
+     "body": "Game 14: at South Dakota (7-8), Sat, Dec 19 at 2:00 PM ET, Sanford Coyote Sports Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -188,13 +188,6 @@
    "me": false
   },
   {
-   "team": "Mercyhurst Lakers",
-   "abbr": "MERC",
-   "w": 6,
-   "l": 6,
-   "me": false
-  },
-  {
    "team": "New Haven Chargers",
    "abbr": "NHVN",
    "w": 6,
@@ -202,18 +195,18 @@
    "me": false
   },
   {
-   "team": "Stonehill Skyhawks",
-   "abbr": "STO",
-   "w": 4,
-   "l": 6,
+   "team": "Mercyhurst Lakers",
+   "abbr": "MERC",
+   "w": 6,
+   "l": 7,
    "me": false
   },
   {
-   "team": "Chicago State Cougars",
-   "abbr": "CHST",
-   "w": 4,
-   "l": 8,
-   "me": true
+   "team": "Stonehill Skyhawks",
+   "abbr": "STO",
+   "w": 5,
+   "l": 6,
+   "me": false
   },
   {
    "team": "Le Moyne Dolphins",
@@ -223,16 +216,23 @@
    "me": false
   },
   {
+   "team": "Chicago State Cougars",
+   "abbr": "CHST",
+   "w": 4,
+   "l": 9,
+   "me": true
+  },
+  {
    "team": "Wagner Seahawks",
    "abbr": "WAG",
-   "w": 2,
+   "w": 3,
    "l": 8,
    "me": false
   },
   {
    "team": "Long Island University Sharks",
    "abbr": "LIU",
-   "w": 1,
+   "w": 2,
    "l": 10,
    "me": false
   }
@@ -365,8 +365,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "57-87"
   },
   {
    "wk": "14",
@@ -375,7 +375,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -525,31 +526,31 @@
   }
  ],
  "scouting": {
-  "title": "Valparaiso Beacons",
+  "title": "South Dakota Coyotes",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 3:00 PM ET · Athletics-Recreation Center"
+    "Sat, Dec 19 · 2:00 PM ET · Sanford Coyote Sports Center"
    ],
    [
     "Record",
-    "6-4 · T-2nd in MVC (0-1 conference)"
+    "7-8 · 7th in Summit by overall record"
    ],
    [
     "Last game",
-    "W 96-53 vs. St. Xavier  (IL)"
+    "L 82-89 vs. North Florida"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "82.1 points per game (104th of 365)"
+    "77.6 points per game (180th of 365)"
    ],
    [
     "Defense",
-    "70.8 points allowed per game (150th of 365)"
+    "72.7 points allowed per game (193rd of 365)"
    ]
   ],
   "keys": [],
@@ -562,29 +563,29 @@
  },
  "teamStats": [
   {
-   "v": "63.1",
+   "v": "62.6",
    "k": "Points per game",
-   "rank": 353,
+   "rank": 354,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "757 points in 12 games"
+   "d": "814 points in 13 games"
   },
   {
-   "v": "76.9",
+   "v": "77.7",
    "k": "Points allowed per game",
-   "rank": 281,
+   "rank": 297,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "923 allowed"
+   "d": "1010 allowed"
   },
   {
-   "v": "-166",
+   "v": "-196",
    "k": "Point differential",
-   "rank": 353,
+   "rank": 355,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

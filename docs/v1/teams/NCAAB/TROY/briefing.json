@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "TROY",
   "name": "Troy Trojans",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-6",
+ "record": "5-6",
  "divisionPlace": "T-2nd in Sun Belt (0-0 conference)",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Mississippi University For Women",
-  "opponentRecord": null,
+  "week": "Game 12",
+  "opponent": "Louisiana Tech",
+  "opponentRecord": "7-4",
   "home": true,
-  "kickoffISO": "2026-12-12T21:30:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "4:30 PM ET",
+  "kickoffISO": "2026-12-17T01:30:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "8:30 PM ET",
   "venue": "Trojan Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 75-84 vs. UAB",
-     "body": "Troy lost to UAB 75-84 at home (Sat, Dec 5). That puts them at 4-6, T-2nd in Sun Belt (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 84-74 vs. Mississippi University For Women",
+     "body": "Troy beat Mississippi University For Women 84-74 at home (Sat, Dec 12). That puts them at 5-6, T-2nd in Sun Belt (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Mississippi University For Women",
-     "body": "Game 11: vs. Mississippi University For Women, Sat, Dec 12 at 4:30 PM ET, Trojan Arena.",
+     "title": "Up next: vs. Louisiana Tech",
+     "body": "Game 12: vs. Louisiana Tech (7-4), Wed, Dec 16 at 8:30 PM ET, Trojan Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men's Basketball Holds Off MUW, 84-74",
+     "body": "TROY, Ala. – Troy men's basketball defeated MUW inside Trojan Arena on Saturday, 84-74. The Trojans led by as much as 23 and held a double-digit advantage for the majority of the second half against the Owls.",
+     "sources": [
+      {
+       "name": "Troy athletics",
+       "url": "https://troytrojans.com/news/2026/12/12/basketball-m-mens-basketball-holds-off-muw-84-74"
+      }
+     ],
+     "image": "https://troytrojans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/20261212-MBB_vs_MUW-Brady_Fitch-22.jpg",
+     "published": "2026-12-13T01:40:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://troytrojans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/DSC01393.jpg",
      "published": "2026-11-28T22:39:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Troy Readies for Road Test at Chattanooga",
-     "body": "TROY, Ala. – Troy men's basketball continues its non-conference schedule Saturday, heading on the road to take on Chattanooga at 1 p.m.",
-     "sources": [
-      {
-       "name": "Troy athletics",
-       "url": "https://troytrojans.com/news/2026/11/27/basketball-m-troy-readies-for-road-test-at-chattanooga"
-      }
-     ],
-     "image": "https://troytrojans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/DSC09795.jpg",
-     "published": "2026-11-27T16:00:00Z"
     }
    ]
   }
@@ -195,6 +195,13 @@
    "me": false
   },
   {
+   "team": "Louisiana Tech Bulldogs",
+   "abbr": "LT",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "App State Mountaineers",
    "abbr": "APP",
    "w": 0,
@@ -204,13 +211,6 @@
   {
    "team": "James Madison Dukes",
    "abbr": "JMU",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Louisiana Tech Bulldogs",
-   "abbr": "LT",
    "w": 0,
    "l": 0,
    "me": false
@@ -237,6 +237,13 @@
    "me": false
   },
   {
+   "team": "Troy Trojans",
+   "abbr": "TROY",
+   "w": 0,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "Southern Miss Golden Eagles",
    "abbr": "USM",
    "w": 0,
@@ -249,13 +256,6 @@
    "w": 0,
    "l": 0,
    "me": false
-  },
-  {
-   "team": "Troy Trojans",
-   "abbr": "TROY",
-   "w": 0,
-   "l": 0,
-   "me": true
   },
   {
    "team": "Louisiana Ragin' Cajuns",
@@ -380,8 +380,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "4:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "84-74"
   },
   {
    "wk": "12",
@@ -390,7 +390,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "8:30 PM ET"
+   "time": "8:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -548,32 +549,67 @@
    "time": "9:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Louisiana Tech Bulldogs",
+  "facts": [
+   [
+    "Game",
+    "Wed, Dec 16 · 8:30 PM ET · Trojan Arena"
+   ],
+   [
+    "Record",
+    "7-4 · T-2nd in Sun Belt (0-0 conference)"
+   ],
+   [
+    "Last game",
+    "W 64-61 vs. Stephen F. Austin"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "69.6 points per game (307th of 365)"
+   ],
+   [
+    "Defense",
+    "63.6 points allowed per game (27th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "71.1",
+   "v": "72.3",
    "k": "Points per game",
-   "rank": 289,
+   "rank": 277,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "711 points in 10 games"
+   "d": "795 points in 11 games"
   },
   {
-   "v": "77.4",
+   "v": "77.1",
    "k": "Points allowed per game",
-   "rank": 290,
+   "rank": 282,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "774 allowed"
+   "d": "848 allowed"
   },
   {
-   "v": "-63",
+   "v": "-53",
    "k": "Point differential",
-   "rank": 313,
+   "rank": 309,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

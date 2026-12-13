@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "FSU",
   "name": "Florida State Seminoles",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-2",
- "divisionPlace": "T-6th in ACC by overall record",
- "streak": "W1",
+ "record": "8-3",
+ "divisionPlace": "T-11th in ACC by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Texas A&M",
-  "opponentRecord": "9-1",
+  "week": "Game 12",
+  "opponent": "Jacksonville",
+  "opponentRecord": "4-8",
   "home": true,
-  "kickoffISO": "2026-12-12T20:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "3:00 PM ET",
-  "venue": "Toyota Center (Houston)",
-  "note": "Neutral site"
+  "kickoffISO": "2026-12-17T00:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Tucker Center",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 95-81 vs. Dayton",
-     "body": "Florida State beat Dayton 95-81 at home (Sat, Dec 5). That puts them at 8-2, T-6th in ACC by overall record.",
+     "tag": "new",
+     "title": "Loss, 90-95 vs. Texas A&M",
+     "body": "Florida State lost to Texas A&M 90-95 on a neutral site (Sat, Dec 12). That puts them at 8-3, T-11th in ACC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Texas A&M",
-     "body": "Game 11: vs. Texas A&M (9-1), Sat, Dec 12 at 3:00 PM ET, Toyota Center (Houston).",
+     "title": "Up next: vs. Jacksonville",
+     "body": "Game 12: vs. Jacksonville (4-8), Wed, Dec 16 at 7:00 PM ET, Tucker Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Seminoles Storm Back, Fall Just Short Against Texas A&M",
+     "body": "Junior forward Sebastian Rancik poured in a career-high 31 points, but Florida State came up just short in a 95-90 loss to Texas A&M on Saturday afternoon at the Toyota Center in the Texas Children's Hoopfest.",
+     "sources": [
+      {
+       "name": "Florida State athletics",
+       "url": "https://seminoles.com/news/2026/12/12/mens-basketball-seminoles-storm-back-fall-just-short-against-texas-am"
+      }
+     ],
+     "image": "https://seminoles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/002A8212.jpg",
+     "published": "2026-12-12T23:27:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://seminoles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/RobinsonIIUNCA7.jpg",
      "published": "2026-11-28T16:18:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Michael Fly Named Among Nation’s Top GMs",
-     "body": "Florida State men's basketball general manager and assistant coach Michael Fly has been named to the 2026 Silver Waves Media Most Impactful Division I Men's Basketball General Managers list.",
-     "sources": [
-      {
-       "name": "Florida State athletics",
-       "url": "https://seminoles.com/news/2026/11/27/mens-basketball-michael-fly-named-among-nations-top-gms"
-      }
-     ],
-     "image": "https://seminoles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/MichaelFly9.jpg",
-     "published": "2026-11-27T14:52:00Z"
     }
    ]
   }
@@ -188,22 +188,15 @@
    "me": false
   },
   {
-   "team": "NC State Wolfpack",
-   "abbr": "NCSU",
-   "w": 9,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "SMU Mustangs",
    "abbr": "SMU",
-   "w": 9,
+   "w": 10,
    "l": 2,
    "me": false
   },
   {
-   "team": "Miami Hurricanes",
-   "abbr": "MIA",
+   "team": "NC State Wolfpack",
+   "abbr": "NCSU",
    "w": 9,
    "l": 2,
    "me": false
@@ -216,17 +209,31 @@
    "me": false
   },
   {
-   "team": "Florida State Seminoles",
-   "abbr": "FSU",
-   "w": 8,
-   "l": 2,
-   "me": true
-  },
-  {
    "team": "Syracuse Orange",
    "abbr": "SYR",
-   "w": 7,
+   "w": 8,
    "l": 2,
+   "me": false
+  },
+  {
+   "team": "Notre Dame Fighting Irish",
+   "abbr": "ND",
+   "w": 10,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "California Golden Bears",
+   "abbr": "CAL",
+   "w": 9,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "Miami Hurricanes",
+   "abbr": "MIA",
+   "w": 9,
+   "l": 3,
    "me": false
   },
   {
@@ -237,18 +244,11 @@
    "me": false
   },
   {
-   "team": "Notre Dame Fighting Irish",
-   "abbr": "ND",
-   "w": 9,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "California Golden Bears",
-   "abbr": "CAL",
+   "team": "Florida State Seminoles",
+   "abbr": "FSU",
    "w": 8,
    "l": 3,
-   "me": false
+   "me": true
   },
   {
    "team": "Virginia Tech Hokies",
@@ -261,13 +261,6 @@
    "team": "Wake Forest Demon Deacons",
    "abbr": "WAKE",
    "w": 8,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Louisville Cardinals",
-   "abbr": "LOU",
-   "w": 7,
    "l": 3,
    "me": false
   },
@@ -286,6 +279,13 @@
    "me": false
   },
   {
+   "team": "Louisville Cardinals",
+   "abbr": "LOU",
+   "w": 7,
+   "l": 4,
+   "me": false
+  },
+  {
    "team": "Georgia Tech Yellow Jackets",
    "abbr": "GT",
    "w": 7,
@@ -296,7 +296,7 @@
    "team": "Clemson Tigers",
    "abbr": "CLEM",
    "w": 5,
-   "l": 5,
+   "l": 6,
    "me": false
   }
  ],
@@ -408,8 +408,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "90-95"
   },
   {
    "wk": "12",
@@ -418,7 +418,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -602,31 +603,31 @@
   }
  ],
  "scouting": {
-  "title": "Texas A&M Aggies",
+  "title": "Jacksonville Dolphins",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 3:00 PM ET · Toyota Center (Houston)"
+    "Wed, Dec 16 · 7:00 PM ET · Tucker Center"
    ],
    [
     "Record",
-    "9-1 · 4th in SEC by overall record"
+    "4-8 · 7th in ASUN by overall record"
    ],
    [
     "Last game",
-    "W 120-42 vs. Arkansas-Pine Bluff"
+    "W 104-43 vs. Baptist (Fl)"
    ],
    [
     "Streak",
-    "W3"
+    "W1"
    ],
    [
     "Offense",
-    "95.1 points per game (4th of 365)"
+    "78.1 points per game (165th of 365)"
    ],
    [
     "Defense",
-    "70.8 points allowed per game (150th of 365)"
+    "76.9 points allowed per game (280th of 365)"
    ]
   ],
   "keys": [],
@@ -639,27 +640,27 @@
  },
  "teamStats": [
   {
-   "v": "89.2",
+   "v": "89.3",
    "k": "Points per game",
    "rank": 15,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "892 points in 10 games"
+   "d": "982 points in 11 games"
   },
   {
-   "v": "71.3",
+   "v": "73.5",
    "k": "Points allowed per game",
-   "rank": 169,
+   "rank": 207,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "713 allowed"
+   "d": "808 allowed"
   },
   {
-   "v": "+179",
+   "v": "+174",
    "k": "Point differential",
-   "rank": 35,
+   "rank": 42,
    "of": 365,
    "tie": true,
    "lowIsGood": false

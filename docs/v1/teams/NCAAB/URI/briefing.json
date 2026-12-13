@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "URI",
   "name": "Rhode Island Rams",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-1",
- "divisionPlace": "1st in A-10 by overall record",
- "streak": "W4",
+ "record": "9-2",
+ "divisionPlace": "T-4th in A-10 by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Tulane",
-  "opponentRecord": "5-6",
+  "week": "Game 12",
+  "opponent": "Northeastern",
+  "opponentRecord": "4-7",
   "home": false,
-  "kickoffISO": "2026-12-12T19:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Devlin Fieldhouse",
+  "kickoffISO": "2026-12-19T18:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Cabot Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 75-71 vs. Providence",
-     "body": "Rhode Island beat Providence 75-71 at home (Sat, Dec 5). That puts them at 9-1, 1st in A-10 by overall record.",
+     "tag": "new",
+     "title": "Loss, 65-79 at Tulane",
+     "body": "Rhode Island lost to Tulane 65-79 on the road (Sat, Dec 12). That puts them at 9-2, T-4th in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Tulane",
-     "body": "Game 11: at Tulane (5-6), Sat, Dec 12 at 2:00 PM ET, Devlin Fieldhouse.",
+     "title": "Up next: at Northeastern",
+     "body": "Game 12: at Northeastern (4-7), Sat, Dec 19 at 1:00 PM ET, Cabot Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Rams Fall at Tulane, 79-65",
+     "body": "From the Rhode Island athletics site · Sat, Dec 12.",
+     "sources": [
+      {
+       "name": "Rhode Island athletics",
+       "url": "https://gorhody.com/news/2026/12/12/mens-basketball-rams-fall-at-tulane-79-65.aspx"
+      }
+     ],
+     "image": "https://gorhody.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/mbbtulaneheader.png",
+     "published": "2026-12-12T21:46:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -110,20 +124,6 @@
      ],
      "image": "https://gorhody.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/zAemmaPC-180.jpg",
      "published": "2026-12-06T16:19:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Williamson's Floater Lifts Rams Over Friars",
-     "body": "From the Rhode Island athletics site · Sat, Dec 5.",
-     "sources": [
-      {
-       "name": "Rhode Island athletics",
-       "url": "https://gorhody.com/news/2026/12/5/mens-basketball-williamsons-floater-lifts-rams-over-friars.aspx"
-      }
-     ],
-     "image": "https://gorhody.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/action-front-Rams-Beat-PC-120526.png",
-     "published": "2026-12-05T19:56:00Z"
     }
    ]
   }
@@ -131,13 +131,6 @@
  "injuries": [],
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
-  {
-   "team": "Rhode Island Rams",
-   "abbr": "URI",
-   "w": 9,
-   "l": 1,
-   "me": true
-  },
   {
    "team": "Fordham Rams",
    "abbr": "FOR",
@@ -155,13 +148,27 @@
   {
    "team": "Davidson Wildcats",
    "abbr": "DAV",
+   "w": 10,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "George Mason Patriots",
+   "abbr": "GMU",
    "w": 9,
    "l": 2,
    "me": false
   },
   {
-   "team": "St. Bonaventure Bonnies",
-   "abbr": "SBU",
+   "team": "Rhode Island Rams",
+   "abbr": "URI",
+   "w": 9,
+   "l": 2,
+   "me": true
+  },
+  {
+   "team": "VCU Rams",
+   "abbr": "VCU",
    "w": 8,
    "l": 2,
    "me": false
@@ -174,17 +181,10 @@
    "me": false
   },
   {
-   "team": "George Mason Patriots",
-   "abbr": "GMU",
+   "team": "St. Bonaventure Bonnies",
+   "abbr": "SBU",
    "w": 8,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "VCU Rams",
-   "abbr": "VCU",
-   "w": 7,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
@@ -197,13 +197,13 @@
   {
    "team": "Richmond Spiders",
    "abbr": "RICH",
-   "w": 7,
+   "w": 8,
    "l": 4,
    "me": false
   },
   {
-   "team": "La Salle Explorers",
-   "abbr": "LAS",
+   "team": "Saint Louis Billikens",
+   "abbr": "SLU",
    "w": 7,
    "l": 4,
    "me": false
@@ -216,17 +216,17 @@
    "me": false
   },
   {
-   "team": "Saint Louis Billikens",
-   "abbr": "SLU",
-   "w": 6,
-   "l": 4,
+   "team": "La Salle Explorers",
+   "abbr": "LAS",
+   "w": 7,
+   "l": 5,
    "me": false
   },
   {
    "team": "Dayton Flyers",
    "abbr": "DAY",
    "w": 5,
-   "l": 5,
+   "l": 6,
    "me": false
   }
  ],
@@ -338,8 +338,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "65-79"
   },
   {
    "wk": "12",
@@ -348,7 +348,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -505,31 +506,31 @@
   }
  ],
  "scouting": {
-  "title": "Tulane Green Wave",
+  "title": "Northeastern Huskies",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 2:00 PM ET · Devlin Fieldhouse"
+    "Sat, Dec 19 · 1:00 PM ET · Cabot Center"
    ],
    [
     "Record",
-    "5-6 · T-10th in American by overall record"
+    "4-7 · 10th in CAA by overall record"
    ],
    [
     "Last game",
-    "W 78-46 vs. Dillard"
+    "L 58-80 at Boston College"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "75.9 points per game (214th of 365)"
+    "73.9 points per game (249th of 365)"
    ],
    [
     "Defense",
-    "73.6 points allowed per game (217th of 365)"
+    "79.5 points allowed per game (321st of 365)"
    ]
   ],
   "keys": [],
@@ -542,27 +543,27 @@
  },
  "teamStats": [
   {
-   "v": "80.2",
+   "v": "78.8",
    "k": "Points per game",
-   "rank": 130,
+   "rank": 153,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "802 points in 10 games"
+   "d": "867 points in 11 games"
   },
   {
-   "v": "66.7",
+   "v": "67.8",
    "k": "Points allowed per game",
-   "rank": 61,
+   "rank": 81,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "667 allowed"
+   "d": "746 allowed"
   },
   {
-   "v": "+135",
+   "v": "+121",
    "k": "Point differential",
-   "rank": 77,
+   "rank": 101,
    "of": 365,
    "tie": false,
    "lowIsGood": false

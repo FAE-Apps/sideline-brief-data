@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "JAX",
   "name": "Jacksonville Dolphins",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-8",
- "divisionPlace": "8th in ASUN by overall record",
- "streak": "L3",
+ "record": "4-8",
+ "divisionPlace": "7th in ASUN by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Baptist (Fl)",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-12T20:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "3:00 PM ET",
-  "venue": "Swisher Gymnasium",
+  "week": "Game 13",
+  "opponent": "Florida State",
+  "opponentRecord": "8-3",
+  "home": false,
+  "kickoffISO": "2026-12-17T00:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Tucker Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 82-85 at South Florida",
-     "body": "Jacksonville lost to South Florida 82-85 on the road (Wed, Dec 9). That puts them at 3-8, 8th in ASUN by overall record.",
+     "tag": "new",
+     "title": "Win, 104-43 vs. Baptist (Fl)",
+     "body": "Jacksonville beat Baptist (Fl) 104-43 at home (Sat, Dec 12). That puts them at 4-8, 7th in ASUN by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Baptist (Fl)",
-     "body": "Game 12: vs. Baptist (Fl), Sat, Dec 12 at 3:00 PM ET, Swisher Gymnasium.",
+     "title": "Up next: at Florida State",
+     "body": "Game 13: at Florida State (8-3), Wed, Dec 16 at 7:00 PM ET, Tucker Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Career Nights Had In Big Win Over BUF",
+     "body": "JACKSONVILLE, Fla. – The Jacksonville Dolphins are back in the win column after a lopsided 104-43 win against the Baptist University of Florida.",
+     "sources": [
+      {
+       "name": "Jacksonville athletics",
+       "url": "https://judolphins.com/news/2026/12/12/mens-basketball-career-nights-had-in-big-win-over-buf.aspx"
+      }
+     ],
+     "image": "https://judolphins.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/BA4A3008.jpg",
+     "published": "2026-12-12T22:33:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://judolphins.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2025/7/22/basketball_7fTcK.png",
      "published": "2026-12-07T21:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Career Night For Phillips Jr. Carries Dolphins In Close Loss To FIU",
-     "body": "JACKSONVILLE, Fla. – Junior guard Jamie Phillips Jr. recorded his career high in scoring Saturday afternoon with 33 points against FIU in a tight battle inside Swisher Gymnasium. The visiting Panthers eked out the win, 79-77, after a game tying basket by the Dolphins was blocked around the rim.",
-     "sources": [
-      {
-       "name": "Jacksonville athletics",
-       "url": "https://judolphins.com/news/2026/12/5/mens-basketball-career-night-for-phillips-jr-carries-dolphins-in-close-loss-to-fiu.aspx"
-      }
-     ],
-     "image": "https://judolphins.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/DSC01571-Enhanced-NR.jpg",
-     "published": "2026-12-05T22:53:00Z"
     }
    ]
   }
@@ -106,7 +106,7 @@
   {
    "team": "North Florida Ospreys",
    "abbr": "UNF",
-   "w": 6,
+   "w": 7,
    "l": 5,
    "me": false
   },
@@ -146,18 +146,18 @@
    "me": false
   },
   {
+   "team": "Jacksonville Dolphins",
+   "abbr": "JAX",
+   "w": 4,
+   "l": 8,
+   "me": true
+  },
+  {
    "team": "Stetson Hatters",
    "abbr": "STET",
    "w": 3,
    "l": 7,
    "me": false
-  },
-  {
-   "team": "Jacksonville Dolphins",
-   "abbr": "JAX",
-   "w": 3,
-   "l": 8,
-   "me": true
   }
  ],
  "schedule": [
@@ -278,8 +278,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "104-43"
   },
   {
    "wk": "13",
@@ -288,7 +288,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -437,30 +438,65 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Florida State Seminoles",
+  "facts": [
+   [
+    "Game",
+    "Wed, Dec 16 · 7:00 PM ET · Tucker Center"
+   ],
+   [
+    "Record",
+    "8-3 · T-11th in ACC by overall record"
+   ],
+   [
+    "Last game",
+    "L 90-95 vs. Texas A&M"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "89.3 points per game (15th of 365)"
+   ],
+   [
+    "Defense",
+    "73.5 points allowed per game (207th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "75.7",
+   "v": "78.1",
    "k": "Points per game",
-   "rank": 219,
+   "rank": 165,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "833 points in 11 games"
+   "d": "937 points in 12 games"
   },
   {
-   "v": "80.0",
+   "v": "76.9",
    "k": "Points allowed per game",
-   "rank": 325,
+   "rank": 280,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "880 allowed"
+   "d": "923 allowed"
   },
   {
-   "v": "-47",
+   "v": "+14",
    "k": "Point differential",
-   "rank": 302,
+   "rank": 237,
    "of": 365,
    "tie": true,
    "lowIsGood": false

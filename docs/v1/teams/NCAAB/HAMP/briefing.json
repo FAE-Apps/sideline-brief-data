@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "HAMP",
   "name": "Hampton Pirates",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "1-9",
- "divisionPlace": "T-12th in CAA by overall record",
- "streak": "L7",
+ "record": "2-9",
+ "divisionPlace": "12th in CAA by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Norfolk State",
-  "opponentRecord": "4-9",
+  "week": "Game 12",
+  "opponent": "Mid-Atlantic Christian",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-12T21:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "4:00 PM ET",
+  "kickoffISO": "2026-12-17T00:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "7:00 PM ET",
   "venue": "Convocation Center (VA)",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 64-106 at Wake Forest",
-     "body": "Hampton lost to Wake Forest 64-106 on the road (Tue, Dec 8). That puts them at 1-9, T-12th in CAA by overall record.",
+     "tag": "new",
+     "title": "Win, 86-73 vs. Norfolk State",
+     "body": "Hampton beat Norfolk State 86-73 at home (Sat, Dec 12). That puts them at 2-9, 12th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Norfolk State",
-     "body": "Game 11: vs. Norfolk State (4-9), Sat, Dec 12 at 4:00 PM ET, Convocation Center (VA).",
+     "title": "Up next: vs. Mid-Atlantic Christian",
+     "body": "Game 12: vs. Mid-Atlantic Christian, Wed, Dec 16 at 7:00 PM ET, Convocation Center (VA).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Hampton Thumps Rival Norfolk State in the Battle of the Bay",
+     "body": "HAMPTON, Va. (December 12, 2026) … Hampton (2-9) snapped a five-game losing streak to longtime rival Norfolk State (4-10) knocking off the Spartans 86-73 before an enthusiastic crowd of 2,031 at the Convocation Center.",
+     "sources": [
+      {
+       "name": "Hampton athletics",
+       "url": "https://hamptonpirates.com/news/2026/12/12/mens-basketball-hampton-thumps-rival-norfolk-state-in-the-battle-of-the-bay"
+      }
+     ],
+     "image": "https://hamptonpirates.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/12.12_IN_GAME-7.jpeg",
+     "published": "2026-12-13T00:12:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -148,27 +162,27 @@
   {
    "team": "UNC Wilmington Seahawks",
    "abbr": "UNCW",
-   "w": 10,
+   "w": 11,
    "l": 1,
    "me": false
   },
   {
    "team": "Stony Brook Seawolves",
    "abbr": "STBK",
-   "w": 8,
+   "w": 9,
    "l": 2,
-   "me": false
-  },
-  {
-   "team": "North Carolina A&T Aggies",
-   "abbr": "NCAT",
-   "w": 7,
-   "l": 3,
    "me": false
   },
   {
    "team": "Charleston Cougars",
    "abbr": "COFC",
+   "w": 7,
+   "l": 4,
+   "me": false
+  },
+  {
+   "team": "North Carolina A&T Aggies",
+   "abbr": "NCAT",
    "w": 7,
    "l": 4,
    "me": false
@@ -188,10 +202,17 @@
    "me": false
   },
   {
+   "team": "Campbell Fighting Camels",
+   "abbr": "CAM",
+   "w": 5,
+   "l": 6,
+   "me": false
+  },
+  {
    "team": "Elon Phoenix",
    "abbr": "ELON",
    "w": 5,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
@@ -199,13 +220,6 @@
    "abbr": "DREX",
    "w": 4,
    "l": 5,
-   "me": false
-  },
-  {
-   "team": "Campbell Fighting Camels",
-   "abbr": "CAM",
-   "w": 4,
-   "l": 6,
    "me": false
   },
   {
@@ -219,13 +233,13 @@
    "team": "Hofstra Pride",
    "abbr": "HOF",
    "w": 4,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
    "team": "Hampton Pirates",
    "abbr": "HAMP",
-   "w": 1,
+   "w": 2,
    "l": 9,
    "me": true
   },
@@ -345,8 +359,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "86-73"
   },
   {
    "wk": "12",
@@ -355,7 +369,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -521,67 +536,32 @@
    "date": "Tue, Mar 2"
   }
  ],
- "scouting": {
-  "title": "Norfolk State Spartans",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 12 · 4:00 PM ET · Convocation Center (VA)"
-   ],
-   [
-    "Record",
-    "4-9 · 5th in MEAC by overall record"
-   ],
-   [
-    "Last game",
-    "W 92-47 vs. Apprentice School"
-   ],
-   [
-    "Streak",
-    "W1"
-   ],
-   [
-    "Offense",
-    "67.0 points per game (331st of 365)"
-   ],
-   [
-    "Defense",
-    "75.2 points allowed per game (253rd of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "59.2",
+   "v": "61.6",
    "k": "Points per game",
-   "rank": 362,
+   "rank": 358,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "592 points in 10 games"
+   "d": "678 points in 11 games"
   },
   {
    "v": "72.9",
    "k": "Points allowed per game",
-   "rank": 200,
+   "rank": 196,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "729 allowed"
+   "d": "802 allowed"
   },
   {
-   "v": "-137",
+   "v": "-124",
    "k": "Point differential",
-   "rank": 347,
+   "rank": 342,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

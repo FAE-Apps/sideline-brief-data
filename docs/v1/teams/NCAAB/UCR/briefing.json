@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "UCR",
   "name": "UC Riverside Highlanders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-5",
+ "record": "4-6",
  "divisionPlace": "T-9th in Big West (0-2 conference)",
- "streak": "L2",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "California",
-  "opponentRecord": "8-3",
-  "home": false,
-  "kickoffISO": "2026-12-12T20:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "3:00 PM ET",
-  "venue": "Haas Pavilion",
+  "week": "Game 11",
+  "opponent": "Utah Tech",
+  "opponentRecord": "5-6",
+  "home": true,
+  "kickoffISO": "2026-12-19T01:00:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "8:00 PM ET",
+  "venue": "SRC Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 62-73 vs. California Baptist",
-     "body": "UC Riverside lost to California Baptist 62-73 at home (Sat, Dec 5). That puts them at 4-5, T-9th in Big West (0-2 conference).",
+     "tag": "new",
+     "title": "Loss, 72-90 at California",
+     "body": "UC Riverside lost to California 72-90 on the road (Sat, Dec 12). That puts them at 4-6, T-9th in Big West (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at California",
-     "body": "Game 10: at California (8-3), Sat, Dec 12 at 3:00 PM ET, Haas Pavilion.",
+     "title": "Up next: vs. Utah Tech",
+     "body": "Game 11: vs. Utah Tech (5-6), Fri, Dec 18 at 8:00 PM ET, SRC Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "UC Riverside battles California in road loss",
+     "body": "BERKELEY, Calif. – UC Riverside men's basketball carried a three-point lead into halftime before falling 90-72 to California on Saturday afternoon at Haas Pavilion.",
+     "sources": [
+      {
+       "name": "UC Riverside athletics",
+       "url": "https://gohighlanders.com/news/2026/12/12/mens-basketball-uc-riverside-battles-california-in-road-loss"
+      }
+     ],
+     "image": "https://gohighlanders.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/PIC00595.png",
+     "published": "2026-12-12T22:55:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -216,18 +230,18 @@
    "me": false
   },
   {
-   "team": "UC Riverside Highlanders",
-   "abbr": "UCR",
-   "w": 0,
-   "l": 2,
-   "me": true
-  },
-  {
    "team": "UC San Diego Tritons",
    "abbr": "UCSD",
    "w": 0,
    "l": 2,
    "me": false
+  },
+  {
+   "team": "UC Riverside Highlanders",
+   "abbr": "UCR",
+   "w": 0,
+   "l": 2,
+   "me": true
   },
   {
    "team": "Cal Poly Mustangs",
@@ -342,8 +356,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "72-90"
   },
   {
    "wk": "11",
@@ -352,7 +366,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Fri, Dec 18",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -545,31 +560,31 @@
   }
  ],
  "scouting": {
-  "title": "California Golden Bears",
+  "title": "Utah Tech Trailblazers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 3:00 PM ET · Haas Pavilion"
+    "Fri, Dec 18 · 8:00 PM ET · SRC Arena"
    ],
    [
     "Record",
-    "8-3 · T-11th in ACC by overall record"
+    "5-6 · T-1st in Big Sky (2-0 conference)"
    ],
    [
     "Last game",
-    "W 77-62 vs. SE Louisiana"
+    "W 110-79 vs. Justice College"
    ],
    [
     "Streak",
-    "W1"
+    "W3"
    ],
    [
     "Offense",
-    "80.4 points per game (127th of 365)"
+    "83.3 points per game (72nd of 365)"
    ],
    [
     "Defense",
-    "70.6 points allowed per game (146th of 365)"
+    "78.9 points allowed per game (309th of 365)"
    ]
   ],
   "keys": [],
@@ -582,27 +597,27 @@
  },
  "teamStats": [
   {
-   "v": "77.3",
+   "v": "76.8",
    "k": "Points per game",
-   "rank": 189,
+   "rank": 197,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "696 points in 9 games"
+   "d": "768 points in 10 games"
   },
   {
-   "v": "68.8",
+   "v": "70.9",
    "k": "Points allowed per game",
-   "rank": 109,
+   "rank": 155,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "619 allowed"
+   "d": "709 allowed"
   },
   {
-   "v": "+77",
+   "v": "+59",
    "k": "Point differential",
-   "rank": 157,
+   "rank": 180,
    "of": 365,
    "tie": true,
    "lowIsGood": false

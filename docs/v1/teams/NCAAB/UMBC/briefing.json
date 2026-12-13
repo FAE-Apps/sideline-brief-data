@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "UMBC",
   "name": "UMBC Retrievers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-7",
+ "record": "6-8",
  "divisionPlace": "4th in Am. East by overall record",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Wagner",
-  "opponentRecord": "2-8",
+  "week": "Game 15",
+  "opponent": "Grand Canyon",
+  "opponentRecord": "10-1",
   "home": false,
-  "kickoffISO": "2026-12-12T18:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Spiro Sports Center",
+  "kickoffISO": "2026-12-23T01:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Global Credit Union Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 49-51 vs. Bucknell",
-     "body": "UMBC lost to Bucknell 49-51 at home (Tue, Dec 8). That puts them at 6-7, 4th in Am. East by overall record.",
+     "tag": "new",
+     "title": "Loss, 51-62 at Wagner",
+     "body": "UMBC lost to Wagner 51-62 on the road (Sat, Dec 12). That puts them at 6-8, 4th in Am. East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Wagner",
-     "body": "Game 14: at Wagner (2-8), Sat, Dec 12 at 1:00 PM ET, Spiro Sports Center.",
+     "title": "Up next: at Grand Canyon",
+     "body": "Game 15: at Grand Canyon (10-1), Tue, Dec 22 at 8:00 PM ET, Global Credit Union Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men's Hoops Unable to Overcome Late Flurry From Wagner on Staten Island",
+     "body": "Staten Island, N.Y. – In a close matchup at the Spiro Sports Center on Saturday afternoon, the UMBC men's basketball team was outscored 13-2 in the final five minutes and ultimately fell to the Wagner Seahawks, 62-51.",
+     "sources": [
+      {
+       "name": "UMBC athletics",
+       "url": "https://umbcretrievers.com/news/2026/12/12/mens-basketball-mens-hoops-unable-to-overcome-late-flurry-from-wagner-on-staten-island.aspx"
+      }
+     ],
+     "image": "https://umbcretrievers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/rileytoow.png",
+     "published": "2026-12-12T21:11:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -110,20 +124,6 @@
      ],
      "image": "https://umbcretrievers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/unnamed__6_.png",
      "published": "2026-12-07T17:05:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men's Hoops Pulls Out Gritty Victory at Delaware State to Even Record at 6-6",
-     "body": "Dover, DE - The UMBC men's basketball team pulled out a gritty 64-60 victory against the Delaware State Hornets on Saturday afternoon at Memorial Hall.",
-     "sources": [
-      {
-       "name": "UMBC athletics",
-       "url": "https://umbcretrievers.com/news/2026/12/5/mens-basketball-mens-hoops-pulls-out-gritty-victory-at-delaware-state-to-even-record-at-6-6.aspx"
-      }
-     ],
-     "image": "https://umbcretrievers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/evan2.png",
-     "published": "2026-12-05T22:13:00Z"
     }
    ]
   }
@@ -142,21 +142,21 @@
    "team": "UMass Lowell River Hawks",
    "abbr": "UML",
    "w": 7,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
    "team": "New Hampshire Wildcats",
    "abbr": "UNH",
    "w": 6,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
    "team": "UMBC Retrievers",
    "abbr": "UMBC",
    "w": 6,
-   "l": 7,
+   "l": 8,
    "me": true
   },
   {
@@ -170,14 +170,14 @@
    "team": "Maine Black Bears",
    "abbr": "ME",
    "w": 5,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
    "team": "UAlbany Great Danes",
    "abbr": "ALB",
    "w": 4,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
@@ -333,8 +333,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 12",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "51-62"
   },
   {
    "wk": "15",
@@ -343,7 +343,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -494,31 +495,31 @@
   }
  ],
  "scouting": {
-  "title": "Wagner Seahawks",
+  "title": "Grand Canyon Lopes",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 1:00 PM ET · Spiro Sports Center"
+    "Tue, Dec 22 · 8:00 PM ET · Global Credit Union Arena"
    ],
    [
     "Record",
-    "2-8 · 8th in NEC by overall record"
+    "10-1 · 1st in Mountain West by overall record"
    ],
    [
     "Last game",
-    "L 55-85 at St. John's"
+    "W 84-78 at Memphis"
    ],
    [
     "Streak",
-    "L3"
+    "W3"
    ],
    [
     "Offense",
-    "61.9 points per game (355th of 365)"
+    "85.9 points per game (38th of 365)"
    ],
    [
     "Defense",
-    "72.0 points allowed per game (179th of 365)"
+    "72.9 points allowed per game (196th of 365)"
    ]
   ],
   "keys": [],
@@ -531,29 +532,29 @@
  },
  "teamStats": [
   {
-   "v": "66.3",
+   "v": "65.2",
    "k": "Points per game",
-   "rank": 338,
+   "rank": 342,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "862 points in 13 games"
+   "d": "913 points in 14 games"
   },
   {
-   "v": "72.2",
+   "v": "71.5",
    "k": "Points allowed per game",
-   "rank": 186,
+   "rank": 169,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "939 allowed"
+   "d": "1001 allowed"
   },
   {
-   "v": "-77",
+   "v": "-88",
    "k": "Point differential",
-   "rank": 321,
+   "rank": 326,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

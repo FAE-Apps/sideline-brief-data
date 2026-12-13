@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "SMU",
   "name": "SMU Mustangs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-2",
- "divisionPlace": "T-3rd in ACC by overall record",
- "streak": "W3",
+ "record": "10-2",
+ "divisionPlace": "3rd in ACC by overall record",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Minnesota",
-  "opponentRecord": "7-3",
-  "home": false,
-  "kickoffISO": "2026-12-12T18:30:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "1:30 PM ET",
-  "venue": "Comerica Center",
+  "week": "Game 13",
+  "opponent": "UNLV",
+  "opponentRecord": "6-5",
+  "home": true,
+  "kickoffISO": "2026-12-19T20:30:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "3:30 PM ET",
+  "venue": "Footprint Center",
   "note": "Neutral site"
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 103-46 vs. UTSA",
-     "body": "SMU beat UTSA 103-46 at home (Tue, Dec 8). That puts them at 9-2, T-3rd in ACC by overall record.",
+     "tag": "new",
+     "title": "Win, 85-84 vs. Minnesota",
+     "body": "SMU beat Minnesota 85-84 on a neutral site (Sat, Dec 12). That puts them at 10-2, 3rd in ACC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Minnesota",
-     "body": "Game 12: vs. Minnesota (7-3), Sat, Dec 12 at 1:30 PM ET, Comerica Center.",
+     "title": "Up next: vs. UNLV",
+     "body": "Game 13: vs. UNLV (6-5), Sat, Dec 19 at 3:30 PM ET, Footprint Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "SMU Wins Dallas Duel Over Minnesota, 85-84",
+     "body": "David Terrell Jr. scored 17 points and had 11 assists as SMU survived Minnesota's second-half comeback for an 85-84 overtime victory on Saturday.",
+     "sources": [
+      {
+       "name": "SMU athletics",
+       "url": "https://smumustangs.com/news/2026/12/12/mens-basketball-smu-wins-dallas-duel-over-minnesota-85-84"
+      }
+     ],
+     "image": "https://smumustangs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/5K2A8002.jpg",
+     "published": "2026-12-12T21:01:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -110,20 +124,6 @@
      ],
      "image": "https://smumustangs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/5K2A4498.jpg",
      "published": "2026-12-07T19:23:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Mustangs Win Road Game At DePaul, 61-57",
-     "body": "Oziyah Sellers scored 17 points and Jaden Toombs added 16 to lead SMU, and the Mustangs held off DePaul for a 61-57 victory on Saturday night.",
-     "sources": [
-      {
-       "name": "SMU athletics",
-       "url": "https://smumustangs.com/news/2026/12/5/mens-basketball-mustangs-win-road-game-at-depaul-61-57"
-      }
-     ],
-     "image": "https://smumustangs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/5K2A5952_XKH9E.jpg",
-     "published": "2026-12-06T00:44:00Z"
     }
    ]
   }
@@ -146,22 +146,15 @@
    "me": false
   },
   {
-   "team": "NC State Wolfpack",
-   "abbr": "NCSU",
-   "w": 9,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "SMU Mustangs",
    "abbr": "SMU",
-   "w": 9,
+   "w": 10,
    "l": 2,
    "me": true
   },
   {
-   "team": "Miami Hurricanes",
-   "abbr": "MIA",
+   "team": "NC State Wolfpack",
+   "abbr": "NCSU",
    "w": 9,
    "l": 2,
    "me": false
@@ -174,17 +167,31 @@
    "me": false
   },
   {
-   "team": "Florida State Seminoles",
-   "abbr": "FSU",
+   "team": "Syracuse Orange",
+   "abbr": "SYR",
    "w": 8,
    "l": 2,
    "me": false
   },
   {
-   "team": "Syracuse Orange",
-   "abbr": "SYR",
-   "w": 7,
-   "l": 2,
+   "team": "Notre Dame Fighting Irish",
+   "abbr": "ND",
+   "w": 10,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "California Golden Bears",
+   "abbr": "CAL",
+   "w": 9,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "Miami Hurricanes",
+   "abbr": "MIA",
+   "w": 9,
+   "l": 3,
    "me": false
   },
   {
@@ -195,15 +202,8 @@
    "me": false
   },
   {
-   "team": "Notre Dame Fighting Irish",
-   "abbr": "ND",
-   "w": 9,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "California Golden Bears",
-   "abbr": "CAL",
+   "team": "Florida State Seminoles",
+   "abbr": "FSU",
    "w": 8,
    "l": 3,
    "me": false
@@ -223,13 +223,6 @@
    "me": false
   },
   {
-   "team": "Louisville Cardinals",
-   "abbr": "LOU",
-   "w": 7,
-   "l": 3,
-   "me": false
-  },
-  {
    "team": "North Carolina Tar Heels",
    "abbr": "UNC",
    "w": 7,
@@ -239,6 +232,13 @@
   {
    "team": "Stanford Cardinal",
    "abbr": "STAN",
+   "w": 7,
+   "l": 4,
+   "me": false
+  },
+  {
+   "team": "Louisville Cardinals",
+   "abbr": "LOU",
    "w": 7,
    "l": 4,
    "me": false
@@ -254,7 +254,7 @@
    "team": "Clemson Tigers",
    "abbr": "CLEM",
    "w": 5,
-   "l": 5,
+   "l": 6,
    "me": false
   }
  ],
@@ -376,8 +376,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "1:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "85-84"
   },
   {
    "wk": "13",
@@ -386,7 +386,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "3:30 PM ET"
+   "time": "3:30 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -561,31 +562,31 @@
   }
  ],
  "scouting": {
-  "title": "Minnesota Golden Gophers",
+  "title": "UNLV Rebels",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 1:30 PM ET · Comerica Center"
+    "Sat, Dec 19 · 3:30 PM ET · Footprint Center"
    ],
    [
     "Record",
-    "7-3 · T-13th in Big Ten (0-2 conference)"
+    "6-5 · T-9th in Mountain West by overall record"
    ],
    [
     "Last game",
-    "L 77-91 vs. Illinois"
+    "L 66-72 vs. Washington State"
    ],
    [
     "Streak",
-    "L3"
+    "L2"
    ],
    [
     "Offense",
-    "77.4 points per game (187th of 365)"
+    "77.7 points per game (173rd of 365)"
    ],
    [
     "Defense",
-    "66.7 points allowed per game (61st of 365)"
+    "77.7 points allowed per game (298th of 365)"
    ]
   ],
   "keys": [],
@@ -598,27 +599,27 @@
  },
  "teamStats": [
   {
-   "v": "86.5",
+   "v": "86.4",
    "k": "Points per game",
-   "rank": 33,
+   "rank": 35,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "952 points in 11 games"
+   "d": "1037 points in 12 games"
   },
   {
-   "v": "70.9",
+   "v": "72.0",
    "k": "Points allowed per game",
-   "rank": 157,
+   "rank": 176,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "780 allowed"
+   "d": "864 allowed"
   },
   {
-   "v": "+172",
+   "v": "+173",
    "k": "Point differential",
-   "rank": 40,
+   "rank": 44,
    "of": 365,
    "tie": true,
    "lowIsGood": false

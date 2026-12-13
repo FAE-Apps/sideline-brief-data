@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "MAN",
   "name": "Manhattan Jaspers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-7",
+ "record": "5-7",
  "divisionPlace": "T-10th in Metro (0-2 conference)",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "City College NY",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-12T19:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Draddy Gymnasium",
+  "week": "Game 13",
+  "opponent": "Wagner",
+  "opponentRecord": "3-8",
+  "home": false,
+  "kickoffISO": "2026-12-18T00:00:00Z",
+  "dateLabel": "Thu, Dec 17",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Spiro Sports Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 74-63 vs. Loyola Maryland",
-     "body": "Manhattan beat Loyola Maryland 74-63 at home (Tue, Dec 8). That puts them at 4-7, T-10th in Metro (0-2 conference).",
+     "tag": "new",
+     "title": "Win, 102-68 vs. City College NY",
+     "body": "Manhattan beat City College NY 102-68 at home (Sat, Dec 12). That puts them at 5-7, T-10th in Metro (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. City College NY",
-     "body": "Game 12: vs. City College NY, Sat, Dec 12 at 2:00 PM ET, Draddy Gymnasium.",
+     "title": "Up next: at Wagner",
+     "body": "Game 13: at Wagner (3-8), Thu, Dec 17 at 7:00 PM ET, Spiro Sports Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -237,13 +237,6 @@
    "me": false
   },
   {
-   "team": "Canisius Golden Griffins",
-   "abbr": "CAN",
-   "w": 0,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "Manhattan Jaspers",
    "abbr": "MAN",
    "w": 0,
@@ -260,6 +253,13 @@
   {
    "team": "Quinnipiac Bobcats",
    "abbr": "QUIN",
+   "w": 0,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Canisius Golden Griffins",
+   "abbr": "CAN",
    "w": 0,
    "l": 2,
    "me": false
@@ -383,8 +383,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "102-68"
   },
   {
    "wk": "13",
@@ -393,7 +393,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Thu, Dec 17",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -564,32 +565,67 @@
    "time": "7:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Wagner Seahawks",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 17 · 7:00 PM ET · Spiro Sports Center"
+   ],
+   [
+    "Record",
+    "3-8 · 8th in NEC by overall record"
+   ],
+   [
+    "Last game",
+    "W 62-51 vs. UMBC"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "61.9 points per game (356th of 365)"
+   ],
+   [
+    "Defense",
+    "70.1 points allowed per game (135th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "68.5",
+   "v": "71.2",
    "k": "Points per game",
-   "rank": 318,
+   "rank": 286,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "753 points in 11 games"
+   "d": "855 points in 12 games"
   },
   {
-   "v": "75.8",
+   "v": "75.2",
    "k": "Points allowed per game",
-   "rank": 263,
+   "rank": 247,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "834 allowed"
+   "d": "902 allowed"
   },
   {
-   "v": "-81",
+   "v": "-47",
    "k": "Point differential",
-   "rank": 324,
+   "rank": 301,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

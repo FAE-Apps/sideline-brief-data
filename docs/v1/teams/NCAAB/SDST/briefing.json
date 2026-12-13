@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "SDST",
   "name": "South Dakota State Jackrabbits",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
+ "record": "8-4",
  "divisionPlace": "1st in Summit by overall record",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Idaho",
-  "opponentRecord": "5-6",
+  "week": "Game 13",
+  "opponent": "Buena Vista",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-12T22:30:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "5:30 PM ET",
+  "kickoffISO": "2026-12-15T01:00:00Z",
+  "dateLabel": "Mon, Dec 14",
+  "timeLabel": "8:00 PM ET",
   "venue": "First Bank & Trust Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 84-76 vs. Milwaukee",
-     "body": "South Dakota State beat Milwaukee 84-76 at home (Tue, Dec 8). That puts them at 7-4, 1st in Summit by overall record.",
+     "tag": "new",
+     "title": "Win, 94-87 vs. Idaho",
+     "body": "South Dakota State beat Idaho 94-87 at home (Sat, Dec 12). That puts them at 8-4, 1st in Summit by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Idaho",
-     "body": "Game 12: vs. Idaho (5-6), Sat, Dec 12 at 5:30 PM ET, First Bank & Trust Arena.",
+     "title": "Up next: vs. Buena Vista",
+     "body": "Game 13: vs. Buena Vista, Mon, Dec 14 at 8:00 PM ET, First Bank & Trust Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -134,9 +134,16 @@
   {
    "team": "South Dakota State Jackrabbits",
    "abbr": "SDST",
-   "w": 7,
+   "w": 8,
    "l": 4,
    "me": true
+  },
+  {
+   "team": "Oral Roberts Golden Eagles",
+   "abbr": "ORU",
+   "w": 6,
+   "l": 4,
+   "me": false
   },
   {
    "team": "North Dakota Fighting Hawks",
@@ -146,29 +153,15 @@
    "me": false
   },
   {
-   "team": "Oral Roberts Golden Eagles",
-   "abbr": "ORU",
-   "w": 5,
-   "l": 4,
+   "team": "St. Thomas-Minnesota Tommies",
+   "abbr": "STMN",
+   "w": 8,
+   "l": 7,
    "me": false
   },
   {
    "team": "Kansas City Roos",
    "abbr": "KC",
-   "w": 7,
-   "l": 6,
-   "me": false
-  },
-  {
-   "team": "South Dakota Coyotes",
-   "abbr": "SDAK",
-   "w": 7,
-   "l": 7,
-   "me": false
-  },
-  {
-   "team": "St. Thomas-Minnesota Tommies",
-   "abbr": "STMN",
    "w": 7,
    "l": 7,
    "me": false
@@ -178,6 +171,13 @@
    "abbr": "OMA",
    "w": 6,
    "l": 6,
+   "me": false
+  },
+  {
+   "team": "South Dakota Coyotes",
+   "abbr": "SDAK",
+   "w": 7,
+   "l": 8,
    "me": false
   },
   {
@@ -306,8 +306,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "5:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "94-87"
   },
   {
    "wk": "13",
@@ -316,7 +316,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 14",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -477,65 +478,30 @@
    "time": "3:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Idaho Vandals",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 12 · 5:30 PM ET · First Bank & Trust Arena"
-   ],
-   [
-    "Record",
-    "5-6 · T-8th in Big Sky (0-2 conference)"
-   ],
-   [
-    "Last game",
-    "W 93-68 vs. North Dakota State"
-   ],
-   [
-    "Streak",
-    "W1"
-   ],
-   [
-    "Offense",
-    "81.0 points per game (118th of 365)"
-   ],
-   [
-    "Defense",
-    "72.4 points allowed per game (188th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "79.5",
+   "v": "80.7",
    "k": "Points per game",
-   "rank": 142,
+   "rank": 124,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "874 points in 11 games"
+   "d": "968 points in 12 games"
   },
   {
-   "v": "71.0",
+   "v": "72.3",
    "k": "Points allowed per game",
-   "rank": 159,
+   "rank": 185,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "781 allowed"
+   "d": "868 allowed"
   },
   {
-   "v": "+93",
+   "v": "+100",
    "k": "Point differential",
-   "rank": 130,
+   "rank": 122,
    "of": 365,
    "tie": true,
    "lowIsGood": false

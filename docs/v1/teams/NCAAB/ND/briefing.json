@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "ND",
   "name": "Notre Dame Fighting Irish",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-3",
- "divisionPlace": "T-9th in ACC by overall record",
- "streak": "W1",
+ "record": "10-3",
+ "divisionPlace": "7th in ACC by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Ohio State",
-  "opponentRecord": "6-4",
+  "week": "Game 14",
+  "opponent": "Le Moyne",
+  "opponentRecord": "4-8",
   "home": true,
-  "kickoffISO": "2026-12-12T19:30:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "2:30 PM ET",
+  "kickoffISO": "2026-12-21T19:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "2:00 PM ET",
   "venue": "Purcell Pavilion",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 80-46 vs. Long Island University",
-     "body": "Notre Dame beat Long Island University 80-46 at home (Tue, Dec 8). That puts them at 9-3, T-9th in ACC by overall record.",
+     "tag": "new",
+     "title": "Win, 88-85 vs. Ohio State",
+     "body": "Notre Dame beat Ohio State 88-85 at home (Sat, Dec 12). That puts them at 10-3, 7th in ACC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Ohio State",
-     "body": "Game 13: vs. Ohio State (6-4), Sat, Dec 12 at 2:30 PM ET, Purcell Pavilion.",
+     "title": "Up next: vs. Le Moyne",
+     "body": "Game 14: vs. Le Moyne (4-8), Mon, Dec 21 at 2:00 PM ET, Purcell Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -71,22 +71,15 @@
    "me": false
   },
   {
-   "team": "NC State Wolfpack",
-   "abbr": "NCSU",
-   "w": 9,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "SMU Mustangs",
    "abbr": "SMU",
-   "w": 9,
+   "w": 10,
    "l": 2,
    "me": false
   },
   {
-   "team": "Miami Hurricanes",
-   "abbr": "MIA",
+   "team": "NC State Wolfpack",
+   "abbr": "NCSU",
    "w": 9,
    "l": 2,
    "me": false
@@ -99,17 +92,31 @@
    "me": false
   },
   {
-   "team": "Florida State Seminoles",
-   "abbr": "FSU",
+   "team": "Syracuse Orange",
+   "abbr": "SYR",
    "w": 8,
    "l": 2,
    "me": false
   },
   {
-   "team": "Syracuse Orange",
-   "abbr": "SYR",
-   "w": 7,
-   "l": 2,
+   "team": "Notre Dame Fighting Irish",
+   "abbr": "ND",
+   "w": 10,
+   "l": 3,
+   "me": true
+  },
+  {
+   "team": "California Golden Bears",
+   "abbr": "CAL",
+   "w": 9,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "Miami Hurricanes",
+   "abbr": "MIA",
+   "w": 9,
+   "l": 3,
    "me": false
   },
   {
@@ -120,15 +127,8 @@
    "me": false
   },
   {
-   "team": "Notre Dame Fighting Irish",
-   "abbr": "ND",
-   "w": 9,
-   "l": 3,
-   "me": true
-  },
-  {
-   "team": "California Golden Bears",
-   "abbr": "CAL",
+   "team": "Florida State Seminoles",
+   "abbr": "FSU",
    "w": 8,
    "l": 3,
    "me": false
@@ -148,13 +148,6 @@
    "me": false
   },
   {
-   "team": "Louisville Cardinals",
-   "abbr": "LOU",
-   "w": 7,
-   "l": 3,
-   "me": false
-  },
-  {
    "team": "North Carolina Tar Heels",
    "abbr": "UNC",
    "w": 7,
@@ -164,6 +157,13 @@
   {
    "team": "Stanford Cardinal",
    "abbr": "STAN",
+   "w": 7,
+   "l": 4,
+   "me": false
+  },
+  {
+   "team": "Louisville Cardinals",
+   "abbr": "LOU",
    "w": 7,
    "l": 4,
    "me": false
@@ -179,7 +179,7 @@
    "team": "Clemson Tigers",
    "abbr": "CLEM",
    "w": 5,
-   "l": 5,
+   "l": 6,
    "me": false
   }
  ],
@@ -311,8 +311,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 12",
-   "time": "2:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "88-85"
   },
   {
    "wk": "14",
@@ -321,7 +321,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -487,31 +488,31 @@
   }
  ],
  "scouting": {
-  "title": "Ohio State Buckeyes",
+  "title": "Le Moyne Dolphins",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 2:30 PM ET · Purcell Pavilion"
+    "Mon, Dec 21 · 2:00 PM ET · Purcell Pavilion"
    ],
    [
     "Record",
-    "6-4 · T-6th in Big Ten (1-1 conference)"
+    "4-8 · 6th in NEC by overall record"
    ],
    [
     "Last game",
-    "L 65-66 vs. Maryland"
+    "L 40-64 at Clemson"
    ],
    [
     "Streak",
-    "L1"
+    "L3"
    ],
    [
     "Offense",
-    "82.0 points per game (105th of 365)"
+    "69.4 points per game (308th of 365)"
    ],
    [
     "Defense",
-    "72.2 points allowed per game (184th of 365)"
+    "73.5 points allowed per game (208th of 365)"
    ]
   ],
   "keys": [],
@@ -524,27 +525,27 @@
  },
  "teamStats": [
   {
-   "v": "82.8",
+   "v": "83.2",
    "k": "Points per game",
-   "rank": 87,
+   "rank": 74,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "994 points in 12 games"
+   "d": "1082 points in 13 games"
   },
   {
-   "v": "70.1",
+   "v": "71.2",
    "k": "Points allowed per game",
-   "rank": 134,
+   "rank": 165,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "841 allowed"
+   "d": "926 allowed"
   },
   {
-   "v": "+153",
+   "v": "+156",
    "k": "Point differential",
-   "rank": 62,
+   "rank": 63,
    "of": 365,
    "tie": true,
    "lowIsGood": false

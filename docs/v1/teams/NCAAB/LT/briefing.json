@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "LT",
   "name": "Louisiana Tech Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
+ "record": "7-4",
  "divisionPlace": "T-2nd in Sun Belt (0-0 conference)",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Stephen F. Austin",
-  "opponentRecord": "8-2",
-  "home": true,
-  "kickoffISO": "2026-12-12T21:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Thomas Assembly Center",
+  "week": "Game 13",
+  "opponent": "Troy",
+  "opponentRecord": "5-6",
+  "home": false,
+  "kickoffISO": "2026-12-17T01:30:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "8:30 PM ET",
+  "venue": "Trojan Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 74-55 at Jacksonville State",
-     "body": "Louisiana Tech beat Jacksonville State 74-55 on the road (Sun, Dec 6). That puts them at 6-4, T-2nd in Sun Belt (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 64-61 vs. Stephen F. Austin",
+     "body": "Louisiana Tech beat Stephen F. Austin 64-61 at home (Sat, Dec 12). That puts them at 7-4, T-2nd in Sun Belt (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Stephen F. Austin",
-     "body": "Game 12: vs. Stephen F. Austin (8-2), Sat, Dec 12 at 4:00 PM ET, Thomas Assembly Center.",
+     "title": "Up next: at Troy",
+     "body": "Game 13: at Troy (5-6), Wed, Dec 16 at 8:30 PM ET, Trojan Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Bulldogs Catch Fire in the Clutch to Beat Lumberjacks",
+     "body": "RUSTON – The Louisiana Tech men's basketball team defeated the Stephen F. Austin Lumberjacks by a score of 64-61 on the back on a fantastic performance in clutch time.",
+     "sources": [
+      {
+       "name": "Louisiana Tech athletics",
+       "url": "https://latechsports.com/news/2026/12/12/mens-basketball-bulldogs-catch-fire-in-the-clutch-to-beat-lumberjacks"
+      }
+     ],
+     "image": "https://latechsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/_DSC2592.JPG",
+     "published": "2026-12-13T01:49:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "Preview: LA Tech vs. SFA",
      "body": "RUSTON – The Louisiana Tech men's basketball team will face off against Stephen F. Austin on Saturday afternoon inside the Thomas Assembly Center to finish their non-conference slate for the season. Tip off it set for 3 p.m. CT.",
@@ -110,20 +124,6 @@
      ],
      "image": "https://latechsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/_DSC1360.JPG",
      "published": "2026-12-07T02:18:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Preview: LA Tech at Jacksonville State",
-     "body": "RUSTON – The Louisiana Tech men's basketball team travels to Jacksonville, Alabama to face Jax State this Sunday afternoon inside the Pete Mathews Coliseum. Tip off is set for 3 p.m. CT.",
-     "sources": [
-      {
-       "name": "Louisiana Tech athletics",
-       "url": "https://latechsports.com/news/2026/12/5/mens-basketball-preview-la-tech-at-jacksonville-state"
-      }
-     ],
-     "image": "https://latechsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/_DSC0421.JPG",
-     "published": "2026-12-05T21:26:00Z"
     }
    ]
   }
@@ -153,6 +153,13 @@
    "me": false
   },
   {
+   "team": "Louisiana Tech Bulldogs",
+   "abbr": "LT",
+   "w": 0,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "App State Mountaineers",
    "abbr": "APP",
    "w": 0,
@@ -165,13 +172,6 @@
    "w": 0,
    "l": 0,
    "me": false
-  },
-  {
-   "team": "Louisiana Tech Bulldogs",
-   "abbr": "LT",
-   "w": 0,
-   "l": 0,
-   "me": true
   },
   {
    "team": "South Alabama Jaguars",
@@ -195,6 +195,13 @@
    "me": false
   },
   {
+   "team": "Troy Trojans",
+   "abbr": "TROY",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Southern Miss Golden Eagles",
    "abbr": "USM",
    "w": 0,
@@ -204,13 +211,6 @@
   {
    "team": "Georgia Southern Eagles",
    "abbr": "GASO",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Troy Trojans",
-   "abbr": "TROY",
    "w": 0,
    "l": 0,
    "me": false
@@ -347,8 +347,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "64-61"
   },
   {
    "wk": "13",
@@ -357,7 +357,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 16",
-   "time": "8:30 PM ET"
+   "time": "8:30 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -521,31 +522,31 @@
   }
  ],
  "scouting": {
-  "title": "Stephen F. Austin Lumberjacks",
+  "title": "Troy Trojans",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 4:00 PM ET · Thomas Assembly Center"
+    "Wed, Dec 16 · 8:30 PM ET · Trojan Arena"
    ],
    [
     "Record",
-    "8-2 · T-1st in Southland (1-0 conference)"
+    "5-6 · T-2nd in Sun Belt (0-0 conference)"
    ],
    [
     "Last game",
-    "W 90-79 vs. UT Arlington"
+    "W 84-74 vs. Mississippi University For Women"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "85.3 points per game (47th of 365)"
+    "72.3 points per game (277th of 365)"
    ],
    [
     "Defense",
-    "70.6 points allowed per game (144th of 365)"
+    "77.1 points allowed per game (282nd of 365)"
    ]
   ],
   "keys": [],
@@ -558,25 +559,25 @@
  },
  "teamStats": [
   {
-   "v": "70.2",
+   "v": "69.6",
    "k": "Points per game",
-   "rank": 300,
+   "rank": 307,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "702 points in 10 games"
+   "d": "766 points in 11 games"
   },
   {
-   "v": "63.9",
+   "v": "63.6",
    "k": "Points allowed per game",
-   "rank": 29,
+   "rank": 27,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "639 allowed"
+   "d": "700 allowed"
   },
   {
-   "v": "+63",
+   "v": "+66",
    "k": "Point differential",
    "rank": 172,
    "of": 365,

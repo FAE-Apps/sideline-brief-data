@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "SFA",
   "name": "Stephen F. Austin Lumberjacks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-2",
+ "record": "8-3",
  "divisionPlace": "T-1st in Southland (1-0 conference)",
- "streak": "W2",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Louisiana Tech",
+  "week": "Game 12",
+  "opponent": "UT Rio Grande Valley",
   "opponentRecord": "6-4",
   "home": false,
-  "kickoffISO": "2026-12-12T21:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Thomas Assembly Center",
+  "kickoffISO": "2026-12-19T22:30:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "5:30 PM ET",
+  "venue": "UTRGV Fieldhouse",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 90-79 vs. UT Arlington",
-     "body": "Stephen F. Austin beat UT Arlington 90-79 at home (Wed, Dec 9). That puts them at 8-2, T-1st in Southland (1-0 conference).",
+     "tag": "new",
+     "title": "Loss, 61-64 at Louisiana Tech",
+     "body": "Stephen F. Austin lost to Louisiana Tech 61-64 on the road (Sat, Dec 12). That puts them at 8-3, T-1st in Southland (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Louisiana Tech",
-     "body": "Game 11: at Louisiana Tech (6-4), Sat, Dec 12 at 4:00 PM ET, Thomas Assembly Center.",
+     "title": "Up next: at UT Rio Grande Valley",
+     "body": "Game 12: at UT Rio Grande Valley (6-4), Sat, Dec 19 at 5:30 PM ET, UTRGV Fieldhouse.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -118,18 +118,18 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Stephen F. Austin Lumberjacks",
-   "abbr": "SFA",
-   "w": 1,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "McNeese Cowboys",
    "abbr": "MCN",
    "w": 2,
    "l": 0,
    "me": false
+  },
+  {
+   "team": "Stephen F. Austin Lumberjacks",
+   "abbr": "SFA",
+   "w": 1,
+   "l": 0,
+   "me": true
   },
   {
    "team": "UT Rio Grande Valley Vaqueros",
@@ -139,15 +139,15 @@
    "me": false
   },
   {
-   "team": "Texas A&M-Corpus Christi Islanders",
-   "abbr": "AMCC",
+   "team": "SE Louisiana Lions",
+   "abbr": "SELA",
    "w": 2,
    "l": 0,
    "me": false
   },
   {
-   "team": "SE Louisiana Lions",
-   "abbr": "SELA",
+   "team": "Texas A&M-Corpus Christi Islanders",
+   "abbr": "AMCC",
    "w": 2,
    "l": 0,
    "me": false
@@ -310,8 +310,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "61-64"
   },
   {
    "wk": "12",
@@ -320,7 +320,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "5:30 PM ET"
+   "time": "5:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -495,31 +496,31 @@
   }
  ],
  "scouting": {
-  "title": "Louisiana Tech Bulldogs",
+  "title": "UT Rio Grande Valley Vaqueros",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 4:00 PM ET · Thomas Assembly Center"
+    "Sat, Dec 19 · 5:30 PM ET · UTRGV Fieldhouse"
    ],
    [
     "Record",
-    "6-4 · T-2nd in Sun Belt (0-0 conference)"
+    "6-4 · T-1st in Southland (2-0 conference)"
    ],
    [
     "Last game",
-    "W 74-55 at Jacksonville State"
+    "L 51-57 at Texas State"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "70.2 points per game (300th of 365)"
+    "75.0 points per game (231st of 365)"
    ],
    [
     "Defense",
-    "63.9 points allowed per game (29th of 365)"
+    "68.5 points allowed per game (98th of 365)"
    ]
   ],
   "keys": [],
@@ -532,29 +533,29 @@
  },
  "teamStats": [
   {
-   "v": "85.3",
+   "v": "83.1",
    "k": "Points per game",
-   "rank": 47,
+   "rank": 76,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "853 points in 10 games"
+   "d": "914 points in 11 games"
   },
   {
-   "v": "70.6",
+   "v": "70.0",
    "k": "Points allowed per game",
-   "rank": 144,
+   "rank": 129,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "706 allowed"
+   "d": "770 allowed"
   },
   {
-   "v": "+147",
+   "v": "+144",
    "k": "Point differential",
-   "rank": 65,
+   "rank": 73,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

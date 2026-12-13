@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "TENN",
   "name": "Tennessee Volunteers",
@@ -11,7 +11,7 @@
  },
  "season": "2026-27",
  "record": "8-3",
- "divisionPlace": "8th in SEC by overall record",
+ "divisionPlace": "T-8th in SEC by overall record",
  "streak": "L2",
  "nextGame": {
   "week": "Game 12",
@@ -31,7 +31,7 @@
     {
      "tag": "new",
      "title": "Loss, 63-90 at Purdue",
-     "body": "Tennessee lost to Purdue 63-90 on the road (Fri, Dec 11). That puts them at 8-3, 8th in SEC by overall record.",
+     "body": "Tennessee lost to Purdue 63-90 on the road (Fri, Dec 11). That puts them at 8-3, T-8th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -134,6 +134,20 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Vanderbilt Commodores",
+   "abbr": "VAN",
+   "w": 11,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Texas Longhorns",
+   "abbr": "TEX",
+   "w": 11,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "LSU Tigers",
    "abbr": "LSU",
    "w": 10,
@@ -141,37 +155,23 @@
    "me": false
   },
   {
-   "team": "Vanderbilt Commodores",
-   "abbr": "VAN",
-   "w": 10,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Texas Longhorns",
-   "abbr": "TEX",
-   "w": 10,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Texas A&M Aggies",
    "abbr": "TAM",
-   "w": 9,
+   "w": 10,
    "l": 1,
    "me": false
   },
   {
    "team": "South Carolina Gamecocks",
    "abbr": "SC",
-   "w": 8,
+   "w": 9,
    "l": 1,
    "me": false
   },
   {
    "team": "Ole Miss Rebels",
    "abbr": "MISS",
-   "w": 8,
+   "w": 9,
    "l": 1,
    "me": false
   },
@@ -190,6 +190,13 @@
    "me": true
   },
   {
+   "team": "Kentucky Wildcats",
+   "abbr": "UK",
+   "w": 8,
+   "l": 3,
+   "me": false
+  },
+  {
    "team": "Missouri Tigers",
    "abbr": "MIZ",
    "w": 7,
@@ -204,22 +211,8 @@
    "me": false
   },
   {
-   "team": "Mississippi State Bulldogs",
-   "abbr": "MSST",
-   "w": 7,
-   "l": 3,
-   "me": false
-  },
-  {
    "team": "Arkansas Razorbacks",
    "abbr": "ARK",
-   "w": 7,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Kentucky Wildcats",
-   "abbr": "UK",
    "w": 7,
    "l": 3,
    "me": false
@@ -234,14 +227,21 @@
   {
    "team": "Alabama Crimson Tide",
    "abbr": "ALA",
-   "w": 6,
+   "w": 7,
    "l": 4,
    "me": false
   },
   {
    "team": "Oklahoma Sooners",
    "abbr": "OU",
-   "w": 6,
+   "w": 7,
+   "l": 4,
+   "me": false
+  },
+  {
+   "team": "Mississippi State Bulldogs",
+   "abbr": "MSST",
+   "w": 7,
    "l": 4,
    "me": false
   }
@@ -566,11 +566,11 @@
    ],
    [
     "Offense",
-    "75.7 points per game (219th of 365)"
+    "75.7 points per game (217th of 365)"
    ],
    [
     "Defense",
-    "77.8 points allowed per game (298th of 365)"
+    "77.8 points allowed per game (299th of 365)"
    ]
   ],
   "keys": [],
@@ -585,16 +585,16 @@
   {
    "v": "74.6",
    "k": "Points per game",
-   "rank": 240,
+   "rank": 238,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
    "d": "821 points in 11 games"
   },
   {
    "v": "67.0",
    "k": "Points allowed per game",
-   "rank": 68,
+   "rank": 66,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
@@ -603,7 +603,7 @@
   {
    "v": "+84",
    "k": "Point differential",
-   "rank": 143,
+   "rank": 142,
    "of": 365,
    "tie": true,
    "lowIsGood": false

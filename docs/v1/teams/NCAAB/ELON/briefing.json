@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "ELON",
   "name": "Elon Phoenix",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-5",
- "divisionPlace": "7th in CAA by overall record",
- "streak": "W2",
+ "record": "5-6",
+ "divisionPlace": "T-7th in CAA by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Richmond",
-  "opponentRecord": "7-4",
-  "home": false,
-  "kickoffISO": "2026-12-12T23:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Robins Center",
+  "week": "Game 12",
+  "opponent": "Longwood",
+  "opponentRecord": "7-5",
+  "home": true,
+  "kickoffISO": "2026-12-17T00:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Schar Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 102-68 vs. NC Wesleyan",
-     "body": "Elon beat NC Wesleyan 102-68 at home (Sun, Dec 6). That puts them at 5-5, 7th in CAA by overall record.",
+     "tag": "new",
+     "title": "Loss, 68-87 at Richmond",
+     "body": "Elon lost to Richmond 68-87 on the road (Sat, Dec 12). That puts them at 5-6, T-7th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Richmond",
-     "body": "Game 11: at Richmond (7-4), Sat, Dec 12 at 6:00 PM ET, Robins Center.",
+     "title": "Up next: vs. Longwood",
+     "body": "Game 12: vs. Longwood (7-5), Wed, Dec 16 at 7:00 PM ET, Schar Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Elon Falls At Richmond",
+     "body": "Dalton Paces Phoenix With 15 Points, Nine Boards In 87-68 Loss",
+     "sources": [
+      {
+       "name": "Elon athletics",
+       "url": "https://elonphoenix.com/news/2026/12/12/mens-basketball-elon-falls-at-richmond.aspx"
+      }
+     ],
+     "image": "https://elonphoenix.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/Richmond-2nd_Half-32.png",
+     "published": "2026-12-13T01:56:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -106,27 +120,27 @@
   {
    "team": "UNC Wilmington Seahawks",
    "abbr": "UNCW",
-   "w": 10,
+   "w": 11,
    "l": 1,
    "me": false
   },
   {
    "team": "Stony Brook Seawolves",
    "abbr": "STBK",
-   "w": 8,
+   "w": 9,
    "l": 2,
-   "me": false
-  },
-  {
-   "team": "North Carolina A&T Aggies",
-   "abbr": "NCAT",
-   "w": 7,
-   "l": 3,
    "me": false
   },
   {
    "team": "Charleston Cougars",
    "abbr": "COFC",
+   "w": 7,
+   "l": 4,
+   "me": false
+  },
+  {
+   "team": "North Carolina A&T Aggies",
+   "abbr": "NCAT",
    "w": 7,
    "l": 4,
    "me": false
@@ -146,10 +160,17 @@
    "me": false
   },
   {
+   "team": "Campbell Fighting Camels",
+   "abbr": "CAM",
+   "w": 5,
+   "l": 6,
+   "me": false
+  },
+  {
    "team": "Elon Phoenix",
    "abbr": "ELON",
    "w": 5,
-   "l": 5,
+   "l": 6,
    "me": true
   },
   {
@@ -157,13 +178,6 @@
    "abbr": "DREX",
    "w": 4,
    "l": 5,
-   "me": false
-  },
-  {
-   "team": "Campbell Fighting Camels",
-   "abbr": "CAM",
-   "w": 4,
-   "l": 6,
    "me": false
   },
   {
@@ -177,13 +191,13 @@
    "team": "Hofstra Pride",
    "abbr": "HOF",
    "w": 4,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
    "team": "Hampton Pirates",
    "abbr": "HAMP",
-   "w": 1,
+   "w": 2,
    "l": 9,
    "me": false
   },
@@ -303,8 +317,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "68-87"
   },
   {
    "wk": "12",
@@ -313,7 +327,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -480,19 +495,19 @@
   }
  ],
  "scouting": {
-  "title": "Richmond Spiders",
+  "title": "Longwood Lancers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 6:00 PM ET · Robins Center"
+    "Wed, Dec 16 · 7:00 PM ET · Schar Center"
    ],
    [
     "Record",
-    "7-4 · T-10th in A-10 by overall record"
+    "7-5 · 2nd in Big South by overall record"
    ],
    [
     "Last game",
-    "L 59-66 at Old Dominion"
+    "L 80-91 at Delaware State"
    ],
    [
     "Streak",
@@ -500,11 +515,11 @@
    ],
    [
     "Offense",
-    "82.3 points per game (100th of 365)"
+    "82.1 points per game (98th of 365)"
    ],
    [
     "Defense",
-    "74.7 points allowed per game (241st of 365)"
+    "75.5 points allowed per game (252nd of 365)"
    ]
   ],
   "keys": [],
@@ -517,27 +532,27 @@
  },
  "teamStats": [
   {
-   "v": "74.6",
+   "v": "74.0",
    "k": "Points per game",
+   "rank": 245,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": false,
+   "d": "814 points in 11 games"
+  },
+  {
+   "v": "75.1",
+   "k": "Points allowed per game",
    "rank": 242,
    "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "746 points in 10 games"
-  },
-  {
-   "v": "73.9",
-   "k": "Points allowed per game",
-   "rank": 224,
-   "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "739 allowed"
+   "d": "826 allowed"
   },
   {
-   "v": "+7",
+   "v": "-12",
    "k": "Point differential",
-   "rank": 249,
+   "rank": 270,
    "of": 365,
    "tie": true,
    "lowIsGood": false

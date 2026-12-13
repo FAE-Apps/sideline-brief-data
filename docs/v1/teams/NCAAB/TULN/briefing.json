@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "TULN",
   "name": "Tulane Green Wave",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-6",
- "divisionPlace": "T-10th in American by overall record",
- "streak": "W1",
+ "record": "6-6",
+ "divisionPlace": "T-9th in American by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Rhode Island",
-  "opponentRecord": "9-1",
+  "week": "Game 13",
+  "opponent": "Mississippi Valley State",
+  "opponentRecord": "0-9",
   "home": true,
-  "kickoffISO": "2026-12-12T19:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "2:00 PM ET",
+  "kickoffISO": "2026-12-19T00:30:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "7:30 PM ET",
   "venue": "Devlin Fieldhouse",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 78-46 vs. Dillard",
-     "body": "Tulane beat Dillard 78-46 at home (Wed, Dec 9). That puts them at 5-6, T-10th in American by overall record.",
+     "tag": "new",
+     "title": "Win, 79-65 vs. Rhode Island",
+     "body": "Tulane beat Rhode Island 79-65 at home (Sat, Dec 12). That puts them at 6-6, T-9th in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Rhode Island",
-     "body": "Game 12: vs. Rhode Island (9-1), Sat, Dec 12 at 2:00 PM ET, Devlin Fieldhouse.",
+     "title": "Up next: vs. Mississippi Valley State",
+     "body": "Game 13: vs. Mississippi Valley State (0-9), Fri, Dec 18 at 7:30 PM ET, Devlin Fieldhouse.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Green Wave Downs Rhode Island, 79-65",
+     "body": "A big second half performance by junior TJ Nadeau helped Tulane men's basketball (6-6) earn an impressive 79-65 victory over Rhode Island (9-2) inside Avron B. Fogelman Arena in the Devlin Fieldhouse on Saturday.",
+     "sources": [
+      {
+       "name": "Tulane athletics",
+       "url": "https://tulanegreenwave.com/news/2026/12/12/mens-basketball-green-wave-downs-rhode-island-79-65"
+      }
+     ],
+     "image": "https://tulanegreenwave.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/TJ_winner.jpg",
+     "published": "2026-12-13T00:42:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -139,29 +153,22 @@
    "me": false
   },
   {
-   "team": "North Texas Mean Green",
-   "abbr": "UNT",
-   "w": 7,
-   "l": 3,
-   "me": false
-  },
-  {
    "team": "South Florida Bulls",
    "abbr": "USF",
-   "w": 7,
+   "w": 8,
    "l": 3,
    "me": false
   },
   {
    "team": "Tulsa Golden Hurricane",
    "abbr": "TLSA",
-   "w": 7,
+   "w": 8,
    "l": 3,
    "me": false
   },
   {
-   "team": "Florida Atlantic Owls",
-   "abbr": "FAU",
+   "team": "North Texas Mean Green",
+   "abbr": "UNT",
    "w": 7,
    "l": 3,
    "me": false
@@ -174,30 +181,37 @@
    "me": false
   },
   {
-   "team": "UAB Blazers",
-   "abbr": "UAB",
-   "w": 6,
-   "l": 5,
+   "team": "Florida Atlantic Owls",
+   "abbr": "FAU",
+   "w": 7,
+   "l": 4,
    "me": false
   },
   {
    "team": "Tulane Green Wave",
    "abbr": "TULN",
-   "w": 5,
+   "w": 6,
    "l": 6,
    "me": true
   },
   {
-   "team": "East Carolina Pirates",
-   "abbr": "ECU",
-   "w": 5,
+   "team": "UAB Blazers",
+   "abbr": "UAB",
+   "w": 6,
    "l": 6,
    "me": false
   },
   {
    "team": "Temple Owls",
    "abbr": "TEM",
-   "w": 4,
+   "w": 5,
+   "l": 6,
+   "me": false
+  },
+  {
+   "team": "East Carolina Pirates",
+   "abbr": "ECU",
+   "w": 5,
    "l": 6,
    "me": false
   },
@@ -327,8 +341,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "79-65"
   },
   {
    "wk": "13",
@@ -337,7 +351,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -494,31 +509,31 @@
   }
  ],
  "scouting": {
-  "title": "Rhode Island Rams",
+  "title": "Mississippi Valley State Delta Devils",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 2:00 PM ET · Devlin Fieldhouse"
+    "Fri, Dec 18 · 7:30 PM ET · Devlin Fieldhouse"
    ],
    [
     "Record",
-    "9-1 · 1st in A-10 by overall record"
+    "0-9 · T-9th in SWAC by overall record"
    ],
    [
     "Last game",
-    "W 75-71 vs. Providence"
+    "L 50-86 at UConn"
    ],
    [
     "Streak",
-    "W4"
+    "L9"
    ],
    [
     "Offense",
-    "80.2 points per game (130th of 365)"
+    "61.6 points per game (359th of 365)"
    ],
    [
     "Defense",
-    "66.7 points allowed per game (61st of 365)"
+    "86.3 points allowed per game (357th of 365)"
    ]
   ],
   "keys": [],
@@ -531,27 +546,27 @@
  },
  "teamStats": [
   {
-   "v": "75.9",
+   "v": "76.2",
    "k": "Points per game",
-   "rank": 214,
+   "rank": 208,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "835 points in 11 games"
+   "d": "914 points in 12 games"
   },
   {
-   "v": "73.6",
+   "v": "72.9",
    "k": "Points allowed per game",
-   "rank": 217,
+   "rank": 198,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "810 allowed"
+   "d": "875 allowed"
   },
   {
-   "v": "+25",
+   "v": "+39",
    "k": "Point differential",
-   "rank": 225,
+   "rank": 207,
    "of": 365,
    "tie": true,
    "lowIsGood": false

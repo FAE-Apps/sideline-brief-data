@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "MILW",
   "name": "Milwaukee Panthers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-9",
+ "record": "2-10",
  "divisionPlace": "T-9th in Horizon (0-2 conference)",
- "streak": "L7",
+ "streak": "L8",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "UIC",
-  "opponentRecord": "7-3",
-  "home": true,
-  "kickoffISO": "2026-12-12T20:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "3:00 PM ET",
-  "venue": "UW-Milwaukee Panther Arena",
+  "week": "Game 13",
+  "opponent": "Little Rock",
+  "opponentRecord": "4-6",
+  "home": false,
+  "kickoffISO": "2026-12-16T01:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Jack Stephens Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 76-84 at South Dakota State",
-     "body": "Milwaukee lost to South Dakota State 76-84 on the road (Tue, Dec 8). That puts them at 2-9, T-9th in Horizon (0-2 conference).",
+     "tag": "new",
+     "title": "Loss, 68-74 vs. UIC",
+     "body": "Milwaukee lost to UIC 68-74 at home (Sat, Dec 12). That puts them at 2-10, T-9th in Horizon (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. UIC",
-     "body": "Game 12: vs. UIC (7-3), Sat, Dec 12 at 3:00 PM ET, UW-Milwaukee Panther Arena.",
+     "title": "Up next: at Little Rock",
+     "body": "Game 13: at Little Rock (4-6), Tue, Dec 15 at 8:00 PM ET, Jack Stephens Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Milwaukee Drops Tough Decision After Second-Half UIC Surge",
+     "body": "MILWAUKEE – The Milwaukee men's basketball team held a seven-point halftime advantage but was unable to maintain the momentum after the break, as UIC rallied for a 74-68 victory Saturday afternoon at UWM Panther Arena.",
+     "sources": [
+      {
+       "name": "Milwaukee athletics",
+       "url": "https://mkepanthers.com/news/2026/12/12/mens-basketball-milwaukee-drops-tough-decision-after-second-half-uic-surge.aspx"
+      }
+     ],
+     "image": "https://mkepanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/_MG_9652.jpg",
+     "published": "2026-12-13T00:12:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -96,20 +110,6 @@
      ],
      "image": "https://mkepanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/A59I4568.jpg",
      "published": "2026-12-07T20:05:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Huskies Pull Away From Panthers in Second Half",
-     "body": "DeKALB, Ill. – The Milwaukee men's basketball team cut an 11-point second half deficit down to just four before a Northern Illinois scoring run helped the home team take control in claiming an 84-66 decision Saturday afternoon from the Convocation Center.",
-     "sources": [
-      {
-       "name": "Milwaukee athletics",
-       "url": "https://mkepanthers.com/news/2026/12/5/mens-basketball-huskies-pull-away-from-panthers-in-second-half.aspx"
-      }
-     ],
-     "image": "https://mkepanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/MBB_postgame_NIU1.JPG",
-     "published": "2026-12-06T01:35:00Z"
     }
    ]
   }
@@ -125,15 +125,15 @@
    "me": false
   },
   {
-   "team": "Youngstown State Penguins",
-   "abbr": "YSU",
+   "team": "Northern Kentucky Norse",
+   "abbr": "NKU",
    "w": 2,
    "l": 0,
    "me": false
   },
   {
-   "team": "Northern Kentucky Norse",
-   "abbr": "NKU",
+   "team": "Youngstown State Penguins",
+   "abbr": "YSU",
    "w": 2,
    "l": 0,
    "me": false
@@ -181,18 +181,18 @@
    "me": false
   },
   {
-   "team": "Milwaukee Panthers",
-   "abbr": "MILW",
-   "w": 0,
-   "l": 2,
-   "me": true
-  },
-  {
    "team": "Robert Morris Colonials",
    "abbr": "RMU",
    "w": 0,
    "l": 2,
    "me": false
+  },
+  {
+   "team": "Milwaukee Panthers",
+   "abbr": "MILW",
+   "w": 0,
+   "l": 2,
+   "me": true
   },
   {
    "team": "Oakland Golden Grizzlies",
@@ -320,8 +320,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "68-74"
   },
   {
    "wk": "13",
@@ -330,7 +330,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 15",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -502,31 +503,31 @@
   }
  ],
  "scouting": {
-  "title": "UIC Flames",
+  "title": "Little Rock Trojans",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 3:00 PM ET · UW-Milwaukee Panther Arena"
+    "Tue, Dec 15 · 8:00 PM ET · Jack Stephens Center"
    ],
    [
     "Record",
-    "7-3 · 1st in MVC (1-0 conference)"
+    "4-6 · T-7th in UAC by overall record"
    ],
    [
     "Last game",
-    "W 131-47 vs. Calumet College"
+    "L 77-88 at Arkansas State"
    ],
    [
     "Streak",
-    "W3"
+    "L2"
    ],
    [
     "Offense",
-    "79.8 points per game (136th of 365)"
+    "77.5 points per game (183rd of 365)"
    ],
    [
     "Defense",
-    "63.3 points allowed per game (24th of 365)"
+    "77.9 points allowed per game (300th of 365)"
    ]
   ],
   "keys": [],
@@ -539,27 +540,27 @@
  },
  "teamStats": [
   {
-   "v": "72.9",
+   "v": "72.5",
    "k": "Points per game",
-   "rank": 266,
+   "rank": 273,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "802 points in 11 games"
+   "d": "870 points in 12 games"
   },
   {
-   "v": "81.8",
+   "v": "81.2",
    "k": "Points allowed per game",
-   "rank": 341,
+   "rank": 339,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "900 allowed"
+   "d": "974 allowed"
   },
   {
-   "v": "-98",
+   "v": "-104",
    "k": "Point differential",
-   "rank": 334,
+   "rank": 335,
    "of": 365,
    "tie": false,
    "lowIsGood": false

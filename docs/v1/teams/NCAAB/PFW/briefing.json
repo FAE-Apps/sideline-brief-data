@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "PFW",
   "name": "Purdue Fort Wayne Mastodons",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-5",
+ "record": "6-6",
  "divisionPlace": "T-9th in Horizon (0-2 conference)",
- "streak": "L3",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Buffalo",
-  "opponentRecord": "4-5",
-  "home": false,
-  "kickoffISO": "2026-12-12T19:00:00Z",
-  "dateLabel": "Sat, Dec 12",
+  "week": "Game 13",
+  "opponent": "Kuyper",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-19T19:00:00Z",
+  "dateLabel": "Sat, Dec 19",
   "timeLabel": "2:00 PM ET",
-  "venue": "Alumni Arena",
+  "venue": "Hilliard Gates Sports Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 55-95 at Xavier",
-     "body": "Purdue Fort Wayne lost to Xavier 55-95 on the road (Wed, Dec 9). That puts them at 6-5, T-9th in Horizon (0-2 conference).",
+     "tag": "new",
+     "title": "Loss, 45-73 at Buffalo",
+     "body": "Purdue Fort Wayne lost to Buffalo 45-73 on the road (Sat, Dec 12). That puts them at 6-6, T-9th in Horizon (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Buffalo",
-     "body": "Game 12: at Buffalo (4-5), Sat, Dec 12 at 2:00 PM ET, Alumni Arena.",
+     "title": "Up next: vs. Kuyper",
+     "body": "Game 13: vs. Kuyper, Sat, Dec 19 at 2:00 PM ET, Hilliard Gates Sports Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "MBB Falls at Buffalo",
+     "body": "BUFFALO, N.Y. - The Purdue Fort Wayne men's basketball team fell to Buffalo on Saturday (Dec. 12) in a road non-league game 73-45.",
+     "sources": [
+      {
+       "name": "Purdue Fort Wayne athletics",
+       "url": "https://gomastodons.com/news/2026/12/12/mens-basketball-mbb-falls-at-buffalo"
+      }
+     ],
+     "image": "https://gomastodons.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/IMG_9040.jpg",
+     "published": "2026-12-12T21:09:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -96,20 +110,6 @@
      ],
      "image": "https://gomastodons.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/1209_Xavier.jpg",
      "published": "2026-12-08T19:49:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "'Dons Fall to Cleveland State in Nailbiter",
-     "body": "FORT WAYNE, Ind. - The Purdue Fort Wayne men's basketball team went down to the wire, but fell to Cleveland State 68-67 on Saturday (Dec. 5) at the Allen County War Memorial Coliseum.",
-     "sources": [
-      {
-       "name": "Purdue Fort Wayne athletics",
-       "url": "https://gomastodons.com/news/2026/12/5/mens-basketball-dons-fall-to-cleveland-state-in-nailbiter"
-      }
-     ],
-     "image": "https://gomastodons.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/120526_PFW_MBB_half_rva-49.jpg",
-     "published": "2026-12-05T23:19:00Z"
     }
    ]
   }
@@ -125,15 +125,15 @@
    "me": false
   },
   {
-   "team": "Youngstown State Penguins",
-   "abbr": "YSU",
+   "team": "Northern Kentucky Norse",
+   "abbr": "NKU",
    "w": 2,
    "l": 0,
    "me": false
   },
   {
-   "team": "Northern Kentucky Norse",
-   "abbr": "NKU",
+   "team": "Youngstown State Penguins",
+   "abbr": "YSU",
    "w": 2,
    "l": 0,
    "me": false
@@ -181,15 +181,15 @@
    "me": true
   },
   {
-   "team": "Milwaukee Panthers",
-   "abbr": "MILW",
+   "team": "Robert Morris Colonials",
+   "abbr": "RMU",
    "w": 0,
    "l": 2,
    "me": false
   },
   {
-   "team": "Robert Morris Colonials",
-   "abbr": "RMU",
+   "team": "Milwaukee Panthers",
+   "abbr": "MILW",
    "w": 0,
    "l": 2,
    "me": false
@@ -320,8 +320,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "45-73"
   },
   {
    "wk": "13",
@@ -330,7 +330,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -502,67 +503,32 @@
    "time": "2:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Buffalo Bulls",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 12 · 2:00 PM ET · Alumni Arena"
-   ],
-   [
-    "Record",
-    "4-5 · T-4th in MAC (1-1 conference)"
-   ],
-   [
-    "Last game",
-    "W 75-72 vs. Miami (OH)"
-   ],
-   [
-    "Streak",
-    "W1"
-   ],
-   [
-    "Offense",
-    "75.8 points per game (218th of 365)"
-   ],
-   [
-    "Defense",
-    "70.8 points allowed per game (149th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "77.1",
+   "v": "74.4",
    "k": "Points per game",
-   "rank": 194,
+   "rank": 241,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "848 points in 11 games"
+   "d": "893 points in 12 games"
   },
   {
-   "v": "74.0",
+   "v": "73.9",
    "k": "Points allowed per game",
-   "rank": 225,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "814 allowed"
-  },
-  {
-   "v": "+34",
-   "k": "Point differential",
    "rank": 220,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "887 allowed"
+  },
+  {
+   "v": "+6",
+   "k": "Point differential",
+   "rank": 249,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

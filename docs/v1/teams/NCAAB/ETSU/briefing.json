@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "ETSU",
   "name": "East Tennessee State Buccaneers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
+ "record": "7-5",
  "divisionPlace": "T-1st in SoCon (1-0 conference)",
- "streak": "W4",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Jacksonville State",
-  "opponentRecord": "5-6",
-  "home": false,
-  "kickoffISO": "2026-12-12T22:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "5:00 PM ET",
-  "venue": "Pete Mathews Coliseum",
+  "week": "Game 13",
+  "opponent": "Northern Kentucky",
+  "opponentRecord": "7-5",
+  "home": true,
+  "kickoffISO": "2026-12-16T00:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Freedom Hall (TN)",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 88-82 vs. Presbyterian",
-     "body": "East Tennessee State beat Presbyterian 88-82 at home (Tue, Dec 8). That puts them at 7-4, T-1st in SoCon (1-0 conference).",
+     "tag": "new",
+     "title": "Loss, 72-75 at Jacksonville State",
+     "body": "East Tennessee State lost to Jacksonville State 72-75 on the road (Sat, Dec 12). That puts them at 7-5, T-1st in SoCon (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Jacksonville State",
-     "body": "Game 12: at Jacksonville State (5-6), Sat, Dec 12 at 5:00 PM ET, Pete Mathews Coliseum.",
+     "title": "Up next: vs. Northern Kentucky",
+     "body": "Game 13: vs. Northern Kentucky (7-5), Tue, Dec 15 at 7:00 PM ET, Freedom Hall (TN).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "ETSU Athletics Mourns the Passing of Les Robinson",
      "body": "JOHNSON CITY, Tenn. (Dec. 11, 2026) – East Tennessee State Athletics mourns the passing of Les Robinson, a respected longtime leader in collegiate athletics who served ETSU as the head coach of the men's basketball program and director of athletics from 1985-1990.",
@@ -110,20 +110,6 @@
      ],
      "image": "https://etsubucs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/Mason_Tyran_2627MBB_Game_112926_0349.jpg",
      "published": "2026-12-07T20:58:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Bucs Grind Out 70-68 Road Win at VMI to Open SoCon Play",
-     "body": "LEXINGTON, Va. (Dec. 5, 2026) – The ETSU men's basketball team won a back-and-forth battle on the road at VMI on Saturday afternoon, 70-68. Saturday's victory is ETSU's third in a row and boosts its overall record to 6-4 and 1-0 in SoCon action.",
-     "sources": [
-      {
-       "name": "East Tennessee State athletics",
-       "url": "https://etsubucs.com/news/2026/12/5/mens-basketball-bucs-grind-out-70-68-road-win-at-vmi-to-open-socon-play.aspx"
-      }
-     ],
-     "image": "https://etsubucs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/Pasted_2026-12-05_at_4.20.51_PM.png",
-     "published": "2026-12-05T21:16:00Z"
     }
    ]
   }
@@ -132,15 +118,15 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Tennessee Tech Golden Eagles",
-   "abbr": "TNTC",
+   "team": "Furman Paladins",
+   "abbr": "FUR",
    "w": 1,
    "l": 0,
    "me": false
   },
   {
-   "team": "Furman Paladins",
-   "abbr": "FUR",
+   "team": "Tennessee Tech Golden Eagles",
+   "abbr": "TNTC",
    "w": 1,
    "l": 0,
    "me": false
@@ -174,17 +160,17 @@
    "me": false
   },
   {
-   "team": "Samford Bulldogs",
-   "abbr": "SAM",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Chattanooga Mocs",
    "abbr": "UTC",
    "w": 0,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Samford Bulldogs",
+   "abbr": "SAM",
+   "w": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -327,8 +313,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "72-75"
   },
   {
    "wk": "13",
@@ -337,7 +323,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 15",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -497,31 +484,31 @@
   }
  ],
  "scouting": {
-  "title": "Jacksonville State Gamecocks",
+  "title": "Northern Kentucky Norse",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 5:00 PM ET · Pete Mathews Coliseum"
+    "Tue, Dec 15 · 7:00 PM ET · Freedom Hall (TN)"
    ],
    [
     "Record",
-    "5-6 · 9th in CUSA by overall record"
+    "7-5 · T-1st in Horizon (2-0 conference)"
    ],
    [
     "Last game",
-    "L 55-74 vs. Louisiana Tech"
+    "W 82-76 vs. South Carolina State"
    ],
    [
     "Streak",
-    "L1"
+    "W4"
    ],
    [
     "Offense",
-    "73.5 points per game (256th of 365)"
+    "77.4 points per game (186th of 365)"
    ],
    [
     "Defense",
-    "72.9 points allowed per game (202nd of 365)"
+    "77.2 points allowed per game (284th of 365)"
    ]
   ],
   "keys": [],
@@ -534,29 +521,29 @@
  },
  "teamStats": [
   {
-   "v": "77.0",
+   "v": "76.6",
    "k": "Points per game",
-   "rank": 198,
+   "rank": 200,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": false,
+   "d": "919 points in 12 games"
+  },
+  {
+   "v": "70.0",
+   "k": "Points allowed per game",
+   "rank": 129,
    "of": 365,
    "tie": true,
-   "lowIsGood": false,
-   "d": "847 points in 11 games"
-  },
-  {
-   "v": "69.5",
-   "k": "Points allowed per game",
-   "rank": 119,
-   "of": 365,
-   "tie": false,
    "lowIsGood": true,
-   "d": "765 allowed"
+   "d": "840 allowed"
   },
   {
-   "v": "+82",
+   "v": "+79",
    "k": "Point differential",
-   "rank": 149,
+   "rank": 153,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

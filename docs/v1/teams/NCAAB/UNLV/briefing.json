@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "UNLV",
   "name": "UNLV Rebels",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
- "divisionPlace": "T-7th in Mountain West by overall record",
- "streak": "L1",
+ "record": "6-5",
+ "divisionPlace": "T-9th in Mountain West by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Washington State",
-  "opponentRecord": "4-8",
-  "home": true,
-  "kickoffISO": "2026-12-12T20:45:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "3:45 PM ET",
-  "venue": "Lee's Family Forum",
+  "week": "Game 12",
+  "opponent": "SMU",
+  "opponentRecord": "10-2",
+  "home": false,
+  "kickoffISO": "2026-12-19T20:30:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "3:30 PM ET",
+  "venue": "Footprint Center",
   "note": "Neutral site"
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 62-87 at San Diego State",
-     "body": "UNLV lost to San Diego State 62-87 on the road (Sat, Dec 5). That puts them at 6-4, T-7th in Mountain West by overall record.",
+     "tag": "new",
+     "title": "Loss, 66-72 vs. Washington State",
+     "body": "UNLV lost to Washington State 66-72 on a neutral site (Sat, Dec 12). That puts them at 6-5, T-9th in Mountain West by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Washington State",
-     "body": "Game 11: vs. Washington State (4-8), Sat, Dec 12 at 3:45 PM ET, Lee's Family Forum.",
+     "title": "Up next: vs. SMU",
+     "body": "Game 12: vs. SMU (10-2), Sat, Dec 19 at 3:30 PM ET, Footprint Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Washington State Defeats Runnin' Rebels 72-66 At Jack Jones Classic",
+     "body": "HENDERSON, Nev. (UNLVRebels.com) - The UNLV men's basketball team suffered its second consecutive loss Saturday afternoon, falling to Washington State 72-66 in the Jack Jones Classic at Lee's Family Forum.",
+     "sources": [
+      {
+       "name": "UNLV athletics",
+       "url": "https://unlvrebels.com/news/2026/12/12/mens-basketball-washington-state-defeats-runnin-rebels-72-66-at-jack-jones-classic"
+      }
+     ],
+     "image": "https://unlvrebels.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/AJ_Storr_vs_Washington_State.png",
+     "published": "2026-12-13T01:17:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://unlvrebels.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/Sebastian_Mack.png",
      "published": "2026-11-27T16:57:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Runnin' Rebels Bounce Back With 82-61 Victory Over Eastern Washington",
-     "body": "LAS VEGAS (UNLVRebels.com) - Senior guard Sebastian Mack scored a game-high 22 points as the UNLV men's basketball team snapped a three-game losing streak with an 82-61 victory over Eastern Washington Monday night at the Thomas & Mack Center.",
-     "sources": [
-      {
-       "name": "UNLV athletics",
-       "url": "https://unlvrebels.com/news/2026/11/23/mens-basketball-runnin-rebels-bounce-back-with-82-61-victory-over-eastern-washington"
-      }
-     ],
-     "image": "https://unlvrebels.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/23/Terrance_Ford_Jr_vs_Eastern_Washington.png",
-     "published": "2026-11-24T06:12:00Z"
     }
    ]
   }
@@ -190,7 +190,7 @@
   {
    "team": "New Mexico Lobos",
    "abbr": "UNM",
-   "w": 6,
+   "w": 7,
    "l": 2,
    "me": false
   },
@@ -216,13 +216,6 @@
    "me": false
   },
   {
-   "team": "UNLV Rebels",
-   "abbr": "UNLV",
-   "w": 6,
-   "l": 4,
-   "me": true
-  },
-  {
    "team": "UC Davis Aggies",
    "abbr": "UCD",
    "w": 6,
@@ -242,6 +235,13 @@
    "w": 6,
    "l": 5,
    "me": false
+  },
+  {
+   "team": "UNLV Rebels",
+   "abbr": "UNLV",
+   "w": 6,
+   "l": 5,
+   "me": true
   }
  ],
  "schedule": [
@@ -352,8 +352,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "3:45 PM ET",
-   "next": true
+   "result": "L",
+   "score": "66-72"
   },
   {
    "wk": "12",
@@ -362,7 +362,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "3:30 PM ET"
+   "time": "3:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -550,31 +551,31 @@
   }
  ],
  "scouting": {
-  "title": "Washington State Cougars",
+  "title": "SMU Mustangs",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 3:45 PM ET · Lee's Family Forum"
+    "Sat, Dec 19 · 3:30 PM ET · Footprint Center"
    ],
    [
     "Record",
-    "4-8 · 9th in Pac-12 by overall record"
+    "10-2 · 3rd in ACC by overall record"
    ],
    [
     "Last game",
-    "L 75-76 at Weber State"
+    "W 85-84 vs. Minnesota"
    ],
    [
     "Streak",
-    "L4"
+    "W4"
    ],
    [
     "Offense",
-    "77.5 points per game (184th of 365)"
+    "86.4 points per game (35th of 365)"
    ],
    [
     "Defense",
-    "77.0 points allowed per game (282nd of 365)"
+    "72.0 points allowed per game (176th of 365)"
    ]
   ],
   "keys": [],
@@ -587,27 +588,27 @@
  },
  "teamStats": [
   {
-   "v": "78.9",
+   "v": "77.7",
    "k": "Points per game",
-   "rank": 154,
+   "rank": 173,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "789 points in 10 games"
+   "d": "855 points in 11 games"
   },
   {
-   "v": "78.3",
+   "v": "77.7",
    "k": "Points allowed per game",
-   "rank": 302,
+   "rank": 298,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "783 allowed"
+   "d": "855 allowed"
   },
   {
-   "v": "+6",
+   "v": "+0",
    "k": "Point differential",
-   "rank": 252,
+   "rank": 256,
    "of": 365,
    "tie": true,
    "lowIsGood": false

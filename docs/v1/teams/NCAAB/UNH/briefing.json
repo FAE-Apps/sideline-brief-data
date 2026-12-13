@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "UNH",
   "name": "New Hampshire Wildcats",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
+ "record": "6-7",
  "divisionPlace": "3rd in Am. East by overall record",
- "streak": "L2",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Dartmouth",
-  "opponentRecord": "5-5",
+  "week": "Game 14",
+  "opponent": "Manhattan",
+  "opponentRecord": "5-7",
   "home": true,
-  "kickoffISO": "2026-12-12T18:00:00Z",
-  "dateLabel": "Sat, Dec 12",
+  "kickoffISO": "2026-12-20T18:00:00Z",
+  "dateLabel": "Sun, Dec 20",
   "timeLabel": "1:00 PM ET",
   "venue": "Lundholm Gymnasium",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 45-96 at Marquette",
-     "body": "New Hampshire lost to Marquette 45-96 on the road (Wed, Dec 9). That puts them at 6-6, 3rd in Am. East by overall record.",
+     "tag": "new",
+     "title": "Loss, 75-87 vs. Dartmouth",
+     "body": "New Hampshire lost to Dartmouth 75-87 at home (Sat, Dec 12). That puts them at 6-7, 3rd in Am. East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Dartmouth",
-     "body": "Game 13: vs. Dartmouth (5-5), Sat, Dec 12 at 1:00 PM ET, Lundholm Gymnasium.",
+     "title": "Up next: vs. Manhattan",
+     "body": "Game 14: vs. Manhattan (5-7), Sun, Dec 20 at 1:00 PM ET, Lundholm Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Zan Scores 16 Points in 87-75 Loss to Dartmouth",
+     "body": "DURHAM, N.H. – Senior forward Ryan Zan (Princeton, N.J.) led the UNH men's basketball team with a team-high 16 points and grabbed seven rebounds in the Wildcats' hard-fought 87-75 loss to Dartmouth College at Lundholm Gym on Saturday afternoon.",
+     "sources": [
+      {
+       "name": "New Hampshire athletics",
+       "url": "https://unhwildcats.com/news/2026/12/12/mens-basketball-zan-scores-16-points-in-87-75-loss-to-dartmouth"
+      }
+     ],
+     "image": "https://unhwildcats.com/common/controls/image_handler.aspx?thumb_prefix=rp_mobile_galleryf&image_path=/images/2026/12/12/Ryan_Zan_P75A7317_kBeaudrot.png",
+     "published": "2026-12-12T21:25:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -110,20 +124,6 @@
      ],
      "image": "https://unhwildcats.com/common/controls/image_handler.aspx?thumb_prefix=rp_mobile_galleryf&image_path=/images/2026/12/8/Adam_Squire_STU_6117.png",
      "published": "2026-12-08T22:32:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Zan Nets 19 Points in 80-77 Loss at Boston U.",
-     "body": "BOSTON – Senior forward Ryan Zan (Princeton, N.J.) led three double-digit scorers with 19 points but the UNH men's basketball team was edged 80-77 by Boston University at Case Gymnasium on Saturday evening.",
-     "sources": [
-      {
-       "name": "New Hampshire athletics",
-       "url": "https://unhwildcats.com/news/2026/12/5/mens-basketball-zan-nets-19-points-in-80-77-loss-at-boston-u"
-      }
-     ],
-     "image": "https://unhwildcats.com/common/controls/image_handler.aspx?thumb_prefix=rp_mobile_galleryf&image_path=/images/2026/12/5/Ryan_Zan_P75A6323_kBeaudrot.png",
-     "published": "2026-12-06T00:57:00Z"
     }
    ]
   }
@@ -142,21 +142,21 @@
    "team": "UMass Lowell River Hawks",
    "abbr": "UML",
    "w": 7,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
    "team": "New Hampshire Wildcats",
    "abbr": "UNH",
    "w": 6,
-   "l": 6,
+   "l": 7,
    "me": true
   },
   {
    "team": "UMBC Retrievers",
    "abbr": "UMBC",
    "w": 6,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
@@ -170,14 +170,14 @@
    "team": "Maine Black Bears",
    "abbr": "ME",
    "w": 5,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
    "team": "UAlbany Great Danes",
    "abbr": "ALB",
    "w": 4,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
@@ -323,8 +323,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 12",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "75-87"
   },
   {
    "wk": "14",
@@ -333,7 +333,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 20",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -487,31 +488,31 @@
   }
  ],
  "scouting": {
-  "title": "Dartmouth Big Green",
+  "title": "Manhattan Jaspers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 1:00 PM ET · Lundholm Gymnasium"
+    "Sun, Dec 20 · 1:00 PM ET · Lundholm Gymnasium"
    ],
    [
     "Record",
-    "5-5 · 6th in Ivy by overall record"
+    "5-7 · T-10th in Metro (0-2 conference)"
    ],
    [
     "Last game",
-    "W 98-61 vs. Maine Maritime"
+    "W 102-68 vs. City College NY"
    ],
    [
     "Streak",
-    "W1"
+    "W2"
    ],
    [
     "Offense",
-    "83.0 points per game (78th of 365)"
+    "71.2 points per game (286th of 365)"
    ],
    [
     "Defense",
-    "71.0 points allowed per game (159th of 365)"
+    "75.2 points allowed per game (247th of 365)"
    ]
   ],
   "keys": [],
@@ -524,29 +525,29 @@
  },
  "teamStats": [
   {
-   "v": "65.1",
+   "v": "65.8",
    "k": "Points per game",
-   "rank": 341,
+   "rank": 338,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "781 points in 12 games"
+   "d": "856 points in 13 games"
   },
   {
-   "v": "66.2",
+   "v": "67.8",
    "k": "Points allowed per game",
-   "rank": 54,
+   "rank": 79,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "794 allowed"
+   "d": "881 allowed"
   },
   {
-   "v": "-13",
+   "v": "-25",
    "k": "Point differential",
-   "rank": 271,
+   "rank": 281,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

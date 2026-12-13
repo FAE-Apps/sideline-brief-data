@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "USF",
   "name": "South Florida Bulls",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
- "divisionPlace": "T-4th in American by overall record",
- "streak": "W4",
+ "record": "8-3",
+ "divisionPlace": "T-3rd in American by overall record",
+ "streak": "W5",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Dayton",
-  "opponentRecord": "5-5",
-  "home": false,
-  "kickoffISO": "2026-12-13T00:00:00Z",
-  "dateLabel": "Sat, Dec 12",
+  "week": "Game 12",
+  "opponent": "Alabama",
+  "opponentRecord": "7-4",
+  "home": true,
+  "kickoffISO": "2026-12-17T00:00:00Z",
+  "dateLabel": "Wed, Dec 16",
   "timeLabel": "7:00 PM ET",
-  "venue": "UD Arena",
+  "venue": "Yuengling Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 85-82 vs. Jacksonville",
-     "body": "South Florida beat Jacksonville 85-82 at home (Wed, Dec 9). That puts them at 7-3, T-4th in American by overall record.",
+     "tag": "new",
+     "title": "Win, 81-77 at Dayton",
+     "body": "South Florida beat Dayton 81-77 on the road (Sat, Dec 12). That puts them at 8-3, T-3rd in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Dayton",
-     "body": "Game 11: at Dayton (5-5), Sat, Dec 12 at 7:00 PM ET, UD Arena.",
+     "title": "Up next: vs. Alabama",
+     "body": "Game 12: vs. Alabama (7-4), Wed, Dec 16 at 7:00 PM ET, Yuengling Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "USF Basketball Faces Dayton at UD Arena, Home of the NCAA First Four",
      "body": "Bulls averaging 91.55 ppg in four-game win streak.",
@@ -139,29 +139,22 @@
    "me": false
   },
   {
-   "team": "North Texas Mean Green",
-   "abbr": "UNT",
-   "w": 7,
-   "l": 3,
-   "me": false
-  },
-  {
    "team": "South Florida Bulls",
    "abbr": "USF",
-   "w": 7,
+   "w": 8,
    "l": 3,
    "me": true
   },
   {
    "team": "Tulsa Golden Hurricane",
    "abbr": "TLSA",
-   "w": 7,
+   "w": 8,
    "l": 3,
    "me": false
   },
   {
-   "team": "Florida Atlantic Owls",
-   "abbr": "FAU",
+   "team": "North Texas Mean Green",
+   "abbr": "UNT",
    "w": 7,
    "l": 3,
    "me": false
@@ -174,15 +167,29 @@
    "me": false
   },
   {
-   "team": "UAB Blazers",
-   "abbr": "UAB",
-   "w": 6,
-   "l": 5,
+   "team": "Florida Atlantic Owls",
+   "abbr": "FAU",
+   "w": 7,
+   "l": 4,
    "me": false
   },
   {
    "team": "Tulane Green Wave",
    "abbr": "TULN",
+   "w": 6,
+   "l": 6,
+   "me": false
+  },
+  {
+   "team": "UAB Blazers",
+   "abbr": "UAB",
+   "w": 6,
+   "l": 6,
+   "me": false
+  },
+  {
+   "team": "Temple Owls",
+   "abbr": "TEM",
    "w": 5,
    "l": 6,
    "me": false
@@ -191,13 +198,6 @@
    "team": "East Carolina Pirates",
    "abbr": "ECU",
    "w": 5,
-   "l": 6,
-   "me": false
-  },
-  {
-   "team": "Temple Owls",
-   "abbr": "TEM",
-   "w": 4,
    "l": 6,
    "me": false
   },
@@ -317,8 +317,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "81-77"
   },
   {
    "wk": "12",
@@ -327,7 +327,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -493,31 +494,31 @@
   }
  ],
  "scouting": {
-  "title": "Dayton Flyers",
+  "title": "Alabama Crimson Tide",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 7:00 PM ET · UD Arena"
+    "Wed, Dec 16 · 7:00 PM ET · Yuengling Center"
    ],
    [
     "Record",
-    "5-5 · 14th in A-10 by overall record"
+    "7-4 · T-14th in SEC by overall record"
    ],
    [
     "Last game",
-    "L 81-95 at Florida State"
+    "W 90-83 vs. St. John's"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "77.8 points per game (177th of 365)"
+    "89.2 points per game (16th of 365)"
    ],
    [
     "Defense",
-    "72.9 points allowed per game (200th of 365)"
+    "82.6 points allowed per game (347th of 365)"
    ]
   ],
   "keys": [],
@@ -530,27 +531,27 @@
  },
  "teamStats": [
   {
-   "v": "85.7",
+   "v": "85.3",
    "k": "Points per game",
-   "rank": 40,
+   "rank": 47,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "857 points in 10 games"
+   "d": "938 points in 11 games"
   },
   {
-   "v": "73.6",
+   "v": "73.9",
    "k": "Points allowed per game",
-   "rank": 216,
+   "rank": 219,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "736 allowed"
+   "d": "813 allowed"
   },
   {
-   "v": "+121",
+   "v": "+125",
    "k": "Point differential",
-   "rank": 95,
+   "rank": 97,
    "of": 365,
    "tie": true,
    "lowIsGood": false

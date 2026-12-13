@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "SMC",
   "name": "Saint Mary's Gaels",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-3",
- "divisionPlace": "T-1st in WCC by overall record",
- "streak": "W1",
+ "record": "9-4",
+ "divisionPlace": "4th in WCC by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "New Mexico",
-  "opponentRecord": "6-2",
-  "home": false,
-  "kickoffISO": "2026-12-12T23:30:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "6:30 PM ET",
-  "venue": "The Pit",
+  "week": "Game 14",
+  "opponent": "Iona",
+  "opponentRecord": "6-6",
+  "home": true,
+  "kickoffISO": "2026-12-19T03:00:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "10:00 PM ET",
+  "venue": "University Credit Union Pavilion",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 77-73 vs. New Mexico State",
-     "body": "Saint Mary's beat New Mexico State 77-73 at home (Wed, Dec 9). That puts them at 9-3, T-1st in WCC by overall record.",
+     "tag": "new",
+     "title": "Loss, 91-92 at New Mexico",
+     "body": "Saint Mary's lost to New Mexico 91-92 on the road (Sat, Dec 12). That puts them at 9-4, 4th in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at New Mexico",
-     "body": "Game 13: at New Mexico (6-2), Sat, Dec 12 at 6:30 PM ET, The Pit.",
+     "title": "Up next: vs. Iona",
+     "body": "Game 14: vs. Iona (6-6), Fri, Dec 18 at 10:00 PM ET, University Credit Union Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -110,20 +110,6 @@
      ],
      "image": "https://smcgaels.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/__12-01-26_MBball_Hofstra_Pride___0749.JPG",
      "published": "2026-12-07T23:32:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "MBB | Gaels Drop First True Road Contest of 2026-27 to Oklahoma State",
-     "body": "In what is projected to be the Gaels' third Quad One game already played on the young 2026-27 campaign, Saint Mary's couldn't pick up its second Q1 win in Stillwater, falling to the Oklahoma State Cowboys, 87-65.",
-     "sources": [
-      {
-       "name": "Saint Mary's athletics",
-       "url": "https://smcgaels.com/news/2026/12/5/mens-basketball-mbb-gaels-drop-first-true-road-contest-of-2026-27-to-oklahoma-state"
-      }
-     ],
-     "image": "https://smcgaels.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/__12-01-26_MBball_Hofstra_Pride___0723.JPG",
-     "published": "2026-12-05T23:10:00Z"
     }
    ]
   }
@@ -131,13 +117,6 @@
  "injuries": [],
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
-  {
-   "team": "Saint Mary's Gaels",
-   "abbr": "SMC",
-   "w": 9,
-   "l": 3,
-   "me": true
-  },
   {
    "team": "San Diego Toreros",
    "abbr": "USD",
@@ -160,23 +139,30 @@
    "me": false
   },
   {
-   "team": "Pepperdine Waves",
-   "abbr": "PEPP",
-   "w": 8,
+   "team": "Saint Mary's Gaels",
+   "abbr": "SMC",
+   "w": 9,
    "l": 4,
-   "me": false
+   "me": true
   },
   {
    "team": "Pacific Tigers",
    "abbr": "PAC",
-   "w": 7,
+   "w": 8,
    "l": 4,
    "me": false
   },
   {
    "team": "San Francisco Dons",
    "abbr": "SF",
-   "w": 7,
+   "w": 8,
+   "l": 4,
+   "me": false
+  },
+  {
+   "team": "Pepperdine Waves",
+   "abbr": "PEPP",
+   "w": 8,
    "l": 4,
    "me": false
   },
@@ -330,8 +316,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 12",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "91-92"
   },
   {
    "wk": "14",
@@ -340,7 +326,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Fri, Dec 18",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -489,19 +476,19 @@
   }
  ],
  "scouting": {
-  "title": "New Mexico Lobos",
+  "title": "Iona Gaels",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 6:30 PM ET · The Pit"
+    "Fri, Dec 18 · 10:00 PM ET · University Credit Union Pavilion"
    ],
    [
     "Record",
-    "6-2 · 3rd in Mountain West by overall record"
+    "6-6 · T-1st in Metro (2-0 conference)"
    ],
    [
     "Last game",
-    "W 72-64 vs. New Mexico State"
+    "W 69-48 vs. Colgate"
    ],
    [
     "Streak",
@@ -509,11 +496,11 @@
    ],
    [
     "Offense",
-    "85.2 points per game (49th of 365)"
+    "65.2 points per game (341st of 365)"
    ],
    [
     "Defense",
-    "72.6 points allowed per game (193rd of 365)"
+    "66.8 points allowed per game (62nd of 365)"
    ]
   ],
   "keys": [],
@@ -526,29 +513,29 @@
  },
  "teamStats": [
   {
-   "v": "86.5",
+   "v": "86.8",
    "k": "Points per game",
-   "rank": 34,
+   "rank": 33,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1038 points in 12 games"
+   "d": "1129 points in 13 games"
   },
   {
-   "v": "76.4",
+   "v": "77.6",
    "k": "Points allowed per game",
-   "rank": 272,
+   "rank": 295,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "917 allowed"
+   "d": "1009 allowed"
   },
   {
-   "v": "+121",
+   "v": "+120",
    "k": "Point differential",
-   "rank": 95,
+   "rank": 102,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

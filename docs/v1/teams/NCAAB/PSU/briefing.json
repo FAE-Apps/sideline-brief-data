@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "PSU",
   "name": "Penn State Nittany Lions",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
- "divisionPlace": "T-13th in Big Ten (0-1 conference)",
- "streak": "L1",
+ "record": "7-4",
+ "divisionPlace": "T-14th in Big Ten (0-2 conference)",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "No. 2 Illinois",
-  "opponentRecord": "9-1",
-  "home": false,
-  "kickoffISO": "2026-12-12T19:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "2:00 PM ET",
-  "venue": "State Farm Center",
+  "week": "Game 12",
+  "opponent": "UT Martin",
+  "opponentRecord": "8-4",
+  "home": true,
+  "kickoffISO": "2026-12-16T23:30:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "6:30 PM ET",
+  "venue": "Bryce Jordan Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 69-98 vs. Nebraska",
-     "body": "Penn State lost to No. 24 Nebraska 69-98 at home (Tue, Dec 8). That puts them at 7-3, T-13th in Big Ten (0-1 conference).",
+     "tag": "new",
+     "title": "Loss, 63-115 at Illinois",
+     "body": "Penn State lost to No. 2 Illinois 63-115 on the road (Sat, Dec 12). That puts them at 7-4, T-14th in Big Ten (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Illinois",
-     "body": "Game 11: at No. 2 Illinois (9-1), Sat, Dec 12 at 2:00 PM ET, State Farm Center.",
+     "title": "Up next: vs. UT Martin",
+     "body": "Game 12: vs. UT Martin (8-4), Wed, Dec 16 at 6:30 PM ET, Bryce Jordan Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -71,13 +71,6 @@
    "me": false
   },
   {
-   "team": "UCLA Bruins",
-   "abbr": "UCLA",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Michigan State Spartans",
    "abbr": "MSU",
    "w": 2,
@@ -87,6 +80,13 @@
   {
    "team": "Illinois Fighting Illini",
    "abbr": "ILL",
+   "w": 2,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "UCLA Bruins",
+   "abbr": "UCLA",
    "w": 1,
    "l": 0,
    "me": false
@@ -99,13 +99,6 @@
    "me": false
   },
   {
-   "team": "Rutgers Scarlet Knights",
-   "abbr": "RUTG",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Iowa Hawkeyes",
    "abbr": "IOWA",
    "w": 1,
@@ -113,8 +106,15 @@
    "me": false
   },
   {
-   "team": "Ohio State Buckeyes",
-   "abbr": "OSU",
+   "team": "Rutgers Scarlet Knights",
+   "abbr": "RUTG",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Michigan Wolverines",
+   "abbr": "MICH",
    "w": 1,
    "l": 1,
    "me": false
@@ -122,6 +122,13 @@
   {
    "team": "Wisconsin Badgers",
    "abbr": "WIS",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Ohio State Buckeyes",
+   "abbr": "OSU",
    "w": 1,
    "l": 1,
    "me": false
@@ -141,20 +148,6 @@
    "me": false
   },
   {
-   "team": "Penn State Nittany Lions",
-   "abbr": "PSU",
-   "w": 0,
-   "l": 1,
-   "me": true
-  },
-  {
-   "team": "Minnesota Golden Gophers",
-   "abbr": "MINN",
-   "w": 0,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "Washington Huskies",
    "abbr": "WASH",
    "w": 0,
@@ -162,10 +155,17 @@
    "me": false
   },
   {
-   "team": "Michigan Wolverines",
-   "abbr": "MICH",
+   "team": "Penn State Nittany Lions",
+   "abbr": "PSU",
    "w": 0,
-   "l": 1,
+   "l": 2,
+   "me": true
+  },
+  {
+   "team": "Minnesota Golden Gophers",
+   "abbr": "MINN",
+   "w": 0,
+   "l": 2,
    "me": false
   },
   {
@@ -179,7 +179,7 @@
    "team": "Northwestern Wildcats",
    "abbr": "NU",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -291,8 +291,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "63-115"
   },
   {
    "wk": "12",
@@ -301,7 +301,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "6:30 PM ET"
+   "time": "6:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -485,35 +486,31 @@
   }
  ],
  "scouting": {
-  "title": "Illinois Fighting Illini",
+  "title": "UT Martin Skyhawks",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 2:00 PM ET · State Farm Center"
+    "Wed, Dec 16 · 6:30 PM ET · Bryce Jordan Center"
    ],
    [
     "Record",
-    "9-1 · T-1st in Big Ten (1-0 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 2 in the AP Top 25"
+    "8-4 · T-2nd in OVC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 91-77 at Minnesota"
+    "W 83-67 at North Alabama"
    ],
    [
     "Streak",
-    "W7"
+    "W1"
    ],
    [
     "Offense",
-    "106.1 points per game (1st of 365)"
+    "85.8 points per game (39th of 365)"
    ],
    [
     "Defense",
-    "71.9 points allowed per game (177th of 365)"
+    "69.7 points allowed per game (124th of 365)"
    ]
   ],
   "keys": [],
@@ -526,27 +523,27 @@
  },
  "teamStats": [
   {
-   "v": "81.3",
+   "v": "79.6",
    "k": "Points per game",
-   "rank": 111,
+   "rank": 139,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "813 points in 10 games"
+   "d": "876 points in 11 games"
   },
   {
-   "v": "72.3",
+   "v": "76.2",
    "k": "Points allowed per game",
-   "rank": 187,
+   "rank": 266,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "723 allowed"
+   "d": "838 allowed"
   },
   {
-   "v": "+90",
+   "v": "+38",
    "k": "Point differential",
-   "rank": 133,
+   "rank": 209,
    "of": 365,
    "tie": true,
    "lowIsGood": false

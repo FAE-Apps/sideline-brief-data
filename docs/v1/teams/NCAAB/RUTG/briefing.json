@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "RUTG",
   "name": "Rutgers Scarlet Knights",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
+ "record": "6-4",
  "divisionPlace": "T-6th in Big Ten (1-1 conference)",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Seton Hall",
-  "opponentRecord": "9-1",
+  "week": "Game 11",
+  "opponent": "Saint Peter's",
+  "opponentRecord": "2-7",
   "home": true,
-  "kickoffISO": "2026-12-12T21:30:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "4:30 PM ET",
+  "kickoffISO": "2026-12-16T23:30:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "6:30 PM ET",
   "venue": "Jersey Mike’s Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 83-73 vs. Michigan",
-     "body": "Rutgers beat Michigan 83-73 at home (Wed, Dec 9). That puts them at 6-3, T-6th in Big Ten (1-1 conference).",
+     "tag": "new",
+     "title": "Loss, 64-67 vs. Seton Hall",
+     "body": "Rutgers lost to Seton Hall 64-67 at home (Sat, Dec 12). That puts them at 6-4, T-6th in Big Ten (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Seton Hall",
-     "body": "Game 10: vs. Seton Hall (9-1), Sat, Dec 12 at 4:30 PM ET, Jersey Mike’s Arena.",
+     "title": "Up next: vs. Saint Peter's",
+     "body": "Game 11: vs. Saint Peter's (2-7), Wed, Dec 16 at 6:30 PM ET, Jersey Mike’s Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men's Basketball Loses 67-64 Heart-Breaker, in Richard J. Codey Hardwood Classic",
+     "body": "From the Rutgers athletics site · Sat, Dec 12.",
+     "sources": [
+      {
+       "name": "Rutgers athletics",
+       "url": "https://scarletknights.com/news/2026/12/12/mens-basketball-mens-basketball-downed-late-by-seton-hall"
+      }
+     ],
+     "image": "https://scarletknights.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/DM2_9309.JPG",
+     "published": "2026-12-12T23:54:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -118,13 +132,6 @@
    "me": false
   },
   {
-   "team": "UCLA Bruins",
-   "abbr": "UCLA",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Michigan State Spartans",
    "abbr": "MSU",
    "w": 2,
@@ -134,6 +141,13 @@
   {
    "team": "Illinois Fighting Illini",
    "abbr": "ILL",
+   "w": 2,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "UCLA Bruins",
+   "abbr": "UCLA",
    "w": 1,
    "l": 0,
    "me": false
@@ -146,13 +160,6 @@
    "me": false
   },
   {
-   "team": "Rutgers Scarlet Knights",
-   "abbr": "RUTG",
-   "w": 1,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Iowa Hawkeyes",
    "abbr": "IOWA",
    "w": 1,
@@ -160,8 +167,15 @@
    "me": false
   },
   {
-   "team": "Ohio State Buckeyes",
-   "abbr": "OSU",
+   "team": "Rutgers Scarlet Knights",
+   "abbr": "RUTG",
+   "w": 1,
+   "l": 1,
+   "me": true
+  },
+  {
+   "team": "Michigan Wolverines",
+   "abbr": "MICH",
    "w": 1,
    "l": 1,
    "me": false
@@ -169,6 +183,13 @@
   {
    "team": "Wisconsin Badgers",
    "abbr": "WIS",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Ohio State Buckeyes",
+   "abbr": "OSU",
    "w": 1,
    "l": 1,
    "me": false
@@ -188,20 +209,6 @@
    "me": false
   },
   {
-   "team": "Penn State Nittany Lions",
-   "abbr": "PSU",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Minnesota Golden Gophers",
-   "abbr": "MINN",
-   "w": 0,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "Washington Huskies",
    "abbr": "WASH",
    "w": 0,
@@ -209,10 +216,17 @@
    "me": false
   },
   {
-   "team": "Michigan Wolverines",
-   "abbr": "MICH",
+   "team": "Penn State Nittany Lions",
+   "abbr": "PSU",
    "w": 0,
-   "l": 1,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Minnesota Golden Gophers",
+   "abbr": "MINN",
+   "w": 0,
+   "l": 2,
    "me": false
   },
   {
@@ -226,7 +240,7 @@
    "team": "Northwestern Wildcats",
    "abbr": "NU",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -328,8 +342,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 12",
-   "time": "4:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "64-67"
   },
   {
    "wk": "11",
@@ -338,7 +352,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 16",
-   "time": "6:30 PM ET"
+   "time": "6:30 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -531,31 +546,31 @@
   }
  ],
  "scouting": {
-  "title": "Seton Hall Pirates",
+  "title": "Saint Peter's Peacocks",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 4:30 PM ET · Jersey Mike’s Arena"
+    "Wed, Dec 16 · 6:30 PM ET · Jersey Mike’s Arena"
    ],
    [
     "Record",
-    "9-1 · 2nd in Big East by overall record"
+    "2-7 · T-1st in Metro (2-0 conference)"
    ],
    [
     "Last game",
-    "W 70-33 vs. NJIT"
+    "W 79-64 vs. Sacred Heart"
    ],
    [
     "Streak",
-    "W6"
+    "W2"
    ],
    [
     "Offense",
-    "74.5 points per game (244th of 365)"
+    "55.0 points per game (364th of 365)"
    ],
    [
     "Defense",
-    "60.2 points allowed per game (6th of 365)"
+    "65.4 points allowed per game (44th of 365)"
    ]
   ],
   "keys": [],
@@ -568,29 +583,29 @@
  },
  "teamStats": [
   {
-   "v": "85.1",
+   "v": "83.0",
    "k": "Points per game",
-   "rank": 51,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "766 points in 9 games"
-  },
-  {
-   "v": "73.0",
-   "k": "Points allowed per game",
-   "rank": 205,
+   "rank": 77,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "657 allowed"
+   "lowIsGood": false,
+   "d": "830 points in 10 games"
   },
   {
-   "v": "+109",
-   "k": "Point differential",
-   "rank": 109,
+   "v": "72.4",
+   "k": "Points allowed per game",
+   "rank": 186,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "724 allowed"
+  },
+  {
+   "v": "+106",
+   "k": "Point differential",
+   "rank": 113,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

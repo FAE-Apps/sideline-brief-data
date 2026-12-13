@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "ULM",
   "name": "UL Monroe Warhawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-10",
+ "record": "2-11",
  "divisionPlace": "T-2nd in Sun Belt (0-1 conference)",
- "streak": "L5",
+ "streak": "L6",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "No. 21 Ole Miss",
-  "opponentRecord": "8-1",
+  "week": "Game 14",
+  "opponent": "Louisiana",
+  "opponentRecord": "3-7",
   "home": false,
-  "kickoffISO": "2026-12-12T19:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Landers Center",
+  "kickoffISO": "2026-12-17T01:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Cajundome",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 75-80 vs. Georgia State",
-     "body": "UL Monroe lost to Georgia State 75-80 at home (Sat, Dec 5). That puts them at 2-10, T-2nd in Sun Belt (0-1 conference).",
+     "tag": "new",
+     "title": "Loss, 58-85 at Ole Miss",
+     "body": "UL Monroe lost to No. 21 Ole Miss 58-85 on the road (Sat, Dec 12). That puts them at 2-11, T-2nd in Sun Belt (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Ole Miss",
-     "body": "Game 13: at No. 21 Ole Miss (8-1), Sat, Dec 12 at 2:00 PM ET, Landers Center.",
+     "title": "Up next: at Louisiana",
+     "body": "Game 14: at Louisiana (3-7), Wed, Dec 16 at 8:00 PM ET, Cajundome.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Warhawks Drop 10 Triples in Contest vs. Ole Miss",
+     "body": "Anderson shot over 50% from three to post 18 points and lead the team.",
+     "sources": [
+      {
+       "name": "UL Monroe athletics",
+       "url": "https://ulmwarhawks.com/news/2026/12/12/mens-basketball-warhawks-drop-10-triples-in-contest-vs-ole-miss.aspx"
+      }
+     ],
+     "image": "https://ulmwarhawks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/CowherdRecap.png",
+     "published": "2026-12-12T21:20:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://ulmwarhawks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/ChamberlainPreview.png",
      "published": "2026-11-28T23:43:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Anderson Scores 27 Against Huskies",
-     "body": "The Warhawks dropped nine three-pointers in the contest.",
-     "sources": [
-      {
-       "name": "UL Monroe athletics",
-       "url": "https://ulmwarhawks.com/news/2026/11/24/mens-basketball-anderson-scores-27-against-huskies.aspx"
-      }
-     ],
-     "image": "https://ulmwarhawks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/HCURecap.png",
-     "published": "2026-11-25T03:31:00Z"
     }
    ]
   }
@@ -195,6 +195,13 @@
    "me": false
   },
   {
+   "team": "Louisiana Tech Bulldogs",
+   "abbr": "LT",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "App State Mountaineers",
    "abbr": "APP",
    "w": 0,
@@ -204,13 +211,6 @@
   {
    "team": "James Madison Dukes",
    "abbr": "JMU",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Louisiana Tech Bulldogs",
-   "abbr": "LT",
    "w": 0,
    "l": 0,
    "me": false
@@ -237,6 +237,13 @@
    "me": false
   },
   {
+   "team": "Troy Trojans",
+   "abbr": "TROY",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Southern Miss Golden Eagles",
    "abbr": "USM",
    "w": 0,
@@ -246,13 +253,6 @@
   {
    "team": "Georgia Southern Eagles",
    "abbr": "GASO",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Troy Trojans",
-   "abbr": "TROY",
    "w": 0,
    "l": 0,
    "me": false
@@ -400,8 +400,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "58-85"
   },
   {
    "wk": "14",
@@ -410,7 +410,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 16",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -564,35 +565,31 @@
   }
  ],
  "scouting": {
-  "title": "Ole Miss Rebels",
+  "title": "Louisiana Ragin' Cajuns",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 2:00 PM ET · Landers Center"
+    "Wed, Dec 16 · 8:00 PM ET · Cajundome"
    ],
    [
     "Record",
-    "8-1 · T-5th in SEC by overall record"
-   ],
-   [
-    "Ranking",
-    "No. 21 in the AP Top 25"
+    "3-7 · T-2nd in Sun Belt (0-0 conference)"
    ],
    [
     "Last game",
-    "W 93-72 vs. William & Mary"
+    "L 67-68 at Oral Roberts"
    ],
    [
     "Streak",
-    "W2"
+    "L1"
    ],
    [
     "Offense",
-    "83.4 points per game (73rd of 365)"
+    "63.7 points per game (349th of 365)"
    ],
    [
     "Defense",
-    "61.9 points allowed per game (13th of 365)"
+    "62.7 points allowed per game (18th of 365)"
    ]
   ],
   "keys": [],
@@ -605,27 +602,27 @@
  },
  "teamStats": [
   {
-   "v": "76.2",
+   "v": "74.8",
    "k": "Points per game",
-   "rank": 212,
+   "rank": 235,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "914 points in 12 games"
+   "d": "972 points in 13 games"
   },
   {
-   "v": "86.1",
+   "v": "86.0",
    "k": "Points allowed per game",
    "rank": 356,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1033 allowed"
+   "d": "1118 allowed"
   },
   {
-   "v": "-119",
+   "v": "-146",
    "k": "Point differential",
-   "rank": 342,
+   "rank": 347,
    "of": 365,
    "tie": false,
    "lowIsGood": false

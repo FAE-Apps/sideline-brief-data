@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "MASS",
   "name": "Massachusetts Minutemen",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-4",
- "divisionPlace": "T-4th in MAC (1-1 conference)",
- "streak": "W1",
+ "record": "5-5",
+ "divisionPlace": "11th in MAC (1-2 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Kent State",
-  "opponentRecord": "7-3",
-  "home": false,
-  "kickoffISO": "2026-12-13T00:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "7:00 PM ET",
-  "venue": "M.A.C. Center",
+  "week": "Game 11",
+  "opponent": "Stonehill",
+  "opponentRecord": "5-6",
+  "home": true,
+  "kickoffISO": "2026-12-19T18:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Mullins Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 77-74 vs. Western Michigan",
-     "body": "Massachusetts beat Western Michigan 77-74 at home (Wed, Dec 9). That puts them at 5-4, T-4th in MAC (1-1 conference).",
+     "tag": "new",
+     "title": "Loss, 71-75 at Kent State",
+     "body": "Massachusetts lost to Kent State 71-75 on the road (Sat, Dec 12). That puts them at 5-5, 11th in MAC (1-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Kent State",
-     "body": "Game 10: at Kent State (7-3), Sat, Dec 12 at 7:00 PM ET, M.A.C. Center.",
+     "title": "Up next: vs. Stonehill",
+     "body": "Game 11: vs. Stonehill (5-6), Sat, Dec 19 at 1:00 PM ET, Mullins Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "University of Massachusetts and Coach Frank Martin Announce Mutual Separation",
      "body": "AMHERST, Mass. – The University of Massachusetts Amherst and Frank Martin jointly announced today that they have mutually and amicably agreed to conclude his tenure as Head Men's Basketball Coach at the university.",
@@ -70,7 +70,7 @@
      "published": "2026-12-12T01:34:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Minutemen Hit the Road for Saturday Night MAC Matchup at Kent State",
      "body": "Coming off an exciting MAC win over Western Michigan, the Minutemen look to ride the momentum into a Saturday night showdown at Kent State. Opening tipoff is set for 7 p.m. on ESPN+. Dwayne Wimbley Jr. led UMass with a career-high 27 points in the 77-74 win over the Broncos Wednesday.",
@@ -134,7 +134,7 @@
   {
    "team": "Kent State Golden Flashes",
    "abbr": "KENT",
-   "w": 3,
+   "w": 4,
    "l": 0,
    "me": false
   },
@@ -146,17 +146,24 @@
    "me": false
   },
   {
-   "team": "Toledo Rockets",
-   "abbr": "TOL",
-   "w": 2,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Miami (OH) RedHawks",
    "abbr": "MOH",
    "w": 1,
    "l": 1,
+   "me": false
+  },
+  {
+   "team": "Western Michigan Broncos",
+   "abbr": "WMU",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Eastern Michigan Eagles",
+   "abbr": "EMU",
+   "w": 2,
+   "l": 2,
    "me": false
   },
   {
@@ -165,13 +172,6 @@
    "w": 1,
    "l": 1,
    "me": false
-  },
-  {
-   "team": "Massachusetts Minutemen",
-   "abbr": "MASS",
-   "w": 1,
-   "l": 1,
-   "me": true
   },
   {
    "team": "Bowling Green Falcons",
@@ -188,6 +188,13 @@
    "me": false
   },
   {
+   "team": "Toledo Rockets",
+   "abbr": "TOL",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Ball State Cardinals",
    "abbr": "BALL",
    "w": 1,
@@ -195,24 +202,17 @@
    "me": false
   },
   {
-   "team": "Western Michigan Broncos",
-   "abbr": "WMU",
+   "team": "Massachusetts Minutemen",
+   "abbr": "MASS",
    "w": 1,
    "l": 2,
-   "me": false
-  },
-  {
-   "team": "Eastern Michigan Eagles",
-   "abbr": "EMU",
-   "w": 1,
-   "l": 2,
-   "me": false
+   "me": true
   },
   {
    "team": "Central Michigan Chippewas",
    "abbr": "CMU",
    "w": 0,
-   "l": 3,
+   "l": 4,
    "me": false
   }
  ],
@@ -314,8 +314,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 12",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "71-75"
   },
   {
    "wk": "11",
@@ -324,7 +324,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 19",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -494,31 +495,31 @@
   }
  ],
  "scouting": {
-  "title": "Kent State Golden Flashes",
+  "title": "Stonehill Skyhawks",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 7:00 PM ET · M.A.C. Center"
+    "Sat, Dec 19 · 1:00 PM ET · Mullins Center"
    ],
    [
     "Record",
-    "7-3 · T-1st in MAC (3-0 conference)"
+    "5-6 · 5th in NEC by overall record"
    ],
    [
     "Last game",
-    "W 86-71 at Central Michigan"
+    "W 72-66 at UMass Lowell"
    ],
    [
     "Streak",
-    "W6"
+    "W2"
    ],
    [
     "Offense",
-    "77.9 points per game (175th of 365)"
+    "69.2 points per game (312th of 365)"
    ],
    [
     "Defense",
-    "68.0 points allowed per game (88th of 365)"
+    "73.0 points allowed per game (200th of 365)"
    ]
   ],
   "keys": [],
@@ -531,27 +532,27 @@
  },
  "teamStats": [
   {
-   "v": "68.8",
+   "v": "69.0",
    "k": "Points per game",
-   "rank": 315,
+   "rank": 313,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "619 points in 9 games"
+   "d": "690 points in 10 games"
   },
   {
-   "v": "68.0",
+   "v": "68.7",
    "k": "Points allowed per game",
-   "rank": 88,
+   "rank": 105,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "612 allowed"
+   "d": "687 allowed"
   },
   {
-   "v": "+7",
+   "v": "+3",
    "k": "Point differential",
-   "rank": 249,
+   "rank": 252,
    "of": 365,
    "tie": true,
    "lowIsGood": false

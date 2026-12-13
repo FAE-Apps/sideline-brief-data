@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "BU",
   "name": "Boston University Terriers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
+ "record": "8-4",
  "divisionPlace": "1st in Patriot by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Maine",
-  "opponentRecord": "5-8",
+  "week": "Game 13",
+  "opponent": "UMass Lowell",
+  "opponentRecord": "7-6",
   "home": false,
-  "kickoffISO": "2026-12-12T18:00:00Z",
-  "dateLabel": "Sat, Dec 12",
+  "kickoffISO": "2026-12-20T18:00:00Z",
+  "dateLabel": "Sun, Dec 20",
   "timeLabel": "1:00 PM ET",
-  "venue": "The Pit in Memorial Gymnasium",
+  "venue": "Costello Athletic Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 63-74 at Saint Joseph's",
-     "body": "Boston University lost to Saint Joseph's 63-74 on the road (Tue, Dec 8). That puts them at 7-4, 1st in Patriot by overall record.",
+     "tag": "new",
+     "title": "Win, 75-49 at Maine",
+     "body": "Boston University beat Maine 75-49 on the road (Sat, Dec 12). That puts them at 8-4, 1st in Patriot by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Maine",
-     "body": "Game 12: at Maine (5-8), Sat, Dec 12 at 1:00 PM ET, The Pit in Memorial Gymnasium.",
+     "title": "Up next: at UMass Lowell",
+     "body": "Game 13: at UMass Lowell (7-6), Sun, Dec 20 at 1:00 PM ET, Costello Athletic Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Terriers Overwhelm Black Bears in Orono, 75-49",
+     "body": "ORONO, Maine – Senior guard Kyrone Alexander led all scorers with 21 points while the Boston University men's basketball program utilized a stout defensive effort to take down Maine, 75-49, on Saturday afternoon at the Skip Chappelle Court at Memorial Gym.",
+     "sources": [
+      {
+       "name": "Boston University athletics",
+       "url": "https://goterriers.com/news/2026/12/12/mens-basketball-terriers-overwhelm-black-bears-in-orono-75-49"
+      }
+     ],
+     "image": "https://goterriers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/MBB_Maine_Recap.jpg",
+     "published": "2026-12-12T21:20:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -110,20 +124,6 @@
      ],
      "image": "https://goterriers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/huddle-unh2.jpg",
      "published": "2026-12-07T21:21:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men's Basketball Outlasts New Hampshire in 80-77 Thriller",
-     "body": "Senior Kyrone Alexander and junior Michelangelo Oberti combined for 43 points, including the Terriers' final 13, to lead the Boston University men's basketball team to a thrilling 80-77 victory over New Hampshire on Saturday at Case Gym.",
-     "sources": [
-      {
-       "name": "Boston University athletics",
-       "url": "https://goterriers.com/news/2026/12/5/mens-basketball-outlasts-new-hampshire-in-80-77-thriller"
-      }
-     ],
-     "image": "https://goterriers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/alexander-unh.jpg",
-     "published": "2026-12-06T00:49:00Z"
     }
    ]
   }
@@ -134,20 +134,13 @@
   {
    "team": "Boston University Terriers",
    "abbr": "BU",
-   "w": 7,
+   "w": 8,
    "l": 4,
    "me": true
   },
   {
    "team": "Lehigh Mountain Hawks",
    "abbr": "LEH",
-   "w": 6,
-   "l": 5,
-   "me": false
-  },
-  {
-   "team": "Colgate Raiders",
-   "abbr": "COLG",
    "w": 6,
    "l": 5,
    "me": false
@@ -162,6 +155,13 @@
   {
    "team": "Navy Midshipmen",
    "abbr": "NAVY",
+   "w": 6,
+   "l": 6,
+   "me": false
+  },
+  {
+   "team": "Colgate Raiders",
+   "abbr": "COLG",
    "w": 6,
    "l": 6,
    "me": false
@@ -320,8 +320,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "75-49"
   },
   {
    "wk": "13",
@@ -330,7 +330,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -479,31 +480,31 @@
   }
  ],
  "scouting": {
-  "title": "Maine Black Bears",
+  "title": "UMass Lowell River Hawks",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 1:00 PM ET · The Pit in Memorial Gymnasium"
+    "Sun, Dec 20 · 1:00 PM ET · Costello Athletic Center"
    ],
    [
     "Record",
-    "5-8 · T-5th in Am. East by overall record"
+    "7-6 · 2nd in Am. East by overall record"
    ],
    [
     "Last game",
-    "L 52-74 at DePaul"
+    "L 66-72 vs. Stonehill"
    ],
    [
     "Streak",
-    "L2"
+    "L1"
    ],
    [
     "Offense",
-    "68.1 points per game (323rd of 365)"
+    "71.2 points per game (288th of 365)"
    ],
    [
     "Defense",
-    "73.1 points allowed per game (207th of 365)"
+    "67.2 points allowed per game (71st of 365)"
    ]
   ],
   "keys": [],
@@ -518,27 +519,27 @@
   {
    "v": "75.0",
    "k": "Points per game",
-   "rank": 235,
+   "rank": 231,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "825 points in 11 games"
+   "d": "900 points in 12 games"
   },
   {
-   "v": "72.8",
+   "v": "70.8",
    "k": "Points allowed per game",
-   "rank": 199,
+   "rank": 153,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "801 allowed"
+   "d": "850 allowed"
   },
   {
-   "v": "+24",
+   "v": "+50",
    "k": "Point differential",
-   "rank": 228,
+   "rank": 194,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

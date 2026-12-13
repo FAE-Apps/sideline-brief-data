@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "TNTC",
   "name": "Tennessee Tech Golden Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-2",
+ "record": "10-3",
  "divisionPlace": "T-1st in SoCon (1-0 conference)",
- "streak": "W8",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "No. 13 Arizona",
-  "opponentRecord": "8-2",
+  "week": "Game 14",
+  "opponent": "The Citadel",
+  "opponentRecord": "5-6",
   "home": false,
-  "kickoffISO": "2026-12-12T19:30:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "2:30 PM ET",
-  "venue": "McKale Memorial Center",
+  "kickoffISO": "2026-12-19T18:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "1:00 PM ET",
+  "venue": "McAlister Field House",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 120-65 vs. Welch",
-     "body": "Tennessee Tech beat Welch 120-65 at home (Mon, Dec 7). That puts them at 10-2, T-1st in SoCon (1-0 conference).",
+     "tag": "new",
+     "title": "Loss, 101-132 at Arizona",
+     "body": "Tennessee Tech lost to No. 13 Arizona 101-132 on the road (Sat, Dec 12). That puts them at 10-3, T-1st in SoCon (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Arizona",
-     "body": "Game 13: at No. 13 Arizona (8-2), Sat, Dec 12 at 2:30 PM ET, McKale Memorial Center.",
+     "title": "Up next: at The Citadel",
+     "body": "Game 14: at The Citadel (5-6), Sat, Dec 19 at 1:00 PM ET, McAlister Field House.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,18 +57,18 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Tennessee Tech Golden Eagles",
-   "abbr": "TNTC",
-   "w": 1,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "Furman Paladins",
    "abbr": "FUR",
    "w": 1,
    "l": 0,
    "me": false
+  },
+  {
+   "team": "Tennessee Tech Golden Eagles",
+   "abbr": "TNTC",
+   "w": 1,
+   "l": 0,
+   "me": true
   },
   {
    "team": "East Tennessee State Buccaneers",
@@ -99,17 +99,17 @@
    "me": false
   },
   {
-   "team": "Samford Bulldogs",
-   "abbr": "SAM",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Chattanooga Mocs",
    "abbr": "UTC",
    "w": 0,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Samford Bulldogs",
+   "abbr": "SAM",
+   "w": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -262,8 +262,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 12",
-   "time": "2:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "101-132"
   },
   {
    "wk": "14",
@@ -272,7 +272,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -422,35 +423,31 @@
   }
  ],
  "scouting": {
-  "title": "Arizona Wildcats",
+  "title": "The Citadel Bulldogs",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 2:30 PM ET · McKale Memorial Center"
+    "Sat, Dec 19 · 1:00 PM ET · McAlister Field House"
    ],
    [
     "Record",
-    "8-2 · T-5th in Big 12 by overall record"
-   ],
-   [
-    "Ranking",
-    "No. 13 in the AP Top 25"
+    "5-6 · T-7th in SoCon (0-1 conference)"
    ],
    [
     "Last game",
-    "L 62-64 at St. John's"
+    "L 62-71 at Georgia Tech"
    ],
    [
     "Streak",
-    "L1"
+    "L4"
    ],
    [
     "Offense",
-    "85.7 points per game (40th of 365)"
+    "76.0 points per game (211th of 365)"
    ],
    [
     "Defense",
-    "72.4 points allowed per game (189th of 365)"
+    "70.9 points allowed per game (158th of 365)"
    ]
   ],
   "keys": [],
@@ -463,27 +460,27 @@
  },
  "teamStats": [
   {
-   "v": "99.3",
+   "v": "99.5",
    "k": "Points per game",
    "rank": 2,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1192 points in 12 games"
+   "d": "1293 points in 13 games"
   },
   {
-   "v": "77.8",
+   "v": "82.0",
    "k": "Points allowed per game",
-   "rank": 299,
+   "rank": 342,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "934 allowed"
+   "d": "1066 allowed"
   },
   {
-   "v": "+258",
+   "v": "+227",
    "k": "Point differential",
-   "rank": 7,
+   "rank": 14,
    "of": 365,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "STMN",
   "name": "St. Thomas-Minnesota Tommies",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-7",
- "divisionPlace": "T-5th in Summit by overall record",
- "streak": "W1",
+ "record": "8-7",
+ "divisionPlace": "4th in Summit by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Arkansas State",
-  "opponentRecord": "9-2",
+  "week": "Game 16",
+  "opponent": "UC San Diego",
+  "opponentRecord": "4-5",
   "home": true,
-  "kickoffISO": "2026-12-12T20:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "3:00 PM ET",
+  "kickoffISO": "2026-12-16T01:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "8:00 PM ET",
   "venue": "Lee & Penny Anderson Arena",
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Win, 82-75 vs. UNC Asheville",
-     "body": "St. Thomas-Minnesota beat UNC Asheville 82-75 at home (Thu, Dec 10). That puts them at 7-7, T-5th in Summit by overall record.",
+     "title": "Win, 96-84 vs. Arkansas State",
+     "body": "St. Thomas-Minnesota beat Arkansas State 96-84 at home (Sat, Dec 12). That puts them at 8-7, 4th in Summit by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Arkansas State",
-     "body": "Game 15: vs. Arkansas State (9-2), Sat, Dec 12 at 3:00 PM ET, Lee & Penny Anderson Arena.",
+     "title": "Up next: vs. UC San Diego",
+     "body": "Game 16: vs. UC San Diego (4-5), Tue, Dec 15 at 8:00 PM ET, Lee & Penny Anderson Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Tommies limit nation’s second-leading rebounders in 96-84 win",
+     "body": "St. Thomas (8-7) shot 53.4 percent overall behind 16 3-pointers for Saturday win over Arkansas State (9-3)",
+     "sources": [
+      {
+       "name": "St. Thomas-Minnesota athletics",
+       "url": "https://tommiesports.com/news/2026/12/12/mens-basketball-tommies-limit-nations-second-leading-rebounders-in-96-84-win"
+      }
+     ],
+     "image": "https://tommiesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/IMG_20261212_174942__12_.jpg",
+     "published": "2026-12-12T23:50:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://tommiesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/Team_20261203_MBB_vsNCU_69.jpg",
      "published": "2026-12-09T15:23:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Lorenz records third 20-point game as Tommies fall at Bison, 79-69",
-     "body": "Bucknell shoots 55.8 percent to St. Thomas' 44.2",
-     "sources": [
-      {
-       "name": "St. Thomas-Minnesota athletics",
-       "url": "https://tommiesports.com/news/2026/12/5/mens-basketball-lorenz-records-third-20-point-game-as-tommies-fall-at-bison-79-69"
-      }
-     ],
-     "image": "https://tommiesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/Lorenz_20261114_MBB_atArmy_125.jpg",
-     "published": "2026-12-05T21:42:00Z"
     }
    ]
   }
@@ -106,7 +106,14 @@
   {
    "team": "South Dakota State Jackrabbits",
    "abbr": "SDST",
-   "w": 7,
+   "w": 8,
+   "l": 4,
+   "me": false
+  },
+  {
+   "team": "Oral Roberts Golden Eagles",
+   "abbr": "ORU",
+   "w": 6,
    "l": 4,
    "me": false
   },
@@ -118,16 +125,23 @@
    "me": false
   },
   {
-   "team": "Oral Roberts Golden Eagles",
-   "abbr": "ORU",
-   "w": 5,
-   "l": 4,
-   "me": false
+   "team": "St. Thomas-Minnesota Tommies",
+   "abbr": "STMN",
+   "w": 8,
+   "l": 7,
+   "me": true
   },
   {
    "team": "Kansas City Roos",
    "abbr": "KC",
    "w": 7,
+   "l": 7,
+   "me": false
+  },
+  {
+   "team": "Omaha Mavericks",
+   "abbr": "OMA",
+   "w": 6,
    "l": 6,
    "me": false
   },
@@ -135,21 +149,7 @@
    "team": "South Dakota Coyotes",
    "abbr": "SDAK",
    "w": 7,
-   "l": 7,
-   "me": false
-  },
-  {
-   "team": "St. Thomas-Minnesota Tommies",
-   "abbr": "STMN",
-   "w": 7,
-   "l": 7,
-   "me": true
-  },
-  {
-   "team": "Omaha Mavericks",
-   "abbr": "OMA",
-   "w": 6,
-   "l": 6,
+   "l": 8,
    "me": false
   },
   {
@@ -308,8 +308,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "96-84"
   },
   {
    "wk": "16",
@@ -318,7 +318,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 15",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -464,31 +465,31 @@
   }
  ],
  "scouting": {
-  "title": "Arkansas State Red Wolves",
+  "title": "UC San Diego Tritons",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 3:00 PM ET · Lee & Penny Anderson Arena"
+    "Tue, Dec 15 · 8:00 PM ET · Lee & Penny Anderson Arena"
    ],
    [
     "Record",
-    "9-2 · T-2nd in Sun Belt (0-0 conference)"
+    "4-5 · T-9th in Big West (0-2 conference)"
    ],
    [
     "Last game",
-    "W 88-77 vs. Little Rock"
+    "L 57-77 at UC Irvine"
    ],
    [
     "Streak",
-    "W8"
+    "L2"
    ],
    [
     "Offense",
-    "92.5 points per game (7th of 365)"
+    "80.1 points per game (131st of 365)"
    ],
    [
     "Defense",
-    "83.5 points allowed per game (347th of 365)"
+    "85.2 points allowed per game (354th of 365)"
    ]
   ],
   "keys": [],
@@ -501,27 +502,27 @@
  },
  "teamStats": [
   {
-   "v": "82.8",
+   "v": "83.7",
    "k": "Points per game",
-   "rank": 91,
+   "rank": 68,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1159 points in 14 games"
+   "d": "1255 points in 15 games"
   },
   {
-   "v": "73.5",
+   "v": "74.2",
    "k": "Points allowed per game",
-   "rank": 212,
+   "rank": 227,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "1029 allowed"
+   "d": "1113 allowed"
   },
   {
-   "v": "+130",
+   "v": "+142",
    "k": "Point differential",
-   "rank": 85,
+   "rank": 78,
    "of": 365,
    "tie": false,
    "lowIsGood": false

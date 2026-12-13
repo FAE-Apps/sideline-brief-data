@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "WSU",
   "name": "Washington State Cougars",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-8",
+ "record": "5-8",
  "divisionPlace": "9th in Pac-12 by overall record",
- "streak": "L4",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "UNLV",
-  "opponentRecord": "6-4",
-  "home": false,
-  "kickoffISO": "2026-12-12T20:45:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "3:45 PM ET",
-  "venue": "Lee's Family Forum",
-  "note": "Neutral site"
+  "week": "Game 14",
+  "opponent": "Seattle U",
+  "opponentRecord": "7-3",
+  "home": true,
+  "kickoffISO": "2026-12-20T00:30:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "7:30 PM ET",
+  "venue": "Climate Pledge Arena",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 75-76 at Weber State",
-     "body": "Washington State lost to Weber State 75-76 on the road (Wed, Dec 9). That puts them at 4-8, 9th in Pac-12 by overall record.",
+     "tag": "new",
+     "title": "Win, 72-66 vs. UNLV",
+     "body": "Washington State beat UNLV 72-66 on a neutral site (Sat, Dec 12). That puts them at 5-8, 9th in Pac-12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. UNLV",
-     "body": "Game 13: vs. UNLV (6-4), Sat, Dec 12 at 3:45 PM ET, Lee's Family Forum.",
+     "title": "Up next: vs. Seattle U",
+     "body": "Game 14: vs. Seattle U (7-3), Sat, Dec 19 at 7:30 PM ET, Climate Pledge Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -85,8 +85,8 @@
    "me": false
   },
   {
-   "team": "Fresno State Bulldogs",
-   "abbr": "FRES",
+   "team": "Boise State Broncos",
+   "abbr": "BOIS",
    "w": 8,
    "l": 3,
    "me": false
@@ -99,13 +99,6 @@
    "me": false
   },
   {
-   "team": "Boise State Broncos",
-   "abbr": "BOIS",
-   "w": 7,
-   "l": 3,
-   "me": false
-  },
-  {
    "team": "Colorado State Rams",
    "abbr": "CSU",
    "w": 8,
@@ -113,9 +106,16 @@
    "me": false
   },
   {
+   "team": "Fresno State Bulldogs",
+   "abbr": "FRES",
+   "w": 8,
+   "l": 4,
+   "me": false
+  },
+  {
    "team": "Washington State Cougars",
    "abbr": "WSU",
-   "w": 4,
+   "w": 5,
    "l": 8,
    "me": true
   }
@@ -248,8 +248,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 12",
-   "time": "3:45 PM ET",
-   "next": true
+   "result": "W",
+   "score": "72-66"
   },
   {
    "wk": "14",
@@ -258,7 +258,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -407,31 +408,31 @@
   }
  ],
  "scouting": {
-  "title": "UNLV Rebels",
+  "title": "Seattle U Redhawks",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 3:45 PM ET · Lee's Family Forum"
+    "Sat, Dec 19 · 7:30 PM ET · Climate Pledge Arena"
    ],
    [
     "Record",
-    "6-4 · T-7th in Mountain West by overall record"
+    "7-3 · 3rd in WCC by overall record"
    ],
    [
     "Last game",
-    "L 62-87 at San Diego State"
+    "W 73-62 at San José State"
    ],
    [
     "Streak",
-    "L1"
+    "W2"
    ],
    [
     "Offense",
-    "78.9 points per game (154th of 365)"
+    "77.9 points per game (172nd of 365)"
    ],
    [
     "Defense",
-    "78.3 points allowed per game (302nd of 365)"
+    "65.4 points allowed per game (42nd of 365)"
    ]
   ],
   "keys": [],
@@ -444,27 +445,27 @@
  },
  "teamStats": [
   {
-   "v": "77.5",
+   "v": "77.1",
    "k": "Points per game",
-   "rank": 184,
+   "rank": 193,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "930 points in 12 games"
+   "d": "1002 points in 13 games"
   },
   {
-   "v": "77.0",
+   "v": "76.2",
    "k": "Points allowed per game",
-   "rank": 282,
+   "rank": 265,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "924 allowed"
+   "d": "990 allowed"
   },
   {
-   "v": "+6",
+   "v": "+12",
    "k": "Point differential",
-   "rank": 252,
+   "rank": 240,
    "of": 365,
    "tie": true,
    "lowIsGood": false

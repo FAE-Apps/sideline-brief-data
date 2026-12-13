@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T08:22:03Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 3:22 AM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "HOF",
   "name": "Hofstra Pride",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-7",
- "divisionPlace": "T-10th in CAA by overall record",
- "streak": "W1",
+ "record": "4-8",
+ "divisionPlace": "11th in CAA by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Quinnipiac",
-  "opponentRecord": "3-7",
-  "home": false,
-  "kickoffISO": "2026-12-12T19:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "2:00 PM ET",
-  "venue": "M&T Bank Arena",
+  "week": "Game 13",
+  "opponent": "Bucknell",
+  "opponentRecord": "3-9",
+  "home": true,
+  "kickoffISO": "2026-12-22T00:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "7:00 PM ET",
+  "venue": "David S. Mack Sports and Exhibition Complex",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 69-59 at Columbia",
-     "body": "Hofstra beat Columbia 69-59 on the road (Tue, Dec 8). That puts them at 4-7, T-10th in CAA by overall record.",
+     "tag": "new",
+     "title": "Loss, 63-66 at Quinnipiac",
+     "body": "Hofstra lost to Quinnipiac 63-66 on the road (Sat, Dec 12). That puts them at 4-8, 11th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Quinnipiac",
-     "body": "Game 12: at Quinnipiac (3-7), Sat, Dec 12 at 2:00 PM ET, M&T Bank Arena.",
+     "title": "Up next: vs. Bucknell",
+     "body": "Game 13: vs. Bucknell (3-9), Mon, Dec 21 at 7:00 PM ET, David S. Mack Sports and Exhibition Complex.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Hofstra Rallies In Second Half But Comes Up Short In Loss At Quinnipiac",
+     "body": "From the Hofstra athletics site · Sat, Dec 12.",
+     "sources": [
+      {
+       "name": "Hofstra athletics",
+       "url": "https://gohofstra.com/news/2026/12/12/mens-basketball-hofstra-rallies-in-second-half-but-comes-up-short-in-loss-at-quinnipiac.aspx"
+      }
+     ],
+     "image": "https://gohofstra.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/IMGC0716.JPG",
+     "published": "2026-12-12T22:04:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -96,20 +110,6 @@
      ],
      "image": "https://gohofstra.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/IMG_1695.jpeg",
      "published": "2026-12-07T16:11:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Lopez Leads Hofstra With 15 Points In Loss At No. 17 LSU",
-     "body": "Baton Rouge, LA - Carlos Lopez scored 15 points off the bench and recorded a career-high three steals, but the Hofstra men's basketball team fell to No. 17 LSU, 86-63, Saturday afternoon at the Pete Maravich Assembly Center. Hofstra dropped to 3-7, while LSU improved to 10-0.",
-     "sources": [
-      {
-       "name": "Hofstra athletics",
-       "url": "https://gohofstra.com/news/2026/12/5/mens-basketball-lopez-leads-hofstra-with-15-points-in-loss-at-no-17-lsu.aspx"
-      }
-     ],
-     "image": "https://gohofstra.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/3bded1a6-f909-475e-a610-0bdd948874a8_VgZmc.jpg",
-     "published": "2026-12-05T21:37:00Z"
     }
    ]
   }
@@ -120,27 +120,27 @@
   {
    "team": "UNC Wilmington Seahawks",
    "abbr": "UNCW",
-   "w": 10,
+   "w": 11,
    "l": 1,
    "me": false
   },
   {
    "team": "Stony Brook Seawolves",
    "abbr": "STBK",
-   "w": 8,
+   "w": 9,
    "l": 2,
-   "me": false
-  },
-  {
-   "team": "North Carolina A&T Aggies",
-   "abbr": "NCAT",
-   "w": 7,
-   "l": 3,
    "me": false
   },
   {
    "team": "Charleston Cougars",
    "abbr": "COFC",
+   "w": 7,
+   "l": 4,
+   "me": false
+  },
+  {
+   "team": "North Carolina A&T Aggies",
+   "abbr": "NCAT",
    "w": 7,
    "l": 4,
    "me": false
@@ -160,10 +160,17 @@
    "me": false
   },
   {
+   "team": "Campbell Fighting Camels",
+   "abbr": "CAM",
+   "w": 5,
+   "l": 6,
+   "me": false
+  },
+  {
    "team": "Elon Phoenix",
    "abbr": "ELON",
    "w": 5,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
@@ -171,13 +178,6 @@
    "abbr": "DREX",
    "w": 4,
    "l": 5,
-   "me": false
-  },
-  {
-   "team": "Campbell Fighting Camels",
-   "abbr": "CAM",
-   "w": 4,
-   "l": 6,
    "me": false
   },
   {
@@ -191,13 +191,13 @@
    "team": "Hofstra Pride",
    "abbr": "HOF",
    "w": 4,
-   "l": 7,
+   "l": 8,
    "me": true
   },
   {
    "team": "Hampton Pirates",
    "abbr": "HAMP",
-   "w": 1,
+   "w": 2,
    "l": 9,
    "me": false
   },
@@ -327,8 +327,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "63-66"
   },
   {
    "wk": "13",
@@ -337,7 +337,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -493,31 +494,31 @@
   }
  ],
  "scouting": {
-  "title": "Quinnipiac Bobcats",
+  "title": "Bucknell Bison",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 2:00 PM ET · M&T Bank Arena"
+    "Mon, Dec 21 · 7:00 PM ET · David S. Mack Sports and Exhibition Complex"
    ],
    [
     "Record",
-    "3-7 · T-10th in Metro (0-2 conference)"
+    "3-9 · 9th in Patriot by overall record"
    ],
    [
     "Last game",
-    "L 78-99 vs. Siena"
+    "W 51-49 at UMBC"
    ],
    [
     "Streak",
-    "L3"
+    "W2"
    ],
    [
     "Offense",
-    "70.9 points per game (292nd of 365)"
+    "66.5 points per game (335th of 365)"
    ],
    [
     "Defense",
-    "74.8 points allowed per game (242nd of 365)"
+    "79.4 points allowed per game (320th of 365)"
    ]
   ],
   "keys": [],
@@ -530,29 +531,29 @@
  },
  "teamStats": [
   {
-   "v": "66.7",
+   "v": "66.4",
    "k": "Points per game",
-   "rank": 333,
+   "rank": 336,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "734 points in 11 games"
+   "d": "797 points in 12 games"
   },
   {
-   "v": "69.7",
+   "v": "69.4",
    "k": "Points allowed per game",
-   "rank": 124,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "767 allowed"
-  },
-  {
-   "v": "-33",
-   "k": "Point differential",
-   "rank": 289,
+   "rank": 119,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "833 allowed"
+  },
+  {
+   "v": "-36",
+   "k": "Point differential",
+   "rank": 290,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

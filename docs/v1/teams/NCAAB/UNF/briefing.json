@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "UNF",
   "name": "North Florida Ospreys",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-5",
+ "record": "7-5",
  "divisionPlace": "1st in ASUN by overall record",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "South Dakota",
-  "opponentRecord": "7-7",
-  "home": false,
-  "kickoffISO": "2026-12-12T19:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Sanford Coyote Sports Center",
+  "week": "Game 13",
+  "opponent": "Charleston Southern",
+  "opponentRecord": "6-6",
+  "home": true,
+  "kickoffISO": "2026-12-17T00:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "7:00 PM ET",
+  "venue": "UNF Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 85-75 vs. Florida Polytechnic",
-     "body": "North Florida beat Florida Polytechnic 85-75 at home (Sat, Dec 5). That puts them at 6-5, 1st in ASUN by overall record.",
+     "tag": "new",
+     "title": "Win, 89-82 at South Dakota",
+     "body": "North Florida beat South Dakota 89-82 on the road (Sat, Dec 12). That puts them at 7-5, 1st in ASUN by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at South Dakota",
-     "body": "Game 12: at South Dakota (7-7), Sat, Dec 12 at 2:00 PM ET, Sanford Coyote Sports Center.",
+     "title": "Up next: vs. Charleston Southern",
+     "body": "Game 13: vs. Charleston Southern (6-6), Wed, Dec 16 at 7:00 PM ET, UNF Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Jackson Scores 27 Points, Men's Basketball Defeats South Dakota, 89-82",
+     "body": "Junior guard Kent Jackson poured in a season-high 27 points to lead four Ospreys in double figures and propel University of North Florida Men's Basketball past South Dakota, 89-82, at Sanford Coyote Sports Center in Vermillion, S.D.",
+     "sources": [
+      {
+       "name": "North Florida athletics",
+       "url": "https://unfospreys.com/news/2026/12/12/jackson-scores-27-points-mens-basketball-defeats-south-dakota-89-82"
+      }
+     ],
+     "image": "https://unfospreys.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/IMG_1549_RXa3N.jpg",
+     "published": "2026-12-12T22:45:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://unfospreys.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/21/QN106416_GSmv0.jpg",
      "published": "2026-11-21T22:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "University Of North Florida Athletics Reveals 2027 Hall of Fame Class",
-     "body": "North Florida Athletics has announced its 2027 Hall of Fame Class, featuring five individuals and one team whose accomplishments span multiple eras of Osprey Athletics.",
-     "sources": [
-      {
-       "name": "North Florida athletics",
-       "url": "https://unfospreys.com/news/2026/11/19/general-north-florida-athletics-reveals-2027-hall-of-fame-class"
-      }
-     ],
-     "image": "https://unfospreys.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/19/UNF_HALL_OF_FAME.jpg",
-     "published": "2026-11-19T18:00:00Z"
     }
    ]
   }
@@ -176,7 +176,7 @@
   {
    "team": "North Florida Ospreys",
    "abbr": "UNF",
-   "w": 6,
+   "w": 7,
    "l": 5,
    "me": true
   },
@@ -216,17 +216,17 @@
    "me": false
   },
   {
+   "team": "Jacksonville Dolphins",
+   "abbr": "JAX",
+   "w": 4,
+   "l": 8,
+   "me": false
+  },
+  {
    "team": "Stetson Hatters",
    "abbr": "STET",
    "w": 3,
    "l": 7,
-   "me": false
-  },
-  {
-   "team": "Jacksonville Dolphins",
-   "abbr": "JAX",
-   "w": 3,
-   "l": 8,
    "me": false
   }
  ],
@@ -348,8 +348,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "89-82"
   },
   {
    "wk": "13",
@@ -358,7 +358,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -517,19 +518,19 @@
   }
  ],
  "scouting": {
-  "title": "South Dakota Coyotes",
+  "title": "Charleston Southern Buccaneers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 2:00 PM ET · Sanford Coyote Sports Center"
+    "Wed, Dec 16 · 7:00 PM ET · UNF Arena"
    ],
    [
     "Record",
-    "7-7 · T-5th in Summit by overall record"
+    "6-6 · 3rd in Big South by overall record"
    ],
    [
     "Last game",
-    "W 65-58 at Montana"
+    "W 112-76 vs. Warren Wilson"
    ],
    [
     "Streak",
@@ -537,11 +538,11 @@
    ],
    [
     "Offense",
-    "77.3 points per game (190th of 365)"
+    "77.1 points per game (192nd of 365)"
    ],
    [
     "Defense",
-    "71.6 points allowed per game (173rd of 365)"
+    "74.2 points allowed per game (223rd of 365)"
    ]
   ],
   "keys": [],
@@ -554,29 +555,29 @@
  },
  "teamStats": [
   {
-   "v": "78.8",
+   "v": "79.7",
    "k": "Points per game",
-   "rank": 155,
+   "rank": 138,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "867 points in 11 games"
+   "d": "956 points in 12 games"
   },
   {
-   "v": "79.9",
+   "v": "80.1",
    "k": "Points allowed per game",
-   "rank": 323,
+   "rank": 328,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "879 allowed"
+   "d": "961 allowed"
   },
   {
-   "v": "-12",
+   "v": "-5",
    "k": "Point differential",
-   "rank": 270,
+   "rank": 264,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

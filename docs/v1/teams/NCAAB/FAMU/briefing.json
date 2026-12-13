@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "FAMU",
   "name": "Florida A&M Rattlers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "0-10",
+ "record": "0-11",
  "divisionPlace": "T-9th in SWAC by overall record",
- "streak": "L10",
+ "streak": "L11",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Tulsa",
-  "opponentRecord": "7-3",
+  "week": "Game 12",
+  "opponent": "Saint Louis",
+  "opponentRecord": "7-4",
   "home": false,
-  "kickoffISO": "2026-12-12T20:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "3:00 PM ET",
-  "venue": "Reynolds Center",
+  "kickoffISO": "2026-12-16T01:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Chaifetz Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 56-93 vs. Tennessee State",
-     "body": "Florida A&M lost to Tennessee State 56-93 on a neutral site (Sat, Dec 5). That puts them at 0-10, T-9th in SWAC by overall record.",
+     "tag": "new",
+     "title": "Loss, 64-85 at Tulsa",
+     "body": "Florida A&M lost to Tulsa 64-85 on the road (Sat, Dec 12). That puts them at 0-11, T-9th in SWAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Tulsa",
-     "body": "Game 11: at Tulsa (7-3), Sat, Dec 12 at 3:00 PM ET, Reynolds Center.",
+     "title": "Up next: at Saint Louis",
+     "body": "Game 12: at Saint Louis (7-4), Tue, Dec 15 at 8:00 PM ET, Chaifetz Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Williford Drops 30 for Rattlers at Tulsa",
+     "body": "Daisean Williford scored a career-high 30 points, but Florida A&M couldn't keep up with Tulsa's three-point shooting in an 85-64 loss Saturday afternoon at the Donald W. Reynolds Center in Oklahoma.",
+     "sources": [
+      {
+       "name": "Florida A&M athletics",
+       "url": "https://famuathletics.com/news/2026/12/12/mens-basketball-williford-drops-30-for-rattlers-at-tulsa.aspx"
+      }
+     ],
+     "image": "https://famuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/Williford_Kennesaw_Stare.jpg",
+     "published": "2026-12-12T22:37:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://famuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/Basketball_Drive_USA_2026_27.jpg",
      "published": "2026-11-25T04:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men’s Hoops Falls at UTSA",
-     "body": "Daisean Williford scored a season-high 29 points, 22 of them in the second half, but Florida A&M could not finish a comeback and fell 98-78 to UTSA on Wednesday night at the Convocation Center in San Antonio, Texas.",
-     "sources": [
-      {
-       "name": "Florida A&M athletics",
-       "url": "https://famuathletics.com/news/2026/11/18/mens-basketball-mens-hoops-falls-at-utsa.aspx"
-      }
-     ],
-     "image": "https://famuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/18/Martino_UTEP_2026.jpg",
-     "published": "2026-11-19T04:35:00Z"
     }
    ]
   }
@@ -216,15 +216,15 @@
    "me": false
   },
   {
-   "team": "Texas Southern Tigers",
-   "abbr": "TXSO",
+   "team": "Bethune-Cookman Wildcats",
+   "abbr": "BCU",
    "w": 1,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
-   "team": "Bethune-Cookman Wildcats",
-   "abbr": "BCU",
+   "team": "Texas Southern Tigers",
+   "abbr": "TXSO",
    "w": 1,
    "l": 9,
    "me": false
@@ -247,14 +247,14 @@
    "team": "Arkansas-Pine Bluff Golden Lions",
    "abbr": "UAPB",
    "w": 0,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
    "team": "Florida A&M Rattlers",
    "abbr": "FAMU",
    "w": 0,
-   "l": 10,
+   "l": 11,
    "me": true
   }
  ],
@@ -366,8 +366,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "64-85"
   },
   {
    "wk": "12",
@@ -376,7 +376,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -547,19 +548,19 @@
   }
  ],
  "scouting": {
-  "title": "Tulsa Golden Hurricane",
+  "title": "Saint Louis Billikens",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 3:00 PM ET · Reynolds Center"
+    "Tue, Dec 15 · 8:00 PM ET · Chaifetz Arena"
    ],
    [
     "Record",
-    "7-3 · T-4th in American by overall record"
+    "7-4 · 11th in A-10 by overall record"
    ],
    [
     "Last game",
-    "W 75-50 at Missouri State"
+    "W 86-84 vs. DePaul"
    ],
    [
     "Streak",
@@ -567,11 +568,11 @@
    ],
    [
     "Offense",
-    "83.5 points per game (71st of 365)"
+    "88.6 points per game (19th of 365)"
    ],
    [
     "Defense",
-    "63.2 points allowed per game (23rd of 365)"
+    "76.5 points allowed per game (274th of 365)"
    ]
   ],
   "keys": [],
@@ -584,27 +585,27 @@
  },
  "teamStats": [
   {
-   "v": "61.0",
+   "v": "61.3",
    "k": "Points per game",
-   "rank": 360,
+   "rank": 361,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "610 points in 10 games"
+   "d": "674 points in 11 games"
   },
   {
    "v": "85.1",
    "k": "Points allowed per game",
-   "rank": 352,
+   "rank": 353,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "851 allowed"
+   "d": "936 allowed"
   },
   {
-   "v": "-241",
+   "v": "-262",
    "k": "Point differential",
-   "rank": 362,
+   "rank": 363,
    "of": 365,
    "tie": false,
    "lowIsGood": false

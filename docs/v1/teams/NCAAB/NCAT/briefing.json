@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "NCAT",
   "name": "North Carolina A&T Aggies",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
- "divisionPlace": "3rd in CAA by overall record",
- "streak": "L1",
+ "record": "7-4",
+ "divisionPlace": "T-3rd in CAA by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Furman",
-  "opponentRecord": "9-2",
+  "week": "Game 12",
+  "opponent": "Howard",
+  "opponentRecord": "6-5",
   "home": false,
-  "kickoffISO": "2026-12-12T21:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Timmons Arena",
+  "kickoffISO": "2026-12-18T01:00:00Z",
+  "dateLabel": "Thu, Dec 17",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Burr Gymnasium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 65-78 vs. James Madison",
-     "body": "North Carolina A&T lost to James Madison 65-78 at home (Wed, Dec 9). That puts them at 7-3, 3rd in CAA by overall record.",
+     "tag": "new",
+     "title": "Loss, 76-91 at Furman",
+     "body": "North Carolina A&T lost to Furman 76-91 on the road (Sat, Dec 12). That puts them at 7-4, T-3rd in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Furman",
-     "body": "Game 11: at Furman (9-2), Sat, Dec 12 at 4:00 PM ET, Timmons Arena.",
+     "title": "Up next: at Howard",
+     "body": "Game 12: at Howard (6-5), Thu, Dec 17 at 8:00 PM ET, Burr Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -106,23 +106,16 @@
   {
    "team": "UNC Wilmington Seahawks",
    "abbr": "UNCW",
-   "w": 10,
+   "w": 11,
    "l": 1,
    "me": false
   },
   {
    "team": "Stony Brook Seawolves",
    "abbr": "STBK",
-   "w": 8,
+   "w": 9,
    "l": 2,
    "me": false
-  },
-  {
-   "team": "North Carolina A&T Aggies",
-   "abbr": "NCAT",
-   "w": 7,
-   "l": 3,
-   "me": true
   },
   {
    "team": "Charleston Cougars",
@@ -130,6 +123,13 @@
    "w": 7,
    "l": 4,
    "me": false
+  },
+  {
+   "team": "North Carolina A&T Aggies",
+   "abbr": "NCAT",
+   "w": 7,
+   "l": 4,
+   "me": true
   },
   {
    "team": "Towson Tigers",
@@ -146,10 +146,17 @@
    "me": false
   },
   {
+   "team": "Campbell Fighting Camels",
+   "abbr": "CAM",
+   "w": 5,
+   "l": 6,
+   "me": false
+  },
+  {
    "team": "Elon Phoenix",
    "abbr": "ELON",
    "w": 5,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
@@ -157,13 +164,6 @@
    "abbr": "DREX",
    "w": 4,
    "l": 5,
-   "me": false
-  },
-  {
-   "team": "Campbell Fighting Camels",
-   "abbr": "CAM",
-   "w": 4,
-   "l": 6,
    "me": false
   },
   {
@@ -177,13 +177,13 @@
    "team": "Hofstra Pride",
    "abbr": "HOF",
    "w": 4,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
    "team": "Hampton Pirates",
    "abbr": "HAMP",
-   "w": 1,
+   "w": 2,
    "l": 9,
    "me": false
   },
@@ -303,8 +303,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "76-91"
   },
   {
    "wk": "12",
@@ -313,7 +313,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Thu, Dec 17",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -470,31 +471,31 @@
   }
  ],
  "scouting": {
-  "title": "Furman Paladins",
+  "title": "Howard Bison",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 4:00 PM ET · Timmons Arena"
+    "Thu, Dec 17 · 8:00 PM ET · Burr Gymnasium"
    ],
    [
     "Record",
-    "9-2 · T-1st in SoCon (1-0 conference)"
+    "6-5 · 1st in MEAC by overall record"
    ],
    [
     "Last game",
-    "W 78-73 at UNC Greensboro"
+    "L 61-71 vs. Loyola Chicago"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "86.0 points per game (36th of 365)"
+    "73.9 points per game (249th of 365)"
    ],
    [
     "Defense",
-    "70.8 points allowed per game (152nd of 365)"
+    "71.6 points allowed per game (171st of 365)"
    ]
   ],
   "keys": [],
@@ -507,29 +508,29 @@
  },
  "teamStats": [
   {
-   "v": "77.6",
+   "v": "77.5",
    "k": "Points per game",
-   "rank": 180,
+   "rank": 185,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "776 points in 10 games"
+   "d": "852 points in 11 games"
   },
   {
-   "v": "65.8",
+   "v": "68.1",
    "k": "Points allowed per game",
-   "rank": 49,
+   "rank": 87,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "658 allowed"
+   "d": "749 allowed"
   },
   {
-   "v": "+118",
+   "v": "+103",
    "k": "Point differential",
-   "rank": 100,
+   "rank": 116,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

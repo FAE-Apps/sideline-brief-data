@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T13:57:28Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 8:57 AM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "TXSO",
   "name": "Texas Southern Tigers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "1-8",
- "divisionPlace": "7th in SWAC by overall record",
- "streak": "L6",
+ "record": "1-9",
+ "divisionPlace": "T-7th in SWAC by overall record",
+ "streak": "L7",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Georgia State",
-  "opponentRecord": "4-7",
+  "week": "Game 11",
+  "opponent": "Minnesota",
+  "opponentRecord": "7-4",
   "home": false,
-  "kickoffISO": "2026-12-12T20:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "3:00 PM ET",
-  "venue": "GSU Convocation Center",
+  "kickoffISO": "2026-12-17T01:30:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "8:30 PM ET",
+  "venue": "Williams Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 68-96 at Xavier",
-     "body": "Texas Southern lost to Xavier 68-96 on the road (Wed, Dec 2). That puts them at 1-8, 7th in SWAC by overall record.",
+     "tag": "new",
+     "title": "Loss, 80-85 at Georgia State",
+     "body": "Texas Southern lost to Georgia State 80-85 on the road (Sat, Dec 12). That puts them at 1-9, T-7th in SWAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Georgia State",
-     "body": "Game 10: at Georgia State (4-7), Sat, Dec 12 at 3:00 PM ET, GSU Convocation Center.",
+     "title": "Up next: at Minnesota",
+     "body": "Game 11: at Minnesota (7-4), Wed, Dec 16 at 8:30 PM ET, Williams Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -216,18 +216,18 @@
    "me": false
   },
   {
-   "team": "Texas Southern Tigers",
-   "abbr": "TXSO",
-   "w": 1,
-   "l": 8,
-   "me": true
-  },
-  {
    "team": "Bethune-Cookman Wildcats",
    "abbr": "BCU",
    "w": 1,
    "l": 9,
    "me": false
+  },
+  {
+   "team": "Texas Southern Tigers",
+   "abbr": "TXSO",
+   "w": 1,
+   "l": 9,
+   "me": true
   },
   {
    "team": "Mississippi Valley State Delta Devils",
@@ -247,14 +247,14 @@
    "team": "Arkansas-Pine Bluff Golden Lions",
    "abbr": "UAPB",
    "w": 0,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
    "team": "Florida A&M Rattlers",
    "abbr": "FAMU",
    "w": 0,
-   "l": 10,
+   "l": 11,
    "me": false
   }
  ],
@@ -356,8 +356,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "80-85"
   },
   {
    "wk": "11",
@@ -366,7 +366,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 16",
-   "time": "8:30 PM ET"
+   "time": "8:30 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -537,31 +538,31 @@
   }
  ],
  "scouting": {
-  "title": "Georgia State Panthers",
+  "title": "Minnesota Golden Gophers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 3:00 PM ET · GSU Convocation Center"
+    "Wed, Dec 16 · 8:30 PM ET · Williams Arena"
    ],
    [
     "Record",
-    "4-7 · 1st in Sun Belt (1-0 conference)"
+    "7-4 · T-14th in Big Ten (0-2 conference)"
    ],
    [
     "Last game",
-    "L 73-75 vs. Kennesaw State"
+    "L 84-85 vs. SMU"
    ],
    [
     "Streak",
-    "L1"
+    "L4"
    ],
    [
     "Offense",
-    "80.2 points per game (132nd of 365)"
+    "78.0 points per game (167th of 365)"
    ],
    [
     "Defense",
-    "74.6 points allowed per game (239th of 365)"
+    "68.4 points allowed per game (96th of 365)"
    ]
   ],
   "keys": [],
@@ -574,25 +575,25 @@
  },
  "teamStats": [
   {
-   "v": "71.3",
+   "v": "72.2",
    "k": "Points per game",
-   "rank": 285,
+   "rank": 280,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "642 points in 9 games"
+   "d": "722 points in 10 games"
   },
   {
-   "v": "90.3",
+   "v": "89.8",
    "k": "Points allowed per game",
    "rank": 362,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "813 allowed"
+   "d": "898 allowed"
   },
   {
-   "v": "-171",
+   "v": "-176",
    "k": "Point differential",
    "rank": 354,
    "of": 365,

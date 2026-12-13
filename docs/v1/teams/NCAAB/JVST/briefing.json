@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "JVST",
   "name": "Jacksonville State Gamecocks",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-6",
- "divisionPlace": "9th in CUSA by overall record",
- "streak": "L1",
+ "record": "6-6",
+ "divisionPlace": "T-7th in CUSA by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "East Tennessee State",
-  "opponentRecord": "7-4",
+  "week": "Game 13",
+  "opponent": "Reinhardt",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-12T22:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "5:00 PM ET",
+  "kickoffISO": "2026-12-16T17:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "12:00 PM ET",
   "venue": "Pete Mathews Coliseum",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 55-74 vs. Louisiana Tech",
-     "body": "Jacksonville State lost to Louisiana Tech 55-74 at home (Sun, Dec 6). That puts them at 5-6, 9th in CUSA by overall record.",
+     "tag": "new",
+     "title": "Win, 75-72 vs. East Tennessee State",
+     "body": "Jacksonville State beat East Tennessee State 75-72 at home (Sat, Dec 12). That puts them at 6-6, T-7th in CUSA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. East Tennessee State",
-     "body": "Game 12: vs. East Tennessee State (7-4), Sat, Dec 12 at 5:00 PM ET, Pete Mathews Coliseum.",
+     "title": "Up next: vs. Reinhardt",
+     "body": "Game 13: vs. Reinhardt, Wed, Dec 16 at 12:00 PM ET, Pete Mathews Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Walker Drops 18 in Season-Debut, Leads Scoring Effort in Win Over ETSU",
+     "body": "JACKSONVILLE, Ala. – Graduate transfer Brandon Walker took no time introducing himself to the Gamecock faithful as the veteran big dropped a team-high 18 points in a 75-72 win over the ETSU Buccaneers on Saturday night inside Pete Mathews Coliseum.",
+     "sources": [
+      {
+       "name": "Jacksonville State athletics",
+       "url": "https://jaxstatesports.com/news/2026/12/12/mens-basketball-walker-drops-18-in-season-debut-leads-scoring-effort-in-win-over-etsu"
+      }
+     ],
+     "image": "https://jaxstatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/5P5A6747.jpg",
+     "published": "2026-12-13T01:14:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -111,15 +125,15 @@
    "me": false
   },
   {
-   "team": "Florida International Panthers",
-   "abbr": "FIU",
-   "w": 6,
-   "l": 3,
+   "team": "Middle Tennessee Blue Raiders",
+   "abbr": "MTSU",
+   "w": 7,
+   "l": 4,
    "me": false
   },
   {
-   "team": "Middle Tennessee Blue Raiders",
-   "abbr": "MTSU",
+   "team": "Western Kentucky Hilltoppers",
+   "abbr": "WKU",
    "w": 7,
    "l": 4,
    "me": false
@@ -139,17 +153,24 @@
    "me": false
   },
   {
-   "team": "Western Kentucky Hilltoppers",
-   "abbr": "WKU",
+   "team": "Florida International Panthers",
+   "abbr": "FIU",
    "w": 6,
    "l": 4,
    "me": false
   },
   {
+   "team": "Jacksonville State Gamecocks",
+   "abbr": "JVST",
+   "w": 6,
+   "l": 6,
+   "me": true
+  },
+  {
    "team": "Missouri State Bears",
    "abbr": "MOST",
    "w": 5,
-   "l": 4,
+   "l": 5,
    "me": false
   },
   {
@@ -158,13 +179,6 @@
    "w": 5,
    "l": 5,
    "me": false
-  },
-  {
-   "team": "Jacksonville State Gamecocks",
-   "abbr": "JVST",
-   "w": 5,
-   "l": 6,
-   "me": true
   },
   {
    "team": "New Mexico State Aggies",
@@ -292,8 +306,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "75-72"
   },
   {
    "wk": "13",
@@ -302,7 +316,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 16",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -468,65 +483,30 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": {
-  "title": "East Tennessee State Buccaneers",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 12 · 5:00 PM ET · Pete Mathews Coliseum"
-   ],
-   [
-    "Record",
-    "7-4 · T-1st in SoCon (1-0 conference)"
-   ],
-   [
-    "Last game",
-    "W 88-82 vs. Presbyterian"
-   ],
-   [
-    "Streak",
-    "W4"
-   ],
-   [
-    "Offense",
-    "77.0 points per game (198th of 365)"
-   ],
-   [
-    "Defense",
-    "69.5 points allowed per game (119th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "73.5",
+   "v": "73.6",
    "k": "Points per game",
    "rank": 256,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "808 points in 11 games"
+   "d": "883 points in 12 games"
   },
   {
-   "v": "72.9",
+   "v": "72.8",
    "k": "Points allowed per game",
-   "rank": 202,
+   "rank": 195,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "802 allowed"
+   "d": "874 allowed"
   },
   {
-   "v": "+6",
+   "v": "+9",
    "k": "Point differential",
-   "rank": 252,
+   "rank": 245,
    "of": 365,
    "tie": true,
    "lowIsGood": false

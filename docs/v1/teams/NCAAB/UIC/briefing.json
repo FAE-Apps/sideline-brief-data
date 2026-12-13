@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "UIC",
   "name": "UIC Flames",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
+ "record": "8-3",
  "divisionPlace": "1st in MVC (1-0 conference)",
- "streak": "W3",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Milwaukee",
-  "opponentRecord": "2-9",
-  "home": false,
-  "kickoffISO": "2026-12-12T20:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "3:00 PM ET",
-  "venue": "UW-Milwaukee Panther Arena",
+  "week": "Game 12",
+  "opponent": "Indiana State",
+  "opponentRecord": "5-6",
+  "home": true,
+  "kickoffISO": "2026-12-16T00:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Credit Union 1 Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 131-47 vs. Calumet College",
-     "body": "UIC beat Calumet College 131-47 at home (Sun, Dec 6). That puts them at 7-3, 1st in MVC (1-0 conference).",
+     "tag": "new",
+     "title": "Win, 74-68 at Milwaukee",
+     "body": "UIC beat Milwaukee 74-68 on the road (Sat, Dec 12). That puts them at 8-3, 1st in MVC (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Milwaukee",
-     "body": "Game 11: at Milwaukee (2-9), Sat, Dec 12 at 3:00 PM ET, UW-Milwaukee Panther Arena.",
+     "title": "Up next: vs. Indiana State",
+     "body": "Game 12: vs. Indiana State (5-6), Tue, Dec 15 at 7:00 PM ET, Credit Union 1 Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Men’s Basketball Surges to 74-68 Win at Milwaukee",
+     "body": "Flames down Panthers in first meeting between former Horizon League rivals since 2022.",
+     "sources": [
+      {
+       "name": "UIC athletics",
+       "url": "https://uicflames.com/news/2026/12/12/mens-basketball-mens-basketball-surges-to-74-68-win-at-milwaukee.aspx"
+      }
+     ],
+     "image": "https://uicflames.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/DSC08278.jpg",
+     "published": "2026-12-12T23:49:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "Men's Basketball Resumes One of its Oldest Rivalries Saturday at Milwaukee",
      "body": "Former Horizon League rivals to square off for the first time since 2022.",
@@ -96,20 +110,6 @@
      ],
      "image": "https://uicflames.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/1H4A2056.jpg",
      "published": "2026-12-07T00:41:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men's Basketball Back Home Sunday to Take On Calumet College of St. Joseph",
-     "body": "Tickets still available for as low as $5 while UIC students get in free with their ID.",
-     "sources": [
-      {
-       "name": "UIC athletics",
-       "url": "https://uicflames.com/news/2026/12/5/mens-basketball-back-home-sunday-to-take-on-calumet-college-of-st-joseph.aspx"
-      }
-     ],
-     "image": "https://uicflames.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/1H4A0759.jpg",
-     "published": "2026-12-05T22:43:00Z"
     }
    ]
   }
@@ -139,17 +139,17 @@
    "me": false
   },
   {
-   "team": "Evansville Purple Aces",
-   "abbr": "EVAN",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Valparaiso Beacons",
    "abbr": "VAL",
    "w": 0,
    "l": 1,
+   "me": false
+  },
+  {
+   "team": "Evansville Purple Aces",
+   "abbr": "EVAN",
+   "w": 0,
+   "l": 0,
    "me": false
   },
   {
@@ -167,15 +167,15 @@
    "me": false
   },
   {
-   "team": "Indiana State Sycamores",
-   "abbr": "INST",
+   "team": "Southern Illinois Salukis",
+   "abbr": "SIU",
    "w": 0,
    "l": 0,
    "me": false
   },
   {
-   "team": "Southern Illinois Salukis",
-   "abbr": "SIU",
+   "team": "Indiana State Sycamores",
+   "abbr": "INST",
    "w": 0,
    "l": 0,
    "me": false
@@ -303,8 +303,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "74-68"
   },
   {
    "wk": "12",
@@ -313,7 +313,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -479,31 +480,31 @@
   }
  ],
  "scouting": {
-  "title": "Milwaukee Panthers",
+  "title": "Indiana State Sycamores",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 3:00 PM ET · UW-Milwaukee Panther Arena"
+    "Tue, Dec 15 · 7:00 PM ET · Credit Union 1 Arena"
    ],
    [
     "Record",
-    "2-9 · T-9th in Horizon (0-2 conference)"
+    "5-6 · T-2nd in MVC (0-0 conference)"
    ],
    [
     "Last game",
-    "L 76-84 at South Dakota State"
+    "L 65-79 at Oregon"
    ],
    [
     "Streak",
-    "L7"
+    "L2"
    ],
    [
     "Offense",
-    "72.9 points per game (266th of 365)"
+    "74.7 points per game (236th of 365)"
    ],
    [
     "Defense",
-    "81.8 points allowed per game (341st of 365)"
+    "66.7 points allowed per game (61st of 365)"
    ]
   ],
   "keys": [],
@@ -516,25 +517,25 @@
  },
  "teamStats": [
   {
-   "v": "79.8",
+   "v": "79.3",
    "k": "Points per game",
-   "rank": 136,
+   "rank": 146,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "798 points in 10 games"
+   "d": "872 points in 11 games"
   },
   {
-   "v": "63.3",
+   "v": "63.7",
    "k": "Points allowed per game",
-   "rank": 24,
+   "rank": 28,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "633 allowed"
+   "d": "701 allowed"
   },
   {
-   "v": "+165",
+   "v": "+171",
    "k": "Point differential",
    "rank": 49,
    "of": 365,

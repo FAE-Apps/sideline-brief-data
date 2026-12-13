@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T08:22:03Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 3:22 AM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "UAB",
   "name": "UAB Blazers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-5",
- "divisionPlace": "9th in American by overall record",
- "streak": "L1",
+ "record": "6-6",
+ "divisionPlace": "T-9th in American by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Western Kentucky",
-  "opponentRecord": "6-4",
-  "home": false,
-  "kickoffISO": "2026-12-13T00:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "7:00 PM ET",
-  "venue": "E.A. Diddle Arena",
+  "week": "Game 13",
+  "opponent": "Middle Tennessee",
+  "opponentRecord": "7-4",
+  "home": true,
+  "kickoffISO": "2026-12-18T00:30:00Z",
+  "dateLabel": "Thu, Dec 17",
+  "timeLabel": "7:30 PM ET",
+  "venue": "Bartow Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 62-68 vs. Belmont",
-     "body": "UAB lost to Belmont 62-68 at home (Tue, Dec 8). That puts them at 6-5, 9th in American by overall record.",
+     "tag": "new",
+     "title": "Loss, 68-89 at Western Kentucky",
+     "body": "UAB lost to Western Kentucky 68-89 on the road (Sat, Dec 12). That puts them at 6-6, T-9th in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Western Kentucky",
-     "body": "Game 12: at Western Kentucky (6-4), Sat, Dec 12 at 7:00 PM ET, E.A. Diddle Arena.",
+     "title": "Up next: vs. Middle Tennessee",
+     "body": "Game 13: vs. Middle Tennessee (7-4), Thu, Dec 17 at 7:30 PM ET, Bartow Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Blazers Headed North to Resume Former Conference Rivalry",
      "body": "BOWLING GREEN, Ky. — The UAB Blazers and Western Kentucky Hilltoppers will resume their former Sun Belt Conference and Conference USA rivalry Saturday evening at E.A. Diddle Arena.",
@@ -124,20 +124,6 @@
      ],
      "image": "https://uabsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/A7406068.jpg",
      "published": "2026-12-07T19:05:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Five Blazers Score in Double Digits in Road Win",
-     "body": "TROY, Ala. — The UAB Blazers (6-4) defeated the Troy Trojans (4-6) 84-75 on Saturday for their first true road win of the season at Trojan Arena.",
-     "sources": [
-      {
-       "name": "UAB athletics",
-       "url": "https://uabsports.com/news/2026/12/5/mens-basketball-five-blazers-score-in-double-digits-in-road-win"
-      }
-     ],
-     "image": "https://uabsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/Pasted_2026-12-05_at_7.50.52_PM.png",
-     "published": "2026-12-06T01:45:00Z"
     }
    ]
   }
@@ -167,29 +153,22 @@
    "me": false
   },
   {
-   "team": "North Texas Mean Green",
-   "abbr": "UNT",
-   "w": 7,
-   "l": 3,
-   "me": false
-  },
-  {
    "team": "South Florida Bulls",
    "abbr": "USF",
-   "w": 7,
+   "w": 8,
    "l": 3,
    "me": false
   },
   {
    "team": "Tulsa Golden Hurricane",
    "abbr": "TLSA",
-   "w": 7,
+   "w": 8,
    "l": 3,
    "me": false
   },
   {
-   "team": "Florida Atlantic Owls",
-   "abbr": "FAU",
+   "team": "North Texas Mean Green",
+   "abbr": "UNT",
    "w": 7,
    "l": 3,
    "me": false
@@ -202,15 +181,29 @@
    "me": false
   },
   {
-   "team": "UAB Blazers",
-   "abbr": "UAB",
-   "w": 6,
-   "l": 5,
-   "me": true
+   "team": "Florida Atlantic Owls",
+   "abbr": "FAU",
+   "w": 7,
+   "l": 4,
+   "me": false
   },
   {
    "team": "Tulane Green Wave",
    "abbr": "TULN",
+   "w": 6,
+   "l": 6,
+   "me": false
+  },
+  {
+   "team": "UAB Blazers",
+   "abbr": "UAB",
+   "w": 6,
+   "l": 6,
+   "me": true
+  },
+  {
+   "team": "Temple Owls",
+   "abbr": "TEM",
    "w": 5,
    "l": 6,
    "me": false
@@ -219,13 +212,6 @@
    "team": "East Carolina Pirates",
    "abbr": "ECU",
    "w": 5,
-   "l": 6,
-   "me": false
-  },
-  {
-   "team": "Temple Owls",
-   "abbr": "TEM",
-   "w": 4,
    "l": 6,
    "me": false
   },
@@ -355,8 +341,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "68-89"
   },
   {
    "wk": "13",
@@ -365,7 +351,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Thu, Dec 17",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -522,31 +509,31 @@
   }
  ],
  "scouting": {
-  "title": "Western Kentucky Hilltoppers",
+  "title": "Middle Tennessee Blue Raiders",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 7:00 PM ET · E.A. Diddle Arena"
+    "Thu, Dec 17 · 7:30 PM ET · Bartow Arena"
    ],
    [
     "Record",
-    "6-4 · 6th in CUSA by overall record"
+    "7-4 · T-2nd in CUSA by overall record"
    ],
    [
     "Last game",
-    "L 65-79 at Evansville"
+    "L 65-71 at Belmont"
    ],
    [
     "Streak",
-    "L1"
+    "L2"
    ],
    [
     "Offense",
-    "78.4 points per game (162nd of 365)"
+    "78.1 points per game (164th of 365)"
    ],
    [
     "Defense",
-    "72.4 points allowed per game (189th of 365)"
+    "73.7 points allowed per game (215th of 365)"
    ]
   ],
   "keys": [],
@@ -559,27 +546,27 @@
  },
  "teamStats": [
   {
-   "v": "79.8",
+   "v": "78.8",
    "k": "Points per game",
-   "rank": 135,
+   "rank": 152,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "878 points in 11 games"
+   "d": "946 points in 12 games"
   },
   {
-   "v": "74.9",
+   "v": "76.1",
    "k": "Points allowed per game",
-   "rank": 245,
+   "rank": 264,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "824 allowed"
+   "d": "913 allowed"
   },
   {
-   "v": "+54",
+   "v": "+33",
    "k": "Point differential",
-   "rank": 190,
+   "rank": 217,
    "of": 365,
    "tie": true,
    "lowIsGood": false

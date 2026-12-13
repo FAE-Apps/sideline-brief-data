@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "LOU",
   "name": "Louisville Cardinals",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
- "divisionPlace": "T-14th in ACC by overall record",
- "streak": "L2",
+ "record": "7-4",
+ "divisionPlace": "T-15th in ACC by overall record",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Kentucky",
-  "opponentRecord": "7-3",
-  "home": false,
-  "kickoffISO": "2026-12-12T21:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Rupp Arena",
+  "week": "Game 12",
+  "opponent": "Long Island University",
+  "opponentRecord": "2-10",
+  "home": true,
+  "kickoffISO": "2026-12-17T02:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "9:00 PM ET",
+  "venue": "KFC Yum! Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 74-91 vs. Michigan",
-     "body": "Louisville lost to Michigan 74-91 on a neutral site (Sat, Dec 5). That puts them at 7-3, T-14th in ACC by overall record.",
+     "tag": "new",
+     "title": "Loss, 66-68 at Kentucky",
+     "body": "Louisville lost to Kentucky 66-68 on the road (Sat, Dec 12). That puts them at 7-4, T-15th in ACC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Kentucky",
-     "body": "Game 11: at Kentucky (7-3), Sat, Dec 12 at 4:00 PM ET, Rupp Arena.",
+     "title": "Up next: vs. Long Island University",
+     "body": "Game 12: vs. Long Island University (2-10), Wed, Dec 16 at 9:00 PM ET, KFC Yum! Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 18 in the AP Top 25",
-     "body": "Louisville is ranked No. 18 in the latest AP Top 25, at 7-3.",
+     "body": "Louisville is ranked No. 18 in the latest AP Top 25, at 7-4.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -71,6 +71,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Louisville Drops Battle to Kentucky",
+     "body": "LEXINGTON, Ky. – No. 18/19 University of Louisville men's basketball lost a heartbreaker to Kentucky on Saturday afternoon, 68-66 in Rupp Arena.",
+     "sources": [
+      {
+       "name": "Louisville athletics",
+       "url": "https://gocards.com/news/2026/12/12/mens-basketball-louisville-drops-battle-to-kentucky"
+      }
+     ],
+     "image": "https://gocards.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/TSM_0392__1_.png",
+     "published": "2026-12-13T02:05:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -168,20 +182,6 @@
      ],
      "image": "https://gocards.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/26/MP_BKCM2026-27vST_JOHNS_143.JPG",
      "published": "2026-11-30T18:25:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Louisville Wins Four Games in Five Days for Players Era 16 Title",
-     "body": "LAS VEGAS, Nev. – No. 25/23 University of Louisville men's basketball led Creighton the entire way in the Players Era 16 Championship on Saturday evening, defeating the Bluejays 96-69 to claim the trophy.",
-     "sources": [
-      {
-       "name": "Louisville athletics",
-       "url": "https://gocards.com/news/2026/11/29/mens-basketball-louisville-wins-four-games-in-five-days-for-players-era-16-title"
-      }
-     ],
-     "image": "https://gocards.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/MP_BKCM2026-27vCREIGHTON_589.JPG",
-     "published": "2026-11-29T07:26:00Z"
     }
    ]
   }
@@ -204,22 +204,15 @@
    "me": false
   },
   {
-   "team": "NC State Wolfpack",
-   "abbr": "NCSU",
-   "w": 9,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "SMU Mustangs",
    "abbr": "SMU",
-   "w": 9,
+   "w": 10,
    "l": 2,
    "me": false
   },
   {
-   "team": "Miami Hurricanes",
-   "abbr": "MIA",
+   "team": "NC State Wolfpack",
+   "abbr": "NCSU",
    "w": 9,
    "l": 2,
    "me": false
@@ -232,17 +225,31 @@
    "me": false
   },
   {
-   "team": "Florida State Seminoles",
-   "abbr": "FSU",
+   "team": "Syracuse Orange",
+   "abbr": "SYR",
    "w": 8,
    "l": 2,
    "me": false
   },
   {
-   "team": "Syracuse Orange",
-   "abbr": "SYR",
-   "w": 7,
-   "l": 2,
+   "team": "Notre Dame Fighting Irish",
+   "abbr": "ND",
+   "w": 10,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "California Golden Bears",
+   "abbr": "CAL",
+   "w": 9,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "Miami Hurricanes",
+   "abbr": "MIA",
+   "w": 9,
+   "l": 3,
    "me": false
   },
   {
@@ -253,15 +260,8 @@
    "me": false
   },
   {
-   "team": "Notre Dame Fighting Irish",
-   "abbr": "ND",
-   "w": 9,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "California Golden Bears",
-   "abbr": "CAL",
+   "team": "Florida State Seminoles",
+   "abbr": "FSU",
    "w": 8,
    "l": 3,
    "me": false
@@ -281,13 +281,6 @@
    "me": false
   },
   {
-   "team": "Louisville Cardinals",
-   "abbr": "LOU",
-   "w": 7,
-   "l": 3,
-   "me": true
-  },
-  {
    "team": "North Carolina Tar Heels",
    "abbr": "UNC",
    "w": 7,
@@ -302,6 +295,13 @@
    "me": false
   },
   {
+   "team": "Louisville Cardinals",
+   "abbr": "LOU",
+   "w": 7,
+   "l": 4,
+   "me": true
+  },
+  {
    "team": "Georgia Tech Yellow Jackets",
    "abbr": "GT",
    "w": 7,
@@ -312,7 +312,7 @@
    "team": "Clemson Tigers",
    "abbr": "CLEM",
    "w": 5,
-   "l": 5,
+   "l": 6,
    "me": false
   }
  ],
@@ -424,8 +424,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "66-68"
   },
   {
    "wk": "12",
@@ -434,7 +434,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -617,31 +618,31 @@
   }
  ],
  "scouting": {
-  "title": "Kentucky Wildcats",
+  "title": "Long Island University Sharks",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 4:00 PM ET · Rupp Arena"
+    "Wed, Dec 16 · 9:00 PM ET · KFC Yum! Center"
    ],
    [
     "Record",
-    "7-3 · T-9th in SEC by overall record"
+    "2-10 · 9th in NEC by overall record"
    ],
    [
     "Last game",
-    "W 75-42 vs. Bryant"
+    "W 84-83 vs. Princeton"
    ],
    [
     "Streak",
-    "W3"
+    "W1"
    ],
    [
     "Offense",
-    "78.3 points per game (164th of 365)"
+    "69.0 points per game (313th of 365)"
    ],
    [
     "Defense",
-    "70.5 points allowed per game (142nd of 365)"
+    "82.1 points allowed per game (343rd of 365)"
    ]
   ],
   "keys": [],
@@ -654,27 +655,27 @@
  },
  "teamStats": [
   {
-   "v": "83.5",
+   "v": "81.9",
    "k": "Points per game",
-   "rank": 71,
+   "rank": 99,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "835 points in 10 games"
+   "d": "901 points in 11 games"
   },
   {
-   "v": "74.9",
+   "v": "74.3",
    "k": "Points allowed per game",
-   "rank": 244,
+   "rank": 229,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "749 allowed"
+   "d": "817 allowed"
   },
   {
-   "v": "+86",
+   "v": "+84",
    "k": "Point differential",
-   "rank": 139,
+   "rank": 142,
    "of": 365,
    "tie": true,
    "lowIsGood": false

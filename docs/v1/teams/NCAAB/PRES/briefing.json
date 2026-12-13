@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "PRES",
   "name": "Presbyterian Blue Hose",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-7",
- "divisionPlace": "T-7th in Big South by overall record",
- "streak": "L3",
+ "record": "4-7",
+ "divisionPlace": "7th in Big South by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Samford",
-  "opponentRecord": "6-3",
+  "week": "Game 12",
+  "opponent": "Allen University",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-13T00:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-15T17:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "12:00 PM ET",
   "venue": "Templeton Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 82-88 at East Tennessee State",
-     "body": "Presbyterian lost to East Tennessee State 82-88 on the road (Tue, Dec 8). That puts them at 3-7, T-7th in Big South by overall record.",
+     "tag": "new",
+     "title": "Win, 73-57 vs. Samford",
+     "body": "Presbyterian beat Samford 73-57 at home (Sat, Dec 12). That puts them at 4-7, 7th in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Samford",
-     "body": "Game 11: vs. Samford (6-3), Sat, Dec 12 at 7:00 PM ET, Templeton Center.",
+     "title": "Up next: vs. Allen University",
+     "body": "Game 12: vs. Allen University, Tue, Dec 15 at 12:00 PM ET, Templeton Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -176,7 +176,7 @@
   {
    "team": "High Point Panthers",
    "abbr": "HPU",
-   "w": 11,
+   "w": 12,
    "l": 0,
    "me": false
   },
@@ -184,7 +184,7 @@
    "team": "Longwood Lancers",
    "abbr": "LONG",
    "w": 7,
-   "l": 4,
+   "l": 5,
    "me": false
   },
   {
@@ -202,13 +202,6 @@
    "me": false
   },
   {
-   "team": "South Carolina Upstate Spartans",
-   "abbr": "UPST",
-   "w": 5,
-   "l": 7,
-   "me": false
-  },
-  {
    "team": "UNC Asheville Bulldogs",
    "abbr": "UNCA",
    "w": 5,
@@ -216,22 +209,29 @@
    "me": false
   },
   {
-   "team": "Gardner-Webb Runnin' Bulldogs",
-   "abbr": "GWEB",
-   "w": 3,
-   "l": 7,
+   "team": "South Carolina Upstate Spartans",
+   "abbr": "UPST",
+   "w": 5,
+   "l": 8,
    "me": false
   },
   {
    "team": "Presbyterian Blue Hose",
    "abbr": "PRES",
-   "w": 3,
+   "w": 4,
    "l": 7,
    "me": true
   },
   {
    "team": "Winthrop Eagles",
    "abbr": "WIN",
+   "w": 3,
+   "l": 8,
+   "me": false
+  },
+  {
+   "team": "Gardner-Webb Runnin' Bulldogs",
+   "abbr": "GWEB",
    "w": 3,
    "l": 8,
    "me": false
@@ -345,8 +345,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "73-57"
   },
   {
    "wk": "12",
@@ -355,7 +355,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -526,65 +527,30 @@
    "time": "2:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Samford Bulldogs",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 12 · 7:00 PM ET · Templeton Center"
-   ],
-   [
-    "Record",
-    "6-3 · T-7th in SoCon (0-1 conference)"
-   ],
-   [
-    "Last game",
-    "L 101-108 at Tennessee Tech"
-   ],
-   [
-    "Streak",
-    "L1"
-   ],
-   [
-    "Offense",
-    "85.8 points per game (39th of 365)"
-   ],
-   [
-    "Defense",
-    "79.1 points allowed per game (309th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "78.1",
+   "v": "77.6",
    "k": "Points per game",
-   "rank": 167,
+   "rank": 178,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "781 points in 10 games"
+   "d": "854 points in 11 games"
   },
   {
-   "v": "80.2",
+   "v": "78.1",
    "k": "Points allowed per game",
-   "rank": 330,
+   "rank": 301,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "802 allowed"
+   "d": "859 allowed"
   },
   {
-   "v": "-21",
+   "v": "-5",
    "k": "Point differential",
-   "rank": 277,
+   "rank": 264,
    "of": 365,
    "tie": true,
    "lowIsGood": false

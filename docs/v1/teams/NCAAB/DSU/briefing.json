@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "DSU",
   "name": "Delaware State Hornets",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-7",
- "divisionPlace": "T-2nd in MEAC by overall record",
- "streak": "W1",
+ "record": "5-7",
+ "divisionPlace": "2nd in MEAC by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Longwood",
-  "opponentRecord": "7-4",
-  "home": true,
-  "kickoffISO": "2026-12-12T19:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Memorial Hall (DE)",
+  "week": "Game 13",
+  "opponent": "No. 20 UConn",
+  "opponentRecord": "6-3",
+  "home": false,
+  "kickoffISO": "2026-12-16T00:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "7:00 PM ET",
+  "venue": "XL Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 74-57 vs. Binghamton",
-     "body": "Delaware State beat Binghamton 74-57 at home (Tue, Dec 8). That puts them at 4-7, T-2nd in MEAC by overall record.",
+     "tag": "new",
+     "title": "Win, 91-80 vs. Longwood",
+     "body": "Delaware State beat Longwood 91-80 at home (Sat, Dec 12). That puts them at 5-7, 2nd in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Longwood",
-     "body": "Game 12: vs. Longwood (7-4), Sat, Dec 12 at 2:00 PM ET, Memorial Hall (DE).",
+     "title": "Up next: at UConn",
+     "body": "Game 13: at No. 20 UConn (6-3), Tue, Dec 15 at 7:00 PM ET, XL Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Parker, Sullivan lead Delaware State past Longwood 91-80 for signature Nonconference win",
+     "body": "From the Delaware State athletics site · Sat, Dec 12.",
+     "sources": [
+      {
+       "name": "Delaware State athletics",
+       "url": "https://dsuhornets.com/news/2026/12/12/mens-basketball-parker-and-sullivan-lead-delaware-state-over-longwood-91-80.aspx"
+      }
+     ],
+     "image": "https://dsuhornets.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/Screenshot_2026-12-12_at_4.14.48_PM.png",
+     "published": "2026-12-12T21:07:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -138,20 +152,6 @@
      ],
      "image": "https://dsuhornets.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/23/77a1fca65464f19d433aa66b1f51a5c6.jfif",
      "published": "2026-12-06T21:11:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Delaware State wins rebound battle in 64-60 loss to UMBC",
-     "body": "From the Delaware State athletics site · Sat, Dec 5.",
-     "sources": [
-      {
-       "name": "Delaware State athletics",
-       "url": "https://dsuhornets.com/news/2026/12/5/mens-basketball-delaware-state-wins-rebound-battle-in-64-60-loss-to-umbc.aspx"
-      }
-     ],
-     "image": "https://dsuhornets.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/IMG_0322.jpg",
-     "published": "2026-12-06T01:23:00Z"
     }
    ]
   }
@@ -169,7 +169,7 @@
   {
    "team": "Delaware State Hornets",
    "abbr": "DSU",
-   "w": 4,
+   "w": 5,
    "l": 7,
    "me": true
   },
@@ -191,7 +191,7 @@
    "team": "Norfolk State Spartans",
    "abbr": "NORF",
    "w": 4,
-   "l": 9,
+   "l": 10,
    "me": false
   },
   {
@@ -334,8 +334,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "91-80"
   },
   {
    "wk": "13",
@@ -344,7 +344,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 15",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -484,31 +485,35 @@
   }
  ],
  "scouting": {
-  "title": "Longwood Lancers",
+  "title": "UConn Huskies",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 2:00 PM ET · Memorial Hall (DE)"
+    "Tue, Dec 15 · 7:00 PM ET · XL Center"
    ],
    [
     "Record",
-    "7-4 · 2nd in Big South by overall record"
+    "6-3 · T-2nd in Big East (0-0 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 20 in the AP Top 25"
    ],
    [
     "Last game",
-    "W 81-79 at James Madison"
+    "W 86-50 vs. Mississippi Valley State"
    ],
    [
     "Streak",
-    "W3"
+    "W1"
    ],
    [
     "Offense",
-    "82.3 points per game (100th of 365)"
+    "81.9 points per game (102nd of 365)"
    ],
    [
     "Defense",
-    "74.1 points allowed per game (228th of 365)"
+    "64.8 points allowed per game (33rd of 365)"
    ]
   ],
   "keys": [],
@@ -521,29 +526,29 @@
  },
  "teamStats": [
   {
-   "v": "72.4",
+   "v": "73.9",
    "k": "Points per game",
-   "rank": 277,
+   "rank": 248,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "796 points in 11 games"
+   "d": "887 points in 12 games"
   },
   {
-   "v": "71.5",
+   "v": "72.2",
    "k": "Points allowed per game",
-   "rank": 171,
+   "rank": 181,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "786 allowed"
+   "d": "866 allowed"
   },
   {
-   "v": "+10",
+   "v": "+21",
    "k": "Point differential",
-   "rank": 245,
+   "rank": 228,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

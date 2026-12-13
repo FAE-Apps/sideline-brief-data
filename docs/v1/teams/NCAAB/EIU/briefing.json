@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "EIU",
   "name": "Eastern Illinois Panthers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-10",
+ "record": "3-10",
  "divisionPlace": "T-2nd in OVC (0-0 conference)",
- "streak": "L4",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Arkansas-Pine Bluff",
-  "opponentRecord": "0-11",
-  "home": true,
-  "kickoffISO": "2026-12-12T20:00:00Z",
-  "dateLabel": "Sat, Dec 12",
+  "week": "Game 14",
+  "opponent": "Northern Illinois",
+  "opponentRecord": "8-4",
+  "home": false,
+  "kickoffISO": "2026-12-19T20:00:00Z",
+  "dateLabel": "Sat, Dec 19",
   "timeLabel": "3:00 PM ET",
-  "venue": "Groniger Arena",
+  "venue": "NIU Convocation Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 69-82 at Kansas City",
-     "body": "Eastern Illinois lost to Kansas City 69-82 on the road (Wed, Dec 9). That puts them at 2-10, T-2nd in OVC (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 68-47 vs. Arkansas-Pine Bluff",
+     "body": "Eastern Illinois beat Arkansas-Pine Bluff 68-47 at home (Sat, Dec 12). That puts them at 3-10, T-2nd in OVC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Arkansas-Pine Bluff",
-     "body": "Game 13: vs. Arkansas-Pine Bluff (0-11), Sat, Dec 12 at 3:00 PM ET, Groniger Arena.",
+     "title": "Up next: at Northern Illinois",
+     "body": "Game 14: at Northern Illinois (8-4), Sat, Dec 19 at 3:00 PM ET, NIU Convocation Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Balanced Effort Leads Panthers To 68-47 win",
+     "body": "Eastern Illinois received an all-around performance on Saturday afternoon as the Panthers pulled away in the second half for a 68-47 win over visiting Arkansas Pine Bluff at Groniger Arena.",
+     "sources": [
+      {
+       "name": "Eastern Illinois athletics",
+       "url": "https://eiupanthers.com/news/2026/12/12/mens-basketball-balanced-effort-leads-panthers-to-68-47-win.aspx"
+      }
+     ],
+     "image": "https://eiupanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/Vogel_Tanner_EIUMBBvsArk_9634.jpg",
+     "published": "2026-12-12T23:23:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -124,20 +138,6 @@
      ],
      "image": "https://eiupanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/mbb_2026-27_main_AT-KANSASCITY.png",
      "published": "2026-12-07T19:41:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Second Half Comeback Just Short For Men's Basketball",
-     "body": "Eastern Illinois men's basketball had a furious comeback on Saturday afternoon come up just short as the Panthers lost on the road at Bellarmine, 79-71.",
-     "sources": [
-      {
-       "name": "Eastern Illinois athletics",
-       "url": "https://eiupanthers.com/news/2026/12/5/second-half-comeback-just-short-for-mens-basketball.aspx"
-      }
-     ],
-     "image": "https://eiupanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/_vogel_iusb_e5F2A4100.jpg",
-     "published": "2026-12-05T21:23:00Z"
     }
    ]
   }
@@ -167,13 +167,6 @@
    "me": false
   },
   {
-   "team": "Morehead State Eagles",
-   "abbr": "MORE",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Lindenwood Lions",
    "abbr": "LIN",
    "w": 0,
@@ -188,17 +181,17 @@
    "me": false
   },
   {
-   "team": "Southern Indiana Screaming Eagles",
-   "abbr": "USI",
+   "team": "Morehead State Eagles",
+   "abbr": "MORE",
    "w": 0,
    "l": 0,
    "me": false
   },
   {
-   "team": "Western Illinois Leathernecks",
-   "abbr": "WIU",
+   "team": "Southern Indiana Screaming Eagles",
+   "abbr": "USI",
    "w": 0,
-   "l": 1,
+   "l": 0,
    "me": false
   },
   {
@@ -207,6 +200,13 @@
    "w": 0,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "Western Illinois Leathernecks",
+   "abbr": "WIU",
+   "w": 0,
+   "l": 1,
+   "me": false
   }
  ],
  "schedule": [
@@ -337,8 +337,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "68-47"
   },
   {
    "wk": "14",
@@ -347,7 +347,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -507,31 +508,31 @@
   }
  ],
  "scouting": {
-  "title": "Arkansas-Pine Bluff Golden Lions",
+  "title": "Northern Illinois Huskies",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 3:00 PM ET · Groniger Arena"
+    "Sat, Dec 19 · 3:00 PM ET · NIU Convocation Center"
    ],
    [
     "Record",
-    "0-11 · T-9th in SWAC by overall record"
+    "8-4 · T-1st in Horizon (2-0 conference)"
    ],
    [
     "Last game",
-    "L 67-103 at Murray State"
+    "L 61-67 at Lindenwood"
    ],
    [
     "Streak",
-    "L11"
+    "L1"
    ],
    [
     "Offense",
-    "55.5 points per game (364th of 365)"
+    "75.6 points per game (222nd of 365)"
    ],
    [
     "Defense",
-    "103.0 points allowed per game (365th of 365)"
+    "70.8 points allowed per game (153rd of 365)"
    ]
   ],
   "keys": [],
@@ -544,27 +545,27 @@
  },
  "teamStats": [
   {
-   "v": "66.7",
+   "v": "66.8",
    "k": "Points per game",
-   "rank": 334,
+   "rank": 332,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "800 points in 12 games"
+   "d": "868 points in 13 games"
   },
   {
-   "v": "82.4",
+   "v": "79.7",
    "k": "Points allowed per game",
-   "rank": 345,
+   "rank": 323,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "989 allowed"
+   "d": "1036 allowed"
   },
   {
-   "v": "-189",
+   "v": "-168",
    "k": "Point differential",
-   "rank": 355,
+   "rank": 353,
    "of": 365,
    "tie": false,
    "lowIsGood": false

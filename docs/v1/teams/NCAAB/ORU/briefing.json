@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "ORU",
   "name": "Oral Roberts Golden Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-4",
- "divisionPlace": "3rd in Summit by overall record",
- "streak": "L1",
+ "record": "6-4",
+ "divisionPlace": "2nd in Summit by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Louisiana",
-  "opponentRecord": "3-6",
-  "home": true,
-  "kickoffISO": "2026-12-12T20:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "3:00 PM ET",
-  "venue": "Mabee Center",
+  "week": "Game 11",
+  "opponent": "Oklahoma State",
+  "opponentRecord": "8-3",
+  "home": false,
+  "kickoffISO": "2026-12-17T01:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Gallagher-Iba Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 69-80 at Arkansas",
-     "body": "Oral Roberts lost to Arkansas 69-80 on the road (Sat, Dec 5). That puts them at 5-4, 3rd in Summit by overall record.",
+     "tag": "new",
+     "title": "Win, 68-67 vs. Louisiana",
+     "body": "Oral Roberts beat Louisiana 68-67 at home (Sat, Dec 12). That puts them at 6-4, 2nd in Summit by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Louisiana",
-     "body": "Game 10: vs. Louisiana (3-6), Sat, Dec 12 at 3:00 PM ET, Mabee Center.",
+     "title": "Up next: at Oklahoma State",
+     "body": "Game 11: at Oklahoma State (8-3), Wed, Dec 16 at 8:00 PM ET, Gallagher-Iba Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Williams' Three-Pointer in Final Seconds of Overtime Lifts #ORUMBB Past Louisiana",
+     "body": "TULSA, Okla. – Boden Williams hit a three-pointer with two seconds left in overtime to give the Oral Roberts men's basketball team a 68-67 win over Louisiana on Saturday afternoon at the Mabee Center. The Golden Eagles improve to 6-4, and Louisiana falls to 3-7.",
+     "sources": [
+      {
+       "name": "Oral Roberts athletics",
+       "url": "https://oruathletics.com/news/2026/12/12/mens-basketball-williams-three-pointer-in-final-seconds-of-overtime-lifts-orumbb-past-louisiana.aspx"
+      }
+     ],
+     "image": "https://oruathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/ULL_Recap.png",
+     "published": "2026-12-12T23:22:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://oruathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/UTA_Recap.png",
      "published": "2026-11-25T03:39:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Luke Gray Named Summit League Peak Performer of the Week",
-     "body": "SIOUX FALLS, S.D. - Oral Roberts University junior forward Luke Gray was named the Summit League Peak Performer of the Week, the league announced Tuesday.",
-     "sources": [
-      {
-       "name": "Oral Roberts athletics",
-       "url": "https://oruathletics.com/news/2026/11/24/mens-basketball-luke-gray-named-summit-league-peak-performer-of-the-week.aspx"
-      }
-     ],
-     "image": "https://oruathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/Luke_Peak_web.png",
-     "published": "2026-11-24T19:00:00Z"
     }
    ]
   }
@@ -176,9 +176,16 @@
   {
    "team": "South Dakota State Jackrabbits",
    "abbr": "SDST",
-   "w": 7,
+   "w": 8,
    "l": 4,
    "me": false
+  },
+  {
+   "team": "Oral Roberts Golden Eagles",
+   "abbr": "ORU",
+   "w": 6,
+   "l": 4,
+   "me": true
   },
   {
    "team": "North Dakota Fighting Hawks",
@@ -188,29 +195,15 @@
    "me": false
   },
   {
-   "team": "Oral Roberts Golden Eagles",
-   "abbr": "ORU",
-   "w": 5,
-   "l": 4,
-   "me": true
-  },
-  {
-   "team": "Kansas City Roos",
-   "abbr": "KC",
-   "w": 7,
-   "l": 6,
-   "me": false
-  },
-  {
-   "team": "South Dakota Coyotes",
-   "abbr": "SDAK",
-   "w": 7,
+   "team": "St. Thomas-Minnesota Tommies",
+   "abbr": "STMN",
+   "w": 8,
    "l": 7,
    "me": false
   },
   {
-   "team": "St. Thomas-Minnesota Tommies",
-   "abbr": "STMN",
+   "team": "Kansas City Roos",
+   "abbr": "KC",
    "w": 7,
    "l": 7,
    "me": false
@@ -220,6 +213,13 @@
    "abbr": "OMA",
    "w": 6,
    "l": 6,
+   "me": false
+  },
+  {
+   "team": "South Dakota Coyotes",
+   "abbr": "SDAK",
+   "w": 7,
+   "l": 8,
    "me": false
   },
   {
@@ -328,8 +328,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 12",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "68-67"
   },
   {
    "wk": "11",
@@ -338,7 +338,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 16",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -501,31 +502,31 @@
   }
  ],
  "scouting": {
-  "title": "Louisiana Ragin' Cajuns",
+  "title": "Oklahoma State Cowboys",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 3:00 PM ET · Mabee Center"
+    "Wed, Dec 16 · 8:00 PM ET · Gallagher-Iba Arena"
    ],
    [
     "Record",
-    "3-6 · T-2nd in Sun Belt (0-0 conference)"
+    "8-3 · 10th in Big 12 by overall record"
    ],
    [
     "Last game",
-    "W 78-73 at Tulane"
+    "L 75-79 vs. Oklahoma"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "63.3 points per game (351st of 365)"
+    "88.2 points per game (26th of 365)"
    ],
    [
     "Defense",
-    "62.1 points allowed per game (16th of 365)"
+    "70.7 points allowed per game (147th of 365)"
    ]
   ],
   "keys": [],
@@ -538,27 +539,27 @@
  },
  "teamStats": [
   {
-   "v": "75.2",
+   "v": "74.5",
    "k": "Points per game",
-   "rank": 232,
+   "rank": 240,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "677 points in 9 games"
+   "d": "745 points in 10 games"
   },
   {
-   "v": "68.8",
+   "v": "68.6",
    "k": "Points allowed per game",
-   "rank": 109,
+   "rank": 101,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "619 allowed"
+   "d": "686 allowed"
   },
   {
-   "v": "+58",
+   "v": "+59",
    "k": "Point differential",
-   "rank": 185,
+   "rank": 180,
    "of": 365,
    "tie": true,
    "lowIsGood": false

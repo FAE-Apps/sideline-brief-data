@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "STBK",
   "name": "Stony Brook Seawolves",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-2",
+ "record": "9-2",
  "divisionPlace": "2nd in CAA by overall record",
- "streak": "W7",
+ "streak": "W8",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "La Salle",
-  "opponentRecord": "7-4",
-  "home": true,
-  "kickoffISO": "2026-12-12T19:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Stony Brook Arena",
+  "week": "Game 12",
+  "opponent": "Ohio State",
+  "opponentRecord": "6-5",
+  "home": false,
+  "kickoffISO": "2026-12-15T23:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Schottenstein Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 95-45 vs. SUNY-Canton",
-     "body": "Stony Brook beat SUNY-Canton 95-45 at home (Tue, Dec 8). That puts them at 8-2, 2nd in CAA by overall record.",
+     "tag": "new",
+     "title": "Win, 77-51 vs. La Salle",
+     "body": "Stony Brook beat La Salle 77-51 at home (Sat, Dec 12). That puts them at 9-2, 2nd in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. La Salle",
-     "body": "Game 11: vs. La Salle (7-4), Sat, Dec 12 at 2:00 PM ET, Stony Brook Arena.",
+     "title": "Up next: at Ohio State",
+     "body": "Game 12: at Ohio State (6-5), Tue, Dec 15 at 6:00 PM ET, Schottenstein Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men’s Basketball Tops La Salle for Longest Win Streak Since 2016",
+     "body": "STONY BROOK, N.Y, - The Seawolves remained perfect at home to start the year as they bested La Salle 77-51 to move to 7-0 at Stony Brook Arena this year with their eight win in a row. This is now the team's longest winning streak since the 2015-16 season (18 straight).",
+     "sources": [
+      {
+       "name": "Stony Brook athletics",
+       "url": "https://stonybrookathletics.com/news/2026/12/12/mens-basketball-tops-la-salle-longest-win-streak-since-2016.aspx"
+      }
+     ],
+     "image": "https://stonybrookathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/DSC09869.png",
+     "published": "2026-12-12T21:40:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://stonybrookathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/25/DSC08344.jpg",
      "published": "2026-11-25T20:30:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men's Basketball Secures Road Win at Saint Peter's",
-     "body": "Jersey City, N.J. - The Seawolves notched their first road win of the season on Saturday as they outlasted Saint Peter's 63-52.",
-     "sources": [
-      {
-       "name": "Stony Brook athletics",
-       "url": "https://stonybrookathletics.com/news/2026/11/21/mens-basketball-secures-road-win-at-saint-peter-s.aspx"
-      }
-     ],
-     "image": "https://stonybrookathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/21/funny_shot.jpg",
-     "published": "2026-11-21T21:15:00Z"
     }
    ]
   }
@@ -176,27 +176,27 @@
   {
    "team": "UNC Wilmington Seahawks",
    "abbr": "UNCW",
-   "w": 10,
+   "w": 11,
    "l": 1,
    "me": false
   },
   {
    "team": "Stony Brook Seawolves",
    "abbr": "STBK",
-   "w": 8,
+   "w": 9,
    "l": 2,
    "me": true
   },
   {
-   "team": "North Carolina A&T Aggies",
-   "abbr": "NCAT",
+   "team": "Charleston Cougars",
+   "abbr": "COFC",
    "w": 7,
-   "l": 3,
+   "l": 4,
    "me": false
   },
   {
-   "team": "Charleston Cougars",
-   "abbr": "COFC",
+   "team": "North Carolina A&T Aggies",
+   "abbr": "NCAT",
    "w": 7,
    "l": 4,
    "me": false
@@ -216,10 +216,17 @@
    "me": false
   },
   {
+   "team": "Campbell Fighting Camels",
+   "abbr": "CAM",
+   "w": 5,
+   "l": 6,
+   "me": false
+  },
+  {
    "team": "Elon Phoenix",
    "abbr": "ELON",
    "w": 5,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
@@ -227,13 +234,6 @@
    "abbr": "DREX",
    "w": 4,
    "l": 5,
-   "me": false
-  },
-  {
-   "team": "Campbell Fighting Camels",
-   "abbr": "CAM",
-   "w": 4,
-   "l": 6,
    "me": false
   },
   {
@@ -247,13 +247,13 @@
    "team": "Hofstra Pride",
    "abbr": "HOF",
    "w": 4,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
    "team": "Hampton Pirates",
    "abbr": "HAMP",
-   "w": 1,
+   "w": 2,
    "l": 9,
    "me": false
   },
@@ -373,8 +373,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "77-51"
   },
   {
    "wk": "12",
@@ -383,7 +383,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -549,31 +550,31 @@
   }
  ],
  "scouting": {
-  "title": "La Salle Explorers",
+  "title": "Ohio State Buckeyes",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 2:00 PM ET · Stony Brook Arena"
+    "Tue, Dec 15 · 6:00 PM ET · Schottenstein Center"
    ],
    [
     "Record",
-    "7-4 · T-10th in A-10 by overall record"
+    "6-5 · T-6th in Big Ten (1-1 conference)"
    ],
    [
     "Last game",
-    "W 73-68 at Monmouth"
+    "L 85-88 at Notre Dame"
    ],
    [
     "Streak",
-    "W5"
+    "L2"
    ],
    [
     "Offense",
-    "77.5 points per game (183rd of 365)"
+    "82.3 points per game (96th of 365)"
    ],
    [
     "Defense",
-    "75.3 points allowed per game (254th of 365)"
+    "73.6 points allowed per game (211th of 365)"
    ]
   ],
   "keys": [],
@@ -586,29 +587,29 @@
  },
  "teamStats": [
   {
-   "v": "75.7",
+   "v": "75.8",
    "k": "Points per game",
-   "rank": 223,
+   "rank": 215,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "757 points in 10 games"
+   "d": "834 points in 11 games"
   },
   {
-   "v": "56.7",
+   "v": "56.2",
    "k": "Points allowed per game",
    "rank": 2,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "567 allowed"
+   "d": "618 allowed"
   },
   {
-   "v": "+190",
+   "v": "+216",
    "k": "Point differential",
-   "rank": 30,
+   "rank": 21,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

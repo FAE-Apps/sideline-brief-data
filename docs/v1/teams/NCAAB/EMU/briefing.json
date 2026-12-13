@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-12T19:52:53Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 2:52 PM ET",
+ "updated": "2026-12-13T02:20:33Z",
+ "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
  "team": {
   "abbr": "EMU",
   "name": "Eastern Michigan Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
- "divisionPlace": "T-10th in MAC (1-2 conference)",
- "streak": "L2",
+ "record": "7-4",
+ "divisionPlace": "T-3rd in MAC (2-2 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Central Michigan",
-  "opponentRecord": "4-6",
-  "home": true,
-  "kickoffISO": "2026-12-12T19:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Gervin GameAbove Center",
+  "week": "Game 12",
+  "opponent": "No. 18 Louisville",
+  "opponentRecord": "7-4",
+  "home": false,
+  "kickoffISO": "2026-12-19T18:30:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "1:30 PM ET",
+  "venue": "KFC Yum! Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 67-80 at Toledo",
-     "body": "Eastern Michigan lost to Toledo 67-80 on the road (Wed, Dec 9). That puts them at 6-4, T-10th in MAC (1-2 conference).",
+     "tag": "new",
+     "title": "Win, 67-44 vs. Central Michigan",
+     "body": "Eastern Michigan beat Central Michigan 67-44 at home (Sat, Dec 12). That puts them at 7-4, T-3rd in MAC (2-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Central Michigan",
-     "body": "Game 11: vs. Central Michigan (4-6), Sat, Dec 12 at 2:00 PM ET, Gervin GameAbove Center.",
+     "title": "Up next: at Louisville",
+     "body": "Game 12: at No. 18 Louisville (7-4), Sat, Dec 19 at 1:30 PM ET, KFC Yum! Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men's Basketball Knocks Off Central Michigan, 67-44, to Improve to 5-0 at Home",
+     "body": "Mohammad Habhab grabbed 15 rebounds and dished six assists to go with 14 points as the Eastern Michigan University men's basketball team dominated Central Michigan University, 67-44, Saturday, Dec. 12, inside the George Gervin GameAbove Center, in Mid-American Conference action in front of 2,285 fans.",
+     "sources": [
+      {
+       "name": "Eastern Michigan athletics",
+       "url": "https://emueagles.com/news/2026/12/12/mens-basketball-knocks-off-central-michigan-67-44-to-improve-to-5-0-at-home"
+      }
+     ],
+     "image": "https://emueagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/Braelon_Green.png",
+     "published": "2026-12-12T23:00:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -110,20 +124,6 @@
      ],
      "image": "https://emueagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/01_BG.png",
      "published": "2026-12-07T21:21:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Habhab Scores 33 in All-Around Showing as Men's Basketball Drops Double OT Decision at Ball State",
-     "body": "Mohammad Habhab turned in one of the most complete individual performances in program history, but the Eastern Michigan University men's basketball team fell to Ball State University, 87-83, in double overtime Saturday, Dec. 5, inside Worthen Arena, in Mid-American Conference action.",
-     "sources": [
-      {
-       "name": "Eastern Michigan athletics",
-       "url": "https://emueagles.com/news/2026/12/5/habhab-scores-33-in-all-around-showing-as-mens-basketball-drops-double-ot-decision-at-ball-state"
-      }
-     ],
-     "image": "https://emueagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/Habhab_BSU.png",
-     "published": "2026-12-05T23:15:00Z"
     }
    ]
   }
@@ -134,7 +134,7 @@
   {
    "team": "Kent State Golden Flashes",
    "abbr": "KENT",
-   "w": 3,
+   "w": 4,
    "l": 0,
    "me": false
   },
@@ -146,13 +146,6 @@
    "me": false
   },
   {
-   "team": "Toledo Rockets",
-   "abbr": "TOL",
-   "w": 2,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Miami (OH) RedHawks",
    "abbr": "MOH",
    "w": 1,
@@ -160,15 +153,22 @@
    "me": false
   },
   {
-   "team": "Ohio Bobcats",
-   "abbr": "OHIO",
-   "w": 1,
-   "l": 1,
+   "team": "Western Michigan Broncos",
+   "abbr": "WMU",
+   "w": 2,
+   "l": 2,
    "me": false
   },
   {
-   "team": "Massachusetts Minutemen",
-   "abbr": "MASS",
+   "team": "Eastern Michigan Eagles",
+   "abbr": "EMU",
+   "w": 2,
+   "l": 2,
+   "me": true
+  },
+  {
+   "team": "Ohio Bobcats",
+   "abbr": "OHIO",
    "w": 1,
    "l": 1,
    "me": false
@@ -188,6 +188,13 @@
    "me": false
   },
   {
+   "team": "Toledo Rockets",
+   "abbr": "TOL",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Ball State Cardinals",
    "abbr": "BALL",
    "w": 1,
@@ -195,24 +202,17 @@
    "me": false
   },
   {
-   "team": "Western Michigan Broncos",
-   "abbr": "WMU",
+   "team": "Massachusetts Minutemen",
+   "abbr": "MASS",
    "w": 1,
    "l": 2,
    "me": false
   },
   {
-   "team": "Eastern Michigan Eagles",
-   "abbr": "EMU",
-   "w": 1,
-   "l": 2,
-   "me": true
-  },
-  {
    "team": "Central Michigan Chippewas",
    "abbr": "CMU",
    "w": 0,
-   "l": 3,
+   "l": 4,
    "me": false
   }
  ],
@@ -324,8 +324,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "67-44"
   },
   {
    "wk": "12",
@@ -334,7 +334,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "1:30 PM ET"
+   "time": "1:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -493,31 +494,35 @@
   }
  ],
  "scouting": {
-  "title": "Central Michigan Chippewas",
+  "title": "Louisville Cardinals",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 2:00 PM ET · Gervin GameAbove Center"
+    "Sat, Dec 19 · 1:30 PM ET · KFC Yum! Center"
    ],
    [
     "Record",
-    "4-6 · 12th in MAC (0-3 conference)"
+    "7-4 · T-15th in ACC by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 18 in the AP Top 25"
    ],
    [
     "Last game",
-    "L 71-86 vs. Kent State"
+    "L 66-68 at Kentucky"
    ],
    [
     "Streak",
-    "L6"
+    "L3"
    ],
    [
     "Offense",
-    "78.1 points per game (167th of 365)"
+    "81.9 points per game (99th of 365)"
    ],
    [
     "Defense",
-    "81.3 points allowed per game (339th of 365)"
+    "74.3 points allowed per game (229th of 365)"
    ]
   ],
   "keys": [],
@@ -530,29 +535,29 @@
  },
  "teamStats": [
   {
-   "v": "73.3",
+   "v": "72.7",
    "k": "Points per game",
-   "rank": 260,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "733 points in 10 games"
-  },
-  {
-   "v": "67.9",
-   "k": "Points allowed per game",
-   "rank": 86,
+   "rank": 269,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "679 allowed"
+   "lowIsGood": false,
+   "d": "800 points in 11 games"
   },
   {
-   "v": "+54",
-   "k": "Point differential",
-   "rank": 190,
+   "v": "65.7",
+   "k": "Points allowed per game",
+   "rank": 50,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "723 allowed"
+  },
+  {
+   "v": "+77",
+   "k": "Point differential",
+   "rank": 158,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],
