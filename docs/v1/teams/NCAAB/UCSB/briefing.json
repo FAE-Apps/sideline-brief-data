@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T02:20:33Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
+ "updated": "2026-12-13T08:37:22Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
  "team": {
   "abbr": "UCSB",
   "name": "UC Santa Barbara Gauchos",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-1",
+ "record": "9-1",
  "divisionPlace": "T-5th in Big West (1-1 conference)",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Yale",
-  "opponentRecord": "7-5",
-  "home": false,
-  "kickoffISO": "2026-12-13T01:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Lee's Family Forum",
-  "note": "Neutral site"
+  "week": "Game 11",
+  "opponent": "Weber State",
+  "opponentRecord": "4-7",
+  "home": true,
+  "kickoffISO": "2026-12-19T02:00:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "9:00 PM ET",
+  "venue": "The Thunderdome",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 72-56 vs. Cal Poly",
-     "body": "UC Santa Barbara beat Cal Poly 72-56 at home (Sat, Dec 5). That puts them at 8-1, T-5th in Big West (1-1 conference).",
+     "tag": "new",
+     "title": "Win, 60-51 vs. Yale",
+     "body": "UC Santa Barbara beat Yale 60-51 on a neutral site (Sat, Dec 12). That puts them at 9-1, T-5th in Big West (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Yale",
-     "body": "Game 10: vs. Yale (7-5), Sat, Dec 12 at 8:00 PM ET, Lee's Family Forum.",
+     "title": "Up next: vs. Weber State",
+     "body": "Game 11: vs. Weber State (4-7), Fri, Dec 18 at 9:00 PM ET, The Thunderdome.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "No Beauty Contest, but Gauchos Defeat Bulldogs",
+     "body": "It was another tale of two halves for the UC Santa Barbara Men's Basketball team in Nevada on Saturday night, as the Gauchos took a 14-point lead into halftime but then had to hold on to it for dear life after the break, coming away with a 60-51 win over Yale in the Jack Jones Classic.",
+     "sources": [
+      {
+       "name": "UC Santa Barbara athletics",
+       "url": "https://ucsbgauchos.com/news/2026/12/12/mens-basketball-no-beauty-contest-but-gauchos-defeat-bulldogs.aspx"
+      }
+     ],
+     "image": "https://ucsbgauchos.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/IMG_3498.JPG",
+     "published": "2026-12-13T03:06:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://ucsbgauchos.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/23/MBB_Nevada_2026_2027_0085.jpg",
      "published": "2026-11-23T21:17:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Gauchos Improve to 5-0 with Road Win at Pepperdine",
-     "body": "MALIBU, Calif. – The UC Santa Barbara men's basketball team hit the road for the first time this season and walked away with an 88-80 victory over future West Coast Conference opponent Pepperdine on Thursday night in Firestone Fieldhouse.",
-     "sources": [
-      {
-       "name": "UC Santa Barbara athletics",
-       "url": "https://ucsbgauchos.com/news/2026/11/19/mens-basketball-gauchos-improve-to-5-0-with-road-win-at-pepperdine.aspx"
-      }
-     ],
-     "image": "https://ucsbgauchos.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/19/DSC01048.JPG",
-     "published": "2026-11-20T06:33:00Z"
     }
    ]
   }
@@ -181,15 +181,15 @@
    "me": false
   },
   {
-   "team": "California Baptist Lancers",
-   "abbr": "CBU",
+   "team": "Cal State Northridge Matadors",
+   "abbr": "CSUN",
    "w": 2,
    "l": 0,
    "me": false
   },
   {
-   "team": "Cal State Northridge Matadors",
-   "abbr": "CSUN",
+   "team": "California Baptist Lancers",
+   "abbr": "CBU",
    "w": 2,
    "l": 0,
    "me": false
@@ -356,8 +356,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 12",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "60-51"
   },
   {
    "wk": "11",
@@ -366,7 +366,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Fri, Dec 18",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -557,31 +558,31 @@
   }
  ],
  "scouting": {
-  "title": "Yale Bulldogs",
+  "title": "Weber State Wildcats",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 8:00 PM ET · Lee's Family Forum"
+    "Fri, Dec 18 · 9:00 PM ET · The Thunderdome"
    ],
    [
     "Record",
-    "7-5 · 5th in Ivy by overall record"
+    "4-7 · T-5th in Big Sky (1-1 conference)"
    ],
    [
     "Last game",
-    "W 98-47 vs. Rhode Island College"
+    "W 76-75 vs. Washington State"
    ],
    [
     "Streak",
-    "W1"
+    "W2"
    ],
    [
     "Offense",
-    "72.3 points per game (275th of 365)"
+    "77.1 points per game (190th of 365)"
    ],
    [
     "Defense",
-    "68.5 points allowed per game (98th of 365)"
+    "87.1 points allowed per game (359th of 365)"
    ]
   ],
   "keys": [],
@@ -594,29 +595,29 @@
  },
  "teamStats": [
   {
-   "v": "81.7",
+   "v": "79.5",
    "k": "Points per game",
-   "rank": 107,
+   "rank": 140,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "735 points in 9 games"
+   "d": "795 points in 10 games"
   },
   {
-   "v": "60.9",
+   "v": "59.9",
    "k": "Points allowed per game",
-   "rank": 8,
+   "rank": 4,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "548 allowed"
+   "d": "599 allowed"
   },
   {
-   "v": "+187",
+   "v": "+196",
    "k": "Point differential",
-   "rank": 33,
+   "rank": 27,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

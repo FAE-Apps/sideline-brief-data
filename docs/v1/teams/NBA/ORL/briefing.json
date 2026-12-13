@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T02:20:33Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
+ "updated": "2026-12-13T08:37:22Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
  "team": {
   "abbr": "ORL",
   "name": "Orlando Magic",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "11-11",
- "divisionPlace": "7th in the Eastern Conference",
- "streak": "L1",
+ "record": "12-11",
+ "divisionPlace": "6th in the Eastern Conference",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 23",
+  "week": "Game 24",
   "opponent": "76ers",
-  "opponentRecord": "18-7",
-  "home": false,
-  "kickoffISO": "2026-12-13T00:30:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "7:30 PM ET",
+  "opponentRecord": "18-8",
+  "home": true,
+  "kickoffISO": "2026-12-15T00:00:00Z",
+  "dateLabel": "Mon, Dec 14",
+  "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 101-106 vs. Bulls",
-     "body": "The Magic lost to the Bulls 101-106 at home (Thu, Dec 10). They are 11-11, 7th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Win, 118-100 at 76ers",
+     "body": "The Magic beat the 76ers 118-100 on the road (Sat, Dec 12). They are 12-11, 6th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at 76ers",
-     "body": "Game 23: at the 76ers (18-7), Sat, Dec 12 at 7:30 PM ET.",
+     "title": "Up next: vs. 76ers",
+     "body": "Game 24: vs. the 76ers (18-8), Mon, Dec 14 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -60,13 +60,20 @@
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
    "w": 18,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
    "w": 17,
+   "l": 8,
+   "me": false
+  },
+  {
+   "team": "Miami Heat",
+   "abbr": "MIA",
+   "w": 16,
    "l": 8,
    "me": false
   },
@@ -78,32 +85,25 @@
    "me": false
   },
   {
-   "team": "Miami Heat",
-   "abbr": "MIA",
-   "w": 15,
-   "l": 8,
-   "me": false
-  },
-  {
    "team": "Atlanta Hawks",
    "abbr": "ATL",
-   "w": 14,
+   "w": 15,
    "l": 9,
-   "me": false
-  },
-  {
-   "team": "New York Knicks",
-   "abbr": "NYK",
-   "w": 13,
-   "l": 11,
    "me": false
   },
   {
    "team": "Orlando Magic",
    "abbr": "ORL",
-   "w": 11,
+   "w": 12,
    "l": 11,
    "me": true
+  },
+  {
+   "team": "New York Knicks",
+   "abbr": "NYK",
+   "w": 13,
+   "l": 12,
+   "me": false
   },
   {
    "team": "Toronto Raptors",
@@ -116,7 +116,7 @@
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
    "w": 10,
-   "l": 14,
+   "l": 15,
    "me": false
   },
   {
@@ -137,7 +137,7 @@
    "team": "Washington Wizards",
    "abbr": "WAS",
    "w": 9,
-   "l": 15,
+   "l": 16,
    "me": false
   },
   {
@@ -150,7 +150,7 @@
   {
    "team": "Charlotte Hornets",
    "abbr": "CHA",
-   "w": 5,
+   "w": 6,
    "l": 17,
    "me": false
   },
@@ -390,8 +390,8 @@
    "label": "Gm 23",
    "labelSpoken": "Game 23",
    "date": "Sat, Dec 12",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "118-100"
   },
   {
    "wk": "24",
@@ -400,7 +400,8 @@
    "label": "Gm 24",
    "labelSpoken": "Game 24",
    "date": "Mon, Dec 14",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "25",
@@ -930,27 +931,27 @@
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 7:30 PM ET"
+    "Mon, Dec 14 · 7:00 PM ET"
    ],
    [
     "Record",
-    "18-7 · 1st in the Eastern Conference"
+    "18-8 · 1st in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 93-110 vs. Pistons"
+    "L 100-118 vs. Magic"
    ],
    [
     "Streak",
-    "L2"
+    "L3"
    ],
    [
     "Offense",
-    "112.1 points per game (18th of 30)"
+    "111.7 points per game (19th of 30)"
    ],
    [
     "Defense",
-    "111.2 points allowed per game (12th of 30)"
+    "111.5 points allowed per game (12th of 30)"
    ]
   ],
   "keys": [],
@@ -963,27 +964,27 @@
  },
  "teamStats": [
   {
-   "v": "107.9",
+   "v": "108.3",
    "k": "Points per game",
    "rank": 28,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2373 points in 22 games"
+   "d": "2491 points in 23 games"
   },
   {
-   "v": "109.5",
+   "v": "109.1",
    "k": "Points allowed per game",
-   "rank": 8,
+   "rank": 7,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2409 allowed"
+   "d": "2509 allowed"
   },
   {
-   "v": "-36",
+   "v": "-18",
    "k": "Point differential",
-   "rank": 19,
+   "rank": 17,
    "of": 30,
    "tie": false,
    "lowIsGood": false

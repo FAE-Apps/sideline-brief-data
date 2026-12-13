@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T02:20:33Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
+ "updated": "2026-12-13T08:37:22Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
  "team": {
   "abbr": "CARK",
   "name": "Central Arkansas Bears",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
- "divisionPlace": "T-3rd in UAC by overall record",
- "streak": "W1",
+ "record": "7-4",
+ "divisionPlace": "T-2nd in UAC by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Colorado",
-  "opponentRecord": "5-4",
-  "home": false,
-  "kickoffISO": "2026-12-13T02:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "9:00 PM ET",
-  "venue": "CU Events Center",
+  "week": "Game 12",
+  "opponent": "East Texas A&M",
+  "opponentRecord": "4-6",
+  "home": true,
+  "kickoffISO": "2026-12-16T00:30:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "7:30 PM ET",
+  "venue": "Farris Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 117-52 vs. Kansas Christian",
-     "body": "Central Arkansas beat Kansas Christian 117-52 at home (Sat, Dec 5). That puts them at 6-4, T-3rd in UAC by overall record.",
+     "tag": "new",
+     "title": "Win, 72-70 at Colorado",
+     "body": "Central Arkansas beat Colorado 72-70 on the road (Sat, Dec 12). That puts them at 7-4, T-2nd in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Colorado",
-     "body": "Game 11: at Colorado (5-4), Sat, Dec 12 at 9:00 PM ET, CU Events Center.",
+     "title": "Up next: vs. East Texas A&M",
+     "body": "Game 12: vs. East Texas A&M (4-6), Tue, Dec 15 at 7:30 PM ET, Farris Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Robinson's Career High 30 Points Pushes Bears Past P4 Colorado",
+     "body": "Boulder, Colo. - Central Arkansas (7-4) defeated University of Colorado (5-5) 72-70 on Saturday night behind a late 9-0 run. It was Central Arkansas's second-ever win over a Power 4 opponent, the Bears beat California in 2017. Central Arkansas went 19 of 23 at the free-throw line, while Colorado finished 5 of 8.",
+     "sources": [
+      {
+       "name": "Central Arkansas athletics",
+       "url": "https://ucasports.com/news/2026/12/12/mens-basketball-robinsons-career-high-30-points-pushes-bears-past-p4-colorado.aspx"
+      }
+     ],
+     "image": "https://ucasports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/IMG_5047.jpg",
+     "published": "2026-12-13T05:04:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://ucasports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/21/IMG_5294.jpg",
      "published": "2026-11-21T23:34:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Preview: ASUN/UAC Crossover Powered by Unisun Sports",
-     "body": "ASUN/UAC Crossover Powered by Unisun Sports",
-     "sources": [
-      {
-       "name": "Central Arkansas athletics",
-       "url": "https://ucasports.com/news/2026/11/20/mens-basketball-preview-asun-uac-crossover-powered-by-unisun-sports.aspx"
-      }
-     ],
-     "image": "https://ucasports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/20/IMG_4196.jpg",
-     "published": "2026-11-20T16:13:00Z"
     }
    ]
   }
@@ -181,18 +181,18 @@
    "me": false
   },
   {
+   "team": "Central Arkansas Bears",
+   "abbr": "CARK",
+   "w": 7,
+   "l": 4,
+   "me": true
+  },
+  {
    "team": "Abilene Christian Wildcats",
    "abbr": "ACU",
    "w": 7,
    "l": 4,
    "me": false
-  },
-  {
-   "team": "Central Arkansas Bears",
-   "abbr": "CARK",
-   "w": 6,
-   "l": 4,
-   "me": true
   },
   {
    "team": "UT Arlington Mavericks",
@@ -216,17 +216,17 @@
    "me": false
   },
   {
-   "team": "Little Rock Trojans",
-   "abbr": "LR",
+   "team": "Austin Peay Governors",
+   "abbr": "APSU",
    "w": 4,
    "l": 6,
    "me": false
   },
   {
-   "team": "Austin Peay Governors",
-   "abbr": "APSU",
+   "team": "Little Rock Trojans",
+   "abbr": "LR",
    "w": 4,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
@@ -345,8 +345,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "72-70"
   },
   {
    "wk": "12",
@@ -355,7 +355,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -532,31 +533,31 @@
   }
  ],
  "scouting": {
-  "title": "Colorado Buffaloes",
+  "title": "East Texas A&M Lions",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 9:00 PM ET · CU Events Center"
+    "Tue, Dec 15 · 7:30 PM ET · Farris Center"
    ],
    [
     "Record",
-    "5-4 · 14th in Big 12 by overall record"
+    "4-6 · T-8th in Southland (0-2 conference)"
    ],
    [
     "Last game",
-    "W 75-60 vs. Colorado State"
+    "L 74-90 at Lamar"
    ],
    [
     "Streak",
-    "W2"
+    "L3"
    ],
    [
     "Offense",
-    "75.1 points per game (229th of 365)"
+    "71.3 points per game (285th of 365)"
    ],
    [
     "Defense",
-    "68.3 points allowed per game (95th of 365)"
+    "80.0 points allowed per game (326th of 365)"
    ]
   ],
   "keys": [],
@@ -569,27 +570,27 @@
  },
  "teamStats": [
   {
-   "v": "84.1",
+   "v": "83.0",
    "k": "Points per game",
-   "rank": 59,
+   "rank": 75,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "841 points in 10 games"
+   "d": "913 points in 11 games"
   },
   {
-   "v": "70.9",
+   "v": "70.8",
    "k": "Points allowed per game",
-   "rank": 155,
+   "rank": 151,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "709 allowed"
+   "d": "779 allowed"
   },
   {
-   "v": "+132",
+   "v": "+134",
    "k": "Point differential",
-   "rank": 86,
+   "rank": 84,
    "of": 365,
    "tie": true,
    "lowIsGood": false

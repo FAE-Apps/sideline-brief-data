@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T02:20:33Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
+ "updated": "2026-12-13T08:37:22Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
  "team": {
   "abbr": "SIU",
   "name": "Southern Illinois Salukis",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-5",
+ "record": "6-5",
  "divisionPlace": "T-2nd in MVC (0-0 conference)",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Little Rock",
-  "opponentRecord": "4-6",
-  "home": false,
-  "kickoffISO": "2026-12-13T01:00:00Z",
-  "dateLabel": "Sat, Dec 12",
+  "week": "Game 12",
+  "opponent": "Northern Iowa",
+  "opponentRecord": "5-7",
+  "home": true,
+  "kickoffISO": "2026-12-19T01:00:00Z",
+  "dateLabel": "Fri, Dec 18",
   "timeLabel": "8:00 PM ET",
-  "venue": "Jack Stephens Center",
+  "venue": "Banterra Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 77-55 vs. Southeast Missouri State",
-     "body": "Southern Illinois beat Southeast Missouri State 77-55 at home (Wed, Dec 9). That puts them at 5-5, T-2nd in MVC (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 99-93 at Little Rock",
+     "body": "Southern Illinois beat Little Rock 99-93 on the road (Sat, Dec 12). That puts them at 6-5, T-2nd in MVC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Little Rock",
-     "body": "Game 11: at Little Rock (4-6), Sat, Dec 12 at 8:00 PM ET, Jack Stephens Center.",
+     "title": "Up next: vs. Northern Iowa",
+     "body": "Game 12: vs. Northern Iowa (5-7), Fri, Dec 18 at 8:00 PM ET, Banterra Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Haynes' Career-high 34, McClure's 18 Lift Salukis Past Little Rock, 99-93",
+     "body": "From the Southern Illinois athletics site · Sat, Dec 12.",
+     "sources": [
+      {
+       "name": "Southern Illinois athletics",
+       "url": "https://siusalukis.com/news/2026/12/12/mens-basketball-haynes-mcclure-post-career-nights-power-salukis-to-99-93-road-win-at-little-rock"
+      }
+     ],
+     "image": "https://siusalukis.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/HZYl7GEWwAAJEFn.jpeg",
+     "published": "2026-12-13T04:54:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -303,8 +317,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "99-93"
   },
   {
    "wk": "12",
@@ -313,7 +327,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Fri, Dec 18",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -478,31 +493,31 @@
   }
  ],
  "scouting": {
-  "title": "Little Rock Trojans",
+  "title": "Northern Iowa Panthers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 8:00 PM ET · Jack Stephens Center"
+    "Fri, Dec 18 · 8:00 PM ET · Banterra Center"
    ],
    [
     "Record",
-    "4-6 · T-7th in UAC by overall record"
+    "5-7 · T-2nd in MVC (0-0 conference)"
    ],
    [
     "Last game",
-    "L 77-88 at Arkansas State"
+    "L 79-89 at UC Irvine"
    ],
    [
     "Streak",
-    "L2"
+    "L1"
    ],
    [
     "Offense",
-    "77.5 points per game (183rd of 365)"
+    "76.3 points per game (204th of 365)"
    ],
    [
     "Defense",
-    "77.9 points allowed per game (300th of 365)"
+    "79.9 points allowed per game (324th of 365)"
    ]
   ],
   "keys": [],
@@ -515,27 +530,27 @@
  },
  "teamStats": [
   {
-   "v": "80.8",
+   "v": "82.5",
    "k": "Points per game",
-   "rank": 119,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "808 points in 10 games"
-  },
-  {
-   "v": "72.8",
-   "k": "Points allowed per game",
-   "rank": 194,
+   "rank": 92,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "728 allowed"
+   "lowIsGood": false,
+   "d": "907 points in 11 games"
   },
   {
-   "v": "+80",
+   "v": "74.6",
+   "k": "Points allowed per game",
+   "rank": 235,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "821 allowed"
+  },
+  {
+   "v": "+86",
    "k": "Point differential",
-   "rank": 151,
+   "rank": 139,
    "of": 365,
    "tie": true,
    "lowIsGood": false

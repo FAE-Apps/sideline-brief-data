@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T02:20:33Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
+ "updated": "2026-12-13T08:37:22Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
  "team": {
   "abbr": "UTA",
   "name": "Utah Jazz",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "7-18",
- "divisionPlace": "T-12th in the Western Conference",
- "streak": "W2",
+ "record": "7-19",
+ "divisionPlace": "13th in the Western Conference",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 26",
-  "opponent": "Nuggets",
-  "opponentRecord": "12-10",
+  "week": "Game 27",
+  "opponent": "Timberwolves",
+  "opponentRecord": "19-7",
   "home": true,
-  "kickoffISO": "2026-12-13T02:30:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "9:30 PM ET",
+  "kickoffISO": "2026-12-15T02:00:00Z",
+  "dateLabel": "Mon, Dec 14",
+  "timeLabel": "9:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Win, 120-119 at Lakers",
-     "body": "The Jazz beat the Lakers 120-119 on the road (Thu, Dec 10). They are 7-18, T-12th in the Western Conference.",
+     "title": "Loss, 123-137 vs. Nuggets",
+     "body": "The Jazz lost to the Nuggets 123-137 at home (Sat, Dec 12). They are 7-19, 13th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Nuggets",
-     "body": "Game 26: vs. the Nuggets (12-10), Sat, Dec 12 at 9:30 PM ET.",
+     "title": "Up next: vs. Timberwolves",
+     "body": "Game 27: vs. the Timberwolves (19-7), Mon, Dec 14 at 9:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -80,7 +80,7 @@
   {
    "team": "Minnesota Timberwolves",
    "abbr": "MIN",
-   "w": 18,
+   "w": 19,
    "l": 7,
    "me": false
   },
@@ -95,7 +95,14 @@
    "team": "Portland Trail Blazers",
    "abbr": "POR",
    "w": 15,
-   "l": 9,
+   "l": 10,
+   "me": false
+  },
+  {
+   "team": "Golden State Warriors",
+   "abbr": "GSW",
+   "w": 14,
+   "l": 10,
    "me": false
   },
   {
@@ -106,16 +113,9 @@
    "me": false
   },
   {
-   "team": "Golden State Warriors",
-   "abbr": "GSW",
-   "w": 13,
-   "l": 10,
-   "me": false
-  },
-  {
    "team": "Denver Nuggets",
    "abbr": "DEN",
-   "w": 12,
+   "w": 13,
    "l": 10,
    "me": false
   },
@@ -130,7 +130,7 @@
    "team": "Phoenix Suns",
    "abbr": "PHX",
    "w": 10,
-   "l": 13,
+   "l": 14,
    "me": false
   },
   {
@@ -144,7 +144,7 @@
    "team": "Utah Jazz",
    "abbr": "UTA",
    "w": 7,
-   "l": 18,
+   "l": 19,
    "me": true
   },
   {
@@ -420,8 +420,8 @@
    "label": "Gm 26",
    "labelSpoken": "Game 26",
    "date": "Sat, Dec 12",
-   "time": "9:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "123-137"
   },
   {
    "wk": "27",
@@ -430,7 +430,8 @@
    "label": "Gm 27",
    "labelSpoken": "Game 27",
    "date": "Mon, Dec 14",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "28",
@@ -929,31 +930,31 @@
   }
  ],
  "scouting": {
-  "title": "Denver Nuggets",
+  "title": "Minnesota Timberwolves",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 9:30 PM ET"
+    "Mon, Dec 14 · 9:00 PM ET"
    ],
    [
     "Record",
-    "12-10 · 9th in the Western Conference"
+    "19-7 · 4th in the Western Conference"
    ],
    [
     "Last game",
-    "L 117-142 at Warriors"
+    "W 131-119 at Suns"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "114.3 points per game (9th of 30)"
+    "115.8 points per game (5th of 30)"
    ],
    [
     "Defense",
-    "115.8 points allowed per game (22nd of 30)"
+    "106.9 points allowed per game (5th of 30)"
    ]
   ],
   "keys": [],
@@ -966,27 +967,27 @@
  },
  "teamStats": [
   {
-   "v": "109.9",
+   "v": "110.4",
    "k": "Points per game",
-   "rank": 25,
+   "rank": 23,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2747 points in 25 games"
+   "d": "2870 points in 26 games"
   },
   {
-   "v": "114.9",
+   "v": "115.8",
    "k": "Points allowed per game",
-   "rank": 20,
+   "rank": 22,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2873 allowed"
+   "d": "3010 allowed"
   },
   {
-   "v": "-126",
+   "v": "-140",
    "k": "Point differential",
-   "rank": 22,
+   "rank": 25,
    "of": 30,
    "tie": false,
    "lowIsGood": false

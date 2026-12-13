@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T02:20:33Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
+ "updated": "2026-12-13T08:37:22Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
  "team": {
   "abbr": "NEB",
   "name": "Nebraska Cornhuskers",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-1",
+ "record": "10-1",
  "divisionPlace": "T-6th in Big Ten (1-1 conference)",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Missouri",
-  "opponentRecord": "7-3",
-  "home": false,
-  "kickoffISO": "2026-12-13T00:00:00Z",
-  "dateLabel": "Sat, Dec 12",
+  "week": "Game 12",
+  "opponent": "Mount St. Mary's",
+  "opponentRecord": "3-7",
+  "home": true,
+  "kickoffISO": "2026-12-18T00:00:00Z",
+  "dateLabel": "Thu, Dec 17",
   "timeLabel": "7:00 PM ET",
-  "venue": "T-Mobile Center",
-  "note": "Neutral site"
+  "venue": "Pinnacle Bank Arena",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 98-69 at Penn State",
-     "body": "Nebraska beat Penn State 98-69 on the road (Tue, Dec 8). That puts them at 9-1, T-6th in Big Ten (1-1 conference).",
+     "tag": "new",
+     "title": "Win, 83-75 vs. Missouri",
+     "body": "Nebraska beat Missouri 83-75 on a neutral site (Sat, Dec 12). That puts them at 10-1, T-6th in Big Ten (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Missouri",
-     "body": "Game 11: vs. Missouri (7-3), Sat, Dec 12 at 7:00 PM ET, T-Mobile Center.",
+     "title": "Up next: vs. Mount St. Mary's",
+     "body": "Game 12: vs. Mount St. Mary's (3-7), Thu, Dec 17 at 7:00 PM ET, Pinnacle Bank Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 24 in the AP Top 25",
-     "body": "Nebraska is ranked No. 24 in the latest AP Top 25, at 9-1.",
+     "body": "Nebraska is ranked No. 24 in the latest AP Top 25, at 10-1.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -307,8 +307,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "83-75"
   },
   {
    "wk": "12",
@@ -317,7 +317,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Thu, Dec 17",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -500,31 +501,31 @@
   }
  ],
  "scouting": {
-  "title": "Missouri Tigers",
+  "title": "Mount St. Mary's Mountaineers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 7:00 PM ET · T-Mobile Center"
+    "Thu, Dec 17 · 7:00 PM ET · Pinnacle Bank Arena"
    ],
    [
     "Record",
-    "7-3 · T-10th in SEC by overall record"
+    "3-7 · T-5th in Metro (1-1 conference)"
    ],
    [
     "Last game",
-    "L 64-97 vs. Kansas"
+    "L 60-63 at Coppin State"
    ],
    [
     "Streak",
-    "L2"
+    "L1"
    ],
    [
     "Offense",
-    "85.3 points per game (46th of 365)"
+    "64.1 points per game (347th of 365)"
    ],
    [
     "Defense",
-    "66.6 points allowed per game (59th of 365)"
+    "75.1 points allowed per game (245th of 365)"
    ]
   ],
   "keys": [],
@@ -537,29 +538,29 @@
  },
  "teamStats": [
   {
-   "v": "87.0",
+   "v": "86.6",
    "k": "Points per game",
-   "rank": 31,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "870 points in 10 games"
-  },
-  {
-   "v": "67.7",
-   "k": "Points allowed per game",
-   "rank": 77,
+   "rank": 33,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "677 allowed"
+   "lowIsGood": false,
+   "d": "953 points in 11 games"
   },
   {
-   "v": "+193",
-   "k": "Point differential",
-   "rank": 28,
+   "v": "68.4",
+   "k": "Points allowed per game",
+   "rank": 94,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "752 allowed"
+  },
+  {
+   "v": "+201",
+   "k": "Point differential",
+   "rank": 26,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

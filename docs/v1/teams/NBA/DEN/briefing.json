@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T02:20:33Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
+ "updated": "2026-12-13T08:37:22Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
  "team": {
   "abbr": "DEN",
   "name": "Denver Nuggets",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "12-10",
- "divisionPlace": "9th in the Western Conference",
- "streak": "L1",
+ "record": "13-10",
+ "divisionPlace": "T-8th in the Western Conference",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 23",
-  "opponent": "Jazz",
-  "opponentRecord": "7-18",
+  "week": "Game 24",
+  "opponent": "Trail Blazers",
+  "opponentRecord": "15-10",
   "home": false,
-  "kickoffISO": "2026-12-13T02:30:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "9:30 PM ET",
+  "kickoffISO": "2026-12-16T04:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "11:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Loss, 117-142 at Warriors",
-     "body": "The Nuggets lost to the Warriors 117-142 on the road (Thu, Dec 10). They are 12-10, 9th in the Western Conference.",
+     "title": "Win, 137-123 at Jazz",
+     "body": "The Nuggets beat the Jazz 137-123 on the road (Sat, Dec 12). They are 13-10, T-8th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Jazz",
-     "body": "Game 23: at the Jazz (7-18), Sat, Dec 12 at 9:30 PM ET.",
+     "title": "Up next: at Trail Blazers",
+     "body": "Game 24: at the Trail Blazers (15-10), Tue, Dec 15 at 11:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -80,7 +80,7 @@
   {
    "team": "Minnesota Timberwolves",
    "abbr": "MIN",
-   "w": 18,
+   "w": 19,
    "l": 7,
    "me": false
   },
@@ -95,7 +95,14 @@
    "team": "Portland Trail Blazers",
    "abbr": "POR",
    "w": 15,
-   "l": 9,
+   "l": 10,
+   "me": false
+  },
+  {
+   "team": "Golden State Warriors",
+   "abbr": "GSW",
+   "w": 14,
+   "l": 10,
    "me": false
   },
   {
@@ -106,16 +113,9 @@
    "me": false
   },
   {
-   "team": "Golden State Warriors",
-   "abbr": "GSW",
-   "w": 13,
-   "l": 10,
-   "me": false
-  },
-  {
    "team": "Denver Nuggets",
    "abbr": "DEN",
-   "w": 12,
+   "w": 13,
    "l": 10,
    "me": true
   },
@@ -130,7 +130,7 @@
    "team": "Phoenix Suns",
    "abbr": "PHX",
    "w": 10,
-   "l": 13,
+   "l": 14,
    "me": false
   },
   {
@@ -144,7 +144,7 @@
    "team": "Utah Jazz",
    "abbr": "UTA",
    "w": 7,
-   "l": 18,
+   "l": 19,
    "me": false
   },
   {
@@ -390,8 +390,8 @@
    "label": "Gm 23",
    "labelSpoken": "Game 23",
    "date": "Sat, Dec 12",
-   "time": "9:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "137-123"
   },
   {
    "wk": "24",
@@ -400,7 +400,8 @@
    "label": "Gm 24",
    "labelSpoken": "Game 24",
    "date": "Tue, Dec 15",
-   "time": "11:00 PM ET"
+   "time": "11:00 PM ET",
+   "next": true
   },
   {
    "wk": "25",
@@ -926,31 +927,31 @@
   }
  ],
  "scouting": {
-  "title": "Utah Jazz",
+  "title": "Portland Trail Blazers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 9:30 PM ET"
+    "Tue, Dec 15 · 11:00 PM ET"
    ],
    [
     "Record",
-    "7-18 · T-12th in the Western Conference"
+    "15-10 · 6th in the Western Conference"
    ],
    [
     "Last game",
-    "W 120-119 at Lakers"
+    "L 114-121 vs. Hawks"
    ],
    [
     "Streak",
-    "W2"
+    "L3"
    ],
    [
     "Offense",
-    "109.9 points per game (25th of 30)"
+    "114.0 points per game (12th of 30)"
    ],
    [
     "Defense",
-    "114.9 points allowed per game (20th of 30)"
+    "110.6 points allowed per game (10th of 30)"
    ]
   ],
   "keys": [],
@@ -963,29 +964,29 @@
  },
  "teamStats": [
   {
-   "v": "114.3",
+   "v": "115.3",
    "k": "Points per game",
-   "rank": 9,
+   "rank": 7,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2515 points in 22 games"
+   "d": "2652 points in 23 games"
   },
   {
-   "v": "115.8",
+   "v": "116.1",
    "k": "Points allowed per game",
-   "rank": 22,
+   "rank": 23,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2548 allowed"
+   "d": "2671 allowed"
   },
   {
-   "v": "-33",
+   "v": "-19",
    "k": "Point differential",
-   "rank": 17,
+   "rank": 18,
    "of": 30,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

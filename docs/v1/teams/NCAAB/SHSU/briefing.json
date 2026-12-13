@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T02:20:33Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
+ "updated": "2026-12-13T08:37:22Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
  "team": {
   "abbr": "SHSU",
   "name": "Sam Houston Bearkats",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-5",
- "divisionPlace": "T-7th in CUSA by overall record",
- "streak": "W1",
+ "record": "5-6",
+ "divisionPlace": "9th in CUSA by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Nevada",
-  "opponentRecord": "8-2",
+  "week": "Game 12",
+  "opponent": "Omaha",
+  "opponentRecord": "6-6",
   "home": false,
-  "kickoffISO": "2026-12-13T03:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "10:00 PM ET",
-  "venue": "Lawlor Events Center",
+  "kickoffISO": "2026-12-16T01:45:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "8:45 PM ET",
+  "venue": "Baxter Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 77-64 at Denver",
-     "body": "Sam Houston beat Denver 77-64 on the road (Wed, Dec 9). That puts them at 5-5, T-7th in CUSA by overall record.",
+     "tag": "new",
+     "title": "Loss, 64-79 at Nevada",
+     "body": "Sam Houston lost to Nevada 64-79 on the road (Sat, Dec 12). That puts them at 5-6, 9th in CUSA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Nevada",
-     "body": "Game 11: at Nevada (8-2), Sat, Dec 12 at 10:00 PM ET, Lawlor Events Center.",
+     "title": "Up next: at Omaha",
+     "body": "Game 12: at Omaha (6-6), Tue, Dec 15 at 8:45 PM ET, Baxter Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Late run lifts Nevada past Kats",
+     "body": "RENO, Nev. — Sam Houston could not overcome a late run as Nevada picked up a 79-64 victory Saturday night at Lawlor Events Center.",
+     "sources": [
+      {
+       "name": "Sam Houston athletics",
+       "url": "https://gobearkats.com/news/2026/12/12/mens-basketball-late-run-lifts-nevada-past-kats"
+      }
+     ],
+     "image": "https://gobearkats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/DSC03604.jpg",
+     "published": "2026-12-13T05:27:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://gobearkats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/3/5/_SRB4238.jpg",
      "published": "2026-11-18T15:57:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Kats run out of time at Wyoming",
-     "body": "LARAMIE, Wyo. — Sam Houston made a furious rally in the final two and a half minutes but came up short in an 81-79 loss to Wyoming on Tuesday evening at Arena-Auditorium.",
-     "sources": [
-      {
-       "name": "Sam Houston athletics",
-       "url": "https://gobearkats.com/news/2026/11/17/mens-basketball-kats-run-out-of-time-at-wyoming"
-      }
-     ],
-     "image": "https://gobearkats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/17/Sam_Houston_Shot_.jpg",
-     "published": "2026-11-18T03:43:00Z"
     }
    ]
   }
@@ -233,7 +233,7 @@
    "team": "Sam Houston Bearkats",
    "abbr": "SHSU",
    "w": 5,
-   "l": 5,
+   "l": 6,
    "me": true
   },
   {
@@ -352,8 +352,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "64-79"
   },
   {
    "wk": "12",
@@ -362,7 +362,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "8:45 PM ET"
+   "time": "8:45 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -531,31 +532,31 @@
   }
  ],
  "scouting": {
-  "title": "Nevada Wolf Pack",
+  "title": "Omaha Mavericks",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 10:00 PM ET · Lawlor Events Center"
+    "Tue, Dec 15 · 8:45 PM ET · Baxter Arena"
    ],
    [
     "Record",
-    "8-2 · 2nd in Mountain West by overall record"
+    "6-6 · T-5th in Summit by overall record"
    ],
    [
     "Last game",
-    "W 78-68 vs. Loyola Marymount"
+    "L 38-79 at Texas Tech"
    ],
    [
     "Streak",
-    "W6"
+    "L1"
    ],
    [
     "Offense",
-    "80.7 points per game (123rd of 365)"
+    "70.2 points per game (300th of 365)"
    ],
    [
     "Defense",
-    "67.8 points allowed per game (80th of 365)"
+    "75.8 points allowed per game (259th of 365)"
    ]
   ],
   "keys": [],
@@ -568,27 +569,27 @@
  },
  "teamStats": [
   {
-   "v": "80.3",
+   "v": "78.8",
    "k": "Points per game",
-   "rank": 128,
+   "rank": 152,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "803 points in 10 games"
+   "d": "867 points in 11 games"
   },
   {
-   "v": "77.4",
+   "v": "77.5",
    "k": "Points allowed per game",
-   "rank": 290,
+   "rank": 293,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "774 allowed"
+   "d": "853 allowed"
   },
   {
-   "v": "+29",
+   "v": "+14",
    "k": "Point differential",
-   "rank": 219,
+   "rank": 236,
    "of": 365,
    "tie": true,
    "lowIsGood": false

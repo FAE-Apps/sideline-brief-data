@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T02:20:33Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
+ "updated": "2026-12-13T08:37:22Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
  "team": {
   "abbr": "SEA",
   "name": "Seattle U Redhawks",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
- "divisionPlace": "3rd in WCC by overall record",
- "streak": "W2",
+ "record": "8-3",
+ "divisionPlace": "2nd in WCC by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Puget Sound",
-  "opponentRecord": null,
+  "week": "Game 12",
+  "opponent": "Austin Peay",
+  "opponentRecord": "4-6",
   "home": true,
-  "kickoffISO": "2026-12-13T01:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2026-12-16T03:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "10:00 PM ET",
   "venue": "Redhawk Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 73-62 at San José State",
-     "body": "Seattle U beat San José State 73-62 on the road (Sat, Dec 5). That puts them at 7-3, 3rd in WCC by overall record.",
+     "tag": "new",
+     "title": "Win, 85-48 vs. Puget Sound",
+     "body": "Seattle U beat Puget Sound 85-48 at home (Sat, Dec 12). That puts them at 8-3, 2nd in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Puget Sound",
-     "body": "Game 11: vs. Puget Sound, Sat, Dec 12 at 8:00 PM ET, Redhawk Center.",
+     "title": "Up next: vs. Austin Peay",
+     "body": "Game 12: vs. Austin Peay (4-6), Tue, Dec 15 at 10:00 PM ET, Redhawk Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -64,16 +64,9 @@
    "me": false
   },
   {
-   "team": "Santa Clara Broncos",
-   "abbr": "SCU",
-   "w": 8,
-   "l": 3,
-   "me": false
-  },
-  {
    "team": "Seattle U Redhawks",
    "abbr": "SEA",
-   "w": 7,
+   "w": 8,
    "l": 3,
    "me": true
   },
@@ -101,6 +94,13 @@
   {
    "team": "Pepperdine Waves",
    "abbr": "PEPP",
+   "w": 8,
+   "l": 4,
+   "me": false
+  },
+  {
+   "team": "Santa Clara Broncos",
+   "abbr": "SCU",
    "w": 8,
    "l": 4,
    "me": false
@@ -235,8 +235,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "85-48"
   },
   {
    "wk": "12",
@@ -245,7 +245,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -403,30 +404,65 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Austin Peay Governors",
+  "facts": [
+   [
+    "Game",
+    "Tue, Dec 15 · 10:00 PM ET · Redhawk Center"
+   ],
+   [
+    "Record",
+    "4-6 · 7th in UAC by overall record"
+   ],
+   [
+    "Last game",
+    "W 76-68 vs. Air Force"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "75.8 points per game (216th of 365)"
+   ],
+   [
+    "Defense",
+    "74.4 points allowed per game (233rd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "77.9",
+   "v": "78.5",
    "k": "Points per game",
-   "rank": 172,
+   "rank": 155,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "779 points in 10 games"
+   "d": "864 points in 11 games"
   },
   {
-   "v": "65.4",
+   "v": "63.8",
    "k": "Points allowed per game",
-   "rank": 42,
+   "rank": 29,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "654 allowed"
+   "d": "702 allowed"
   },
   {
-   "v": "+125",
+   "v": "+162",
    "k": "Point differential",
-   "rank": 97,
+   "rank": 56,
    "of": 365,
    "tie": true,
    "lowIsGood": false

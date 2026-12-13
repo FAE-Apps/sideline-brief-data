@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T02:20:33Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
+ "updated": "2026-12-13T08:37:22Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
  "team": {
   "abbr": "MIA",
   "name": "Miami Heat",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "15-8",
- "divisionPlace": "T-3rd in the Eastern Conference",
- "streak": "W1",
+ "record": "16-8",
+ "divisionPlace": "3rd in the Eastern Conference",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 24",
-  "opponent": "Knicks",
-  "opponentRecord": "13-11",
-  "home": true,
-  "kickoffISO": "2026-12-13T01:30:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "8:30 PM ET",
+  "week": "Game 25",
+  "opponent": "Bulls",
+  "opponentRecord": "9-14",
+  "home": false,
+  "kickoffISO": "2026-12-15T01:00:00Z",
+  "dateLabel": "Mon, Dec 14",
+  "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 139-89 vs. Cavaliers",
-     "body": "The Heat beat the Cavaliers 139-89 at home (Thu, Dec 10). They are 15-8, T-3rd in the Eastern Conference.",
+     "tag": "new",
+     "title": "Win, 104-98 vs. Knicks",
+     "body": "The Heat beat the Knicks 104-98 at home (Sat, Dec 12). They are 16-8, 3rd in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Knicks",
-     "body": "Game 24: vs. the Knicks (13-11), Sat, Dec 12 at 8:30 PM ET.",
+     "title": "Up next: at Bulls",
+     "body": "Game 25: at the Bulls (9-14), Mon, Dec 14 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -60,7 +60,7 @@
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
    "w": 18,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
@@ -71,6 +71,13 @@
    "me": false
   },
   {
+   "team": "Miami Heat",
+   "abbr": "MIA",
+   "w": 16,
+   "l": 8,
+   "me": true
+  },
+  {
    "team": "Detroit Pistons",
    "abbr": "DET",
    "w": 15,
@@ -78,31 +85,24 @@
    "me": false
   },
   {
-   "team": "Miami Heat",
-   "abbr": "MIA",
-   "w": 15,
-   "l": 8,
-   "me": true
-  },
-  {
    "team": "Atlanta Hawks",
    "abbr": "ATL",
-   "w": 14,
+   "w": 15,
    "l": 9,
+   "me": false
+  },
+  {
+   "team": "Orlando Magic",
+   "abbr": "ORL",
+   "w": 12,
+   "l": 11,
    "me": false
   },
   {
    "team": "New York Knicks",
    "abbr": "NYK",
    "w": 13,
-   "l": 11,
-   "me": false
-  },
-  {
-   "team": "Orlando Magic",
-   "abbr": "ORL",
-   "w": 11,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
@@ -116,7 +116,7 @@
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
    "w": 10,
-   "l": 14,
+   "l": 15,
    "me": false
   },
   {
@@ -137,7 +137,7 @@
    "team": "Washington Wizards",
    "abbr": "WAS",
    "w": 9,
-   "l": 15,
+   "l": 16,
    "me": false
   },
   {
@@ -150,7 +150,7 @@
   {
    "team": "Charlotte Hornets",
    "abbr": "CHA",
-   "w": 5,
+   "w": 6,
    "l": 17,
    "me": false
   },
@@ -400,8 +400,8 @@
    "label": "Gm 24",
    "labelSpoken": "Game 24",
    "date": "Sat, Dec 12",
-   "time": "8:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "104-98"
   },
   {
    "wk": "25",
@@ -410,7 +410,8 @@
    "label": "Gm 25",
    "labelSpoken": "Game 25",
    "date": "Mon, Dec 14",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "26",
@@ -927,19 +928,19 @@
   }
  ],
  "scouting": {
-  "title": "New York Knicks",
+  "title": "Chicago Bulls",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 8:30 PM ET"
+    "Mon, Dec 14 · 8:00 PM ET"
    ],
    [
     "Record",
-    "13-11 · 6th in the Eastern Conference"
+    "9-14 · 10th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 114-103 at Hornets"
+    "W 106-101 at Magic"
    ],
    [
     "Streak",
@@ -947,11 +948,11 @@
    ],
    [
     "Offense",
-    "109.7 points per game (26th of 30)"
+    "114.2 points per game (11th of 30)"
    ],
    [
     "Defense",
-    "106.3 points allowed per game (4th of 30)"
+    "120.2 points allowed per game (28th of 30)"
    ]
   ],
   "keys": [],
@@ -964,27 +965,27 @@
  },
  "teamStats": [
   {
-   "v": "119.4",
+   "v": "118.8",
    "k": "Points per game",
    "rank": 1,
    "of": 30,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "2746 points in 23 games"
+   "d": "2850 points in 24 games"
   },
   {
-   "v": "117.1",
+   "v": "116.3",
    "k": "Points allowed per game",
-   "rank": 25,
+   "rank": 24,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2694 allowed"
+   "d": "2792 allowed"
   },
   {
-   "v": "+52",
+   "v": "+58",
    "k": "Point differential",
-   "rank": 12,
+   "rank": 11,
    "of": 30,
    "tie": false,
    "lowIsGood": false

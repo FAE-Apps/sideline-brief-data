@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T02:20:33Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
+ "updated": "2026-12-13T08:37:22Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
  "team": {
   "abbr": "UCSD",
   "name": "UC San Diego Tritons",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-5",
+ "record": "5-5",
  "divisionPlace": "T-9th in Big West (0-2 conference)",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Stanton",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-13T02:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "9:00 PM ET",
-  "venue": "LionTree Arena",
+  "week": "Game 11",
+  "opponent": "St. Thomas-Minnesota",
+  "opponentRecord": "8-7",
+  "home": false,
+  "kickoffISO": "2026-12-16T01:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Lee & Penny Anderson Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 57-77 at UC Irvine",
-     "body": "UC San Diego lost to UC Irvine 57-77 on the road (Sat, Dec 5). That puts them at 4-5, T-9th in Big West (0-2 conference).",
+     "tag": "new",
+     "title": "Win, 91-57 vs. Stanton",
+     "body": "UC San Diego beat Stanton 91-57 at home (Sat, Dec 12). That puts them at 5-5, T-9th in Big West (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Stanton",
-     "body": "Game 10: vs. Stanton, Sat, Dec 12 at 9:00 PM ET, LionTree Arena.",
+     "title": "Up next: at St. Thomas-Minnesota",
+     "body": "Game 11: at St. Thomas-Minnesota (8-7), Tue, Dec 15 at 8:00 PM ET, Lee & Penny Anderson Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Total Team Effort Lifts Tritons to Win Over Elks",
+     "body": "UC San Diego had three in double figures as the Tritons rolled to a 91-57 win over visiting Stanton Saturday night at LionTree Arena. The 34-point margin of victory was the Tritons' largest this season. Alex Chaikin led the Tritons with a season-high 17 points.",
+     "sources": [
+      {
+       "name": "UC San Diego athletics",
+       "url": "https://ucsdtritons.com/news/2026/12/12/mens-basketball-total-team-effort-lifts-tritons-to-win-over-elks.aspx"
+      }
+     ],
+     "image": "https://ucsdtritons.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/UCSD_MBB_3_Dec_2026_040.jpg",
+     "published": "2026-12-13T04:28:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://ucsdtritons.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/1920x1080_AOTW_12-07.png",
      "published": "2026-12-07T19:30:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Tritons Fall at UC Irvine",
-     "body": "UC Irvine scored 36 points in the paint and 19 on the fast break as the Anteaters downed visiting UC San Diego, 77-57, Saturday night in Bren Events Center to conclude Big West Bold Week. Tama Isaac led the way with 14 for UCI (6-3, 2-0). Jaden Vance paced the Tritons with 16 points and seven boards.",
-     "sources": [
-      {
-       "name": "UC San Diego athletics",
-       "url": "https://ucsdtritons.com/news/2026/12/5/mens-basketball-tritons-fall-at-uc-irvine.aspx"
-      }
-     ],
-     "image": "https://ucsdtritons.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/22/IMG_3101.jpg",
-     "published": "2026-12-06T05:12:00Z"
     }
    ]
   }
@@ -111,15 +111,15 @@
    "me": false
   },
   {
-   "team": "California Baptist Lancers",
-   "abbr": "CBU",
+   "team": "Cal State Northridge Matadors",
+   "abbr": "CSUN",
    "w": 2,
    "l": 0,
    "me": false
   },
   {
-   "team": "Cal State Northridge Matadors",
-   "abbr": "CSUN",
+   "team": "California Baptist Lancers",
+   "abbr": "CBU",
    "w": 2,
    "l": 0,
    "me": false
@@ -286,8 +286,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sat, Dec 12",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "91-57"
   },
   {
    "wk": "11",
@@ -296,7 +296,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 15",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -482,32 +483,67 @@
    "time": "8:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "St. Thomas-Minnesota Tommies",
+  "facts": [
+   [
+    "Game",
+    "Tue, Dec 15 · 8:00 PM ET · Lee & Penny Anderson Arena"
+   ],
+   [
+    "Record",
+    "8-7 · 4th in Summit by overall record"
+   ],
+   [
+    "Last game",
+    "W 96-84 vs. Arkansas State"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "83.7 points per game (66th of 365)"
+   ],
+   [
+    "Defense",
+    "74.2 points allowed per game (226th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "80.1",
+   "v": "81.2",
    "k": "Points per game",
-   "rank": 131,
+   "rank": 115,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "721 points in 9 games"
+   "d": "812 points in 10 games"
   },
   {
-   "v": "85.2",
+   "v": "82.4",
    "k": "Points allowed per game",
-   "rank": 354,
+   "rank": 346,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "767 allowed"
+   "d": "824 allowed"
   },
   {
-   "v": "-46",
+   "v": "-12",
    "k": "Point differential",
-   "rank": 300,
+   "rank": 269,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T02:20:33Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
+ "updated": "2026-12-13T08:37:22Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
  "team": {
   "abbr": "MIN",
   "name": "Minnesota Timberwolves",
@@ -10,16 +10,16 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "18-7",
+ "record": "19-7",
  "divisionPlace": "4th in the Western Conference",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 26",
-  "opponent": "Suns",
-  "opponentRecord": "10-13",
+  "week": "Game 27",
+  "opponent": "Jazz",
+  "opponentRecord": "7-19",
   "home": false,
-  "kickoffISO": "2026-12-13T02:00:00Z",
-  "dateLabel": "Sat, Dec 12",
+  "kickoffISO": "2026-12-15T02:00:00Z",
+  "dateLabel": "Mon, Dec 14",
   "timeLabel": "9:00 PM ET",
   "venue": null,
   "note": null
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Loss, 106-109 at Kings",
-     "body": "The Timberwolves lost to the Kings 106-109 on the road (Thu, Dec 10). They are 18-7, 4th in the Western Conference.",
+     "title": "Win, 131-119 at Suns",
+     "body": "The Timberwolves beat the Suns 131-119 on the road (Sat, Dec 12). They are 19-7, 4th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Suns",
-     "body": "Game 26: at the Suns (10-13), Sat, Dec 12 at 9:00 PM ET.",
+     "title": "Up next: at Jazz",
+     "body": "Game 27: at the Jazz (7-19), Mon, Dec 14 at 9:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -80,7 +80,7 @@
   {
    "team": "Minnesota Timberwolves",
    "abbr": "MIN",
-   "w": 18,
+   "w": 19,
    "l": 7,
    "me": true
   },
@@ -95,7 +95,14 @@
    "team": "Portland Trail Blazers",
    "abbr": "POR",
    "w": 15,
-   "l": 9,
+   "l": 10,
+   "me": false
+  },
+  {
+   "team": "Golden State Warriors",
+   "abbr": "GSW",
+   "w": 14,
+   "l": 10,
    "me": false
   },
   {
@@ -106,16 +113,9 @@
    "me": false
   },
   {
-   "team": "Golden State Warriors",
-   "abbr": "GSW",
-   "w": 13,
-   "l": 10,
-   "me": false
-  },
-  {
    "team": "Denver Nuggets",
    "abbr": "DEN",
-   "w": 12,
+   "w": 13,
    "l": 10,
    "me": false
   },
@@ -130,7 +130,7 @@
    "team": "Phoenix Suns",
    "abbr": "PHX",
    "w": 10,
-   "l": 13,
+   "l": 14,
    "me": false
   },
   {
@@ -144,7 +144,7 @@
    "team": "Utah Jazz",
    "abbr": "UTA",
    "w": 7,
-   "l": 18,
+   "l": 19,
    "me": false
   },
   {
@@ -420,8 +420,8 @@
    "label": "Gm 26",
    "labelSpoken": "Game 26",
    "date": "Sat, Dec 12",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "131-119"
   },
   {
    "wk": "27",
@@ -430,7 +430,8 @@
    "label": "Gm 27",
    "labelSpoken": "Game 27",
    "date": "Mon, Dec 14",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "28",
@@ -929,31 +930,31 @@
   }
  ],
  "scouting": {
-  "title": "Phoenix Suns",
+  "title": "Utah Jazz",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 9:00 PM ET"
+    "Mon, Dec 14 · 9:00 PM ET"
    ],
    [
     "Record",
-    "10-13 · 11th in the Western Conference"
+    "7-19 · 13th in the Western Conference"
    ],
    [
     "Last game",
-    "L 104-123 vs. Thunder"
+    "L 123-137 vs. Nuggets"
    ],
    [
     "Streak",
-    "L2"
+    "L1"
    ],
    [
     "Offense",
-    "111.9 points per game (19th of 30)"
+    "110.4 points per game (23rd of 30)"
    ],
    [
     "Defense",
-    "114.3 points allowed per game (19th of 30)"
+    "115.8 points allowed per game (22nd of 30)"
    ]
   ],
   "keys": [],
@@ -966,27 +967,27 @@
  },
  "teamStats": [
   {
-   "v": "115.2",
+   "v": "115.8",
    "k": "Points per game",
-   "rank": 7,
+   "rank": 5,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2881 points in 25 games"
+   "d": "3012 points in 26 games"
   },
   {
-   "v": "106.4",
+   "v": "106.9",
    "k": "Points allowed per game",
    "rank": 5,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2661 allowed"
+   "d": "2780 allowed"
   },
   {
-   "v": "+220",
+   "v": "+232",
    "k": "Point differential",
-   "rank": 3,
+   "rank": 2,
    "of": 30,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T02:20:33Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
+ "updated": "2026-12-13T08:37:22Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
  "team": {
   "abbr": "PHX",
   "name": "Phoenix Suns",
@@ -10,16 +10,16 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "10-13",
+ "record": "10-14",
  "divisionPlace": "11th in the Western Conference",
- "streak": "L2",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 24",
-  "opponent": "Timberwolves",
-  "opponentRecord": "18-7",
+  "week": "Game 25",
+  "opponent": "Hawks",
+  "opponentRecord": "15-9",
   "home": true,
-  "kickoffISO": "2026-12-13T02:00:00Z",
-  "dateLabel": "Sat, Dec 12",
+  "kickoffISO": "2026-12-15T02:00:00Z",
+  "dateLabel": "Mon, Dec 14",
   "timeLabel": "9:00 PM ET",
   "venue": null,
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 104-123 vs. Thunder",
-     "body": "The Suns lost to the Thunder 104-123 at home (Thu, Dec 10). They are 10-13, 11th in the Western Conference.",
+     "tag": "new",
+     "title": "Loss, 119-131 vs. Timberwolves",
+     "body": "The Suns lost to the Timberwolves 119-131 at home (Sat, Dec 12). They are 10-14, 11th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Timberwolves",
-     "body": "Game 24: vs. the Timberwolves (18-7), Sat, Dec 12 at 9:00 PM ET.",
+     "title": "Up next: vs. Hawks",
+     "body": "Game 25: vs. the Hawks (15-9), Mon, Dec 14 at 9:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -80,7 +80,7 @@
   {
    "team": "Minnesota Timberwolves",
    "abbr": "MIN",
-   "w": 18,
+   "w": 19,
    "l": 7,
    "me": false
   },
@@ -95,7 +95,14 @@
    "team": "Portland Trail Blazers",
    "abbr": "POR",
    "w": 15,
-   "l": 9,
+   "l": 10,
+   "me": false
+  },
+  {
+   "team": "Golden State Warriors",
+   "abbr": "GSW",
+   "w": 14,
+   "l": 10,
    "me": false
   },
   {
@@ -106,16 +113,9 @@
    "me": false
   },
   {
-   "team": "Golden State Warriors",
-   "abbr": "GSW",
-   "w": 13,
-   "l": 10,
-   "me": false
-  },
-  {
    "team": "Denver Nuggets",
    "abbr": "DEN",
-   "w": 12,
+   "w": 13,
    "l": 10,
    "me": false
   },
@@ -130,7 +130,7 @@
    "team": "Phoenix Suns",
    "abbr": "PHX",
    "w": 10,
-   "l": 13,
+   "l": 14,
    "me": true
   },
   {
@@ -144,7 +144,7 @@
    "team": "Utah Jazz",
    "abbr": "UTA",
    "w": 7,
-   "l": 18,
+   "l": 19,
    "me": false
   },
   {
@@ -400,8 +400,8 @@
    "label": "Gm 24",
    "labelSpoken": "Game 24",
    "date": "Sat, Dec 12",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "119-131"
   },
   {
    "wk": "25",
@@ -410,7 +410,8 @@
    "label": "Gm 25",
    "labelSpoken": "Game 25",
    "date": "Mon, Dec 14",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "26",
@@ -927,31 +928,31 @@
   }
  ],
  "scouting": {
-  "title": "Minnesota Timberwolves",
+  "title": "Atlanta Hawks",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 9:00 PM ET"
+    "Mon, Dec 14 · 9:00 PM ET"
    ],
    [
     "Record",
-    "18-7 · 4th in the Western Conference"
+    "15-9 · 5th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 106-109 at Kings"
+    "W 121-114 at Trail Blazers"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "115.2 points per game (7th of 30)"
+    "114.5 points per game (9th of 30)"
    ],
    [
     "Defense",
-    "106.4 points allowed per game (5th of 30)"
+    "111.7 points allowed per game (13th of 30)"
    ]
   ],
   "keys": [],
@@ -964,25 +965,25 @@
  },
  "teamStats": [
   {
-   "v": "111.9",
+   "v": "112.2",
    "k": "Points per game",
-   "rank": 19,
+   "rank": 18,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2573 points in 23 games"
+   "d": "2692 points in 24 games"
   },
   {
-   "v": "114.3",
+   "v": "115.0",
    "k": "Points allowed per game",
    "rank": 19,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2630 allowed"
+   "d": "2761 allowed"
   },
   {
-   "v": "-57",
+   "v": "-69",
    "k": "Point differential",
    "rank": 20,
    "of": 30,

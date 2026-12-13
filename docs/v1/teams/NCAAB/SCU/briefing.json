@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T02:20:33Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
+ "updated": "2026-12-13T08:37:22Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
  "team": {
   "abbr": "SCU",
   "name": "Santa Clara Broncos",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-3",
- "divisionPlace": "2nd in WCC by overall record",
- "streak": "L1",
+ "record": "8-4",
+ "divisionPlace": "T-4th in WCC by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Murray State",
-  "opponentRecord": "10-1",
+  "week": "Game 13",
+  "opponent": "McNeese",
+  "opponentRecord": "7-2",
   "home": false,
-  "kickoffISO": "2026-12-13T04:59:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "11:59 PM ET",
+  "kickoffISO": "2026-12-15T02:00:00Z",
+  "dateLabel": "Mon, Dec 14",
+  "timeLabel": "9:00 PM ET",
   "venue": "Lee's Family Forum",
-  "note": null
+  "note": "Neutral site"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 78-83 at Grand Canyon",
-     "body": "Santa Clara lost to Grand Canyon 78-83 on the road (Sat, Dec 5). That puts them at 8-3, 2nd in WCC by overall record.",
+     "tag": "new",
+     "title": "Loss, 65-83 at Murray State",
+     "body": "Santa Clara lost to Murray State 65-83 on the road (Sat, Dec 12). That puts them at 8-4, T-4th in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Murray State",
-     "body": "Game 12: at Murray State (10-1), Sat, Dec 12 at 11:59 PM ET, Lee's Family Forum.",
+     "title": "Up next: vs. McNeese",
+     "body": "Game 13: vs. McNeese (7-2), Mon, Dec 14 at 9:00 PM ET, Lee's Family Forum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Broncos Fall to Murray State in Opening Game of Jack Jones Classic",
+     "body": "HENDERSON, Nev. – Elijah Mahi posted a double-double of 14 points and 10rebounds Saturday evening at Lee's Family Forum in Santa Clara men's basketball's first of two games at the 2026 Jack Jones Classic.",
+     "sources": [
+      {
+       "name": "Santa Clara athletics",
+       "url": "https://santaclarabroncos.com/news/2026/12/12/mens-basketball-broncos-fall-to-murray-state-in-opening-game-of-jack-jones-classic.aspx"
+      }
+     ],
+     "image": "https://santaclarabroncos.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/scu_jackjones_g1_liveedit_2q__1_of_11_.jpg",
+     "published": "2026-12-13T07:36:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://santaclarabroncos.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/23/AJT_4889.jpg",
      "published": "2026-11-24T03:19:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Broncos Fall to VCU",
-     "body": "SANTA CLARA, Calif. - It was a tale of two halves for Santa Clara men's basketball on Thursday evening against VCU. The first half was completely in the Broncos' favor as SCU erased an early deficit by knocking down 8-of-12 3-point attempts to take a 12-point advantage into the locker room.",
-     "sources": [
-      {
-       "name": "Santa Clara athletics",
-       "url": "https://santaclarabroncos.com/news/2026/11/19/mens-basketball-broncos-fall-to-vcu.aspx"
-      }
-     ],
-     "image": "https://santaclarabroncos.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/19/IMG_4184.png",
-     "published": "2026-11-20T07:06:00Z"
     }
    ]
   }
@@ -181,16 +181,9 @@
    "me": false
   },
   {
-   "team": "Santa Clara Broncos",
-   "abbr": "SCU",
-   "w": 8,
-   "l": 3,
-   "me": true
-  },
-  {
    "team": "Seattle U Redhawks",
    "abbr": "SEA",
-   "w": 7,
+   "w": 8,
    "l": 3,
    "me": false
   },
@@ -221,6 +214,13 @@
    "w": 8,
    "l": 4,
    "me": false
+  },
+  {
+   "team": "Santa Clara Broncos",
+   "abbr": "SCU",
+   "w": 8,
+   "l": 4,
+   "me": true
   },
   {
    "team": "Portland Pilots",
@@ -362,8 +362,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "11:59 PM ET",
-   "next": true
+   "result": "L",
+   "score": "65-83"
   },
   {
    "wk": "13",
@@ -372,7 +372,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 14",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -530,19 +531,19 @@
   }
  ],
  "scouting": {
-  "title": "Murray State Racers",
+  "title": "McNeese Cowboys",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 11:59 PM ET · Lee's Family Forum"
+    "Mon, Dec 14 · 9:00 PM ET · Lee's Family Forum"
    ],
    [
     "Record",
-    "10-1 · T-2nd in MVC (0-0 conference)"
+    "7-2 · T-1st in Southland (2-0 conference)"
    ],
    [
     "Last game",
-    "W 103-67 vs. Arkansas-Pine Bluff"
+    "W 83-68 vs. Southern Miss"
    ],
    [
     "Streak",
@@ -550,11 +551,11 @@
    ],
    [
     "Offense",
-    "88.3 points per game (25th of 365)"
+    "83.9 points per game (62nd of 365)"
    ],
    [
     "Defense",
-    "68.3 points allowed per game (90th of 365)"
+    "72.7 points allowed per game (191st of 365)"
    ]
   ],
   "keys": [],
@@ -567,27 +568,27 @@
  },
  "teamStats": [
   {
-   "v": "85.1",
+   "v": "83.4",
    "k": "Points per game",
-   "rank": 48,
+   "rank": 69,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "936 points in 11 games"
+   "d": "1001 points in 12 games"
   },
   {
-   "v": "77.5",
+   "v": "78.0",
    "k": "Points allowed per game",
-   "rank": 294,
+   "rank": 299,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "853 allowed"
+   "d": "936 allowed"
   },
   {
-   "v": "+83",
+   "v": "+65",
    "k": "Point differential",
-   "rank": 147,
+   "rank": 175,
    "of": 365,
    "tie": true,
    "lowIsGood": false

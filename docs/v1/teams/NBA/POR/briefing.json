@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T02:20:33Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
+ "updated": "2026-12-13T08:37:22Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
  "team": {
   "abbr": "POR",
   "name": "Portland Trail Blazers",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "15-9",
+ "record": "15-10",
  "divisionPlace": "6th in the Western Conference",
- "streak": "L2",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 25",
-  "opponent": "Hawks",
-  "opponentRecord": "14-9",
+  "week": "Game 26",
+  "opponent": "Nuggets",
+  "opponentRecord": "13-10",
   "home": true,
-  "kickoffISO": "2026-12-13T03:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "10:00 PM ET",
+  "kickoffISO": "2026-12-16T04:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "11:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 95-129 at Mavericks",
-     "body": "The Trail Blazers lost to the Mavericks 95-129 on the road (Thu, Dec 10). They are 15-9, 6th in the Western Conference.",
+     "tag": "new",
+     "title": "Loss, 114-121 vs. Hawks",
+     "body": "The Trail Blazers lost to the Hawks 114-121 at home (Sat, Dec 12). They are 15-10, 6th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Hawks",
-     "body": "Game 25: vs. the Hawks (14-9), Sat, Dec 12 at 10:00 PM ET.",
+     "title": "Up next: vs. Nuggets",
+     "body": "Game 26: vs. the Nuggets (13-10), Tue, Dec 15 at 11:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -80,7 +80,7 @@
   {
    "team": "Minnesota Timberwolves",
    "abbr": "MIN",
-   "w": 18,
+   "w": 19,
    "l": 7,
    "me": false
   },
@@ -95,8 +95,15 @@
    "team": "Portland Trail Blazers",
    "abbr": "POR",
    "w": 15,
-   "l": 9,
+   "l": 10,
    "me": true
+  },
+  {
+   "team": "Golden State Warriors",
+   "abbr": "GSW",
+   "w": 14,
+   "l": 10,
+   "me": false
   },
   {
    "team": "Dallas Mavericks",
@@ -106,16 +113,9 @@
    "me": false
   },
   {
-   "team": "Golden State Warriors",
-   "abbr": "GSW",
-   "w": 13,
-   "l": 10,
-   "me": false
-  },
-  {
    "team": "Denver Nuggets",
    "abbr": "DEN",
-   "w": 12,
+   "w": 13,
    "l": 10,
    "me": false
   },
@@ -130,7 +130,7 @@
    "team": "Phoenix Suns",
    "abbr": "PHX",
    "w": 10,
-   "l": 13,
+   "l": 14,
    "me": false
   },
   {
@@ -144,7 +144,7 @@
    "team": "Utah Jazz",
    "abbr": "UTA",
    "w": 7,
-   "l": 18,
+   "l": 19,
    "me": false
   },
   {
@@ -410,8 +410,8 @@
    "label": "Gm 25",
    "labelSpoken": "Game 25",
    "date": "Sat, Dec 12",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "114-121"
   },
   {
    "wk": "26",
@@ -420,7 +420,8 @@
    "label": "Gm 26",
    "labelSpoken": "Game 26",
    "date": "Tue, Dec 15",
-   "time": "11:00 PM ET"
+   "time": "11:00 PM ET",
+   "next": true
   },
   {
    "wk": "27",
@@ -928,31 +929,31 @@
   }
  ],
  "scouting": {
-  "title": "Atlanta Hawks",
+  "title": "Denver Nuggets",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 10:00 PM ET"
+    "Tue, Dec 15 · 11:00 PM ET"
    ],
    [
     "Record",
-    "14-9 · 5th in the Eastern Conference"
+    "13-10 · T-8th in the Western Conference"
    ],
    [
     "Last game",
-    "L 97-111 vs. Celtics"
+    "W 137-123 at Jazz"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "114.2 points per game (11th of 30)"
+    "115.3 points per game (7th of 30)"
    ],
    [
     "Defense",
-    "111.6 points allowed per game (13th of 30)"
+    "116.1 points allowed per game (23rd of 30)"
    ]
   ],
   "keys": [],
@@ -971,19 +972,19 @@
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2735 points in 24 games"
+   "d": "2849 points in 25 games"
   },
   {
-   "v": "110.1",
+   "v": "110.6",
    "k": "Points allowed per game",
-   "rank": 9,
+   "rank": 10,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2643 allowed"
+   "d": "2764 allowed"
   },
   {
-   "v": "+92",
+   "v": "+85",
    "k": "Point differential",
    "rank": 8,
    "of": 30,

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T02:20:33Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
+ "updated": "2026-12-13T08:37:22Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
  "team": {
   "abbr": "SJSU",
   "name": "San José State Spartans",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
- "divisionPlace": "T-7th in Mountain West by overall record",
- "streak": "W1",
+ "record": "7-4",
+ "divisionPlace": "7th in Mountain West by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Southern Utah",
-  "opponentRecord": "3-9",
-  "home": true,
-  "kickoffISO": "2026-12-13T02:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "9:00 PM ET",
-  "venue": "Provident Credit Union Event Center",
+  "week": "Game 12",
+  "opponent": "Stanford",
+  "opponentRecord": "7-4",
+  "home": false,
+  "kickoffISO": "2026-12-19T03:00:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "10:00 PM ET",
+  "venue": "Maples Pavilion",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 80-71 vs. Long Beach State",
-     "body": "San José State beat Long Beach State 80-71 at home (Tue, Dec 8). That puts them at 6-4, T-7th in Mountain West by overall record.",
+     "tag": "new",
+     "title": "Win, 82-71 vs. Southern Utah",
+     "body": "San José State beat Southern Utah 82-71 at home (Sat, Dec 12). That puts them at 7-4, 7th in Mountain West by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Southern Utah",
-     "body": "Game 11: vs. Southern Utah (3-9), Sat, Dec 12 at 9:00 PM ET, Provident Credit Union Event Center.",
+     "title": "Up next: at Stanford",
+     "body": "Game 12: at Stanford (7-4), Fri, Dec 18 at 10:00 PM ET, Maples Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -66,7 +66,7 @@
   {
    "team": "Nevada Wolf Pack",
    "abbr": "NEV",
-   "w": 8,
+   "w": 9,
    "l": 2,
    "me": false
   },
@@ -87,7 +87,7 @@
   {
    "team": "Hawai'i Rainbow Warriors",
    "abbr": "HAW",
-   "w": 6,
+   "w": 7,
    "l": 3,
    "me": false
   },
@@ -99,18 +99,18 @@
    "me": false
   },
   {
+   "team": "San José State Spartans",
+   "abbr": "SJSU",
+   "w": 7,
+   "l": 4,
+   "me": true
+  },
+  {
    "team": "UC Davis Aggies",
    "abbr": "UCD",
    "w": 6,
    "l": 4,
    "me": false
-  },
-  {
-   "team": "San José State Spartans",
-   "abbr": "SJSU",
-   "w": 6,
-   "l": 4,
-   "me": true
   },
   {
    "team": "Air Force Falcons",
@@ -235,8 +235,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 12",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "82-71"
   },
   {
    "wk": "12",
@@ -245,7 +245,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Fri, Dec 18",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -415,31 +416,31 @@
   }
  ],
  "scouting": {
-  "title": "Southern Utah Thunderbirds",
+  "title": "Stanford Cardinal",
   "facts": [
    [
     "Game",
-    "Sat, Dec 12 · 9:00 PM ET · Provident Credit Union Event Center"
+    "Fri, Dec 18 · 10:00 PM ET · Maples Pavilion"
    ],
    [
     "Record",
-    "3-9 · T-8th in Big Sky (0-2 conference)"
+    "7-4 · T-15th in ACC by overall record"
    ],
    [
     "Last game",
-    "L 63-87 at Washington"
+    "W 62-49 vs. Pacific"
    ],
    [
     "Streak",
-    "L9"
+    "W1"
    ],
    [
     "Offense",
-    "82.8 points per game (86th of 365)"
+    "72.8 points per game (265th of 365)"
    ],
    [
     "Defense",
-    "78.4 points allowed per game (303rd of 365)"
+    "65.7 points allowed per game (49th of 365)"
    ]
   ],
   "keys": [],
@@ -452,29 +453,29 @@
  },
  "teamStats": [
   {
-   "v": "79.5",
+   "v": "79.7",
    "k": "Points per game",
-   "rank": 141,
+   "rank": 135,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "795 points in 10 games"
+   "d": "877 points in 11 games"
   },
   {
-   "v": "76.0",
+   "v": "75.5",
    "k": "Points allowed per game",
-   "rank": 261,
+   "rank": 252,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "760 allowed"
+   "d": "831 allowed"
   },
   {
-   "v": "+35",
+   "v": "+46",
    "k": "Point differential",
-   "rank": 213,
+   "rank": 199,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

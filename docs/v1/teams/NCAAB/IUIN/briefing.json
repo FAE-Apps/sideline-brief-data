@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T02:20:33Z",
- "updatedLabel": "Sat, Dec 12, 2026 · 9:20 PM ET",
+ "updated": "2026-12-13T08:37:22Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
  "team": {
   "abbr": "IUIN",
   "name": "IU Indianapolis Jaguars",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-5",
+ "record": "6-6",
  "divisionPlace": "T-1st in Horizon (2-0 conference)",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Loyola Chicago",
-  "opponentRecord": "6-4",
-  "home": false,
-  "kickoffISO": "2026-12-13T01:00:00Z",
-  "dateLabel": "Sat, Dec 12",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Gentile Arena",
+  "week": "Game 13",
+  "opponent": "Judson University",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-17T19:00:00Z",
+  "dateLabel": "Thu, Dec 17",
+  "timeLabel": "2:00 PM ET",
+  "venue": "James T. Morris Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 66-81 at Kansas State",
-     "body": "IU Indianapolis lost to Kansas State 66-81 on the road (Tue, Dec 8). That puts them at 6-5, T-1st in Horizon (2-0 conference).",
+     "tag": "new",
+     "title": "Loss, 66-69 at Loyola Chicago",
+     "body": "IU Indianapolis lost to Loyola Chicago 66-69 on the road (Sat, Dec 12). That puts them at 6-6, T-1st in Horizon (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Loyola Chicago",
-     "body": "Game 12: at Loyola Chicago (6-4), Sat, Dec 12 at 8:00 PM ET, Gentile Arena.",
+     "title": "Up next: vs. Judson University",
+     "body": "Game 13: vs. Judson University, Thu, Dec 17 at 2:00 PM ET, James T. Morris Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "MEN'S BASKETBALL DROPS 69-66 THRILLER AT LOYOLA CHICAGO",
+     "body": "CHICAGO - The IU Indianapolis men's basketball team came up on the short end of a 69-66 thriller at Loyola Chicago on Saturday night (Dec. 12), missing a potential game-tying three on the game's final possession.",
+     "sources": [
+      {
+       "name": "IU Indianapolis athletics",
+       "url": "https://iuindyjags.com/news/2026/12/12/mens-basketball-mens-basketball-at-loyola-chicago.aspx"
+      }
+     ],
+     "image": "https://iuindyjags.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/clarke-at-loyola-chicago-202627-FINAL.jpg",
+     "published": "2026-12-13T02:33:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -320,8 +334,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 12",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "66-69"
   },
   {
    "wk": "13",
@@ -330,7 +344,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Thu, Dec 17",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -500,65 +515,30 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "Loyola Chicago Ramblers",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 12 · 8:00 PM ET · Gentile Arena"
-   ],
-   [
-    "Record",
-    "6-4 · 12th in A-10 by overall record"
-   ],
-   [
-    "Last game",
-    "W 71-61 at Howard"
-   ],
-   [
-    "Streak",
-    "W2"
-   ],
-   [
-    "Offense",
-    "74.8 points per game (234th of 365)"
-   ],
-   [
-    "Defense",
-    "66.1 points allowed per game (54th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "79.6",
+   "v": "78.5",
    "k": "Points per game",
-   "rank": 139,
+   "rank": 157,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "876 points in 11 games"
+   "d": "942 points in 12 games"
   },
   {
-   "v": "79.1",
+   "v": "78.2",
    "k": "Points allowed per game",
-   "rank": 312,
+   "rank": 301,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "870 allowed"
+   "d": "939 allowed"
   },
   {
-   "v": "+6",
+   "v": "+3",
    "k": "Point differential",
-   "rank": 249,
+   "rank": 251,
    "of": 365,
    "tie": true,
    "lowIsGood": false
