@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T05:02:57Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 12:02 AM ET",
+ "updated": "2026-12-13T08:12:58Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 3:12 AM ET",
  "team": {
   "abbr": "PIT",
   "name": "Pittsburgh Steelers",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "3 Q",
+     "tag": "out",
+     "tagText": "3 OUT",
      "title": "Week 14 injury report",
-     "body": "Questionable or limited: Brandin Echols (CB), Jack Sawyer (LB), Robert Tonyan (TE).",
+     "body": "Out: Brandin Echols (CB), Donte Kent (CB), Jack Sawyer (LB). Questionable or limited: Rico Dowdle (RB).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -197,25 +197,33 @@
    "player": "Brandin Echols",
    "pos": "CB",
    "injury": "Quadricep",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Donte Kent",
+   "pos": "CB",
+   "injury": "Knee",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Full Participation in Practice"
   },
   {
    "player": "Jack Sawyer",
    "pos": "LB",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 14 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   },
   {
-   "player": "Robert Tonyan",
-   "pos": "TE",
-   "injury": "Illness",
-   "status": "Limited",
+   "player": "Rico Dowdle",
+   "pos": "RB",
+   "injury": "Concussion",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "note": "Week 14 report · practice: Did Not Participate In Practice"
   }
  ],
  "injuryNote": "From the official Week 14 injury report (via nflverse).",
@@ -420,7 +428,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 0 ruled out"
+    "Week 14: 1 ruled out (Parker Washington)"
    ]
   ],
   "keys": [],
