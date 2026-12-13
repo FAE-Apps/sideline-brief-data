@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:26:24Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:26 PM ET",
+ "updated": "2026-12-13T22:23:23Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 5:23 PM ET",
  "team": {
   "abbr": "DEN",
   "name": "Denver Broncos",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "9-3",
- "divisionPlace": "T-1st in AFC West",
- "streak": "W1",
+ "record": "10-3",
+ "divisionPlace": "1st in AFC West (leads by 1 game)",
+ "streak": "W2",
  "nextGame": {
-  "week": "Week 14",
-  "opponent": "Jets",
-  "opponentRecord": "4-8",
+  "week": "Week 15",
+  "opponent": "Raiders",
+  "opponentRecord": "5-7",
   "home": false,
-  "kickoffISO": "2026-12-13T18:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "1:00 PM ET",
-  "venue": "MetLife Stadium",
-  "line": "DEN -3 · O/U 43.5",
-  "moneyline": "DEN -185 · NYJ +155"
+  "kickoffISO": "2026-12-20T21:25:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "4:25 PM ET",
+  "venue": "Allegiant Stadium",
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 41-10 vs. Dolphins",
-     "body": "The Broncos beat the Dolphins 41-10 at home in Week 13 (Sun, Dec 6). That puts them at 9-3, T-1st in AFC West.",
+     "tag": "new",
+     "title": "Win, 24-22 at Jets",
+     "body": "The Broncos beat the Jets 24-22 on the road in Week 14 (Sun, Dec 13). That puts them at 10-3, 1st in AFC West (leads by 1 game).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202612060den.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612130nyj.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Jets",
-     "body": "Week 14: at the New York Jets (4-8), Sun, Dec 13 at 1:00 PM ET, MetLife Stadium. Line: DEN -3 · O/U 43.5.",
+     "title": "Up next: at Raiders",
+     "body": "Week 15: at the Las Vegas Raiders (5-7), Sun, Dec 20 at 4:25 PM ET, Allegiant Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -202,12 +202,12 @@
    "note": "Week 14 report · practice: Full Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse).",
+ "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "Denver Broncos",
    "abbr": "DEN",
-   "w": 9,
+   "w": 10,
    "l": 3,
    "me": true
   },
@@ -215,7 +215,7 @@
    "team": "Kansas City Chiefs",
    "abbr": "KC",
    "w": 9,
-   "l": 3,
+   "l": 4,
    "me": false
   },
   {
@@ -339,15 +339,16 @@
    "opp": "New York Jets",
    "home": false,
    "date": "Sun, Dec 13",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "24-22"
   },
   {
    "wk": "15",
    "opp": "Las Vegas Raiders",
    "home": false,
    "date": "Sun, Dec 20",
-   "time": "4:25 PM ET"
+   "time": "4:25 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -372,39 +373,35 @@
   }
  ],
  "scouting": {
-  "title": "New York Jets",
+  "title": "Las Vegas Raiders",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 1:00 PM ET · MetLife Stadium"
+    "Sun, Dec 20 · 4:25 PM ET · Allegiant Stadium"
    ],
    [
     "Record",
-    "4-8 · 3rd in AFC East (6 games back)"
-   ],
-   [
-    "Line",
-    "DEN -3 · O/U 43.5 · DEN -185 · NYJ +155"
+    "5-7 · 3rd in AFC West (4.5 games back)"
    ],
    [
     "Last game",
-    "W 23-12 at Dolphins"
+    "W 16-13 at Browns"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "20.3 points per game (22nd of 32)"
+    "24.2 points per game (10th of 32)"
    ],
    [
     "Defense",
-    "24.2 points allowed per game (20th of 32)"
+    "28.3 points allowed per game (29th of 32)"
    ],
    [
     "Injuries",
-    "Week 14: 1 ruled out (Blake Freeland)"
+    "Week 14: 2 ruled out (Darrell Luter Jr., JJ Pegues)"
    ]
   ],
   "keys": [],
@@ -414,8 +411,8 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "New York Jets official site",
-    "url": "https://www.newyorkjets.com"
+    "name": "Las Vegas Raiders official site",
+    "url": "https://www.raiders.com"
    }
   ]
  },
@@ -427,27 +424,27 @@
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "282 points in 12 games"
+   "d": "306 points in 13 games"
   },
   {
-   "v": "20.6",
+   "v": "20.7",
    "k": "Points allowed per game",
    "rank": 11,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "247 allowed"
+   "d": "269 allowed"
   },
   {
-   "v": "+35",
+   "v": "+37",
    "k": "Point differential",
-   "rank": 13,
+   "rank": 12,
    "of": 32,
    "tie": false,
    "lowIsGood": false
   },
   {
-   "v": "199.7",
+   "v": "208.5",
    "k": "Passing yards per game",
    "rank": 27,
    "of": 32,
@@ -455,7 +452,7 @@
    "lowIsGood": false
   },
   {
-   "v": "96.8",
+   "v": "94.0",
    "k": "Rushing yards per game",
    "rank": 27,
    "of": 32,
@@ -465,27 +462,27 @@
  ],
  "playerStats": [
   {
-   "v": "2,382",
+   "v": "2,696",
    "k": "Nix pass yds",
-   "d": "Bo Nix · 15 TD · 7 INT",
+   "d": "Bo Nix · 16 TD · 8 INT",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "418",
+   "v": "457",
    "k": "Coleman rush yds",
-   "d": "Jonah Coleman · 104 car · 7 TD",
+   "d": "Jonah Coleman · 118 car · 8 TD",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "495",
+   "v": "552",
    "k": "Waddle rec yds",
-   "d": "Jaylen Waddle · 43 rec · 2 TD",
+   "d": "Jaylen Waddle · 47 rec · 2 TD",
    "rankNote": "Outside top 10"
   },
   {
    "v": "7",
    "k": "Bonitto sacks",
-   "d": "Nik Bonitto · 18 solo tackles",
+   "d": "Nik Bonitto · 19 solo tackles",
    "rankNote": "Outside top 10"
   }
  ],

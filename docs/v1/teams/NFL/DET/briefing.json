@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:26:24Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:26 PM ET",
+ "updated": "2026-12-13T22:23:23Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 5:23 PM ET",
  "team": {
   "abbr": "DET",
   "name": "Detroit Lions",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "9-3",
- "divisionPlace": "3rd in NFC North (1 game back)",
- "streak": "W1",
+ "record": "10-3",
+ "divisionPlace": "T-2nd in NFC North (1 game back)",
+ "streak": "W2",
  "nextGame": {
-  "week": "Week 14",
-  "opponent": "Titans",
-  "opponentRecord": "2-10",
-  "home": true,
-  "kickoffISO": "2026-12-13T18:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Ford Field",
-  "line": "DET -9.5 · O/U 53.5",
-  "moneyline": "TEN +404 · DET -531"
+  "week": "Week 15",
+  "opponent": "Vikings",
+  "opponentRecord": "10-3",
+  "home": false,
+  "kickoffISO": "2026-12-21T01:20:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "8:20 PM ET",
+  "venue": "U.S. Bank Stadium",
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 20-12 at Falcons",
-     "body": "The Lions beat the Falcons 20-12 on the road in Week 13 (Sun, Dec 6). That puts them at 9-3, 3rd in NFC North (1 game back).",
+     "tag": "new",
+     "title": "Win, 31-24 vs. Titans",
+     "body": "The Lions beat the Titans 31-24 at home in Week 14 (Sun, Dec 13). That puts them at 10-3, T-2nd in NFC North (1 game back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202612060atl.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612130det.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Titans",
-     "body": "Week 14: vs. the Tennessee Titans (2-10), Sun, Dec 13 at 1:00 PM ET, Ford Field. Line: DET -9.5 · O/U 53.5.",
+     "title": "Up next: at Vikings",
+     "body": "Week 15: at the Minnesota Vikings (10-3), Sun, Dec 20 at 8:20 PM ET, U.S. Bank Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -77,6 +77,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "RECAP: Lions vs. Titans",
+     "body": "Tim Twentyman recaps the Detroit Lions’ 31-24 victory over the Tennessee Titans.",
+     "sources": [
+      {
+       "name": "Detroit Lions official site",
+       "url": "https://www.detroitlions.com/news/recap-lions-vs-titans-goff-williams-wonnum"
+      }
+     ],
+     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/lions/xm6djzisxiqz6lb9bgkh.jpg",
+     "published": "2026-12-13T21:25:59Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -174,20 +188,6 @@
      ],
      "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/lions/zixavsyviacxzeuqzbfq.jpg",
      "published": "2026-12-11T22:01:13Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "NOTEBOOK: Gibbs questionable for Lions-Titans",
-     "body": "Tim Twentyman covers all the Detroit Lions news of the day including running back Jahmyr Gibbs' game status, linebacker Bobby Wagner's Lions debut and more.",
-     "sources": [
-      {
-       "name": "Detroit Lions official site",
-       "url": "https://www.detroitlions.com/news/notebook-gibbs-questionable-for-lions-titans-wagner-moore"
-      }
-     ],
-     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/lions/qy9jkuzze6t5je7zdqcw.jpg",
-     "published": "2026-12-11T20:48:03Z"
     }
    ]
   }
@@ -258,14 +258,21 @@
    "note": "Week 14 report · practice: Did Not Participate In Practice"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse).",
+ "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "Chicago Bears",
    "abbr": "CHI",
-   "w": 10,
+   "w": 11,
    "l": 2,
    "me": false
+  },
+  {
+   "team": "Detroit Lions",
+   "abbr": "DET",
+   "w": 10,
+   "l": 3,
+   "me": true
   },
   {
    "team": "Minnesota Vikings",
@@ -273,13 +280,6 @@
    "w": 10,
    "l": 3,
    "me": false
-  },
-  {
-   "team": "Detroit Lions",
-   "abbr": "DET",
-   "w": 9,
-   "l": 3,
-   "me": true
   },
   {
    "team": "Green Bay Packers",
@@ -395,15 +395,16 @@
    "opp": "Tennessee Titans",
    "home": true,
    "date": "Sun, Dec 13",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "31-24"
   },
   {
    "wk": "15",
    "opp": "Minnesota Vikings",
    "home": false,
    "date": "Sun, Dec 20",
-   "time": "8:20 PM ET"
+   "time": "8:20 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -428,39 +429,35 @@
   }
  ],
  "scouting": {
-  "title": "Tennessee Titans",
+  "title": "Minnesota Vikings",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 1:00 PM ET · Ford Field"
+    "Sun, Dec 20 · 8:20 PM ET · U.S. Bank Stadium"
    ],
    [
     "Record",
-    "2-10 · 4th in AFC South (6 games back)"
-   ],
-   [
-    "Line",
-    "DET -9.5 · O/U 53.5 · TEN +404 · DET -531"
+    "10-3 · T-2nd in NFC North (1 game back)"
    ],
    [
     "Last game",
-    "W 27-20 vs. Commanders"
+    "W 10-9 at Patriots"
    ],
    [
     "Streak",
-    "W1"
+    "W3"
    ],
    [
     "Offense",
-    "20.3 points per game (22nd of 32)"
+    "19.5 points per game (27th of 32)"
    ],
    [
     "Defense",
-    "28.9 points allowed per game (30th of 32)"
+    "15.5 points allowed per game (1st of 32)"
    ],
    [
     "Injuries",
-    "Week 14: 2 ruled out (Dan Moore Jr., Truman Jones)"
+    "Week 14: 3 ruled out (Andrew Van Ginkel, Isaiah Rodgers, Myles Price)"
    ]
   ],
   "keys": [],
@@ -470,32 +467,32 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Tennessee Titans official site",
-    "url": "https://www.tennesseetitans.com"
+    "name": "Minnesota Vikings official site",
+    "url": "https://www.vikings.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "28.6",
+   "v": "28.8",
    "k": "Points per game",
    "rank": 4,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "343 points in 12 games"
+   "d": "374 points in 13 games"
   },
   {
-   "v": "22.6",
+   "v": "22.7",
    "k": "Points allowed per game",
    "rank": 17,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "271 allowed"
+   "d": "295 allowed"
   },
   {
-   "v": "+72",
+   "v": "+79",
    "k": "Point differential",
    "rank": 7,
    "of": 32,
@@ -503,7 +500,7 @@
    "lowIsGood": false
   },
   {
-   "v": "275.4",
+   "v": "277.0",
    "k": "Passing yards per game",
    "rank": 3,
    "of": 32,
@@ -511,20 +508,20 @@
    "lowIsGood": false
   },
   {
-   "v": "138.2",
+   "v": "135.3",
    "k": "Rushing yards per game",
-   "rank": 4,
+   "rank": 6,
    "of": 32,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],
  "playerStats": [
   {
-   "v": "3,287",
+   "v": "3,573",
    "k": "Goff pass yds",
-   "d": "Jared Goff · 22 TD · 5 INT",
-   "rank": 5,
+   "d": "Jared Goff · 24 TD · 5 INT",
+   "rank": 3,
    "tie": false
   },
   {
@@ -535,16 +532,16 @@
    "tie": false
   },
   {
-   "v": "999",
+   "v": "1,091",
    "k": "Brown rec yds",
-   "d": "Amon-Ra St. Brown · 83 rec · 8 TD",
-   "rank": 7,
+   "d": "Amon-Ra St. Brown · 93 rec · 9 TD",
+   "rank": 6,
    "tie": false
   },
   {
-   "v": "7.5",
-   "k": "McNeill sacks",
-   "d": "Alim McNeill · 12 solo tackles",
+   "v": "9",
+   "k": "Wonnum sacks",
+   "d": "DJ Wonnum · 20 solo tackles",
    "rankNote": "Outside top 10"
   }
  ],

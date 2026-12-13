@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:26:24Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:26 PM ET",
+ "updated": "2026-12-13T22:23:23Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 5:23 PM ET",
  "team": {
   "abbr": "CIN",
   "name": "Cincinnati Bengals",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "8-4",
- "divisionPlace": "T-1st in AFC North",
- "streak": "L1",
+ "record": "9-4",
+ "divisionPlace": "1st in AFC North (leads by 0.5 games)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Week 14",
-  "opponent": "Chiefs",
-  "opponentRecord": "9-3",
-  "home": true,
-  "kickoffISO": "2026-12-13T18:00:00Z",
-  "dateLabel": "Sun, Dec 13",
+  "week": "Week 15",
+  "opponent": "Panthers",
+  "opponentRecord": "7-6",
+  "home": false,
+  "kickoffISO": "2026-12-20T18:00:00Z",
+  "dateLabel": "Sun, Dec 20",
   "timeLabel": "1:00 PM ET",
-  "venue": "Paycor Stadium",
-  "line": "KC -2.5 · O/U 49.5",
-  "moneyline": "KC -131 · CIN +111"
+  "venue": "Bank of America Stadium",
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 10-27 at Browns",
-     "body": "The Bengals lost to the Browns 10-27 on the road in Week 13 (Sun, Dec 6). That puts them at 8-4, T-1st in AFC North.",
+     "tag": "new",
+     "title": "Win, 30-20 vs. Chiefs",
+     "body": "The Bengals beat the Chiefs 30-20 at home in Week 14 (Sun, Dec 13). That puts them at 9-4, 1st in AFC North (leads by 0.5 games).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202612060cle.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612130cin.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Chiefs",
-     "body": "Week 14: vs. the Kansas City Chiefs (9-3), Sun, Dec 13 at 1:00 PM ET, Paycor Stadium. Line: KC -2.5 · O/U 49.5.",
+     "title": "Up next: at Panthers",
+     "body": "Week 15: at the Carolina Panthers (7-6), Sun, Dec 20 at 1:00 PM ET, Bank of America Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -60,6 +60,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Bengals Defeat Chiefs 30-20 | POSTGAME RECAP, NOTES & QUOTES",
+     "body": "The Bengals beat the Chiefs 30-20 at Paycor Stadium Sunday. See the final score, key stats, notes and postgame quotes.",
+     "sources": [
+      {
+       "name": "Cincinnati Bengals official site",
+       "url": "https://www.bengals.com/news/bengals-chiefs-recap-postgame-notes-quotes-stats-week-14-2026"
+      }
+     ],
+     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bengals/hoja6wzd2gttw7mxygbl.jpg",
+     "published": "2026-12-13T21:10:43Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -157,31 +171,17 @@
      ],
      "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bengals/uze0qktkl0nvoroz7gwz.jpg",
      "published": "2026-12-11T15:22:21Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "What to Watch for in Chiefs vs Bengals Week 14 Stripe The Jungle | Game Preview",
-     "body": "The Bengals return to Paycor Stadium for a pivotal matchup in the AFC playoff race when they host the Kansas City Chiefs on Sunday.",
-     "sources": [
-      {
-       "name": "Cincinnati Bengals official site",
-       "url": "https://www.bengals.com/news/game-preview-2026-week-14-bengals-chiefs-what-to-watch-for"
-      }
-     ],
-     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bengals/kth8hgbgjrpco0bwcqf1.jpg",
-     "published": "2026-12-11T14:30:00Z"
     }
    ]
   }
  ],
  "injuries": [],
- "injuryNote": "From the official Week 14 injury report (via nflverse).",
+ "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "Cincinnati Bengals",
    "abbr": "CIN",
-   "w": 8,
+   "w": 9,
    "l": 4,
    "me": true
   },
@@ -195,7 +195,7 @@
   {
    "team": "Cleveland Browns",
    "abbr": "CLE",
-   "w": 7,
+   "w": 8,
    "l": 5,
    "me": false
   },
@@ -203,7 +203,7 @@
    "team": "Baltimore Ravens",
    "abbr": "BAL",
    "w": 4,
-   "l": 8,
+   "l": 9,
    "me": false
   }
  ],
@@ -313,15 +313,16 @@
    "opp": "Kansas City Chiefs",
    "home": true,
    "date": "Sun, Dec 13",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "30-20"
   },
   {
    "wk": "15",
    "opp": "Carolina Panthers",
    "home": false,
    "date": "Sun, Dec 20",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -346,23 +347,19 @@
   }
  ],
  "scouting": {
-  "title": "Kansas City Chiefs",
+  "title": "Carolina Panthers",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 1:00 PM ET · Paycor Stadium"
+    "Sun, Dec 20 · 1:00 PM ET · Bank of America Stadium"
    ],
    [
     "Record",
-    "9-3 · T-1st in AFC West"
-   ],
-   [
-    "Line",
-    "KC -2.5 · O/U 49.5 · KC -131 · CIN +111"
+    "7-6 · 1st in NFC South (leads by 2 games)"
    ],
    [
     "Last game",
-    "W 17-10 at Rams"
+    "W 52-35 vs. Saints"
    ],
    [
     "Streak",
@@ -370,15 +367,15 @@
    ],
    [
     "Offense",
-    "24.8 points per game (9th of 32)"
+    "27.8 points per game (5th of 32)"
    ],
    [
     "Defense",
-    "15.5 points allowed per game (2nd of 32)"
+    "27.2 points allowed per game (27th of 32)"
    ],
    [
     "Injuries",
-    "Week 14: 2 ruled out (L'Jarius Sneed, Omarr Norman-Lott)"
+    "Week 14: 1 ruled out (Patrick Jones II)"
    ]
   ],
   "keys": [],
@@ -388,32 +385,32 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Kansas City Chiefs official site",
-    "url": "https://www.chiefs.com"
+    "name": "Carolina Panthers official site",
+    "url": "https://www.panthers.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "27.2",
+   "v": "27.5",
    "k": "Points per game",
    "rank": 7,
    "of": 32,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "327 points in 12 games"
+   "d": "357 points in 13 games"
   },
   {
-   "v": "20.9",
+   "v": "20.8",
    "k": "Points allowed per game",
    "rank": 12,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "251 allowed"
+   "d": "271 allowed"
   },
   {
-   "v": "+76",
+   "v": "+86",
    "k": "Point differential",
    "rank": 6,
    "of": 32,
@@ -421,7 +418,7 @@
    "lowIsGood": false
   },
   {
-   "v": "297.1",
+   "v": "290.9",
    "k": "Passing yards per game",
    "rank": 1,
    "of": 32,
@@ -429,7 +426,7 @@
    "lowIsGood": false
   },
   {
-   "v": "81.8",
+   "v": "85.5",
    "k": "Rushing yards per game",
    "rank": 30,
    "of": 32,
@@ -439,29 +436,29 @@
  ],
  "playerStats": [
   {
-   "v": "3,542",
+   "v": "3,759",
    "k": "Burrow pass yds",
    "d": "Joe Burrow · 30 TD · 7 INT",
-   "rank": 2,
+   "rank": 1,
    "tie": false
   },
   {
-   "v": "500",
+   "v": "580",
    "k": "Brown rush yds",
-   "d": "Chase Brown · 135 car · 1 TD",
+   "d": "Chase Brown · 152 car · 2 TD",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "1,096",
+   "v": "1,176",
    "k": "Chase rec yds",
-   "d": "Ja'Marr Chase · 82 rec · 7 TD",
+   "d": "Ja'Marr Chase · 89 rec · 7 TD",
    "rank": 3,
    "tie": false
   },
   {
-   "v": "12.5",
+   "v": "13.5",
    "k": "Mafe sacks",
-   "d": "Boye Mafe · 22 solo tackles",
+   "d": "Boye Mafe · 31 solo tackles",
    "rank": 1,
    "tie": false
   }

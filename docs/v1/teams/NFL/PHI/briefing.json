@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:26:24Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:26 PM ET",
+ "updated": "2026-12-13T22:23:23Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 5:23 PM ET",
  "team": {
   "abbr": "PHI",
   "name": "Philadelphia Eagles",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "4-8",
- "divisionPlace": "4th in NFC East (3.5 games back)",
- "streak": "L1",
+ "record": "4-9",
+ "divisionPlace": "4th in NFC East (4 games back)",
+ "streak": "L2",
  "nextGame": {
-  "week": "Week 14",
-  "opponent": "Colts",
-  "opponentRecord": "3-9",
+  "week": "Week 15",
+  "opponent": "Seahawks",
+  "opponentRecord": "7-5",
   "home": true,
-  "kickoffISO": "2026-12-13T18:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "1:00 PM ET",
+  "kickoffISO": "2026-12-19T22:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "5:00 PM ET",
   "venue": "Lincoln Financial Field",
-  "line": "PHI -3 · O/U 41.5",
-  "moneyline": "IND +132 · PHI -157"
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 38-39 at Cardinals",
-     "body": "The Eagles lost to the Cardinals 38-39 on the road in Week 13 (Sun, Dec 6). That puts them at 4-8, 4th in NFC East (3.5 games back).",
+     "tag": "new",
+     "title": "Loss, 0-27 vs. Colts",
+     "body": "The Eagles lost to the Colts 0-27 at home in Week 14 (Sun, Dec 13). That puts them at 4-9, 4th in NFC East (4 games back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202612060crd.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612130phi.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Colts",
-     "body": "Week 14: vs. the Indianapolis Colts (3-9), Sun, Dec 13 at 1:00 PM ET, Lincoln Financial Field. Line: PHI -3 · O/U 41.5.",
+     "title": "Up next: vs. Seahawks",
+     "body": "Week 15: vs. the Seattle Seahawks (7-5), Sat, Dec 19 at 5:00 PM ET, Lincoln Financial Field.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -80,16 +80,16 @@
     {
      "tag": "new",
      "kind": "article",
-     "title": "Live Updates: Colts vs. Eagles",
-     "body": "The Eagles hope to start a three-game home stretch with a win",
+     "title": "Game Recap: Colts 27, Eagles 0",
+     "body": "Eagles fail to score any points at home.",
      "sources": [
       {
        "name": "Philadelphia Eagles official site",
        "url": "https://www.philadelphiaeagles.com/news/game-recap-colts-vs-eagles-2026-nfl-week-14-joe-milton-saquon-barkley-jonathan-taylor-anthony-richardson"
       }
      ],
-     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/eagles/d3dvbh1ky2xkprnavxy8.png",
-     "published": "2026-12-13T19:24:00Z"
+     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/eagles/aypq7a82mu6jxc2njneh.png",
+     "published": "2026-12-13T22:21:00Z"
     },
     {
      "tag": "new",
@@ -134,7 +134,7 @@
      "published": "2026-12-13T05:00:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Eagles activate Tank Bigsby from Injured Reserve",
      "body": "The team also elevated defensive tackle Gabe Hall and defensive back Shaun Wade for Sunday’s game.",
@@ -274,7 +274,7 @@
    "note": "Week 14 report · practice: Full Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse).",
+ "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "New York Giants",
@@ -287,7 +287,7 @@
   {
    "team": "Washington Commanders",
    "abbr": "WAS",
-   "w": 5,
+   "w": 6,
    "l": 6,
    "me": false,
    "t": 1
@@ -303,7 +303,7 @@
    "team": "Philadelphia Eagles",
    "abbr": "PHI",
    "w": 4,
-   "l": 8,
+   "l": 9,
    "me": true
   }
  ],
@@ -413,15 +413,16 @@
    "opp": "Indianapolis Colts",
    "home": true,
    "date": "Sun, Dec 13",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "0-27"
   },
   {
    "wk": "15",
    "opp": "Seattle Seahawks",
    "home": true,
    "date": "Sat, Dec 19",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -446,39 +447,35 @@
   }
  ],
  "scouting": {
-  "title": "Indianapolis Colts",
+  "title": "Seattle Seahawks",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 1:00 PM ET · Lincoln Financial Field"
+    "Sat, Dec 19 · 5:00 PM ET · Lincoln Financial Field"
    ],
    [
     "Record",
-    "3-9 · 3rd in AFC South (5 games back)"
-   ],
-   [
-    "Line",
-    "PHI -3 · O/U 41.5 · IND +132 · PHI -157"
+    "7-5 · T-2nd in NFC West (4 games back)"
    ],
    [
     "Last game",
-    "L 30-34 vs. Giants"
+    "W 36-10 vs. Cowboys"
    ],
    [
     "Streak",
-    "L2"
+    "W1"
    ],
    [
     "Offense",
-    "20.1 points per game (26th of 32)"
+    "23.0 points per game (15th of 32)"
    ],
    [
     "Defense",
-    "27.6 points allowed per game (28th of 32)"
+    "17.1 points allowed per game (3rd of 32)"
    ],
    [
     "Injuries",
-    "Week 14: 2 ruled out (Arden Key, Will Mallory)"
+    "Week 14: 2 ruled out (Abraham Lucas, Nehemiah Pritchett)"
    ]
   ],
   "keys": [],
@@ -488,40 +485,40 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Indianapolis Colts official site",
-    "url": "https://www.colts.com"
+    "name": "Seattle Seahawks official site",
+    "url": "https://www.seahawks.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "20.3",
+   "v": "18.8",
    "k": "Points per game",
-   "rank": 22,
+   "rank": 29,
    "of": 32,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "244 points in 12 games"
+   "d": "244 points in 13 games"
   },
   {
    "v": "26.2",
    "k": "Points allowed per game",
    "rank": 23,
    "of": 32,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "314 allowed"
+   "d": "341 allowed"
   },
   {
-   "v": "-70",
+   "v": "-97",
    "k": "Point differential",
-   "rank": 26,
+   "rank": 28,
    "of": 32,
    "tie": false,
    "lowIsGood": false
   },
   {
-   "v": "197.2",
+   "v": "191.0",
    "k": "Passing yards per game",
    "rank": 28,
    "of": 32,
@@ -529,7 +526,7 @@
    "lowIsGood": false
   },
   {
-   "v": "90.2",
+   "v": "89.2",
    "k": "Rushing yards per game",
    "rank": 29,
    "of": 32,
@@ -545,9 +542,9 @@
    "rankNote": "Outside top 10"
   },
   {
-   "v": "478",
+   "v": "521",
    "k": "Barkley rush yds",
-   "d": "Saquon Barkley · 104 car · 6 TD",
+   "d": "Saquon Barkley · 114 car · 6 TD",
    "rankNote": "Outside top 10"
   },
   {
@@ -558,8 +555,8 @@
   },
   {
    "v": "8",
-   "k": "Smith sacks",
-   "d": "Nolan Smith · 16 solo tackles",
+   "k": "Carter sacks",
+   "d": "Jalen Carter · 19 solo tackles",
    "rankNote": "Outside top 10"
   }
  ],

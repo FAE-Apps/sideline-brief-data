@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:26:24Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:26 PM ET",
+ "updated": "2026-12-13T22:23:23Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 5:23 PM ET",
  "team": {
   "abbr": "KC",
   "name": "Kansas City Chiefs",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "9-3",
- "divisionPlace": "T-1st in AFC West",
- "streak": "W1",
+ "record": "9-4",
+ "divisionPlace": "2nd in AFC West (1 game back)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Week 14",
-  "opponent": "Bengals",
-  "opponentRecord": "8-4",
-  "home": false,
-  "kickoffISO": "2026-12-13T18:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Paycor Stadium",
-  "line": "KC -2.5 · O/U 49.5",
-  "moneyline": "KC -131 · CIN +111"
+  "week": "Week 15",
+  "opponent": "Patriots",
+  "opponentRecord": "7-6",
+  "home": true,
+  "kickoffISO": "2026-12-22T01:15:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "8:15 PM ET",
+  "venue": "GEHA Field at Arrowhead Stadium",
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 17-10 at Rams",
-     "body": "The Chiefs beat the Rams 17-10 on the road in Week 13 (Thu, Dec 3). That puts them at 9-3, T-1st in AFC West.",
+     "tag": "new",
+     "title": "Loss, 20-30 at Bengals",
+     "body": "The Chiefs lost to the Bengals 20-30 on the road in Week 14 (Sun, Dec 13). That puts them at 9-4, 2nd in AFC West (1 game back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202612030ram.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612130cin.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Bengals",
-     "body": "Week 14: at the Cincinnati Bengals (8-4), Sun, Dec 13 at 1:00 PM ET, Paycor Stadium. Line: KC -2.5 · O/U 49.5.",
+     "title": "Up next: vs. Patriots",
+     "body": "Week 15: vs. the New England Patriots (7-6), Mon, Dec 21 at 8:15 PM ET, GEHA Field at Arrowhead Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -210,12 +210,12 @@
    "note": "Week 14 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse).",
+ "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "Denver Broncos",
    "abbr": "DEN",
-   "w": 9,
+   "w": 10,
    "l": 3,
    "me": false
   },
@@ -223,7 +223,7 @@
    "team": "Kansas City Chiefs",
    "abbr": "KC",
    "w": 9,
-   "l": 3,
+   "l": 4,
    "me": true
   },
   {
@@ -347,15 +347,16 @@
    "opp": "Cincinnati Bengals",
    "home": false,
    "date": "Sun, Dec 13",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "20-30"
   },
   {
    "wk": "15",
    "opp": "New England Patriots",
    "home": true,
    "date": "Mon, Dec 21",
-   "time": "8:15 PM ET"
+   "time": "8:15 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -380,23 +381,19 @@
   }
  ],
  "scouting": {
-  "title": "Cincinnati Bengals",
+  "title": "New England Patriots",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 1:00 PM ET · Paycor Stadium"
+    "Mon, Dec 21 · 8:15 PM ET · GEHA Field at Arrowhead Stadium"
    ],
    [
     "Record",
-    "8-4 · T-1st in AFC North"
-   ],
-   [
-    "Line",
-    "KC -2.5 · O/U 49.5 · KC -131 · CIN +111"
+    "7-6 · 2nd in AFC East (3.5 games back)"
    ],
    [
     "Last game",
-    "L 10-27 at Browns"
+    "L 9-10 vs. Vikings"
    ],
    [
     "Streak",
@@ -404,15 +401,15 @@
    ],
    [
     "Offense",
-    "27.2 points per game (7th of 32)"
+    "22.4 points per game (19th of 32)"
    ],
    [
     "Defense",
-    "20.9 points allowed per game (12th of 32)"
+    "22.0 points allowed per game (14th of 32)"
    ],
    [
     "Injuries",
-    "Week 14: 0 ruled out"
+    "Week 14: 1 ruled out (Drake Maye)"
    ]
   ],
   "keys": [],
@@ -422,40 +419,40 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Cincinnati Bengals official site",
-    "url": "https://www.bengals.com"
+    "name": "New England Patriots official site",
+    "url": "https://www.patriots.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "24.8",
+   "v": "24.5",
    "k": "Points per game",
    "rank": 9,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "298 points in 12 games"
+   "d": "318 points in 13 games"
   },
   {
-   "v": "15.5",
+   "v": "16.6",
    "k": "Points allowed per game",
    "rank": 2,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "186 allowed"
+   "d": "216 allowed"
   },
   {
-   "v": "+112",
+   "v": "+102",
    "k": "Point differential",
-   "rank": 3,
+   "rank": 4,
    "of": 32,
    "tie": false,
    "lowIsGood": false
   },
   {
-   "v": "266.5",
+   "v": "264.7",
    "k": "Passing yards per game",
    "rank": 7,
    "of": 32,
@@ -463,9 +460,9 @@
    "lowIsGood": false
   },
   {
-   "v": "125.0",
+   "v": "121.9",
    "k": "Rushing yards per game",
-   "rank": 9,
+   "rank": 12,
    "of": 32,
    "tie": false,
    "lowIsGood": false
@@ -473,30 +470,30 @@
  ],
  "playerStats": [
   {
-   "v": "3,198",
+   "v": "3,441",
    "k": "Mahomes pass yds",
-   "d": "Patrick Mahomes · 22 TD · 6 INT",
-   "rank": 8,
+   "d": "Patrick Mahomes · 24 TD · 8 INT",
+   "rank": 7,
    "tie": false
   },
   {
-   "v": "932",
+   "v": "991",
    "k": "III rush yds",
-   "d": "Kenneth Walker III · 179 car · 8 TD",
-   "rank": 6,
+   "d": "Kenneth Walker III · 198 car · 8 TD",
+   "rank": 7,
    "tie": false
   },
   {
-   "v": "671",
+   "v": "771",
    "k": "Kelce rec yds",
-   "d": "Travis Kelce · 48 rec · 4 TD",
+   "d": "Travis Kelce · 55 rec · 5 TD",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "9",
+   "v": "9.5",
    "k": "Karlaftis sacks",
-   "d": "George Karlaftis · 20 solo tackles",
-   "rank": 10,
+   "d": "George Karlaftis · 22 solo tackles",
+   "rank": 9,
    "tie": true
   }
  ],

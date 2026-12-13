@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:26:24Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:26 PM ET",
+ "updated": "2026-12-13T22:23:23Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 5:23 PM ET",
  "team": {
   "abbr": "WAS",
   "name": "Washington Commanders",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "5-6-1",
- "divisionPlace": "2nd in NFC East (2 games back)",
- "streak": "L1",
+ "record": "6-6-1",
+ "divisionPlace": "2nd in NFC East (1.5 games back)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Week 14",
-  "opponent": "Texans",
-  "opponentRecord": "5-7",
+  "week": "Week 15",
+  "opponent": "Falcons",
+  "opponentRecord": "3-10",
   "home": true,
-  "kickoffISO": "2026-12-13T18:00:00Z",
-  "dateLabel": "Sun, Dec 13",
+  "kickoffISO": "2026-12-20T18:00:00Z",
+  "dateLabel": "Sun, Dec 20",
   "timeLabel": "1:00 PM ET",
   "venue": "Northwest Stadium",
-  "line": "HOU -3 · O/U 44.5",
-  "moneyline": "HOU -163 · WAS +137"
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 20-27 at Titans",
-     "body": "The Commanders lost to the Titans 20-27 on the road in Week 13 (Sun, Dec 6). That puts them at 5-6-1, 2nd in NFC East (2 games back).",
+     "tag": "new",
+     "title": "Win, 22-19 vs. Texans",
+     "body": "The Commanders beat the Texans 22-19 at home in Week 14 (Sun, Dec 13). That puts them at 6-6-1, 2nd in NFC East (1.5 games back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202612060oti.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612130was.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Texans",
-     "body": "Week 14: vs. the Houston Texans (5-7), Sun, Dec 13 at 1:00 PM ET, Northwest Stadium. Line: HOU -3 · O/U 44.5.",
+     "title": "Up next: vs. Falcons",
+     "body": "Week 15: vs. the Atlanta Falcons (3-10), Sun, Dec 20 at 1:00 PM ET, Northwest Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -128,7 +128,7 @@
    "note": "Week 14 report · practice: Did Not Participate In Practice"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse).",
+ "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "New York Giants",
@@ -141,7 +141,7 @@
   {
    "team": "Washington Commanders",
    "abbr": "WAS",
-   "w": 5,
+   "w": 6,
    "l": 6,
    "me": true,
    "t": 1
@@ -157,7 +157,7 @@
    "team": "Philadelphia Eagles",
    "abbr": "PHI",
    "w": 4,
-   "l": 8,
+   "l": 9,
    "me": false
   }
  ],
@@ -267,15 +267,16 @@
    "opp": "Houston Texans",
    "home": true,
    "date": "Sun, Dec 13",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "22-19"
   },
   {
    "wk": "15",
    "opp": "Atlanta Falcons",
    "home": true,
    "date": "Sun, Dec 20",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -300,39 +301,35 @@
   }
  ],
  "scouting": {
-  "title": "Houston Texans",
+  "title": "Atlanta Falcons",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 1:00 PM ET · Northwest Stadium"
+    "Sun, Dec 20 · 1:00 PM ET · Northwest Stadium"
    ],
    [
     "Record",
-    "5-7 · 2nd in AFC South (3 games back)"
-   ],
-   [
-    "Line",
-    "HOU -3 · O/U 44.5 · HOU -163 · WAS +137"
+    "3-10 · T-3rd in NFC South (4 games back)"
    ],
    [
     "Last game",
-    "L 10-13 at Steelers"
+    "L 13-27 at Browns"
    ],
    [
     "Streak",
-    "L1"
+    "L6"
    ],
    [
     "Offense",
-    "24.6 points per game (10th of 32)"
+    "18.5 points per game (30th of 32)"
    ],
    [
     "Defense",
-    "21.5 points allowed per game (13th of 32)"
+    "25.6 points allowed per game (22nd of 32)"
    ],
    [
     "Injuries",
-    "Week 14: 4 ruled out (Trent Brown, Jake Hansen, Kayshon Boutte…)"
+    "Week 14: 3 ruled out (LaCale London, Billy Bowman Jr., Beaux Collins)"
    ]
   ],
   "keys": [],
@@ -342,8 +339,8 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Houston Texans official site",
-    "url": "https://www.houstontexans.com"
+    "name": "Atlanta Falcons official site",
+    "url": "https://www.atlantafalcons.com"
    }
   ]
  },
@@ -351,23 +348,23 @@
   {
    "v": "22.1",
    "k": "Points per game",
-   "rank": 18,
+   "rank": 20,
    "of": 32,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "265 points in 12 games"
+   "d": "287 points in 13 games"
   },
   {
-   "v": "23.9",
+   "v": "23.5",
    "k": "Points allowed per game",
    "rank": 19,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "287 allowed"
+   "d": "306 allowed"
   },
   {
-   "v": "-22",
+   "v": "-19",
    "k": "Point differential",
    "rank": 21,
    "of": 32,
@@ -375,17 +372,17 @@
    "lowIsGood": false
   },
   {
-   "v": "226.2",
+   "v": "214.8",
    "k": "Passing yards per game",
-   "rank": 19,
+   "rank": 23,
    "of": 32,
    "tie": false,
    "lowIsGood": false
   },
   {
-   "v": "116.2",
+   "v": "126.6",
    "k": "Rushing yards per game",
-   "rank": 13,
+   "rank": 8,
    "of": 32,
    "tie": false,
    "lowIsGood": false
@@ -393,27 +390,27 @@
  ],
  "playerStats": [
   {
-   "v": "1,948",
+   "v": "2,027",
    "k": "Daniels pass yds",
-   "d": "Jayden Daniels · 10 TD · 3 INT",
+   "d": "Jayden Daniels · 11 TD · 3 INT",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "366",
-   "k": "Daniels rush yds",
-   "d": "Jayden Daniels · 54 car · 2 TD",
+   "v": "482",
+   "k": "Croskey-Merritt rush yds",
+   "d": "Jacory Croskey-Merritt · 123 car · 6 TD",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "527",
+   "v": "575",
    "k": "Diggs rec yds",
-   "d": "Stefon Diggs · 50 rec · 6 TD",
+   "d": "Stefon Diggs · 54 rec · 6 TD",
    "rankNote": "Outside top 10"
   },
   {
    "v": "6",
    "k": "Oweh sacks",
-   "d": "Odafe Oweh · 12 solo tackles",
+   "d": "Odafe Oweh · 17 solo tackles",
    "rankNote": "Outside top 10"
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:26:24Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:26 PM ET",
+ "updated": "2026-12-13T22:23:23Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 5:23 PM ET",
  "team": {
   "abbr": "HOU",
   "name": "Houston Texans",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "5-7",
- "divisionPlace": "2nd in AFC South (3 games back)",
- "streak": "L1",
+ "record": "5-8",
+ "divisionPlace": "2nd in AFC South (3.5 games back)",
+ "streak": "L2",
  "nextGame": {
-  "week": "Week 14",
-  "opponent": "Commanders",
-  "opponentRecord": "5-6-1",
-  "home": false,
-  "kickoffISO": "2026-12-13T18:00:00Z",
-  "dateLabel": "Sun, Dec 13",
+  "week": "Week 15",
+  "opponent": "Jaguars",
+  "opponentRecord": "8-4",
+  "home": true,
+  "kickoffISO": "2026-12-20T18:00:00Z",
+  "dateLabel": "Sun, Dec 20",
   "timeLabel": "1:00 PM ET",
-  "venue": "Northwest Stadium",
-  "line": "HOU -3 · O/U 44.5",
-  "moneyline": "HOU -163 · WAS +137"
+  "venue": "Reliant Stadium",
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 10-13 at Steelers",
-     "body": "The Texans lost to the Steelers 10-13 on the road in Week 13 (Sun, Dec 6). That puts them at 5-7, 2nd in AFC South (3 games back).",
+     "tag": "new",
+     "title": "Loss, 19-22 at Commanders",
+     "body": "The Texans lost to the Commanders 19-22 on the road in Week 14 (Sun, Dec 13). That puts them at 5-8, 2nd in AFC South (3.5 games back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202612060pit.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612130was.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Commanders",
-     "body": "Week 14: at the Washington Commanders (5-6-1), Sun, Dec 13 at 1:00 PM ET, Northwest Stadium. Line: HOU -3 · O/U 44.5.",
+     "title": "Up next: vs. Jaguars",
+     "body": "Week 15: vs. the Jacksonville Jaguars (8-4), Sun, Dec 20 at 1:00 PM ET, Reliant Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -234,7 +234,7 @@
    "note": "Week 14 report · practice: Full Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse).",
+ "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "Jacksonville Jaguars",
@@ -247,13 +247,13 @@
    "team": "Houston Texans",
    "abbr": "HOU",
    "w": 5,
-   "l": 7,
+   "l": 8,
    "me": true
   },
   {
    "team": "Indianapolis Colts",
    "abbr": "IND",
-   "w": 3,
+   "w": 4,
    "l": 9,
    "me": false
   },
@@ -261,7 +261,7 @@
    "team": "Tennessee Titans",
    "abbr": "TEN",
    "w": 2,
-   "l": 10,
+   "l": 11,
    "me": false
   }
  ],
@@ -371,15 +371,16 @@
    "opp": "Washington Commanders",
    "home": false,
    "date": "Sun, Dec 13",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "19-22"
   },
   {
    "wk": "15",
    "opp": "Jacksonville Jaguars",
    "home": true,
    "date": "Sun, Dec 20",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -404,23 +405,19 @@
   }
  ],
  "scouting": {
-  "title": "Washington Commanders",
+  "title": "Jacksonville Jaguars",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 1:00 PM ET · Northwest Stadium"
+    "Sun, Dec 20 · 1:00 PM ET · Reliant Stadium"
    ],
    [
     "Record",
-    "5-6-1 · 2nd in NFC East (2 games back)"
-   ],
-   [
-    "Line",
-    "HOU -3 · O/U 44.5 · HOU -163 · WAS +137"
+    "8-4 · 1st in AFC South (leads by 3.5 games)"
    ],
    [
     "Last game",
-    "L 20-27 at Titans"
+    "L 9-27 at Bears"
    ],
    [
     "Streak",
@@ -428,15 +425,15 @@
    ],
    [
     "Offense",
-    "22.1 points per game (18th of 32)"
+    "27.8 points per game (6th of 32)"
    ],
    [
     "Defense",
-    "23.9 points allowed per game (19th of 32)"
+    "17.8 points allowed per game (4th of 32)"
    ],
    [
     "Injuries",
-    "Week 14: 3 ruled out (Charles Omenihu, Luke McCaffrey, Antonio Williams)"
+    "Week 14: 1 ruled out (Parker Washington)"
    ]
   ],
   "keys": [],
@@ -446,20 +443,20 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Washington Commanders official site",
-    "url": "https://www.commanders.com"
+    "name": "Jacksonville Jaguars official site",
+    "url": "https://www.jaguars.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "24.6",
+   "v": "24.2",
    "k": "Points per game",
-   "rank": 10,
+   "rank": 11,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "295 points in 12 games"
+   "d": "314 points in 13 games"
   },
   {
    "v": "21.5",
@@ -468,18 +465,18 @@
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "258 allowed"
+   "d": "280 allowed"
   },
   {
-   "v": "+37",
+   "v": "+34",
    "k": "Point differential",
-   "rank": 12,
+   "rank": 13,
    "of": 32,
    "tie": false,
    "lowIsGood": false
   },
   {
-   "v": "270.6",
+   "v": "270.1",
    "k": "Passing yards per game",
    "rank": 6,
    "of": 32,
@@ -487,7 +484,7 @@
    "lowIsGood": false
   },
   {
-   "v": "90.4",
+   "v": "89.6",
    "k": "Rushing yards per game",
    "rank": 28,
    "of": 32,
@@ -497,30 +494,30 @@
  ],
  "playerStats": [
   {
-   "v": "3,240",
+   "v": "3,494",
    "k": "Stroud pass yds",
-   "d": "C.J. Stroud · 25 TD · 5 INT",
+   "d": "C.J. Stroud · 26 TD · 6 INT",
    "rank": 6,
    "tie": false
   },
   {
-   "v": "449",
+   "v": "489",
    "k": "Marks rush yds",
-   "d": "Woody Marks · 124 car · 2 TD",
+   "d": "Woody Marks · 137 car · 2 TD",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "653",
+   "v": "736",
    "k": "Collins rec yds",
-   "d": "Nico Collins · 49 rec · 6 TD",
+   "d": "Nico Collins · 56 rec · 6 TD",
    "rankNote": "Outside top 10"
   },
   {
    "v": "11.5",
    "k": "Jr. sacks",
-   "d": "Will Anderson Jr. · 23 solo tackles",
-   "rank": 3,
-   "tie": true
+   "d": "Will Anderson Jr. · 24 solo tackles",
+   "rank": 4,
+   "tie": false
   }
  ],
  "statsNote": "Regular season stats and ranks through Week 14.",

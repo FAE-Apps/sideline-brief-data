@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:26:24Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:26 PM ET",
+ "updated": "2026-12-13T22:23:23Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 5:23 PM ET",
  "team": {
   "abbr": "MIN",
   "name": "Minnesota Vikings",
@@ -11,12 +11,12 @@
  },
  "season": "2026",
  "record": "10-3",
- "divisionPlace": "2nd in NFC North (0.5 games back)",
+ "divisionPlace": "T-2nd in NFC North (1 game back)",
  "streak": "W3",
  "nextGame": {
   "week": "Week 15",
   "opponent": "Lions",
-  "opponentRecord": "9-3",
+  "opponentRecord": "10-3",
   "home": true,
   "kickoffISO": "2026-12-21T01:20:00Z",
   "dateLabel": "Sun, Dec 20",
@@ -32,7 +32,7 @@
     {
      "tag": "new",
      "title": "Win, 10-9 at Patriots",
-     "body": "The Vikings beat the Patriots 10-9 on the road in Week 14 (Thu, Dec 10). That puts them at 10-3, 2nd in NFC North (0.5 games back).",
+     "body": "The Vikings beat the Patriots 10-9 on the road in Week 14 (Thu, Dec 10). That puts them at 10-3, T-2nd in NFC North (1 game back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: vs. Lions",
-     "body": "Week 15: vs. the Detroit Lions (9-3), Sun, Dec 20 at 8:20 PM ET, U.S. Bank Stadium.",
+     "body": "Week 15: vs. the Detroit Lions (10-3), Sun, Dec 20 at 8:20 PM ET, U.S. Bank Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -231,8 +231,15 @@
   {
    "team": "Chicago Bears",
    "abbr": "CHI",
-   "w": 10,
+   "w": 11,
    "l": 2,
+   "me": false
+  },
+  {
+   "team": "Detroit Lions",
+   "abbr": "DET",
+   "w": 10,
+   "l": 3,
    "me": false
   },
   {
@@ -241,13 +248,6 @@
    "w": 10,
    "l": 3,
    "me": true
-  },
-  {
-   "team": "Detroit Lions",
-   "abbr": "DET",
-   "w": 9,
-   "l": 3,
-   "me": false
   },
   {
    "team": "Green Bay Packers",
@@ -405,23 +405,23 @@
    ],
    [
     "Record",
-    "9-3 · 3rd in NFC North (1 game back)"
+    "10-3 · T-2nd in NFC North (1 game back)"
    ],
    [
     "Last game",
-    "W 20-12 at Falcons"
+    "W 31-24 vs. Titans"
    ],
    [
     "Streak",
-    "W1"
+    "W2"
    ],
    [
     "Offense",
-    "28.6 points per game (4th of 32)"
+    "28.8 points per game (4th of 32)"
    ],
    [
     "Defense",
-    "22.6 points allowed per game (17th of 32)"
+    "22.7 points allowed per game (17th of 32)"
    ],
    [
     "Injuries",
@@ -470,7 +470,7 @@
   {
    "v": "210.9",
    "k": "Passing yards per game",
-   "rank": 24,
+   "rank": 25,
    "of": 32,
    "tie": false,
    "lowIsGood": false
@@ -489,7 +489,7 @@
    "v": "3,616",
    "k": "Cousins pass yds",
    "d": "Kirk Cousins · 25 TD · 14 INT",
-   "rank": 1,
+   "rank": 2,
    "tie": false
   },
   {
@@ -502,8 +502,7 @@
    "v": "929",
    "k": "Jefferson rec yds",
    "d": "Justin Jefferson · 75 rec · 5 TD",
-   "rank": 9,
-   "tie": false
+   "rankNote": "Outside top 10"
   },
   {
    "v": "10",

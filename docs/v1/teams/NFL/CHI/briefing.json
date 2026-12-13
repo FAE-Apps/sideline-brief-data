@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:26:24Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:26 PM ET",
+ "updated": "2026-12-13T22:23:23Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 5:23 PM ET",
  "team": {
   "abbr": "CHI",
   "name": "Chicago Bears",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "10-2",
- "divisionPlace": "1st in NFC North (leads by 0.5 games)",
- "streak": "W7",
+ "record": "11-2",
+ "divisionPlace": "1st in NFC North (leads by 1 game)",
+ "streak": "W8",
  "nextGame": {
-  "week": "Week 14",
-  "opponent": "Dolphins",
-  "opponentRecord": "1-11",
+  "week": "Week 15",
+  "opponent": "Bills",
+  "opponentRecord": "10-2",
   "home": false,
-  "kickoffISO": "2026-12-13T18:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Hard Rock Stadium",
-  "line": "CHI -16.5 · O/U 39.5",
-  "moneyline": "CHI -1580 · MIA +900"
+  "kickoffISO": "2026-12-20T01:20:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "8:20 PM ET",
+  "venue": "Highmark Stadium",
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 27-9 vs. Jaguars",
-     "body": "The Bears beat the Jaguars 27-9 at home in Week 13 (Sun, Dec 6). That puts them at 10-2, 1st in NFC North (leads by 0.5 games).",
+     "tag": "new",
+     "title": "Win, 29-23 at Dolphins",
+     "body": "The Bears beat the Dolphins 29-23 on the road in Week 14 (Sun, Dec 13). That puts them at 11-2, 1st in NFC North (leads by 1 game).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202612060chi.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612130mia.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Dolphins",
-     "body": "Week 14: at the Miami Dolphins (1-11), Sun, Dec 13 at 1:00 PM ET, Hard Rock Stadium. Line: CHI -16.5 · O/U 39.5.",
+     "title": "Up next: at Bills",
+     "body": "Week 15: at the Buffalo Bills (10-2), Sat, Dec 19 at 8:20 PM ET, Highmark Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -77,6 +77,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Game Recap: Bears extend winning streak to eight with road victory in Miami",
+     "body": "The Bears improved to 11-2 and increased their lead atop the NFC North to one game over the Vikings and Lions with their 29-23 victory over the Dolphins.",
+     "sources": [
+      {
+       "name": "Chicago Bears official site",
+       "url": "https://www.chicagobears.com/news/game-recap-bears-extend-winning-streak-to-eight-with-road-victory-miami"
+      }
+     ],
+     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/ybscyhnuvjykuzddjrlf.jpg",
+     "published": "2026-12-13T21:59:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -174,20 +188,6 @@
      ],
      "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/kcdjpbcdopc0kvnvupwu.jpg",
      "published": "2026-12-10T00:26:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Bears CB Jaylon Johnson named NFC Defensive Player of the Week",
-     "body": "Registering two interceptions and a sack in a four-play span in the Bears’ win over the Jaguars has earned Jaylon Johnson NFC Defensive Player of the Week honors.",
-     "sources": [
-      {
-       "name": "Chicago Bears official site",
-       "url": "https://www.chicagobears.com/news/bears-cb-jaylon-johnson-named-nfc-defensive-player-of-the-week"
-      }
-     ],
-     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/lbqqnix4xfgmyg4gcjod.jpg",
-     "published": "2026-12-09T17:00:00Z"
     }
    ]
   }
@@ -226,26 +226,26 @@
    "note": "Week 14 report · practice: Full Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse).",
+ "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "Chicago Bears",
    "abbr": "CHI",
-   "w": 10,
+   "w": 11,
    "l": 2,
    "me": true
   },
   {
-   "team": "Minnesota Vikings",
-   "abbr": "MIN",
+   "team": "Detroit Lions",
+   "abbr": "DET",
    "w": 10,
    "l": 3,
    "me": false
   },
   {
-   "team": "Detroit Lions",
-   "abbr": "DET",
-   "w": 9,
+   "team": "Minnesota Vikings",
+   "abbr": "MIN",
+   "w": 10,
    "l": 3,
    "me": false
   },
@@ -363,15 +363,16 @@
    "opp": "Miami Dolphins",
    "home": false,
    "date": "Sun, Dec 13",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "29-23"
   },
   {
    "wk": "15",
    "opp": "Buffalo Bills",
    "home": false,
    "date": "Sat, Dec 19",
-   "time": "8:20 PM ET"
+   "time": "8:20 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -396,39 +397,35 @@
   }
  ],
  "scouting": {
-  "title": "Miami Dolphins",
+  "title": "Buffalo Bills",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 1:00 PM ET · Hard Rock Stadium"
+    "Sat, Dec 19 · 8:20 PM ET · Highmark Stadium"
    ],
    [
     "Record",
-    "1-11 · 4th in AFC East (9 games back)"
-   ],
-   [
-    "Line",
-    "CHI -16.5 · O/U 39.5 · CHI -1580 · MIA +900"
+    "10-2 · 1st in AFC East (leads by 3.5 games)"
    ],
    [
     "Last game",
-    "L 10-41 at Broncos"
+    "L 24-26 at Patriots"
    ],
    [
     "Streak",
-    "L6"
+    "L1"
    ],
    [
     "Offense",
-    "14.9 points per game (32nd of 32)"
+    "29.2 points per game (3rd of 32)"
    ],
    [
     "Defense",
-    "26.2 points allowed per game (23rd of 32)"
+    "20.3 points allowed per game (9th of 32)"
    ],
    [
     "Injuries",
-    "Week 14: 1 ruled out (Jared Wayne)"
+    "Week 14: 1 ruled out (Greg Rousseau)"
    ]
   ],
   "keys": [],
@@ -438,32 +435,32 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Miami Dolphins official site",
-    "url": "https://www.miamidolphins.com"
+    "name": "Buffalo Bills official site",
+    "url": "https://www.buffalobills.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "27.3",
+   "v": "27.5",
    "k": "Points per game",
-   "rank": 6,
+   "rank": 7,
    "of": 32,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "328 points in 12 games"
+   "d": "357 points in 13 games"
   },
   {
-   "v": "20.1",
+   "v": "20.3",
    "k": "Points allowed per game",
-   "rank": 7,
+   "rank": 8,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "241 allowed"
+   "d": "264 allowed"
   },
   {
-   "v": "+87",
+   "v": "+93",
    "k": "Point differential",
    "rank": 5,
    "of": 32,
@@ -471,7 +468,7 @@
    "lowIsGood": false
   },
   {
-   "v": "255.8",
+   "v": "253.2",
    "k": "Passing yards per game",
    "rank": 9,
    "of": 32,
@@ -479,19 +476,19 @@
    "lowIsGood": false
   },
   {
-   "v": "138.2",
+   "v": "136.5",
    "k": "Rushing yards per game",
    "rank": 4,
    "of": 32,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],
  "playerStats": [
   {
-   "v": "2,306",
+   "v": "2,528",
    "k": "Williams pass yds",
-   "d": "Caleb Williams · 15 TD · 6 INT",
+   "d": "Caleb Williams · 17 TD · 7 INT",
    "rankNote": "Outside top 10"
   },
   {
@@ -501,15 +498,15 @@
    "rankNote": "Outside top 10"
   },
   {
-   "v": "789",
+   "v": "852",
    "k": "Odunze rec yds",
-   "d": "Rome Odunze · 47 rec · 5 TD",
+   "d": "Rome Odunze · 51 rec · 5 TD",
    "rankNote": "Outside top 10"
   },
   {
    "v": "10",
    "k": "Simmons sacks",
-   "d": "Jeffery Simmons · 32 solo tackles",
+   "d": "Jeffery Simmons · 35 solo tackles",
    "rank": 6,
    "tie": true
   }
