@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-14T02:29:42Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
+ "updated": "2026-12-14T09:09:39Z",
+ "updatedLabel": "Mon, Dec 14, 2026 · 4:09 AM ET",
  "team": {
   "abbr": "SAC",
   "name": "Sacramento Kings",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "3-20",
+ "record": "3-21",
  "divisionPlace": "15th in the Western Conference",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 24",
-  "opponent": "Pelicans",
-  "opponentRecord": "7-18",
-  "home": true,
-  "kickoffISO": "2026-12-14T02:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "9:00 PM ET",
+  "week": "Game 25",
+  "opponent": "Thunder",
+  "opponentRecord": "13-12",
+  "home": false,
+  "kickoffISO": "2026-12-17T01:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 109-106 vs. Timberwolves",
-     "body": "The Kings beat the Timberwolves 109-106 at home (Thu, Dec 10). They are 3-20, 15th in the Western Conference.",
+     "tag": "new",
+     "title": "Loss, 110-122 vs. Pelicans",
+     "body": "The Kings lost to the Pelicans 110-122 at home (Sun, Dec 13). They are 3-21, 15th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Pelicans",
-     "body": "Game 24: vs. the Pelicans (7-18), Sun, Dec 13 at 9:00 PM ET.",
+     "title": "Up next: at Thunder",
+     "body": "Game 25: at the Thunder (13-12), Wed, Dec 16 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -59,7 +59,7 @@
   {
    "team": "San Antonio Spurs",
    "abbr": "SAS",
-   "w": 20,
+   "w": 21,
    "l": 6,
    "me": false
   },
@@ -136,7 +136,7 @@
   {
    "team": "New Orleans Pelicans",
    "abbr": "NOP",
-   "w": 7,
+   "w": 8,
    "l": 18,
    "me": false
   },
@@ -151,14 +151,14 @@
    "team": "LA Clippers",
    "abbr": "LAC",
    "w": 5,
-   "l": 18,
+   "l": 19,
    "me": false
   },
   {
    "team": "Sacramento Kings",
    "abbr": "SAC",
    "w": 3,
-   "l": 20,
+   "l": 21,
    "me": true
   }
  ],
@@ -400,8 +400,8 @@
    "label": "Gm 24",
    "labelSpoken": "Game 24",
    "date": "Sun, Dec 13",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "110-122"
   },
   {
    "wk": "25",
@@ -410,7 +410,8 @@
    "label": "Gm 25",
    "labelSpoken": "Game 25",
    "date": "Wed, Dec 16",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "26",
@@ -927,31 +928,31 @@
   }
  ],
  "scouting": {
-  "title": "New Orleans Pelicans",
+  "title": "Oklahoma City Thunder",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 9:00 PM ET"
+    "Wed, Dec 16 · 8:00 PM ET"
    ],
    [
     "Record",
-    "7-18 · 12th in the Western Conference"
+    "13-12 · 10th in the Western Conference"
    ],
    [
     "Last game",
-    "L 116-121 at Nets"
+    "W 116-110 vs. Raptors"
    ],
    [
     "Streak",
-    "L3"
+    "W2"
    ],
    [
     "Offense",
-    "114.4 points per game (10th of 30)"
+    "113.2 points per game (15th of 30)"
    ],
    [
     "Defense",
-    "120.8 points allowed per game (30th of 30)"
+    "110.7 points allowed per game (11th of 30)"
    ]
   ],
   "keys": [],
@@ -964,25 +965,25 @@
  },
  "teamStats": [
   {
-   "v": "106.1",
+   "v": "106.3",
    "k": "Points per game",
    "rank": 29,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2441 points in 23 games"
+   "d": "2551 points in 24 games"
   },
   {
-   "v": "118.4",
+   "v": "118.6",
    "k": "Points allowed per game",
    "rank": 27,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2724 allowed"
+   "d": "2846 allowed"
   },
   {
-   "v": "-283",
+   "v": "-295",
    "k": "Point differential",
    "rank": 30,
    "of": 30,

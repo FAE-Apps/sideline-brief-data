@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-14T02:29:42Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
+ "updated": "2026-12-14T09:09:39Z",
+ "updatedLabel": "Mon, Dec 14, 2026 · 4:09 AM ET",
  "team": {
   "abbr": "LAC",
   "name": "LA Clippers",
@@ -10,16 +10,16 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "5-18",
+ "record": "5-19",
  "divisionPlace": "14th in the Western Conference",
- "streak": "L3",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 24",
-  "opponent": "Spurs",
-  "opponentRecord": "20-6",
+  "week": "Game 25",
+  "opponent": "Hornets",
+  "opponentRecord": "6-17",
   "home": false,
-  "kickoffISO": "2026-12-14T00:00:00Z",
-  "dateLabel": "Sun, Dec 13",
+  "kickoffISO": "2026-12-17T00:00:00Z",
+  "dateLabel": "Wed, Dec 16",
   "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 113-127 vs. Rockets",
-     "body": "The Clippers lost to the Rockets 113-127 at home (Thu, Dec 10). They are 5-18, 14th in the Western Conference.",
+     "tag": "new",
+     "title": "Loss, 106-111 at Spurs",
+     "body": "The Clippers lost to the Spurs 106-111 on the road (Sun, Dec 13). They are 5-19, 14th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Spurs",
-     "body": "Game 24: at the Spurs (20-6), Sun, Dec 13 at 7:00 PM ET.",
+     "title": "Up next: at Hornets",
+     "body": "Game 25: at the Hornets (6-17), Wed, Dec 16 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -59,7 +59,7 @@
   {
    "team": "San Antonio Spurs",
    "abbr": "SAS",
-   "w": 20,
+   "w": 21,
    "l": 6,
    "me": false
   },
@@ -136,7 +136,7 @@
   {
    "team": "New Orleans Pelicans",
    "abbr": "NOP",
-   "w": 7,
+   "w": 8,
    "l": 18,
    "me": false
   },
@@ -151,14 +151,14 @@
    "team": "LA Clippers",
    "abbr": "LAC",
    "w": 5,
-   "l": 18,
+   "l": 19,
    "me": true
   },
   {
    "team": "Sacramento Kings",
    "abbr": "SAC",
    "w": 3,
-   "l": 20,
+   "l": 21,
    "me": false
   }
  ],
@@ -400,8 +400,8 @@
    "label": "Gm 24",
    "labelSpoken": "Game 24",
    "date": "Sun, Dec 13",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "106-111"
   },
   {
    "wk": "25",
@@ -410,7 +410,8 @@
    "label": "Gm 25",
    "labelSpoken": "Game 25",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "26",
@@ -927,31 +928,31 @@
   }
  ],
  "scouting": {
-  "title": "San Antonio Spurs",
+  "title": "Charlotte Hornets",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 7:00 PM ET"
+    "Wed, Dec 16 · 7:00 PM ET"
    ],
    [
     "Record",
-    "20-6 · 1st in the Western Conference"
+    "6-17 · 14th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 84-94 at Celtics"
+    "W 96-90 at Wizards"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "116.2 points per game (4th of 30)"
+    "102.4 points per game (30th of 30)"
    ],
    [
     "Defense",
-    "106.3 points allowed per game (4th of 30)"
+    "109.9 points allowed per game (9th of 30)"
    ]
   ],
   "keys": [],
@@ -964,27 +965,27 @@
  },
  "teamStats": [
   {
-   "v": "109.5",
+   "v": "109.3",
    "k": "Points per game",
    "rank": 25,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2518 points in 23 games"
+   "d": "2624 points in 24 games"
   },
   {
-   "v": "115.4",
+   "v": "115.2",
    "k": "Points allowed per game",
    "rank": 21,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2655 allowed"
+   "d": "2766 allowed"
   },
   {
-   "v": "-137",
+   "v": "-142",
    "k": "Point differential",
-   "rank": 23,
+   "rank": 25,
    "of": 30,
    "tie": false,
    "lowIsGood": false
