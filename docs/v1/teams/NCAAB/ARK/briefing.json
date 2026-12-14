@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:52:51Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:52 PM ET",
+ "updated": "2026-12-14T02:29:42Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
  "team": {
   "abbr": "ARK",
   "name": "Arkansas Razorbacks",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
- "divisionPlace": "T-10th in SEC by overall record",
- "streak": "W3",
+ "record": "8-3",
+ "divisionPlace": "T-8th in SEC by overall record",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "UT Arlington",
-  "opponentRecord": "6-4",
-  "home": true,
-  "kickoffISO": "2026-12-13T22:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "5:00 PM ET",
-  "venue": "Bud Walton Arena",
-  "note": null
+  "week": "Game 12",
+  "opponent": "No. 13 Arizona",
+  "opponentRecord": "9-2",
+  "home": false,
+  "kickoffISO": "2026-12-19T23:30:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "6:30 PM ET",
+  "venue": "Footprint Center",
+  "note": "Neutral site"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 91-64 vs. Oakland",
-     "body": "Arkansas beat Oakland 91-64 at home (Tue, Dec 8). That puts them at 7-3, T-10th in SEC by overall record.",
+     "tag": "new",
+     "title": "Win, 101-71 vs. UT Arlington",
+     "body": "Arkansas beat UT Arlington 101-71 at home (Sun, Dec 13). That puts them at 8-3, T-8th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. UT Arlington",
-     "body": "Game 11: vs. UT Arlington (6-4), Sun, Dec 13 at 5:00 PM ET, Bud Walton Arena.",
+     "title": "Up next: vs. Arizona",
+     "body": "Game 12: vs. No. 13 Arizona (9-2), Sat, Dec 19 at 6:30 PM ET, Footprint Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,13 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "LSU Tigers",
+   "abbr": "LSU",
+   "w": 11,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Vanderbilt Commodores",
    "abbr": "VAN",
    "w": 11,
@@ -67,13 +74,6 @@
    "team": "Texas Longhorns",
    "abbr": "TEX",
    "w": 11,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "LSU Tigers",
-   "abbr": "LSU",
-   "w": 10,
    "l": 0,
    "me": false
   },
@@ -113,6 +113,20 @@
    "me": false
   },
   {
+   "team": "Georgia Bulldogs",
+   "abbr": "UGA",
+   "w": 8,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "Arkansas Razorbacks",
+   "abbr": "ARK",
+   "w": 8,
+   "l": 3,
+   "me": true
+  },
+  {
    "team": "Kentucky Wildcats",
    "abbr": "UK",
    "w": 8,
@@ -120,23 +134,9 @@
    "me": false
   },
   {
-   "team": "Georgia Bulldogs",
-   "abbr": "UGA",
-   "w": 7,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Arkansas Razorbacks",
-   "abbr": "ARK",
-   "w": 7,
-   "l": 3,
-   "me": true
-  },
-  {
    "team": "Auburn Tigers",
    "abbr": "AUB",
-   "w": 6,
+   "w": 7,
    "l": 3,
    "me": false
   },
@@ -277,8 +277,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sun, Dec 13",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "101-71"
   },
   {
    "wk": "12",
@@ -287,7 +287,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "6:30 PM ET"
+   "time": "6:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -468,31 +469,35 @@
   }
  ],
  "scouting": {
-  "title": "UT Arlington Mavericks",
+  "title": "Arizona Wildcats",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 5:00 PM ET · Bud Walton Arena"
+    "Sat, Dec 19 · 6:30 PM ET · Footprint Center"
    ],
    [
     "Record",
-    "6-4 · 4th in UAC by overall record"
+    "9-2 · T-3rd in Big 12 by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 13 in the AP Top 25"
    ],
    [
     "Last game",
-    "L 79-90 at Stephen F. Austin"
+    "W 132-101 vs. Tennessee Tech"
    ],
    [
     "Streak",
-    "L3"
+    "W1"
    ],
    [
     "Offense",
-    "82.6 points per game (85th of 365)"
+    "89.9 points per game (11th of 365)"
    ],
    [
     "Defense",
-    "75.7 points allowed per game (257th of 365)"
+    "75.0 points allowed per game (240th of 365)"
    ]
   ],
   "keys": [],
@@ -505,27 +510,27 @@
  },
  "teamStats": [
   {
-   "v": "82.2",
+   "v": "83.9",
    "k": "Points per game",
-   "rank": 97,
+   "rank": 59,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "822 points in 10 games"
+   "d": "923 points in 11 games"
   },
   {
-   "v": "68.5",
+   "v": "68.7",
    "k": "Points allowed per game",
-   "rank": 97,
+   "rank": 105,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "685 allowed"
+   "d": "756 allowed"
   },
   {
-   "v": "+137",
+   "v": "+167",
    "k": "Point differential",
-   "rank": 83,
+   "rank": 56,
    "of": 365,
    "tie": false,
    "lowIsGood": false

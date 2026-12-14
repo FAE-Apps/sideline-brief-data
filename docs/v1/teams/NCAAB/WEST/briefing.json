@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:52:51Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:52 PM ET",
+ "updated": "2026-12-14T02:29:42Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
  "team": {
   "abbr": "WEST",
   "name": "West Florida Argonauts",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-7",
- "divisionPlace": "6th in ASUN by overall record",
- "streak": "W1",
+ "record": "4-8",
+ "divisionPlace": "T-6th in ASUN by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Navy",
-  "opponentRecord": "6-6",
+  "week": "Game 13",
+  "opponent": "Alabama State",
+  "opponentRecord": "3-8",
   "home": true,
-  "kickoffISO": "2026-12-13T18:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "1:00 PM ET",
+  "kickoffISO": "2026-12-17T00:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "7:00 PM ET",
   "venue": "UWF Field House",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 109-33 vs. Pensacola Christian College",
-     "body": "West Florida beat Pensacola Christian College 109-33 at home (Sat, Dec 5). That puts them at 4-7, 6th in ASUN by overall record.",
+     "tag": "new",
+     "title": "Loss, 73-76 vs. Navy",
+     "body": "West Florida lost to Navy 73-76 at home (Sun, Dec 13). That puts them at 4-8, T-6th in ASUN by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Navy",
-     "body": "Game 12: vs. Navy (6-6), Sun, Dec 13 at 1:00 PM ET, UWF Field House.",
+     "title": "Up next: vs. Alabama State",
+     "body": "Game 13: vs. Alabama State (3-8), Wed, Dec 16 at 7:00 PM ET, UWF Field House.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Sellout Crowd At UWF’s PenAir Field House Watches Argos’ Men Fall Just Short Against Navy",
+     "body": "PENSACOLA, Fla. - More history was attained Sunday with the UWF men's basketball team. The Argos only lament was not making it complete with an upset win against Navy.",
+     "sources": [
+      {
+       "name": "West Florida athletics",
+       "url": "https://goargos.com/news/2026/12/13/mens-basketball-sellout-crowd-at-uwfs-penair-field-house-watches-argos-men-fall-just-short-against-navy.aspx"
+      }
+     ],
+     "image": "https://goargos.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/DSC04352.jpg",
+     "published": "2026-12-14T00:04:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://goargos.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/17/OA269023.jpg",
      "published": "2026-11-18T03:58:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Argos Come Up Just Short in 67-69 Loss Against Cleveland State",
-     "body": "HUNTSVILLE, Ala. — The University of West Florida men's basketball team (2-3) came up just short in another tightly contested matchup on Friday afternoon, falling to Cleveland State (2-2) 69-67 at the AAMU Event Center in Huntsville, Alabama.",
-     "sources": [
-      {
-       "name": "West Florida athletics",
-       "url": "https://goargos.com/news/2026/11/13/mens-basketball-argos-come-up-just-short-in-67-69-loss-against-cleveland-state.aspx"
-      }
-     ],
-     "image": "https://goargos.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/13/OA269282.jpg",
-     "published": "2026-11-13T22:22:00Z"
     }
    ]
   }
@@ -188,13 +188,6 @@
    "me": false
   },
   {
-   "team": "Lipscomb Bisons",
-   "abbr": "LIP",
-   "w": 5,
-   "l": 7,
-   "me": false
-  },
-  {
    "team": "Florida Gulf Coast Eagles",
    "abbr": "FGCU",
    "w": 5,
@@ -209,11 +202,11 @@
    "me": false
   },
   {
-   "team": "West Florida Argonauts",
-   "abbr": "WEST",
-   "w": 4,
-   "l": 7,
-   "me": true
+   "team": "Lipscomb Bisons",
+   "abbr": "LIP",
+   "w": 5,
+   "l": 8,
+   "me": false
   },
   {
    "team": "Jacksonville Dolphins",
@@ -221,6 +214,13 @@
    "w": 4,
    "l": 8,
    "me": false
+  },
+  {
+   "team": "West Florida Argonauts",
+   "abbr": "WEST",
+   "w": 4,
+   "l": 8,
+   "me": true
   },
   {
    "team": "Stetson Hatters",
@@ -348,8 +348,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 13",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "73-76"
   },
   {
    "wk": "13",
@@ -358,7 +358,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -518,31 +519,31 @@
   }
  ],
  "scouting": {
-  "title": "Navy Midshipmen",
+  "title": "Alabama State Hornets",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 1:00 PM ET · UWF Field House"
+    "Wed, Dec 16 · 7:00 PM ET · UWF Field House"
    ],
    [
     "Record",
-    "6-6 · T-3rd in Patriot by overall record"
+    "3-8 · T-3rd in SWAC by overall record"
    ],
    [
     "Last game",
-    "L 74-88 at Air Force"
+    "L 44-88 at Auburn"
    ],
    [
     "Streak",
-    "L2"
+    "L3"
    ],
    [
     "Offense",
-    "66.9 points per game (330th of 365)"
+    "62.4 points per game (354th of 365)"
    ],
    [
     "Defense",
-    "67.8 points allowed per game (78th of 365)"
+    "80.2 points allowed per game (330th of 365)"
    ]
   ],
   "keys": [],
@@ -555,27 +556,27 @@
  },
  "teamStats": [
   {
-   "v": "83.0",
+   "v": "82.2",
    "k": "Points per game",
-   "rank": 74,
+   "rank": 99,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "913 points in 11 games"
+   "d": "986 points in 12 games"
   },
   {
-   "v": "70.8",
+   "v": "71.2",
    "k": "Points allowed per game",
-   "rank": 151,
+   "rank": 163,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "779 allowed"
+   "d": "855 allowed"
   },
   {
-   "v": "+134",
+   "v": "+131",
    "k": "Point differential",
-   "rank": 84,
+   "rank": 92,
    "of": 365,
    "tie": true,
    "lowIsGood": false

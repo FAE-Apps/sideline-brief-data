@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:52:51Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:52 PM ET",
+ "updated": "2026-12-14T02:29:42Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
  "team": {
   "abbr": "EKU",
   "name": "Eastern Kentucky Colonels",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-6",
+ "record": "6-6",
  "divisionPlace": "6th in UAC by overall record",
- "streak": "L4",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Lipscomb",
-  "opponentRecord": "5-7",
+  "week": "Game 13",
+  "opponent": "South Dakota State",
+  "opponentRecord": "8-4",
   "home": true,
-  "kickoffISO": "2026-12-13T21:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "4:00 PM ET",
+  "kickoffISO": "2026-12-19T00:00:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "7:00 PM ET",
   "venue": "Baptist Health Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 60-95 at Auburn",
-     "body": "Eastern Kentucky lost to Auburn 60-95 on the road (Sun, Dec 6). That puts them at 5-6, 6th in UAC by overall record.",
+     "tag": "new",
+     "title": "Win, 105-103 vs. Lipscomb",
+     "body": "Eastern Kentucky beat Lipscomb 105-103 at home (Sun, Dec 13). That puts them at 6-6, 6th in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Lipscomb",
-     "body": "Game 12: vs. Lipscomb (5-7), Sun, Dec 13 at 4:00 PM ET, Baptist Health Arena.",
+     "title": "Up next: vs. South Dakota State",
+     "body": "Game 13: vs. South Dakota State (8-4), Fri, Dec 18 at 7:00 PM ET, Baptist Health Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Colonels Overcome 12-Point Deficit With 1:15 Left In First Overtime, Beat Lipscomb In Double OT",
+     "body": "Hamama's game-winner wouldn't have even been possible if the Colonels (6-6) hadn't overcome a 12-point deficit with 1:15 left in the first overtime.",
+     "sources": [
+      {
+       "name": "Eastern Kentucky athletics",
+       "url": "https://ekusports.com/news/2026/12/13/mens-basketball-colonels-overcome-12-point-deficit-with-1-15-left-in-first-overtime-beat-lipscomb-in-double-ot.aspx"
+      }
+     ],
+     "image": "https://ekusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/Omer_Hamama-01__2026_12-13_vs_Lipscomb_.jpg",
+     "published": "2026-12-14T01:36:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://ekusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/John_Ukomadu__2024_02-22_vs_North_Alabama_.jpg",
      "published": "2026-12-09T16:08:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Colonels Fall At Auburn",
-     "body": "Yvens Paul led the Colonels with 13 points and seven rebounds.",
-     "sources": [
-      {
-       "name": "Eastern Kentucky athletics",
-       "url": "https://ekusports.com/news/2026/12/6/mens-basketball-colonels-fall-at-auburn.aspx"
-      }
-     ],
-     "image": "https://ekusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/Yvens_Paul-01__2026_12-06_at_Auburn_.jpg",
-     "published": "2026-12-07T01:04:00Z"
     }
    ]
   }
@@ -121,14 +121,14 @@
    "team": "Abilene Christian Wildcats",
    "abbr": "ACU",
    "w": 7,
-   "l": 4,
+   "l": 5,
    "me": false
   },
   {
    "team": "UT Arlington Mavericks",
    "abbr": "UTA",
    "w": 6,
-   "l": 4,
+   "l": 5,
    "me": false
   },
   {
@@ -141,7 +141,7 @@
   {
    "team": "Eastern Kentucky Colonels",
    "abbr": "EKU",
-   "w": 5,
+   "w": 6,
    "l": 6,
    "me": true
   },
@@ -285,8 +285,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 13",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "105-103"
   },
   {
    "wk": "13",
@@ -295,7 +295,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -469,31 +470,31 @@
   }
  ],
  "scouting": {
-  "title": "Lipscomb Bisons",
+  "title": "South Dakota State Jackrabbits",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 4:00 PM ET · Baptist Health Arena"
+    "Fri, Dec 18 · 7:00 PM ET · Baptist Health Arena"
    ],
    [
     "Record",
-    "5-7 · T-3rd in ASUN by overall record"
+    "8-4 · 1st in Summit by overall record"
    ],
    [
     "Last game",
-    "W 85-63 vs. Rhodes"
+    "W 94-87 vs. Idaho"
    ],
    [
     "Streak",
-    "W1"
+    "W3"
    ],
    [
     "Offense",
-    "74.6 points per game (238th of 365)"
+    "80.7 points per game (127th of 365)"
    ],
    [
     "Defense",
-    "80.1 points allowed per game (328th of 365)"
+    "72.3 points allowed per game (186th of 365)"
    ]
   ],
   "keys": [],
@@ -506,27 +507,27 @@
  },
  "teamStats": [
   {
-   "v": "82.9",
+   "v": "84.8",
    "k": "Points per game",
-   "rank": 81,
+   "rank": 46,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "912 points in 11 games"
+   "d": "1017 points in 12 games"
   },
   {
-   "v": "75.1",
+   "v": "77.4",
    "k": "Points allowed per game",
-   "rank": 242,
+   "rank": 290,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "826 allowed"
+   "d": "929 allowed"
   },
   {
-   "v": "+86",
+   "v": "+88",
    "k": "Point differential",
-   "rank": 139,
+   "rank": 136,
    "of": 365,
    "tie": true,
    "lowIsGood": false

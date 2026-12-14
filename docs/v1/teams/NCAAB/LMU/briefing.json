@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:52:51Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:52 PM ET",
+ "updated": "2026-12-14T02:29:42Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
  "team": {
   "abbr": "LMU",
   "name": "Loyola Marymount Lions",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
+ "record": "6-7",
  "divisionPlace": "9th in WCC by overall record",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "McNeese",
-  "opponentRecord": "7-2",
-  "home": false,
-  "kickoffISO": "2026-12-14T00:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Lee's Family Forum",
-  "note": "Neutral site"
+  "week": "Game 14",
+  "opponent": "Cal State Bakersfield",
+  "opponentRecord": "6-4",
+  "home": true,
+  "kickoffISO": "2026-12-20T02:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "9:00 PM ET",
+  "venue": "Gersten Pavilion",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 68-78 at Nevada",
-     "body": "Loyola Marymount lost to Nevada 68-78 on the road (Wed, Dec 9). That puts them at 6-6, 9th in WCC by overall record.",
+     "tag": "new",
+     "title": "Loss, 56-75 vs. McNeese",
+     "body": "Loyola Marymount lost to McNeese 56-75 on a neutral site (Sun, Dec 13). That puts them at 6-7, 9th in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. McNeese",
-     "body": "Game 13: vs. McNeese (7-2), Sun, Dec 13 at 7:00 PM ET, Lee's Family Forum.",
+     "title": "Up next: vs. Cal State Bakersfield",
+     "body": "Game 14: vs. Cal State Bakersfield (6-4), Sat, Dec 19 at 9:00 PM ET, Gersten Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Turnovers Lead to Jack Jones Classic Loss",
+     "body": "LMU men's basketball committed a season-high 19 turnovers in a neutral site loss to defending Southland Conference Champion, McNeese State, 75-56.",
+     "sources": [
+      {
+       "name": "Loyola Marymount athletics",
+       "url": "https://lmulions.com/news/2026/12/13/mens-basketball-turnovers-lead-to-jack-jones-classic-loss.aspx"
+      }
+     ],
+     "image": "https://lmulions.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/DSC07625_copy.jpg",
+     "published": "2026-12-14T02:10:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://lmulions.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/DSC05966_copy.jpg",
      "published": "2026-12-08T04:08:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Lions Set for First-Ever Matchup Against FGCU with Afternoon Start",
-     "body": "After seeing their season-long four-game win streak come to an end last Saturday, LMU men's basketball looks to see their two-game losing streak not turn into a season-long three game slide. The Lions host Florida Gulf Coast for the first-ever matchup in the history of the two programs.",
-     "sources": [
-      {
-       "name": "Loyola Marymount athletics",
-       "url": "https://lmulions.com/news/2026/12/6/mens-basketball-lions-set-for-first-ever-matchup-against-fgcu-with-afternoon-start.aspx"
-      }
-     ],
-     "image": "https://lmulions.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/DSC05443_copy.jpg",
-     "published": "2026-12-07T00:10:00Z"
     }
    ]
   }
@@ -125,6 +125,13 @@
    "me": false
   },
   {
+   "team": "Pepperdine Waves",
+   "abbr": "PEPP",
+   "w": 9,
+   "l": 4,
+   "me": false
+  },
+  {
    "team": "Pacific Tigers",
    "abbr": "PAC",
    "w": 8,
@@ -134,13 +141,6 @@
   {
    "team": "San Francisco Dons",
    "abbr": "SF",
-   "w": 8,
-   "l": 4,
-   "me": false
-  },
-  {
-   "team": "Pepperdine Waves",
-   "abbr": "PEPP",
    "w": 8,
    "l": 4,
    "me": false
@@ -156,14 +156,14 @@
    "team": "Portland Pilots",
    "abbr": "PORT",
    "w": 6,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
    "team": "Loyola Marymount Lions",
    "abbr": "LMU",
    "w": 6,
-   "l": 6,
+   "l": 7,
    "me": true
   },
   {
@@ -302,8 +302,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 13",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "56-75"
   },
   {
    "wk": "14",
@@ -312,7 +312,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -463,31 +464,31 @@
   }
  ],
  "scouting": {
-  "title": "McNeese Cowboys",
+  "title": "Cal State Bakersfield Roadrunners",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 7:00 PM ET · Lee's Family Forum"
+    "Sat, Dec 19 · 9:00 PM ET · Gersten Pavilion"
    ],
    [
     "Record",
-    "7-2 · T-1st in Southland (2-0 conference)"
+    "6-4 · T-5th in Big West (1-1 conference)"
    ],
    [
     "Last game",
-    "W 83-68 vs. Southern Miss"
+    "W 101-70 vs. Whittier"
    ],
    [
     "Streak",
-    "W5"
+    "W1"
    ],
    [
     "Offense",
-    "83.9 points per game (61st of 365)"
+    "81.5 points per game (112th of 365)"
    ],
    [
     "Defense",
-    "72.7 points allowed per game (191st of 365)"
+    "73.4 points allowed per game (206th of 365)"
    ]
   ],
   "keys": [],
@@ -500,27 +501,27 @@
  },
  "teamStats": [
   {
-   "v": "77.6",
+   "v": "75.9",
    "k": "Points per game",
-   "rank": 182,
+   "rank": 210,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "931 points in 12 games"
+   "d": "987 points in 13 games"
   },
   {
-   "v": "71.1",
+   "v": "71.4",
    "k": "Points allowed per game",
-   "rank": 160,
+   "rank": 167,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "853 allowed"
+   "d": "928 allowed"
   },
   {
-   "v": "+78",
+   "v": "+59",
    "k": "Point differential",
-   "rank": 156,
+   "rank": 181,
    "of": 365,
    "tie": true,
    "lowIsGood": false

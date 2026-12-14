@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:52:51Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:52 PM ET",
+ "updated": "2026-12-14T02:29:42Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
  "team": {
   "abbr": "UTAH",
   "name": "Utah Utes",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-5",
- "divisionPlace": "16th in Big 12 by overall record",
- "streak": "L1",
+ "record": "5-5",
+ "divisionPlace": "T-14th in Big 12 by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Abilene Christian",
-  "opponentRecord": "7-4",
+  "week": "Game 11",
+  "opponent": "Portland",
+  "opponentRecord": "6-6",
   "home": true,
-  "kickoffISO": "2026-12-13T20:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "3:00 PM ET",
+  "kickoffISO": "2026-12-17T02:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "9:00 PM ET",
   "venue": "Jon M. Huntsman Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 77-80 vs. California Baptist",
-     "body": "Utah lost to California Baptist 77-80 at home (Wed, Dec 9). That puts them at 4-5, 16th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Win, 100-96 vs. Abilene Christian",
+     "body": "Utah beat Abilene Christian 100-96 at home (Sun, Dec 13). That puts them at 5-5, T-14th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Abilene Christian",
-     "body": "Game 10: vs. Abilene Christian (7-4), Sun, Dec 13 at 3:00 PM ET, Jon M. Huntsman Center.",
+     "title": "Up next: vs. Portland",
+     "body": "Game 11: vs. Portland (6-6), Wed, Dec 16 at 9:00 PM ET, Jon M. Huntsman Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Runnin' Utes Defeat Abilene Christian in overtime, 100-96",
+     "body": "Utah holds off Abilene Christian in overtime to secure its fifth win of the season",
+     "sources": [
+      {
+       "name": "Utah athletics",
+       "url": "https://utahutes.com/news/2026/12/13/mens-basketball-runnin-utes-defeat-abilene-christian-in-overtime-100-96"
+      }
+     ],
+     "image": "https://utahutes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/EC1_0126.jpg",
+     "published": "2026-12-13T23:28:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -121,20 +135,13 @@
    "team": "Houston Cougars",
    "abbr": "HOU",
    "w": 11,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Cincinnati Bearcats",
    "abbr": "CIN",
    "w": 9,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Texas Tech Red Raiders",
-   "abbr": "TTU",
-   "w": 8,
    "l": 1,
    "me": false
   },
@@ -167,6 +174,13 @@
    "me": false
   },
   {
+   "team": "West Virginia Mountaineers",
+   "abbr": "WVU",
+   "w": 9,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Arizona State Sun Devils",
    "abbr": "ASU",
    "w": 8,
@@ -174,23 +188,23 @@
    "me": false
   },
   {
-   "team": "West Virginia Mountaineers",
-   "abbr": "WVU",
+   "team": "Texas Tech Red Raiders",
+   "abbr": "TTU",
    "w": 8,
    "l": 2,
+   "me": false
+  },
+  {
+   "team": "Iowa State Cyclones",
+   "abbr": "ISU",
+   "w": 8,
+   "l": 3,
    "me": false
   },
   {
    "team": "Oklahoma State Cowboys",
    "abbr": "OKST",
    "w": 8,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Iowa State Cyclones",
-   "abbr": "ISU",
-   "w": 7,
    "l": 3,
    "me": false
   },
@@ -209,6 +223,13 @@
    "me": false
   },
   {
+   "team": "Utah Utes",
+   "abbr": "UTAH",
+   "w": 5,
+   "l": 5,
+   "me": true
+  },
+  {
    "team": "Colorado Buffaloes",
    "abbr": "COLO",
    "w": 5,
@@ -221,13 +242,6 @@
    "w": 5,
    "l": 6,
    "me": false
-  },
-  {
-   "team": "Utah Utes",
-   "abbr": "UTAH",
-   "w": 4,
-   "l": 5,
-   "me": true
   }
  ],
  "schedule": [
@@ -328,8 +342,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 13",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "100-96"
   },
   {
    "wk": "11",
@@ -338,7 +352,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 16",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -523,31 +538,31 @@
   }
  ],
  "scouting": {
-  "title": "Abilene Christian Wildcats",
+  "title": "Portland Pilots",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 3:00 PM ET · Jon M. Huntsman Center"
+    "Wed, Dec 16 · 9:00 PM ET · Jon M. Huntsman Center"
    ],
    [
     "Record",
-    "7-4 · T-2nd in UAC by overall record"
+    "6-6 · 8th in WCC by overall record"
    ],
    [
     "Last game",
-    "W 85-61 vs. Hardin-Simmons"
+    "L 72-89 vs. Eastern Washington"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "80.7 points per game (123rd of 365)"
+    "84.3 points per game (54th of 365)"
    ],
    [
     "Defense",
-    "71.6 points allowed per game (171st of 365)"
+    "78.6 points allowed per game (305th of 365)"
    ]
   ],
   "keys": [],
@@ -560,27 +575,27 @@
  },
  "teamStats": [
   {
-   "v": "68.9",
+   "v": "72.0",
    "k": "Points per game",
-   "rank": 316,
+   "rank": 282,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "620 points in 9 games"
+   "d": "720 points in 10 games"
   },
   {
-   "v": "68.9",
+   "v": "71.6",
    "k": "Points allowed per game",
-   "rank": 108,
+   "rank": 171,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "620 allowed"
+   "d": "716 allowed"
   },
   {
-   "v": "+0",
+   "v": "+4",
    "k": "Point differential",
-   "rank": 256,
+   "rank": 251,
    "of": 365,
    "tie": true,
    "lowIsGood": false

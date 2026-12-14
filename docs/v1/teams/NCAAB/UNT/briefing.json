@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T08:37:22Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
+ "updated": "2026-12-14T02:29:42Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
  "team": {
   "abbr": "UNT",
   "name": "North Texas Mean Green",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
- "divisionPlace": "6th in American by overall record",
- "streak": "W3",
+ "record": "7-4",
+ "divisionPlace": "T-6th in American by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Texas State",
-  "opponentRecord": "12-1",
-  "home": false,
-  "kickoffISO": "2026-12-13T21:30:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "4:30 PM ET",
-  "venue": "Dickies Arena",
-  "note": "Neutral site"
+  "week": "Game 12",
+  "opponent": "Winthrop",
+  "opponentRecord": "3-9",
+  "home": true,
+  "kickoffISO": "2026-12-17T01:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "8:00 PM ET",
+  "venue": "The Super Pit",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 67-60 vs. Mississippi Valley State",
-     "body": "North Texas beat Mississippi Valley State 67-60 at home (Sun, Dec 6). That puts them at 7-3, 6th in American by overall record.",
+     "tag": "new",
+     "title": "Loss, 73-83 vs. Texas State",
+     "body": "North Texas lost to Texas State 73-83 on a neutral site (Sun, Dec 13). That puts them at 7-4, T-6th in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Texas State",
-     "body": "Game 11: vs. Texas State (12-1), Sun, Dec 13 at 4:30 PM ET, Dickies Arena.",
+     "title": "Up next: vs. Winthrop",
+     "body": "Game 12: vs. Winthrop (3-9), Wed, Dec 16 at 8:00 PM ET, The Super Pit.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Mean Green Battle Back; Fall Short to Texas State at USLBM Coast-to-Coast Challenge",
+     "body": "FORT WORTH – Down a starter and facing an 18-point second-half deficit against a one-loss Texas State team, the North Texas men's basketball team showed plenty of resolve before ultimately falling, 83-73, Sunday afternoon at the Coast to Coast Challenge at Ariat Arena.",
+     "sources": [
+      {
+       "name": "North Texas athletics",
+       "url": "https://meangreensports.com/news/2026/12/13/mens-basketball-mean-green-battle-back-fall-short-to-texas-state-at-uslbm-coast-to-coast-challenge"
+      }
+     ],
+     "image": "https://meangreensports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/025A1951-2.jpg",
+     "published": "2026-12-14T00:21:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://meangreensports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/025A1703__2_.jpg",
      "published": "2026-11-28T03:58:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Mean Green in Idaho for Trio of Neutral Court Games in Snake River Invitational",
-     "body": "The North Texas men's basketball program faces three perennial mid-major contenders during the three-day Snake River Invitational, beginning with North Dakota State on Friday at 7 PM, with matches against Boise State and Drake to follow at the Mountain America Center.",
-     "sources": [
-      {
-       "name": "North Texas athletics",
-       "url": "https://meangreensports.com/news/2026/11/26/mens-basketball-mean-green-in-idaho-for-trio-of-neutral-court-games-in-snake-river-invitational"
-      }
-     ],
-     "image": "https://meangreensports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/26/261120_MBB_vsApp_State_MR_0124.JPG",
-     "published": "2026-11-26T19:48:00Z"
     }
    ]
   }
@@ -183,7 +183,7 @@
   {
    "team": "Charlotte 49ers",
    "abbr": "CLT",
-   "w": 8,
+   "w": 9,
    "l": 2,
    "me": false
   },
@@ -209,18 +209,18 @@
    "me": false
   },
   {
-   "team": "North Texas Mean Green",
-   "abbr": "UNT",
-   "w": 7,
-   "l": 3,
-   "me": true
-  },
-  {
    "team": "Memphis Tigers",
    "abbr": "MEM",
    "w": 7,
    "l": 4,
    "me": false
+  },
+  {
+   "team": "North Texas Mean Green",
+   "abbr": "UNT",
+   "w": 7,
+   "l": 4,
+   "me": true
   },
   {
    "team": "Florida Atlantic Owls",
@@ -254,7 +254,7 @@
    "team": "East Carolina Pirates",
    "abbr": "ECU",
    "w": 5,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
@@ -373,8 +373,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sun, Dec 13",
-   "time": "4:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "73-83"
   },
   {
    "wk": "12",
@@ -383,7 +383,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -549,31 +550,31 @@
   }
  ],
  "scouting": {
-  "title": "Texas State Bobcats",
+  "title": "Winthrop Eagles",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 4:30 PM ET · Dickies Arena"
+    "Wed, Dec 16 · 8:00 PM ET · The Super Pit"
    ],
    [
     "Record",
-    "12-1 · 2nd in Pac-12 by overall record"
+    "3-9 · 9th in Big South by overall record"
    ],
    [
     "Last game",
-    "W 57-51 vs. UT Rio Grande Valley"
+    "L 72-127 at Utah State"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "82.5 points per game (91st of 365)"
+    "87.1 points per game (29th of 365)"
    ],
    [
     "Defense",
-    "62.8 points allowed per game (19th of 365)"
+    "91.9 points allowed per game (363rd of 365)"
    ]
   ],
   "keys": [],
@@ -586,27 +587,27 @@
  },
  "teamStats": [
   {
-   "v": "76.2",
+   "v": "75.9",
    "k": "Points per game",
-   "rank": 207,
+   "rank": 212,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "762 points in 10 games"
+   "d": "835 points in 11 games"
   },
   {
-   "v": "65.2",
+   "v": "66.8",
    "k": "Points allowed per game",
-   "rank": 37,
+   "rank": 64,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "652 allowed"
+   "d": "735 allowed"
   },
   {
-   "v": "+110",
+   "v": "+100",
    "k": "Point differential",
-   "rank": 109,
+   "rank": 124,
    "of": 365,
    "tie": true,
    "lowIsGood": false

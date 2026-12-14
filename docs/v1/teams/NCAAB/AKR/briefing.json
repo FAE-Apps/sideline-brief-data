@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:52:51Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:52 PM ET",
+ "updated": "2026-12-14T02:29:42Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
  "team": {
   "abbr": "AKR",
   "name": "Akron Zips",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
+ "record": "7-3",
  "divisionPlace": "T-1st in MAC (1-0 conference)",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Frostburg State",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-13T19:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "2:00 PM ET",
-  "venue": "James A. Rhodes Arena",
+  "week": "Game 11",
+  "opponent": "Buffalo",
+  "opponentRecord": "5-5",
+  "home": false,
+  "kickoffISO": "2026-12-16T23:30:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "6:30 PM ET",
+  "venue": "Alumni Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 71-53 vs. Ball State",
-     "body": "Akron beat Ball State 71-53 at home (Wed, Dec 2). That puts them at 6-3, T-1st in MAC (1-0 conference).",
+     "tag": "new",
+     "title": "Win, 124-54 vs. Frostburg State",
+     "body": "Akron beat Frostburg State 124-54 at home (Sun, Dec 13). That puts them at 7-3, T-1st in MAC (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Frostburg State",
-     "body": "Game 10: vs. Frostburg State, Sun, Dec 13 at 2:00 PM ET, James A. Rhodes Arena.",
+     "title": "Up next: at Buffalo",
+     "body": "Game 11: at Buffalo (5-5), Wed, Dec 16 at 6:30 PM ET, Alumni Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Akron Rolls Past Frostburg State, 124-54, Behind Five Double-Figure Scorers",
+     "body": "AKRON, Ohio – The University of Akron men's basketball team delivered a dominant offensive performance Sunday afternoon, defeating Frostburg State 124-54 at James A. Rhodes Arena.",
+     "sources": [
+      {
+       "name": "Akron athletics",
+       "url": "https://gozips.com/news/2026/12/13/mens-basketball-akron-rolls-past-frostburg-state-124-54-behind-five-double-figure-scorers"
+      }
+     ],
+     "image": "https://gozips.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/DSC_9067.JPG",
+     "published": "2026-12-13T21:26:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://gozips.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/23/DSC07358.JPG",
      "published": "2026-11-24T13:11:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Akron Falls to Wright State on Late Basket at ESPN Events Invitational",
-     "body": "From the Akron athletics site · Mon, Nov 23.",
-     "sources": [
-      {
-       "name": "Akron athletics",
-       "url": "https://gozips.com/news/2026/11/23/mens-basketball-akron-falls-66-64-to-wright-state-on-buzzer-beater"
-      }
-     ],
-     "image": "https://gozips.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/23/DSC07321.JPG",
-     "published": "2026-11-23T21:39:00Z"
     }
    ]
   }
@@ -202,17 +202,17 @@
    "me": false
   },
   {
-   "team": "Eastern Michigan Eagles",
-   "abbr": "EMU",
-   "w": 2,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "Ohio Bobcats",
    "abbr": "OHIO",
    "w": 1,
    "l": 1,
+   "me": false
+  },
+  {
+   "team": "Eastern Michigan Eagles",
+   "abbr": "EMU",
+   "w": 2,
+   "l": 2,
    "me": false
   },
   {
@@ -356,8 +356,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 13",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "124-54"
   },
   {
    "wk": "11",
@@ -366,7 +366,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 16",
-   "time": "6:30 PM ET"
+   "time": "6:30 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -545,32 +546,67 @@
    "date": "Fri, Mar 5"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Buffalo Bulls",
+  "facts": [
+   [
+    "Game",
+    "Wed, Dec 16 · 6:30 PM ET · Alumni Arena"
+   ],
+   [
+    "Record",
+    "5-5 · T-3rd in MAC (1-1 conference)"
+   ],
+   [
+    "Last game",
+    "W 73-45 vs. Purdue Fort Wayne"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "75.5 points per game (225th of 365)"
+   ],
+   [
+    "Defense",
+    "68.2 points allowed per game (89th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "78.3",
+   "v": "82.9",
    "k": "Points per game",
-   "rank": 160,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "705 points in 9 games"
-  },
-  {
-   "v": "63.4",
-   "k": "Points allowed per game",
-   "rank": 24,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "571 allowed"
-  },
-  {
-   "v": "+134",
-   "k": "Point differential",
-   "rank": 84,
+   "rank": 85,
    "of": 365,
    "tie": true,
+   "lowIsGood": false,
+   "d": "829 points in 10 games"
+  },
+  {
+   "v": "62.5",
+   "k": "Points allowed per game",
+   "rank": 16,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "625 allowed"
+  },
+  {
+   "v": "+204",
+   "k": "Point differential",
+   "rank": 28,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

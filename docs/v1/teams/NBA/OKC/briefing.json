@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T08:37:22Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
+ "updated": "2026-12-14T02:29:42Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
  "team": {
   "abbr": "OKC",
   "name": "Oklahoma City Thunder",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "12-12",
+ "record": "13-12",
  "divisionPlace": "10th in the Western Conference",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 25",
-  "opponent": "Raptors",
-  "opponentRecord": "10-13",
+  "week": "Game 26",
+  "opponent": "Kings",
+  "opponentRecord": "3-20",
   "home": true,
-  "kickoffISO": "2026-12-13T20:30:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "3:30 PM ET",
+  "kickoffISO": "2026-12-17T01:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 123-104 at Suns",
-     "body": "The Thunder beat the Suns 123-104 on the road (Thu, Dec 10). They are 12-12, 10th in the Western Conference.",
+     "tag": "new",
+     "title": "Win, 116-110 vs. Raptors",
+     "body": "The Thunder beat the Raptors 116-110 at home (Sun, Dec 13). They are 13-12, 10th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Raptors",
-     "body": "Game 25: vs. the Raptors (10-13), Sun, Dec 13 at 3:30 PM ET.",
+     "title": "Up next: vs. Kings",
+     "body": "Game 26: vs. the Kings (3-20), Wed, Dec 16 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -57,16 +57,16 @@
  "injuryNote": "Injury reports aren't available for NBA teams yet.",
  "standings": [
   {
-   "team": "Houston Rockets",
-   "abbr": "HOU",
-   "w": 19,
-   "l": 5,
-   "me": false
-  },
-  {
    "team": "San Antonio Spurs",
    "abbr": "SAS",
    "w": 20,
+   "l": 6,
+   "me": false
+  },
+  {
+   "team": "Houston Rockets",
+   "abbr": "HOU",
+   "w": 19,
    "l": 6,
    "me": false
   },
@@ -122,7 +122,7 @@
   {
    "team": "Oklahoma City Thunder",
    "abbr": "OKC",
-   "w": 12,
+   "w": 13,
    "l": 12,
    "me": true
   },
@@ -410,8 +410,8 @@
    "label": "Gm 25",
    "labelSpoken": "Game 25",
    "date": "Sun, Dec 13",
-   "time": "3:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "116-110"
   },
   {
    "wk": "26",
@@ -420,7 +420,8 @@
    "label": "Gm 26",
    "labelSpoken": "Game 26",
    "date": "Wed, Dec 16",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "27",
@@ -928,31 +929,31 @@
   }
  ],
  "scouting": {
-  "title": "Toronto Raptors",
+  "title": "Sacramento Kings",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 3:30 PM ET"
+    "Wed, Dec 16 · 8:00 PM ET"
    ],
    [
     "Record",
-    "10-13 · 8th in the Eastern Conference"
+    "3-20 · 15th in the Western Conference"
    ],
    [
     "Last game",
-    "W 130-119 at Bucks"
+    "W 109-106 vs. Timberwolves"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "113.4 points per game (13th of 30)"
+    "106.1 points per game (29th of 30)"
    ],
    [
     "Defense",
-    "111.8 points allowed per game (14th of 30)"
+    "118.4 points allowed per game (27th of 30)"
    ]
   ],
   "keys": [],
@@ -965,13 +966,13 @@
  },
  "teamStats": [
   {
-   "v": "113.1",
+   "v": "113.2",
    "k": "Points per game",
-   "rank": 14,
+   "rank": 15,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2714 points in 24 games"
+   "d": "2830 points in 25 games"
   },
   {
    "v": "110.7",
@@ -980,12 +981,12 @@
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2657 allowed"
+   "d": "2767 allowed"
   },
   {
-   "v": "+57",
+   "v": "+63",
    "k": "Point differential",
-   "rank": 12,
+   "rank": 11,
    "of": 30,
    "tie": false,
    "lowIsGood": false

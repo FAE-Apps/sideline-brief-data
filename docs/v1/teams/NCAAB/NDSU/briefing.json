@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:52:51Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:52 PM ET",
+ "updated": "2026-12-14T02:29:42Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
  "team": {
   "abbr": "NDSU",
   "name": "North Dakota State Bison",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-10",
+ "record": "4-11",
  "divisionPlace": "8th in Summit by overall record",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Illinois State",
-  "opponentRecord": "6-5",
-  "home": false,
-  "kickoffISO": "2026-12-13T22:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "5:00 PM ET",
-  "venue": "CEFCU Arena",
+  "week": "Game 16",
+  "opponent": "Idaho State",
+  "opponentRecord": "4-7",
+  "home": true,
+  "kickoffISO": "2026-12-20T19:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Scheels Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 68-93 at Idaho",
-     "body": "North Dakota State lost to Idaho 68-93 on the road (Tue, Dec 8). That puts them at 4-10, 8th in Summit by overall record.",
+     "tag": "new",
+     "title": "Loss, 73-94 at Illinois State",
+     "body": "North Dakota State lost to Illinois State 73-94 on the road (Sun, Dec 13). That puts them at 4-11, 8th in Summit by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Illinois State",
-     "body": "Game 15: at Illinois State (6-5), Sun, Dec 13 at 5:00 PM ET, CEFCU Arena.",
+     "title": "Up next: vs. Idaho State",
+     "body": "Game 16: vs. Idaho State (4-7), Sun, Dec 20 at 2:00 PM ET, Scheels Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Illinois State Defeats Bison, 94-73",
+     "body": "Illinois State made 15 three-pointers and shot better than 50 percent from beyond the arc, dealing the North Dakota State men's basketball team a 94-73 defeat on Sunday evening at CEFCU Arena.",
+     "sources": [
+      {
+       "name": "North Dakota State athletics",
+       "url": "https://gobison.com/news/2026/12/13/mens-basketball-illinois-state-defeats-bison-94-73"
+      }
+     ],
+     "image": "https://gobison.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/Game_photo_19_crop.jpg",
+     "published": "2026-12-14T00:14:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://gobison.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/Group_Huddle_2026-11-15_MBB_CSUB_ZL_098.jpg",
      "published": "2026-12-09T04:30:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Bison Earn 95-86 Victory at Washington State",
-     "body": "The North Dakota State men's basketball team posted an impressive 95-86 win over Washington State of the Pac-12 Conference on Sunday afternoon at Beasley Coliseum.",
-     "sources": [
-      {
-       "name": "North Dakota State athletics",
-       "url": "https://gobison.com/news/2026/12/6/mens-basketball-bison-earn-95-86-victory-at-washington-state"
-      }
-     ],
-     "image": "https://gobison.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/542A3410.jpg",
-     "published": "2026-12-07T00:24:00Z"
     }
    ]
   }
@@ -156,7 +156,7 @@
    "team": "North Dakota State Bison",
    "abbr": "NDSU",
    "w": 4,
-   "l": 10,
+   "l": 11,
    "me": true
   }
  ],
@@ -308,8 +308,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Sun, Dec 13",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "73-94"
   },
   {
    "wk": "16",
@@ -318,7 +318,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Sun, Dec 20",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -464,19 +465,19 @@
   }
  ],
  "scouting": {
-  "title": "Illinois State Redbirds",
+  "title": "Idaho State Bengals",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 5:00 PM ET · CEFCU Arena"
+    "Sun, Dec 20 · 2:00 PM ET · Scheels Center"
    ],
    [
     "Record",
-    "6-5 · T-2nd in MVC (0-0 conference)"
+    "4-7 · T-5th in Big Sky (1-1 conference)"
    ],
    [
     "Last game",
-    "W 78-54 vs. Long Beach State"
+    "W 97-81 vs. Justice College"
    ],
    [
     "Streak",
@@ -484,11 +485,11 @@
    ],
    [
     "Offense",
-    "82.5 points per game (86th of 365)"
+    "76.3 points per game (202nd of 365)"
    ],
    [
     "Defense",
-    "68.5 points allowed per game (96th of 365)"
+    "80.6 points allowed per game (335th of 365)"
    ]
   ],
   "keys": [],
@@ -501,27 +502,27 @@
  },
  "teamStats": [
   {
-   "v": "76.9",
+   "v": "76.7",
    "k": "Points per game",
-   "rank": 195,
+   "rank": 196,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1077 points in 14 games"
+   "d": "1150 points in 15 games"
   },
   {
-   "v": "81.4",
+   "v": "82.2",
    "k": "Points allowed per game",
-   "rank": 340,
+   "rank": 344,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1139 allowed"
+   "d": "1233 allowed"
   },
   {
-   "v": "-62",
+   "v": "-83",
    "k": "Point differential",
-   "rank": 314,
+   "rank": 321,
    "of": 365,
    "tie": false,
    "lowIsGood": false

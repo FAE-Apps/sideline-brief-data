@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:52:51Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:52 PM ET",
+ "updated": "2026-12-14T02:29:42Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
  "team": {
   "abbr": "AAMU",
   "name": "Alabama A&M Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-4",
- "divisionPlace": "1st in SWAC by overall record",
- "streak": "L1",
+ "record": "5-5",
+ "divisionPlace": "2nd in SWAC by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Georgia",
-  "opponentRecord": "7-3",
-  "home": false,
-  "kickoffISO": "2026-12-13T19:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Stegeman Coliseum",
+  "week": "Game 11",
+  "opponent": "LeMoyne-Owen",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-16T01:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Event Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 57-89 at Mississippi State",
-     "body": "Alabama A&M lost to Mississippi State 57-89 on the road (Mon, Dec 7). That puts them at 5-4, 1st in SWAC by overall record.",
+     "tag": "new",
+     "title": "Loss, 56-92 at Georgia",
+     "body": "Alabama A&M lost to Georgia 56-92 on the road (Sun, Dec 13). That puts them at 5-5, 2nd in SWAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Georgia",
-     "body": "Game 10: at Georgia (7-3), Sun, Dec 13 at 2:00 PM ET, Stegeman Coliseum.",
+     "title": "Up next: vs. LeMoyne-Owen",
+     "body": "Game 11: vs. LeMoyne-Owen, Tue, Dec 15 at 8:00 PM ET, Event Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Brown Scores Career-High 19 Points at Georgia",
+     "body": "ATHENS, Ga. | Devin Brown came off the bench to score a career-high 19 points and grab a game-high-tying seven rebounds as the Alabama A&M University men's basketball team fell to Georgia, 92-56, on Sunday afternoon at Stegeman Coliseum.",
+     "sources": [
+      {
+       "name": "Alabama A&M athletics",
+       "url": "https://aamusports.com/news/2026/12/13/mens-basketball-brown-scores-career-high-19-points-at-georgia.aspx"
+      }
+     ],
+     "image": "https://aamusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/20/_DSC4017.jpg",
+     "published": "2026-12-13T21:16:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -146,29 +160,29 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Grambling Tigers",
+   "abbr": "GRAM",
+   "w": 6,
+   "l": 5,
+   "me": false
+  },
+  {
    "team": "Alabama A&M Bulldogs",
    "abbr": "AAMU",
    "w": 5,
-   "l": 4,
+   "l": 5,
    "me": true
   },
   {
-   "team": "Grambling Tigers",
-   "abbr": "GRAM",
-   "w": 5,
-   "l": 5,
+   "team": "Prairie View A&M Panthers",
+   "abbr": "PV",
+   "w": 3,
+   "l": 8,
    "me": false
   },
   {
    "team": "Alabama State Hornets",
    "abbr": "ALST",
-   "w": 3,
-   "l": 7,
-   "me": false
-  },
-  {
-   "team": "Prairie View A&M Panthers",
-   "abbr": "PV",
    "w": 3,
    "l": 8,
    "me": false
@@ -328,8 +342,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 13",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "56-92"
   },
   {
    "wk": "11",
@@ -338,7 +352,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 15",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -522,65 +537,30 @@
    "date": "Thu, Mar 4"
   }
  ],
- "scouting": {
-  "title": "Georgia Bulldogs",
-  "facts": [
-   [
-    "Game",
-    "Sun, Dec 13 · 2:00 PM ET · Stegeman Coliseum"
-   ],
-   [
-    "Record",
-    "7-3 · T-10th in SEC by overall record"
-   ],
-   [
-    "Last game",
-    "L 63-74 vs. Duke"
-   ],
-   [
-    "Streak",
-    "L1"
-   ],
-   [
-    "Offense",
-    "81.0 points per game (119th of 365)"
-   ],
-   [
-    "Defense",
-    "73.1 points allowed per game (200th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "77.7",
+   "v": "75.5",
    "k": "Points per game",
-   "rank": 177,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "699 points in 9 games"
-  },
-  {
-   "v": "72.7",
-   "k": "Points allowed per game",
-   "rank": 191,
+   "rank": 225,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "654 allowed"
+   "lowIsGood": false,
+   "d": "755 points in 10 games"
   },
   {
-   "v": "+45",
+   "v": "74.6",
+   "k": "Points allowed per game",
+   "rank": 235,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "746 allowed"
+  },
+  {
+   "v": "+9",
    "k": "Point differential",
-   "rank": 200,
+   "rank": 241,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T08:37:22Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
+ "updated": "2026-12-14T02:29:42Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
  "team": {
   "abbr": "BOS",
   "name": "Boston Celtics",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "17-8",
- "divisionPlace": "2nd in the Eastern Conference",
- "streak": "W5",
+ "record": "18-8",
+ "divisionPlace": "T-1st in the Eastern Conference",
+ "streak": "W6",
  "nextGame": {
-  "week": "Game 26",
-  "opponent": "Nets",
-  "opponentRecord": "8-15",
-  "home": false,
-  "kickoffISO": "2026-12-13T20:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "3:00 PM ET",
+  "week": "Game 27",
+  "opponent": "Wizards",
+  "opponentRecord": "9-16",
+  "home": true,
+  "kickoffISO": "2026-12-15T00:30:00Z",
+  "dateLabel": "Mon, Dec 14",
+  "timeLabel": "7:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Win, 94-84 vs. Spurs",
-     "body": "The Celtics beat the Spurs 94-84 at home (Fri, Dec 11). They are 17-8, 2nd in the Eastern Conference.",
+     "title": "Win, 115-105 at Nets",
+     "body": "The Celtics beat the Nets 115-105 on the road (Sun, Dec 13). They are 18-8, T-1st in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Nets",
-     "body": "Game 26: at the Nets (8-15), Sun, Dec 13 at 3:00 PM ET.",
+     "title": "Up next: vs. Wizards",
+     "body": "Game 27: vs. the Wizards (9-16), Mon, Dec 14 at 7:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -57,18 +57,18 @@
  "injuryNote": "Injury reports aren't available for NBA teams yet.",
  "standings": [
   {
+   "team": "Boston Celtics",
+   "abbr": "BOS",
+   "w": 18,
+   "l": 8,
+   "me": true
+  },
+  {
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
    "w": 18,
    "l": 8,
    "me": false
-  },
-  {
-   "team": "Boston Celtics",
-   "abbr": "BOS",
-   "w": 17,
-   "l": 8,
-   "me": true
   },
   {
    "team": "Miami Heat",
@@ -78,15 +78,15 @@
    "me": false
   },
   {
-   "team": "Detroit Pistons",
-   "abbr": "DET",
+   "team": "Atlanta Hawks",
+   "abbr": "ATL",
    "w": 15,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
-   "team": "Atlanta Hawks",
-   "abbr": "ATL",
+   "team": "Detroit Pistons",
+   "abbr": "DET",
    "w": 15,
    "l": 9,
    "me": false
@@ -106,10 +106,17 @@
    "me": false
   },
   {
+   "team": "Chicago Bulls",
+   "abbr": "CHI",
+   "w": 10,
+   "l": 14,
+   "me": false
+  },
+  {
    "team": "Toronto Raptors",
    "abbr": "TOR",
    "w": 10,
-   "l": 13,
+   "l": 14,
    "me": false
   },
   {
@@ -120,16 +127,9 @@
    "me": false
   },
   {
-   "team": "Chicago Bulls",
-   "abbr": "CHI",
-   "w": 9,
-   "l": 14,
-   "me": false
-  },
-  {
    "team": "Indiana Pacers",
    "abbr": "IND",
-   "w": 9,
+   "w": 10,
    "l": 15,
    "me": false
   },
@@ -144,7 +144,7 @@
    "team": "Brooklyn Nets",
    "abbr": "BKN",
    "w": 8,
-   "l": 15,
+   "l": 16,
    "me": false
   },
   {
@@ -420,8 +420,8 @@
    "label": "Gm 26",
    "labelSpoken": "Game 26",
    "date": "Sun, Dec 13",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "115-105"
   },
   {
    "wk": "27",
@@ -430,7 +430,8 @@
    "label": "Gm 27",
    "labelSpoken": "Game 27",
    "date": "Mon, Dec 14",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "28",
@@ -938,31 +939,31 @@
   }
  ],
  "scouting": {
-  "title": "Brooklyn Nets",
+  "title": "Washington Wizards",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 3:00 PM ET"
+    "Mon, Dec 14 · 7:30 PM ET"
    ],
    [
     "Record",
-    "8-15 · 13th in the Eastern Conference"
+    "9-16 · 12th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 121-116 vs. Pelicans"
+    "L 90-96 vs. Hornets"
    ],
    [
     "Streak",
-    "W3"
+    "L1"
    ],
    [
     "Offense",
-    "111.3 points per game (20th of 30)"
+    "109.1 points per game (27th of 30)"
    ],
    [
     "Defense",
-    "116.9 points allowed per game (25th of 30)"
+    "115.1 points allowed per game (20th of 30)"
    ]
   ],
   "keys": [],
@@ -975,27 +976,27 @@
  },
  "teamStats": [
   {
-   "v": "110.6",
+   "v": "110.8",
    "k": "Points per game",
    "rank": 22,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2765 points in 25 games"
+   "d": "2880 points in 26 games"
   },
   {
-   "v": "102.0",
+   "v": "102.1",
    "k": "Points allowed per game",
    "rank": 1,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2549 allowed"
+   "d": "2654 allowed"
   },
   {
-   "v": "+216",
+   "v": "+226",
    "k": "Point differential",
-   "rank": 4,
+   "rank": 3,
    "of": 30,
    "tie": false,
    "lowIsGood": false

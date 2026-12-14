@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:52:51Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:52 PM ET",
+ "updated": "2026-12-14T02:29:42Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
  "team": {
   "abbr": "NAVY",
   "name": "Navy Midshipmen",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
+ "record": "7-6",
  "divisionPlace": "T-3rd in Patriot by overall record",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "West Florida",
+  "week": "Game 14",
+  "opponent": "Presbyterian",
   "opponentRecord": "4-7",
-  "home": false,
-  "kickoffISO": "2026-12-13T18:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "1:00 PM ET",
-  "venue": "UWF Field House",
+  "home": true,
+  "kickoffISO": "2026-12-19T19:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Alumni Hall (Navy)",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 74-88 at Air Force",
-     "body": "Navy lost to Air Force 74-88 on the road (Sun, Dec 6). That puts them at 6-6, T-3rd in Patriot by overall record.",
+     "tag": "new",
+     "title": "Win, 76-73 at West Florida",
+     "body": "Navy beat West Florida 76-73 on the road (Sun, Dec 13). That puts them at 7-6, T-3rd in Patriot by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at West Florida",
-     "body": "Game 13: at West Florida (4-7), Sun, Dec 13 at 1:00 PM ET, UWF Field House.",
+     "title": "Up next: vs. Presbyterian",
+     "body": "Game 14: vs. Presbyterian (4-7), Sat, Dec 19 at 2:00 PM ET, Alumni Hall (Navy).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Kim Scores 30 Points to Spark Rally for Mids in Road Victory",
+     "body": "Jinwoo Kim scored a career-high 30 points and the Navy men's basketball team erased a 15-point first-half deficit to earn a 76-73 victory over West Florida Sunday afternoon in Pensacola, Fla.",
+     "sources": [
+      {
+       "name": "Navy athletics",
+       "url": "https://navysports.com/news/2026/12/13/mens-basketball-kim-scores-30-points-to-spark-rally-for-mids-in-road-victory.aspx"
+      }
+     ],
+     "image": "https://navysports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/26/2026-27_20261111_MBB_vs_Penn_Kim10_KS_0980_hCQ7F.jpg",
+     "published": "2026-12-13T21:28:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://navysports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/26/2026-27_20261111_MBB_vs_Penn_Burnett7_KS_0390_jBcx4.jpg",
      "published": "2026-11-27T22:13:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Friday in Navy Athletics",
-     "body": "Men's Basketball (5-3) at Fairfield (4-2); 2:00 PM at Fairfield, Conn.",
-     "sources": [
-      {
-       "name": "Navy athletics",
-       "url": "https://navysports.com/news/2026/11/27/mens-basketball-friday-in-navy-athletics.aspx"
-      }
-     ],
-     "image": "https://navysports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/20261114_MBB_vs_Hampton_Kim10_KS_0593.jpg",
-     "published": "2026-11-27T13:39:00Z"
     }
    ]
   }
@@ -190,14 +190,14 @@
   {
    "team": "American University Eagles",
    "abbr": "AMER",
-   "w": 6,
+   "w": 7,
    "l": 6,
    "me": false
   },
   {
    "team": "Navy Midshipmen",
    "abbr": "NAVY",
-   "w": 6,
+   "w": 7,
    "l": 6,
    "me": true
   },
@@ -225,7 +225,7 @@
   {
    "team": "Loyola Maryland Greyhounds",
    "abbr": "LMD",
-   "w": 3,
+   "w": 4,
    "l": 7,
    "me": false
   },
@@ -372,8 +372,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 13",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "76-73"
   },
   {
    "wk": "14",
@@ -382,7 +382,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -532,19 +533,19 @@
   }
  ],
  "scouting": {
-  "title": "West Florida Argonauts",
+  "title": "Presbyterian Blue Hose",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 1:00 PM ET · UWF Field House"
+    "Sat, Dec 19 · 2:00 PM ET · Alumni Hall (Navy)"
    ],
    [
     "Record",
-    "4-7 · 6th in ASUN by overall record"
+    "4-7 · 7th in Big South by overall record"
    ],
    [
     "Last game",
-    "W 109-33 vs. Pensacola Christian College"
+    "W 73-57 vs. Samford"
    ],
    [
     "Streak",
@@ -552,11 +553,11 @@
    ],
    [
     "Offense",
-    "83.0 points per game (74th of 365)"
+    "77.6 points per game (178th of 365)"
    ],
    [
     "Defense",
-    "70.8 points allowed per game (151st of 365)"
+    "78.1 points allowed per game (299th of 365)"
    ]
   ],
   "keys": [],
@@ -569,29 +570,29 @@
  },
  "teamStats": [
   {
-   "v": "66.9",
+   "v": "67.6",
    "k": "Points per game",
-   "rank": 330,
+   "rank": 325,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "803 points in 12 games"
+   "d": "879 points in 13 games"
   },
   {
-   "v": "67.8",
+   "v": "68.2",
    "k": "Points allowed per game",
-   "rank": 78,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "814 allowed"
-  },
-  {
-   "v": "-11",
-   "k": "Point differential",
-   "rank": 268,
+   "rank": 90,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "887 allowed"
+  },
+  {
+   "v": "-8",
+   "k": "Point differential",
+   "rank": 264,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

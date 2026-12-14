@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:52:51Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:52 PM ET",
+ "updated": "2026-12-14T02:29:42Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
  "team": {
   "abbr": "UTA",
   "name": "UT Arlington Mavericks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
- "divisionPlace": "4th in UAC by overall record",
- "streak": "L3",
+ "record": "6-5",
+ "divisionPlace": "T-4th in UAC by overall record",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Arkansas",
-  "opponentRecord": "7-3",
-  "home": false,
-  "kickoffISO": "2026-12-13T22:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "5:00 PM ET",
-  "venue": "Bud Walton Arena",
+  "week": "Game 12",
+  "opponent": "LeTourneau",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-15T17:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "12:00 PM ET",
+  "venue": "College Park Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 79-90 at Stephen F. Austin",
-     "body": "UT Arlington lost to Stephen F. Austin 79-90 on the road (Wed, Dec 9). That puts them at 6-4, 4th in UAC by overall record.",
+     "tag": "new",
+     "title": "Loss, 71-101 at Arkansas",
+     "body": "UT Arlington lost to Arkansas 71-101 on the road (Sun, Dec 13). That puts them at 6-5, T-4th in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Arkansas",
-     "body": "Game 11: at Arkansas (7-3), Sun, Dec 13 at 5:00 PM ET, Bud Walton Arena.",
+     "title": "Up next: vs. LeTourneau",
+     "body": "Game 12: vs. LeTourneau, Tue, Dec 15 at 12:00 PM ET, College Park Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "UT Arlington Falls at Arkansas",
+     "body": "FAYETTEVILLE, Ark. – UT Arlington men's basketball fell to Arkansas, 101-71, on Sunday afternoon at Bud Walton Arena in Fayetteville, Arkansas.",
+     "sources": [
+      {
+       "name": "UT Arlington athletics",
+       "url": "https://utamavs.com/news/2026/12/13/mens-basketball-ut-arlington-falls-at-arkansas"
+      }
+     ],
+     "image": "https://utamavs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/DSC02150.jpg",
+     "published": "2026-12-14T00:02:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -121,14 +135,14 @@
    "team": "Abilene Christian Wildcats",
    "abbr": "ACU",
    "w": 7,
-   "l": 4,
+   "l": 5,
    "me": false
   },
   {
    "team": "UT Arlington Mavericks",
    "abbr": "UTA",
    "w": 6,
-   "l": 4,
+   "l": 5,
    "me": true
   },
   {
@@ -141,7 +155,7 @@
   {
    "team": "Eastern Kentucky Colonels",
    "abbr": "EKU",
-   "w": 5,
+   "w": 6,
    "l": 6,
    "me": false
   },
@@ -275,8 +289,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sun, Dec 13",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "71-101"
   },
   {
    "wk": "12",
@@ -285,7 +299,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -477,65 +492,30 @@
    "time": "8:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Arkansas Razorbacks",
-  "facts": [
-   [
-    "Game",
-    "Sun, Dec 13 · 5:00 PM ET · Bud Walton Arena"
-   ],
-   [
-    "Record",
-    "7-3 · T-10th in SEC by overall record"
-   ],
-   [
-    "Last game",
-    "W 91-64 vs. Oakland"
-   ],
-   [
-    "Streak",
-    "W3"
-   ],
-   [
-    "Offense",
-    "82.2 points per game (97th of 365)"
-   ],
-   [
-    "Defense",
-    "68.5 points allowed per game (97th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "82.6",
+   "v": "81.5",
    "k": "Points per game",
-   "rank": 85,
+   "rank": 111,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "826 points in 10 games"
+   "d": "897 points in 11 games"
   },
   {
-   "v": "75.7",
+   "v": "78.0",
    "k": "Points allowed per game",
-   "rank": 257,
+   "rank": 297,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "757 allowed"
+   "d": "858 allowed"
   },
   {
-   "v": "+69",
+   "v": "+39",
    "k": "Point differential",
-   "rank": 168,
+   "rank": 206,
    "of": 365,
    "tie": true,
    "lowIsGood": false

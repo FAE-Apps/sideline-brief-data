@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:52:51Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:52 PM ET",
+ "updated": "2026-12-14T02:29:42Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
  "team": {
   "abbr": "FAIR",
   "name": "Fairfield Stags",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
+ "record": "8-4",
  "divisionPlace": "T-5th in Metro (1-1 conference)",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Le Moyne",
-  "opponentRecord": "4-8",
-  "home": true,
-  "kickoffISO": "2026-12-13T22:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "5:00 PM ET",
-  "venue": "Leo D. Mahoney Arena",
+  "week": "Game 13",
+  "opponent": "New Hampshire",
+  "opponentRecord": "6-7",
+  "home": false,
+  "kickoffISO": "2026-12-22T18:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Lundholm Gymnasium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 56-93 at Providence",
-     "body": "Fairfield lost to Providence 56-93 on the road (Tue, Dec 8). That puts them at 7-4, T-5th in Metro (1-1 conference).",
+     "tag": "new",
+     "title": "Win, 75-63 vs. Le Moyne",
+     "body": "Fairfield beat Le Moyne 75-63 at home (Sun, Dec 13). That puts them at 8-4, T-5th in Metro (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Le Moyne",
-     "body": "Game 12: vs. Le Moyne (4-8), Sun, Dec 13 at 5:00 PM ET, Leo D. Mahoney Arena.",
+     "title": "Up next: at New Hampshire",
+     "body": "Game 13: at New Hampshire (6-7), Tue, Dec 22 at 1:00 PM ET, Lundholm Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Wucherpfennig Drops Career-High 28 Points in 75-63 Win over Le Moyne",
+     "body": "FAIRFIELD, Conn. – Declan Wucherpfennig scored a career-high 28 points and Fairfield University Men's Basketball never trailed in a 75-63 win over visiting Le Moyne on Sunday at Leo D. Mahoney Arena. The Metro Preseason Player of the Year added 10 rebounds to complete his sixth double-double of the season.",
+     "sources": [
+      {
+       "name": "Fairfield athletics",
+       "url": "https://fairfieldstags.com/news/2026/12/13/mens-basketball-wucherpfennig-drops-career-high-28-points-in-76-63-win-over-le-moyne.aspx"
+      }
+     ],
+     "image": "https://fairfieldstags.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/Photo_Nov_08_2014__3_21_57_AM.jpg",
+     "published": "2026-12-14T01:08:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -96,20 +110,6 @@
      ],
      "image": "https://fairfieldstags.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/10/24/1O4A5382.JPG",
      "published": "2026-12-07T21:46:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Stags Erase 19-Point Deficit but Fall at Merrimack, 67-60",
-     "body": "NORTH ANDOVER, Mass. – Fairfield University Men's Basketball erased a 19-point deficit to tie Sunday's Metro Conference matchup at Merrimack with 13:15 to play. But it was the host Warriors who put together the game's deciding run to claim a 67-60 decision at Lawler Arena in North Andover.",
-     "sources": [
-      {
-       "name": "Fairfield athletics",
-       "url": "https://fairfieldstags.com/news/2026/12/6/mens-basketball-stags-erase-19-point-deficit-but-fall-merrimack-67-60.aspx"
-      }
-     ],
-     "image": "https://fairfieldstags.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/10/846A4410.JPG",
-     "published": "2026-12-06T21:13:00Z"
     }
    ]
   }
@@ -327,8 +327,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 13",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "75-63"
   },
   {
    "wk": "13",
@@ -337,7 +337,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -503,19 +504,19 @@
   }
  ],
  "scouting": {
-  "title": "Le Moyne Dolphins",
+  "title": "New Hampshire Wildcats",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 5:00 PM ET · Leo D. Mahoney Arena"
+    "Tue, Dec 22 · 1:00 PM ET · Lundholm Gymnasium"
    ],
    [
     "Record",
-    "4-8 · 6th in NEC by overall record"
+    "6-7 · 3rd in Am. East by overall record"
    ],
    [
     "Last game",
-    "L 40-64 at Clemson"
+    "L 75-87 vs. Dartmouth"
    ],
    [
     "Streak",
@@ -523,11 +524,11 @@
    ],
    [
     "Offense",
-    "69.4 points per game (308th of 365)"
+    "65.8 points per game (338th of 365)"
    ],
    [
     "Defense",
-    "73.5 points allowed per game (208th of 365)"
+    "67.8 points allowed per game (78th of 365)"
    ]
   ],
   "keys": [],
@@ -540,27 +541,27 @@
  },
  "teamStats": [
   {
-   "v": "68.2",
+   "v": "68.8",
    "k": "Points per game",
-   "rank": 322,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "750 points in 11 games"
-  },
-  {
-   "v": "68.6",
-   "k": "Points allowed per game",
-   "rank": 100,
+   "rank": 317,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "755 allowed"
+   "lowIsGood": false,
+   "d": "825 points in 12 games"
   },
   {
-   "v": "-5",
+   "v": "68.2",
+   "k": "Points allowed per game",
+   "rank": 88,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "818 allowed"
+  },
+  {
+   "v": "+7",
    "k": "Point differential",
-   "rank": 262,
+   "rank": 246,
    "of": 365,
    "tie": true,
    "lowIsGood": false

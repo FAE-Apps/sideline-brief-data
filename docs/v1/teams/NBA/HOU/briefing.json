@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T08:37:22Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
+ "updated": "2026-12-14T02:29:42Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
  "team": {
   "abbr": "HOU",
   "name": "Houston Rockets",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "19-5",
- "divisionPlace": "1st in the Western Conference",
- "streak": "W7",
+ "record": "19-6",
+ "divisionPlace": "2nd in the Western Conference",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 25",
-  "opponent": "Bulls",
-  "opponentRecord": "9-14",
-  "home": false,
-  "kickoffISO": "2026-12-13T23:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "6:00 PM ET",
+  "week": "Game 26",
+  "opponent": "Knicks",
+  "opponentRecord": "13-12",
+  "home": true,
+  "kickoffISO": "2026-12-15T01:30:00Z",
+  "dateLabel": "Mon, Dec 14",
+  "timeLabel": "8:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 127-113 at Clippers",
-     "body": "The Rockets beat the Clippers 127-113 on the road (Thu, Dec 10). They are 19-5, 1st in the Western Conference.",
+     "tag": "new",
+     "title": "Loss, 107-115 at Bulls",
+     "body": "The Rockets lost to the Bulls 107-115 on the road (Sun, Dec 13). They are 19-6, 2nd in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Bulls",
-     "body": "Game 25: at the Bulls (9-14), Sun, Dec 13 at 6:00 PM ET.",
+     "title": "Up next: vs. Knicks",
+     "body": "Game 26: vs. the Knicks (13-12), Mon, Dec 14 at 8:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -57,18 +57,18 @@
  "injuryNote": "Injury reports aren't available for NBA teams yet.",
  "standings": [
   {
-   "team": "Houston Rockets",
-   "abbr": "HOU",
-   "w": 19,
-   "l": 5,
-   "me": true
-  },
-  {
    "team": "San Antonio Spurs",
    "abbr": "SAS",
    "w": 20,
    "l": 6,
    "me": false
+  },
+  {
+   "team": "Houston Rockets",
+   "abbr": "HOU",
+   "w": 19,
+   "l": 6,
+   "me": true
   },
   {
    "team": "Los Angeles Lakers",
@@ -122,7 +122,7 @@
   {
    "team": "Oklahoma City Thunder",
    "abbr": "OKC",
-   "w": 12,
+   "w": 13,
    "l": 12,
    "me": false
   },
@@ -410,8 +410,8 @@
    "label": "Gm 25",
    "labelSpoken": "Game 25",
    "date": "Sun, Dec 13",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "107-115"
   },
   {
    "wk": "26",
@@ -420,7 +420,8 @@
    "label": "Gm 26",
    "labelSpoken": "Game 26",
    "date": "Mon, Dec 14",
-   "time": "8:30 PM ET"
+   "time": "8:30 PM ET",
+   "next": true
   },
   {
    "wk": "27",
@@ -928,31 +929,31 @@
   }
  ],
  "scouting": {
-  "title": "Chicago Bulls",
+  "title": "New York Knicks",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 6:00 PM ET"
+    "Mon, Dec 14 · 8:30 PM ET"
    ],
    [
     "Record",
-    "9-14 · 10th in the Eastern Conference"
+    "13-12 · 7th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 106-101 at Magic"
+    "L 98-104 at Heat"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "114.2 points per game (11th of 30)"
+    "109.2 points per game (26th of 30)"
    ],
    [
     "Defense",
-    "120.2 points allowed per game (28th of 30)"
+    "106.2 points allowed per game (3rd of 30)"
    ]
   ],
   "keys": [],
@@ -965,27 +966,27 @@
  },
  "teamStats": [
   {
-   "v": "118.8",
+   "v": "118.3",
    "k": "Points per game",
-   "rank": 1,
+   "rank": 2,
    "of": 30,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "2850 points in 24 games"
+   "d": "2957 points in 25 games"
   },
   {
-   "v": "109.3",
+   "v": "109.5",
    "k": "Points allowed per game",
    "rank": 8,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2623 allowed"
+   "d": "2738 allowed"
   },
   {
-   "v": "+227",
+   "v": "+219",
    "k": "Point differential",
-   "rank": 3,
+   "rank": 4,
    "of": 30,
    "tie": false,
    "lowIsGood": false

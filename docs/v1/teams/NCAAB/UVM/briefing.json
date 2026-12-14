@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:52:51Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:52 PM ET",
+ "updated": "2026-12-14T02:29:42Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
  "team": {
   "abbr": "UVM",
   "name": "Vermont Catamounts",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-9",
- "divisionPlace": "T-7th in Am. East by overall record",
- "streak": "W1",
+ "record": "4-10",
+ "divisionPlace": "8th in Am. East by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Northeastern",
-  "opponentRecord": "4-7",
-  "home": true,
-  "kickoffISO": "2026-12-13T21:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Patrick Gymnasium",
+  "week": "Game 15",
+  "opponent": "Robert Morris",
+  "opponentRecord": "3-9",
+  "home": false,
+  "kickoffISO": "2026-12-20T19:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "2:00 PM ET",
+  "venue": "UPMC Events Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 84-74 at Merrimack",
-     "body": "Vermont beat Merrimack 84-74 on the road (Thu, Dec 10). That puts them at 4-9, T-7th in Am. East by overall record.",
+     "tag": "new",
+     "title": "Loss, 69-76 vs. Northeastern",
+     "body": "Vermont lost to Northeastern 69-76 at home (Sun, Dec 13). That puts them at 4-10, 8th in Am. East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Northeastern",
-     "body": "Game 14: vs. Northeastern (4-7), Sun, Dec 13 at 4:00 PM ET, Patrick Gymnasium.",
+     "title": "Up next: at Robert Morris",
+     "body": "Game 15: at Robert Morris (3-9), Sun, Dec 20 at 2:00 PM ET, UPMC Events Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Men's Basketball Falls to Northeastern at Home on Sunday Evening",
+     "body": "FINAL SCORE: Vermont 69, Northeastern 76",
+     "sources": [
+      {
+       "name": "Vermont athletics",
+       "url": "https://uvmathletics.com/news/2026/12/13/mens-basketball-falls-to-northeastern-at-home-on-sunday-evening.aspx"
+      }
+     ],
+     "image": "https://uvmathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/_DSC8571.jpg",
+     "published": "2026-12-14T00:17:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "Men's Basketball Hosts Northeastern Sunday Afternoon",
      "body": "BURLINGTON, Vt. – Vermont men's basketball (4-9) will host Northeastern (4-7) on Sunday (Dec. 13) from Patrick Gym. Tip-off will be at 4 pm and the game will be broadcasted live on the ESPN+. The radio broadcast is also available via the Varsity Network App with Brian McLaughlin.",
@@ -156,14 +170,14 @@
    "team": "Vermont Catamounts",
    "abbr": "UVM",
    "w": 4,
-   "l": 9,
+   "l": 10,
    "me": true
   },
   {
    "team": "NJIT Highlanders",
    "abbr": "NJIT",
    "w": 3,
-   "l": 10,
+   "l": 11,
    "me": false
   }
  ],
@@ -305,8 +319,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 13",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "69-76"
   },
   {
    "wk": "15",
@@ -315,7 +329,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Sun, Dec 20",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -466,31 +481,31 @@
   }
  ],
  "scouting": {
-  "title": "Northeastern Huskies",
+  "title": "Robert Morris Colonials",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 4:00 PM ET · Patrick Gymnasium"
+    "Sun, Dec 20 · 2:00 PM ET · UPMC Events Center"
    ],
    [
     "Record",
-    "4-7 · 10th in CAA by overall record"
+    "3-9 · T-9th in Horizon (0-2 conference)"
    ],
    [
     "Last game",
-    "L 58-80 at Boston College"
+    "W 76-57 vs. Monmouth"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "73.9 points per game (249th of 365)"
+    "64.9 points per game (343rd of 365)"
    ],
    [
     "Defense",
-    "79.5 points allowed per game (320th of 365)"
+    "72.3 points allowed per game (186th of 365)"
    ]
   ],
   "keys": [],
@@ -503,27 +518,27 @@
  },
  "teamStats": [
   {
-   "v": "72.5",
+   "v": "72.3",
    "k": "Points per game",
-   "rank": 271,
+   "rank": 276,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "943 points in 13 games"
+   "d": "1012 points in 14 games"
   },
   {
-   "v": "74.2",
+   "v": "74.4",
    "k": "Points allowed per game",
-   "rank": 227,
+   "rank": 230,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "965 allowed"
+   "d": "1041 allowed"
   },
   {
-   "v": "-22",
+   "v": "-29",
    "k": "Point differential",
-   "rank": 278,
+   "rank": 286,
    "of": 365,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:52:51Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:52 PM ET",
+ "updated": "2026-12-14T02:29:42Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
  "team": {
   "abbr": "RAD",
   "name": "Radford Highlanders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-6",
- "divisionPlace": "4th in Big South by overall record",
- "streak": "L1",
+ "record": "5-7",
+ "divisionPlace": "T-4th in Big South by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Virginia Tech",
-  "opponentRecord": "8-3",
-  "home": false,
-  "kickoffISO": "2026-12-13T18:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Cassell Coliseum",
+  "week": "Game 13",
+  "opponent": "Bluefield University",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-16T00:00:00Z",
+  "dateLabel": "Tue, Dec 15",
+  "timeLabel": "7:00 PM ET",
+  "venue": "The Dedmon Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 79-85 at East Carolina",
-     "body": "Radford lost to East Carolina 79-85 on the road (Sat, Dec 5). That puts them at 5-6, 4th in Big South by overall record.",
+     "tag": "new",
+     "title": "Loss, 48-86 at Virginia Tech",
+     "body": "Radford lost to Virginia Tech 48-86 on the road (Sun, Dec 13). That puts them at 5-7, T-4th in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Virginia Tech",
-     "body": "Game 12: at Virginia Tech (8-3), Sun, Dec 13 at 1:00 PM ET, Cassell Coliseum.",
+     "title": "Up next: vs. Bluefield University",
+     "body": "Game 13: vs. Bluefield University, Tue, Dec 15 at 7:00 PM ET, The Dedmon Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Turnovers Stifle Highlanders’ Efforts at Virginia Tech",
+     "body": "RADFORD, Va. – The Radford men's basketball program fell in an 86-48 final at Virginia Tech Sunday afternoon as the Hokies took advantage of 28 points off 22 turnovers.",
+     "sources": [
+      {
+       "name": "Radford athletics",
+       "url": "https://radfordathletics.com/news/2026/12/13/mens-basketball-turnovers-stifle-highlanders-efforts-at-virginia-tech"
+      }
+     ],
+     "image": "https://radfordathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/Radford_MBB_vs_Virginia_Tech_106887.jpg",
+     "published": "2026-12-13T21:00:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://radfordathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/M2R-459.jpg",
      "published": "2026-11-28T20:31:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Highlanders Battle to Close Defeat in Physical Affair at American",
-     "body": "WASHINGTON, D.C. – The Highlanders battled in a close 64-62 loss at American Friday night in their opener at the Capital Thanksgiving Classic, coming up just short at the buzzer.",
-     "sources": [
-      {
-       "name": "Radford athletics",
-       "url": "https://radfordathletics.com/news/2026/11/27/mens-basketball-highlanders-battle-to-close-defeat-in-physical-affair-at-american"
-      }
-     ],
-     "image": "https://radfordathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/M2R-445.jpg",
-     "published": "2026-11-28T00:31:00Z"
     }
    ]
   }
@@ -198,7 +198,7 @@
    "team": "Radford Highlanders",
    "abbr": "RAD",
    "w": 5,
-   "l": 6,
+   "l": 7,
    "me": true
   },
   {
@@ -355,8 +355,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 13",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "48-86"
   },
   {
    "wk": "13",
@@ -365,7 +365,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 15",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -528,65 +529,30 @@
    "time": "7:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Virginia Tech Hokies",
-  "facts": [
-   [
-    "Game",
-    "Sun, Dec 13 · 1:00 PM ET · Cassell Coliseum"
-   ],
-   [
-    "Record",
-    "8-3 · T-11th in ACC by overall record"
-   ],
-   [
-    "Last game",
-    "W 83-51 vs. Maryland Eastern Shore"
-   ],
-   [
-    "Streak",
-    "W1"
-   ],
-   [
-    "Offense",
-    "80.8 points per game (120th of 365)"
-   ],
-   [
-    "Defense",
-    "69.4 points allowed per game (116th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "78.5",
+   "v": "75.9",
    "k": "Points per game",
-   "rank": 158,
+   "rank": 211,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "863 points in 11 games"
+   "d": "911 points in 12 games"
   },
   {
-   "v": "69.7",
+   "v": "71.1",
    "k": "Points allowed per game",
-   "rank": 124,
+   "rank": 158,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "767 allowed"
+   "d": "853 allowed"
   },
   {
-   "v": "+96",
+   "v": "+58",
    "k": "Point differential",
-   "rank": 126,
+   "rank": 185,
    "of": 365,
    "tie": false,
    "lowIsGood": false

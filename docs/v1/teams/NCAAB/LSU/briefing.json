@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T08:37:22Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
+ "updated": "2026-12-14T02:29:42Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
  "team": {
   "abbr": "LSU",
   "name": "LSU Tigers",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-0",
+ "record": "11-0",
  "divisionPlace": "T-1st in SEC by overall record",
- "streak": "W10",
+ "streak": "W11",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "No. 1 Houston",
-  "opponentRecord": "11-0",
-  "home": false,
-  "kickoffISO": "2026-12-13T20:30:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "3:30 PM ET",
-  "venue": "Toyota Center (Houston)",
-  "note": "Neutral site"
+  "week": "Game 12",
+  "opponent": "High Point",
+  "opponentRecord": "12-0",
+  "home": true,
+  "kickoffISO": "2026-12-19T01:00:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Pete Maravich Assembly Center",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 86-63 vs. Hofstra",
-     "body": "LSU beat Hofstra 86-63 at home (Sat, Dec 5). That puts them at 10-0, T-1st in SEC by overall record.",
+     "tag": "new",
+     "title": "Win, 76-63 vs. Houston",
+     "body": "LSU beat No. 1 Houston 76-63 on a neutral site (Sun, Dec 13). That puts them at 11-0, T-1st in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Houston",
-     "body": "Game 11: vs. No. 1 Houston (11-0), Sun, Dec 13 at 3:30 PM ET, Toyota Center (Houston).",
+     "title": "Up next: vs. High Point",
+     "body": "Game 12: vs. High Point (12-0), Fri, Dec 18 at 8:00 PM ET, Pete Maravich Assembly Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 14 in the AP Top 25",
-     "body": "LSU is ranked No. 14 in the latest AP Top 25, at 10-0.",
+     "body": "LSU is ranked No. 14 in the latest AP Top 25, at 11-0.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -73,6 +73,13 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "LSU Tigers",
+   "abbr": "LSU",
+   "w": 11,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "Vanderbilt Commodores",
    "abbr": "VAN",
    "w": 11,
@@ -85,13 +92,6 @@
    "w": 11,
    "l": 0,
    "me": false
-  },
-  {
-   "team": "LSU Tigers",
-   "abbr": "LSU",
-   "w": 10,
-   "l": 0,
-   "me": true
   },
   {
    "team": "Texas A&M Aggies",
@@ -129,6 +129,20 @@
    "me": false
   },
   {
+   "team": "Georgia Bulldogs",
+   "abbr": "UGA",
+   "w": 8,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "Arkansas Razorbacks",
+   "abbr": "ARK",
+   "w": 8,
+   "l": 3,
+   "me": false
+  },
+  {
    "team": "Kentucky Wildcats",
    "abbr": "UK",
    "w": 8,
@@ -136,23 +150,9 @@
    "me": false
   },
   {
-   "team": "Georgia Bulldogs",
-   "abbr": "UGA",
-   "w": 7,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Arkansas Razorbacks",
-   "abbr": "ARK",
-   "w": 7,
-   "l": 3,
-   "me": false
-  },
-  {
    "team": "Auburn Tigers",
    "abbr": "AUB",
-   "w": 6,
+   "w": 7,
    "l": 3,
    "me": false
   },
@@ -293,8 +293,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sun, Dec 13",
-   "time": "3:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "76-63"
   },
   {
    "wk": "12",
@@ -303,7 +303,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Fri, Dec 18",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -486,35 +487,31 @@
   }
  ],
  "scouting": {
-  "title": "Houston Cougars",
+  "title": "High Point Panthers",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 3:30 PM ET · Toyota Center (Houston)"
+    "Fri, Dec 18 · 8:00 PM ET · Pete Maravich Assembly Center"
    ],
    [
     "Record",
-    "11-0 · 1st in Big 12 by overall record"
-   ],
-   [
-    "Ranking",
-    "No. 1 in the AP Top 25"
+    "12-0 · 1st in Big South by overall record"
    ],
    [
     "Last game",
-    "W 84-78 vs. Alabama"
+    "W 92-69 vs. Miami (OH)"
    ],
    [
     "Streak",
-    "W11"
+    "W12"
    ],
    [
     "Offense",
-    "85.5 points per game (40th of 365)"
+    "83.2 points per game (73rd of 365)"
    ],
    [
     "Defense",
-    "61.3 points allowed per game (10th of 365)"
+    "62.7 points allowed per game (18th of 365)"
    ]
   ],
   "keys": [],
@@ -527,27 +524,27 @@
  },
  "teamStats": [
   {
-   "v": "90.7",
+   "v": "89.4",
    "k": "Points per game",
-   "rank": 10,
+   "rank": 13,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "907 points in 10 games"
+   "d": "983 points in 11 games"
   },
   {
-   "v": "70.1",
+   "v": "69.5",
    "k": "Points allowed per game",
-   "rank": 138,
+   "rank": 117,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "701 allowed"
+   "d": "764 allowed"
   },
   {
-   "v": "+206",
+   "v": "+219",
    "k": "Point differential",
-   "rank": 25,
+   "rank": 24,
    "of": 365,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T08:37:22Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
+ "updated": "2026-12-14T02:29:42Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
  "team": {
   "abbr": "DETM",
   "name": "Detroit Mercy Titans",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "1-8",
+ "record": "2-8",
  "divisionPlace": "T-5th in Horizon (1-1 conference)",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Cleary University",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-13T21:00:00Z",
-  "dateLabel": "Sun, Dec 13",
+  "week": "Game 11",
+  "opponent": "Michigan",
+  "opponentRecord": "7-5",
+  "home": false,
+  "kickoffISO": "2026-12-21T21:00:00Z",
+  "dateLabel": "Mon, Dec 21",
   "timeLabel": "4:00 PM ET",
-  "venue": "Calihan Hall",
+  "venue": "Crisler Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 63-69 vs. Northern Kentucky",
-     "body": "Detroit Mercy lost to Northern Kentucky 63-69 at home (Sat, Dec 5). That puts them at 1-8, T-5th in Horizon (1-1 conference).",
+     "tag": "new",
+     "title": "Win, 90-66 vs. Cleary University",
+     "body": "Detroit Mercy beat Cleary University 90-66 at home (Sun, Dec 13). That puts them at 2-8, T-5th in Horizon (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Cleary University",
-     "body": "Game 10: vs. Cleary University, Sun, Dec 13 at 4:00 PM ET, Calihan Hall.",
+     "title": "Up next: at Michigan",
+     "body": "Game 11: at Michigan (7-5), Mon, Dec 21 at 4:00 PM ET, Crisler Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men's Basketball Romps Cleary",
+     "body": "DETROIT (12/13/2026) -- All 13 Titans who saw the floor scored as the University of Detroit Mercy men's basketball team cruised to a 90-66 victory over Cleary on Sunday afternoon.",
+     "sources": [
+      {
+       "name": "Detroit Mercy athletics",
+       "url": "https://detroittitans.com/news/2026/12/13/mens-basketball-romps-cleary.aspx"
+      }
+     ],
+     "image": "https://detroittitans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/BM1U9015.JPG",
+     "published": "2026-12-13T22:50:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://detroittitans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/Carter_FT.png",
      "published": "2026-11-24T22:22:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Enough Sun, Time To Ball As Titans Meet North Dakota In Cancun",
-     "body": "DETROIT (11/23/2026) -- Day one was fun, but it has turned into a business trip as the University of Detroit Mercy men's basketball team opens the Cancun Challenge against North Dakota on Tuesday.",
-     "sources": [
-      {
-       "name": "Detroit Mercy athletics",
-       "url": "https://detroittitans.com/news/2026/11/22/mens-basketball-enough-sun-time-to-ball-as-titans-meet-north-dakota-in-cancun.aspx"
-      }
-     ],
-     "image": "https://detroittitans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/21/HWK05017.JPG",
-     "published": "2026-11-23T04:10:00Z"
     }
    ]
   }
@@ -209,15 +209,15 @@
    "me": false
   },
   {
-   "team": "Green Bay Phoenix",
-   "abbr": "GB",
+   "team": "Cleveland State Vikings",
+   "abbr": "CLE",
    "w": 1,
    "l": 1,
    "me": false
   },
   {
-   "team": "Cleveland State Vikings",
-   "abbr": "CLE",
+   "team": "Green Bay Phoenix",
+   "abbr": "GB",
    "w": 1,
    "l": 1,
    "me": false
@@ -356,8 +356,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Sun, Dec 13",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "90-66"
   },
   {
    "wk": "11",
@@ -366,7 +366,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Mon, Dec 21",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -528,32 +529,67 @@
    "time": "3:30 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Michigan Wolverines",
+  "facts": [
+   [
+    "Game",
+    "Mon, Dec 21 · 4:00 PM ET · Crisler Center"
+   ],
+   [
+    "Record",
+    "7-5 · T-6th in Big Ten (1-1 conference)"
+   ],
+   [
+    "Last game",
+    "W 90-74 vs. Northwestern"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "85.5 points per game (41st of 365)"
+   ],
+   [
+    "Defense",
+    "78.7 points allowed per game (307th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "63.2",
+   "v": "65.9",
    "k": "Points per game",
-   "rank": 352,
+   "rank": 337,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "569 points in 9 games"
+   "d": "659 points in 10 games"
   },
   {
-   "v": "85.0",
+   "v": "83.1",
    "k": "Points allowed per game",
-   "rank": 353,
+   "rank": 350,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "765 allowed"
+   "d": "831 allowed"
   },
   {
-   "v": "-196",
+   "v": "-172",
    "k": "Point differential",
-   "rank": 355,
+   "rank": 352,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

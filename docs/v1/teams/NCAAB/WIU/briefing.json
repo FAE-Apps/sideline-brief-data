@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:52:51Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:52 PM ET",
+ "updated": "2026-12-14T02:29:42Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
  "team": {
   "abbr": "WIU",
   "name": "Western Illinois Leathernecks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-10",
+ "record": "3-11",
  "divisionPlace": "T-2nd in OVC (0-1 conference)",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Iowa",
-  "opponentRecord": "6-4",
-  "home": false,
-  "kickoffISO": "2026-12-13T23:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Carver-Hawkeye Arena",
+  "week": "Game 15",
+  "opponent": "East-West University",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-21T22:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Western Hall",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Loss, 56-70 vs. Tennessee State",
-     "body": "Western Illinois lost to Tennessee State 56-70 at home (Fri, Dec 11). That puts them at 3-10, T-2nd in OVC (0-1 conference).",
+     "title": "Loss, 49-76 at Iowa",
+     "body": "Western Illinois lost to Iowa 49-76 on the road (Sun, Dec 13). That puts them at 3-11, T-2nd in OVC (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Iowa",
-     "body": "Game 14: at Iowa (6-4), Sun, Dec 13 at 6:00 PM ET, Carver-Hawkeye Arena.",
+     "title": "Up next: vs. East-West University",
+     "body": "Game 15: vs. East-West University, Mon, Dec 21 at 5:00 PM ET, Western Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Leathernecks show fight against the Hawkeyes",
+     "body": "IOWA CITY, IA – Western Illinois men's basketball fell 76-49 to Iowa on Sunday evening at Carver-Hawkeye Arena.",
+     "sources": [
+      {
+       "name": "Western Illinois athletics",
+       "url": "https://goleathernecks.com/news/2026/12/13/mens-basketball-leathernecks-show-fight-against-the-hawkeyes.aspx"
+      }
+     ],
+     "image": "https://goleathernecks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/DSC00433.jpg",
+     "published": "2026-12-14T01:21:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -333,8 +347,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 13",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "49-76"
   },
   {
    "wk": "15",
@@ -343,7 +357,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Mon, Dec 21",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -490,67 +505,32 @@
    "time": "4:30 PM ET"
   }
  ],
- "scouting": {
-  "title": "Iowa Hawkeyes",
-  "facts": [
-   [
-    "Game",
-    "Sun, Dec 13 · 6:00 PM ET · Carver-Hawkeye Arena"
-   ],
-   [
-    "Record",
-    "6-4 · T-6th in Big Ten (1-1 conference)"
-   ],
-   [
-    "Last game",
-    "L 61-73 vs. Iowa State"
-   ],
-   [
-    "Streak",
-    "L2"
-   ],
-   [
-    "Offense",
-    "78.1 points per game (165th of 365)"
-   ],
-   [
-    "Defense",
-    "65.4 points allowed per game (42nd of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "67.9",
+   "v": "66.6",
    "k": "Points per game",
-   "rank": 324,
+   "rank": 333,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "883 points in 13 games"
+   "d": "932 points in 14 games"
   },
   {
-   "v": "71.5",
+   "v": "71.9",
    "k": "Points allowed per game",
-   "rank": 170,
+   "rank": 175,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "930 allowed"
+   "d": "1006 allowed"
   },
   {
-   "v": "-47",
+   "v": "-74",
    "k": "Point differential",
-   "rank": 300,
+   "rank": 318,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

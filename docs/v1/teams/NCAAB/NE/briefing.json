@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T08:37:22Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 3:37 AM ET",
+ "updated": "2026-12-14T02:29:42Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
  "team": {
   "abbr": "NE",
   "name": "Northeastern Huskies",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-7",
+ "record": "5-7",
  "divisionPlace": "10th in CAA by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Vermont",
-  "opponentRecord": "4-9",
-  "home": false,
-  "kickoffISO": "2026-12-13T21:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Patrick Gymnasium",
+  "week": "Game 13",
+  "opponent": "Rhode Island",
+  "opponentRecord": "9-2",
+  "home": true,
+  "kickoffISO": "2026-12-19T18:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Cabot Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 58-80 at Boston College",
-     "body": "Northeastern lost to Boston College 58-80 on the road (Wed, Dec 9). That puts them at 4-7, 10th in CAA by overall record.",
+     "tag": "new",
+     "title": "Win, 76-69 at Vermont",
+     "body": "Northeastern beat Vermont 76-69 on the road (Sun, Dec 13). That puts them at 5-7, 10th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Vermont",
-     "body": "Game 12: at Vermont (4-9), Sun, Dec 13 at 4:00 PM ET, Patrick Gymnasium.",
+     "title": "Up next: vs. Rhode Island",
+     "body": "Game 13: vs. Rhode Island (9-2), Sat, Dec 19 at 1:00 PM ET, Cabot Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -99,6 +99,13 @@
    "me": false
   },
   {
+   "team": "Drexel Dragons",
+   "abbr": "DREX",
+   "w": 5,
+   "l": 5,
+   "me": false
+  },
+  {
    "team": "Campbell Fighting Camels",
    "abbr": "CAM",
    "w": 5,
@@ -113,16 +120,9 @@
    "me": false
   },
   {
-   "team": "Drexel Dragons",
-   "abbr": "DREX",
-   "w": 4,
-   "l": 5,
-   "me": false
-  },
-  {
    "team": "Northeastern Huskies",
    "abbr": "NE",
-   "w": 4,
+   "w": 5,
    "l": 7,
    "me": true
   },
@@ -144,7 +144,7 @@
    "team": "Monmouth Hawks",
    "abbr": "MONM",
    "w": 1,
-   "l": 9,
+   "l": 10,
    "me": false
   }
  ],
@@ -266,8 +266,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 13",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "76-69"
   },
   {
    "wk": "13",
@@ -276,7 +276,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -433,31 +434,31 @@
   }
  ],
  "scouting": {
-  "title": "Vermont Catamounts",
+  "title": "Rhode Island Rams",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 4:00 PM ET · Patrick Gymnasium"
+    "Sat, Dec 19 · 1:00 PM ET · Cabot Center"
    ],
    [
     "Record",
-    "4-9 · T-7th in Am. East by overall record"
+    "9-2 · T-4th in A-10 by overall record"
    ],
    [
     "Last game",
-    "W 84-74 at Merrimack"
+    "L 65-79 at Tulane"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "72.5 points per game (271st of 365)"
+    "78.8 points per game (153rd of 365)"
    ],
    [
     "Defense",
-    "74.2 points allowed per game (227th of 365)"
+    "67.8 points allowed per game (79th of 365)"
    ]
   ],
   "keys": [],
@@ -470,27 +471,27 @@
  },
  "teamStats": [
   {
-   "v": "73.9",
+   "v": "74.1",
    "k": "Points per game",
-   "rank": 249,
+   "rank": 247,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "813 points in 11 games"
+   "d": "889 points in 12 games"
   },
   {
-   "v": "79.5",
+   "v": "78.6",
    "k": "Points allowed per game",
-   "rank": 320,
+   "rank": 305,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "874 allowed"
+   "d": "943 allowed"
   },
   {
-   "v": "-61",
+   "v": "-54",
    "k": "Point differential",
-   "rank": 313,
+   "rank": 307,
    "of": 365,
    "tie": false,
    "lowIsGood": false

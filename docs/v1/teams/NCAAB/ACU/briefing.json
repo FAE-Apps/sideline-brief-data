@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T19:52:51Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 2:52 PM ET",
+ "updated": "2026-12-14T02:29:42Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
  "team": {
   "abbr": "ACU",
   "name": "Abilene Christian Wildcats",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
- "divisionPlace": "T-2nd in UAC by overall record",
- "streak": "W1",
+ "record": "7-5",
+ "divisionPlace": "3rd in UAC by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Utah",
-  "opponentRecord": "4-5",
+  "week": "Game 13",
+  "opponent": "Stetson",
+  "opponentRecord": "3-7",
   "home": false,
-  "kickoffISO": "2026-12-13T20:00:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "3:00 PM ET",
-  "venue": "Jon M. Huntsman Center",
+  "kickoffISO": "2026-12-19T19:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Edmunds Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 85-61 vs. Hardin-Simmons",
-     "body": "Abilene Christian beat Hardin-Simmons 85-61 at home (Wed, Dec 9). That puts them at 7-4, T-2nd in UAC by overall record.",
+     "tag": "new",
+     "title": "Loss, 96-100 at Utah",
+     "body": "Abilene Christian lost to Utah 96-100 on the road (Sun, Dec 13). That puts them at 7-5, 3rd in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Utah",
-     "body": "Game 12: at Utah (4-5), Sun, Dec 13 at 3:00 PM ET, Jon M. Huntsman Center.",
+     "title": "Up next: at Stetson",
+     "body": "Game 13: at Stetson (3-7), Sat, Dec 19 at 2:00 PM ET, Edmunds Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -121,14 +121,14 @@
    "team": "Abilene Christian Wildcats",
    "abbr": "ACU",
    "w": 7,
-   "l": 4,
+   "l": 5,
    "me": true
   },
   {
    "team": "UT Arlington Mavericks",
    "abbr": "UTA",
    "w": 6,
-   "l": 4,
+   "l": 5,
    "me": false
   },
   {
@@ -141,7 +141,7 @@
   {
    "team": "Eastern Kentucky Colonels",
    "abbr": "EKU",
-   "w": 5,
+   "w": 6,
    "l": 6,
    "me": false
   },
@@ -285,8 +285,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 13",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "96-100"
   },
   {
    "wk": "13",
@@ -295,7 +295,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -461,19 +462,19 @@
   }
  ],
  "scouting": {
-  "title": "Utah Utes",
+  "title": "Stetson Hatters",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 3:00 PM ET · Jon M. Huntsman Center"
+    "Sat, Dec 19 · 2:00 PM ET · Edmunds Center"
    ],
    [
     "Record",
-    "4-5 · 16th in Big 12 by overall record"
+    "3-7 · 8th in ASUN by overall record"
    ],
    [
     "Last game",
-    "L 77-80 vs. California Baptist"
+    "L 61-102 at Miami"
    ],
    [
     "Streak",
@@ -481,11 +482,11 @@
    ],
    [
     "Offense",
-    "68.9 points per game (316th of 365)"
+    "72.9 points per game (265th of 365)"
    ],
    [
     "Defense",
-    "68.9 points allowed per game (108th of 365)"
+    "77.4 points allowed per game (289th of 365)"
    ]
   ],
   "keys": [],
@@ -498,29 +499,29 @@
  },
  "teamStats": [
   {
-   "v": "80.7",
+   "v": "82.0",
    "k": "Points per game",
-   "rank": 123,
+   "rank": 102,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "888 points in 11 games"
+   "d": "984 points in 12 games"
   },
   {
-   "v": "71.6",
+   "v": "74.0",
    "k": "Points allowed per game",
-   "rank": 171,
+   "rank": 218,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "788 allowed"
+   "d": "888 allowed"
   },
   {
-   "v": "+100",
+   "v": "+96",
    "k": "Point differential",
-   "rank": 123,
+   "rank": 127,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],
