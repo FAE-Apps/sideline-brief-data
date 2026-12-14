@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T22:23:23Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 5:23 PM ET",
+ "updated": "2026-12-14T01:56:48Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 8:56 PM ET",
  "team": {
   "abbr": "LV",
   "name": "Las Vegas Raiders",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "5-7",
- "divisionPlace": "3rd in AFC West (4.5 games back)",
- "streak": "W1",
+ "record": "5-8",
+ "divisionPlace": "3rd in AFC West (5 games back)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Week 14",
-  "opponent": "Chargers",
-  "opponentRecord": "1-11",
+  "week": "Week 15",
+  "opponent": "Broncos",
+  "opponentRecord": "10-3",
   "home": true,
-  "kickoffISO": "2026-12-13T21:05:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "4:05 PM ET",
+  "kickoffISO": "2026-12-20T21:25:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "4:25 PM ET",
   "venue": "Allegiant Stadium",
-  "line": "LV -3 · O/U 43.5",
-  "moneyline": "LAC +139 · LV -165"
+  "line": "DEN -5.5 · O/U 44.5",
+  "moneyline": "DEN -247 · LV +204"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 16-13 at Browns",
-     "body": "The Raiders beat the Browns 16-13 on the road in Week 12 (Sun, Nov 29). That puts them at 5-7, 3rd in AFC West (4.5 games back).",
+     "tag": "new",
+     "title": "Loss, 18-41 vs. Chargers",
+     "body": "The Raiders lost to the Chargers 18-41 at home in Week 14 (Sun, Dec 13). That puts them at 5-8, 3rd in AFC West (5 games back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202611290cle.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612130rai.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Chargers",
-     "body": "Week 14: vs. the Los Angeles Chargers (1-11), Sun, Dec 13 at 4:05 PM ET, Allegiant Stadium. Line: LV -3 · O/U 43.5.",
+     "title": "Up next: vs. Broncos",
+     "body": "Week 15: vs. the Denver Broncos (10-3), Sun, Dec 20 at 4:25 PM ET, Allegiant Stadium. Line: DEN -5.5 · O/U 44.5.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -218,7 +218,7 @@
    "note": "Week 14 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse).",
+ "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "Denver Broncos",
@@ -238,13 +238,13 @@
    "team": "Las Vegas Raiders",
    "abbr": "LV",
    "w": 5,
-   "l": 7,
+   "l": 8,
    "me": true
   },
   {
    "team": "Los Angeles Chargers",
    "abbr": "LAC",
-   "w": 1,
+   "w": 2,
    "l": 11,
    "me": false
   }
@@ -355,15 +355,16 @@
    "opp": "Los Angeles Chargers",
    "home": true,
    "date": "Sun, Dec 13",
-   "time": "4:05 PM ET",
-   "next": true
+   "result": "L",
+   "score": "18-41"
   },
   {
    "wk": "15",
    "opp": "Denver Broncos",
    "home": true,
    "date": "Sun, Dec 20",
-   "time": "4:25 PM ET"
+   "time": "4:25 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -388,39 +389,39 @@
   }
  ],
  "scouting": {
-  "title": "Los Angeles Chargers",
+  "title": "Denver Broncos",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 4:05 PM ET · Allegiant Stadium"
+    "Sun, Dec 20 · 4:25 PM ET · Allegiant Stadium"
    ],
    [
     "Record",
-    "1-11 · 4th in AFC West (8.5 games back)"
+    "10-3 · 1st in AFC West (leads by 1 game)"
    ],
    [
     "Line",
-    "LV -3 · O/U 43.5 · LAC +139 · LV -165"
+    "DEN -5.5 · O/U 44.5 · DEN -247 · LV +204"
    ],
    [
     "Last game",
-    "L 12-20 at Buccaneers"
+    "W 24-22 at Jets"
    ],
    [
     "Streak",
-    "L3"
+    "W2"
    ],
    [
     "Offense",
-    "15.8 points per game (31st of 32)"
+    "23.5 points per game (13th of 32)"
    ],
    [
     "Defense",
-    "26.8 points allowed per game (25th of 32)"
+    "20.7 points allowed per game (11th of 32)"
    ],
    [
     "Injuries",
-    "Week 14: 2 ruled out (Daiyan Henley, Kimani Vidal)"
+    "Week 14: 0 ruled out"
    ]
   ],
   "keys": [],
@@ -430,48 +431,48 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Los Angeles Chargers official site",
-    "url": "https://www.chargers.com"
+    "name": "Denver Broncos official site",
+    "url": "https://www.denverbroncos.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "24.2",
+   "v": "23.8",
    "k": "Points per game",
-   "rank": 10,
+   "rank": 12,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "291 points in 12 games"
+   "d": "309 points in 13 games"
   },
   {
-   "v": "28.3",
+   "v": "29.3",
    "k": "Points allowed per game",
-   "rank": 29,
+   "rank": 30,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "340 allowed"
+   "d": "381 allowed"
   },
   {
-   "v": "-49",
+   "v": "-72",
    "k": "Point differential",
-   "rank": 23,
+   "rank": 25,
    "of": 32,
    "tie": false,
    "lowIsGood": false
   },
   {
-   "v": "248.8",
+   "v": "253.3",
    "k": "Passing yards per game",
-   "rank": 11,
+   "rank": 9,
    "of": 32,
    "tie": false,
    "lowIsGood": false
   },
   {
-   "v": "76.9",
+   "v": "81.2",
    "k": "Rushing yards per game",
    "rank": 31,
    "of": 32,
@@ -481,21 +482,21 @@
  ],
  "playerStats": [
   {
-   "v": "632",
+   "v": "843",
    "k": "Mendoza pass yds",
    "d": "Fernando Mendoza · 4 TD · 1 INT",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "501",
+   "v": "555",
    "k": "Jeanty rush yds",
-   "d": "Ashton Jeanty · 149 car · 1 TD",
+   "d": "Ashton Jeanty · 165 car · 1 TD",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "676",
+   "v": "731",
    "k": "Bowers rec yds",
-   "d": "Brock Bowers · 50 rec · 6 TD",
+   "d": "Brock Bowers · 53 rec · 6 TD",
    "rankNote": "Outside top 10"
   },
   {

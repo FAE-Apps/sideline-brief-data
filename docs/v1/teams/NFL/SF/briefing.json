@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-13T22:23:23Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 5:23 PM ET",
+ "updated": "2026-12-14T01:56:48Z",
+ "updatedLabel": "Sun, Dec 13, 2026 · 8:56 PM ET",
  "team": {
   "abbr": "SF",
   "name": "San Francisco 49ers",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "11-1",
+ "record": "12-1",
  "divisionPlace": "1st in NFC West (leads by 4 games)",
- "streak": "W5",
+ "streak": "W6",
  "nextGame": {
-  "week": "Week 14",
-  "opponent": "Rams",
-  "opponentRecord": "7-5",
-  "home": true,
-  "kickoffISO": "2026-12-13T21:25:00Z",
-  "dateLabel": "Sun, Dec 13",
-  "timeLabel": "4:25 PM ET",
-  "venue": "Levi's Stadium",
-  "line": "SF -4.5 · O/U 46.5",
-  "moneyline": "LAR +200 · SF -241"
+  "week": "Week 15",
+  "opponent": "Chargers",
+  "opponentRecord": "2-11",
+  "home": false,
+  "kickoffISO": "2026-12-18T01:15:00Z",
+  "dateLabel": "Thu, Dec 17",
+  "timeLabel": "8:15 PM ET",
+  "venue": "SoFi Stadium",
+  "line": "SF -12.5 · O/U 47.5",
+  "moneyline": "SF -910 · LAC +610"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 33-23 at Giants",
-     "body": "The 49ers beat the Giants 33-23 on the road in Week 13 (Sun, Dec 6). That puts them at 11-1, 1st in NFC West (leads by 4 games).",
+     "tag": "new",
+     "title": "Win, 27-12 vs. Rams",
+     "body": "The 49ers beat the Rams 27-12 at home in Week 14 (Sun, Dec 13). That puts them at 12-1, 1st in NFC West (leads by 4 games).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202612060nyg.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612130sfo.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Rams",
-     "body": "Week 14: vs. the Los Angeles Rams (7-5), Sun, Dec 13 at 4:25 PM ET, Levi's Stadium. Line: SF -4.5 · O/U 46.5.",
+     "title": "Up next: at Chargers",
+     "body": "Week 15: at the Los Angeles Chargers (2-11), Thu, Dec 17 at 8:15 PM ET, SoFi Stadium. Line: SF -12.5 · O/U 47.5.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -77,6 +77,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "49ers Clinch NFC West Title and Secure Spot in 2026 Playoffs",
+     "body": "The San Francisco 49ers Secure the NFC West Title and a playoff berth following their 27-12 win over the Los Angeles Rams in Week 14.",
+     "sources": [
+      {
+       "name": "San Francisco 49ers official site",
+       "url": "https://www.49ers.com/news/49ers-clinch-nfc-west-title-and-secure-spot-in-2026-playoffs"
+      }
+     ],
+     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/bb6wafh3fpi0lgqavbbl.png",
+     "published": "2026-12-14T00:22:00Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -174,20 +188,6 @@
      ],
      "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/q7out18jz32oyktsao2s.png",
      "published": "2026-12-10T20:31:44Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Jon Weeks Announced as 49ers 2026 Walter Payton NFL Man of the Year Club Winner",
-     "body": "The San Francisco 49ers announced that long snapper Jon Weeks has been selected as the team's nominee for the 2026 Walter Payton NFL Man of the Year Award presented by Nationwide",
-     "sources": [
-      {
-       "name": "San Francisco 49ers official site",
-       "url": "https://www.49ers.com/news/jon-weeks-announced-as-49ers-2026-walter-payton-nfl-man-of-the-year-club-winner"
-      }
-     ],
-     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/wybdjx0sye1vqioqt12w.jpg",
-     "published": "2026-12-10T17:00:00Z"
     }
    ]
   }
@@ -234,27 +234,27 @@
    "note": "Week 14 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse).",
+ "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "San Francisco 49ers",
    "abbr": "SF",
-   "w": 11,
+   "w": 12,
    "l": 1,
    "me": true
+  },
+  {
+   "team": "Seattle Seahawks",
+   "abbr": "SEA",
+   "w": 8,
+   "l": 5,
+   "me": false
   },
   {
    "team": "Los Angeles Rams",
    "abbr": "LAR",
    "w": 7,
-   "l": 5,
-   "me": false
-  },
-  {
-   "team": "Seattle Seahawks",
-   "abbr": "SEA",
-   "w": 7,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
@@ -371,15 +371,16 @@
    "opp": "Los Angeles Rams",
    "home": true,
    "date": "Sun, Dec 13",
-   "time": "4:25 PM ET",
-   "next": true
+   "result": "W",
+   "score": "27-12"
   },
   {
    "wk": "15",
    "opp": "Los Angeles Chargers",
    "home": false,
    "date": "Thu, Dec 17",
-   "time": "8:15 PM ET"
+   "time": "8:15 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -404,39 +405,39 @@
   }
  ],
  "scouting": {
-  "title": "Los Angeles Rams",
+  "title": "Los Angeles Chargers",
   "facts": [
    [
     "Game",
-    "Sun, Dec 13 · 4:25 PM ET · Levi's Stadium"
+    "Thu, Dec 17 · 8:15 PM ET · SoFi Stadium"
    ],
    [
     "Record",
-    "7-5 · T-2nd in NFC West (4 games back)"
+    "2-11 · 4th in AFC West (8 games back)"
    ],
    [
     "Line",
-    "SF -4.5 · O/U 46.5 · LAR +200 · SF -241"
+    "SF -12.5 · O/U 47.5 · SF -910 · LAC +610"
    ],
    [
     "Last game",
-    "L 10-17 vs. Chiefs"
+    "W 41-18 at Raiders"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "23.7 points per game (12th of 32)"
+    "17.8 points per game (31st of 32)"
    ],
    [
     "Defense",
-    "18.1 points allowed per game (6th of 32)"
+    "26.1 points allowed per game (23rd of 32)"
    ],
    [
     "Injuries",
-    "Week 14: 1 ruled out (Omar Speights)"
+    "Week 14: 2 ruled out (Daiyan Henley, Kimani Vidal)"
    ]
   ],
   "keys": [],
@@ -446,32 +447,32 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Los Angeles Rams official site",
-    "url": "https://www.therams.com"
+    "name": "Los Angeles Chargers official site",
+    "url": "https://www.chargers.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "30.8",
+   "v": "30.5",
    "k": "Points per game",
    "rank": 1,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "369 points in 12 games"
+   "d": "396 points in 13 games"
   },
   {
-   "v": "20.5",
+   "v": "19.8",
    "k": "Points allowed per game",
-   "rank": 10,
+   "rank": 7,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "246 allowed"
+   "d": "258 allowed"
   },
   {
-   "v": "+123",
+   "v": "+138",
    "k": "Point differential",
    "rank": 1,
    "of": 32,
@@ -479,7 +480,7 @@
    "lowIsGood": false
   },
   {
-   "v": "263.5",
+   "v": "259.9",
    "k": "Passing yards per game",
    "rank": 8,
    "of": 32,
@@ -487,9 +488,9 @@
    "lowIsGood": false
   },
   {
-   "v": "135.5",
+   "v": "136.8",
    "k": "Rushing yards per game",
-   "rank": 5,
+   "rank": 4,
    "of": 32,
    "tie": false,
    "lowIsGood": false
@@ -497,28 +498,28 @@
  ],
  "playerStats": [
   {
-   "v": "2,932",
+   "v": "3,149",
    "k": "Purdy pass yds",
-   "d": "Brock Purdy · 27 TD · 5 INT",
-   "rank": 10,
+   "d": "Brock Purdy · 29 TD · 5 INT",
+   "rank": 9,
    "tie": false
   },
   {
-   "v": "718",
+   "v": "787",
    "k": "McCaffrey rush yds",
-   "d": "Christian McCaffrey · 155 car · 11 TD",
+   "d": "Christian McCaffrey · 171 car · 11 TD",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "704",
+   "v": "724",
    "k": "Kittle rec yds",
-   "d": "George Kittle · 52 rec · 9 TD",
+   "d": "George Kittle · 55 rec · 10 TD",
    "rankNote": "Outside top 10"
   },
   {
    "v": "6",
    "k": "Buckner sacks",
-   "d": "DeForest Buckner · 19 solo tackles",
+   "d": "DeForest Buckner · 20 solo tackles",
    "rankNote": "Outside top 10"
   }
  ],
