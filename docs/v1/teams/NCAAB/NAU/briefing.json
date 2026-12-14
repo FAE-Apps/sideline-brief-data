@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-14T02:29:42Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
+ "updated": "2026-12-14T19:55:42Z",
+ "updatedLabel": "Mon, Dec 14, 2026 · 2:55 PM ET",
  "team": {
   "abbr": "NAU",
   "name": "Northern Arizona Lumberjacks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-6",
+ "record": "5-6",
  "divisionPlace": "T-5th in Big Sky (1-1 conference)",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Justice College",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-14T17:00:00Z",
-  "dateLabel": "Mon, Dec 14",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Rolle Activity Center",
+  "week": "Game 12",
+  "opponent": "West Virginia",
+  "opponentRecord": "9-2",
+  "home": false,
+  "kickoffISO": "2026-12-17T00:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "7:00 PM ET",
+  "venue": "WVU Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 82-68 vs. Nelson American Indian",
-     "body": "Northern Arizona beat Nelson American Indian 82-68 at home (Thu, Dec 10). That puts them at 4-6, T-5th in Big Sky (1-1 conference).",
+     "tag": "new",
+     "title": "Win, 93-65 vs. Justice College",
+     "body": "Northern Arizona beat Justice College 93-65 at home (Mon, Dec 14). That puts them at 5-6, T-5th in Big Sky (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Justice College",
-     "body": "Game 11: vs. Justice College, Mon, Dec 14 at 12:00 PM ET, Rolle Activity Center.",
+     "title": "Up next: at West Virginia",
+     "body": "Game 12: at West Virginia (9-2), Wed, Dec 16 at 7:00 PM ET, WVU Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -289,8 +289,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Mon, Dec 14",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "93-65"
   },
   {
    "wk": "12",
@@ -299,7 +299,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -469,32 +470,67 @@
    "date": "Mon, Mar 1"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "West Virginia Mountaineers",
+  "facts": [
+   [
+    "Game",
+    "Wed, Dec 16 · 7:00 PM ET · WVU Coliseum"
+   ],
+   [
+    "Record",
+    "9-2 · T-3rd in Big 12 by overall record"
+   ],
+   [
+    "Last game",
+    "W 89-47 vs. Coppin State"
+   ],
+   [
+    "Streak",
+    "W5"
+   ],
+   [
+    "Offense",
+    "81.1 points per game (123rd of 365)"
+   ],
+   [
+    "Defense",
+    "61.0 points allowed per game (9th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "72.9",
+   "v": "74.7",
    "k": "Points per game",
-   "rank": 265,
+   "rank": 236,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "729 points in 10 games"
+   "d": "822 points in 11 games"
   },
   {
-   "v": "76.9",
+   "v": "75.8",
    "k": "Points allowed per game",
-   "rank": 277,
+   "rank": 262,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "769 allowed"
+   "d": "834 allowed"
   },
   {
-   "v": "-40",
+   "v": "-12",
    "k": "Point differential",
-   "rank": 297,
+   "rank": 270,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],
