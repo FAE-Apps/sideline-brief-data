@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-14T19:55:42Z",
- "updatedLabel": "Mon, Dec 14, 2026 · 2:55 PM ET",
+ "updated": "2026-12-15T02:16:46Z",
+ "updatedLabel": "Mon, Dec 14, 2026 · 9:16 PM ET",
  "team": {
   "abbr": "NWST",
   "name": "Northwestern State Demons",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-6",
+ "record": "5-6",
  "divisionPlace": "T-1st in Southland (1-0 conference)",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "UT Martin",
-  "opponentRecord": "8-4",
-  "home": false,
-  "kickoffISO": "2026-12-15T00:00:00Z",
-  "dateLabel": "Mon, Dec 14",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Kathleen and Tom Elam Center",
+  "week": "Game 12",
+  "opponent": "McNeese",
+  "opponentRecord": "8-2",
+  "home": true,
+  "kickoffISO": "2026-12-19T21:30:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "4:30 PM ET",
+  "venue": "Prather Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 54-70 at Grand Canyon",
-     "body": "Northwestern State lost to Grand Canyon 54-70 on the road (Tue, Dec 8). That puts them at 4-6, T-1st in Southland (1-0 conference).",
+     "tag": "new",
+     "title": "Win, 72-65 at UT Martin",
+     "body": "Northwestern State beat UT Martin 72-65 on the road (Mon, Dec 14). That puts them at 5-6, T-1st in Southland (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at UT Martin",
-     "body": "Game 11: at UT Martin (8-4), Mon, Dec 14 at 7:00 PM ET, Kathleen and Tom Elam Center.",
+     "title": "Up next: vs. McNeese",
+     "body": "Game 12: vs. McNeese (8-2), Sat, Dec 19 at 4:30 PM ET, Prather Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -195,6 +195,13 @@
    "me": false
   },
   {
+   "team": "Northwestern State Demons",
+   "abbr": "NWST",
+   "w": 1,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "Texas A&M-Corpus Christi Islanders",
    "abbr": "AMCC",
    "w": 2,
@@ -207,13 +214,6 @@
    "w": 2,
    "l": 0,
    "me": false
-  },
-  {
-   "team": "Northwestern State Demons",
-   "abbr": "NWST",
-   "w": 1,
-   "l": 0,
-   "me": true
   },
   {
    "team": "Lamar Cardinals",
@@ -366,8 +366,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Mon, Dec 14",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "72-65"
   },
   {
    "wk": "12",
@@ -376,7 +376,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "4:30 PM ET"
+   "time": "4:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -552,31 +553,31 @@
   }
  ],
  "scouting": {
-  "title": "UT Martin Skyhawks",
+  "title": "McNeese Cowboys",
   "facts": [
    [
     "Game",
-    "Mon, Dec 14 · 7:00 PM ET · Kathleen and Tom Elam Center"
+    "Sat, Dec 19 · 4:30 PM ET · Prather Coliseum"
    ],
    [
     "Record",
-    "8-4 · T-2nd in OVC (0-0 conference)"
+    "8-2 · T-1st in Southland (2-0 conference)"
    ],
    [
     "Last game",
-    "W 83-67 at North Alabama"
+    "W 75-56 vs. Loyola Marymount"
    ],
    [
     "Streak",
-    "W1"
+    "W6"
    ],
    [
     "Offense",
-    "85.8 points per game (39th of 365)"
+    "83.0 points per game (77th of 365)"
    ],
    [
     "Defense",
-    "69.7 points allowed per game (125th of 365)"
+    "71.0 points allowed per game (157th of 365)"
    ]
   ],
   "keys": [],
@@ -591,27 +592,27 @@
   {
    "v": "72.3",
    "k": "Points per game",
-   "rank": 275,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "723 points in 10 games"
-  },
-  {
-   "v": "71.4",
-   "k": "Points allowed per game",
-   "rank": 167,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "714 allowed"
-  },
-  {
-   "v": "+9",
-   "k": "Point differential",
-   "rank": 240,
+   "rank": 274,
    "of": 365,
    "tie": true,
+   "lowIsGood": false,
+   "d": "795 points in 11 games"
+  },
+  {
+   "v": "70.8",
+   "k": "Points allowed per game",
+   "rank": 149,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "779 allowed"
+  },
+  {
+   "v": "+16",
+   "k": "Point differential",
+   "rank": 231,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

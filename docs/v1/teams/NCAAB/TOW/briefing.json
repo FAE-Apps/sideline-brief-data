@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-14T19:55:42Z",
- "updatedLabel": "Mon, Dec 14, 2026 · 2:55 PM ET",
+ "updated": "2026-12-15T02:16:46Z",
+ "updatedLabel": "Mon, Dec 14, 2026 · 9:16 PM ET",
  "team": {
   "abbr": "TOW",
   "name": "Towson Tigers",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
- "divisionPlace": "5th in CAA by overall record",
- "streak": "W3",
+ "record": "7-4",
+ "divisionPlace": "T-3rd in CAA by overall record",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Howard",
-  "opponentRecord": "6-5",
+  "week": "Game 12",
+  "opponent": "George Mason",
+  "opponentRecord": "9-2",
   "home": false,
-  "kickoffISO": "2026-12-15T00:00:00Z",
-  "dateLabel": "Mon, Dec 14",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Burr Gymnasium",
-  "note": null
+  "kickoffISO": "2026-12-19T20:30:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "3:30 PM ET",
+  "venue": "CFG Bank Arena",
+  "note": "Neutral site"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 93-65 vs. Penn State-York",
-     "body": "Towson beat Penn State-York 93-65 at home (Wed, Dec 2). That puts them at 6-4, 5th in CAA by overall record.",
+     "tag": "new",
+     "title": "Win, 78-49 at Howard",
+     "body": "Towson beat Howard 78-49 on the road (Mon, Dec 14). That puts them at 7-4, T-3rd in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Howard",
-     "body": "Game 11: at Howard (6-5), Mon, Dec 14 at 7:00 PM ET, Burr Gymnasium.",
+     "title": "Up next: vs. George Mason",
+     "body": "Game 12: vs. George Mason (9-2), Sat, Dec 19 at 3:30 PM ET, CFG Bank Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -204,7 +204,7 @@
   {
    "team": "Towson Tigers",
    "abbr": "TOW",
-   "w": 6,
+   "w": 7,
    "l": 4,
    "me": true
   },
@@ -373,8 +373,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Mon, Dec 14",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "78-49"
   },
   {
    "wk": "12",
@@ -383,7 +383,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "3:30 PM ET"
+   "time": "3:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -549,31 +550,31 @@
   }
  ],
  "scouting": {
-  "title": "Howard Bison",
+  "title": "George Mason Patriots",
   "facts": [
    [
     "Game",
-    "Mon, Dec 14 · 7:00 PM ET · Burr Gymnasium"
+    "Sat, Dec 19 · 3:30 PM ET · CFG Bank Arena"
    ],
    [
     "Record",
-    "6-5 · 1st in MEAC by overall record"
+    "9-2 · T-4th in A-10 by overall record"
    ],
    [
     "Last game",
-    "L 61-71 vs. Loyola Chicago"
+    "W 79-70 vs. Old Dominion"
    ],
    [
     "Streak",
-    "L1"
+    "W2"
    ],
    [
     "Offense",
-    "73.9 points per game (253rd of 365)"
+    "75.6 points per game (220th of 365)"
    ],
    [
     "Defense",
-    "71.6 points allowed per game (171st of 365)"
+    "60.3 points allowed per game (6th of 365)"
    ]
   ],
   "keys": [],
@@ -586,29 +587,29 @@
  },
  "teamStats": [
   {
-   "v": "71.6",
+   "v": "72.2",
    "k": "Points per game",
-   "rank": 285,
+   "rank": 280,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "716 points in 10 games"
+   "d": "794 points in 11 games"
   },
   {
-   "v": "65.5",
+   "v": "64.0",
    "k": "Points allowed per game",
-   "rank": 47,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "655 allowed"
-  },
-  {
-   "v": "+61",
-   "k": "Point differential",
-   "rank": 179,
+   "rank": 33,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "704 allowed"
+  },
+  {
+   "v": "+90",
+   "k": "Point differential",
+   "rank": 132,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

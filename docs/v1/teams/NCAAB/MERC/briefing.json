@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-14T02:29:42Z",
- "updatedLabel": "Sun, Dec 13, 2026 · 9:29 PM ET",
+ "updated": "2026-12-15T02:16:46Z",
+ "updatedLabel": "Mon, Dec 14, 2026 · 9:16 PM ET",
  "team": {
   "abbr": "MERC",
   "name": "Mercyhurst Lakers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-7",
- "divisionPlace": "4th in NEC by overall record",
- "streak": "L1",
+ "record": "7-7",
+ "divisionPlace": "T-3rd in NEC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Mount Aloysius",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-14T17:00:00Z",
-  "dateLabel": "Mon, Dec 14",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Mercyhurst Athletic Center",
+  "week": "Game 15",
+  "opponent": "Northwestern",
+  "opponentRecord": "5-6",
+  "home": false,
+  "kickoffISO": "2026-12-17T01:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Welsh-Ryan Arena",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Loss, 51-91 at Syracuse",
-     "body": "Mercyhurst lost to Syracuse 51-91 on the road (Sat, Dec 12). That puts them at 6-7, 4th in NEC by overall record.",
+     "title": "Win, 87-51 vs. Mount Aloysius",
+     "body": "Mercyhurst beat Mount Aloysius 87-51 at home (Mon, Dec 14). That puts them at 7-7, T-3rd in NEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Mount Aloysius",
-     "body": "Game 14: vs. Mount Aloysius, Mon, Dec 14 at 12:00 PM ET, Mercyhurst Athletic Center.",
+     "title": "Up next: at Northwestern",
+     "body": "Game 15: at Northwestern (5-6), Wed, Dec 16 at 8:00 PM ET, Welsh-Ryan Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Men's Basketball Shines In Victory Against Mount Aloysius",
+     "body": "ERIE, Pa. — Mercyhurst (7-7) defeated Mount Aloysius (3-6) 87-51 on Monday, using a first-half scoring run to turn a 9-5 score into a 24-5 advantage. The Lakers finished with 22 assists on 32 made field goals and scored 52 bench points.",
+     "sources": [
+      {
+       "name": "Mercyhurst athletics",
+       "url": "https://hurstathletics.com/news/2026/12/14/mens-basketball-shines-in-victory-against-mount-aloysius.aspx"
+      }
+     ],
+     "image": "https://hurstathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/DSC_3065-2.jpg",
+     "published": "2026-12-14T20:11:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "Men's Basketball Hosts Mount Aloysius in Final Non-conference Home Game",
      "body": "MOUNT ALOYSIUS (3-5, 0-0 AMCC) at MERCYHURST (6-7, 0-0 NEC)",
@@ -132,18 +146,18 @@
    "me": false
   },
   {
+   "team": "Mercyhurst Lakers",
+   "abbr": "MERC",
+   "w": 7,
+   "l": 7,
+   "me": true
+  },
+  {
    "team": "New Haven Chargers",
    "abbr": "NHVN",
    "w": 6,
    "l": 6,
    "me": false
-  },
-  {
-   "team": "Mercyhurst Lakers",
-   "abbr": "MERC",
-   "w": 6,
-   "l": 7,
-   "me": true
   },
   {
    "team": "Stonehill Skyhawks",
@@ -319,8 +333,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 14",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "87-51"
   },
   {
    "wk": "15",
@@ -329,7 +343,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 16",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -472,30 +487,65 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Northwestern Wildcats",
+  "facts": [
+   [
+    "Game",
+    "Wed, Dec 16 · 8:00 PM ET · Welsh-Ryan Arena"
+   ],
+   [
+    "Record",
+    "5-6 · T-14th in Big Ten (0-2 conference)"
+   ],
+   [
+    "Last game",
+    "L 74-90 at Michigan"
+   ],
+   [
+    "Streak",
+    "L3"
+   ],
+   [
+    "Offense",
+    "68.5 points per game (319th of 365)"
+   ],
+   [
+    "Defense",
+    "71.6 points allowed per game (171st of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "66.9",
+   "v": "68.4",
    "k": "Points per game",
-   "rank": 328,
+   "rank": 322,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "870 points in 13 games"
+   "d": "957 points in 14 games"
   },
   {
-   "v": "73.5",
+   "v": "71.9",
    "k": "Points allowed per game",
-   "rank": 208,
+   "rank": 175,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "956 allowed"
+   "d": "1007 allowed"
   },
   {
-   "v": "-86",
+   "v": "-50",
    "k": "Point differential",
-   "rank": 322,
+   "rank": 304,
    "of": 365,
    "tie": true,
    "lowIsGood": false

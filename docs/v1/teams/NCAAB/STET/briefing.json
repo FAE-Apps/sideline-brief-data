@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-14T19:55:42Z",
- "updatedLabel": "Mon, Dec 14, 2026 · 2:55 PM ET",
+ "updated": "2026-12-15T02:16:46Z",
+ "updatedLabel": "Mon, Dec 14, 2026 · 9:16 PM ET",
  "team": {
   "abbr": "STET",
   "name": "Stetson Hatters",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-7",
+ "record": "3-8",
  "divisionPlace": "8th in ASUN by overall record",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Cincinnati",
-  "opponentRecord": "9-1",
+  "week": "Game 12",
+  "opponent": "Wright State",
+  "opponentRecord": "8-3",
   "home": false,
-  "kickoffISO": "2026-12-15T00:00:00Z",
-  "dateLabel": "Mon, Dec 14",
+  "kickoffISO": "2026-12-17T00:00:00Z",
+  "dateLabel": "Wed, Dec 16",
   "timeLabel": "7:00 PM ET",
-  "venue": "Fifth Third Arena",
+  "venue": "Nutter Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 61-102 at Miami",
-     "body": "Stetson lost to No. 16 Miami 61-102 on the road (Sat, Dec 5). That puts them at 3-7, 8th in ASUN by overall record.",
+     "tag": "new",
+     "title": "Loss, 64-89 at Cincinnati",
+     "body": "Stetson lost to Cincinnati 64-89 on the road (Mon, Dec 14). That puts them at 3-8, 8th in ASUN by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Cincinnati",
-     "body": "Game 11: at Cincinnati (9-1), Mon, Dec 14 at 7:00 PM ET, Fifth Third Arena.",
+     "title": "Up next: at Wright State",
+     "body": "Game 12: at Wright State (8-3), Wed, Dec 16 at 7:00 PM ET, Nutter Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -226,7 +226,7 @@
    "team": "Stetson Hatters",
    "abbr": "STET",
    "w": 3,
-   "l": 7,
+   "l": 8,
    "me": true
   }
  ],
@@ -338,8 +338,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Mon, Dec 14",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "64-89"
   },
   {
    "wk": "12",
@@ -348,7 +348,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -518,31 +519,31 @@
   }
  ],
  "scouting": {
-  "title": "Cincinnati Bearcats",
+  "title": "Wright State Raiders",
   "facts": [
    [
     "Game",
-    "Mon, Dec 14 · 7:00 PM ET · Fifth Third Arena"
+    "Wed, Dec 16 · 7:00 PM ET · Nutter Center"
    ],
    [
     "Record",
-    "9-1 · 2nd in Big 12 by overall record"
+    "8-3 · T-5th in Horizon (1-1 conference)"
    ],
    [
     "Last game",
-    "W 95-81 vs. Xavier"
+    "W 121-53 vs. Cornerstone University"
    ],
    [
     "Streak",
-    "W7"
+    "W1"
    ],
    [
     "Offense",
-    "80.8 points per game (125th of 365)"
+    "84.5 points per game (51st of 365)"
    ],
    [
     "Defense",
-    "64.8 points allowed per game (37th of 365)"
+    "67.9 points allowed per game (82nd of 365)"
    ]
   ],
   "keys": [],
@@ -555,29 +556,29 @@
  },
  "teamStats": [
   {
-   "v": "72.9",
+   "v": "72.1",
    "k": "Points per game",
-   "rank": 266,
+   "rank": 281,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "729 points in 10 games"
+   "d": "793 points in 11 games"
   },
   {
-   "v": "77.4",
+   "v": "78.5",
    "k": "Points allowed per game",
-   "rank": 288,
+   "rank": 302,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "774 allowed"
+   "d": "863 allowed"
   },
   {
-   "v": "-45",
+   "v": "-70",
    "k": "Point differential",
-   "rank": 300,
+   "rank": 316,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],
