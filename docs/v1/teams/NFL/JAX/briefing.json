@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T01:54:19Z",
- "updatedLabel": "Mon, Dec 14, 2026 · 8:54 PM ET",
+ "updated": "2026-12-15T04:51:08Z",
+ "updatedLabel": "Mon, Dec 14, 2026 · 11:51 PM ET",
  "team": {
   "abbr": "JAX",
   "name": "Jacksonville Jaguars",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "8-4",
- "divisionPlace": "1st in AFC South (leads by 3.5 games)",
- "streak": "L1",
+ "record": "9-4",
+ "divisionPlace": "1st in AFC South (leads by 4 games)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Week 14",
-  "opponent": "Steelers",
-  "opponentRecord": "8-4",
-  "home": true,
-  "kickoffISO": "2026-12-15T01:15:00Z",
-  "dateLabel": "Mon, Dec 14",
-  "timeLabel": "8:15 PM ET",
-  "venue": "EverBank Stadium",
-  "line": "JAX -5.5 · O/U 37.5",
-  "moneyline": "PIT +211 · JAX -256"
+  "week": "Week 15",
+  "opponent": "Texans",
+  "opponentRecord": "5-8",
+  "home": false,
+  "kickoffISO": "2026-12-20T18:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Reliant Stadium",
+  "line": "JAX -2.5 · O/U 47.5",
+  "moneyline": "JAX -145 · HOU +123"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 9-27 at Bears",
-     "body": "The Jaguars lost to the Bears 9-27 on the road in Week 13 (Sun, Dec 6). That puts them at 8-4, 1st in AFC South (leads by 3.5 games).",
+     "tag": "new",
+     "title": "Win, 27-9 vs. Steelers",
+     "body": "The Jaguars beat the Steelers 27-9 at home in Week 14 (Mon, Dec 14). That puts them at 9-4, 1st in AFC South (leads by 4 games).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202612060chi.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612140jax.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Steelers",
-     "body": "Week 14: vs. the Pittsburgh Steelers (8-4), Mon, Dec 14 at 8:15 PM ET, EverBank Stadium. Line: JAX -5.5 · O/U 37.5.",
+     "title": "Up next: at Texans",
+     "body": "Week 15: at the Houston Texans (5-8), Sun, Dec 20 at 1:00 PM ET, Reliant Stadium. Line: JAX -2.5 · O/U 47.5.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -77,6 +77,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Game Report, 2026 Week 14: Jaguars 27, Steelers 9",
+     "body": "A quick look at the AFC South-leading Jaguars’ 27-9 victory over the Pittsburgh Steelers in a 2026 Week 14 game at EverBank Stadium Monday",
+     "sources": [
+      {
+       "name": "Jacksonville Jaguars official site",
+       "url": "https://www.jaguars.com/news/game-report-2026-week-14-jaguars-27-steelers-9"
+      }
+     ],
+     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/jaguars/upn8zcotjwsakn2wsmvq.jpg",
+     "published": "2026-12-15T04:14:27Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -174,20 +188,6 @@
      ],
      "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/jaguars/pdouwrii6lzmrbsgc0so.jpg",
      "published": "2026-12-11T21:39:08Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "\"A Fresh Start …\": J.K. Dobbins Talks Joining Jaguars and Bringing Experience to RB Unit",
-     "body": "Veteran RB J.K. Dobbins on joining the AFC South-leading Jaguars as a free agent early this week as they prepare to play the AFC North-leading Pittsburgh Steelers at EverBank Stadium Monday: “It was always this place from the beginning, from the very start…”",
-     "sources": [
-      {
-       "name": "Jacksonville Jaguars official site",
-       "url": "https://www.jaguars.com/news/a-fresh-start-j-k-dobbins-talks-joining-jaguars-and-bringing-experience-to-rb-unit"
-      }
-     ],
-     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/jaguars/wlcyj67gwqypagno7ruc.jpg",
-     "published": "2026-12-11T20:25:00Z"
     }
    ]
   }
@@ -226,12 +226,12 @@
    "note": "Week 14 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse).",
+ "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "Jacksonville Jaguars",
    "abbr": "JAX",
-   "w": 8,
+   "w": 9,
    "l": 4,
    "me": true
   },
@@ -363,15 +363,16 @@
    "opp": "Pittsburgh Steelers",
    "home": true,
    "date": "Mon, Dec 14",
-   "time": "8:15 PM ET",
-   "next": true
+   "result": "W",
+   "score": "27-9"
   },
   {
    "wk": "15",
    "opp": "Houston Texans",
    "home": false,
    "date": "Sun, Dec 20",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -396,39 +397,39 @@
   }
  ],
  "scouting": {
-  "title": "Pittsburgh Steelers",
+  "title": "Houston Texans",
   "facts": [
    [
     "Game",
-    "Mon, Dec 14 · 8:15 PM ET · EverBank Stadium"
+    "Sun, Dec 20 · 1:00 PM ET · Reliant Stadium"
    ],
    [
     "Record",
-    "8-4 · 2nd in AFC North (0.5 games back)"
+    "5-8 · 2nd in AFC South (4 games back)"
    ],
    [
     "Line",
-    "JAX -5.5 · O/U 37.5 · PIT +211 · JAX -256"
+    "JAX -2.5 · O/U 47.5 · JAX -145 · HOU +123"
    ],
    [
     "Last game",
-    "W 13-10 vs. Texans"
+    "L 19-22 at Commanders"
    ],
    [
     "Streak",
-    "W2"
+    "L2"
    ],
    [
     "Offense",
-    "21.2 points per game (22nd of 32)"
+    "24.2 points per game (10th of 32)"
    ],
    [
     "Defense",
-    "18.0 points allowed per game (5th of 32)"
+    "21.5 points allowed per game (12th of 32)"
    ],
    [
     "Injuries",
-    "Week 14: 3 ruled out (Brandin Echols, Jack Sawyer, Donte Kent)"
+    "Week 14: 4 ruled out (Trent Brown, Jake Hansen, Kayshon Boutte…)"
    ]
   ],
   "keys": [],
@@ -438,32 +439,32 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Pittsburgh Steelers official site",
-    "url": "https://www.steelers.com"
+    "name": "Houston Texans official site",
+    "url": "https://www.houstontexans.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "27.8",
+   "v": "27.7",
    "k": "Points per game",
    "rank": 6,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "333 points in 12 games"
+   "d": "360 points in 13 games"
   },
   {
-   "v": "17.8",
+   "v": "17.2",
    "k": "Points allowed per game",
    "rank": 4,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "214 allowed"
+   "d": "223 allowed"
   },
   {
-   "v": "+119",
+   "v": "+137",
    "k": "Point differential",
    "rank": 2,
    "of": 32,
