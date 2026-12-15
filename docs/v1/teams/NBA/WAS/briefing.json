@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T02:16:46Z",
- "updatedLabel": "Mon, Dec 14, 2026 · 9:16 PM ET",
+ "updated": "2026-12-15T08:42:19Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 3:42 AM ET",
  "team": {
   "abbr": "WAS",
   "name": "Washington Wizards",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "9-16",
- "divisionPlace": "12th in the Eastern Conference",
- "streak": "L1",
+ "record": "9-17",
+ "divisionPlace": "13th in the Eastern Conference",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 26",
+  "week": "Game 27",
   "opponent": "Celtics",
-  "opponentRecord": "18-8",
+  "opponentRecord": "19-8",
   "home": false,
-  "kickoffISO": "2026-12-15T00:30:00Z",
-  "dateLabel": "Mon, Dec 14",
-  "timeLabel": "7:30 PM ET",
+  "kickoffISO": "2026-12-17T00:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 90-96 vs. Hornets",
-     "body": "The Wizards lost to the Hornets 90-96 at home (Sat, Dec 12). They are 9-16, 12th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Loss, 103-134 at Celtics",
+     "body": "The Wizards lost to the Celtics 103-134 on the road (Mon, Dec 14). They are 9-17, 13th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -42,7 +42,7 @@
     {
      "tag": "",
      "title": "Up next: at Celtics",
-     "body": "Game 26: at the Celtics (18-8), Mon, Dec 14 at 7:30 PM ET.",
+     "body": "Game 27: at the Celtics (19-8), Wed, Dec 16 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -59,7 +59,14 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 18,
+   "w": 19,
+   "l": 8,
+   "me": false
+  },
+  {
+   "team": "Miami Heat",
+   "abbr": "MIA",
+   "w": 17,
    "l": 8,
    "me": false
   },
@@ -67,41 +74,34 @@
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
    "w": 18,
-   "l": 8,
-   "me": false
-  },
-  {
-   "team": "Miami Heat",
-   "abbr": "MIA",
-   "w": 16,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
    "team": "Atlanta Hawks",
    "abbr": "ATL",
    "w": 15,
-   "l": 9,
+   "l": 10,
    "me": false
   },
   {
    "team": "Detroit Pistons",
    "abbr": "DET",
    "w": 15,
-   "l": 9,
+   "l": 10,
    "me": false
   },
   {
    "team": "Orlando Magic",
    "abbr": "ORL",
-   "w": 12,
+   "w": 13,
    "l": 11,
    "me": false
   },
   {
    "team": "New York Knicks",
    "abbr": "NYK",
-   "w": 13,
+   "w": 14,
    "l": 12,
    "me": false
   },
@@ -109,14 +109,7 @@
    "team": "Chicago Bulls",
    "abbr": "CHI",
    "w": 10,
-   "l": 14,
-   "me": false
-  },
-  {
-   "team": "Toronto Raptors",
-   "abbr": "TOR",
-   "w": 10,
-   "l": 14,
+   "l": 15,
    "me": false
   },
   {
@@ -134,23 +127,30 @@
    "me": false
   },
   {
-   "team": "Washington Wizards",
-   "abbr": "WAS",
-   "w": 9,
-   "l": 16,
-   "me": true
+   "team": "Toronto Raptors",
+   "abbr": "TOR",
+   "w": 10,
+   "l": 15,
+   "me": false
   },
   {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
-   "w": 8,
+   "w": 9,
    "l": 16,
    "me": false
   },
   {
+   "team": "Washington Wizards",
+   "abbr": "WAS",
+   "w": 9,
+   "l": 17,
+   "me": true
+  },
+  {
    "team": "Charlotte Hornets",
    "abbr": "CHA",
-   "w": 6,
+   "w": 7,
    "l": 17,
    "me": false
   },
@@ -158,7 +158,7 @@
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 21,
+   "l": 22,
    "me": false
   }
  ],
@@ -420,8 +420,8 @@
    "label": "Gm 26",
    "labelSpoken": "Game 26",
    "date": "Mon, Dec 14",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "103-134"
   },
   {
    "wk": "27",
@@ -430,7 +430,8 @@
    "label": "Gm 27",
    "labelSpoken": "Game 27",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "28",
@@ -933,23 +934,23 @@
   "facts": [
    [
     "Game",
-    "Mon, Dec 14 · 7:30 PM ET"
+    "Wed, Dec 16 · 7:00 PM ET"
    ],
    [
     "Record",
-    "18-8 · T-1st in the Eastern Conference"
+    "19-8 · 1st in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 115-105 at Nets"
+    "W 134-103 vs. Wizards"
    ],
    [
     "Streak",
-    "W6"
+    "W7"
    ],
    [
     "Offense",
-    "110.8 points per game (22nd of 30)"
+    "111.6 points per game (19th of 30)"
    ],
    [
     "Defense",
@@ -966,27 +967,27 @@
  },
  "teamStats": [
   {
-   "v": "109.1",
+   "v": "108.9",
    "k": "Points per game",
-   "rank": 27,
+   "rank": 28,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2728 points in 25 games"
+   "d": "2831 points in 26 games"
   },
   {
-   "v": "115.1",
+   "v": "115.8",
    "k": "Points allowed per game",
-   "rank": 20,
+   "rank": 21,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2877 allowed"
+   "d": "3011 allowed"
   },
   {
-   "v": "-149",
+   "v": "-180",
    "k": "Point differential",
-   "rank": 27,
+   "rank": 28,
    "of": 30,
    "tie": false,
    "lowIsGood": false

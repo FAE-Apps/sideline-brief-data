@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T02:16:46Z",
- "updatedLabel": "Mon, Dec 14, 2026 · 9:16 PM ET",
+ "updated": "2026-12-15T08:42:19Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 3:42 AM ET",
  "team": {
   "abbr": "ASU",
   "name": "Arizona State Sun Devils",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-2",
- "divisionPlace": "T-8th in Big 12 by overall record",
- "streak": "W3",
+ "record": "8-3",
+ "divisionPlace": "T-9th in Big 12 by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Oregon State",
-  "opponentRecord": "11-0",
-  "home": false,
-  "kickoffISO": "2026-12-15T03:00:00Z",
-  "dateLabel": "Mon, Dec 14",
-  "timeLabel": "10:00 PM ET",
-  "venue": "Gill Coliseum",
+  "week": "Game 12",
+  "opponent": "San Diego",
+  "opponentRecord": "9-3",
+  "home": true,
+  "kickoffISO": "2026-12-21T00:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Desert Financial Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 88-63 vs. Mercer",
-     "body": "Arizona State beat Mercer 88-63 at home (Tue, Dec 8). That puts them at 8-2, T-8th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Loss, 81-83 at Oregon State",
+     "body": "Arizona State lost to Oregon State 81-83 on the road (Mon, Dec 14). That puts them at 8-3, T-9th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Oregon State",
-     "body": "Game 11: at Oregon State (11-0), Mon, Dec 14 at 10:00 PM ET, Gill Coliseum.",
+     "title": "Up next: vs. San Diego",
+     "body": "Game 12: vs. San Diego (9-3), Sun, Dec 20 at 7:00 PM ET, Desert Financial Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -106,13 +106,6 @@
    "me": false
   },
   {
-   "team": "Arizona State Sun Devils",
-   "abbr": "ASU",
-   "w": 8,
-   "l": 2,
-   "me": true
-  },
-  {
    "team": "Texas Tech Red Raiders",
    "abbr": "TTU",
    "w": 8,
@@ -125,6 +118,13 @@
    "w": 8,
    "l": 3,
    "me": false
+  },
+  {
+   "team": "Arizona State Sun Devils",
+   "abbr": "ASU",
+   "w": 8,
+   "l": 3,
+   "me": true
   },
   {
    "team": "Oklahoma State Cowboys",
@@ -277,8 +277,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Mon, Dec 14",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "81-83"
   },
   {
    "wk": "12",
@@ -287,7 +287,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 20",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -304,7 +305,8 @@
    "home": true,
    "label": "Gm 14",
    "labelSpoken": "Game 14",
-   "date": "Tue, Dec 29"
+   "date": "Tue, Dec 29",
+   "time": "9:00 PM ET"
   },
   {
    "wk": "15",
@@ -468,31 +470,31 @@
   }
  ],
  "scouting": {
-  "title": "Oregon State Beavers",
+  "title": "San Diego Toreros",
   "facts": [
    [
     "Game",
-    "Mon, Dec 14 · 10:00 PM ET · Gill Coliseum"
+    "Sun, Dec 20 · 7:00 PM ET · Desert Financial Arena"
    ],
    [
     "Record",
-    "11-0 · 1st in Pac-12 by overall record"
+    "9-3 · 1st in WCC by overall record"
    ],
    [
     "Last game",
-    "W 117-90 vs. Lamar"
+    "W 87-66 vs. Prairie View A&M"
    ],
    [
     "Streak",
-    "W11"
+    "W1"
    ],
    [
     "Offense",
-    "92.8 points per game (6th of 365)"
+    "75.8 points per game (213th of 365)"
    ],
    [
     "Defense",
-    "73.6 points allowed per game (211th of 365)"
+    "68.1 points allowed per game (84th of 365)"
    ]
   ],
   "keys": [],
@@ -505,27 +507,27 @@
  },
  "teamStats": [
   {
-   "v": "79.4",
+   "v": "79.5",
    "k": "Points per game",
-   "rank": 143,
+   "rank": 142,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "794 points in 10 games"
+   "d": "875 points in 11 games"
   },
   {
-   "v": "66.6",
+   "v": "68.1",
    "k": "Points allowed per game",
-   "rank": 59,
+   "rank": 85,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "666 allowed"
+   "d": "749 allowed"
   },
   {
-   "v": "+128",
+   "v": "+126",
    "k": "Point differential",
-   "rank": 96,
+   "rank": 98,
    "of": 365,
    "tie": true,
    "lowIsGood": false

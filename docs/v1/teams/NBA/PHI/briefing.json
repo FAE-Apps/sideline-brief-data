@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T02:16:46Z",
- "updatedLabel": "Mon, Dec 14, 2026 · 9:16 PM ET",
+ "updated": "2026-12-15T08:42:19Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 3:42 AM ET",
  "team": {
   "abbr": "PHI",
   "name": "Philadelphia 76ers",
@@ -10,16 +10,16 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "18-8",
- "divisionPlace": "T-1st in the Eastern Conference",
- "streak": "L3",
+ "record": "18-9",
+ "divisionPlace": "3rd in the Eastern Conference",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 27",
-  "opponent": "Magic",
-  "opponentRecord": "12-11",
-  "home": false,
-  "kickoffISO": "2026-12-15T00:00:00Z",
-  "dateLabel": "Mon, Dec 14",
+  "week": "Game 28",
+  "opponent": "Mavericks",
+  "opponentRecord": "14-10",
+  "home": true,
+  "kickoffISO": "2026-12-18T00:00:00Z",
+  "dateLabel": "Thu, Dec 17",
   "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 100-118 vs. Magic",
-     "body": "The 76ers lost to the Magic 100-118 at home (Sat, Dec 12). They are 18-8, T-1st in the Eastern Conference.",
+     "tag": "new",
+     "title": "Loss, 101-133 at Magic",
+     "body": "The 76ers lost to the Magic 101-133 on the road (Mon, Dec 14). They are 18-9, 3rd in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Magic",
-     "body": "Game 27: at the Magic (12-11), Mon, Dec 14 at 7:00 PM ET.",
+     "title": "Up next: vs. Mavericks",
+     "body": "Game 28: vs. the Mavericks (14-10), Thu, Dec 17 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -59,7 +59,14 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 18,
+   "w": 19,
+   "l": 8,
+   "me": false
+  },
+  {
+   "team": "Miami Heat",
+   "abbr": "MIA",
+   "w": 17,
    "l": 8,
    "me": false
   },
@@ -67,41 +74,34 @@
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
    "w": 18,
-   "l": 8,
+   "l": 9,
    "me": true
-  },
-  {
-   "team": "Miami Heat",
-   "abbr": "MIA",
-   "w": 16,
-   "l": 8,
-   "me": false
   },
   {
    "team": "Atlanta Hawks",
    "abbr": "ATL",
    "w": 15,
-   "l": 9,
+   "l": 10,
    "me": false
   },
   {
    "team": "Detroit Pistons",
    "abbr": "DET",
    "w": 15,
-   "l": 9,
+   "l": 10,
    "me": false
   },
   {
    "team": "Orlando Magic",
    "abbr": "ORL",
-   "w": 12,
+   "w": 13,
    "l": 11,
    "me": false
   },
   {
    "team": "New York Knicks",
    "abbr": "NYK",
-   "w": 13,
+   "w": 14,
    "l": 12,
    "me": false
   },
@@ -109,14 +109,7 @@
    "team": "Chicago Bulls",
    "abbr": "CHI",
    "w": 10,
-   "l": 14,
-   "me": false
-  },
-  {
-   "team": "Toronto Raptors",
-   "abbr": "TOR",
-   "w": 10,
-   "l": 14,
+   "l": 15,
    "me": false
   },
   {
@@ -134,23 +127,30 @@
    "me": false
   },
   {
-   "team": "Washington Wizards",
-   "abbr": "WAS",
-   "w": 9,
-   "l": 16,
+   "team": "Toronto Raptors",
+   "abbr": "TOR",
+   "w": 10,
+   "l": 15,
    "me": false
   },
   {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
-   "w": 8,
+   "w": 9,
    "l": 16,
+   "me": false
+  },
+  {
+   "team": "Washington Wizards",
+   "abbr": "WAS",
+   "w": 9,
+   "l": 17,
    "me": false
   },
   {
    "team": "Charlotte Hornets",
    "abbr": "CHA",
-   "w": 6,
+   "w": 7,
    "l": 17,
    "me": false
   },
@@ -158,7 +158,7 @@
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 21,
+   "l": 22,
    "me": false
   }
  ],
@@ -430,8 +430,8 @@
    "label": "Gm 27",
    "labelSpoken": "Game 27",
    "date": "Mon, Dec 14",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "101-133"
   },
   {
    "wk": "28",
@@ -440,7 +440,8 @@
    "label": "Gm 28",
    "labelSpoken": "Game 28",
    "date": "Thu, Dec 17",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "29",
@@ -930,31 +931,31 @@
   }
  ],
  "scouting": {
-  "title": "Orlando Magic",
+  "title": "Dallas Mavericks",
   "facts": [
    [
     "Game",
-    "Mon, Dec 14 · 7:00 PM ET"
+    "Thu, Dec 17 · 7:00 PM ET"
    ],
    [
     "Record",
-    "12-11 · 6th in the Eastern Conference"
+    "14-10 · 7th in the Western Conference"
    ],
    [
     "Last game",
-    "W 118-100 at 76ers"
+    "W 119-104 vs. Bucks"
    ],
    [
     "Streak",
-    "W1"
+    "W2"
    ],
    [
     "Offense",
-    "108.3 points per game (28th of 30)"
+    "113.0 points per game (16th of 30)"
    ],
    [
     "Defense",
-    "109.1 points allowed per game (7th of 30)"
+    "111.6 points allowed per game (12th of 30)"
    ]
   ],
   "keys": [],
@@ -967,27 +968,27 @@
  },
  "teamStats": [
   {
-   "v": "111.7",
+   "v": "111.3",
    "k": "Points per game",
-   "rank": 19,
+   "rank": 20,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2903 points in 26 games"
+   "d": "3004 points in 27 games"
   },
   {
-   "v": "111.5",
+   "v": "112.3",
    "k": "Points allowed per game",
-   "rank": 12,
+   "rank": 16,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2899 allowed"
+   "d": "3032 allowed"
   },
   {
-   "v": "+4",
+   "v": "-28",
    "k": "Point differential",
-   "rank": 16,
+   "rank": 19,
    "of": 30,
    "tie": false,
    "lowIsGood": false

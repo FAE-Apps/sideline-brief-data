@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T02:16:46Z",
- "updatedLabel": "Mon, Dec 14, 2026 · 9:16 PM ET",
+ "updated": "2026-12-15T08:42:19Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 3:42 AM ET",
  "team": {
   "abbr": "STAN",
   "name": "Stanford Cardinal",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
- "divisionPlace": "T-15th in ACC by overall record",
- "streak": "W1",
+ "record": "8-4",
+ "divisionPlace": "15th in ACC by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Northern Colorado",
-  "opponentRecord": "6-5",
+  "week": "Game 13",
+  "opponent": "San José State",
+  "opponentRecord": "7-4",
   "home": true,
-  "kickoffISO": "2026-12-15T03:00:00Z",
-  "dateLabel": "Mon, Dec 14",
+  "kickoffISO": "2026-12-19T03:00:00Z",
+  "dateLabel": "Fri, Dec 18",
   "timeLabel": "10:00 PM ET",
   "venue": "Maples Pavilion",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 62-49 vs. Pacific",
-     "body": "Stanford beat Pacific 62-49 at home (Sun, Dec 6). That puts them at 7-4, T-15th in ACC by overall record.",
+     "tag": "new",
+     "title": "Win, 92-80 vs. Northern Colorado",
+     "body": "Stanford beat Northern Colorado 92-80 at home (Mon, Dec 14). That puts them at 8-4, 15th in ACC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Northern Colorado",
-     "body": "Game 12: vs. Northern Colorado (6-5), Mon, Dec 14 at 10:00 PM ET, Maples Pavilion.",
+     "title": "Up next: vs. San José State",
+     "body": "Game 13: vs. San José State (7-4), Fri, Dec 18 at 10:00 PM ET, Maples Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -157,7 +157,7 @@
   {
    "team": "Stanford Cardinal",
    "abbr": "STAN",
-   "w": 7,
+   "w": 8,
    "l": 4,
    "me": true
   },
@@ -301,8 +301,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Mon, Dec 14",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "92-80"
   },
   {
    "wk": "13",
@@ -311,7 +311,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -486,19 +487,19 @@
   }
  ],
  "scouting": {
-  "title": "Northern Colorado Bears",
+  "title": "San José State Spartans",
   "facts": [
    [
     "Game",
-    "Mon, Dec 14 · 10:00 PM ET · Maples Pavilion"
+    "Fri, Dec 18 · 10:00 PM ET · Maples Pavilion"
    ],
    [
     "Record",
-    "6-5 · T-1st in Big Sky (2-0 conference)"
+    "7-4 · T-7th in Mountain West by overall record"
    ],
    [
     "Last game",
-    "W 82-73 vs. Eastern Washington"
+    "W 82-71 vs. Southern Utah"
    ],
    [
     "Streak",
@@ -506,11 +507,11 @@
    ],
    [
     "Offense",
-    "77.1 points per game (188th of 365)"
+    "79.7 points per game (138th of 365)"
    ],
    [
     "Defense",
-    "74.5 points allowed per game (234th of 365)"
+    "75.5 points allowed per game (251st of 365)"
    ]
   ],
   "keys": [],
@@ -523,29 +524,29 @@
  },
  "teamStats": [
   {
-   "v": "72.8",
+   "v": "74.4",
    "k": "Points per game",
-   "rank": 265,
+   "rank": 243,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "801 points in 11 games"
+   "d": "893 points in 12 games"
   },
   {
-   "v": "65.7",
+   "v": "66.9",
    "k": "Points allowed per game",
-   "rank": 50,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "723 allowed"
-  },
-  {
-   "v": "+78",
-   "k": "Point differential",
-   "rank": 157,
+   "rank": 63,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "803 allowed"
+  },
+  {
+   "v": "+90",
+   "k": "Point differential",
+   "rank": 132,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

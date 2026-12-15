@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T02:16:46Z",
- "updatedLabel": "Mon, Dec 14, 2026 · 9:16 PM ET",
+ "updated": "2026-12-15T08:42:19Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 3:42 AM ET",
  "team": {
   "abbr": "BEL",
   "name": "Belmont Bruins",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
+ "record": "8-4",
  "divisionPlace": "T-2nd in MVC (0-0 conference)",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Charleston",
-  "opponentRecord": "7-4",
-  "home": true,
-  "kickoffISO": "2026-12-15T00:30:00Z",
-  "dateLabel": "Mon, Dec 14",
-  "timeLabel": "7:30 PM ET",
-  "venue": "Curb Event Center Arena",
+  "week": "Game 13",
+  "opponent": "Bradley",
+  "opponentRecord": "4-7",
+  "home": false,
+  "kickoffISO": "2026-12-19T01:00:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Carver Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 68-62 at UAB",
-     "body": "Belmont beat UAB 68-62 on the road (Tue, Dec 8). That puts them at 7-4, T-2nd in MVC (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 81-74 vs. Charleston",
+     "body": "Belmont beat Charleston 81-74 at home (Mon, Dec 14). That puts them at 8-4, T-2nd in MVC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Charleston",
-     "body": "Game 12: vs. Charleston (7-4), Mon, Dec 14 at 7:30 PM ET, Curb Event Center Arena.",
+     "title": "Up next: at Bradley",
+     "body": "Game 13: at Bradley (4-7), Fri, Dec 18 at 8:00 PM ET, Carver Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Jenkins Leads Men's Basketball Past College of Charleston",
+     "body": "Bench Provides Huge Production in Victory",
+     "sources": [
+      {
+       "name": "Belmont athletics",
+       "url": "https://belmontbruins.com/news/2026/12/14/jenkins-leads-mens-basketball-past-college-of-charleston.aspx"
+      }
+     ],
+     "image": "https://belmontbruins.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/6U7A3768.jpeg",
+     "published": "2026-12-15T04:27:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -299,8 +313,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Mon, Dec 14",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "81-74"
   },
   {
    "wk": "13",
@@ -309,7 +323,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -326,7 +341,8 @@
    "home": true,
    "label": "Gm 15",
    "labelSpoken": "Game 15",
-   "date": "Tue, Dec 29"
+   "date": "Tue, Dec 29",
+   "time": "7:00 PM ET"
   },
   {
    "wk": "16",
@@ -466,31 +482,31 @@
   }
  ],
  "scouting": {
-  "title": "Charleston Cougars",
+  "title": "Bradley Braves",
   "facts": [
    [
     "Game",
-    "Mon, Dec 14 · 7:30 PM ET · Curb Event Center Arena"
+    "Fri, Dec 18 · 8:00 PM ET · Carver Arena"
    ],
    [
     "Record",
-    "7-4 · T-3rd in CAA by overall record"
+    "4-7 · T-2nd in MVC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 126-65 vs. Voorhees"
+    "L 60-70 vs. Green Bay"
    ],
    [
     "Streak",
-    "W1"
+    "L2"
    ],
    [
     "Offense",
-    "90.0 points per game (10th of 365)"
+    "62.1 points per game (355th of 365)"
    ],
    [
     "Defense",
-    "75.2 points allowed per game (248th of 365)"
+    "60.5 points allowed per game (7th of 365)"
    ]
   ],
   "keys": [],
@@ -503,27 +519,27 @@
  },
  "teamStats": [
   {
-   "v": "71.0",
+   "v": "71.8",
    "k": "Points per game",
-   "rank": 291,
+   "rank": 285,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "781 points in 11 games"
+   "d": "862 points in 12 games"
   },
   {
-   "v": "64.7",
+   "v": "65.5",
    "k": "Points allowed per game",
-   "rank": 36,
+   "rank": 46,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "712 allowed"
+   "d": "786 allowed"
   },
   {
-   "v": "+69",
+   "v": "+76",
    "k": "Point differential",
-   "rank": 169,
+   "rank": 159,
    "of": 365,
    "tie": true,
    "lowIsGood": false

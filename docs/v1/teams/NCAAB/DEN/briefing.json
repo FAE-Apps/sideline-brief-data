@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T02:16:46Z",
- "updatedLabel": "Mon, Dec 14, 2026 · 9:16 PM ET",
+ "updated": "2026-12-15T08:42:19Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 3:42 AM ET",
  "team": {
   "abbr": "DEN",
   "name": "Denver Pioneers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-8",
+ "record": "4-9",
  "divisionPlace": "10th in WCC by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Utah Tech",
-  "opponentRecord": "5-6",
-  "home": false,
-  "kickoffISO": "2026-12-15T02:00:00Z",
-  "dateLabel": "Mon, Dec 14",
+  "week": "Game 14",
+  "opponent": "Colorado Christian",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-17T02:00:00Z",
+  "dateLabel": "Wed, Dec 16",
   "timeLabel": "9:00 PM ET",
-  "venue": "Burns Arena",
+  "venue": "Hamilton Gymnasium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 81-73 at UTSA",
-     "body": "Denver beat UTSA 81-73 on the road (Fri, Dec 11). That puts them at 4-8, 10th in WCC by overall record.",
+     "tag": "new",
+     "title": "Loss, 78-89 at Utah Tech",
+     "body": "Denver lost to Utah Tech 78-89 on the road (Mon, Dec 14). That puts them at 4-9, 10th in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Utah Tech",
-     "body": "Game 13: at Utah Tech (5-6), Mon, Dec 14 at 9:00 PM ET, Burns Arena.",
+     "title": "Up next: vs. Colorado Christian",
+     "body": "Game 14: vs. Colorado Christian, Wed, Dec 16 at 9:00 PM ET, Hamilton Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Denver Falls to Utah Tech in Road Trip Finale",
+     "body": "ST. GEORGE, Utah – The University of Denver men's basketball program couldn't overcome a hot-shooting Utah Tech squad in an 89-78 loss on Monday night inside Burns Arena.",
+     "sources": [
+      {
+       "name": "Denver athletics",
+       "url": "https://denverpioneers.com/news/2026/12/14/mens-basketball-denver-falls-to-utah-tech-in-road-trip-finale"
+      }
+     ],
+     "image": "https://denverpioneers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/DSC09466.JPG",
+     "published": "2026-12-15T03:52:00Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -205,7 +219,7 @@
    "team": "Santa Clara Broncos",
    "abbr": "SCU",
    "w": 8,
-   "l": 4,
+   "l": 5,
    "me": false
   },
   {
@@ -226,7 +240,7 @@
    "team": "Denver Pioneers",
    "abbr": "DEN",
    "w": 4,
-   "l": 8,
+   "l": 9,
    "me": true
   }
  ],
@@ -358,8 +372,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 14",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "78-89"
   },
   {
    "wk": "14",
@@ -368,7 +382,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 16",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -385,7 +400,8 @@
    "home": false,
    "label": "Gm 16",
    "labelSpoken": "Game 16",
-   "date": "Tue, Dec 29"
+   "date": "Tue, Dec 29",
+   "time": "8:00 PM ET"
   },
   {
    "wk": "17",
@@ -516,65 +532,30 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "Utah Tech Trailblazers",
-  "facts": [
-   [
-    "Game",
-    "Mon, Dec 14 · 9:00 PM ET · Burns Arena"
-   ],
-   [
-    "Record",
-    "5-6 · T-1st in Big Sky (2-0 conference)"
-   ],
-   [
-    "Last game",
-    "W 110-79 vs. Justice College"
-   ],
-   [
-    "Streak",
-    "W3"
-   ],
-   [
-    "Offense",
-    "83.3 points per game (72nd of 365)"
-   ],
-   [
-    "Defense",
-    "78.9 points allowed per game (310th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "69.7",
+   "v": "70.3",
    "k": "Points per game",
-   "rank": 309,
+   "rank": 302,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "836 points in 12 games"
+   "d": "914 points in 13 games"
   },
   {
-   "v": "71.2",
+   "v": "72.5",
    "k": "Points allowed per game",
-   "rank": 161,
+   "rank": 189,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "854 allowed"
+   "d": "943 allowed"
   },
   {
-   "v": "-18",
+   "v": "-29",
    "k": "Point differential",
-   "rank": 278,
+   "rank": 287,
    "of": 365,
    "tie": true,
    "lowIsGood": false

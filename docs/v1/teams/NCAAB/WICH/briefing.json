@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T02:16:46Z",
- "updatedLabel": "Mon, Dec 14, 2026 · 9:16 PM ET",
+ "updated": "2026-12-15T08:42:19Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 3:42 AM ET",
  "team": {
   "abbr": "WICH",
   "name": "Wichita State Shockers",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-2",
- "divisionPlace": "T-1st in American by overall record",
- "streak": "L1",
+ "record": "10-2",
+ "divisionPlace": "1st in American by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Cameron",
-  "opponentRecord": null,
+  "week": "Game 13",
+  "opponent": "South Carolina State",
+  "opponentRecord": "4-7",
   "home": true,
-  "kickoffISO": "2026-12-15T00:30:00Z",
-  "dateLabel": "Mon, Dec 14",
+  "kickoffISO": "2026-12-19T00:30:00Z",
+  "dateLabel": "Fri, Dec 18",
   "timeLabel": "7:30 PM ET",
   "venue": "Charles Koch Arena",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 69-75 vs. Kansas State",
-     "body": "Wichita State lost to Kansas State 69-75 on a neutral site (Fri, Dec 11). That puts them at 9-2, T-1st in American by overall record.",
+     "tag": "new",
+     "title": "Win, 102-65 vs. Cameron",
+     "body": "Wichita State beat Cameron 102-65 at home (Mon, Dec 14). That puts them at 10-2, 1st in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Cameron",
-     "body": "Game 12: vs. Cameron, Mon, Dec 14 at 7:30 PM ET, Charles Koch Arena.",
+     "title": "Up next: vs. South Carolina State",
+     "body": "Game 13: vs. South Carolina State (4-7), Fri, Dec 18 at 7:30 PM ET, Charles Koch Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Shockers Hit Century Mark in Bounce Back Win",
+     "body": "Wichita State surpassed the century mark for the second time this season and the Shockers rolled to a 102-65 win over Cameron Monday night in Charles Koch Arena.",
+     "sources": [
+      {
+       "name": "Wichita State athletics",
+       "url": "https://goshockers.com/news/2026/12/14/mens-basketball-shockers-hit-century-mark-in-bounce-back-win.aspx"
+      }
+     ],
+     "image": "https://goshockers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/WSU_MBB_Cameron_LH-62.jpg",
+     "published": "2026-12-15T02:37:00Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://goshockers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/millsboise.jpg",
      "published": "2026-12-11T18:35:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Keynote Speaker Announced for Baseball First Pitch Banquet Scheduled for January 29th",
-     "body": "Wichita, Kan. – Head coach Brian Green announced today the keynote speaker for the annual Wichita State Baseball First Pitch Banquet, scheduled to take place at Brick and Mortar on Topeka Street in Wichita on January 29, 2027.",
-     "sources": [
-      {
-       "name": "Wichita State athletics",
-       "url": "https://goshockers.com/news/2026/12/10/keynote-speaker-announced-for-baseball-first-pitch-banquet-scheduled-for-january-29th.aspx"
-      }
-     ],
-     "image": "https://goshockers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/BSB_FPB_NF_-15.jpg",
-     "published": "2026-12-10T16:48:00Z"
     }
    ]
   }
@@ -176,7 +176,7 @@
   {
    "team": "Wichita State Shockers",
    "abbr": "WICH",
-   "w": 9,
+   "w": 10,
    "l": 2,
    "me": true
   },
@@ -383,8 +383,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Mon, Dec 14",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "102-65"
   },
   {
    "wk": "13",
@@ -393,7 +393,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -549,32 +550,67 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "South Carolina State Bulldogs",
+  "facts": [
+   [
+    "Game",
+    "Fri, Dec 18 · 7:30 PM ET · Charles Koch Arena"
+   ],
+   [
+    "Record",
+    "4-7 · T-3rd in MEAC by overall record"
+   ],
+   [
+    "Last game",
+    "L 76-82 at Northern Kentucky"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "70.0 points per game (306th of 365)"
+   ],
+   [
+    "Defense",
+    "74.4 points allowed per game (231st of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "85.5",
+   "v": "86.9",
    "k": "Points per game",
-   "rank": 39,
+   "rank": 29,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "941 points in 11 games"
+   "d": "1043 points in 12 games"
   },
   {
-   "v": "70.8",
+   "v": "70.3",
    "k": "Points allowed per game",
-   "rank": 149,
+   "rank": 144,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "779 allowed"
+   "d": "844 allowed"
   },
   {
-   "v": "+162",
+   "v": "+199",
    "k": "Point differential",
-   "rank": 62,
+   "rank": 30,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

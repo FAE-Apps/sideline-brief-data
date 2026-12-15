@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T02:16:46Z",
- "updatedLabel": "Mon, Dec 14, 2026 · 9:16 PM ET",
+ "updated": "2026-12-15T08:42:19Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 3:42 AM ET",
  "team": {
   "abbr": "PHX",
   "name": "Phoenix Suns",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "10-14",
+ "record": "11-14",
  "divisionPlace": "11th in the Western Conference",
- "streak": "L3",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 25",
-  "opponent": "Hawks",
-  "opponentRecord": "15-9",
-  "home": true,
-  "kickoffISO": "2026-12-15T02:00:00Z",
-  "dateLabel": "Mon, Dec 14",
-  "timeLabel": "9:00 PM ET",
+  "week": "Game 26",
+  "opponent": "Pistons",
+  "opponentRecord": "15-10",
+  "home": false,
+  "kickoffISO": "2026-12-17T00:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 119-131 vs. Timberwolves",
-     "body": "The Suns lost to the Timberwolves 119-131 at home (Sat, Dec 12). They are 10-14, 11th in the Western Conference.",
+     "tag": "new",
+     "title": "Win, 124-106 vs. Hawks",
+     "body": "The Suns beat the Hawks 124-106 at home (Mon, Dec 14). They are 11-14, 11th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Hawks",
-     "body": "Game 25: vs. the Hawks (15-9), Mon, Dec 14 at 9:00 PM ET.",
+     "title": "Up next: at Pistons",
+     "body": "Game 26: at the Pistons (15-10), Wed, Dec 16 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -64,22 +64,22 @@
    "me": false
   },
   {
-   "team": "Houston Rockets",
-   "abbr": "HOU",
-   "w": 19,
-   "l": 6,
-   "me": false
-  },
-  {
    "team": "Los Angeles Lakers",
    "abbr": "LAL",
-   "w": 18,
+   "w": 19,
    "l": 6,
    "me": false
   },
   {
    "team": "Minnesota Timberwolves",
    "abbr": "MIN",
+   "w": 20,
+   "l": 7,
+   "me": false
+  },
+  {
+   "team": "Houston Rockets",
+   "abbr": "HOU",
    "w": 19,
    "l": 7,
    "me": false
@@ -87,7 +87,7 @@
   {
    "team": "Memphis Grizzlies",
    "abbr": "MEM",
-   "w": 17,
+   "w": 18,
    "l": 9,
    "me": false
   },
@@ -99,16 +99,9 @@
    "me": false
   },
   {
-   "team": "Golden State Warriors",
-   "abbr": "GSW",
-   "w": 14,
-   "l": 10,
-   "me": false
-  },
-  {
    "team": "Dallas Mavericks",
    "abbr": "DAL",
-   "w": 13,
+   "w": 14,
    "l": 10,
    "me": false
   },
@@ -117,6 +110,13 @@
    "abbr": "DEN",
    "w": 13,
    "l": 10,
+   "me": false
+  },
+  {
+   "team": "Golden State Warriors",
+   "abbr": "GSW",
+   "w": 14,
+   "l": 11,
    "me": false
   },
   {
@@ -129,7 +129,7 @@
   {
    "team": "Phoenix Suns",
    "abbr": "PHX",
-   "w": 10,
+   "w": 11,
    "l": 14,
    "me": true
   },
@@ -137,14 +137,14 @@
    "team": "New Orleans Pelicans",
    "abbr": "NOP",
    "w": 8,
-   "l": 18,
+   "l": 19,
    "me": false
   },
   {
    "team": "Utah Jazz",
    "abbr": "UTA",
    "w": 7,
-   "l": 19,
+   "l": 20,
    "me": false
   },
   {
@@ -410,8 +410,8 @@
    "label": "Gm 25",
    "labelSpoken": "Game 25",
    "date": "Mon, Dec 14",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "124-106"
   },
   {
    "wk": "26",
@@ -420,7 +420,8 @@
    "label": "Gm 26",
    "labelSpoken": "Game 26",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "27",
@@ -928,31 +929,31 @@
   }
  ],
  "scouting": {
-  "title": "Atlanta Hawks",
+  "title": "Detroit Pistons",
   "facts": [
    [
     "Game",
-    "Mon, Dec 14 · 9:00 PM ET"
+    "Wed, Dec 16 · 7:00 PM ET"
    ],
    [
     "Record",
-    "15-9 · T-4th in the Eastern Conference"
+    "15-10 · T-4th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 121-114 at Trail Blazers"
+    "L 106-108 vs. Nets"
    ],
    [
     "Streak",
-    "W1"
+    "L2"
    ],
    [
     "Offense",
-    "114.5 points per game (10th of 30)"
+    "110.7 points per game (22nd of 30)"
    ],
    [
     "Defense",
-    "111.7 points allowed per game (13th of 30)"
+    "106.3 points allowed per game (4th of 30)"
    ]
   ],
   "keys": [],
@@ -965,25 +966,25 @@
  },
  "teamStats": [
   {
-   "v": "112.2",
+   "v": "112.6",
    "k": "Points per game",
    "rank": 18,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2692 points in 24 games"
+   "d": "2816 points in 25 games"
   },
   {
-   "v": "115.0",
+   "v": "114.7",
    "k": "Points allowed per game",
    "rank": 19,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2761 allowed"
+   "d": "2867 allowed"
   },
   {
-   "v": "-69",
+   "v": "-51",
    "k": "Point differential",
    "rank": 20,
    "of": 30,

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T02:16:46Z",
- "updatedLabel": "Mon, Dec 14, 2026 · 9:16 PM ET",
+ "updated": "2026-12-15T08:42:19Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 3:42 AM ET",
  "team": {
   "abbr": "ORST",
   "name": "Oregon State Beavers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "11-0",
+ "record": "12-0",
  "divisionPlace": "1st in Pac-12 by overall record",
- "streak": "W11",
+ "streak": "W12",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Arizona State",
-  "opponentRecord": "8-2",
+  "week": "Game 13",
+  "opponent": "Cleveland State",
+  "opponentRecord": "6-5",
   "home": true,
-  "kickoffISO": "2026-12-15T03:00:00Z",
-  "dateLabel": "Mon, Dec 14",
-  "timeLabel": "10:00 PM ET",
+  "kickoffISO": "2026-12-18T02:30:00Z",
+  "dateLabel": "Thu, Dec 17",
+  "timeLabel": "9:30 PM ET",
   "venue": "Gill Coliseum",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 117-90 vs. Lamar",
-     "body": "Oregon State beat Lamar 117-90 at home (Fri, Dec 11). That puts them at 11-0, 1st in Pac-12 by overall record.",
+     "tag": "new",
+     "title": "Win, 83-81 vs. Arizona State",
+     "body": "Oregon State beat Arizona State 83-81 at home (Mon, Dec 14). That puts them at 12-0, 1st in Pac-12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Arizona State",
-     "body": "Game 12: vs. Arizona State (8-2), Mon, Dec 14 at 10:00 PM ET, Gill Coliseum.",
+     "title": "Up next: vs. Cleveland State",
+     "body": "Game 13: vs. Cleveland State (6-5), Thu, Dec 17 at 9:30 PM ET, Gill Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Lake's Late Layup Lifts Beavers Past Arizona State, 83-81",
+     "body": "CORVALLIS, Ore. – Josiah Lake II scored on a layup with two seconds remaining to lift Oregon State to an 83-81 win over Arizona State on Monday at Gill Coliseum.",
+     "sources": [
+      {
+       "name": "Oregon State athletics",
+       "url": "https://osubeavers.com/news/2026/12/14/mens-basketball-lakes-late-layup-lifts-beavers-past-arizona-state-83-81"
+      }
+     ],
+     "image": "https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/2nd-7.jpg",
+     "published": "2026-12-15T05:28:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -106,7 +120,7 @@
   {
    "team": "Oregon State Beavers",
    "abbr": "ORST",
-   "w": 11,
+   "w": 12,
    "l": 0,
    "me": true
   },
@@ -285,8 +299,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Mon, Dec 14",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "83-81"
   },
   {
    "wk": "13",
@@ -295,7 +309,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Thu, Dec 17",
-   "time": "9:30 PM ET"
+   "time": "9:30 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -453,31 +468,31 @@
   }
  ],
  "scouting": {
-  "title": "Arizona State Sun Devils",
+  "title": "Cleveland State Vikings",
   "facts": [
    [
     "Game",
-    "Mon, Dec 14 · 10:00 PM ET · Gill Coliseum"
+    "Thu, Dec 17 · 9:30 PM ET · Gill Coliseum"
    ],
    [
     "Record",
-    "8-2 · T-8th in Big 12 by overall record"
+    "6-5 · T-5th in Horizon (1-1 conference)"
    ],
    [
     "Last game",
-    "W 88-63 vs. Mercer"
+    "W 89-56 vs. Penn State-Altoona"
    ],
    [
     "Streak",
-    "W3"
+    "W2"
    ],
    [
     "Offense",
-    "79.4 points per game (143rd of 365)"
+    "74.0 points per game (250th of 365)"
    ],
    [
     "Defense",
-    "66.6 points allowed per game (59th of 365)"
+    "75.0 points allowed per game (239th of 365)"
    ]
   ],
   "keys": [],
@@ -490,27 +505,27 @@
  },
  "teamStats": [
   {
-   "v": "92.8",
+   "v": "92.0",
    "k": "Points per game",
-   "rank": 6,
+   "rank": 7,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1021 points in 11 games"
+   "d": "1104 points in 12 games"
   },
   {
-   "v": "73.6",
+   "v": "74.2",
    "k": "Points allowed per game",
-   "rank": 211,
+   "rank": 226,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "810 allowed"
+   "d": "891 allowed"
   },
   {
-   "v": "+211",
+   "v": "+213",
    "k": "Point differential",
-   "rank": 27,
+   "rank": 26,
    "of": 365,
    "tie": false,
    "lowIsGood": false

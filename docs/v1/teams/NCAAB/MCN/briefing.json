@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T02:16:46Z",
- "updatedLabel": "Mon, Dec 14, 2026 · 9:16 PM ET",
+ "updated": "2026-12-15T08:42:19Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 3:42 AM ET",
  "team": {
   "abbr": "MCN",
   "name": "McNeese Cowboys",
@@ -10,19 +10,19 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-2",
+ "record": "9-2",
  "divisionPlace": "T-1st in Southland (2-0 conference)",
- "streak": "W6",
+ "streak": "W7",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Santa Clara",
-  "opponentRecord": "8-4",
-  "home": true,
-  "kickoffISO": "2026-12-15T02:00:00Z",
-  "dateLabel": "Mon, Dec 14",
-  "timeLabel": "9:00 PM ET",
-  "venue": "Lee's Family Forum",
-  "note": "Neutral site"
+  "week": "Game 12",
+  "opponent": "Northwestern State",
+  "opponentRecord": "5-6",
+  "home": false,
+  "kickoffISO": "2026-12-19T21:30:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "4:30 PM ET",
+  "venue": "Prather Coliseum",
+  "note": null
  },
  "briefing": [
   {
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Win, 75-56 vs. Loyola Marymount",
-     "body": "McNeese beat Loyola Marymount 75-56 on a neutral site (Sun, Dec 13). That puts them at 8-2, T-1st in Southland (2-0 conference).",
+     "title": "Win, 86-84 vs. Santa Clara",
+     "body": "McNeese beat Santa Clara 86-84 on a neutral site (Mon, Dec 14). That puts them at 9-2, T-1st in Southland (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Santa Clara",
-     "body": "Game 11: vs. Santa Clara (8-4), Mon, Dec 14 at 9:00 PM ET, Lee's Family Forum.",
+     "title": "Up next: at Northwestern State",
+     "body": "Game 12: at Northwestern State (5-6), Sat, Dec 19 at 4:30 PM ET, Prather Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,6 +58,20 @@
     {
      "tag": "new",
      "kind": "article",
+     "title": "MBB Recap: McNeese 86, Santa Clara 84",
+     "body": "HENDERSON, Nevada - McNeese built a 16-point lead with 8:31 to play then didn't hit another field goal the rest of the way and a Santa Clara layup at the final buzzer to tie the game rolled off the rim as the Cowboys held off the Broncos, 86-84, in the final game of the Jack Jones Classic here Monday night.",
+     "sources": [
+      {
+       "name": "McNeese athletics",
+       "url": "https://mcneesesports.com/news/2026/12/14/mens-basketball-mbb-recap-mcneese-86-santa-clara-84.aspx"
+      }
+     ],
+     "image": "https://mcneesesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/121426-BKC-SantaClara-McNeese-x-03.JPG",
+     "published": "2026-12-15T05:03:00Z"
+    },
+    {
+     "tag": "new",
+     "kind": "article",
      "title": "Johnson named Lou Henson National Player of the Week",
      "body": "BOSTON, MA - McNeese guard Larry Johnson has been named the Lou Henson Award National Player of the Week, CollegeInsider announced on Monday to become the first McNeese player in school history to earn the national award by the organization.",
      "sources": [
@@ -70,7 +84,7 @@
      "published": "2026-12-14T15:11:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "MBB Recap: McNeese 75, LMU 56",
      "body": "HENDERSON, Nevada - Larry Johnson scored 29 points and McNeese won its sixth-consecutive game as the Cowboys rolled to a 75-56 win over Loyola Marymount at the Jack Jones Classic here Sunday night.",
@@ -152,20 +166,6 @@
      ],
      "image": "https://mcneesesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/MBB_mediaday_johnson_6_6106.jpg",
      "published": "2026-12-08T20:04:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "MBB Recap: McNeese 70, UIW 64",
-     "body": "From the McNeese athletics site · Mon, Dec 7.",
-     "sources": [
-      {
-       "name": "McNeese athletics",
-       "url": "https://mcneesesports.com/news/2026/12/7/mens-basketball-mbb-recap-mcneese-70-uiw-64.aspx"
-      }
-     ],
-     "image": "https://mcneesesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/IMG_8402.jpg",
-     "published": "2026-12-08T04:06:00Z"
     }
    ]
   }
@@ -366,8 +366,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Mon, Dec 14",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "86-84"
   },
   {
    "wk": "12",
@@ -376,7 +376,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "4:30 PM ET"
+   "time": "4:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -543,31 +544,31 @@
   }
  ],
  "scouting": {
-  "title": "Santa Clara Broncos",
+  "title": "Northwestern State Demons",
   "facts": [
    [
     "Game",
-    "Mon, Dec 14 · 9:00 PM ET · Lee's Family Forum"
+    "Sat, Dec 19 · 4:30 PM ET · Prather Coliseum"
    ],
    [
     "Record",
-    "8-4 · T-5th in WCC by overall record"
+    "5-6 · T-1st in Southland (1-0 conference)"
    ],
    [
     "Last game",
-    "L 65-83 at Murray State"
+    "W 72-65 at UT Martin"
    ],
    [
     "Streak",
-    "L2"
+    "W1"
    ],
    [
     "Offense",
-    "83.4 points per game (70th of 365)"
+    "72.3 points per game (274th of 365)"
    ],
    [
     "Defense",
-    "78.0 points allowed per game (296th of 365)"
+    "70.8 points allowed per game (152nd of 365)"
    ]
   ],
   "keys": [],
@@ -580,27 +581,27 @@
  },
  "teamStats": [
   {
-   "v": "83.0",
+   "v": "83.3",
    "k": "Points per game",
-   "rank": 77,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "830 points in 10 games"
-  },
-  {
-   "v": "71.0",
-   "k": "Points allowed per game",
-   "rank": 157,
+   "rank": 73,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "710 allowed"
+   "lowIsGood": false,
+   "d": "916 points in 11 games"
   },
   {
-   "v": "+120",
+   "v": "72.2",
+   "k": "Points allowed per game",
+   "rank": 184,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "794 allowed"
+  },
+  {
+   "v": "+122",
    "k": "Point differential",
-   "rank": 103,
+   "rank": 102,
    "of": 365,
    "tie": true,
    "lowIsGood": false

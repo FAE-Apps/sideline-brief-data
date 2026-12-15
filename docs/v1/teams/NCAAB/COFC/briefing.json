@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T02:16:46Z",
- "updatedLabel": "Mon, Dec 14, 2026 · 9:16 PM ET",
+ "updated": "2026-12-15T08:42:19Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 3:42 AM ET",
  "team": {
   "abbr": "COFC",
   "name": "Charleston Cougars",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
- "divisionPlace": "T-3rd in CAA by overall record",
- "streak": "W1",
+ "record": "7-5",
+ "divisionPlace": "T-5th in CAA by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Belmont",
-  "opponentRecord": "7-4",
-  "home": false,
-  "kickoffISO": "2026-12-15T00:30:00Z",
-  "dateLabel": "Mon, Dec 14",
-  "timeLabel": "7:30 PM ET",
-  "venue": "Curb Event Center Arena",
+  "week": "Game 13",
+  "opponent": "Northern Colorado",
+  "opponentRecord": "6-6",
+  "home": true,
+  "kickoffISO": "2026-12-19T00:00:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "7:00 PM ET",
+  "venue": "TD Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 126-65 vs. Voorhees",
-     "body": "Charleston beat Voorhees 126-65 at home (Wed, Dec 9). That puts them at 7-4, T-3rd in CAA by overall record.",
+     "tag": "new",
+     "title": "Loss, 74-81 at Belmont",
+     "body": "Charleston lost to Belmont 74-81 on the road (Mon, Dec 14). That puts them at 7-5, T-5th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Belmont",
-     "body": "Game 12: at Belmont (7-4), Mon, Dec 14 at 7:30 PM ET, Curb Event Center Arena.",
+     "title": "Up next: vs. Northern Colorado",
+     "body": "Game 13: vs. Northern Colorado (6-6), Fri, Dec 18 at 7:00 PM ET, TD Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Cougars Comeback Falls Short Monday",
+     "body": "College of Charleston men's basketball lost 81-74 to Belmont Monday evening at the Curb Event Center.",
+     "sources": [
+      {
+       "name": "Charleston athletics",
+       "url": "https://cofcsports.com/news/2026/12/14/mens-basketball-cougars-comeback-falls-short-monday"
+      }
+     ],
+     "image": "https://cofcsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/Kalu.png",
+     "published": "2026-12-15T03:41:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -118,13 +132,6 @@
    "me": false
   },
   {
-   "team": "Charleston Cougars",
-   "abbr": "COFC",
-   "w": 7,
-   "l": 4,
-   "me": true
-  },
-  {
    "team": "North Carolina A&T Aggies",
    "abbr": "NCAT",
    "w": 7,
@@ -137,6 +144,13 @@
    "w": 7,
    "l": 4,
    "me": false
+  },
+  {
+   "team": "Charleston Cougars",
+   "abbr": "COFC",
+   "w": 7,
+   "l": 5,
+   "me": true
   },
   {
    "team": "William & Mary Tribe",
@@ -313,8 +327,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Mon, Dec 14",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "74-81"
   },
   {
    "wk": "13",
@@ -323,7 +337,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -480,31 +495,31 @@
   }
  ],
  "scouting": {
-  "title": "Belmont Bruins",
+  "title": "Northern Colorado Bears",
   "facts": [
    [
     "Game",
-    "Mon, Dec 14 · 7:30 PM ET · Curb Event Center Arena"
+    "Fri, Dec 18 · 7:00 PM ET · TD Arena"
    ],
    [
     "Record",
-    "7-4 · T-2nd in MVC (0-0 conference)"
+    "6-6 · T-1st in Big Sky (2-0 conference)"
    ],
    [
     "Last game",
-    "W 68-62 at UAB"
+    "L 80-92 at Stanford"
    ],
    [
     "Streak",
-    "W2"
+    "L1"
    ],
    [
     "Offense",
-    "71.0 points per game (291st of 365)"
+    "77.3 points per game (188th of 365)"
    ],
    [
     "Defense",
-    "64.7 points allowed per game (36th of 365)"
+    "75.9 points allowed per game (262nd of 365)"
    ]
   ],
   "keys": [],
@@ -517,29 +532,29 @@
  },
  "teamStats": [
   {
-   "v": "90.0",
+   "v": "88.7",
    "k": "Points per game",
-   "rank": 10,
+   "rank": 18,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "990 points in 11 games"
+   "d": "1064 points in 12 games"
   },
   {
-   "v": "75.2",
+   "v": "75.7",
    "k": "Points allowed per game",
-   "rank": 248,
+   "rank": 257,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "827 allowed"
+   "d": "908 allowed"
   },
   {
-   "v": "+163",
+   "v": "+156",
    "k": "Point differential",
-   "rank": 61,
+   "rank": 68,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

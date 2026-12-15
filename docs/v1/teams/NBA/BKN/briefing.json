@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-14T09:09:39Z",
- "updatedLabel": "Mon, Dec 14, 2026 · 4:09 AM ET",
+ "updated": "2026-12-15T08:42:19Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 3:42 AM ET",
  "team": {
   "abbr": "BKN",
   "name": "Brooklyn Nets",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "8-16",
- "divisionPlace": "13th in the Eastern Conference",
- "streak": "L1",
+ "record": "9-16",
+ "divisionPlace": "12th in the Eastern Conference",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 25",
-  "opponent": "Pistons",
-  "opponentRecord": "15-9",
-  "home": false,
-  "kickoffISO": "2026-12-15T00:00:00Z",
-  "dateLabel": "Mon, Dec 14",
-  "timeLabel": "7:00 PM ET",
+  "week": "Game 26",
+  "opponent": "Mavericks",
+  "opponentRecord": "14-10",
+  "home": true,
+  "kickoffISO": "2026-12-17T00:30:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "7:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Loss, 105-115 vs. Celtics",
-     "body": "The Nets lost to the Celtics 105-115 at home (Sun, Dec 13). They are 8-16, 13th in the Eastern Conference.",
+     "title": "Win, 108-106 at Pistons",
+     "body": "The Nets beat the Pistons 108-106 on the road (Mon, Dec 14). They are 9-16, 12th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Pistons",
-     "body": "Game 25: at the Pistons (15-9), Mon, Dec 14 at 7:00 PM ET.",
+     "title": "Up next: vs. Mavericks",
+     "body": "Game 26: vs. the Mavericks (14-10), Wed, Dec 16 at 7:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -59,7 +59,14 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 18,
+   "w": 19,
+   "l": 8,
+   "me": false
+  },
+  {
+   "team": "Miami Heat",
+   "abbr": "MIA",
+   "w": 17,
    "l": 8,
    "me": false
   },
@@ -67,41 +74,34 @@
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
    "w": 18,
-   "l": 8,
-   "me": false
-  },
-  {
-   "team": "Miami Heat",
-   "abbr": "MIA",
-   "w": 16,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
    "team": "Atlanta Hawks",
    "abbr": "ATL",
    "w": 15,
-   "l": 9,
+   "l": 10,
    "me": false
   },
   {
    "team": "Detroit Pistons",
    "abbr": "DET",
    "w": 15,
-   "l": 9,
+   "l": 10,
    "me": false
   },
   {
    "team": "Orlando Magic",
    "abbr": "ORL",
-   "w": 12,
+   "w": 13,
    "l": 11,
    "me": false
   },
   {
    "team": "New York Knicks",
    "abbr": "NYK",
-   "w": 13,
+   "w": 14,
    "l": 12,
    "me": false
   },
@@ -109,14 +109,7 @@
    "team": "Chicago Bulls",
    "abbr": "CHI",
    "w": 10,
-   "l": 14,
-   "me": false
-  },
-  {
-   "team": "Toronto Raptors",
-   "abbr": "TOR",
-   "w": 10,
-   "l": 14,
+   "l": 15,
    "me": false
   },
   {
@@ -134,23 +127,30 @@
    "me": false
   },
   {
-   "team": "Washington Wizards",
-   "abbr": "WAS",
-   "w": 9,
-   "l": 16,
+   "team": "Toronto Raptors",
+   "abbr": "TOR",
+   "w": 10,
+   "l": 15,
    "me": false
   },
   {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
-   "w": 8,
+   "w": 9,
    "l": 16,
    "me": true
   },
   {
+   "team": "Washington Wizards",
+   "abbr": "WAS",
+   "w": 9,
+   "l": 17,
+   "me": false
+  },
+  {
    "team": "Charlotte Hornets",
    "abbr": "CHA",
-   "w": 6,
+   "w": 7,
    "l": 17,
    "me": false
   },
@@ -158,7 +158,7 @@
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 21,
+   "l": 22,
    "me": false
   }
  ],
@@ -410,8 +410,8 @@
    "label": "Gm 25",
    "labelSpoken": "Game 25",
    "date": "Mon, Dec 14",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "108-106"
   },
   {
    "wk": "26",
@@ -420,7 +420,8 @@
    "label": "Gm 26",
    "labelSpoken": "Game 26",
    "date": "Wed, Dec 16",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "27",
@@ -928,31 +929,31 @@
   }
  ],
  "scouting": {
-  "title": "Detroit Pistons",
+  "title": "Dallas Mavericks",
   "facts": [
    [
     "Game",
-    "Mon, Dec 14 · 7:00 PM ET"
+    "Wed, Dec 16 · 7:30 PM ET"
    ],
    [
     "Record",
-    "15-9 · T-4th in the Eastern Conference"
+    "14-10 · 7th in the Western Conference"
    ],
    [
     "Last game",
-    "L 108-122 at Pacers"
+    "W 119-104 vs. Bucks"
    ],
    [
     "Streak",
-    "L1"
+    "W2"
    ],
    [
     "Offense",
-    "110.9 points per game (21st of 30)"
+    "113.0 points per game (16th of 30)"
    ],
    [
     "Defense",
-    "106.2 points allowed per game (2nd of 30)"
+    "111.6 points allowed per game (12th of 30)"
    ]
   ],
   "keys": [],
@@ -965,25 +966,25 @@
  },
  "teamStats": [
   {
-   "v": "111.0",
+   "v": "110.9",
    "k": "Points per game",
-   "rank": 20,
+   "rank": 21,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2665 points in 24 games"
+   "d": "2773 points in 25 games"
   },
   {
-   "v": "116.8",
+   "v": "116.4",
    "k": "Points allowed per game",
-   "rank": 25,
+   "rank": 24,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2803 allowed"
+   "d": "2909 allowed"
   },
   {
-   "v": "-138",
+   "v": "-136",
    "k": "Point differential",
    "rank": 23,
    "of": 30,

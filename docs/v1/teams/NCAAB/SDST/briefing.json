@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T02:16:46Z",
- "updatedLabel": "Mon, Dec 14, 2026 · 9:16 PM ET",
+ "updated": "2026-12-15T08:42:19Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 3:42 AM ET",
  "team": {
   "abbr": "SDST",
   "name": "South Dakota State Jackrabbits",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-4",
+ "record": "9-4",
  "divisionPlace": "1st in Summit by overall record",
- "streak": "W3",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Buena Vista",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-15T01:00:00Z",
-  "dateLabel": "Mon, Dec 14",
-  "timeLabel": "8:00 PM ET",
-  "venue": "First Bank & Trust Arena",
+  "week": "Game 14",
+  "opponent": "Eastern Kentucky",
+  "opponentRecord": "6-6",
+  "home": false,
+  "kickoffISO": "2026-12-19T00:00:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Baptist Health Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 94-87 vs. Idaho",
-     "body": "South Dakota State beat Idaho 94-87 at home (Sat, Dec 12). That puts them at 8-4, 1st in Summit by overall record.",
+     "tag": "new",
+     "title": "Win, 93-39 vs. Buena Vista",
+     "body": "South Dakota State beat Buena Vista 93-39 at home (Mon, Dec 14). That puts them at 9-4, 1st in Summit by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Buena Vista",
-     "body": "Game 13: vs. Buena Vista, Mon, Dec 14 at 8:00 PM ET, First Bank & Trust Arena.",
+     "title": "Up next: at Eastern Kentucky",
+     "body": "Game 14: at Eastern Kentucky (6-6), Fri, Dec 18 at 7:00 PM ET, Baptist Health Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "JACKS CRUISE TO VICTORY OVER BEAVERS",
+     "body": "South Dakota State defeated Buena Vista 93-39 in a non-conference men's basketball matchup on Monday, Dec. 14, to close out an unblemished three-game home stand at First Bank & Trust Arena.",
+     "sources": [
+      {
+       "name": "South Dakota State athletics",
+       "url": "https://gojacks.com/news/2026/12/14/mens-basketball-jacks-cruise-to-victory-over-beavers"
+      }
+     ],
+     "image": "https://gojacks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/blake.jpg",
+     "published": "2026-12-15T04:20:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -120,7 +134,7 @@
   {
    "team": "South Dakota State Jackrabbits",
    "abbr": "SDST",
-   "w": 8,
+   "w": 9,
    "l": 4,
    "me": true
   },
@@ -302,8 +316,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 14",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "93-39"
   },
   {
    "wk": "14",
@@ -312,7 +326,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Fri, Dec 18",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -329,7 +344,8 @@
    "home": false,
    "label": "Gm 16",
    "labelSpoken": "Game 16",
-   "date": "Tue, Dec 29"
+   "date": "Tue, Dec 29",
+   "time": "10:00 PM ET"
   },
   {
    "wk": "17",
@@ -464,30 +480,65 @@
    "time": "3:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Eastern Kentucky Colonels",
+  "facts": [
+   [
+    "Game",
+    "Fri, Dec 18 · 7:00 PM ET · Baptist Health Arena"
+   ],
+   [
+    "Record",
+    "6-6 · 6th in UAC by overall record"
+   ],
+   [
+    "Last game",
+    "W 105-103 vs. Lipscomb"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "84.8 points per game (45th of 365)"
+   ],
+   [
+    "Defense",
+    "77.4 points allowed per game (288th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "80.7",
+   "v": "81.6",
    "k": "Points per game",
-   "rank": 127,
+   "rank": 113,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "968 points in 12 games"
+   "d": "1061 points in 13 games"
   },
   {
-   "v": "72.3",
+   "v": "69.8",
    "k": "Points allowed per game",
-   "rank": 187,
+   "rank": 128,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "868 allowed"
+   "d": "907 allowed"
   },
   {
-   "v": "+100",
+   "v": "+154",
    "k": "Point differential",
-   "rank": 124,
+   "rank": 71,
    "of": 365,
    "tie": true,
    "lowIsGood": false

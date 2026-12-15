@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T02:16:46Z",
- "updatedLabel": "Mon, Dec 14, 2026 · 9:16 PM ET",
+ "updated": "2026-12-15T08:42:19Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 3:42 AM ET",
  "team": {
   "abbr": "MIN",
   "name": "Minnesota Timberwolves",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "19-7",
- "divisionPlace": "4th in the Western Conference",
- "streak": "W1",
+ "record": "20-7",
+ "divisionPlace": "3rd in the Western Conference",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 27",
-  "opponent": "Jazz",
-  "opponentRecord": "7-19",
-  "home": false,
-  "kickoffISO": "2026-12-15T02:00:00Z",
-  "dateLabel": "Mon, Dec 14",
-  "timeLabel": "9:00 PM ET",
+  "week": "Game 28",
+  "opponent": "Lakers",
+  "opponentRecord": "19-6",
+  "home": true,
+  "kickoffISO": "2026-12-17T02:30:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "9:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 131-119 at Suns",
-     "body": "The Timberwolves beat the Suns 131-119 on the road (Sat, Dec 12). They are 19-7, 4th in the Western Conference.",
+     "tag": "new",
+     "title": "Win, 119-115 at Jazz",
+     "body": "The Timberwolves beat the Jazz 119-115 on the road (Mon, Dec 14). They are 20-7, 3rd in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Jazz",
-     "body": "Game 27: at the Jazz (7-19), Mon, Dec 14 at 9:00 PM ET.",
+     "title": "Up next: vs. Lakers",
+     "body": "Game 28: vs. the Lakers (19-6), Wed, Dec 16 at 9:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -64,30 +64,30 @@
    "me": false
   },
   {
-   "team": "Houston Rockets",
-   "abbr": "HOU",
-   "w": 19,
-   "l": 6,
-   "me": false
-  },
-  {
    "team": "Los Angeles Lakers",
    "abbr": "LAL",
-   "w": 18,
+   "w": 19,
    "l": 6,
    "me": false
   },
   {
    "team": "Minnesota Timberwolves",
    "abbr": "MIN",
-   "w": 19,
+   "w": 20,
    "l": 7,
    "me": true
   },
   {
+   "team": "Houston Rockets",
+   "abbr": "HOU",
+   "w": 19,
+   "l": 7,
+   "me": false
+  },
+  {
    "team": "Memphis Grizzlies",
    "abbr": "MEM",
-   "w": 17,
+   "w": 18,
    "l": 9,
    "me": false
   },
@@ -99,16 +99,9 @@
    "me": false
   },
   {
-   "team": "Golden State Warriors",
-   "abbr": "GSW",
-   "w": 14,
-   "l": 10,
-   "me": false
-  },
-  {
    "team": "Dallas Mavericks",
    "abbr": "DAL",
-   "w": 13,
+   "w": 14,
    "l": 10,
    "me": false
   },
@@ -117,6 +110,13 @@
    "abbr": "DEN",
    "w": 13,
    "l": 10,
+   "me": false
+  },
+  {
+   "team": "Golden State Warriors",
+   "abbr": "GSW",
+   "w": 14,
+   "l": 11,
    "me": false
   },
   {
@@ -129,7 +129,7 @@
   {
    "team": "Phoenix Suns",
    "abbr": "PHX",
-   "w": 10,
+   "w": 11,
    "l": 14,
    "me": false
   },
@@ -137,14 +137,14 @@
    "team": "New Orleans Pelicans",
    "abbr": "NOP",
    "w": 8,
-   "l": 18,
+   "l": 19,
    "me": false
   },
   {
    "team": "Utah Jazz",
    "abbr": "UTA",
    "w": 7,
-   "l": 19,
+   "l": 20,
    "me": false
   },
   {
@@ -430,8 +430,8 @@
    "label": "Gm 27",
    "labelSpoken": "Game 27",
    "date": "Mon, Dec 14",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "119-115"
   },
   {
    "wk": "28",
@@ -440,7 +440,8 @@
    "label": "Gm 28",
    "labelSpoken": "Game 28",
    "date": "Wed, Dec 16",
-   "time": "9:30 PM ET"
+   "time": "9:30 PM ET",
+   "next": true
   },
   {
    "wk": "29",
@@ -930,31 +931,31 @@
   }
  ],
  "scouting": {
-  "title": "Utah Jazz",
+  "title": "Los Angeles Lakers",
   "facts": [
    [
     "Game",
-    "Mon, Dec 14 · 9:00 PM ET"
+    "Wed, Dec 16 · 9:30 PM ET"
    ],
    [
     "Record",
-    "7-19 · 13th in the Western Conference"
+    "19-6 · 2nd in the Western Conference"
    ],
    [
     "Last game",
-    "L 123-137 vs. Nuggets"
+    "W 111-103 vs. Pelicans"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "110.4 points per game (23rd of 30)"
+    "117.2 points per game (3rd of 30)"
    ],
    [
     "Defense",
-    "115.8 points allowed per game (22nd of 30)"
+    "111.7 points allowed per game (13th of 30)"
    ]
   ],
   "keys": [],
@@ -967,27 +968,27 @@
  },
  "teamStats": [
   {
-   "v": "115.8",
+   "v": "116.0",
    "k": "Points per game",
    "rank": 5,
    "of": 30,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "3012 points in 26 games"
+   "d": "3131 points in 27 games"
   },
   {
-   "v": "106.9",
+   "v": "107.2",
    "k": "Points allowed per game",
    "rank": 5,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2780 allowed"
+   "d": "2895 allowed"
   },
   {
-   "v": "+232",
+   "v": "+236",
    "k": "Point differential",
-   "rank": 2,
+   "rank": 3,
    "of": 30,
    "tie": false,
    "lowIsGood": false

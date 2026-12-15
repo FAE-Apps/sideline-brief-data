@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T02:16:46Z",
- "updatedLabel": "Mon, Dec 14, 2026 · 9:16 PM ET",
+ "updated": "2026-12-15T08:42:19Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 3:42 AM ET",
  "team": {
   "abbr": "SCU",
   "name": "Santa Clara Broncos",
@@ -10,19 +10,19 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-4",
- "divisionPlace": "T-5th in WCC by overall record",
- "streak": "L2",
+ "record": "8-5",
+ "divisionPlace": "7th in WCC by overall record",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "McNeese",
-  "opponentRecord": "8-2",
+  "week": "Game 14",
+  "opponent": "Boise State",
+  "opponentRecord": "8-3",
   "home": false,
-  "kickoffISO": "2026-12-15T02:00:00Z",
-  "dateLabel": "Mon, Dec 14",
-  "timeLabel": "9:00 PM ET",
-  "venue": "Lee's Family Forum",
-  "note": "Neutral site"
+  "kickoffISO": "2026-12-21T22:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Pavilion",
+  "note": null
  },
  "briefing": [
   {
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Loss, 65-83 at Murray State",
-     "body": "Santa Clara lost to Murray State 65-83 on the road (Sat, Dec 12). That puts them at 8-4, T-5th in WCC by overall record.",
+     "title": "Loss, 84-86 vs. McNeese",
+     "body": "Santa Clara lost to McNeese 84-86 on a neutral site (Mon, Dec 14). That puts them at 8-5, 7th in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. McNeese",
-     "body": "Game 13: vs. McNeese (8-2), Mon, Dec 14 at 9:00 PM ET, Lee's Family Forum.",
+     "title": "Up next: at Boise State",
+     "body": "Game 14: at Boise State (8-3), Mon, Dec 21 at 5:00 PM ET, Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Broncos Nearly Complete Comeback Against McNeese",
+     "body": "HENDERSON, Nev. – Santa Clara men's basketball put forth a great comeback bid on Monday evening against McNeese State, using a late 14-2 run to nearly erase a 16-point deficit.",
+     "sources": [
+      {
+       "name": "Santa Clara athletics",
+       "url": "https://santaclarabroncos.com/news/2026/12/14/mens-basketball-broncos-nearly-complete-comeback-against-mcneese.aspx"
+      }
+     ],
+     "image": "https://santaclarabroncos.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/mbb_jjc_g2_2q_1__1_of_2_.jpg",
+     "published": "2026-12-15T04:25:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://santaclarabroncos.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/AJT_6306.jpg",
      "published": "2026-11-25T03:06:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Broncos Outlast Illinois State, 102-99",
-     "body": "PALM DESERT, Calif. - Santa Clara men's basketball got back on track Monday evening in its first game of the 2026 Acrisure Invitational, erasing an early double-digit deficit and coming out on top of a high-scoring affair for a 102-99 victory over Illinois State at Acrisure Arena.",
-     "sources": [
-      {
-       "name": "Santa Clara athletics",
-       "url": "https://santaclarabroncos.com/news/2026/11/23/broncos-outlast-illinois-state-102-99.aspx"
-      }
-     ],
-     "image": "https://santaclarabroncos.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/23/AJT_4889.jpg",
-     "published": "2026-11-24T03:19:00Z"
     }
    ]
   }
@@ -219,7 +219,7 @@
    "team": "Santa Clara Broncos",
    "abbr": "SCU",
    "w": 8,
-   "l": 4,
+   "l": 5,
    "me": true
   },
   {
@@ -240,7 +240,7 @@
    "team": "Denver Pioneers",
    "abbr": "DEN",
    "w": 4,
-   "l": 8,
+   "l": 9,
    "me": false
   }
  ],
@@ -372,8 +372,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 14",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "84-86"
   },
   {
    "wk": "14",
@@ -382,7 +382,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -399,7 +400,8 @@
    "home": true,
    "label": "Gm 16",
    "labelSpoken": "Game 16",
-   "date": "Tue, Dec 29"
+   "date": "Tue, Dec 29",
+   "time": "8:00 PM ET"
   },
   {
    "wk": "17",
@@ -531,31 +533,31 @@
   }
  ],
  "scouting": {
-  "title": "McNeese Cowboys",
+  "title": "Boise State Broncos",
   "facts": [
    [
     "Game",
-    "Mon, Dec 14 · 9:00 PM ET · Lee's Family Forum"
+    "Mon, Dec 21 · 5:00 PM ET · Pavilion"
    ],
    [
     "Record",
-    "8-2 · T-1st in Southland (2-0 conference)"
+    "8-3 · 5th in Pac-12 by overall record"
    ],
    [
     "Last game",
-    "W 75-56 vs. Loyola Marymount"
+    "W 94-62 vs. Texas A&M-Corpus Christi"
    ],
    [
     "Streak",
-    "W6"
+    "W1"
    ],
    [
     "Offense",
-    "83.0 points per game (77th of 365)"
+    "92.1 points per game (6th of 365)"
    ],
    [
     "Defense",
-    "71.0 points allowed per game (157th of 365)"
+    "76.3 points allowed per game (271st of 365)"
    ]
   ],
   "keys": [],
@@ -568,29 +570,29 @@
  },
  "teamStats": [
   {
-   "v": "83.4",
+   "v": "83.5",
    "k": "Points per game",
-   "rank": 70,
+   "rank": 71,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1001 points in 12 games"
+   "d": "1085 points in 13 games"
   },
   {
-   "v": "78.0",
+   "v": "78.6",
    "k": "Points allowed per game",
-   "rank": 296,
+   "rank": 307,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "936 allowed"
+   "d": "1022 allowed"
   },
   {
-   "v": "+65",
+   "v": "+63",
    "k": "Point differential",
-   "rank": 175,
+   "rank": 177,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],
