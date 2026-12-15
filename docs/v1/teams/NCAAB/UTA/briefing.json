@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T08:42:19Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 3:42 AM ET",
+ "updated": "2026-12-15T19:58:47Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 2:58 PM ET",
  "team": {
   "abbr": "UTA",
   "name": "UT Arlington Mavericks",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-5",
- "divisionPlace": "T-4th in UAC by overall record",
- "streak": "L4",
+ "record": "7-5",
+ "divisionPlace": "T-3rd in UAC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "LeTourneau",
-  "opponentRecord": null,
+  "week": "Game 13",
+  "opponent": "North Florida",
+  "opponentRecord": "7-5",
   "home": true,
-  "kickoffISO": "2026-12-15T17:00:00Z",
-  "dateLabel": "Tue, Dec 15",
-  "timeLabel": "12:00 PM ET",
+  "kickoffISO": "2026-12-19T23:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "6:00 PM ET",
   "venue": "College Park Center",
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Loss, 71-101 at Arkansas",
-     "body": "UT Arlington lost to Arkansas 71-101 on the road (Sun, Dec 13). That puts them at 6-5, T-4th in UAC by overall record.",
+     "title": "Win, 102-60 vs. LeTourneau",
+     "body": "UT Arlington beat LeTourneau 102-60 at home (Tue, Dec 15). That puts them at 7-5, T-3rd in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. LeTourneau",
-     "body": "Game 12: vs. LeTourneau, Tue, Dec 15 at 12:00 PM ET, College Park Center.",
+     "title": "Up next: vs. North Florida",
+     "body": "Game 13: vs. North Florida (7-5), Sat, Dec 19 at 6:00 PM ET, College Park Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "UT Arlington Rolls Past LeTourneau, 102-60",
+     "body": "ARLINGTON, Texas – UT Arlington men's basketball scored 57 second-half points and had five players reach double figures in a 102-60 victory over LeTourneau on Tuesday morning at College Park Center. UTA snaps a four-game losing skid to improve to 7-5 and will host North Florida on Saturday at 5 p.m.",
+     "sources": [
+      {
+       "name": "UT Arlington athletics",
+       "url": "https://utamavs.com/news/2026/12/15/mens-basketball-ut-arlington-rolls-past-letourneau-102-60"
+      }
+     ],
+     "image": "https://utamavs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/DSC01532.jpg",
+     "published": "2026-12-15T19:23:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "UT Arlington Welcomes LeTourneau for Education Day on Tuesday",
      "body": "ARLINGTON, Texas – UT Arlington returns to College Park Center on Tuesday, Dec. 15, welcoming LeTourneau for an 11 a.m. matchup as part of the Mavericks' annual Education Day game. More than 2,000 students are expected to fill the stands, creating a special atmosphere for the morning contest.",
@@ -110,20 +124,6 @@
      ],
      "image": "https://utamavs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/20261210_020412944_iOS.jpg",
      "published": "2026-12-10T02:49:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "UT Arlington Renews Rivalry at Stephen F. Austin",
-     "body": "NACOGDOCHES, Texas — UT Arlington returns to the road Wednesday night looking to get back on track when the Mavericks take on Stephen F. Austin at 6:30 p.m. at William R. Johnson Coliseum.",
-     "sources": [
-      {
-       "name": "UT Arlington athletics",
-       "url": "https://utamavs.com/news/2026/12/8/mens-basketball-ut-arlington-renews-rivalry-at-stephen-f-austin"
-      }
-     ],
-     "image": "https://utamavs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/20261202_021854158_iOS__1_.jpg",
-     "published": "2026-12-08T17:45:00Z"
     }
    ]
   }
@@ -146,18 +146,18 @@
    "me": false
   },
   {
+   "team": "UT Arlington Mavericks",
+   "abbr": "UTA",
+   "w": 7,
+   "l": 5,
+   "me": true
+  },
+  {
    "team": "Abilene Christian Wildcats",
    "abbr": "ACU",
    "w": 7,
    "l": 5,
    "me": false
-  },
-  {
-   "team": "UT Arlington Mavericks",
-   "abbr": "UTA",
-   "w": 6,
-   "l": 5,
-   "me": true
   },
   {
    "team": "North Alabama Lions",
@@ -313,8 +313,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "102-60"
   },
   {
    "wk": "13",
@@ -323,7 +323,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -506,30 +507,65 @@
    "time": "8:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "North Florida Ospreys",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 19 · 6:00 PM ET · College Park Center"
+   ],
+   [
+    "Record",
+    "7-5 · 1st in ASUN by overall record"
+   ],
+   [
+    "Last game",
+    "W 89-82 at South Dakota"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "79.7 points per game (141st of 365)"
+   ],
+   [
+    "Defense",
+    "80.1 points allowed per game (329th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "81.5",
+   "v": "83.2",
    "k": "Points per game",
-   "rank": 114,
+   "rank": 74,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "897 points in 11 games"
+   "d": "999 points in 12 games"
   },
   {
-   "v": "78.0",
+   "v": "76.5",
    "k": "Points allowed per game",
-   "rank": 297,
+   "rank": 277,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "858 allowed"
+   "d": "918 allowed"
   },
   {
-   "v": "+39",
+   "v": "+81",
    "k": "Point differential",
-   "rank": 206,
+   "rank": 152,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T08:42:19Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 3:42 AM ET",
+ "updated": "2026-12-15T19:58:47Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 2:58 PM ET",
  "team": {
   "abbr": "PRES",
   "name": "Presbyterian Blue Hose",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-7",
- "divisionPlace": "7th in Big South by overall record",
- "streak": "W1",
+ "record": "5-7",
+ "divisionPlace": "T-4th in Big South by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Allen University",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-15T17:00:00Z",
-  "dateLabel": "Tue, Dec 15",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Templeton Center",
+  "week": "Game 13",
+  "opponent": "Navy",
+  "opponentRecord": "7-6",
+  "home": false,
+  "kickoffISO": "2026-12-19T19:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Alumni Hall (Navy)",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 73-57 vs. Samford",
-     "body": "Presbyterian beat Samford 73-57 at home (Sat, Dec 12). That puts them at 4-7, 7th in Big South by overall record.",
+     "tag": "new",
+     "title": "Win, 107-65 vs. Allen University",
+     "body": "Presbyterian beat Allen University 107-65 at home (Tue, Dec 15). That puts them at 5-7, T-4th in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Allen University",
-     "body": "Game 12: vs. Allen University, Tue, Dec 15 at 12:00 PM ET, Templeton Center.",
+     "title": "Up next: at Navy",
+     "body": "Game 13: at Navy (7-6), Sat, Dec 19 at 2:00 PM ET, Alumni Hall (Navy).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Women’s Tennis Announces 2027 Spring Schedule",
+     "body": "From the Presbyterian athletics site · Tue, Dec 15.",
+     "sources": [
+      {
+       "name": "Presbyterian athletics",
+       "url": "https://gobluehose.com/news/2026/12/15/womens-tennis-womens-tennis-announces-2027-spring-schedule.aspx"
+      }
+     ],
+     "image": "https://gobluehose.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/26Hayduk1.png",
+     "published": "2026-12-15T19:34:00Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -84,7 +98,7 @@
      "published": "2026-12-14T21:00:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Linger Claims Third Big South Freshman of the Week Award",
      "body": "From the Presbyterian athletics site · Mon, Dec 14.",
@@ -152,20 +166,6 @@
      ],
      "image": "https://gobluehose.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/26Knight1.png",
      "published": "2026-12-11T16:46:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Presbyterian Cruises to 80-40 Win Over Southern Wesleyan",
-     "body": "From the Presbyterian athletics site · Wed, Dec 9.",
-     "sources": [
-      {
-       "name": "Presbyterian athletics",
-       "url": "https://gobluehose.com/news/2026/12/9/womens-basketball-presbyterian-cruises-to-80-40-win-over-southern-wesleyan.aspx"
-      }
-     ],
-     "image": "https://gobluehose.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/26AzjahRee1.png",
-     "published": "2026-12-10T04:05:00Z"
     }
    ]
   }
@@ -202,6 +202,13 @@
    "me": false
   },
   {
+   "team": "Presbyterian Blue Hose",
+   "abbr": "PRES",
+   "w": 5,
+   "l": 7,
+   "me": true
+  },
+  {
    "team": "UNC Asheville Bulldogs",
    "abbr": "UNCA",
    "w": 5,
@@ -214,13 +221,6 @@
    "w": 5,
    "l": 8,
    "me": false
-  },
-  {
-   "team": "Presbyterian Blue Hose",
-   "abbr": "PRES",
-   "w": 4,
-   "l": 7,
-   "me": true
   },
   {
    "team": "Gardner-Webb Runnin' Bulldogs",
@@ -355,8 +355,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "107-65"
   },
   {
    "wk": "13",
@@ -365,7 +365,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -527,30 +528,65 @@
    "time": "2:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Navy Midshipmen",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 19 · 2:00 PM ET · Alumni Hall (Navy)"
+   ],
+   [
+    "Record",
+    "7-6 · T-3rd in Patriot by overall record"
+   ],
+   [
+    "Last game",
+    "W 76-73 at West Florida"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "67.6 points per game (326th of 365)"
+   ],
+   [
+    "Defense",
+    "68.2 points allowed per game (90th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "77.6",
+   "v": "80.1",
    "k": "Points per game",
-   "rank": 178,
+   "rank": 134,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "854 points in 11 games"
+   "d": "961 points in 12 games"
   },
   {
-   "v": "78.1",
+   "v": "77.0",
    "k": "Points allowed per game",
-   "rank": 298,
+   "rank": 281,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "859 allowed"
+   "d": "924 allowed"
   },
   {
-   "v": "-5",
+   "v": "+37",
    "k": "Point differential",
-   "rank": 262,
+   "rank": 213,
    "of": 365,
    "tie": true,
    "lowIsGood": false

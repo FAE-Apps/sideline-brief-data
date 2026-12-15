@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T02:16:46Z",
- "updatedLabel": "Mon, Dec 14, 2026 · 9:16 PM ET",
+ "updated": "2026-12-15T19:58:47Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 2:58 PM ET",
  "team": {
   "abbr": "STO",
   "name": "Stonehill Skyhawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-6",
- "divisionPlace": "5th in NEC by overall record",
- "streak": "W2",
+ "record": "6-6",
+ "divisionPlace": "T-3rd in NEC by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Regis",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-15T16:00:00Z",
-  "dateLabel": "Tue, Dec 15",
-  "timeLabel": "11:00 AM ET",
-  "venue": "Merkert Gymnasium",
+  "week": "Game 13",
+  "opponent": "Massachusetts",
+  "opponentRecord": "5-5",
+  "home": false,
+  "kickoffISO": "2026-12-19T18:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Mullins Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 72-66 at UMass Lowell",
-     "body": "Stonehill beat UMass Lowell 72-66 on the road (Sat, Dec 12). That puts them at 5-6, 5th in NEC by overall record.",
+     "tag": "new",
+     "title": "Win, 100-46 vs. Regis",
+     "body": "Stonehill beat Regis 100-46 at home (Tue, Dec 15). That puts them at 6-6, T-3rd in NEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Regis",
-     "body": "Game 12: vs. Regis, Tue, Dec 15 at 11:00 AM ET, Merkert Gymnasium.",
+     "title": "Up next: at Massachusetts",
+     "body": "Game 13: at Massachusetts (5-5), Sat, Dec 19 at 1:00 PM ET, Mullins Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Mrn's Basktball Extends Win Streak to Three Games with 100-46 Victory over Regis",
+     "body": "EASTON, Mass. (Dec. 15, 2026) – The Stonehill men's basketball team extended its winning streak to three games with a 100-46 win over Regis College on Tuesday morning.",
+     "sources": [
+      {
+       "name": "Stonehill athletics",
+       "url": "https://stonehillskyhawks.com/news/2026/12/15/mens-basketball-mrns-basktball-extends-win-streak-to-three-games-with-100-46-victory-over-regis.aspx"
+      }
+     ],
+     "image": "https://stonehillskyhawks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/IMG_0966.JPG",
+     "published": "2026-12-15T19:30:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "Men's Hoops Hosts Regis College on Education Day Tuesday Morning on NESN",
      "body": "EASTON, Mass. (Dec. 10, 2026) – The Stonehill men's basketball returns to the friendly confines of Merkert Gymnasium to hosts Regis College on Tuesday, December 15 on NESN at 11 a.m.",
@@ -125,18 +139,18 @@
    "me": false
   },
   {
+   "team": "Stonehill Skyhawks",
+   "abbr": "STO",
+   "w": 6,
+   "l": 6,
+   "me": true
+  },
+  {
    "team": "New Haven Chargers",
    "abbr": "NHVN",
    "w": 6,
    "l": 6,
    "me": false
-  },
-  {
-   "team": "Stonehill Skyhawks",
-   "abbr": "STO",
-   "w": 5,
-   "l": 6,
-   "me": true
   },
   {
    "team": "Chicago State Cougars",
@@ -285,8 +299,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "11:00 AM ET",
-   "next": true
+   "result": "W",
+   "score": "100-46"
   },
   {
    "wk": "13",
@@ -295,7 +309,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -447,32 +462,67 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Massachusetts Minutemen",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 19 · 1:00 PM ET · Mullins Center"
+   ],
+   [
+    "Record",
+    "5-5 · 11th in MAC (1-2 conference)"
+   ],
+   [
+    "Last game",
+    "L 71-75 at Kent State"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "69.0 points per game (313th of 365)"
+   ],
+   [
+    "Defense",
+    "68.7 points allowed per game (103rd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "69.2",
+   "v": "71.8",
    "k": "Points per game",
-   "rank": 312,
+   "rank": 287,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "761 points in 11 games"
+   "d": "861 points in 12 games"
   },
   {
-   "v": "73.0",
+   "v": "70.8",
    "k": "Points allowed per game",
-   "rank": 202,
+   "rank": 151,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "803 allowed"
+   "d": "849 allowed"
   },
   {
-   "v": "-42",
+   "v": "+12",
    "k": "Point differential",
-   "rank": 298,
+   "rank": 237,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

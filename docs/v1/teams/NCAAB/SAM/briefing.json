@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T02:16:46Z",
- "updatedLabel": "Mon, Dec 14, 2026 · 9:16 PM ET",
+ "updated": "2026-12-15T19:58:47Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 2:58 PM ET",
  "team": {
   "abbr": "SAM",
   "name": "Samford Bulldogs",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
+ "record": "7-4",
  "divisionPlace": "T-7th in SoCon (0-1 conference)",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Bryan (TN)",
-  "opponentRecord": null,
+  "week": "Game 12",
+  "opponent": "Wofford",
+  "opponentRecord": "6-7",
   "home": true,
-  "kickoffISO": "2026-12-15T17:00:00Z",
-  "dateLabel": "Tue, Dec 15",
-  "timeLabel": "12:00 PM ET",
+  "kickoffISO": "2026-12-19T22:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "5:00 PM ET",
   "venue": "Pete Hanna Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 57-73 at Presbyterian",
-     "body": "Samford lost to Presbyterian 57-73 on the road (Sat, Dec 12). That puts them at 6-4, T-7th in SoCon (0-1 conference).",
+     "tag": "new",
+     "title": "Win, 86-51 vs. Bryan (TN)",
+     "body": "Samford beat Bryan (TN) 86-51 at home (Tue, Dec 15). That puts them at 7-4, T-7th in SoCon (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bryan (TN)",
-     "body": "Game 11: vs. Bryan (TN), Tue, Dec 15 at 12:00 PM ET, Pete Hanna Center.",
+     "title": "Up next: vs. Wofford",
+     "body": "Game 12: vs. Wofford (6-7), Sat, Dec 19 at 5:00 PM ET, Pete Hanna Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -303,8 +303,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 15",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "86-51"
   },
   {
    "wk": "12",
@@ -313,7 +313,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -481,32 +482,67 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Wofford Terriers",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 19 · 5:00 PM ET · Pete Hanna Center"
+   ],
+   [
+    "Record",
+    "6-7 · T-7th in SoCon (0-1 conference)"
+   ],
+   [
+    "Last game",
+    "W 128-41 vs. Virginia-Lynchburg"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "85.4 points per game (42nd of 365)"
+   ],
+   [
+    "Defense",
+    "78.9 points allowed per game (312th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "82.9",
+   "v": "83.2",
    "k": "Points per game",
-   "rank": 85,
+   "rank": 77,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": false,
+   "d": "915 points in 11 games"
+  },
+  {
+   "v": "76.0",
+   "k": "Points allowed per game",
+   "rank": 264,
    "of": 365,
    "tie": true,
-   "lowIsGood": false,
-   "d": "829 points in 10 games"
-  },
-  {
-   "v": "78.5",
-   "k": "Points allowed per game",
-   "rank": 304,
-   "of": 365,
-   "tie": false,
    "lowIsGood": true,
-   "d": "785 allowed"
+   "d": "836 allowed"
   },
   {
-   "v": "+44",
+   "v": "+79",
    "k": "Point differential",
-   "rank": 202,
+   "rank": 157,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],
