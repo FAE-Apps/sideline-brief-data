@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T19:58:47Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 2:58 PM ET",
+ "updated": "2026-12-16T01:43:36Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "MONM",
   "name": "Monmouth Hawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "1-10",
+ "record": "1-11",
  "divisionPlace": "13th in CAA by overall record",
- "streak": "L8",
+ "streak": "L9",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Siena",
-  "opponentRecord": "9-3",
-  "home": true,
-  "kickoffISO": "2026-12-15T22:00:00Z",
-  "dateLabel": "Tue, Dec 15",
-  "timeLabel": "5:00 PM ET",
-  "venue": "OceanFirst Bank Center",
+  "week": "Game 13",
+  "opponent": "Pennsylvania",
+  "opponentRecord": "8-4",
+  "home": false,
+  "kickoffISO": "2026-12-19T18:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "1:00 PM ET",
+  "venue": "The Palestra",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 57-76 at Robert Morris",
-     "body": "Monmouth lost to Robert Morris 57-76 on the road (Sun, Dec 13). That puts them at 1-10, 13th in CAA by overall record.",
+     "tag": "new",
+     "title": "Loss, 77-78 vs. Siena",
+     "body": "Monmouth lost to Siena 77-78 at home (Tue, Dec 15). That puts them at 1-11, 13th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Siena",
-     "body": "Game 12: vs. Siena (9-3), Tue, Dec 15 at 5:00 PM ET, OceanFirst Bank Center.",
+     "title": "Up next: at Pennsylvania",
+     "body": "Game 13: at Pennsylvania (8-4), Sat, Dec 19 at 1:00 PM ET, The Palestra.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -128,7 +128,7 @@
    "team": "Stony Brook Seawolves",
    "abbr": "STBK",
    "w": 9,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
@@ -205,7 +205,7 @@
    "team": "Monmouth Hawks",
    "abbr": "MONM",
    "w": 1,
-   "l": 10,
+   "l": 11,
    "me": true
   }
  ],
@@ -327,8 +327,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "77-78"
   },
   {
    "wk": "13",
@@ -337,7 +337,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -494,19 +495,19 @@
   }
  ],
  "scouting": {
-  "title": "Siena Saints",
+  "title": "Pennsylvania Quakers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 15 · 5:00 PM ET · OceanFirst Bank Center"
+    "Sat, Dec 19 · 1:00 PM ET · The Palestra"
    ],
    [
     "Record",
-    "9-3 · T-1st in Metro (2-0 conference)"
+    "8-4 · T-1st in Ivy by overall record"
    ],
    [
     "Last game",
-    "W 104-72 at UAlbany"
+    "W 82-75 at Lafayette"
    ],
    [
     "Streak",
@@ -514,11 +515,11 @@
    ],
    [
     "Offense",
-    "88.3 points per game (21st of 365)"
+    "81.2 points per game (121st of 365)"
    ],
    [
     "Defense",
-    "84.3 points allowed per game (352nd of 365)"
+    "75.9 points allowed per game (264th of 365)"
    ]
   ],
   "keys": [],
@@ -531,29 +532,29 @@
  },
  "teamStats": [
   {
-   "v": "64.1",
+   "v": "65.2",
    "k": "Points per game",
-   "rank": 348,
+   "rank": 343,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "705 points in 11 games"
+   "d": "782 points in 12 games"
   },
   {
    "v": "77.3",
    "k": "Points allowed per game",
-   "rank": 287,
+   "rank": 290,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "850 allowed"
+   "d": "928 allowed"
   },
   {
-   "v": "-145",
+   "v": "-146",
    "k": "Point differential",
    "rank": 346,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

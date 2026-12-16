@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T19:58:47Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 2:58 PM ET",
+ "updated": "2026-12-16T01:43:36Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "MORE",
   "name": "Morehead State Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-7",
+ "record": "5-7",
  "divisionPlace": "T-2nd in OVC (0-0 conference)",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "North Alabama",
-  "opponentRecord": "6-5",
-  "home": true,
-  "kickoffISO": "2026-12-15T22:00:00Z",
-  "dateLabel": "Tue, Dec 15",
-  "timeLabel": "5:00 PM ET",
-  "venue": "Ellis T. Johnson Arena",
+  "week": "Game 13",
+  "opponent": "No. 25 Tennessee",
+  "opponentRecord": "8-3",
+  "home": false,
+  "kickoffISO": "2026-12-17T01:00:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Food City Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 69-60 vs. Presbyterian",
-     "body": "Morehead State beat Presbyterian 69-60 at home (Sat, Dec 5). That puts them at 4-7, T-2nd in OVC (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 80-69 vs. North Alabama",
+     "body": "Morehead State beat North Alabama 80-69 at home (Tue, Dec 15). That puts them at 5-7, T-2nd in OVC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. North Alabama",
-     "body": "Game 12: vs. North Alabama (6-5), Tue, Dec 15 at 5:00 PM ET, Ellis T. Johnson Arena.",
+     "title": "Up next: at Tennessee",
+     "body": "Game 13: at No. 25 Tennessee (8-3), Wed, Dec 16 at 8:00 PM ET, Food City Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Shaw's Double-Double, Four in Double Digits as Men's Hoops Builds Big Advantage and Tops UNA 80-69",
+     "body": "MOREHEAD, Ky. -- Morehead State men's basketball shot better than 50 percent in the first half, built as much as a 25-point lead, and held off a late North Alabama rally attempt as the Eagles won their second consecutive home game in defeating the Lions 80-69 at Johnson Arena Tuesday night.",
+     "sources": [
+      {
+       "name": "Morehead State athletics",
+       "url": "https://msueagles.com/news/2026/12/15/mens-basketball-mbb-vs-una.aspx"
+      }
+     ],
+     "image": "https://msueagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/MBB_NBama-7.jpg",
+     "published": "2026-12-16T00:14:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://msueagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/mbb-moreheadstate-easternkentucky-102126-28.jpg",
      "published": "2026-11-30T01:54:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Parker Nets 42 Points But Men's Hoops Comes Up Short Against CSU",
-     "body": "MOREHEAD, Ky. -- Morehead State sophomore forward Clayton Parker erupted for a career-high 42 points - the second highest individual total in Division I this season - but the Eagle men's hoops team came up short in an 88-86 setback to Charleston Southern at ETSU's Freedom Hall Saturday night.",
-     "sources": [
-      {
-       "name": "Morehead State athletics",
-       "url": "https://msueagles.com/news/2026/11/28/mens-basketball-parker-nets-42-points-but-mens-hoops-comes-up-short-against-csu.aspx"
-      }
-     ],
-     "image": "https://msueagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/Parker2.jpg",
-     "published": "2026-11-29T02:37:00Z"
     }
    ]
   }
@@ -195,6 +195,13 @@
    "me": false
   },
   {
+   "team": "Morehead State Eagles",
+   "abbr": "MORE",
+   "w": 0,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "Lindenwood Lions",
    "abbr": "LIN",
    "w": 0,
@@ -207,13 +214,6 @@
    "w": 0,
    "l": 0,
    "me": false
-  },
-  {
-   "team": "Morehead State Eagles",
-   "abbr": "MORE",
-   "w": 0,
-   "l": 0,
-   "me": true
   },
   {
    "team": "Southern Indiana Screaming Eagles",
@@ -355,8 +355,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "80-69"
   },
   {
    "wk": "13",
@@ -365,7 +365,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 16",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -532,31 +533,35 @@
   }
  ],
  "scouting": {
-  "title": "North Alabama Lions",
+  "title": "Tennessee Volunteers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 15 · 5:00 PM ET · Ellis T. Johnson Arena"
+    "Wed, Dec 16 · 8:00 PM ET · Food City Center"
    ],
    [
     "Record",
-    "6-5 · 5th in UAC by overall record"
+    "8-3 · T-8th in SEC by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 25 in the AP Top 25"
    ],
    [
     "Last game",
-    "W 118-71 vs. Cumberland (TN)"
+    "L 63-90 at Purdue"
    ],
    [
     "Streak",
-    "W1"
+    "L2"
    ],
    [
     "Offense",
-    "77.7 points per game (175th of 365)"
+    "74.6 points per game (239th of 365)"
    ],
    [
     "Defense",
-    "77.4 points allowed per game (289th of 365)"
+    "67.0 points allowed per game (64th of 365)"
    ]
   ],
   "keys": [],
@@ -569,27 +574,27 @@
  },
  "teamStats": [
   {
-   "v": "75.7",
+   "v": "76.1",
    "k": "Points per game",
-   "rank": 217,
+   "rank": 208,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "833 points in 11 games"
+   "d": "913 points in 12 games"
   },
   {
-   "v": "77.8",
+   "v": "77.1",
    "k": "Points allowed per game",
-   "rank": 298,
+   "rank": 284,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "856 allowed"
+   "d": "925 allowed"
   },
   {
-   "v": "-23",
+   "v": "-12",
    "k": "Point differential",
-   "rank": 282,
+   "rank": 272,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T19:58:47Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 2:58 PM ET",
+ "updated": "2026-12-16T01:43:36Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "STBK",
   "name": "Stony Brook Seawolves",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-2",
+ "record": "9-3",
  "divisionPlace": "2nd in CAA by overall record",
- "streak": "W8",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Ohio State",
-  "opponentRecord": "6-5",
-  "home": false,
-  "kickoffISO": "2026-12-15T23:00:00Z",
-  "dateLabel": "Tue, Dec 15",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Schottenstein Center",
+  "week": "Game 13",
+  "opponent": "New Haven",
+  "opponentRecord": "6-6",
+  "home": true,
+  "kickoffISO": "2026-12-18T23:30:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "6:30 PM ET",
+  "venue": "Stony Brook Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 77-51 vs. La Salle",
-     "body": "Stony Brook beat La Salle 77-51 at home (Sat, Dec 12). That puts them at 9-2, 2nd in CAA by overall record.",
+     "tag": "new",
+     "title": "Loss, 76-99 at Ohio State",
+     "body": "Stony Brook lost to Ohio State 76-99 on the road (Tue, Dec 15). That puts them at 9-3, 2nd in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Ohio State",
-     "body": "Game 12: at Ohio State (6-5), Tue, Dec 15 at 6:00 PM ET, Schottenstein Center.",
+     "title": "Up next: vs. New Haven",
+     "body": "Game 13: vs. New Haven (6-6), Fri, Dec 18 at 6:30 PM ET, Stony Brook Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men’s Basketball Downed by Ohio State",
+     "body": "COLUMBUS, Ohio- Facing their second Big Ten opponent of the season, the Seawolves were unable to pull off the upset on Tuesday as they nearly tied it in the second but were ultimately bested by Ohio State 99-76.",
+     "sources": [
+      {
+       "name": "Stony Brook athletics",
+       "url": "https://stonybrookathletics.com/news/2026/12/15/mens-basketball-downed-by-ohio-state"
+      }
+     ],
+     "image": "https://stonybrookathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/_MG_9362.JPG",
+     "published": "2026-12-16T01:10:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://stonybrookathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/DSC09869.png",
      "published": "2026-12-12T21:40:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Seawolves Extend Win Streak to Seven",
-     "body": "STONY BROOK, N.Y, - The Seawolves secured their longest winning streak since the 2018-19 season on Tuesday when they made it seven in a row with a 95-45 win over SUNY Canton. Likewise, Stony Brook is now 6-0 at home to start the year for the second consecutive season.",
-     "sources": [
-      {
-       "name": "Stony Brook athletics",
-       "url": "https://stonybrookathletics.com/news/2026/12/8/mens-basketball-extends-win-streak-to-seven"
-      }
-     ],
-     "image": "https://stonybrookathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/DSC07297.jpg",
-     "published": "2026-12-09T01:15:00Z"
     }
    ]
   }
@@ -114,7 +114,7 @@
    "team": "Stony Brook Seawolves",
    "abbr": "STBK",
    "w": 9,
-   "l": 2,
+   "l": 3,
    "me": true
   },
   {
@@ -191,7 +191,7 @@
    "team": "Monmouth Hawks",
    "abbr": "MONM",
    "w": 1,
-   "l": 10,
+   "l": 11,
    "me": false
   }
  ],
@@ -313,8 +313,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "76-99"
   },
   {
    "wk": "13",
@@ -323,7 +323,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "6:30 PM ET"
+   "time": "6:30 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -480,31 +481,31 @@
   }
  ],
  "scouting": {
-  "title": "Ohio State Buckeyes",
+  "title": "New Haven Chargers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 15 · 6:00 PM ET · Schottenstein Center"
+    "Fri, Dec 18 · 6:30 PM ET · Stony Brook Arena"
    ],
    [
     "Record",
-    "6-5 · T-6th in Big Ten (1-1 conference)"
+    "6-6 · T-3rd in NEC by overall record"
    ],
    [
     "Last game",
-    "L 85-88 at Notre Dame"
+    "L 60-63 vs. NJIT"
    ],
    [
     "Streak",
-    "L2"
+    "L1"
    ],
    [
     "Offense",
-    "82.3 points per game (98th of 365)"
+    "66.7 points per game (333rd of 365)"
    ],
    [
     "Defense",
-    "73.6 points allowed per game (211th of 365)"
+    "63.4 points allowed per game (23rd of 365)"
    ]
   ],
   "keys": [],
@@ -521,23 +522,23 @@
    "k": "Points per game",
    "rank": 214,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "834 points in 11 games"
+   "d": "910 points in 12 games"
   },
   {
-   "v": "56.2",
+   "v": "59.8",
    "k": "Points allowed per game",
-   "rank": 1,
+   "rank": 4,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "618 allowed"
+   "d": "717 allowed"
   },
   {
-   "v": "+216",
+   "v": "+193",
    "k": "Point differential",
-   "rank": 25,
+   "rank": 32,
    "of": 365,
    "tie": false,
    "lowIsGood": false

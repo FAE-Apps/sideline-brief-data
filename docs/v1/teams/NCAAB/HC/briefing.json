@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T19:58:47Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 2:58 PM ET",
+ "updated": "2026-12-16T01:43:36Z",
+ "updatedLabel": "Tue, Dec 15, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "HC",
   "name": "Holy Cross Crusaders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-9",
- "divisionPlace": "10th in Patriot by overall record",
- "streak": "W1",
+ "record": "3-9",
+ "divisionPlace": "T-9th in Patriot by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Lesley University",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-16T00:00:00Z",
-  "dateLabel": "Tue, Dec 15",
+  "week": "Game 13",
+  "opponent": "No. 23 Texas A&M",
+  "opponentRecord": "10-1",
+  "home": false,
+  "kickoffISO": "2026-12-18T00:00:00Z",
+  "dateLabel": "Thu, Dec 17",
   "timeLabel": "7:00 PM ET",
-  "venue": "Hart Center",
+  "venue": "Reed Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 89-67 vs. Johnson & Wales (RI)",
-     "body": "Holy Cross beat Johnson & Wales (RI) 89-67 at home (Tue, Dec 8). That puts them at 2-9, 10th in Patriot by overall record.",
+     "tag": "new",
+     "title": "Win, 90-42 vs. Lesley University",
+     "body": "Holy Cross beat Lesley University 90-42 at home (Tue, Dec 15). That puts them at 3-9, T-9th in Patriot by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Lesley University",
-     "body": "Game 12: vs. Lesley University, Tue, Dec 15 at 7:00 PM ET, Hart Center.",
+     "title": "Up next: at Texas A&M",
+     "body": "Game 13: at No. 23 Texas A&M (10-1), Thu, Dec 17 at 7:00 PM ET, Reed Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -98,7 +98,7 @@
      "published": "2026-12-15T14:32:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Baker named Hilton Garden Inn Crusader of the Week",
      "body": "From the Holy Cross athletics site · Mon, Dec 14.",
@@ -112,7 +112,7 @@
      "published": "2026-12-14T20:56:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Men’s ice hockey to close out first half with trip to no. 5 Dartmouth",
      "body": "The Holy Cross men's ice hockey team will travel to Hanover, N.H. for a single-game matchup with no. 5 Dartmouth on Tuesday, Dec. 15 at 6:30 p.m. The game will stream live on ESPN+.",
@@ -126,7 +126,7 @@
      "published": "2026-12-14T20:44:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Men’s basketball wraps up home nonconference schedule against Lesley",
      "body": "The Holy Cross men's basketball team begins a three game week on Tuesday, December 15 when they host Lesley at 7 p.m. on Bob Cousy '50 Court in the Hart Center Arena.",
@@ -230,18 +230,18 @@
    "me": false
   },
   {
+   "team": "Holy Cross Crusaders",
+   "abbr": "HC",
+   "w": 3,
+   "l": 9,
+   "me": true
+  },
+  {
    "team": "Bucknell Bison",
    "abbr": "BUCK",
    "w": 3,
    "l": 9,
    "me": false
-  },
-  {
-   "team": "Holy Cross Crusaders",
-   "abbr": "HC",
-   "w": 2,
-   "l": 9,
-   "me": true
   }
  ],
  "schedule": [
@@ -362,8 +362,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "90-42"
   },
   {
    "wk": "13",
@@ -372,7 +372,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Thu, Dec 17",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -531,30 +532,69 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Texas A&M Aggies",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 17 · 7:00 PM ET · Reed Arena"
+   ],
+   [
+    "Record",
+    "10-1 · 4th in SEC by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 23 in the AP Top 25"
+   ],
+   [
+    "Last game",
+    "W 95-90 vs. Florida State"
+   ],
+   [
+    "Streak",
+    "W4"
+   ],
+   [
+    "Offense",
+    "95.1 points per game (4th of 365)"
+   ],
+   [
+    "Defense",
+    "72.5 points allowed per game (191st of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "65.6",
+   "v": "67.7",
    "k": "Points per game",
-   "rank": 339,
+   "rank": 326,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "722 points in 11 games"
+   "d": "812 points in 12 games"
   },
   {
-   "v": "77.5",
+   "v": "74.5",
    "k": "Points allowed per game",
-   "rank": 292,
+   "rank": 234,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "852 allowed"
+   "d": "894 allowed"
   },
   {
-   "v": "-130",
+   "v": "-82",
    "k": "Point differential",
-   "rank": 345,
+   "rank": 323,
    "of": 365,
    "tie": false,
    "lowIsGood": false
