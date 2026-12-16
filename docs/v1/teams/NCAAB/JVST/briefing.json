@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T07:39:08Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 2:39 AM ET",
+ "updated": "2026-12-16T19:17:20Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 2:17 PM ET",
  "team": {
   "abbr": "JVST",
   "name": "Jacksonville State Gamecocks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
- "divisionPlace": "T-7th in CUSA by overall record",
- "streak": "W1",
+ "record": "7-6",
+ "divisionPlace": "7th in CUSA by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Reinhardt",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-16T17:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Pete Mathews Coliseum",
+  "week": "Game 14",
+  "opponent": "Wichita State",
+  "opponentRecord": "10-2",
+  "home": false,
+  "kickoffISO": "2026-12-22T00:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Charles Koch Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 75-72 vs. East Tennessee State",
-     "body": "Jacksonville State beat East Tennessee State 75-72 at home (Sat, Dec 12). That puts them at 6-6, T-7th in CUSA by overall record.",
+     "tag": "new",
+     "title": "Win, 93-50 vs. Reinhardt",
+     "body": "Jacksonville State beat Reinhardt 93-50 at home (Wed, Dec 16). That puts them at 7-6, 7th in CUSA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Reinhardt",
-     "body": "Game 13: vs. Reinhardt, Wed, Dec 16 at 12:00 PM ET, Pete Mathews Coliseum.",
+     "title": "Up next: at Wichita State",
+     "body": "Game 14: at Wichita State (10-2), Mon, Dec 21 at 7:00 PM ET, Charles Koch Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Men's Basketball Welcomes Reinhardt Wednesday Morning for Education Day",
      "body": "JACKSONVILLE, Ala. – Winners of two of its last three home contests, Jax State Men's Basketball has one game left in the four-game homestand before Christmas, and will wrap it up by hosting the Reinhardt Eagles on Wednesday at 11 a.m. for the annual Education Day Game.",
@@ -148,7 +148,7 @@
   {
    "team": "Jacksonville State Gamecocks",
    "abbr": "JVST",
-   "w": 6,
+   "w": 7,
    "l": 6,
    "me": true
   },
@@ -302,8 +302,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 16",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "93-50"
   },
   {
    "wk": "14",
@@ -312,7 +312,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -469,32 +470,67 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Wichita State Shockers",
+  "facts": [
+   [
+    "Game",
+    "Mon, Dec 21 · 7:00 PM ET · Charles Koch Arena"
+   ],
+   [
+    "Record",
+    "10-2 · T-1st in American by overall record"
+   ],
+   [
+    "Last game",
+    "W 102-65 vs. Cameron"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "86.9 points per game (29th of 365)"
+   ],
+   [
+    "Defense",
+    "70.3 points allowed per game (144th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "73.6",
+   "v": "75.1",
    "k": "Points per game",
-   "rank": 253,
+   "rank": 229,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "883 points in 12 games"
+   "d": "976 points in 13 games"
   },
   {
-   "v": "72.8",
+   "v": "71.1",
    "k": "Points allowed per game",
-   "rank": 199,
+   "rank": 160,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "874 allowed"
+   "d": "924 allowed"
   },
   {
-   "v": "+9",
+   "v": "+52",
    "k": "Point differential",
-   "rank": 241,
+   "rank": 196,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T13:34:45Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:34 AM ET",
+ "updated": "2026-12-16T19:17:20Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 2:17 PM ET",
  "team": {
   "abbr": "RICE",
   "name": "Rice Owls",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-3",
- "divisionPlace": "T-4th in American by overall record",
- "streak": "W2",
+ "record": "9-3",
+ "divisionPlace": "T-3rd in American by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "College Of Biblical Studies",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-16T17:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Tudor Fieldhouse",
+  "week": "Game 13",
+  "opponent": "Denver",
+  "opponentRecord": "4-9",
+  "home": false,
+  "kickoffISO": "2026-12-19T20:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "3:00 PM ET",
+  "venue": "Hamilton Gymnasium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 88-59 vs. Nicholls",
-     "body": "Rice beat Nicholls 88-59 at home (Thu, Dec 10). That puts them at 8-3, T-4th in American by overall record.",
+     "tag": "new",
+     "title": "Win, 74-64 vs. College Of Biblical Studies",
+     "body": "Rice beat College Of Biblical Studies 74-64 at home (Wed, Dec 16). That puts them at 9-3, T-3rd in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. College Of Biblical Studies",
-     "body": "Game 12: vs. College Of Biblical Studies, Wed, Dec 16 at 12:00 PM ET, Tudor Fieldhouse.",
+     "title": "Up next: at Denver",
+     "body": "Game 13: at Denver (4-9), Sat, Dec 19 at 3:00 PM ET, Hamilton Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Men’s Basketball Hosts College of Biblical Studies for Annual School House Mania Game",
      "body": "Rice welcomes the College of Biblical Studies for its annual School House Mania game this Wednesday, Dec. 16. Tip-off is scheduled for 11 a.m. CT, and the game will be streamed by ESPN+.",
@@ -96,20 +96,6 @@
      ],
      "image": "https://riceowls.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/EGUAGIE_ETERNITY_8_20261210_MBB_NCAA_NICHOLLS_RICE_MLC_7140.jpg",
      "published": "2026-12-11T05:44:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men’s Basketball Continues Homestand against Nicholls State",
-     "body": "Rice continues its homestand this Thursday, Dec. 10, when it welcomes Nicholls State to Tudor Fieldhouse. Tip-off is scheduled for 7 p.m. CT, and the game will be streamed by ESPN+.",
-     "sources": [
-      {
-       "name": "Rice athletics",
-       "url": "https://riceowls.com/news/2026/12/9/mens-basketball-mens-basketball-continues-homestand-against-nicholls-state"
-      }
-     ],
-     "image": "https://riceowls.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/22/20261122_MBB_vs_Lamar-11__2_.jpg",
-     "published": "2026-12-09T18:15:00Z"
     }
    ]
   }
@@ -132,18 +118,18 @@
    "me": false
   },
   {
+   "team": "Rice Owls",
+   "abbr": "RICE",
+   "w": 9,
+   "l": 3,
+   "me": true
+  },
+  {
    "team": "Tulsa Golden Hurricane",
    "abbr": "TLSA",
    "w": 9,
    "l": 3,
    "me": false
-  },
-  {
-   "team": "Rice Owls",
-   "abbr": "RICE",
-   "w": 8,
-   "l": 3,
-   "me": true
   },
   {
    "team": "South Florida Bulls",
@@ -327,8 +313,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "74-64"
   },
   {
    "wk": "13",
@@ -337,7 +323,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -494,32 +481,67 @@
    "date": "Sun, Mar 7"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Denver Pioneers",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 19 · 3:00 PM ET · Hamilton Gymnasium"
+   ],
+   [
+    "Record",
+    "4-9 · 10th in WCC by overall record"
+   ],
+   [
+    "Last game",
+    "L 78-89 at Utah Tech"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "70.3 points per game (302nd of 365)"
+   ],
+   [
+    "Defense",
+    "72.5 points allowed per game (194th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "83.9",
+   "v": "83.1",
    "k": "Points per game",
-   "rank": 61,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "923 points in 11 games"
-  },
-  {
-   "v": "76.4",
-   "k": "Points allowed per game",
-   "rank": 275,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "840 allowed"
-  },
-  {
-   "v": "+83",
-   "k": "Point differential",
-   "rank": 153,
+   "rank": 82,
    "of": 365,
    "tie": false,
+   "lowIsGood": false,
+   "d": "997 points in 12 games"
+  },
+  {
+   "v": "75.3",
+   "k": "Points allowed per game",
+   "rank": 249,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "904 allowed"
+  },
+  {
+   "v": "+93",
+   "k": "Point differential",
+   "rank": 135,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],
