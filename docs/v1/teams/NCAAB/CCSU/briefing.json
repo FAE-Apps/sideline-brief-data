@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T01:43:36Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 8:43 PM ET",
+ "updated": "2026-12-16T07:39:08Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "CCSU",
   "name": "Central Connecticut Blue Devils",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-5",
- "divisionPlace": "2nd in NEC by overall record",
- "streak": "L1",
+ "record": "6-6",
+ "divisionPlace": "T-2nd in NEC by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "VCU",
-  "opponentRecord": "8-2",
+  "week": "Game 13",
+  "opponent": "Fordham",
+  "opponentRecord": "11-2",
   "home": false,
-  "kickoffISO": "2026-12-16T00:00:00Z",
-  "dateLabel": "Tue, Dec 15",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Siegel Center",
+  "kickoffISO": "2026-12-20T19:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Rose Hill Gym",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 53-69 at Loyola Maryland",
-     "body": "Central Connecticut lost to Loyola Maryland 53-69 on the road (Sun, Dec 13). That puts them at 6-5, 2nd in NEC by overall record.",
+     "tag": "new",
+     "title": "Loss, 38-67 at VCU",
+     "body": "Central Connecticut lost to VCU 38-67 on the road (Tue, Dec 15). That puts them at 6-6, T-2nd in NEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at VCU",
-     "body": "Game 12: at VCU (8-2), Tue, Dec 15 at 7:00 PM ET, Siegel Center.",
+     "title": "Up next: at Fordham",
+     "body": "Game 13: at Fordham (11-2), Sun, Dec 20 at 2:00 PM ET, Rose Hill Gym.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -64,18 +64,18 @@
    "me": false
   },
   {
-   "team": "Central Connecticut Blue Devils",
-   "abbr": "CCSU",
-   "w": 6,
-   "l": 5,
-   "me": true
-  },
-  {
    "team": "Mercyhurst Lakers",
    "abbr": "MERC",
    "w": 7,
    "l": 7,
    "me": false
+  },
+  {
+   "team": "Central Connecticut Blue Devils",
+   "abbr": "CCSU",
+   "w": 6,
+   "l": 6,
+   "me": true
   },
   {
    "team": "Stonehill Skyhawks",
@@ -238,8 +238,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "38-67"
   },
   {
    "wk": "13",
@@ -248,7 +248,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -390,31 +391,31 @@
   }
  ],
  "scouting": {
-  "title": "VCU Rams",
+  "title": "Fordham Rams",
   "facts": [
    [
     "Game",
-    "Tue, Dec 15 · 7:00 PM ET · Siegel Center"
+    "Sun, Dec 20 · 2:00 PM ET · Rose Hill Gym"
    ],
    [
     "Record",
-    "8-2 · T-6th in A-10 by overall record"
+    "11-2 · 1st in A-10 by overall record"
    ],
    [
     "Last game",
-    "W 82-71 vs. Florida Atlantic"
+    "W 77-60 vs. Bryant"
    ],
    [
     "Streak",
-    "W5"
+    "W6"
    ],
    [
     "Offense",
-    "83.8 points per game (61st of 365)"
+    "78.5 points per game (159th of 365)"
    ],
    [
     "Defense",
-    "70.7 points allowed per game (148th of 365)"
+    "66.2 points allowed per game (53rd of 365)"
    ]
   ],
   "keys": [],
@@ -427,27 +428,27 @@
  },
  "teamStats": [
   {
-   "v": "67.9",
+   "v": "65.4",
    "k": "Points per game",
-   "rank": 324,
+   "rank": 340,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "747 points in 11 games"
+   "d": "785 points in 12 games"
   },
   {
-   "v": "67.3",
+   "v": "67.2",
    "k": "Points allowed per game",
-   "rank": 71,
+   "rank": 67,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "740 allowed"
+   "d": "807 allowed"
   },
   {
-   "v": "+7",
+   "v": "-22",
    "k": "Point differential",
-   "rank": 247,
+   "rank": 277,
    "of": 365,
    "tie": true,
    "lowIsGood": false

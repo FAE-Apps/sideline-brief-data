@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T01:43:36Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 8:43 PM ET",
+ "updated": "2026-12-16T07:39:08Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "YSU",
   "name": "Youngstown State Penguins",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-5",
+ "record": "6-6",
  "divisionPlace": "T-1st in Horizon (2-0 conference)",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "No. 20 Ole Miss",
-  "opponentRecord": "9-1",
-  "home": false,
-  "kickoffISO": "2026-12-16T00:00:00Z",
-  "dateLabel": "Tue, Dec 15",
-  "timeLabel": "7:00 PM ET",
-  "venue": "The Sandy and John Black Pavilion at Ole Miss",
+  "week": "Game 13",
+  "opponent": "Penn State-Shenango",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-18T16:00:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "11:00 AM ET",
+  "venue": "Beeghly Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 67-76 at South Carolina",
-     "body": "Youngstown State lost to South Carolina 67-76 on the road (Sat, Dec 12). That puts them at 6-5, T-1st in Horizon (2-0 conference).",
+     "tag": "new",
+     "title": "Loss, 64-94 at Ole Miss",
+     "body": "Youngstown State lost to No. 20 Ole Miss 64-94 on the road (Tue, Dec 15). That puts them at 6-6, T-1st in Horizon (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Ole Miss",
-     "body": "Game 12: at No. 20 Ole Miss (9-1), Tue, Dec 15 at 7:00 PM ET, The Sandy and John Black Pavilion at Ole Miss.",
+     "title": "Up next: vs. Penn State-Shenango",
+     "body": "Game 13: vs. Penn State-Shenango, Fri, Dec 18 at 11:00 AM ET, Beeghly Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men’s Basketball Falls to Ole Miss",
+     "body": "The Youngstown State men's basketball team made 11 3-pointers and four players scored in double figures but suffered a 94-64 set back to No. 20 Ole Miss on Tuesday evening at the Sandra and John Black Pavilion at Ole Miss.",
+     "sources": [
+      {
+       "name": "Youngstown State athletics",
+       "url": "https://ysusports.com/news/2026/12/15/mens-basketball-mens-basketball-falls-to-ole-miss"
+      }
+     ],
+     "image": "https://ysusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/aekins-OM-recap_Nnh0U.jpg",
+     "published": "2026-12-16T03:24:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -306,8 +320,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "64-94"
   },
   {
    "wk": "13",
@@ -316,7 +330,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "11:00 AM ET"
+   "time": "11:00 AM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -489,71 +504,32 @@
    "time": "2:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Ole Miss Rebels",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 15 · 7:00 PM ET · The Sandy and John Black Pavilion at Ole Miss"
-   ],
-   [
-    "Record",
-    "9-1 · T-5th in SEC by overall record"
-   ],
-   [
-    "Ranking",
-    "No. 20 in the AP Top 25"
-   ],
-   [
-    "Last game",
-    "W 85-58 vs. UL Monroe"
-   ],
-   [
-    "Streak",
-    "W3"
-   ],
-   [
-    "Offense",
-    "83.6 points per game (69th of 365)"
-   ],
-   [
-    "Defense",
-    "61.5 points allowed per game (12th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "72.8",
+   "v": "72.1",
    "k": "Points per game",
-   "rank": 266,
+   "rank": 280,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "801 points in 11 games"
+   "d": "865 points in 12 games"
   },
   {
-   "v": "75.5",
+   "v": "77.1",
    "k": "Points allowed per game",
-   "rank": 253,
+   "rank": 284,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "831 allowed"
+   "d": "925 allowed"
   },
   {
-   "v": "-30",
+   "v": "-60",
    "k": "Point differential",
-   "rank": 290,
+   "rank": 310,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

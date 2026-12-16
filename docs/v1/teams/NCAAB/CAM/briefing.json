@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T01:43:36Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 8:43 PM ET",
+ "updated": "2026-12-16T07:39:08Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "CAM",
   "name": "Campbell Fighting Camels",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-6",
- "divisionPlace": "T-8th in CAA by overall record",
- "streak": "W1",
+ "record": "5-7",
+ "divisionPlace": "T-9th in CAA by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "No. 6 Duke",
-  "opponentRecord": "8-2",
+  "week": "Game 13",
+  "opponent": "East Carolina",
+  "opponentRecord": "5-7",
   "home": false,
-  "kickoffISO": "2026-12-16T00:00:00Z",
-  "dateLabel": "Tue, Dec 15",
+  "kickoffISO": "2026-12-19T00:00:00Z",
+  "dateLabel": "Fri, Dec 18",
   "timeLabel": "7:00 PM ET",
-  "venue": "Cameron Indoor Stadium",
+  "venue": "Minges Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 75-71 at Gardner-Webb",
-     "body": "Campbell beat Gardner-Webb 75-71 on the road (Sat, Dec 12). That puts them at 5-6, T-8th in CAA by overall record.",
+     "tag": "new",
+     "title": "Loss, 69-80 at Duke",
+     "body": "Campbell lost to No. 6 Duke 69-80 on the road (Tue, Dec 15). That puts them at 5-7, T-9th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Duke",
-     "body": "Game 12: at No. 6 Duke (8-2), Tue, Dec 15 at 7:00 PM ET, Cameron Indoor Stadium.",
+     "title": "Up next: at East Carolina",
+     "body": "Game 13: at East Carolina (5-7), Fri, Dec 18 at 7:00 PM ET, Minges Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Camels fall close at No. 6 Duke",
+     "body": "Good looks, 0-8 from three to start",
+     "sources": [
+      {
+       "name": "Campbell athletics",
+       "url": "https://gocamels.com/news/2026/12/15/mens-basketball-camels-fall-close-at-no-6-duke.aspx"
+      }
+     ],
+     "image": "https://gocamels.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/InglemonDukeCover.jpg",
+     "published": "2026-12-16T02:57:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -163,15 +177,8 @@
    "team": "Drexel Dragons",
    "abbr": "DREX",
    "w": 5,
-   "l": 5,
-   "me": false
-  },
-  {
-   "team": "Campbell Fighting Camels",
-   "abbr": "CAM",
-   "w": 5,
    "l": 6,
-   "me": true
+   "me": false
   },
   {
    "team": "Elon Phoenix",
@@ -186,6 +193,13 @@
    "w": 5,
    "l": 7,
    "me": false
+  },
+  {
+   "team": "Campbell Fighting Camels",
+   "abbr": "CAM",
+   "w": 5,
+   "l": 7,
+   "me": true
   },
   {
    "team": "Hofstra Pride",
@@ -327,8 +341,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "69-80"
   },
   {
    "wk": "13",
@@ -337,7 +351,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -494,35 +509,31 @@
   }
  ],
  "scouting": {
-  "title": "Duke Blue Devils",
+  "title": "East Carolina Pirates",
   "facts": [
    [
     "Game",
-    "Tue, Dec 15 · 7:00 PM ET · Cameron Indoor Stadium"
+    "Fri, Dec 18 · 7:00 PM ET · Minges Coliseum"
    ],
    [
     "Record",
-    "8-2 · T-5th in ACC by overall record"
-   ],
-   [
-    "Ranking",
-    "No. 6 in the AP Top 25"
+    "5-7 · T-12th in American by overall record"
    ],
    [
     "Last game",
-    "W 74-63 vs. Georgia"
+    "L 62-89 at App State"
    ],
    [
     "Streak",
-    "W5"
+    "L2"
    ],
    [
     "Offense",
-    "81.9 points per game (108th of 365)"
+    "74.8 points per game (233rd of 365)"
    ],
    [
     "Defense",
-    "63.6 points allowed per game (26th of 365)"
+    "72.7 points allowed per game (196th of 365)"
    ]
   ],
   "keys": [],
@@ -535,27 +546,27 @@
  },
  "teamStats": [
   {
-   "v": "74.0",
+   "v": "73.6",
    "k": "Points per game",
-   "rank": 250,
+   "rank": 253,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "814 points in 11 games"
+   "d": "883 points in 12 games"
   },
   {
-   "v": "76.4",
+   "v": "76.7",
    "k": "Points allowed per game",
-   "rank": 275,
+   "rank": 278,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "840 allowed"
+   "d": "920 allowed"
   },
   {
-   "v": "-26",
+   "v": "-37",
    "k": "Point differential",
-   "rank": 285,
+   "rank": 293,
    "of": 365,
    "tie": true,
    "lowIsGood": false

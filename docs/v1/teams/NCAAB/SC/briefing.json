@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T01:43:36Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 8:43 PM ET",
+ "updated": "2026-12-16T07:39:08Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "SC",
   "name": "South Carolina Gamecocks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-1",
- "divisionPlace": "T-5th in SEC by overall record",
- "streak": "W4",
+ "record": "9-2",
+ "divisionPlace": "T-6th in SEC by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Clemson",
-  "opponentRecord": "5-6",
-  "home": true,
-  "kickoffISO": "2026-12-16T02:00:00Z",
-  "dateLabel": "Tue, Dec 15",
-  "timeLabel": "9:00 PM ET",
-  "venue": "Colonial Life Arena",
+  "week": "Game 12",
+  "opponent": "Maryland",
+  "opponentRecord": "6-6",
+  "home": false,
+  "kickoffISO": "2026-12-19T18:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "1:00 PM ET",
+  "venue": "CFG Bank Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 76-67 vs. Youngstown State",
-     "body": "South Carolina beat Youngstown State 76-67 at home (Sat, Dec 12). That puts them at 9-1, T-5th in SEC by overall record.",
+     "tag": "new",
+     "title": "Loss, 57-66 vs. Clemson",
+     "body": "South Carolina lost to Clemson 57-66 at home (Tue, Dec 15). That puts them at 9-2, T-6th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Clemson",
-     "body": "Game 11: vs. Clemson (5-6), Tue, Dec 15 at 9:00 PM ET, Colonial Life Arena.",
+     "title": "Up next: at Maryland",
+     "body": "Game 12: at Maryland (6-6), Sat, Dec 19 at 1:00 PM ET, CFG Bank Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -194,16 +194,9 @@
    "me": false
   },
   {
-   "team": "South Carolina Gamecocks",
-   "abbr": "SC",
-   "w": 9,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Ole Miss Rebels",
    "abbr": "MISS",
-   "w": 9,
+   "w": 10,
    "l": 1,
    "me": false
   },
@@ -212,6 +205,20 @@
    "abbr": "FLA",
    "w": 9,
    "l": 2,
+   "me": false
+  },
+  {
+   "team": "South Carolina Gamecocks",
+   "abbr": "SC",
+   "w": 9,
+   "l": 2,
+   "me": true
+  },
+  {
+   "team": "Auburn Tigers",
+   "abbr": "AUB",
+   "w": 8,
+   "l": 3,
    "me": false
   },
   {
@@ -243,10 +250,10 @@
    "me": false
   },
   {
-   "team": "Auburn Tigers",
-   "abbr": "AUB",
-   "w": 7,
-   "l": 3,
+   "team": "Mississippi State Bulldogs",
+   "abbr": "MSST",
+   "w": 8,
+   "l": 4,
    "me": false
   },
   {
@@ -266,13 +273,6 @@
   {
    "team": "Missouri Tigers",
    "abbr": "MIZ",
-   "w": 7,
-   "l": 4,
-   "me": false
-  },
-  {
-   "team": "Mississippi State Bulldogs",
-   "abbr": "MSST",
    "w": 7,
    "l": 4,
    "me": false
@@ -386,8 +386,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 15",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "57-66"
   },
   {
    "wk": "12",
@@ -396,7 +396,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -580,31 +581,31 @@
   }
  ],
  "scouting": {
-  "title": "Clemson Tigers",
+  "title": "Maryland Terrapins",
   "facts": [
    [
     "Game",
-    "Tue, Dec 15 · 9:00 PM ET · Colonial Life Arena"
+    "Sat, Dec 19 · 1:00 PM ET · CFG Bank Arena"
    ],
    [
     "Record",
-    "5-6 · 18th in ACC by overall record"
+    "6-6 · T-6th in Big Ten (1-1 conference)"
    ],
    [
     "Last game",
-    "L 53-69 at TCU"
+    "W 95-51 vs. Morgan State"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "72.0 points per game (283rd of 365)"
+    "79.7 points per game (142nd of 365)"
    ],
    [
     "Defense",
-    "69.6 points allowed per game (125th of 365)"
+    "70.8 points allowed per game (153rd of 365)"
    ]
   ],
   "keys": [],
@@ -617,27 +618,27 @@
  },
  "teamStats": [
   {
-   "v": "75.6",
+   "v": "73.9",
    "k": "Points per game",
-   "rank": 221,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "756 points in 10 games"
-  },
-  {
-   "v": "63.4",
-   "k": "Points allowed per game",
-   "rank": 22,
+   "rank": 249,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "634 allowed"
+   "lowIsGood": false,
+   "d": "813 points in 11 games"
   },
   {
-   "v": "+122",
+   "v": "63.6",
+   "k": "Points allowed per game",
+   "rank": 26,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "700 allowed"
+  },
+  {
+   "v": "+113",
    "k": "Point differential",
-   "rank": 102,
+   "rank": 115,
    "of": 365,
    "tie": true,
    "lowIsGood": false

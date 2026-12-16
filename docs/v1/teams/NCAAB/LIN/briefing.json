@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T01:43:36Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 8:43 PM ET",
+ "updated": "2026-12-16T07:39:08Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "LIN",
   "name": "Lindenwood Lions",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-7",
+ "record": "6-7",
  "divisionPlace": "T-2nd in OVC (0-0 conference)",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Westminster (MO)",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-16T00:00:00Z",
-  "dateLabel": "Tue, Dec 15",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Hyland Arena",
+  "week": "Game 14",
+  "opponent": "Kansas City",
+  "opponentRecord": "7-7",
+  "home": false,
+  "kickoffISO": "2026-12-19T20:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "3:00 PM ET",
+  "venue": "Swinney Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 67-61 vs. Northern Illinois",
-     "body": "Lindenwood beat Northern Illinois 67-61 at home (Sat, Dec 12). That puts them at 5-7, T-2nd in OVC (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 104-48 vs. Westminster (MO)",
+     "body": "Lindenwood beat Westminster (MO) 104-48 at home (Tue, Dec 15). That puts them at 6-7, T-2nd in OVC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Westminster (MO)",
-     "body": "Game 13: vs. Westminster (MO), Tue, Dec 15 at 7:00 PM ET, Hyland Arena.",
+     "title": "Up next: at Kansas City",
+     "body": "Game 14: at Kansas City (7-7), Sat, Dec 19 at 3:00 PM ET, Swinney Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men's Basketball Wins Third Straight Game With 104-48 Win Over Westminster College",
+     "body": "The Lindenwood Men's Basketball team (6-7, 0-0 OVC) picked up their third straight victory on Tuesday night, defeating Westminster College by a final score of 104-48.",
+     "sources": [
+      {
+       "name": "Lindenwood athletics",
+       "url": "https://lindenwoodlions.com/news/2026/12/15/mens-basketball-wins-third-straight-game-with-104-48-win-over-westminster-college.aspx"
+      }
+     ],
+     "image": "https://lindenwoodlions.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/LUMBBvsWMUniv-bburnsSP-17-1920x1080.jpg",
+     "published": "2026-12-16T02:26:00Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -124,20 +138,6 @@
      ],
      "image": "https://lindenwoodlions.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/3C4A4271-1920x1080.jpg",
      "published": "2026-12-11T19:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Six Score In Double Figures As Men's Basketball Powers Past Mission University On Tuesday",
-     "body": "The Lindenwood Men's Basketball team (4-7, 0-0 OVC) powered past Mission University on Tuesday night at home, earning a 109-60 victory over the Patriots.",
-     "sources": [
-      {
-       "name": "Lindenwood athletics",
-       "url": "https://lindenwoodlions.com/news/2026/12/8/six-score-in-double-figures-as-mens-basketball-powers-past-mission-university-on-tuesday.aspx"
-      }
-     ],
-     "image": "https://lindenwoodlions.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/IMG_0099-1920x1080.jpg",
-     "published": "2026-12-09T02:35:00Z"
     }
    ]
   }
@@ -167,18 +167,18 @@
    "me": false
   },
   {
-   "team": "Morehead State Eagles",
-   "abbr": "MORE",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Lindenwood Lions",
    "abbr": "LIN",
    "w": 0,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "Morehead State Eagles",
+   "abbr": "MORE",
+   "w": 0,
+   "l": 0,
+   "me": false
   },
   {
    "team": "Southeast Missouri State Redhawks",
@@ -337,8 +337,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 15",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "104-48"
   },
   {
    "wk": "14",
@@ -347,7 +347,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -502,30 +503,65 @@
    "time": "4:30 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Kansas City Roos",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 19 · 3:00 PM ET · Swinney Center"
+   ],
+   [
+    "Record",
+    "7-7 · 5th in Summit by overall record"
+   ],
+   [
+    "Last game",
+    "L 66-67 at Southeast Missouri State"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "76.4 points per game (201st of 365)"
+   ],
+   [
+    "Defense",
+    "72.6 points allowed per game (195th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "78.2",
+   "v": "80.2",
    "k": "Points per game",
-   "rank": 165,
+   "rank": 135,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "938 points in 12 games"
+   "d": "1042 points in 13 games"
   },
   {
-   "v": "69.0",
+   "v": "67.4",
    "k": "Points allowed per game",
-   "rank": 110,
+   "rank": 69,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "828 allowed"
+   "d": "876 allowed"
   },
   {
-   "v": "+110",
+   "v": "+166",
    "k": "Point differential",
-   "rank": 115,
+   "rank": 63,
    "of": 365,
    "tie": false,
    "lowIsGood": false

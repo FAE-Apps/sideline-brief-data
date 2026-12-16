@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T01:43:36Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 8:43 PM ET",
+ "updated": "2026-12-16T07:39:08Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "DAY",
   "name": "Dayton Flyers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-6",
+ "record": "6-6",
  "divisionPlace": "14th in A-10 by overall record",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "UT Rio Grande Valley",
-  "opponentRecord": "6-4",
-  "home": true,
-  "kickoffISO": "2026-12-16T00:00:00Z",
-  "dateLabel": "Tue, Dec 15",
-  "timeLabel": "7:00 PM ET",
-  "venue": "UD Arena",
+  "week": "Game 13",
+  "opponent": "Liberty",
+  "opponentRecord": "7-4",
+  "home": false,
+  "kickoffISO": "2026-12-19T23:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Liberty Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 77-81 vs. South Florida",
-     "body": "Dayton lost to South Florida 77-81 at home (Sat, Dec 12). That puts them at 5-6, 14th in A-10 by overall record.",
+     "tag": "new",
+     "title": "Win, 67-55 vs. UT Rio Grande Valley",
+     "body": "Dayton beat UT Rio Grande Valley 67-55 at home (Tue, Dec 15). That puts them at 6-6, 14th in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. UT Rio Grande Valley",
-     "body": "Game 12: vs. UT Rio Grande Valley (6-4), Tue, Dec 15 at 7:00 PM ET, UD Arena.",
+     "title": "Up next: at Liberty",
+     "body": "Game 13: at Liberty (7-4), Sat, Dec 19 at 6:00 PM ET, Liberty Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men’s Hoops Pulls Out 67-55 Comeback Win Over UTRGV",
+     "body": "The University of Dayton men's basketball team erased a halftime deficit with a 21-0 run in the second half to down UT Rio Grande Valley 67-55 on Tuesday night at UD Arena.",
+     "sources": [
+      {
+       "name": "Dayton athletics",
+       "url": "https://daytonflyers.com/news/2026/12/15/mens-basketball-mens-hoops-pulls-out-67-55-comeback-win-over-utrgv.aspx"
+      }
+     ],
+     "image": "https://daytonflyers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/DSC00891.jpg",
+     "published": "2026-12-16T02:19:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -125,6 +139,13 @@
    "me": false
   },
   {
+   "team": "VCU Rams",
+   "abbr": "VCU",
+   "w": 9,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "George Mason Patriots",
    "abbr": "GMU",
    "w": 9,
@@ -139,13 +160,6 @@
    "me": false
   },
   {
-   "team": "VCU Rams",
-   "abbr": "VCU",
-   "w": 8,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "Saint Joseph's Hawks",
    "abbr": "JOES",
    "w": 8,
@@ -153,17 +167,24 @@
    "me": false
   },
   {
-   "team": "Duquesne Dukes",
-   "abbr": "DUQ",
+   "team": "St. Bonaventure Bonnies",
+   "abbr": "SBU",
    "w": 8,
    "l": 3,
    "me": false
   },
   {
-   "team": "St. Bonaventure Bonnies",
-   "abbr": "SBU",
+   "team": "Saint Louis Billikens",
+   "abbr": "SLU",
    "w": 8,
-   "l": 3,
+   "l": 4,
+   "me": false
+  },
+  {
+   "team": "Duquesne Dukes",
+   "abbr": "DUQ",
+   "w": 8,
+   "l": 4,
    "me": false
   },
   {
@@ -181,13 +202,6 @@
    "me": false
   },
   {
-   "team": "Saint Louis Billikens",
-   "abbr": "SLU",
-   "w": 7,
-   "l": 4,
-   "me": false
-  },
-  {
    "team": "La Salle Explorers",
    "abbr": "LAS",
    "w": 7,
@@ -197,7 +211,7 @@
   {
    "team": "Dayton Flyers",
    "abbr": "DAY",
-   "w": 5,
+   "w": 6,
    "l": 6,
    "me": true
   }
@@ -320,8 +334,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "67-55"
   },
   {
    "wk": "13",
@@ -330,7 +344,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -487,31 +502,31 @@
   }
  ],
  "scouting": {
-  "title": "UT Rio Grande Valley Vaqueros",
+  "title": "Liberty Flames",
   "facts": [
    [
     "Game",
-    "Tue, Dec 15 · 7:00 PM ET · UD Arena"
+    "Sat, Dec 19 · 6:00 PM ET · Liberty Arena"
    ],
    [
     "Record",
-    "6-4 · T-1st in Southland (2-0 conference)"
+    "7-4 · T-3rd in CUSA by overall record"
    ],
    [
     "Last game",
-    "L 51-57 at Texas State"
+    "W 118-47 vs. Kentucky Christian"
    ],
    [
     "Streak",
-    "L1"
+    "W2"
    ],
    [
     "Offense",
-    "75.0 points per game (230th of 365)"
+    "84.3 points per game (55th of 365)"
    ],
    [
     "Defense",
-    "68.5 points allowed per game (99th of 365)"
+    "68.6 points allowed per game (105th of 365)"
    ]
   ],
   "keys": [],
@@ -524,27 +539,27 @@
  },
  "teamStats": [
   {
-   "v": "77.7",
+   "v": "76.8",
    "k": "Points per game",
-   "rank": 175,
+   "rank": 192,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "855 points in 11 games"
+   "d": "922 points in 12 games"
   },
   {
-   "v": "73.6",
+   "v": "72.1",
    "k": "Points allowed per game",
-   "rank": 211,
+   "rank": 183,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "810 allowed"
+   "d": "865 allowed"
   },
   {
-   "v": "+45",
+   "v": "+57",
    "k": "Point differential",
-   "rank": 202,
+   "rank": 188,
    "of": 365,
    "tie": true,
    "lowIsGood": false

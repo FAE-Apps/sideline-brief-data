@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T01:43:36Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 8:43 PM ET",
+ "updated": "2026-12-16T07:39:08Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "MILW",
   "name": "Milwaukee Panthers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-10",
+ "record": "2-11",
  "divisionPlace": "T-9th in Horizon (0-2 conference)",
- "streak": "L8",
+ "streak": "L9",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Little Rock",
-  "opponentRecord": "4-7",
+  "week": "Game 14",
+  "opponent": "No. 8 Vanderbilt",
+  "opponentRecord": "11-0",
   "home": false,
-  "kickoffISO": "2026-12-16T01:00:00Z",
-  "dateLabel": "Tue, Dec 15",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Jack Stephens Center",
+  "kickoffISO": "2026-12-21T22:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Memorial Gymnasium (TN)",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 68-74 vs. UIC",
-     "body": "Milwaukee lost to UIC 68-74 at home (Sat, Dec 12). That puts them at 2-10, T-9th in Horizon (0-2 conference).",
+     "tag": "new",
+     "title": "Loss, 69-84 at Little Rock",
+     "body": "Milwaukee lost to Little Rock 69-84 on the road (Tue, Dec 15). That puts them at 2-11, T-9th in Horizon (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Little Rock",
-     "body": "Game 13: at Little Rock (4-7), Tue, Dec 15 at 8:00 PM ET, Jack Stephens Center.",
+     "title": "Up next: at Vanderbilt",
+     "body": "Game 14: at No. 8 Vanderbilt (11-0), Mon, Dec 21 at 5:00 PM ET, Memorial Gymnasium (TN).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Little Rock Responds To Hold Off Milwaukee Comeback Effort",
+     "body": "LITTLE ROCK, Ark. – The Milwaukee men's basketball team put together a second-half push to get within six points, but Little Rock answered down the stretch to hand it an 84-69 setback Tuesday evening at the Jack Stephens Center.",
+     "sources": [
+      {
+       "name": "Milwaukee athletics",
+       "url": "https://mkepanthers.com/news/2026/12/15/mens-basketball-little-rock-responds-to-hold-off-milwaukee-comeback-effort.aspx"
+      }
+     ],
+     "image": "https://mkepanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/MBB_postgame_LR.JPG",
+     "published": "2026-12-16T04:32:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -110,20 +124,6 @@
      ],
      "image": "https://mkepanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/20261203-MKE-MBB-vs-Wright-BM-0221.jpg",
      "published": "2026-12-10T21:45:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Strong First Half Not Enough For Milwaukee Against Jackrabbits",
-     "body": "BROOKINGS, S.D. – The Milwaukee men's basketball team held a halftime lead and was in front by as many as 10 points early in the second half, but South Dakota State rallied after the break to hand it an 84-76 setback Tuesday evening at First Bank & Trust Arena.",
-     "sources": [
-      {
-       "name": "Milwaukee athletics",
-       "url": "https://mkepanthers.com/news/2026/12/8/mens-basketball-strong-first-half-not-enough-for-milwaukee-against-jackrabbits.aspx"
-      }
-     ],
-     "image": "https://mkepanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/MBB_postgame_SDSU.png",
-     "published": "2026-12-09T04:51:00Z"
     }
    ]
   }
@@ -344,8 +344,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 15",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "69-84"
   },
   {
    "wk": "14",
@@ -354,7 +354,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -517,31 +518,35 @@
   }
  ],
  "scouting": {
-  "title": "Little Rock Trojans",
+  "title": "Vanderbilt Commodores",
   "facts": [
    [
     "Game",
-    "Tue, Dec 15 · 8:00 PM ET · Jack Stephens Center"
+    "Mon, Dec 21 · 5:00 PM ET · Memorial Gymnasium (TN)"
    ],
    [
     "Record",
-    "4-7 · T-8th in UAC by overall record"
+    "11-0 · T-1st in SEC by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 8 in the AP Top 25"
    ],
    [
     "Last game",
-    "L 93-99 vs. Southern Illinois"
+    "W 109-59 vs. West Georgia"
    ],
    [
     "Streak",
-    "L3"
+    "W11"
    ],
    [
     "Offense",
-    "78.9 points per game (152nd of 365)"
+    "90.9 points per game (10th of 365)"
    ],
    [
     "Defense",
-    "79.8 points allowed per game (324th of 365)"
+    "62.1 points allowed per game (14th of 365)"
    ]
   ],
   "keys": [],
@@ -554,29 +559,29 @@
  },
  "teamStats": [
   {
-   "v": "72.5",
+   "v": "72.2",
    "k": "Points per game",
-   "rank": 271,
+   "rank": 276,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "870 points in 12 games"
+   "d": "939 points in 13 games"
   },
   {
-   "v": "81.2",
+   "v": "81.4",
    "k": "Points allowed per game",
-   "rank": 338,
+   "rank": 339,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "974 allowed"
+   "d": "1058 allowed"
   },
   {
-   "v": "-104",
+   "v": "-119",
    "k": "Point differential",
    "rank": 337,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

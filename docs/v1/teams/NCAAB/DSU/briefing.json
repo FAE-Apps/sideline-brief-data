@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T01:43:36Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 8:43 PM ET",
+ "updated": "2026-12-16T07:39:08Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "DSU",
   "name": "Delaware State Hornets",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-7",
+ "record": "5-8",
  "divisionPlace": "2nd in MEAC by overall record",
- "streak": "W2",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "No. 16 UConn",
-  "opponentRecord": "7-3",
-  "home": false,
-  "kickoffISO": "2026-12-16T00:00:00Z",
-  "dateLabel": "Tue, Dec 15",
-  "timeLabel": "7:00 PM ET",
-  "venue": "XL Center",
+  "week": "Game 14",
+  "opponent": "Franklin Pierce",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-19T18:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Memorial Hall (DE)",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 91-80 vs. Longwood",
-     "body": "Delaware State beat Longwood 91-80 at home (Sat, Dec 12). That puts them at 5-7, 2nd in MEAC by overall record.",
+     "tag": "new",
+     "title": "Loss, 54-97 at UConn",
+     "body": "Delaware State lost to No. 16 UConn 54-97 on the road (Tue, Dec 15). That puts them at 5-8, 2nd in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at UConn",
-     "body": "Game 13: at No. 16 UConn (7-3), Tue, Dec 15 at 7:00 PM ET, XL Center.",
+     "title": "Up next: vs. Franklin Pierce",
+     "body": "Game 14: vs. Franklin Pierce, Sat, Dec 19 at 1:00 PM ET, Memorial Hall (DE).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -124,20 +124,6 @@
      ],
      "image": "https://dsuhornets.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/IMG_0320.jpg",
      "published": "2026-12-10T00:58:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Delaware State shoots 56.2 percent from deep, knocks off Binghamton 74-57",
-     "body": "From the Delaware State athletics site · Tue, Dec 8.",
-     "sources": [
-      {
-       "name": "Delaware State athletics",
-       "url": "https://dsuhornets.com/news/2026/12/8/mens-basketball-delaware-state-shoots-56-2-percent-from-deep-knocks-off-binghamton-74-57.aspx"
-      }
-     ],
-     "image": "https://dsuhornets.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/IMG_0318.jpg",
-     "published": "2026-12-09T03:58:00Z"
     }
    ]
   }
@@ -156,21 +142,21 @@
    "team": "Delaware State Hornets",
    "abbr": "DSU",
    "w": 5,
-   "l": 7,
+   "l": 8,
    "me": true
-  },
-  {
-   "team": "Morgan State Bears",
-   "abbr": "MORG",
-   "w": 4,
-   "l": 7,
-   "me": false
   },
   {
    "team": "South Carolina State Bulldogs",
    "abbr": "SCST",
    "w": 4,
    "l": 7,
+   "me": false
+  },
+  {
+   "team": "Morgan State Bears",
+   "abbr": "MORG",
+   "w": 4,
+   "l": 8,
    "me": false
   },
   {
@@ -181,17 +167,17 @@
    "me": false
   },
   {
-   "team": "North Carolina Central Eagles",
-   "abbr": "NCCU",
+   "team": "Coppin State Eagles",
+   "abbr": "COPP",
    "w": 3,
    "l": 10,
    "me": false
   },
   {
-   "team": "Coppin State Eagles",
-   "abbr": "COPP",
+   "team": "North Carolina Central Eagles",
+   "abbr": "NCCU",
    "w": 3,
-   "l": 10,
+   "l": 11,
    "me": false
   },
   {
@@ -330,8 +316,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 15",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "54-97"
   },
   {
    "wk": "14",
@@ -340,7 +326,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -470,71 +457,32 @@
    "date": "Thu, Mar 4"
   }
  ],
- "scouting": {
-  "title": "UConn Huskies",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 15 · 7:00 PM ET · XL Center"
-   ],
-   [
-    "Record",
-    "7-3 · T-2nd in Big East (0-0 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 16 in the AP Top 25"
-   ],
-   [
-    "Last game",
-    "W 84-77 vs. Kansas"
-   ],
-   [
-    "Streak",
-    "W2"
-   ],
-   [
-    "Offense",
-    "82.1 points per game (101st of 365)"
-   ],
-   [
-    "Defense",
-    "66.0 points allowed per game (51st of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "73.9",
+   "v": "72.4",
    "k": "Points per game",
-   "rank": 253,
+   "rank": 270,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "887 points in 12 games"
+   "d": "941 points in 13 games"
   },
   {
-   "v": "72.2",
+   "v": "74.1",
    "k": "Points allowed per game",
-   "rank": 182,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "866 allowed"
-  },
-  {
-   "v": "+21",
-   "k": "Point differential",
-   "rank": 228,
+   "rank": 220,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "963 allowed"
+  },
+  {
+   "v": "-22",
+   "k": "Point differential",
+   "rank": 277,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

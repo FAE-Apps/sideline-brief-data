@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T01:43:36Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 8:43 PM ET",
+ "updated": "2026-12-16T07:39:08Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "EVAN",
   "name": "Evansville Purple Aces",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
- "divisionPlace": "T-2nd in MVC (0-0 conference)",
- "streak": "W4",
+ "record": "7-5",
+ "divisionPlace": "T-3rd in MVC (0-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Drake",
-  "opponentRecord": "6-5",
-  "home": true,
-  "kickoffISO": "2026-12-16T01:00:00Z",
-  "dateLabel": "Tue, Dec 15",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Ford Center",
+  "week": "Game 13",
+  "opponent": "Valparaiso",
+  "opponentRecord": "7-4",
+  "home": false,
+  "kickoffISO": "2026-12-23T02:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "9:00 PM ET",
+  "venue": "Athletics-Recreation Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 105-62 vs. Brescia",
-     "body": "Evansville beat Brescia 105-62 at home (Fri, Dec 11). That puts them at 7-4, T-2nd in MVC (0-0 conference).",
+     "tag": "new",
+     "title": "Loss, 74-79 vs. Drake",
+     "body": "Evansville lost to Drake 74-79 at home (Tue, Dec 15). That puts them at 7-5, T-3rd in MVC (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Drake",
-     "body": "Game 12: vs. Drake (6-5), Tue, Dec 15 at 8:00 PM ET, Ford Center.",
+     "title": "Up next: at Valparaiso",
+     "body": "Game 13: at Valparaiso (7-4), Tue, Dec 22 at 9:00 PM ET, Athletics-Recreation Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men’s basketball drops MVC opener to Drake",
+     "body": "After trailing by as many as 12 points in the first half, Drake rallied to take a 79-74 win over the University of Evansville men's basketball team in Tuesday's Missouri Valley Conference opener at the Ford Center.",
+     "sources": [
+      {
+       "name": "Evansville athletics",
+       "url": "https://gopurpleaces.com/news/2026/12/15/mens-basketball-mens-basketball-drops-mvc-opener-to-drake.aspx"
+      }
+     ],
+     "image": "https://gopurpleaces.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/AJ.png",
+     "published": "2026-12-16T03:40:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -96,20 +110,6 @@
      ],
      "image": "https://gopurpleaces.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/Luke-web.png",
      "published": "2026-12-10T20:32:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Bryce Quinet scores 26 points in road win at Ball State",
-     "body": "Bryce Quinet scored a game-high 26 points to pace the University of Evansville men's basketball team to a 76-67 victory over Ball State on Tuesday evening inside Worthen Arena. It marked the first road win for UE over the Cardinals since Nov. 24, 2007.",
-     "sources": [
-      {
-       "name": "Evansville athletics",
-       "url": "https://gopurpleaces.com/news/2026/12/8/mens-basketball-bryce-quinet-scores-26-points-in-road-win-at-ball-state.aspx"
-      }
-     ],
-     "image": "https://gopurpleaces.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/Bryce.png",
-     "published": "2026-12-09T02:23:00Z"
     }
    ]
   }
@@ -120,6 +120,13 @@
   {
    "team": "UIC Flames",
    "abbr": "UIC",
+   "w": 2,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Drake Bulldogs",
+   "abbr": "DRKE",
    "w": 1,
    "l": 0,
    "me": false
@@ -146,13 +153,6 @@
    "me": false
   },
   {
-   "team": "Evansville Purple Aces",
-   "abbr": "EVAN",
-   "w": 0,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "Illinois State Redbirds",
    "abbr": "ILST",
    "w": 0,
@@ -160,11 +160,11 @@
    "me": false
   },
   {
-   "team": "Drake Bulldogs",
-   "abbr": "DRKE",
+   "team": "Evansville Purple Aces",
+   "abbr": "EVAN",
    "w": 0,
-   "l": 0,
-   "me": false
+   "l": 1,
+   "me": true
   },
   {
    "team": "Southern Illinois Salukis",
@@ -174,17 +174,17 @@
    "me": false
   },
   {
-   "team": "Indiana State Sycamores",
-   "abbr": "INST",
+   "team": "Northern Iowa Panthers",
+   "abbr": "UNI",
    "w": 0,
    "l": 0,
    "me": false
   },
   {
-   "team": "Northern Iowa Panthers",
-   "abbr": "UNI",
+   "team": "Indiana State Sycamores",
+   "abbr": "INST",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -313,8 +313,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "74-79"
   },
   {
    "wk": "13",
@@ -323,7 +323,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -472,31 +473,31 @@
   }
  ],
  "scouting": {
-  "title": "Drake Bulldogs",
+  "title": "Valparaiso Beacons",
   "facts": [
    [
     "Game",
-    "Tue, Dec 15 · 8:00 PM ET · Ford Center"
+    "Tue, Dec 22 · 9:00 PM ET · Athletics-Recreation Center"
    ],
    [
     "Record",
-    "6-5 · T-2nd in MVC (0-0 conference)"
+    "7-4 · T-3rd in MVC (0-1 conference)"
    ],
    [
     "Last game",
-    "W 85-67 vs. North Carolina Central"
+    "W 87-57 vs. Chicago State"
    ],
    [
     "Streak",
-    "W1"
+    "W2"
    ],
    [
     "Offense",
-    "76.3 points per game (202nd of 365)"
+    "82.5 points per game (91st of 365)"
    ],
    [
     "Defense",
-    "70.2 points allowed per game (142nd of 365)"
+    "69.5 points allowed per game (126th of 365)"
    ]
   ],
   "keys": [],
@@ -509,29 +510,29 @@
  },
  "teamStats": [
   {
-   "v": "77.9",
+   "v": "77.6",
    "k": "Points per game",
-   "rank": 172,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "857 points in 11 games"
-  },
-  {
-   "v": "73.2",
-   "k": "Points allowed per game",
-   "rank": 203,
+   "rank": 177,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "805 allowed"
+   "lowIsGood": false,
+   "d": "931 points in 12 games"
   },
   {
-   "v": "+52",
-   "k": "Point differential",
-   "rank": 194,
+   "v": "73.7",
+   "k": "Points allowed per game",
+   "rank": 213,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "884 allowed"
+  },
+  {
+   "v": "+47",
+   "k": "Point differential",
+   "rank": 201,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

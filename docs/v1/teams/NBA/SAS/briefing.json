@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T01:43:36Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 8:43 PM ET",
+ "updated": "2026-12-16T07:39:08Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "SAS",
   "name": "San Antonio Spurs",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "21-6",
+ "record": "22-6",
  "divisionPlace": "1st in the Western Conference",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 28",
-  "opponent": "Cavaliers",
+  "week": "Game 29",
+  "opponent": "Raptors",
   "opponentRecord": "10-15",
   "home": false,
-  "kickoffISO": "2026-12-16T01:00:00Z",
-  "dateLabel": "Tue, Dec 15",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2026-12-17T00:30:00Z",
+  "dateLabel": "Wed, Dec 16",
+  "timeLabel": "7:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 111-106 vs. Clippers",
-     "body": "The Spurs beat the Clippers 111-106 at home (Sun, Dec 13). They are 21-6, 1st in the Western Conference.",
+     "tag": "new",
+     "title": "Win, 117-113 at Cavaliers",
+     "body": "The Spurs beat the Cavaliers 117-113 on the road (Tue, Dec 15). They are 22-6, 1st in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Cavaliers",
-     "body": "Game 28: at the Cavaliers (10-15), Tue, Dec 15 at 8:00 PM ET.",
+     "title": "Up next: at Raptors",
+     "body": "Game 29: at the Raptors (10-15), Wed, Dec 16 at 7:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -59,7 +59,7 @@
   {
    "team": "San Antonio Spurs",
    "abbr": "SAS",
-   "w": 21,
+   "w": 22,
    "l": 6,
    "me": true
   },
@@ -92,13 +92,6 @@
    "me": false
   },
   {
-   "team": "Portland Trail Blazers",
-   "abbr": "POR",
-   "w": 15,
-   "l": 10,
-   "me": false
-  },
-  {
    "team": "Dallas Mavericks",
    "abbr": "DAL",
    "w": 14,
@@ -108,8 +101,15 @@
   {
    "team": "Denver Nuggets",
    "abbr": "DEN",
-   "w": 13,
+   "w": 14,
    "l": 10,
+   "me": false
+  },
+  {
+   "team": "Portland Trail Blazers",
+   "abbr": "POR",
+   "w": 15,
+   "l": 11,
    "me": false
   },
   {
@@ -440,8 +440,8 @@
    "label": "Gm 28",
    "labelSpoken": "Game 28",
    "date": "Tue, Dec 15",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "117-113"
   },
   {
    "wk": "29",
@@ -450,7 +450,8 @@
    "label": "Gm 29",
    "labelSpoken": "Game 29",
    "date": "Wed, Dec 16",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "30",
@@ -940,11 +941,11 @@
   }
  ],
  "scouting": {
-  "title": "Cleveland Cavaliers",
+  "title": "Toronto Raptors",
   "facts": [
    [
     "Game",
-    "Tue, Dec 15 · 8:00 PM ET"
+    "Wed, Dec 16 · 7:30 PM ET"
    ],
    [
     "Record",
@@ -952,19 +953,19 @@
    ],
    [
     "Last game",
-    "L 106-116 vs. Warriors"
+    "L 99-110 at Hornets"
    ],
    [
     "Streak",
-    "L3"
+    "L2"
    ],
    [
     "Offense",
-    "114.9 points per game (8th of 30)"
+    "112.7 points per game (17th of 30)"
    ],
    [
     "Defense",
-    "117.9 points allowed per game (26th of 30)"
+    "111.9 points allowed per game (14th of 30)"
    ]
   ],
   "keys": [],
@@ -981,21 +982,21 @@
    "k": "Points per game",
    "rank": 5,
    "of": 30,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "3131 points in 27 games"
+   "d": "3248 points in 28 games"
   },
   {
-   "v": "106.3",
+   "v": "106.5",
    "k": "Points allowed per game",
-   "rank": 2,
+   "rank": 4,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2869 allowed"
+   "d": "2982 allowed"
   },
   {
-   "v": "+262",
+   "v": "+266",
    "k": "Point differential",
    "rank": 1,
    "of": 30,

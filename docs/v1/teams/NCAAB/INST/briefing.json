@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-15T19:58:47Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 2:58 PM ET",
+ "updated": "2026-12-16T07:39:08Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "INST",
   "name": "Indiana State Sycamores",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-6",
- "divisionPlace": "T-2nd in MVC (0-0 conference)",
- "streak": "L2",
+ "record": "5-7",
+ "divisionPlace": "T-3rd in MVC (0-1 conference)",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "UIC",
-  "opponentRecord": "8-3",
-  "home": false,
-  "kickoffISO": "2026-12-16T00:00:00Z",
-  "dateLabel": "Tue, Dec 15",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Credit Union 1 Arena",
+  "week": "Game 13",
+  "opponent": "Murray State",
+  "opponentRecord": "11-1",
+  "home": true,
+  "kickoffISO": "2026-12-19T18:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Hulman Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 65-79 at Oregon",
-     "body": "Indiana State lost to Oregon 65-79 on the road (Sat, Dec 12). That puts them at 5-6, T-2nd in MVC (0-0 conference).",
+     "tag": "new",
+     "title": "Loss, 64-79 at UIC",
+     "body": "Indiana State lost to UIC 64-79 on the road (Tue, Dec 15). That puts them at 5-7, T-3rd in MVC (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at UIC",
-     "body": "Game 12: at UIC (8-3), Tue, Dec 15 at 7:00 PM ET, Credit Union 1 Arena.",
+     "title": "Up next: vs. Murray State",
+     "body": "Game 13: vs. Murray State (11-1), Sat, Dec 19 at 1:00 PM ET, Hulman Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Sycamores nearly overcome double-digit deficit in falling at UIC to open Valley play",
+     "body": "CHICAGO, Ill. – The Sycamores nearly overcame an early second-half double-digit deficit on Tuesday night inside the Credit Union 1 Arena, but Indiana State was not able to keep the pressure on UIC late as the Sycamores fell to the host Flames, 79-64.",
+     "sources": [
+      {
+       "name": "Indiana State athletics",
+       "url": "https://gosycamores.com/news/2026/12/15/basketball-sycamores-nearly-overcome-double-digit-deficit-in-falling-at-uic-to-open-valley-play.aspx"
+      }
+     ],
+     "image": "https://gosycamores.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/DSC00841.jpg",
+     "published": "2026-12-16T02:30:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -106,6 +120,13 @@
   {
    "team": "UIC Flames",
    "abbr": "UIC",
+   "w": 2,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Drake Bulldogs",
+   "abbr": "DRKE",
    "w": 1,
    "l": 0,
    "me": false
@@ -132,13 +153,6 @@
    "me": false
   },
   {
-   "team": "Evansville Purple Aces",
-   "abbr": "EVAN",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Illinois State Redbirds",
    "abbr": "ILST",
    "w": 0,
@@ -146,10 +160,10 @@
    "me": false
   },
   {
-   "team": "Drake Bulldogs",
-   "abbr": "DRKE",
+   "team": "Evansville Purple Aces",
+   "abbr": "EVAN",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -160,18 +174,18 @@
    "me": false
   },
   {
-   "team": "Indiana State Sycamores",
-   "abbr": "INST",
-   "w": 0,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "Northern Iowa Panthers",
    "abbr": "UNI",
    "w": 0,
    "l": 0,
    "me": false
+  },
+  {
+   "team": "Indiana State Sycamores",
+   "abbr": "INST",
+   "w": 0,
+   "l": 1,
+   "me": true
   },
   {
    "team": "Bradley Braves",
@@ -299,8 +313,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "64-79"
   },
   {
    "wk": "13",
@@ -309,7 +323,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -466,31 +481,31 @@
   }
  ],
  "scouting": {
-  "title": "UIC Flames",
+  "title": "Murray State Racers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 15 · 7:00 PM ET · Credit Union 1 Arena"
+    "Sat, Dec 19 · 1:00 PM ET · Hulman Center"
    ],
    [
     "Record",
-    "8-3 · 1st in MVC (1-0 conference)"
+    "11-1 · T-3rd in MVC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 74-68 at Milwaukee"
+    "W 83-65 vs. Santa Clara"
    ],
    [
     "Streak",
-    "W4"
+    "W6"
    ],
    [
     "Offense",
-    "79.3 points per game (147th of 365)"
+    "87.8 points per game (22nd of 365)"
    ],
    [
     "Defense",
-    "63.7 points allowed per game (28th of 365)"
+    "68.0 points allowed per game (82nd of 365)"
    ]
   ],
   "keys": [],
@@ -503,27 +518,27 @@
  },
  "teamStats": [
   {
-   "v": "74.7",
+   "v": "73.8",
    "k": "Points per game",
-   "rank": 236,
+   "rank": 251,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "822 points in 11 games"
+   "d": "886 points in 12 games"
   },
   {
-   "v": "66.7",
+   "v": "67.8",
    "k": "Points allowed per game",
-   "rank": 58,
+   "rank": 76,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "734 allowed"
+   "d": "813 allowed"
   },
   {
-   "v": "+88",
+   "v": "+73",
    "k": "Point differential",
-   "rank": 137,
+   "rank": 169,
    "of": 365,
    "tie": true,
    "lowIsGood": false

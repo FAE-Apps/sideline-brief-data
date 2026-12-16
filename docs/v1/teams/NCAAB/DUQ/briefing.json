@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T01:43:36Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 8:43 PM ET",
+ "updated": "2026-12-16T07:39:08Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "DUQ",
   "name": "Duquesne Dukes",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-3",
- "divisionPlace": "T-8th in A-10 by overall record",
- "streak": "W2",
+ "record": "8-4",
+ "divisionPlace": "T-9th in A-10 by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Delaware",
-  "opponentRecord": "7-4",
+  "week": "Game 13",
+  "opponent": "Niagara",
+  "opponentRecord": "5-6",
   "home": true,
-  "kickoffISO": "2026-12-16T00:00:00Z",
-  "dateLabel": "Tue, Dec 15",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-20T19:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "2:00 PM ET",
   "venue": "UPMC Cooper Fieldhouse",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 85-67 vs. Canisius",
-     "body": "Duquesne beat Canisius 85-67 at home (Sat, Dec 12). That puts them at 8-3, T-8th in A-10 by overall record.",
+     "tag": "new",
+     "title": "Loss, 68-71 vs. Delaware",
+     "body": "Duquesne lost to Delaware 68-71 at home (Tue, Dec 15). That puts them at 8-4, T-9th in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Delaware",
-     "body": "Game 12: vs. Delaware (7-4), Tue, Dec 15 at 7:00 PM ET, UPMC Cooper Fieldhouse.",
+     "title": "Up next: vs. Niagara",
+     "body": "Game 13: vs. Niagara (5-6), Sun, Dec 20 at 2:00 PM ET, UPMC Cooper Fieldhouse.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Duquesne Drops First Home Game of Season",
+     "body": "Pittsburgh, Pa. – Dec. 15, 2026 – The Duquesne University men's basketball continued a five-game homestand at UPMC Cooper Fieldhouse Tuesday, falling for the first time at home during the 2026-27 season, 71-68, to Delaware. The Dukes dipped to 8-4 (.667) overall with the setback.",
+     "sources": [
+      {
+       "name": "Duquesne athletics",
+       "url": "https://goduquesne.com/news/2026/12/15/mens-basketball-duquesne-drops-first-home-game-of-season"
+      }
+     ],
+     "image": "https://goduquesne.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/DUQ_Jake_DiMichele.jpg",
+     "published": "2026-12-16T03:30:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -153,6 +167,13 @@
    "me": false
   },
   {
+   "team": "VCU Rams",
+   "abbr": "VCU",
+   "w": 9,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "George Mason Patriots",
    "abbr": "GMU",
    "w": 9,
@@ -167,13 +188,6 @@
    "me": false
   },
   {
-   "team": "VCU Rams",
-   "abbr": "VCU",
-   "w": 8,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "Saint Joseph's Hawks",
    "abbr": "JOES",
    "w": 8,
@@ -181,18 +195,25 @@
    "me": false
   },
   {
-   "team": "Duquesne Dukes",
-   "abbr": "DUQ",
-   "w": 8,
-   "l": 3,
-   "me": true
-  },
-  {
    "team": "St. Bonaventure Bonnies",
    "abbr": "SBU",
    "w": 8,
    "l": 3,
    "me": false
+  },
+  {
+   "team": "Saint Louis Billikens",
+   "abbr": "SLU",
+   "w": 8,
+   "l": 4,
+   "me": false
+  },
+  {
+   "team": "Duquesne Dukes",
+   "abbr": "DUQ",
+   "w": 8,
+   "l": 4,
+   "me": true
   },
   {
    "team": "Richmond Spiders",
@@ -209,13 +230,6 @@
    "me": false
   },
   {
-   "team": "Saint Louis Billikens",
-   "abbr": "SLU",
-   "w": 7,
-   "l": 4,
-   "me": false
-  },
-  {
    "team": "La Salle Explorers",
    "abbr": "LAS",
    "w": 7,
@@ -225,7 +239,7 @@
   {
    "team": "Dayton Flyers",
    "abbr": "DAY",
-   "w": 5,
+   "w": 6,
    "l": 6,
    "me": false
   }
@@ -348,8 +362,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "68-71"
   },
   {
    "wk": "13",
@@ -358,7 +372,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -515,31 +530,31 @@
   }
  ],
  "scouting": {
-  "title": "Delaware Blue Hens",
+  "title": "Niagara Purple Eagles",
   "facts": [
    [
     "Game",
-    "Tue, Dec 15 · 7:00 PM ET · UPMC Cooper Fieldhouse"
+    "Sun, Dec 20 · 2:00 PM ET · UPMC Cooper Fieldhouse"
    ],
    [
     "Record",
-    "7-4 · T-2nd in CUSA by overall record"
+    "5-6 · T-1st in Metro (2-0 conference)"
    ],
    [
     "Last game",
-    "W 84-69 vs. William & Mary"
+    "W 96-70 vs. Mansfield"
    ],
    [
     "Streak",
-    "W3"
+    "W4"
    ],
    [
     "Offense",
-    "76.4 points per game (198th of 365)"
+    "72.9 points per game (262nd of 365)"
    ],
    [
     "Defense",
-    "65.9 points allowed per game (50th of 365)"
+    "79.4 points allowed per game (319th of 365)"
    ]
   ],
   "keys": [],
@@ -552,27 +567,27 @@
  },
  "teamStats": [
   {
-   "v": "72.3",
+   "v": "71.9",
    "k": "Points per game",
-   "rank": 274,
+   "rank": 284,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "795 points in 11 games"
+   "d": "863 points in 12 games"
   },
   {
-   "v": "65.4",
+   "v": "65.8",
    "k": "Points allowed per game",
-   "rank": 42,
+   "rank": 50,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "719 allowed"
+   "d": "790 allowed"
   },
   {
-   "v": "+76",
+   "v": "+73",
    "k": "Point differential",
-   "rank": 161,
+   "rank": 169,
    "of": 365,
    "tie": true,
    "lowIsGood": false

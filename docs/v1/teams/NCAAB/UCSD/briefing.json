@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T01:43:36Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 8:43 PM ET",
+ "updated": "2026-12-16T07:39:08Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "UCSD",
   "name": "UC San Diego Tritons",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-5",
+ "record": "5-6",
  "divisionPlace": "T-9th in Big West (0-2 conference)",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "St. Thomas-Minnesota",
-  "opponentRecord": "8-7",
+  "week": "Game 12",
+  "opponent": "San José State",
+  "opponentRecord": "7-4",
   "home": false,
-  "kickoffISO": "2026-12-16T01:00:00Z",
-  "dateLabel": "Tue, Dec 15",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Lee & Penny Anderson Arena",
+  "kickoffISO": "2026-12-23T00:30:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "7:30 PM ET",
+  "venue": "Provident Credit Union Event Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 91-57 vs. Stanton",
-     "body": "UC San Diego beat Stanton 91-57 at home (Sat, Dec 12). That puts them at 5-5, T-9th in Big West (0-2 conference).",
+     "tag": "new",
+     "title": "Loss, 63-81 at St. Thomas-Minnesota",
+     "body": "UC San Diego lost to St. Thomas-Minnesota 63-81 on the road (Tue, Dec 15). That puts them at 5-6, T-9th in Big West (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at St. Thomas-Minnesota",
-     "body": "Game 11: at St. Thomas-Minnesota (8-7), Tue, Dec 15 at 8:00 PM ET, Lee & Penny Anderson Arena.",
+     "title": "Up next: at San José State",
+     "body": "Game 12: at San José State (7-4), Tue, Dec 22 at 7:30 PM ET, Provident Credit Union Event Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Sharpshooting Tommies Too Much for Tritons",
+     "body": "Making his second straight start, UC San Diego guard Kayde Dotson scored a season-high 25 points – 22 after halftime – but host St. Thomas buried 16 three-pointers, and the Tommies earned an 81-63 win over the Tritons Tuesday night inside Lee & Penny Anderson Arena.",
+     "sources": [
+      {
+       "name": "UC San Diego athletics",
+       "url": "https://ucsdtritons.com/news/2026/12/15/mens-basketball-sharpshooting-tommies-too-much-for-tritons.aspx"
+      }
+     ],
+     "image": "https://ucsdtritons.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/9548.jpg",
+     "published": "2026-12-16T03:16:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -310,8 +324,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 15",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "63-81"
   },
   {
    "wk": "12",
@@ -320,7 +334,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 22",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -498,19 +513,19 @@
   }
  ],
  "scouting": {
-  "title": "St. Thomas-Minnesota Tommies",
+  "title": "San José State Spartans",
   "facts": [
    [
     "Game",
-    "Tue, Dec 15 · 8:00 PM ET · Lee & Penny Anderson Arena"
+    "Tue, Dec 22 · 7:30 PM ET · Provident Credit Union Event Center"
    ],
    [
     "Record",
-    "8-7 · 4th in Summit by overall record"
+    "7-4 · T-7th in Mountain West by overall record"
    ],
    [
     "Last game",
-    "W 96-84 vs. Arkansas State"
+    "W 82-71 vs. Southern Utah"
    ],
    [
     "Streak",
@@ -518,11 +533,11 @@
    ],
    [
     "Offense",
-    "83.7 points per game (65th of 365)"
+    "79.7 points per game (140th of 365)"
    ],
    [
     "Defense",
-    "74.2 points allowed per game (225th of 365)"
+    "75.5 points allowed per game (254th of 365)"
    ]
   ],
   "keys": [],
@@ -535,27 +550,27 @@
  },
  "teamStats": [
   {
-   "v": "81.2",
+   "v": "79.5",
    "k": "Points per game",
-   "rank": 123,
+   "rank": 145,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "812 points in 10 games"
+   "d": "875 points in 11 games"
   },
   {
-   "v": "82.4",
+   "v": "82.3",
    "k": "Points allowed per game",
-   "rank": 346,
+   "rank": 344,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "824 allowed"
+   "d": "905 allowed"
   },
   {
-   "v": "-12",
+   "v": "-30",
    "k": "Point differential",
-   "rank": 272,
+   "rank": 284,
    "of": 365,
    "tie": true,
    "lowIsGood": false

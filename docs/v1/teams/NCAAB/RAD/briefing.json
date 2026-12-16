@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T01:43:36Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 8:43 PM ET",
+ "updated": "2026-12-16T07:39:08Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "RAD",
   "name": "Radford Highlanders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-7",
- "divisionPlace": "T-4th in Big South by overall record",
- "streak": "L2",
+ "record": "6-7",
+ "divisionPlace": "4th in Big South by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Bluefield University",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-16T00:00:00Z",
-  "dateLabel": "Tue, Dec 15",
-  "timeLabel": "7:00 PM ET",
-  "venue": "The Dedmon Center",
+  "week": "Game 14",
+  "opponent": "UNC Wilmington",
+  "opponentRecord": "11-1",
+  "home": false,
+  "kickoffISO": "2026-12-19T19:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Trask Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 48-86 at Virginia Tech",
-     "body": "Radford lost to Virginia Tech 48-86 on the road (Sun, Dec 13). That puts them at 5-7, T-4th in Big South by overall record.",
+     "tag": "new",
+     "title": "Win, 93-43 vs. Bluefield University",
+     "body": "Radford beat Bluefield University 93-43 at home (Tue, Dec 15). That puts them at 6-7, 4th in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bluefield University",
-     "body": "Game 13: vs. Bluefield University, Tue, Dec 15 at 7:00 PM ET, The Dedmon Center.",
+     "title": "Up next: at UNC Wilmington",
+     "body": "Game 14: at UNC Wilmington (11-1), Sat, Dec 19 at 2:00 PM ET, Trask Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Defense Smothers Bluefield in 93-43 Victory",
+     "body": "RADFORD, Va. – The Radford men's basketball program used a strong defensive effort Tuesday night to earn a dominant 93-43 victory over Bluefield.",
+     "sources": [
+      {
+       "name": "Radford athletics",
+       "url": "https://radfordathletics.com/news/2026/12/15/mens-basketball-defense-smothers-bluefield-in-93-43-victory"
+      }
+     ],
+     "image": "https://radfordathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/Radford_MBB_vs_Bluefield_124686.jpg",
+     "published": "2026-12-16T02:30:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -106,7 +120,7 @@
   {
    "team": "High Point Panthers",
    "abbr": "HPU",
-   "w": 12,
+   "w": 13,
    "l": 0,
    "me": false
   },
@@ -127,7 +141,7 @@
   {
    "team": "Radford Highlanders",
    "abbr": "RAD",
-   "w": 5,
+   "w": 6,
    "l": 7,
    "me": true
   },
@@ -156,7 +170,7 @@
    "team": "Gardner-Webb Runnin' Bulldogs",
    "abbr": "GWEB",
    "w": 3,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
@@ -295,8 +309,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 15",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "93-43"
   },
   {
    "wk": "14",
@@ -305,7 +319,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -459,32 +474,67 @@
    "time": "7:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "UNC Wilmington Seahawks",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 19 · 2:00 PM ET · Trask Coliseum"
+   ],
+   [
+    "Record",
+    "11-1 · 1st in CAA by overall record"
+   ],
+   [
+    "Last game",
+    "W 78-68 at Georgia Southern"
+   ],
+   [
+    "Streak",
+    "W7"
+   ],
+   [
+    "Offense",
+    "88.4 points per game (20th of 365)"
+   ],
+   [
+    "Defense",
+    "74.3 points allowed per game (229th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "75.9",
+   "v": "77.2",
    "k": "Points per game",
-   "rank": 212,
+   "rank": 185,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "911 points in 12 games"
+   "d": "1004 points in 13 games"
   },
   {
-   "v": "71.1",
+   "v": "68.9",
    "k": "Points allowed per game",
-   "rank": 160,
+   "rank": 113,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "853 allowed"
+   "d": "896 allowed"
   },
   {
-   "v": "+58",
+   "v": "+108",
    "k": "Point differential",
-   "rank": 188,
+   "rank": 118,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

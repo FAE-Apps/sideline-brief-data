@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T01:43:36Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 8:43 PM ET",
+ "updated": "2026-12-16T07:39:08Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "DREX",
   "name": "Drexel Dragons",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-5",
- "divisionPlace": "7th in CAA by overall record",
- "streak": "W1",
+ "record": "5-6",
+ "divisionPlace": "T-7th in CAA by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Pittsburgh",
-  "opponentRecord": "10-1",
-  "home": false,
-  "kickoffISO": "2026-12-16T00:00:00Z",
-  "dateLabel": "Tue, Dec 15",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Petersen Events Center",
+  "week": "Game 12",
+  "opponent": "UAlbany",
+  "opponentRecord": "4-9",
+  "home": true,
+  "kickoffISO": "2026-12-19T21:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Daskalakis Athletic Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 62-50 at NJIT",
-     "body": "Drexel beat NJIT 62-50 on the road (Sun, Dec 13). That puts them at 5-5, 7th in CAA by overall record.",
+     "tag": "new",
+     "title": "Loss, 67-93 at Pittsburgh",
+     "body": "Drexel lost to Pittsburgh 67-93 on the road (Tue, Dec 15). That puts them at 5-6, T-7th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Pittsburgh",
-     "body": "Game 11: at Pittsburgh (10-1), Tue, Dec 15 at 7:00 PM ET, Petersen Events Center.",
+     "title": "Up next: vs. UAlbany",
+     "body": "Game 12: vs. UAlbany (4-9), Sat, Dec 19 at 4:00 PM ET, Daskalakis Athletic Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,6 +58,20 @@
     {
      "tag": "new",
      "kind": "article",
+     "title": "Men's Basketball Falls to Pittsburgh",
+     "body": "The Drexel men's basketball team fell to the Pittsburgh Panthers, 93-67, on Tuesday in Pittsburgh. LaDricus Pittman led the team with 19 points. The International Brotherhood of Electrical Worker's Local 98 is once again the presenting sponsor of Drexel Men's Basketball.",
+     "sources": [
+      {
+       "name": "Drexel athletics",
+       "url": "https://drexeldragons.com/news/2026/12/15/mens-basketball-falls-to-pittsburgh"
+      }
+     ],
+     "image": "https://drexeldragons.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/ladricus_pitt_site.png",
+     "published": "2026-12-16T04:42:00Z"
+    },
+    {
+     "tag": "new",
+     "kind": "article",
      "title": "This Week in Drexel Athletics",
      "body": "From the Drexel athletics site · Tue, Dec 15.",
      "sources": [
@@ -68,20 +82,6 @@
      ],
      "image": "https://drexeldragons.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/8/25/This_Week_in_Drexel_Athletics_No_Sponsor_.jpg",
      "published": "2026-12-15T16:07:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men's Basketball to Visit Pittsburgh on Tuesday",
-     "body": "The Drexel men's basketball team is set to face the Pittsburgh Panthers on Tuesday in Pittsburgh. The game is set to tip-off at 7 p.m. The International Brotherhood of Electrical Worker's Local 98 is once again the presenting sponsor of Drexel Men's Basketball.",
-     "sources": [
-      {
-       "name": "Drexel athletics",
-       "url": "https://drexeldragons.com/news/2026/12/14/mens-basketball-to-visit-pittsburgh-on-tuesday"
-      }
-     ],
-     "image": "https://drexeldragons.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/jr_njit.png",
-     "published": "2026-12-14T21:14:00Z"
     },
     {
      "tag": "",
@@ -177,15 +177,8 @@
    "team": "Drexel Dragons",
    "abbr": "DREX",
    "w": 5,
-   "l": 5,
-   "me": true
-  },
-  {
-   "team": "Campbell Fighting Camels",
-   "abbr": "CAM",
-   "w": 5,
    "l": 6,
-   "me": false
+   "me": true
   },
   {
    "team": "Elon Phoenix",
@@ -197,6 +190,13 @@
   {
    "team": "Northeastern Huskies",
    "abbr": "NE",
+   "w": 5,
+   "l": 7,
+   "me": false
+  },
+  {
+   "team": "Campbell Fighting Camels",
+   "abbr": "CAM",
    "w": 5,
    "l": 7,
    "me": false
@@ -331,8 +331,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 15",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "67-93"
   },
   {
    "wk": "12",
@@ -341,7 +341,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -507,31 +508,31 @@
   }
  ],
  "scouting": {
-  "title": "Pittsburgh Panthers",
+  "title": "UAlbany Great Danes",
   "facts": [
    [
     "Game",
-    "Tue, Dec 15 · 7:00 PM ET · Petersen Events Center"
+    "Sat, Dec 19 · 4:00 PM ET · Daskalakis Athletic Center"
    ],
    [
     "Record",
-    "10-1 · 2nd in ACC by overall record"
+    "4-9 · 7th in Am. East by overall record"
    ],
    [
     "Last game",
-    "L 59-93 vs. West Virginia"
+    "L 72-104 vs. Siena"
    ],
    [
     "Streak",
-    "L1"
+    "L7"
    ],
    [
     "Offense",
-    "79.2 points per game (148th of 365)"
+    "70.0 points per game (305th of 365)"
    ],
    [
     "Defense",
-    "67.0 points allowed per game (64th of 365)"
+    "79.9 points allowed per game (324th of 365)"
    ]
   ],
   "keys": [],
@@ -546,27 +547,27 @@
   {
    "v": "66.7",
    "k": "Points per game",
-   "rank": 332,
+   "rank": 328,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "667 points in 10 games"
+   "d": "734 points in 11 games"
   },
   {
-   "v": "69.5",
+   "v": "71.6",
    "k": "Points allowed per game",
-   "rank": 122,
+   "rank": 171,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "695 allowed"
+   "d": "788 allowed"
   },
   {
-   "v": "-28",
+   "v": "-54",
    "k": "Point differential",
-   "rank": 287,
+   "rank": 304,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

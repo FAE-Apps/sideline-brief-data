@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T01:43:36Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 8:43 PM ET",
+ "updated": "2026-12-16T07:39:08Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "UIC",
   "name": "UIC Flames",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-3",
- "divisionPlace": "1st in MVC (1-0 conference)",
- "streak": "W4",
+ "record": "9-3",
+ "divisionPlace": "T-1st in MVC (2-0 conference)",
+ "streak": "W5",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Indiana State",
-  "opponentRecord": "5-6",
+  "week": "Game 13",
+  "opponent": "Charlotte",
+  "opponentRecord": "10-2",
   "home": true,
-  "kickoffISO": "2026-12-16T00:00:00Z",
-  "dateLabel": "Tue, Dec 15",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-18T17:00:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "12:00 PM ET",
   "venue": "Credit Union 1 Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 74-68 at Milwaukee",
-     "body": "UIC beat Milwaukee 74-68 on the road (Sat, Dec 12). That puts them at 8-3, 1st in MVC (1-0 conference).",
+     "tag": "new",
+     "title": "Win, 79-64 vs. Indiana State",
+     "body": "UIC beat Indiana State 79-64 at home (Tue, Dec 15). That puts them at 9-3, T-1st in MVC (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Indiana State",
-     "body": "Game 12: vs. Indiana State (5-6), Tue, Dec 15 at 7:00 PM ET, Credit Union 1 Arena.",
+     "title": "Up next: vs. Charlotte",
+     "body": "Game 13: vs. Charlotte (10-2), Fri, Dec 18 at 12:00 PM ET, Credit Union 1 Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men’s Basketball Downs Indiana State, 79-64 For Second MVC Win",
+     "body": "Flames back home Friday for 11 a.m. (CT) Education Day game vs. Charlotte at Credit Union 1 Arena.",
+     "sources": [
+      {
+       "name": "UIC athletics",
+       "url": "https://uicflames.com/news/2026/12/15/mens-basketball-mens-basketball-downs-indiana-state-79-64-for-second-mvc-win.aspx"
+      }
+     ],
+     "image": "https://uicflames.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/DSC08946.jpg",
+     "published": "2026-12-16T03:25:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -120,9 +134,16 @@
   {
    "team": "UIC Flames",
    "abbr": "UIC",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "Drake Bulldogs",
+   "abbr": "DRKE",
+   "w": 1,
+   "l": 0,
+   "me": false
   },
   {
    "team": "Murray State Racers",
@@ -146,13 +167,6 @@
    "me": false
   },
   {
-   "team": "Evansville Purple Aces",
-   "abbr": "EVAN",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Illinois State Redbirds",
    "abbr": "ILST",
    "w": 0,
@@ -160,10 +174,10 @@
    "me": false
   },
   {
-   "team": "Drake Bulldogs",
-   "abbr": "DRKE",
+   "team": "Evansville Purple Aces",
+   "abbr": "EVAN",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -174,17 +188,17 @@
    "me": false
   },
   {
-   "team": "Indiana State Sycamores",
-   "abbr": "INST",
+   "team": "Northern Iowa Panthers",
+   "abbr": "UNI",
    "w": 0,
    "l": 0,
    "me": false
   },
   {
-   "team": "Northern Iowa Panthers",
-   "abbr": "UNI",
+   "team": "Indiana State Sycamores",
+   "abbr": "INST",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -313,8 +327,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 15",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "79-64"
   },
   {
    "wk": "13",
@@ -323,7 +337,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -481,31 +496,31 @@
   }
  ],
  "scouting": {
-  "title": "Indiana State Sycamores",
+  "title": "Charlotte 49ers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 15 · 7:00 PM ET · Credit Union 1 Arena"
+    "Fri, Dec 18 · 12:00 PM ET · Credit Union 1 Arena"
    ],
    [
     "Record",
-    "5-6 · T-2nd in MVC (0-0 conference)"
+    "10-2 · T-1st in American by overall record"
    ],
    [
     "Last game",
-    "L 65-79 at Oregon"
+    "W 84-71 vs. Iona"
    ],
    [
     "Streak",
-    "L2"
+    "W8"
    ],
    [
     "Offense",
-    "74.7 points per game (236th of 365)"
+    "78.3 points per game (162nd of 365)"
    ],
    [
     "Defense",
-    "66.7 points allowed per game (58th of 365)"
+    "67.4 points allowed per game (70th of 365)"
    ]
   ],
   "keys": [],
@@ -518,29 +533,29 @@
  },
  "teamStats": [
   {
-   "v": "79.3",
+   "v": "79.2",
    "k": "Points per game",
-   "rank": 147,
+   "rank": 151,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "872 points in 11 games"
+   "d": "951 points in 12 games"
   },
   {
-   "v": "63.7",
+   "v": "63.8",
    "k": "Points allowed per game",
    "rank": 28,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "701 allowed"
+   "d": "765 allowed"
   },
   {
-   "v": "+171",
+   "v": "+186",
    "k": "Point differential",
-   "rank": 54,
+   "rank": 42,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

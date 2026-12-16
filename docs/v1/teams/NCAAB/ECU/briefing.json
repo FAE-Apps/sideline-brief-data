@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T01:43:36Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 8:43 PM ET",
+ "updated": "2026-12-16T07:39:08Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "ECU",
   "name": "East Carolina Pirates",
@@ -11,12 +11,12 @@
  },
  "season": "2026-27",
  "record": "5-7",
- "divisionPlace": "12th in American by overall record",
+ "divisionPlace": "T-12th in American by overall record",
  "streak": "L2",
  "nextGame": {
   "week": "Game 13",
   "opponent": "Campbell",
-  "opponentRecord": "5-6",
+  "opponentRecord": "5-7",
   "home": true,
   "kickoffISO": "2026-12-19T00:00:00Z",
   "dateLabel": "Fri, Dec 18",
@@ -31,7 +31,7 @@
     {
      "tag": "",
      "title": "Loss, 62-89 at App State",
-     "body": "East Carolina lost to App State 62-89 on the road (Sun, Dec 13). That puts them at 5-7, 12th in American by overall record.",
+     "body": "East Carolina lost to App State 62-89 on the road (Sun, Dec 13). That puts them at 5-7, T-12th in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -42,7 +42,7 @@
     {
      "tag": "",
      "title": "Up next: vs. Campbell",
-     "body": "Game 13: vs. Campbell (5-6), Fri, Dec 18 at 7:00 PM ET, Minges Coliseum.",
+     "body": "Game 13: vs. Campbell (5-7), Fri, Dec 18 at 7:00 PM ET, Minges Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -113,8 +113,15 @@
   {
    "team": "Charlotte 49ers",
    "abbr": "CLT",
-   "w": 9,
+   "w": 10,
    "l": 2,
+   "me": false
+  },
+  {
+   "team": "Tulsa Golden Hurricane",
+   "abbr": "TLSA",
+   "w": 9,
+   "l": 3,
    "me": false
   },
   {
@@ -127,13 +134,6 @@
   {
    "team": "South Florida Bulls",
    "abbr": "USF",
-   "w": 8,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Tulsa Golden Hurricane",
-   "abbr": "TLSA",
    "w": 8,
    "l": 3,
    "me": false
@@ -181,18 +181,18 @@
    "me": false
   },
   {
+   "team": "UTSA Roadrunners",
+   "abbr": "UTSA",
+   "w": 5,
+   "l": 7,
+   "me": false
+  },
+  {
    "team": "East Carolina Pirates",
    "abbr": "ECU",
    "w": 5,
    "l": 7,
    "me": true
-  },
-  {
-   "team": "UTSA Roadrunners",
-   "abbr": "UTSA",
-   "w": 4,
-   "l": 7,
-   "me": false
   }
  ],
  "schedule": [
@@ -489,23 +489,23 @@
    ],
    [
     "Record",
-    "5-6 · T-8th in CAA by overall record"
+    "5-7 · T-9th in CAA by overall record"
    ],
    [
     "Last game",
-    "W 75-71 at Gardner-Webb"
+    "L 69-80 at Duke"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "74.0 points per game (250th of 365)"
+    "73.6 points per game (253rd of 365)"
    ],
    [
     "Defense",
-    "76.4 points allowed per game (275th of 365)"
+    "76.7 points allowed per game (278th of 365)"
    ]
   ],
   "keys": [],
@@ -520,7 +520,7 @@
   {
    "v": "74.8",
    "k": "Points per game",
-   "rank": 235,
+   "rank": 233,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
@@ -529,7 +529,7 @@
   {
    "v": "72.7",
    "k": "Points allowed per game",
-   "rank": 195,
+   "rank": 196,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
@@ -540,7 +540,7 @@
    "k": "Point differential",
    "rank": 225,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],
