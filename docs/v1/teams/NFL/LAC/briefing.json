@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T03:53:44Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 10:53 PM ET",
+ "updated": "2026-12-16T07:10:48Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 2:10 AM ET",
  "team": {
   "abbr": "LAC",
   "name": "Los Angeles Chargers",
@@ -23,7 +23,7 @@
   "timeLabel": "8:15 PM ET",
   "venue": "SoFi Stadium",
   "line": "SF -10.5 · O/U 50.5",
-  "moneyline": "SF -670 · LAC +487"
+  "moneyline": "SF -640 · LAC +470"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "2 OUT",
-     "title": "Week 14 injury report",
-     "body": "Out: Daiyan Henley (LB), Kimani Vidal (RB). Questionable or limited: David Njoku (TE), Theo Wease Jr. (WR), Travis Burke (T), Tre Harris (WR).",
+     "tag": "q",
+     "tagText": "6 Q",
+     "title": "Week 15 injury report",
+     "body": "Questionable or limited: Daiyan Henley (LB), David Njoku (TE), Derwin James (S), Kimani Vidal (RB), Travis Burke (T), Tre Harris (WR).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -77,6 +77,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "How Shane Day Helped Chargers QB Justin Herbert Get His Swagger Back",
+     "body": "The Chargers quarterback had four total touchdowns in a win over the Raiders on Sunday",
+     "sources": [
+      {
+       "name": "Los Angeles Chargers official site",
+       "url": "https://www.chargers.com/news/justin-herbert-shane-day-49ers-offense"
+      }
+     ],
+     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/chargers/llpic16untkgedfx7csw.png",
+     "published": "2026-12-16T02:30:00Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -174,20 +188,6 @@
      ],
      "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/chargers/umojovwwtkvroptw3xwi.png",
      "published": "2026-12-14T17:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "What Are Chargers-49ers Betting Odds in Week 15?",
-     "body": "Here's the betting line for the Chargers Week 15 home game against the Raiders",
-     "sources": [
-      {
-       "name": "Los Angeles Chargers official site",
-       "url": "https://www.chargers.com/news/nfl-betting-odds-49ers-game-picks-week-15-2026"
-      }
-     ],
-     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/chargers/fxxcsudidpf6tstveyyr.png",
-     "published": "2026-12-14T16:00:00Z"
     }
    ]
   }
@@ -197,17 +197,9 @@
    "player": "Daiyan Henley",
    "pos": "LB",
    "injury": "Knee",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Kimani Vidal",
-   "pos": "RB",
-   "injury": "Knee",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
   },
   {
    "player": "David Njoku",
@@ -215,34 +207,42 @@
    "injury": "Shoulder",
    "status": "Limited",
    "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Theo Wease Jr.",
-   "pos": "WR",
-   "injury": "Groin",
-   "status": "Questionable",
+   "player": "Derwin James",
+   "pos": "S",
+   "injury": "Hamstring",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Kimani Vidal",
+   "pos": "RB",
+   "injury": "Knee",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
   },
   {
    "player": "Travis Burke",
    "pos": "T",
    "injury": "Shoulder",
-   "status": "Questionable",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Tre Harris",
    "pos": "WR",
    "injury": "Back",
-   "status": "Questionable",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 15 injury report (via nflverse).",
  "standings": [
   {
    "team": "Denver Broncos",
@@ -425,7 +425,7 @@
    ],
    [
     "Line",
-    "SF -10.5 · O/U 50.5 · SF -670 · LAC +487"
+    "SF -10.5 · O/U 50.5 · SF -640 · LAC +470"
    ],
    [
     "Last game",
@@ -445,7 +445,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 0 ruled out"
+    "Week 15: 0 ruled out"
    ]
   ],
   "keys": [],

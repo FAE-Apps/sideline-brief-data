@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T01:25:20Z",
- "updatedLabel": "Tue, Dec 15, 2026 · 8:25 PM ET",
+ "updated": "2026-12-16T07:10:48Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 2:10 AM ET",
  "team": {
   "abbr": "CHI",
   "name": "Chicago Bears",
@@ -22,8 +22,8 @@
   "dateLabel": "Sat, Dec 19",
   "timeLabel": "8:20 PM ET",
   "venue": "Highmark Stadium",
-  "line": "BUF -2.5 · O/U 56.5",
-  "moneyline": "CHI +124 · BUF -147"
+  "line": "BUF -3 · O/U 56.5",
+  "moneyline": "CHI +134 · BUF -158"
  },
  "briefing": [
   {
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: at Bills",
-     "body": "Week 15: at the Buffalo Bills (11-2), Sat, Dec 19 at 8:20 PM ET, Highmark Stadium. Line: BUF -2.5 · O/U 56.5.",
+     "body": "Week 15: at the Buffalo Bills (11-2), Sat, Dec 19 at 8:20 PM ET, Highmark Stadium. Line: BUF -3 · O/U 56.5.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "2 OUT",
-     "title": "Week 14 injury report",
-     "body": "Out: Colston Loveland (TE), Josh Blackwell (CB). Questionable or limited: D'Andre Swift (RB), Hayden Large (TE).",
+     "tag": "q",
+     "tagText": "5 Q",
+     "title": "Week 15 injury report",
+     "body": "Questionable or limited: Austin Booker (DE), Cam Lewis (S), Clark Phillips III (CB), Colston Loveland (TE), Ozzy Trapilo (T).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -194,39 +194,47 @@
  ],
  "injuries": [
   {
+   "player": "Austin Booker",
+   "pos": "DE",
+   "injury": "Oblique",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
+  },
+  {
+   "player": "Cam Lewis",
+   "pos": "S",
+   "injury": "Ankle",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
+  },
+  {
+   "player": "Clark Phillips III",
+   "pos": "CB",
+   "injury": "Knee",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
+  },
+  {
    "player": "Colston Loveland",
    "pos": "TE",
    "injury": "Knee",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Josh Blackwell",
-   "pos": "CB",
-   "injury": "Ankle",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "D'Andre Swift",
-   "pos": "RB",
-   "injury": "Knee",
-   "status": "Questionable",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "note": "Week 15 report"
   },
   {
-   "player": "Hayden Large",
-   "pos": "TE",
-   "injury": "Abdomen",
-   "status": "Questionable",
+   "player": "Ozzy Trapilo",
+   "pos": "T",
+   "injury": "Foot",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 14 report · practice: Full Participation in Practice"
+   "note": "Week 15 report"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 15 injury report (via nflverse).",
  "standings": [
   {
    "team": "Chicago Bears",
@@ -409,7 +417,7 @@
    ],
    [
     "Line",
-    "BUF -2.5 · O/U 56.5 · CHI +124 · BUF -147"
+    "BUF -3 · O/U 56.5 · CHI +134 · BUF -158"
    ],
    [
     "Last game",
@@ -429,7 +437,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 1 ruled out (Greg Rousseau)"
+    "Week 15: 0 ruled out"
    ]
   ],
   "keys": [],
