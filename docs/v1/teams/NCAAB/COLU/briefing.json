@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T19:17:20Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 2:17 PM ET",
+ "updated": "2026-12-17T01:35:18Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
  "team": {
   "abbr": "COLU",
   "name": "Columbia Lions",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-4",
- "divisionPlace": "T-1st in Ivy by overall record",
- "streak": "W1",
+ "record": "9-4",
+ "divisionPlace": "1st in Ivy by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Norfolk State",
-  "opponentRecord": "4-10",
-  "home": true,
-  "kickoffISO": "2026-12-16T23:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Levien Gymnasium",
+  "week": "Game 14",
+  "opponent": "UAlbany",
+  "opponentRecord": "4-9",
+  "home": false,
+  "kickoffISO": "2026-12-29T23:30:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "6:30 PM ET",
+  "venue": "Broadview Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 88-82 vs. Army",
-     "body": "Columbia beat Army 88-82 at home (Fri, Dec 11). That puts them at 8-4, T-1st in Ivy by overall record.",
+     "tag": "new",
+     "title": "Win, 89-77 vs. Norfolk State",
+     "body": "Columbia beat Norfolk State 89-77 at home (Wed, Dec 16). That puts them at 9-4, 1st in Ivy by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Norfolk State",
-     "body": "Game 13: vs. Norfolk State (4-10), Wed, Dec 16 at 6:00 PM ET, Levien Gymnasium.",
+     "title": "Up next: at UAlbany",
+     "body": "Game 14: at UAlbany (4-9), Tue, Dec 29 at 6:30 PM ET, Broadview Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -104,6 +104,13 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Columbia Lions",
+   "abbr": "COLU",
+   "w": 9,
+   "l": 4,
+   "me": true
+  },
+  {
    "team": "Pennsylvania Quakers",
    "abbr": "PENN",
    "w": 8,
@@ -118,13 +125,6 @@
    "me": false
   },
   {
-   "team": "Columbia Lions",
-   "abbr": "COLU",
-   "w": 8,
-   "l": 4,
-   "me": true
-  },
-  {
    "team": "Princeton Tigers",
    "abbr": "PRIN",
    "w": 8,
@@ -132,16 +132,16 @@
    "me": false
   },
   {
-   "team": "Dartmouth Big Green",
-   "abbr": "DART",
-   "w": 6,
-   "l": 5,
-   "me": false
-  },
-  {
    "team": "Yale Bulldogs",
    "abbr": "YALE",
    "w": 7,
+   "l": 6,
+   "me": false
+  },
+  {
+   "team": "Dartmouth Big Green",
+   "abbr": "DART",
+   "w": 6,
    "l": 6,
    "me": false
   },
@@ -288,8 +288,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 16",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "89-77"
   },
   {
    "wk": "14",
@@ -298,7 +298,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "6:30 PM ET"
+   "time": "6:30 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -436,31 +437,31 @@
   }
  ],
  "scouting": {
-  "title": "Norfolk State Spartans",
+  "title": "UAlbany Great Danes",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 6:00 PM ET · Levien Gymnasium"
+    "Tue, Dec 29 · 6:30 PM ET · Broadview Center"
    ],
    [
     "Record",
-    "4-10 · 5th in MEAC by overall record"
+    "4-9 · 7th in Am. East by overall record"
    ],
    [
     "Last game",
-    "L 73-86 at Hampton"
+    "L 72-104 vs. Siena"
    ],
    [
     "Streak",
-    "L1"
+    "L7"
    ],
    [
     "Offense",
-    "67.4 points per game (326th of 365)"
+    "70.0 points per game (305th of 365)"
    ],
    [
     "Defense",
-    "76.0 points allowed per game (266th of 365)"
+    "79.9 points allowed per game (324th of 365)"
    ]
   ],
   "keys": [],
@@ -473,27 +474,27 @@
  },
  "teamStats": [
   {
-   "v": "77.9",
+   "v": "78.8",
    "k": "Points per game",
-   "rank": 171,
+   "rank": 157,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "935 points in 12 games"
+   "d": "1024 points in 13 games"
   },
   {
-   "v": "68.7",
+   "v": "69.3",
    "k": "Points allowed per game",
-   "rank": 106,
+   "rank": 116,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "824 allowed"
+   "d": "901 allowed"
   },
   {
-   "v": "+111",
+   "v": "+123",
    "k": "Point differential",
-   "rank": 117,
+   "rank": 107,
    "of": 365,
    "tie": false,
    "lowIsGood": false

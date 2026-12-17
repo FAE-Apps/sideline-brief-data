@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T19:17:20Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 2:17 PM ET",
+ "updated": "2026-12-17T01:35:18Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
  "team": {
   "abbr": "NORF",
   "name": "Norfolk State Spartans",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-10",
+ "record": "4-11",
  "divisionPlace": "5th in MEAC by overall record",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Columbia",
-  "opponentRecord": "8-4",
-  "home": false,
-  "kickoffISO": "2026-12-16T23:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Levien Gymnasium",
+  "week": "Game 16",
+  "opponent": "Virginia-Lynchburg",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-19T00:00:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Joseph G. Echols Hall",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 73-86 at Hampton",
-     "body": "Norfolk State lost to Hampton 73-86 on the road (Sat, Dec 12). That puts them at 4-10, 5th in MEAC by overall record.",
+     "tag": "new",
+     "title": "Loss, 77-89 at Columbia",
+     "body": "Norfolk State lost to Columbia 77-89 on the road (Wed, Dec 16). That puts them at 4-11, 5th in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Columbia",
-     "body": "Game 15: at Columbia (8-4), Wed, Dec 16 at 6:00 PM ET, Levien Gymnasium.",
+     "title": "Up next: vs. Virginia-Lynchburg",
+     "body": "Game 16: vs. Virginia-Lynchburg, Fri, Dec 18 at 7:00 PM ET, Joseph G. Echols Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -191,7 +191,7 @@
    "team": "Norfolk State Spartans",
    "abbr": "NORF",
    "w": 4,
-   "l": 10,
+   "l": 11,
    "me": true
   },
   {
@@ -364,8 +364,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 16",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "77-89"
   },
   {
    "wk": "16",
@@ -374,7 +374,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Fri, Dec 18",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -521,65 +522,30 @@
    "time": "8:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Columbia Lions",
-  "facts": [
-   [
-    "Game",
-    "Wed, Dec 16 · 6:00 PM ET · Levien Gymnasium"
-   ],
-   [
-    "Record",
-    "8-4 · T-1st in Ivy by overall record"
-   ],
-   [
-    "Last game",
-    "W 88-82 vs. Army"
-   ],
-   [
-    "Streak",
-    "W1"
-   ],
-   [
-    "Offense",
-    "77.9 points per game (171st of 365)"
-   ],
-   [
-    "Defense",
-    "68.7 points allowed per game (106th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "67.4",
+   "v": "68.1",
    "k": "Points per game",
-   "rank": 326,
+   "rank": 323,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "944 points in 14 games"
+   "d": "1021 points in 15 games"
   },
   {
-   "v": "76.0",
+   "v": "76.9",
    "k": "Points allowed per game",
-   "rank": 266,
+   "rank": 280,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "1064 allowed"
+   "d": "1153 allowed"
   },
   {
-   "v": "-120",
+   "v": "-132",
    "k": "Point differential",
-   "rank": 339,
+   "rank": 342,
    "of": 365,
    "tie": false,
    "lowIsGood": false

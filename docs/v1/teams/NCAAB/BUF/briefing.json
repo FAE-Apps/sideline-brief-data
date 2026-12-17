@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T07:39:08Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 2:39 AM ET",
+ "updated": "2026-12-17T01:35:18Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
  "team": {
   "abbr": "BUF",
   "name": "Buffalo Bulls",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-5",
- "divisionPlace": "T-3rd in MAC (1-1 conference)",
- "streak": "W2",
+ "record": "5-6",
+ "divisionPlace": "T-10th in MAC (1-2 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Akron",
-  "opponentRecord": "7-3",
-  "home": true,
-  "kickoffISO": "2026-12-16T23:30:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "6:30 PM ET",
-  "venue": "Alumni Arena",
+  "week": "Game 12",
+  "opponent": "Ohio",
+  "opponentRecord": "6-3",
+  "home": false,
+  "kickoffISO": "2026-12-19T19:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Convocation Center (OH)",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 73-45 vs. Purdue Fort Wayne",
-     "body": "Buffalo beat Purdue Fort Wayne 73-45 at home (Sat, Dec 12). That puts them at 5-5, T-3rd in MAC (1-1 conference).",
+     "tag": "new",
+     "title": "Loss, 73-85 vs. Akron",
+     "body": "Buffalo lost to Akron 73-85 at home (Wed, Dec 16). That puts them at 5-6, T-10th in MAC (1-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Akron",
-     "body": "Game 11: vs. Akron (7-3), Wed, Dec 16 at 6:30 PM ET, Alumni Arena.",
+     "title": "Up next: at Ohio",
+     "body": "Game 12: at Ohio (6-3), Sat, Dec 19 at 2:00 PM ET, Convocation Center (OH).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Bulls Host Zips in Final Home Game of 2026",
      "body": "BUFFALO, N.Y. – The University at Buffalo men's basketball team (5-5, 0-0 MAC) will host the Akron Zips (7-3, 1-0 MAC) on Wednesday evening. Tip-off from Broadview Arena is set for 6:30 p.m. on ESPN+.",
@@ -113,7 +113,7 @@
   {
    "team": "Akron Zips",
    "abbr": "AKR",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -153,13 +153,6 @@
    "me": false
   },
   {
-   "team": "Buffalo Bulls",
-   "abbr": "BUF",
-   "w": 1,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Toledo Rockets",
    "abbr": "TOL",
    "w": 2,
@@ -179,6 +172,13 @@
    "w": 1,
    "l": 2,
    "me": false
+  },
+  {
+   "team": "Buffalo Bulls",
+   "abbr": "BUF",
+   "w": 1,
+   "l": 2,
+   "me": true
   },
   {
    "team": "Central Michigan Chippewas",
@@ -296,8 +296,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 16",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "73-85"
   },
   {
    "wk": "12",
@@ -306,7 +306,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -467,19 +468,19 @@
   }
  ],
  "scouting": {
-  "title": "Akron Zips",
+  "title": "Ohio Bobcats",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 6:30 PM ET · Alumni Arena"
+    "Sat, Dec 19 · 2:00 PM ET · Convocation Center (OH)"
    ],
    [
     "Record",
-    "7-3 · T-1st in MAC (1-0 conference)"
+    "6-3 · T-3rd in MAC (1-1 conference)"
    ],
    [
     "Last game",
-    "W 124-54 vs. Frostburg State"
+    "W 113-51 vs. Kent State Tuscarawas"
    ],
    [
     "Streak",
@@ -487,11 +488,11 @@
    ],
    [
     "Offense",
-    "82.9 points per game (89th of 365)"
+    "83.1 points per game (78th of 365)"
    ],
    [
     "Defense",
-    "62.5 points allowed per game (17th of 365)"
+    "74.1 points allowed per game (221st of 365)"
    ]
   ],
   "keys": [],
@@ -504,29 +505,29 @@
  },
  "teamStats": [
   {
-   "v": "75.5",
+   "v": "75.3",
    "k": "Points per game",
-   "rank": 224,
+   "rank": 227,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "755 points in 10 games"
+   "d": "828 points in 11 games"
   },
   {
-   "v": "68.2",
+   "v": "69.7",
    "k": "Points allowed per game",
-   "rank": 92,
+   "rank": 129,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "682 allowed"
+   "d": "767 allowed"
   },
   {
-   "v": "+73",
+   "v": "+61",
    "k": "Point differential",
-   "rank": 169,
+   "rank": 183,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

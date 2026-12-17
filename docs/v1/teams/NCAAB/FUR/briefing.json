@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T19:17:20Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 2:17 PM ET",
+ "updated": "2026-12-17T01:35:18Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
  "team": {
   "abbr": "FUR",
   "name": "Furman Paladins",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-2",
+ "record": "11-2",
  "divisionPlace": "T-1st in SoCon (1-0 conference)",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Tennessee Wesleyan",
-  "opponentRecord": null,
+  "week": "Game 14",
+  "opponent": "Western Carolina",
+  "opponentRecord": "6-6",
   "home": true,
-  "kickoffISO": "2026-12-16T23:30:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "6:30 PM ET",
+  "kickoffISO": "2026-12-19T21:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "4:00 PM ET",
   "venue": "Timmons Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 91-76 vs. North Carolina A&T",
-     "body": "Furman beat North Carolina A&T 91-76 at home (Sat, Dec 12). That puts them at 10-2, T-1st in SoCon (1-0 conference).",
+     "tag": "new",
+     "title": "Win, 106-67 vs. Tennessee Wesleyan",
+     "body": "Furman beat Tennessee Wesleyan 106-67 at home (Wed, Dec 16). That puts them at 11-2, T-1st in SoCon (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Tennessee Wesleyan",
-     "body": "Game 13: vs. Tennessee Wesleyan, Wed, Dec 16 at 6:30 PM ET, Timmons Arena.",
+     "title": "Up next: vs. Western Carolina",
+     "body": "Game 14: vs. Western Carolina (6-6), Sat, Dec 19 at 4:00 PM ET, Timmons Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -323,8 +323,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 16",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "106-67"
   },
   {
    "wk": "14",
@@ -333,7 +333,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -483,30 +484,65 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Western Carolina Catamounts",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 19 · 4:00 PM ET · Timmons Arena"
+   ],
+   [
+    "Record",
+    "6-6 · T-1st in SoCon (1-0 conference)"
+   ],
+   [
+    "Last game",
+    "L 54-92 at Virginia"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "82.5 points per game (93rd of 365)"
+   ],
+   [
+    "Defense",
+    "69.8 points allowed per game (130th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "86.4",
+   "v": "87.9",
    "k": "Points per game",
-   "rank": 36,
+   "rank": 22,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1037 points in 12 games"
+   "d": "1143 points in 13 games"
   },
   {
-   "v": "71.2",
+   "v": "70.9",
    "k": "Points allowed per game",
-   "rank": 163,
+   "rank": 159,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "855 allowed"
+   "d": "922 allowed"
   },
   {
-   "v": "+182",
+   "v": "+221",
    "k": "Point differential",
-   "rank": 46,
+   "rank": 24,
    "of": 365,
    "tie": true,
    "lowIsGood": false

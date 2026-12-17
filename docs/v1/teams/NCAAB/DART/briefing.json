@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T19:17:20Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 2:17 PM ET",
+ "updated": "2026-12-17T01:35:18Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
  "team": {
   "abbr": "DART",
   "name": "Dartmouth Big Green",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-5",
- "divisionPlace": "5th in Ivy by overall record",
- "streak": "W2",
+ "record": "6-6",
+ "divisionPlace": "6th in Ivy by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Temple",
-  "opponentRecord": "5-6",
-  "home": false,
-  "kickoffISO": "2026-12-16T23:30:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "6:30 PM ET",
-  "venue": "Liacouras Center",
+  "week": "Game 13",
+  "opponent": "Sacred Heart",
+  "opponentRecord": "4-8",
+  "home": true,
+  "kickoffISO": "2026-12-20T19:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Leede Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 87-75 at New Hampshire",
-     "body": "Dartmouth beat New Hampshire 87-75 on the road (Sat, Dec 12). That puts them at 6-5, 5th in Ivy by overall record.",
+     "tag": "new",
+     "title": "Loss, 66-81 at Temple",
+     "body": "Dartmouth lost to Temple 66-81 on the road (Wed, Dec 16). That puts them at 6-6, 6th in Ivy by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Temple",
-     "body": "Game 12: at Temple (5-6), Wed, Dec 16 at 6:30 PM ET, Liacouras Center.",
+     "title": "Up next: vs. Sacred Heart",
+     "body": "Game 13: vs. Sacred Heart (4-8), Sun, Dec 20 at 2:00 PM ET, Leede Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,6 +56,13 @@
  "injuries": [],
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
+  {
+   "team": "Columbia Lions",
+   "abbr": "COLU",
+   "w": 9,
+   "l": 4,
+   "me": false
+  },
   {
    "team": "Pennsylvania Quakers",
    "abbr": "PENN",
@@ -71,13 +78,6 @@
    "me": false
   },
   {
-   "team": "Columbia Lions",
-   "abbr": "COLU",
-   "w": 8,
-   "l": 4,
-   "me": false
-  },
-  {
    "team": "Princeton Tigers",
    "abbr": "PRIN",
    "w": 8,
@@ -85,18 +85,18 @@
    "me": false
   },
   {
-   "team": "Dartmouth Big Green",
-   "abbr": "DART",
-   "w": 6,
-   "l": 5,
-   "me": true
-  },
-  {
    "team": "Yale Bulldogs",
    "abbr": "YALE",
    "w": 7,
    "l": 6,
    "me": false
+  },
+  {
+   "team": "Dartmouth Big Green",
+   "abbr": "DART",
+   "w": 6,
+   "l": 6,
+   "me": true
   },
   {
    "team": "Brown Bears",
@@ -231,8 +231,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "66-81"
   },
   {
    "wk": "13",
@@ -241,7 +241,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -379,31 +380,31 @@
   }
  ],
  "scouting": {
-  "title": "Temple Owls",
+  "title": "Sacred Heart Pioneers",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 6:30 PM ET · Liacouras Center"
+    "Sun, Dec 20 · 2:00 PM ET · Leede Arena"
    ],
    [
     "Record",
-    "5-6 · 11th in American by overall record"
+    "4-8 · T-5th in Metro (1-1 conference)"
    ],
    [
     "Last game",
-    "W 72-68 vs. St. Bonaventure"
+    "L 79-97 at Georgetown"
    ],
    [
     "Streak",
-    "W2"
+    "L4"
    ],
    [
     "Offense",
-    "81.8 points per game (109th of 365)"
+    "78.3 points per game (163rd of 365)"
    ],
    [
     "Defense",
-    "75.7 points allowed per game (261st of 365)"
+    "79.2 points allowed per game (313th of 365)"
    ]
   ],
   "keys": [],
@@ -416,29 +417,29 @@
  },
  "teamStats": [
   {
-   "v": "83.4",
+   "v": "81.9",
    "k": "Points per game",
-   "rank": 75,
+   "rank": 105,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "917 points in 11 games"
+   "d": "983 points in 12 games"
   },
   {
-   "v": "71.4",
+   "v": "72.2",
    "k": "Points allowed per game",
-   "rank": 167,
+   "rank": 185,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "785 allowed"
+   "d": "866 allowed"
   },
   {
-   "v": "+132",
+   "v": "+117",
    "k": "Point differential",
-   "rank": 95,
+   "rank": 114,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

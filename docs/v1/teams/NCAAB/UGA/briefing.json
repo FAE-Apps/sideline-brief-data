@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T19:17:20Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 2:17 PM ET",
+ "updated": "2026-12-17T01:35:18Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
  "team": {
   "abbr": "UGA",
   "name": "Georgia Bulldogs",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-3",
- "divisionPlace": "T-8th in SEC by overall record",
- "streak": "W1",
+ "record": "9-3",
+ "divisionPlace": "8th in SEC by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "West Georgia",
-  "opponentRecord": "4-7",
+  "week": "Game 13",
+  "opponent": "Gardner-Webb",
+  "opponentRecord": "3-9",
   "home": true,
-  "kickoffISO": "2026-12-16T23:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "6:00 PM ET",
+  "kickoffISO": "2026-12-20T19:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "2:00 PM ET",
   "venue": "Stegeman Coliseum",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 92-56 vs. Alabama A&M",
-     "body": "Georgia beat Alabama A&M 92-56 at home (Sun, Dec 13). That puts them at 8-3, T-8th in SEC by overall record.",
+     "tag": "new",
+     "title": "Win, 90-71 vs. West Georgia",
+     "body": "Georgia beat West Georgia 90-71 at home (Wed, Dec 16). That puts them at 9-3, 8th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. West Georgia",
-     "body": "Game 12: vs. West Georgia (4-7), Wed, Dec 16 at 6:00 PM ET, Stegeman Coliseum.",
+     "title": "Up next: vs. Gardner-Webb",
+     "body": "Game 13: vs. Gardner-Webb (3-9), Sun, Dec 20 at 2:00 PM ET, Stegeman Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -181,6 +181,13 @@
    "me": false
   },
   {
+   "team": "Georgia Bulldogs",
+   "abbr": "UGA",
+   "w": 9,
+   "l": 3,
+   "me": true
+  },
+  {
    "team": "Auburn Tigers",
    "abbr": "AUB",
    "w": 8,
@@ -193,13 +200,6 @@
    "w": 8,
    "l": 3,
    "me": false
-  },
-  {
-   "team": "Georgia Bulldogs",
-   "abbr": "UGA",
-   "w": 8,
-   "l": 3,
-   "me": true
   },
   {
    "team": "Arkansas Razorbacks",
@@ -362,8 +362,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "90-71"
   },
   {
    "wk": "13",
@@ -372,7 +372,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -547,31 +548,31 @@
   }
  ],
  "scouting": {
-  "title": "West Georgia Wolves",
+  "title": "Gardner-Webb Runnin' Bulldogs",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 6:00 PM ET · Stegeman Coliseum"
+    "Sun, Dec 20 · 2:00 PM ET · Stegeman Coliseum"
    ],
    [
     "Record",
-    "4-7 · T-8th in UAC by overall record"
+    "3-9 · 8th in Big South by overall record"
    ],
    [
     "Last game",
-    "L 59-109 at Vanderbilt"
+    "L 61-96 at Wake Forest"
    ],
    [
     "Streak",
-    "L1"
+    "L3"
    ],
    [
     "Offense",
-    "75.5 points per game (223rd of 365)"
+    "70.0 points per game (305th of 365)"
    ],
    [
     "Defense",
-    "78.3 points allowed per game (302nd of 365)"
+    "80.2 points allowed per game (330th of 365)"
    ]
   ],
   "keys": [],
@@ -584,27 +585,27 @@
  },
  "teamStats": [
   {
-   "v": "82.0",
+   "v": "82.7",
    "k": "Points per game",
-   "rank": 103,
+   "rank": 89,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "902 points in 11 games"
+   "d": "992 points in 12 games"
   },
   {
    "v": "71.5",
    "k": "Points allowed per game",
-   "rank": 170,
+   "rank": 168,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "787 allowed"
+   "d": "858 allowed"
   },
   {
-   "v": "+115",
+   "v": "+134",
    "k": "Point differential",
-   "rank": 112,
+   "rank": 94,
    "of": 365,
    "tie": true,
    "lowIsGood": false

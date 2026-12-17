@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T19:17:20Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 2:17 PM ET",
+ "updated": "2026-12-17T01:35:18Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
  "team": {
   "abbr": "UML",
   "name": "UMass Lowell River Hawks",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
+ "record": "8-6",
  "divisionPlace": "2nd in Am. East by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Fisher College",
-  "opponentRecord": null,
+  "week": "Game 15",
+  "opponent": "Boston University",
+  "opponentRecord": "8-4",
   "home": true,
-  "kickoffISO": "2026-12-16T23:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "6:00 PM ET",
+  "kickoffISO": "2026-12-20T18:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "1:00 PM ET",
   "venue": "Costello Athletic Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 66-72 vs. Stonehill",
-     "body": "UMass Lowell lost to Stonehill 66-72 at home (Sat, Dec 12). That puts them at 7-6, 2nd in Am. East by overall record.",
+     "tag": "new",
+     "title": "Win, 133-56 vs. Fisher College",
+     "body": "UMass Lowell beat Fisher College 133-56 at home (Wed, Dec 16). That puts them at 8-6, 2nd in Am. East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Fisher College",
-     "body": "Game 14: vs. Fisher College, Wed, Dec 16 at 6:00 PM ET, Costello Athletic Center.",
+     "title": "Up next: vs. Boston University",
+     "body": "Game 15: vs. Boston University (8-4), Sun, Dec 20 at 1:00 PM ET, Costello Athletic Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -70,7 +70,7 @@
      "published": "2026-12-16T16:00:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "River Hawks Continue Homestand vs. Fisher, BU",
      "body": "LOWELL, Mass. - The UMass Lowell men's basketball team (7-6) continues its five-game homestand with two games this week, hosting Fisher College on Wednesday, December 16 at 6 p.m. before welcoming Boston University on Sunday, Dec. 20 at 1 p.m.",
@@ -113,7 +113,7 @@
   {
    "team": "UMass Lowell River Hawks",
    "abbr": "UML",
-   "w": 7,
+   "w": 8,
    "l": 6,
    "me": true
   },
@@ -305,8 +305,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 16",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "133-56"
   },
   {
    "wk": "15",
@@ -315,7 +315,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Sun, Dec 20",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -466,30 +467,65 @@
    "date": "Tue, Mar 2"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Boston University Terriers",
+  "facts": [
+   [
+    "Game",
+    "Sun, Dec 20 · 1:00 PM ET · Costello Athletic Center"
+   ],
+   [
+    "Record",
+    "8-4 · 1st in Patriot by overall record"
+   ],
+   [
+    "Last game",
+    "W 75-49 at Maine"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "75.0 points per game (231st of 365)"
+   ],
+   [
+    "Defense",
+    "70.8 points allowed per game (152nd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "71.2",
+   "v": "75.6",
    "k": "Points per game",
-   "rank": 293,
+   "rank": 223,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "925 points in 13 games"
+   "d": "1058 points in 14 games"
   },
   {
-   "v": "67.2",
+   "v": "66.4",
    "k": "Points allowed per game",
-   "rank": 66,
+   "rank": 56,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "873 allowed"
+   "d": "929 allowed"
   },
   {
-   "v": "+52",
+   "v": "+129",
    "k": "Point differential",
-   "rank": 196,
+   "rank": 100,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T19:17:20Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 2:17 PM ET",
+ "updated": "2026-12-17T01:35:18Z",
+ "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
  "team": {
   "abbr": "TEM",
   "name": "Temple Owls",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-6",
- "divisionPlace": "11th in American by overall record",
- "streak": "W2",
+ "record": "6-6",
+ "divisionPlace": "T-9th in American by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Dartmouth",
-  "opponentRecord": "6-5",
+  "week": "Game 13",
+  "opponent": "Wright State",
+  "opponentRecord": "8-3",
   "home": true,
-  "kickoffISO": "2026-12-16T23:30:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "6:30 PM ET",
+  "kickoffISO": "2026-12-19T19:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "2:00 PM ET",
   "venue": "Liacouras Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 72-68 vs. St. Bonaventure",
-     "body": "Temple beat St. Bonaventure 72-68 on a neutral site (Sat, Dec 12). That puts them at 5-6, 11th in American by overall record.",
+     "tag": "new",
+     "title": "Win, 81-66 vs. Dartmouth",
+     "body": "Temple beat Dartmouth 81-66 at home (Wed, Dec 16). That puts them at 6-6, T-9th in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Dartmouth",
-     "body": "Game 12: vs. Dartmouth (6-5), Wed, Dec 16 at 6:30 PM ET, Liacouras Center.",
+     "title": "Up next: vs. Wright State",
+     "body": "Game 13: vs. Wright State (8-3), Sat, Dec 19 at 2:00 PM ET, Liacouras Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Game Guide: Dartmouth",
      "body": "PHILADELPHIA – The Temple University men's basketball team hosts Dartmouth at 6:30 p.m. Wednesday at the Liacouras Center for the programs' first meeting in 68 years. Temple (5-6) has won two straight and is looking for its first three-game winning streak of the season.",
@@ -188,6 +188,13 @@
    "me": false
   },
   {
+   "team": "Temple Owls",
+   "abbr": "TEM",
+   "w": 6,
+   "l": 6,
+   "me": true
+  },
+  {
    "team": "Tulane Green Wave",
    "abbr": "TULN",
    "w": 6,
@@ -200,13 +207,6 @@
    "w": 6,
    "l": 6,
    "me": false
-  },
-  {
-   "team": "Temple Owls",
-   "abbr": "TEM",
-   "w": 5,
-   "l": 6,
-   "me": true
   },
   {
    "team": "UTSA Roadrunners",
@@ -341,8 +341,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "81-66"
   },
   {
    "wk": "13",
@@ -351,7 +351,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -509,31 +510,31 @@
   }
  ],
  "scouting": {
-  "title": "Dartmouth Big Green",
+  "title": "Wright State Raiders",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 6:30 PM ET · Liacouras Center"
+    "Sat, Dec 19 · 2:00 PM ET · Liacouras Center"
    ],
    [
     "Record",
-    "6-5 · 5th in Ivy by overall record"
+    "8-3 · T-5th in Horizon (1-1 conference)"
    ],
    [
     "Last game",
-    "W 87-75 at New Hampshire"
+    "W 121-53 vs. Cornerstone University"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "83.4 points per game (75th of 365)"
+    "84.5 points per game (51st of 365)"
    ],
    [
     "Defense",
-    "71.4 points allowed per game (167th of 365)"
+    "67.9 points allowed per game (81st of 365)"
    ]
   ],
   "keys": [],
@@ -548,27 +549,27 @@
   {
    "v": "81.8",
    "k": "Points per game",
-   "rank": 109,
+   "rank": 110,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": false,
+   "d": "981 points in 12 games"
+  },
+  {
+   "v": "74.9",
+   "k": "Points allowed per game",
+   "rank": 240,
    "of": 365,
    "tie": true,
-   "lowIsGood": false,
-   "d": "900 points in 11 games"
-  },
-  {
-   "v": "75.7",
-   "k": "Points allowed per game",
-   "rank": 261,
-   "of": 365,
-   "tie": false,
    "lowIsGood": true,
-   "d": "833 allowed"
+   "d": "899 allowed"
   },
   {
-   "v": "+67",
+   "v": "+82",
    "k": "Point differential",
-   "rank": 177,
+   "rank": 155,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],
