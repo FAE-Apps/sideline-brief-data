@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "TOL",
   "name": "Toledo Rockets",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-6",
- "divisionPlace": "T-3rd in MAC (2-2 conference)",
- "streak": "L1",
+ "record": "6-6",
+ "divisionPlace": "T-5th in MAC (2-2 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Oakland",
-  "opponentRecord": "1-11",
-  "home": true,
-  "kickoffISO": "2026-12-17T00:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Savage Arena",
+  "week": "Game 13",
+  "opponent": "Michigan",
+  "opponentRecord": "7-5",
+  "home": false,
+  "kickoffISO": "2026-12-30T17:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "12:00 PM ET",
+  "venue": "Crisler Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 66-75 at Western Michigan",
-     "body": "Toledo lost to Western Michigan 66-75 on the road (Sat, Dec 12). That puts them at 5-6, T-3rd in MAC (2-2 conference).",
+     "tag": "new",
+     "title": "Win, 84-83 vs. Oakland",
+     "body": "Toledo beat Oakland 84-83 at home (Wed, Dec 16). That puts them at 6-6, T-5th in MAC (2-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Oakland",
-     "body": "Game 12: vs. Oakland (1-11), Wed, Dec 16 at 7:00 PM ET, Savage Arena.",
+     "title": "Up next: at Michigan",
+     "body": "Game 13: at Michigan (7-5), Wed, Dec 30 at 12:00 PM ET, Crisler Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Rockets Survive Last-Minute Oakland Rally in 84-83 Home Win",
+     "body": "Will James Jr. (19 pts.) and Sean Jones (17 pts.) both register career scoring highs",
+     "sources": [
+      {
+       "name": "Toledo athletics",
+       "url": "https://utrockets.com/news/2026/12/16/mens-basketball-rockets-survive-last-minute-oakland-rally-in-84-83-home-win"
+      }
+     ],
+     "image": "https://utrockets.com/common/controls/image_handler.aspx?thumb_prefix=hhyftarf&image_path=/images/2026/12/16/Sean_Jones_-_Oakland_-_Web.jpg",
+     "published": "2026-12-17T03:20:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -96,20 +110,6 @@
      ],
      "image": "https://utrockets.com/common/controls/image_handler.aspx?thumb_prefix=hhyftarf&image_path=/images/2026/12/10/Will_James-Ohio-Web-Action.jpg",
      "published": "2026-12-10T22:05:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Hot Shooting & First-Half Spurt Spark Toledo to 80-67 Victory over EMU",
-     "body": "Mynor Strong pours in career-high 23 points",
-     "sources": [
-      {
-       "name": "Toledo athletics",
-       "url": "https://utrockets.com/news/2026/12/9/mens-basketball-hot-shooting-first-half-spurt-spark-toledo-to-80-67-victory-over-emu"
-      }
-     ],
-     "image": "https://utrockets.com/common/controls/image_handler.aspx?thumb_prefix=hhyftarf&image_path=/images/2026/12/9/Austin_Parks_-_EMU_-_Web.jpg",
-     "published": "2026-12-10T03:19:00Z"
     }
    ]
   }
@@ -134,7 +134,14 @@
   {
    "team": "Miami (OH) RedHawks",
    "abbr": "MOH",
-   "w": 1,
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Ohio Bobcats",
+   "abbr": "OHIO",
+   "w": 2,
    "l": 1,
    "me": false
   },
@@ -146,24 +153,10 @@
    "me": false
   },
   {
-   "team": "Ohio Bobcats",
-   "abbr": "OHIO",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Eastern Michigan Eagles",
    "abbr": "EMU",
    "w": 2,
    "l": 2,
-   "me": false
-  },
-  {
-   "team": "Bowling Green Falcons",
-   "abbr": "BGSU",
-   "w": 1,
-   "l": 1,
    "me": false
   },
   {
@@ -174,13 +167,6 @@
    "me": true
   },
   {
-   "team": "Ball State Cardinals",
-   "abbr": "BALL",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Massachusetts Minutemen",
    "abbr": "MASS",
    "w": 1,
@@ -188,8 +174,22 @@
    "me": false
   },
   {
+   "team": "Bowling Green Falcons",
+   "abbr": "BGSU",
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Buffalo Bulls",
    "abbr": "BUF",
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Ball State Cardinals",
+   "abbr": "BALL",
    "w": 1,
    "l": 2,
    "me": false
@@ -320,8 +320,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "84-83"
   },
   {
    "wk": "13",
@@ -330,7 +330,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 30",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -481,31 +482,31 @@
   }
  ],
  "scouting": {
-  "title": "Oakland Golden Grizzlies",
+  "title": "Michigan Wolverines",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 7:00 PM ET · Savage Arena"
+    "Wed, Dec 30 · 12:00 PM ET · Crisler Center"
    ],
    [
     "Record",
-    "1-11 · T-9th in Horizon (0-2 conference)"
+    "7-5 · T-6th in Big Ten (1-1 conference)"
    ],
    [
     "Last game",
-    "L 64-91 at Arkansas"
+    "W 90-74 vs. Northwestern"
    ],
    [
     "Streak",
-    "L6"
+    "W1"
    ],
    [
     "Offense",
-    "68.8 points per game (317th of 365)"
+    "85.5 points per game (41st of 365)"
    ],
    [
     "Defense",
-    "89.2 points allowed per game (360th of 365)"
+    "78.7 points allowed per game (307th of 365)"
    ]
   ],
   "keys": [],
@@ -518,27 +519,27 @@
  },
  "teamStats": [
   {
-   "v": "72.6",
+   "v": "73.6",
    "k": "Points per game",
-   "rank": 268,
+   "rank": 252,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "799 points in 11 games"
+   "d": "883 points in 12 games"
   },
   {
-   "v": "75.6",
+   "v": "76.2",
    "k": "Points allowed per game",
-   "rank": 260,
+   "rank": 269,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "832 allowed"
+   "d": "915 allowed"
   },
   {
-   "v": "-33",
+   "v": "-32",
    "k": "Point differential",
-   "rank": 286,
+   "rank": 285,
    "of": 365,
    "tie": false,
    "lowIsGood": false

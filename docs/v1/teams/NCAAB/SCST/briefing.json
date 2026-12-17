@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "SCST",
   "name": "South Carolina State Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-7",
- "divisionPlace": "3rd in MEAC by overall record",
- "streak": "L1",
+ "record": "4-8",
+ "divisionPlace": "T-3rd in MEAC by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Chattanooga",
-  "opponentRecord": "7-4",
+  "week": "Game 13",
+  "opponent": "Wichita State",
+  "opponentRecord": "10-2",
   "home": false,
-  "kickoffISO": "2026-12-17T00:30:00Z",
-  "dateLabel": "Wed, Dec 16",
+  "kickoffISO": "2026-12-19T00:30:00Z",
+  "dateLabel": "Fri, Dec 18",
   "timeLabel": "7:30 PM ET",
-  "venue": "McKenzie Arena",
+  "venue": "Charles Koch Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 76-82 at Northern Kentucky",
-     "body": "South Carolina State lost to Northern Kentucky 76-82 on the road (Fri, Dec 11). That puts them at 4-7, 3rd in MEAC by overall record.",
+     "tag": "new",
+     "title": "Loss, 63-74 at Chattanooga",
+     "body": "South Carolina State lost to Chattanooga 63-74 on the road (Wed, Dec 16). That puts them at 4-8, T-3rd in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Chattanooga",
-     "body": "Game 12: at Chattanooga (7-4), Wed, Dec 16 at 7:30 PM ET, McKenzie Arena.",
+     "title": "Up next: at Wichita State",
+     "body": "Game 13: at Wichita State (10-2), Fri, Dec 18 at 7:30 PM ET, Charles Koch Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -118,18 +118,18 @@
    "me": false
   },
   {
-   "team": "South Carolina State Bulldogs",
-   "abbr": "SCST",
-   "w": 4,
-   "l": 7,
-   "me": true
-  },
-  {
    "team": "Morgan State Bears",
    "abbr": "MORG",
    "w": 4,
    "l": 8,
    "me": false
+  },
+  {
+   "team": "South Carolina State Bulldogs",
+   "abbr": "SCST",
+   "w": 4,
+   "l": 8,
+   "me": true
   },
   {
    "team": "Norfolk State Spartans",
@@ -156,7 +156,7 @@
    "team": "Maryland Eastern Shore Hawks",
    "abbr": "UMES",
    "w": 2,
-   "l": 12,
+   "l": 13,
    "me": false
   }
  ],
@@ -278,8 +278,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "63-74"
   },
   {
    "wk": "13",
@@ -288,7 +288,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -445,31 +446,31 @@
   }
  ],
  "scouting": {
-  "title": "Chattanooga Mocs",
+  "title": "Wichita State Shockers",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 7:30 PM ET · McKenzie Arena"
+    "Fri, Dec 18 · 7:30 PM ET · Charles Koch Arena"
    ],
    [
     "Record",
-    "7-4 · T-7th in SoCon (0-0 conference)"
+    "10-2 · T-1st in American by overall record"
    ],
    [
     "Last game",
-    "W 108-53 vs. Point University"
+    "W 102-65 vs. Cameron"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "84.6 points per game (49th of 365)"
+    "86.9 points per game (30th of 365)"
    ],
    [
     "Defense",
-    "70.5 points allowed per game (144th of 365)"
+    "70.3 points allowed per game (147th of 365)"
    ]
   ],
   "keys": [],
@@ -482,29 +483,29 @@
  },
  "teamStats": [
   {
-   "v": "70.0",
+   "v": "69.4",
    "k": "Points per game",
-   "rank": 305,
+   "rank": 311,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "770 points in 11 games"
+   "d": "833 points in 12 games"
   },
   {
-   "v": "74.4",
+   "v": "74.3",
    "k": "Points allowed per game",
-   "rank": 232,
+   "rank": 226,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "818 allowed"
+   "d": "892 allowed"
   },
   {
-   "v": "-48",
+   "v": "-59",
    "k": "Point differential",
-   "rank": 297,
+   "rank": 309,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

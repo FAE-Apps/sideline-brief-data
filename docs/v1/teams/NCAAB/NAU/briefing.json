@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "NAU",
   "name": "Northern Arizona Lumberjacks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-6",
+ "record": "5-7",
  "divisionPlace": "T-5th in Big Sky (1-1 conference)",
- "streak": "W3",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "No. 22 West Virginia",
-  "opponentRecord": "9-2",
+  "week": "Game 13",
+  "opponent": "Iowa State",
+  "opponentRecord": "8-3",
   "home": false,
-  "kickoffISO": "2026-12-17T00:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "7:00 PM ET",
-  "venue": "WVU Coliseum",
+  "kickoffISO": "2026-12-21T23:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Hilton Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 93-65 vs. Justice College",
-     "body": "Northern Arizona beat Justice College 93-65 at home (Mon, Dec 14). That puts them at 5-6, T-5th in Big Sky (1-1 conference).",
+     "tag": "new",
+     "title": "Loss, 65-82 at West Virginia",
+     "body": "Northern Arizona lost to No. 22 West Virginia 65-82 on the road (Wed, Dec 16). That puts them at 5-7, T-5th in Big Sky (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at West Virginia",
-     "body": "Game 12: at No. 22 West Virginia (9-2), Wed, Dec 16 at 7:00 PM ET, WVU Coliseum.",
+     "title": "Up next: at Iowa State",
+     "body": "Game 13: at Iowa State (8-3), Mon, Dec 21 at 6:00 PM ET, Hilton Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Lumberjacks Refuse to Go Quietly Against No. 22/24 West Virginia",
+     "body": "MORGANTOWN, W.Va. (December 16, 2026) – The Northern Arizona men's basketball team battled No. 22/24 West Virginia until the very end despite falling 82-65 Wednesday night in Hope Coliseum.",
+     "sources": [
+      {
+       "name": "Northern Arizona athletics",
+       "url": "https://nauathletics.com/news/2026/12/16/mens-basketball-lumberjacks-refuse-to-go-quietly-against-no-22-24-west-virginia.aspx"
+      }
+     ],
+     "image": "https://nauathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/Tamiel_Green.png",
+     "published": "2026-12-17T03:35:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -313,8 +327,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "65-82"
   },
   {
    "wk": "13",
@@ -323,7 +337,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 21",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -485,35 +500,31 @@
   }
  ],
  "scouting": {
-  "title": "West Virginia Mountaineers",
+  "title": "Iowa State Cyclones",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 7:00 PM ET · WVU Coliseum"
+    "Mon, Dec 21 · 6:00 PM ET · Hilton Coliseum"
    ],
    [
     "Record",
-    "9-2 · T-4th in Big 12 by overall record"
-   ],
-   [
-    "Ranking",
-    "No. 22 in the AP Top 25"
+    "8-3 · T-10th in Big 12 by overall record"
    ],
    [
     "Last game",
-    "W 89-47 vs. Coppin State"
+    "W 93-42 vs. North Carolina Central"
    ],
    [
     "Streak",
-    "W5"
+    "W4"
    ],
    [
     "Offense",
-    "81.1 points per game (125th of 365)"
+    "78.2 points per game (166th of 365)"
    ],
    [
     "Defense",
-    "61.0 points allowed per game (10th of 365)"
+    "58.9 points allowed per game (3rd of 365)"
    ]
   ],
   "keys": [],
@@ -526,27 +537,27 @@
  },
  "teamStats": [
   {
-   "v": "74.7",
+   "v": "73.9",
    "k": "Points per game",
-   "rank": 236,
+   "rank": 248,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "822 points in 11 games"
+   "d": "887 points in 12 games"
   },
   {
-   "v": "75.8",
+   "v": "76.3",
    "k": "Points allowed per game",
-   "rank": 264,
+   "rank": 271,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "834 allowed"
+   "d": "916 allowed"
   },
   {
-   "v": "-12",
+   "v": "-29",
    "k": "Point differential",
-   "rank": 267,
+   "rank": 281,
    "of": 365,
    "tie": true,
    "lowIsGood": false

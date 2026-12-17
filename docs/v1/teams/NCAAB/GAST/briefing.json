@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "GAST",
   "name": "Georgia State Panthers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-7",
- "divisionPlace": "1st in Sun Belt (1-0 conference)",
- "streak": "W1",
+ "record": "5-8",
+ "divisionPlace": "T-5th in Sun Belt (1-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "James Madison",
-  "opponentRecord": "7-4",
+  "week": "Game 14",
+  "opponent": "Pittsburgh",
+  "opponentRecord": "11-1",
   "home": false,
-  "kickoffISO": "2026-12-17T00:00:00Z",
-  "dateLabel": "Wed, Dec 16",
+  "kickoffISO": "2026-12-19T00:00:00Z",
+  "dateLabel": "Fri, Dec 18",
   "timeLabel": "7:00 PM ET",
-  "venue": "Atlantic Union Bank Center",
+  "venue": "Petersen Events Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 85-80 vs. Texas Southern",
-     "body": "Georgia State beat Texas Southern 85-80 at home (Sat, Dec 12). That puts them at 5-7, 1st in Sun Belt (1-0 conference).",
+     "tag": "new",
+     "title": "Loss, 66-71 at James Madison",
+     "body": "Georgia State lost to James Madison 66-71 on the road (Wed, Dec 16). That puts them at 5-8, T-5th in Sun Belt (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at James Madison",
-     "body": "Game 13: at James Madison (7-4), Wed, Dec 16 at 7:00 PM ET, Atlantic Union Bank Center.",
+     "title": "Up next: at Pittsburgh",
+     "body": "Game 14: at Pittsburgh (11-1), Fri, Dec 18 at 7:00 PM ET, Petersen Events Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Fredson-Cole Records Double-Double at James Madison",
+     "body": "From the Georgia State athletics site · Wed, Dec 16.",
+     "sources": [
+      {
+       "name": "Georgia State athletics",
+       "url": "https://georgiastatesports.com/news/2026/12/16/mens-basketball-fredson-cole-records-double-double-in-georgia-states-71-66-loss-to-james-madison.aspx"
+      }
+     ],
+     "image": "https://georgiastatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/IMG_8223.jpeg",
+     "published": "2026-12-17T02:01:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -96,20 +110,6 @@
      ],
      "image": "https://georgiastatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/20261209_GSUMBB_V_KSU_LT307572.jpg",
      "published": "2026-12-11T14:30:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Georgia State Drops Game To Kennesaw State",
-     "body": "From the Georgia State athletics site · Wed, Dec 9.",
-     "sources": [
-      {
-       "name": "Georgia State athletics",
-       "url": "https://georgiastatesports.com/news/2026/12/9/mens-basketball-georgia-state-wins-rebound-battle-in-75-73-loss-to-kennesaw-state.aspx"
-      }
-     ],
-     "image": "https://georgiastatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/WIL07418_PYfWS.jpg",
-     "published": "2026-12-10T02:33:00Z"
     }
    ]
   }
@@ -118,22 +118,57 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Arkansas State Red Wolves",
+   "abbr": "ARST",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "James Madison Dukes",
+   "abbr": "JMU",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Marshall Thundering Herd",
+   "abbr": "MRSH",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Coastal Carolina Chanticleers",
+   "abbr": "CCU",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Georgia State Panthers",
    "abbr": "GAST",
    "w": 1,
-   "l": 0,
+   "l": 1,
    "me": true
   },
   {
-   "team": "Arkansas State Red Wolves",
-   "abbr": "ARST",
-   "w": 0,
-   "l": 0,
+   "team": "UL Monroe Warhawks",
+   "abbr": "ULM",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
    "team": "Old Dominion Monarchs",
    "abbr": "ODU",
+   "w": 0,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Louisiana Tech Bulldogs",
+   "abbr": "LT",
    "w": 0,
    "l": 0,
    "me": false
@@ -146,38 +181,10 @@
    "me": false
   },
   {
-   "team": "Louisiana Tech Bulldogs",
-   "abbr": "LT",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "James Madison Dukes",
-   "abbr": "JMU",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "South Alabama Jaguars",
    "abbr": "USA",
    "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Marshall Thundering Herd",
-   "abbr": "MRSH",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Coastal Carolina Chanticleers",
-   "abbr": "CCU",
-   "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -198,19 +205,12 @@
    "team": "Georgia Southern Eagles",
    "abbr": "GASO",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Louisiana Ragin' Cajuns",
    "abbr": "UL",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "UL Monroe Warhawks",
-   "abbr": "ULM",
    "w": 0,
    "l": 1,
    "me": false
@@ -344,8 +344,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "66-71"
   },
   {
    "wk": "14",
@@ -354,7 +354,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Fri, Dec 18",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -500,19 +501,19 @@
   }
  ],
  "scouting": {
-  "title": "James Madison Dukes",
+  "title": "Pittsburgh Panthers",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 7:00 PM ET · Atlantic Union Bank Center"
+    "Fri, Dec 18 · 7:00 PM ET · Petersen Events Center"
    ],
    [
     "Record",
-    "7-4 · T-2nd in Sun Belt (0-0 conference)"
+    "11-1 · T-2nd in ACC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 78-65 at North Carolina A&T"
+    "W 93-67 vs. Drexel"
    ],
    [
     "Streak",
@@ -520,11 +521,11 @@
    ],
    [
     "Offense",
-    "83.0 points per game (82nd of 365)"
+    "80.3 points per game (131st of 365)"
    ],
    [
     "Defense",
-    "70.2 points allowed per game (142nd of 365)"
+    "67.0 points allowed per game (64th of 365)"
    ]
   ],
   "keys": [],
@@ -537,27 +538,27 @@
  },
  "teamStats": [
   {
-   "v": "80.6",
+   "v": "79.5",
    "k": "Points per game",
-   "rank": 127,
+   "rank": 147,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "967 points in 12 games"
+   "d": "1033 points in 13 games"
   },
   {
-   "v": "75.1",
+   "v": "74.8",
    "k": "Points allowed per game",
-   "rank": 246,
+   "rank": 238,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "901 allowed"
+   "d": "972 allowed"
   },
   {
-   "v": "+66",
+   "v": "+61",
    "k": "Point differential",
-   "rank": 178,
+   "rank": 184,
    "of": 365,
    "tie": true,
    "lowIsGood": false

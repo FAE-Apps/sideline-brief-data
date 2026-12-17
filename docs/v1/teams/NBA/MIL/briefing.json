@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "MIL",
   "name": "Milwaukee Bucks",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "5-22",
+ "record": "5-23",
  "divisionPlace": "15th in the Eastern Conference",
- "streak": "L4",
+ "streak": "L5",
  "nextGame": {
-  "week": "Game 28",
-  "opponent": "Rockets",
-  "opponentRecord": "19-7",
-  "home": false,
-  "kickoffISO": "2026-12-17T01:30:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "8:30 PM ET",
+  "week": "Game 29",
+  "opponent": "Suns",
+  "opponentRecord": "12-14",
+  "home": true,
+  "kickoffISO": "2026-12-19T01:00:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 104-119 at Mavericks",
-     "body": "The Bucks lost to the Mavericks 104-119 on the road (Mon, Dec 14). They are 5-22, 15th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Loss, 111-122 at Rockets",
+     "body": "The Bucks lost to the Rockets 111-122 on the road (Wed, Dec 16). They are 5-23, 15th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Rockets",
-     "body": "Game 28: at the Rockets (19-7), Wed, Dec 16 at 8:30 PM ET.",
+     "title": "Up next: vs. Suns",
+     "body": "Game 29: vs. the Suns (12-14), Fri, Dec 18 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -59,14 +59,7 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 19,
-   "l": 8,
-   "me": false
-  },
-  {
-   "team": "Miami Heat",
-   "abbr": "MIA",
-   "w": 17,
+   "w": 20,
    "l": 8,
    "me": false
   },
@@ -74,6 +67,13 @@
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
    "w": 18,
+   "l": 9,
+   "me": false
+  },
+  {
+   "team": "Miami Heat",
+   "abbr": "MIA",
+   "w": 17,
    "l": 9,
    "me": false
   },
@@ -88,47 +88,47 @@
    "team": "Detroit Pistons",
    "abbr": "DET",
    "w": 15,
-   "l": 10,
-   "me": false
-  },
-  {
-   "team": "Orlando Magic",
-   "abbr": "ORL",
-   "w": 13,
    "l": 11,
    "me": false
   },
   {
    "team": "New York Knicks",
    "abbr": "NYK",
-   "w": 14,
+   "w": 15,
+   "l": 12,
+   "me": false
+  },
+  {
+   "team": "Orlando Magic",
+   "abbr": "ORL",
+   "w": 13,
    "l": 12,
    "me": false
   },
   {
    "team": "Chicago Bulls",
    "abbr": "CHI",
-   "w": 10,
+   "w": 11,
    "l": 15,
    "me": false
   },
   {
    "team": "Indiana Pacers",
    "abbr": "IND",
-   "w": 10,
-   "l": 15,
-   "me": false
-  },
-  {
-   "team": "Toronto Raptors",
-   "abbr": "TOR",
-   "w": 10,
+   "w": 11,
    "l": 15,
    "me": false
   },
   {
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
+   "w": 11,
+   "l": 16,
+   "me": false
+  },
+  {
+   "team": "Toronto Raptors",
+   "abbr": "TOR",
    "w": 10,
    "l": 16,
    "me": false
@@ -137,20 +137,20 @@
    "team": "Brooklyn Nets",
    "abbr": "BKN",
    "w": 9,
-   "l": 16,
+   "l": 17,
    "me": false
   },
   {
    "team": "Washington Wizards",
    "abbr": "WAS",
    "w": 9,
-   "l": 17,
+   "l": 18,
    "me": false
   },
   {
    "team": "Charlotte Hornets",
    "abbr": "CHA",
-   "w": 7,
+   "w": 8,
    "l": 17,
    "me": false
   },
@@ -158,7 +158,7 @@
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 22,
+   "l": 23,
    "me": true
   }
  ],
@@ -440,8 +440,8 @@
    "label": "Gm 28",
    "labelSpoken": "Game 28",
    "date": "Wed, Dec 16",
-   "time": "8:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "111-122"
   },
   {
    "wk": "29",
@@ -450,7 +450,8 @@
    "label": "Gm 29",
    "labelSpoken": "Game 29",
    "date": "Fri, Dec 18",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "30",
@@ -931,31 +932,31 @@
   }
  ],
  "scouting": {
-  "title": "Houston Rockets",
+  "title": "Phoenix Suns",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 8:30 PM ET"
+    "Fri, Dec 18 · 8:00 PM ET"
    ],
    [
     "Record",
-    "19-7 · 4th in the Western Conference"
+    "12-14 · 11th in the Western Conference"
    ],
    [
     "Last game",
-    "L 107-113 vs. Knicks"
+    "W 120-108 at Pistons"
    ],
    [
     "Streak",
-    "L2"
+    "W2"
    ],
    [
     "Offense",
-    "117.8 points per game (2nd of 30)"
+    "112.9 points per game (17th of 30)"
    ],
    [
     "Defense",
-    "109.7 points allowed per game (9th of 30)"
+    "114.4 points allowed per game (19th of 30)"
    ]
   ],
   "keys": [],
@@ -970,23 +971,23 @@
   {
    "v": "110.0",
    "k": "Points per game",
-   "rank": 24,
+   "rank": 23,
    "of": 30,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "2970 points in 27 games"
+   "d": "3081 points in 28 games"
   },
   {
-   "v": "120.6",
+   "v": "120.7",
    "k": "Points allowed per game",
    "rank": 30,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3257 allowed"
+   "d": "3379 allowed"
   },
   {
-   "v": "-287",
+   "v": "-298",
    "k": "Point differential",
    "rank": 29,
    "of": 30,

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T07:39:08Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 2:39 AM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "SAC",
   "name": "Sacramento Kings",
@@ -10,16 +10,16 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "3-21",
+ "record": "3-22",
  "divisionPlace": "15th in the Western Conference",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 25",
-  "opponent": "Thunder",
-  "opponentRecord": "13-12",
+  "week": "Game 26",
+  "opponent": "Pelicans",
+  "opponentRecord": "8-20",
   "home": false,
-  "kickoffISO": "2026-12-17T01:00:00Z",
-  "dateLabel": "Wed, Dec 16",
+  "kickoffISO": "2026-12-19T01:00:00Z",
+  "dateLabel": "Fri, Dec 18",
   "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 110-122 vs. Pelicans",
-     "body": "The Kings lost to the Pelicans 110-122 at home (Sun, Dec 13). They are 3-21, 15th in the Western Conference.",
+     "tag": "new",
+     "title": "Loss, 102-113 at Thunder",
+     "body": "The Kings lost to the Thunder 102-113 on the road (Wed, Dec 16). They are 3-22, 15th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Thunder",
-     "body": "Game 25: at the Thunder (13-12), Wed, Dec 16 at 8:00 PM ET.",
+     "title": "Up next: at Pelicans",
+     "body": "Game 26: at the Pelicans (8-20), Fri, Dec 18 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -59,42 +59,42 @@
   {
    "team": "San Antonio Spurs",
    "abbr": "SAS",
-   "w": 22,
+   "w": 23,
    "l": 6,
    "me": false
   },
   {
    "team": "Los Angeles Lakers",
    "abbr": "LAL",
-   "w": 19,
+   "w": 20,
    "l": 6,
+   "me": false
+  },
+  {
+   "team": "Houston Rockets",
+   "abbr": "HOU",
+   "w": 20,
+   "l": 7,
    "me": false
   },
   {
    "team": "Minnesota Timberwolves",
    "abbr": "MIN",
    "w": 20,
-   "l": 7,
-   "me": false
-  },
-  {
-   "team": "Houston Rockets",
-   "abbr": "HOU",
-   "w": 19,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
    "team": "Memphis Grizzlies",
    "abbr": "MEM",
-   "w": 18,
+   "w": 19,
    "l": 9,
    "me": false
   },
   {
    "team": "Dallas Mavericks",
    "abbr": "DAL",
-   "w": 14,
+   "w": 15,
    "l": 10,
    "me": false
   },
@@ -116,20 +116,20 @@
    "team": "Golden State Warriors",
    "abbr": "GSW",
    "w": 14,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
    "team": "Oklahoma City Thunder",
    "abbr": "OKC",
-   "w": 13,
+   "w": 14,
    "l": 12,
    "me": false
   },
   {
    "team": "Phoenix Suns",
    "abbr": "PHX",
-   "w": 11,
+   "w": 12,
    "l": 14,
    "me": false
   },
@@ -137,28 +137,28 @@
    "team": "New Orleans Pelicans",
    "abbr": "NOP",
    "w": 8,
-   "l": 19,
+   "l": 20,
    "me": false
   },
   {
    "team": "Utah Jazz",
    "abbr": "UTA",
    "w": 7,
-   "l": 20,
+   "l": 21,
    "me": false
   },
   {
    "team": "LA Clippers",
    "abbr": "LAC",
    "w": 5,
-   "l": 19,
+   "l": 20,
    "me": false
   },
   {
    "team": "Sacramento Kings",
    "abbr": "SAC",
    "w": 3,
-   "l": 21,
+   "l": 22,
    "me": true
   }
  ],
@@ -410,8 +410,8 @@
    "label": "Gm 25",
    "labelSpoken": "Game 25",
    "date": "Wed, Dec 16",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "102-113"
   },
   {
    "wk": "26",
@@ -420,7 +420,8 @@
    "label": "Gm 26",
    "labelSpoken": "Game 26",
    "date": "Fri, Dec 18",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "27",
@@ -928,31 +929,31 @@
   }
  ],
  "scouting": {
-  "title": "Oklahoma City Thunder",
+  "title": "New Orleans Pelicans",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 8:00 PM ET"
+    "Fri, Dec 18 · 8:00 PM ET"
    ],
    [
     "Record",
-    "13-12 · 10th in the Western Conference"
+    "8-20 · 12th in the Western Conference"
    ],
    [
     "Last game",
-    "W 116-110 vs. Raptors"
+    "L 113-114 vs. Knicks"
    ],
    [
     "Streak",
-    "W2"
+    "L2"
    ],
    [
     "Offense",
-    "113.2 points per game (15th of 30)"
+    "114.2 points per game (10th of 30)"
    ],
    [
     "Defense",
-    "110.7 points allowed per game (10th of 30)"
+    "119.8 points allowed per game (29th of 30)"
    ]
   ],
   "keys": [],
@@ -965,25 +966,25 @@
  },
  "teamStats": [
   {
-   "v": "106.3",
+   "v": "106.1",
    "k": "Points per game",
    "rank": 29,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2551 points in 24 games"
+   "d": "2653 points in 25 games"
   },
   {
-   "v": "118.6",
+   "v": "118.4",
    "k": "Points allowed per game",
    "rank": 27,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2846 allowed"
+   "d": "2959 allowed"
   },
   {
-   "v": "-295",
+   "v": "-306",
    "k": "Point differential",
    "rank": 30,
    "of": 30,

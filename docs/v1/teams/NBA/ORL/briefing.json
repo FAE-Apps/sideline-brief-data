@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "ORL",
   "name": "Orlando Magic",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "13-11",
- "divisionPlace": "6th in the Eastern Conference",
- "streak": "W2",
+ "record": "13-12",
+ "divisionPlace": "7th in the Eastern Conference",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 25",
-  "opponent": "Cavaliers",
-  "opponentRecord": "10-16",
-  "home": true,
-  "kickoffISO": "2026-12-17T00:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "7:00 PM ET",
+  "week": "Game 26",
+  "opponent": "Nets",
+  "opponentRecord": "9-17",
+  "home": false,
+  "kickoffISO": "2026-12-19T00:30:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "7:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 133-101 vs. 76ers",
-     "body": "The Magic beat the 76ers 133-101 at home (Mon, Dec 14). They are 13-11, 6th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Loss, 112-130 vs. Cavaliers",
+     "body": "The Magic lost to the Cavaliers 112-130 at home (Wed, Dec 16). They are 13-12, 7th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Cavaliers",
-     "body": "Game 25: vs. the Cavaliers (10-16), Wed, Dec 16 at 7:00 PM ET.",
+     "title": "Up next: at Nets",
+     "body": "Game 26: at the Nets (9-17), Fri, Dec 18 at 7:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -59,14 +59,7 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 19,
-   "l": 8,
-   "me": false
-  },
-  {
-   "team": "Miami Heat",
-   "abbr": "MIA",
-   "w": 17,
+   "w": 20,
    "l": 8,
    "me": false
   },
@@ -74,6 +67,13 @@
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
    "w": 18,
+   "l": 9,
+   "me": false
+  },
+  {
+   "team": "Miami Heat",
+   "abbr": "MIA",
+   "w": 17,
    "l": 9,
    "me": false
   },
@@ -88,47 +88,47 @@
    "team": "Detroit Pistons",
    "abbr": "DET",
    "w": 15,
-   "l": 10,
+   "l": 11,
+   "me": false
+  },
+  {
+   "team": "New York Knicks",
+   "abbr": "NYK",
+   "w": 15,
+   "l": 12,
    "me": false
   },
   {
    "team": "Orlando Magic",
    "abbr": "ORL",
    "w": 13,
-   "l": 11,
-   "me": true
-  },
-  {
-   "team": "New York Knicks",
-   "abbr": "NYK",
-   "w": 14,
    "l": 12,
-   "me": false
+   "me": true
   },
   {
    "team": "Chicago Bulls",
    "abbr": "CHI",
-   "w": 10,
+   "w": 11,
    "l": 15,
    "me": false
   },
   {
    "team": "Indiana Pacers",
    "abbr": "IND",
-   "w": 10,
-   "l": 15,
-   "me": false
-  },
-  {
-   "team": "Toronto Raptors",
-   "abbr": "TOR",
-   "w": 10,
+   "w": 11,
    "l": 15,
    "me": false
   },
   {
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
+   "w": 11,
+   "l": 16,
+   "me": false
+  },
+  {
+   "team": "Toronto Raptors",
+   "abbr": "TOR",
    "w": 10,
    "l": 16,
    "me": false
@@ -137,20 +137,20 @@
    "team": "Brooklyn Nets",
    "abbr": "BKN",
    "w": 9,
-   "l": 16,
+   "l": 17,
    "me": false
   },
   {
    "team": "Washington Wizards",
    "abbr": "WAS",
    "w": 9,
-   "l": 17,
+   "l": 18,
    "me": false
   },
   {
    "team": "Charlotte Hornets",
    "abbr": "CHA",
-   "w": 7,
+   "w": 8,
    "l": 17,
    "me": false
   },
@@ -158,7 +158,7 @@
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 22,
+   "l": 23,
    "me": false
   }
  ],
@@ -410,8 +410,8 @@
    "label": "Gm 25",
    "labelSpoken": "Game 25",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "112-130"
   },
   {
    "wk": "26",
@@ -420,7 +420,8 @@
    "label": "Gm 26",
    "labelSpoken": "Game 26",
    "date": "Fri, Dec 18",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "27",
@@ -928,31 +929,31 @@
   }
  ],
  "scouting": {
-  "title": "Cleveland Cavaliers",
+  "title": "Brooklyn Nets",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 7:00 PM ET"
+    "Fri, Dec 18 · 7:30 PM ET"
    ],
    [
     "Record",
-    "10-16 · 11th in the Eastern Conference"
+    "9-17 · 12th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 113-117 vs. Spurs"
+    "L 118-124 vs. Mavericks"
    ],
    [
     "Streak",
-    "L4"
+    "L1"
    ],
    [
     "Offense",
-    "114.8 points per game (8th of 30)"
+    "111.2 points per game (21st of 30)"
    ],
    [
     "Defense",
-    "117.9 points allowed per game (26th of 30)"
+    "116.7 points allowed per game (25th of 30)"
    ]
   ],
   "keys": [],
@@ -965,27 +966,27 @@
  },
  "teamStats": [
   {
-   "v": "109.3",
+   "v": "109.4",
    "k": "Points per game",
    "rank": 26,
    "of": 30,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "2624 points in 24 games"
+   "d": "2736 points in 25 games"
   },
   {
-   "v": "108.8",
+   "v": "109.6",
    "k": "Points allowed per game",
-   "rank": 6,
+   "rank": 8,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2610 allowed"
+   "d": "2740 allowed"
   },
   {
-   "v": "+14",
+   "v": "-4",
    "k": "Point differential",
-   "rank": 15,
+   "rank": 16,
    "of": 30,
    "tie": false,
    "lowIsGood": false

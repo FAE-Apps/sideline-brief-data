@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "OKST",
   "name": "Oklahoma State Cowboys",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-3",
- "divisionPlace": "T-9th in Big 12 by overall record",
- "streak": "L1",
+ "record": "9-3",
+ "divisionPlace": "9th in Big 12 by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Oral Roberts",
-  "opponentRecord": "6-4",
+  "week": "Game 13",
+  "opponent": "Northwestern",
+  "opponentRecord": "6-6",
   "home": true,
-  "kickoffISO": "2026-12-17T01:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Gallagher-Iba Arena",
-  "note": null
+  "kickoffISO": "2026-12-20T18:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "1:00 PM ET",
+  "venue": "BOK Center",
+  "note": "Neutral site"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 75-79 vs. Oklahoma",
-     "body": "Oklahoma State lost to Oklahoma 75-79 on a neutral site (Sat, Dec 12). That puts them at 8-3, T-9th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Win, 79-64 vs. Oral Roberts",
+     "body": "Oklahoma State beat Oral Roberts 79-64 at home (Wed, Dec 16). That puts them at 9-3, 9th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Oral Roberts",
-     "body": "Game 12: vs. Oral Roberts (6-4), Wed, Dec 16 at 8:00 PM ET, Gallagher-Iba Arena.",
+     "title": "Up next: vs. Northwestern",
+     "body": "Game 13: vs. Northwestern (6-6), Sun, Dec 20 at 1:00 PM ET, BOK Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,33 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Postgame Notes: OSU vs. ORU",
+     "body": "Oklahoma State 79, Oral Roberts 64",
+     "sources": [
+      {
+       "name": "Oklahoma State athletics",
+       "url": "https://okstate.com/news/2026/12/16/cowboy-basketball-postgame-notes-osu-vs-oru"
+      }
+     ],
+     "published": "2026-12-17T04:26:00Z"
+    },
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Halaifonua scores 24 points as Cowboys rally past ORU, 79-64",
+     "body": "STILLWATER — Julius Halaifonua scored 24 points and Oklahoma State pulled away early in the second half to beat Oral Roberts 79-64 on Wednesday night.",
+     "sources": [
+      {
+       "name": "Oklahoma State athletics",
+       "url": "https://okstate.com/news/2026/12/16/cowboy-basketball-halaifonua-scores-24-points-as-cowboys-rally-past-oru-79-64"
+      }
+     ],
+     "image": "https://okstate.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/20261216_MBB_vs_ORU_18.jpg",
+     "published": "2026-12-17T04:20:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -138,6 +165,13 @@
    "me": false
   },
   {
+   "team": "West Virginia Mountaineers",
+   "abbr": "WVU",
+   "w": 10,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Arizona Wildcats",
    "abbr": "ARIZ",
    "w": 9,
@@ -166,11 +200,11 @@
    "me": false
   },
   {
-   "team": "West Virginia Mountaineers",
-   "abbr": "WVU",
+   "team": "Oklahoma State Cowboys",
+   "abbr": "OKST",
    "w": 9,
-   "l": 2,
-   "me": false
+   "l": 3,
+   "me": true
   },
   {
    "team": "Iowa State Cyclones",
@@ -187,13 +221,6 @@
    "me": false
   },
   {
-   "team": "Oklahoma State Cowboys",
-   "abbr": "OKST",
-   "w": 8,
-   "l": 3,
-   "me": true
-  },
-  {
    "team": "Baylor Bears",
    "abbr": "BAY",
    "w": 7,
@@ -204,20 +231,20 @@
    "team": "UCF Knights",
    "abbr": "UCF",
    "w": 7,
-   "l": 4,
-   "me": false
-  },
-  {
-   "team": "Colorado Buffaloes",
-   "abbr": "COLO",
-   "w": 6,
    "l": 5,
    "me": false
   },
   {
    "team": "Utah Utes",
    "abbr": "UTAH",
-   "w": 5,
+   "w": 6,
+   "l": 5,
+   "me": false
+  },
+  {
+   "team": "Colorado Buffaloes",
+   "abbr": "COLO",
+   "w": 6,
    "l": 5,
    "me": false
   },
@@ -347,8 +374,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "79-64"
   },
   {
    "wk": "13",
@@ -357,7 +384,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -530,19 +558,19 @@
   }
  ],
  "scouting": {
-  "title": "Oral Roberts Golden Eagles",
+  "title": "Northwestern Wildcats",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 8:00 PM ET · Gallagher-Iba Arena"
+    "Sun, Dec 20 · 1:00 PM ET · BOK Center"
    ],
    [
     "Record",
-    "6-4 · 2nd in Summit by overall record"
+    "6-6 · T-14th in Big Ten (0-2 conference)"
    ],
    [
     "Last game",
-    "W 68-67 vs. Louisiana"
+    "W 75-67 vs. Mercyhurst"
    ],
    [
     "Streak",
@@ -550,11 +578,11 @@
    ],
    [
     "Offense",
-    "74.5 points per game (240th of 365)"
+    "69.1 points per game (314th of 365)"
    ],
    [
     "Defense",
-    "68.6 points allowed per game (103rd of 365)"
+    "71.2 points allowed per game (165th of 365)"
    ]
   ],
   "keys": [],
@@ -567,27 +595,27 @@
  },
  "teamStats": [
   {
-   "v": "88.2",
+   "v": "87.4",
    "k": "Points per game",
-   "rank": 21,
+   "rank": 29,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "970 points in 11 games"
+   "d": "1049 points in 12 games"
   },
   {
-   "v": "70.7",
+   "v": "70.2",
    "k": "Points allowed per game",
-   "rank": 147,
+   "rank": 143,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "778 allowed"
+   "d": "842 allowed"
   },
   {
-   "v": "+192",
+   "v": "+207",
    "k": "Point differential",
-   "rank": 39,
+   "rank": 33,
    "of": 365,
    "tie": true,
    "lowIsGood": false

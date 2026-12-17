@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "ALST",
   "name": "Alabama State Hornets",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-8",
- "divisionPlace": "4th in SWAC by overall record",
- "streak": "L3",
+ "record": "4-8",
+ "divisionPlace": "T-3rd in SWAC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "West Florida",
-  "opponentRecord": "4-8",
+  "week": "Game 13",
+  "opponent": "Air Force",
+  "opponentRecord": "6-5",
   "home": false,
-  "kickoffISO": "2026-12-16T23:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "6:00 PM ET",
-  "venue": "UWF Field House",
+  "kickoffISO": "2026-12-19T01:30:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "8:30 PM ET",
+  "venue": "Clune Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 44-88 at Auburn",
-     "body": "Alabama State lost to Auburn 44-88 on the road (Sun, Dec 13). That puts them at 3-8, 4th in SWAC by overall record.",
+     "tag": "new",
+     "title": "Win, 58-57 at West Florida",
+     "body": "Alabama State beat West Florida 58-57 on the road (Wed, Dec 16). That puts them at 4-8, T-3rd in SWAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at West Florida",
-     "body": "Game 12: at West Florida (4-8), Wed, Dec 16 at 6:00 PM ET, UWF Field House.",
+     "title": "Up next: at Air Force",
+     "body": "Game 13: at Air Force (6-5), Fri, Dec 18 at 8:30 PM ET, Clune Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "McMillan's Late Jumper Lifts Alabama State Past West Florida, 58-57",
+     "body": "PENSACOLA, Fla. | Paul McMillan IV's jumper in the paint with 2.2 seconds remaining lifted Alabama State men's basketball to a thrilling 58-57 victory over the University of West Florida on Wednesday night at PenAir Arena.",
+     "sources": [
+      {
+       "name": "Alabama State athletics",
+       "url": "https://bamastatesports.com/news/2026/12/16/mens-basketball-mcmillans-late-jumper-lifts-alabama-state-past-west-florida-58-57.aspx"
+      }
+     ],
+     "image": "https://bamastatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/34_Paul_McMillan_IV_TCU2.jpg",
+     "published": "2026-12-17T03:49:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://bamastatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/23/34_Paul_McMillan.jpg",
      "published": "2026-11-24T05:07:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Hornets Place Three Players in Double Digits in Loss at Fresno State",
-     "body": "FRESNO, Calif. | Alabama State men's basketball fell to Fresno State 92-68 on Friday night at the Save Mart Center.",
-     "sources": [
-      {
-       "name": "Alabama State athletics",
-       "url": "https://bamastatesports.com/news/2026/11/20/mens-basketball-hornets-place-three-players-in-double-digits-in-loss-at-fresno-state.aspx"
-      }
-     ],
-     "image": "https://bamastatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/20/30_Terrence_Hampton.jpg",
-     "published": "2026-11-21T05:22:00Z"
     }
    ]
   }
@@ -197,7 +197,7 @@
   {
    "team": "Alabama State Hornets",
    "abbr": "ALST",
-   "w": 3,
+   "w": 4,
    "l": 8,
    "me": true
   },
@@ -212,7 +212,7 @@
    "team": "Southern Jaguars",
    "abbr": "SOU",
    "w": 2,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
@@ -226,7 +226,7 @@
    "team": "Texas Southern Tigers",
    "abbr": "TXSO",
    "w": 1,
-   "l": 9,
+   "l": 10,
    "me": false
   },
   {
@@ -247,7 +247,7 @@
    "team": "Alcorn State Braves",
    "abbr": "ALCN",
    "w": 0,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
@@ -376,8 +376,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "58-57"
   },
   {
    "wk": "13",
@@ -386,7 +386,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "8:30 PM ET"
+   "time": "8:30 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -563,19 +564,19 @@
   }
  ],
  "scouting": {
-  "title": "West Florida Argonauts",
+  "title": "Air Force Falcons",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 6:00 PM ET · UWF Field House"
+    "Fri, Dec 18 · 8:30 PM ET · Clune Arena"
    ],
    [
     "Record",
-    "4-8 · T-6th in ASUN by overall record"
+    "6-5 · T-9th in Mountain West by overall record"
    ],
    [
     "Last game",
-    "L 73-76 vs. Navy"
+    "L 68-76 at Austin Peay"
    ],
    [
     "Streak",
@@ -583,11 +584,11 @@
    ],
    [
     "Offense",
-    "82.2 points per game (101st of 365)"
+    "83.0 points per game (84th of 365)"
    ],
    [
     "Defense",
-    "71.2 points allowed per game (164th of 365)"
+    "82.4 points allowed per game (345th of 365)"
    ]
   ],
   "keys": [],
@@ -600,29 +601,29 @@
  },
  "teamStats": [
   {
-   "v": "62.4",
+   "v": "62.0",
    "k": "Points per game",
-   "rank": 354,
+   "rank": 356,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "686 points in 11 games"
+   "d": "744 points in 12 games"
   },
   {
-   "v": "80.2",
+   "v": "78.2",
    "k": "Points allowed per game",
-   "rank": 329,
+   "rank": 299,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "882 allowed"
+   "d": "939 allowed"
   },
   {
-   "v": "-196",
+   "v": "-195",
    "k": "Point differential",
    "rank": 355,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

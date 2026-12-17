@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "MOH",
   "name": "Miami (OH) RedHawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-2",
- "divisionPlace": "T-3rd in MAC (1-1 conference)",
- "streak": "L2",
+ "record": "8-2",
+ "divisionPlace": "T-3rd in MAC (2-1 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Bowling Green",
-  "opponentRecord": "5-4",
-  "home": false,
-  "kickoffISO": "2026-12-17T00:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Stroh Center",
+  "week": "Game 11",
+  "opponent": "Ball State",
+  "opponentRecord": "4-7",
+  "home": true,
+  "kickoffISO": "2026-12-19T18:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Millett Hall",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 69-92 at High Point",
-     "body": "Miami (OH) lost to High Point 69-92 on the road (Sat, Dec 12). That puts them at 7-2, T-3rd in MAC (1-1 conference).",
+     "tag": "new",
+     "title": "Win, 86-83 at Bowling Green",
+     "body": "Miami (OH) beat Bowling Green 86-83 on the road (Wed, Dec 16). That puts them at 8-2, T-3rd in MAC (2-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Bowling Green",
-     "body": "Game 10: at Bowling Green (5-4), Wed, Dec 16 at 7:00 PM ET, Stroh Center.",
+     "title": "Up next: vs. Ball State",
+     "body": "Game 11: vs. Ball State (4-7), Sat, Dec 19 at 1:00 PM ET, Millett Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "RedHawks Edge Past Bowling Green, 86-83",
+     "body": "BOWLING GREEN, Ohio – The Miami University men's basketball team edged past Bowling Green 86-83 on Wednesday night at the Stroh Center. Miami rises to 8-2 (2-1 MAC), while the Falcons fall to 5-5 (1-2 MAC).",
+     "sources": [
+      {
+       "name": "Miami (OH) athletics",
+       "url": "https://miamiredhawks.com/news/2026/12/16/mens-basketball-redhawks-edge-past-bowling-green-86-83"
+      }
+     ],
+     "image": "https://miamiredhawks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/DSC_9193.jpeg",
+     "published": "2026-12-17T02:47:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -134,22 +148,22 @@
   {
    "team": "Miami (OH) RedHawks",
    "abbr": "MOH",
-   "w": 1,
+   "w": 2,
    "l": 1,
    "me": true
+  },
+  {
+   "team": "Ohio Bobcats",
+   "abbr": "OHIO",
+   "w": 2,
+   "l": 1,
+   "me": false
   },
   {
    "team": "Western Michigan Broncos",
    "abbr": "WMU",
    "w": 2,
    "l": 2,
-   "me": false
-  },
-  {
-   "team": "Ohio Bobcats",
-   "abbr": "OHIO",
-   "w": 1,
-   "l": 1,
    "me": false
   },
   {
@@ -160,24 +174,10 @@
    "me": false
   },
   {
-   "team": "Bowling Green Falcons",
-   "abbr": "BGSU",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Toledo Rockets",
    "abbr": "TOL",
    "w": 2,
    "l": 2,
-   "me": false
-  },
-  {
-   "team": "Ball State Cardinals",
-   "abbr": "BALL",
-   "w": 1,
-   "l": 1,
    "me": false
   },
   {
@@ -188,8 +188,22 @@
    "me": false
   },
   {
+   "team": "Bowling Green Falcons",
+   "abbr": "BGSU",
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Buffalo Bulls",
    "abbr": "BUF",
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Ball State Cardinals",
+   "abbr": "BALL",
    "w": 1,
    "l": 2,
    "me": false
@@ -300,8 +314,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "86-83"
   },
   {
    "wk": "11",
@@ -310,7 +324,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 19",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -479,31 +494,31 @@
   }
  ],
  "scouting": {
-  "title": "Bowling Green Falcons",
+  "title": "Ball State Cardinals",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 7:00 PM ET · Stroh Center"
+    "Sat, Dec 19 · 1:00 PM ET · Millett Hall"
    ],
    [
     "Record",
-    "5-4 · T-3rd in MAC (1-1 conference)"
+    "4-7 · T-8th in MAC (1-2 conference)"
    ],
    [
     "Last game",
-    "W 84-64 vs. Western Michigan"
+    "L 78-83 vs. Ohio"
    ],
    [
     "Streak",
-    "W1"
+    "L2"
    ],
    [
     "Offense",
-    "78.4 points per game (162nd of 365)"
+    "71.5 points per game (289th of 365)"
    ],
    [
     "Defense",
-    "77.2 points allowed per game (287th of 365)"
+    "71.3 points allowed per game (167th of 365)"
    ]
   ],
   "keys": [],
@@ -516,27 +531,27 @@
  },
  "teamStats": [
   {
-   "v": "81.4",
+   "v": "81.9",
    "k": "Points per game",
-   "rank": 120,
+   "rank": 107,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "733 points in 9 games"
+   "d": "819 points in 10 games"
   },
   {
-   "v": "75.4",
+   "v": "76.2",
    "k": "Points allowed per game",
-   "rank": 255,
+   "rank": 268,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "679 allowed"
+   "d": "762 allowed"
   },
   {
-   "v": "+54",
+   "v": "+57",
    "k": "Point differential",
-   "rank": 194,
+   "rank": 190,
    "of": 365,
    "tie": true,
    "lowIsGood": false

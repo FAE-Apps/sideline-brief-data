@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "SPU",
   "name": "Saint Peter's Peacocks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-7",
+ "record": "2-8",
  "divisionPlace": "T-1st in Metro (2-0 conference)",
- "streak": "W2",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "Rutgers",
-  "opponentRecord": "6-4",
-  "home": false,
-  "kickoffISO": "2026-12-16T23:30:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "6:30 PM ET",
-  "venue": "Jersey Mike’s Arena",
+  "week": "Game 11",
+  "opponent": "Le Moyne",
+  "opponentRecord": "4-9",
+  "home": true,
+  "kickoffISO": "2026-12-19T00:00:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Yanitelli Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 79-64 vs. Sacred Heart",
-     "body": "Saint Peter's beat Sacred Heart 79-64 at home (Sun, Dec 6). That puts them at 2-7, T-1st in Metro (2-0 conference).",
+     "tag": "new",
+     "title": "Loss, 67-85 at Rutgers",
+     "body": "Saint Peter's lost to Rutgers 67-85 on the road (Wed, Dec 16). That puts them at 2-8, T-1st in Metro (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Rutgers",
-     "body": "Game 10: at Rutgers (6-4), Wed, Dec 16 at 6:30 PM ET, Jersey Mike’s Arena.",
+     "title": "Up next: vs. Le Moyne",
+     "body": "Game 11: vs. Le Moyne (4-9), Fri, Dec 18 at 7:00 PM ET, Yanitelli Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men’s Basketball Battles In-State Foe Rutgers, Falls to Scarlet Knights",
+     "body": "PISCATAWAY, N.J. – Saint Peter's men's basketball battled fellow NJ foe Rutgers but the Peacocks fell to the Scarlet Knights 85-67 in a non-conference tilt. The Peacocks fall to 2-8, while the Scarlet Knights improve to 7-4.",
+     "sources": [
+      {
+       "name": "Saint Peter's athletics",
+       "url": "https://saintpeterspeacocks.com/news/2026/12/16/mens-basketball-mens-basketball-battles-in-state-foe-rutgers-falls-to-scarlet-knights.aspx"
+      }
+     ],
+     "image": "https://saintpeterspeacocks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/patterson_at_rutgers_2026.jpg",
+     "published": "2026-12-17T02:09:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -307,8 +321,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 16",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "67-85"
   },
   {
    "wk": "11",
@@ -317,7 +331,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Fri, Dec 18",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -491,31 +506,31 @@
   }
  ],
  "scouting": {
-  "title": "Rutgers Scarlet Knights",
+  "title": "Le Moyne Dolphins",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 6:30 PM ET · Jersey Mike’s Arena"
+    "Fri, Dec 18 · 7:00 PM ET · Yanitelli Center"
    ],
    [
     "Record",
-    "6-4 · T-6th in Big Ten (1-1 conference)"
+    "4-9 · T-6th in NEC by overall record"
    ],
    [
     "Last game",
-    "L 64-67 vs. Seton Hall"
+    "L 63-75 at Fairfield"
    ],
    [
     "Streak",
-    "L1"
+    "L4"
    ],
    [
     "Offense",
-    "83.0 points per game (82nd of 365)"
+    "68.9 points per game (317th of 365)"
    ],
    [
     "Defense",
-    "72.4 points allowed per game (193rd of 365)"
+    "73.6 points allowed per game (210th of 365)"
    ]
   ],
   "keys": [],
@@ -528,29 +543,29 @@
  },
  "teamStats": [
   {
-   "v": "55.0",
+   "v": "56.2",
    "k": "Points per game",
-   "rank": 365,
+   "rank": 364,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "495 points in 9 games"
+   "d": "562 points in 10 games"
   },
   {
-   "v": "65.4",
+   "v": "67.4",
    "k": "Points allowed per game",
-   "rank": 44,
+   "rank": 72,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "589 allowed"
+   "d": "674 allowed"
   },
   {
-   "v": "-94",
+   "v": "-112",
    "k": "Point differential",
-   "rank": 332,
+   "rank": 337,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

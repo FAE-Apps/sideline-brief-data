@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "BOS",
   "name": "Boston Celtics",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "19-8",
+ "record": "20-8",
  "divisionPlace": "1st in the Eastern Conference",
- "streak": "W7",
+ "streak": "W8",
  "nextGame": {
-  "week": "Game 28",
-  "opponent": "Wizards",
-  "opponentRecord": "9-17",
+  "week": "Game 29",
+  "opponent": "Jazz",
+  "opponentRecord": "7-21",
   "home": true,
-  "kickoffISO": "2026-12-17T00:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-19T00:30:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "7:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 134-103 vs. Wizards",
-     "body": "The Celtics beat the Wizards 134-103 at home (Mon, Dec 14). They are 19-8, 1st in the Eastern Conference.",
+     "tag": "new",
+     "title": "Win, 119-114 vs. Wizards",
+     "body": "The Celtics beat the Wizards 119-114 at home (Wed, Dec 16). They are 20-8, 1st in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Wizards",
-     "body": "Game 28: vs. the Wizards (9-17), Wed, Dec 16 at 7:00 PM ET.",
+     "title": "Up next: vs. Jazz",
+     "body": "Game 29: vs. the Jazz (7-21), Fri, Dec 18 at 7:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -59,21 +59,21 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 19,
+   "w": 20,
    "l": 8,
    "me": true
-  },
-  {
-   "team": "Miami Heat",
-   "abbr": "MIA",
-   "w": 17,
-   "l": 8,
-   "me": false
   },
   {
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
    "w": 18,
+   "l": 9,
+   "me": false
+  },
+  {
+   "team": "Miami Heat",
+   "abbr": "MIA",
+   "w": 17,
    "l": 9,
    "me": false
   },
@@ -88,47 +88,47 @@
    "team": "Detroit Pistons",
    "abbr": "DET",
    "w": 15,
-   "l": 10,
-   "me": false
-  },
-  {
-   "team": "Orlando Magic",
-   "abbr": "ORL",
-   "w": 13,
    "l": 11,
    "me": false
   },
   {
    "team": "New York Knicks",
    "abbr": "NYK",
-   "w": 14,
+   "w": 15,
+   "l": 12,
+   "me": false
+  },
+  {
+   "team": "Orlando Magic",
+   "abbr": "ORL",
+   "w": 13,
    "l": 12,
    "me": false
   },
   {
    "team": "Chicago Bulls",
    "abbr": "CHI",
-   "w": 10,
+   "w": 11,
    "l": 15,
    "me": false
   },
   {
    "team": "Indiana Pacers",
    "abbr": "IND",
-   "w": 10,
-   "l": 15,
-   "me": false
-  },
-  {
-   "team": "Toronto Raptors",
-   "abbr": "TOR",
-   "w": 10,
+   "w": 11,
    "l": 15,
    "me": false
   },
   {
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
+   "w": 11,
+   "l": 16,
+   "me": false
+  },
+  {
+   "team": "Toronto Raptors",
+   "abbr": "TOR",
    "w": 10,
    "l": 16,
    "me": false
@@ -137,20 +137,20 @@
    "team": "Brooklyn Nets",
    "abbr": "BKN",
    "w": 9,
-   "l": 16,
+   "l": 17,
    "me": false
   },
   {
    "team": "Washington Wizards",
    "abbr": "WAS",
    "w": 9,
-   "l": 17,
+   "l": 18,
    "me": false
   },
   {
    "team": "Charlotte Hornets",
    "abbr": "CHA",
-   "w": 7,
+   "w": 8,
    "l": 17,
    "me": false
   },
@@ -158,7 +158,7 @@
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 22,
+   "l": 23,
    "me": false
   }
  ],
@@ -440,8 +440,8 @@
    "label": "Gm 28",
    "labelSpoken": "Game 28",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "119-114"
   },
   {
    "wk": "29",
@@ -450,7 +450,8 @@
    "label": "Gm 29",
    "labelSpoken": "Game 29",
    "date": "Fri, Dec 18",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "30",
@@ -940,31 +941,31 @@
   }
  ],
  "scouting": {
-  "title": "Washington Wizards",
+  "title": "Utah Jazz",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 7:00 PM ET"
+    "Fri, Dec 18 · 7:30 PM ET"
    ],
    [
     "Record",
-    "9-17 · 13th in the Eastern Conference"
+    "7-21 · 13th in the Western Conference"
    ],
    [
     "Last game",
-    "L 103-134 at Celtics"
+    "L 96-131 at Bulls"
    ],
    [
     "Streak",
-    "L2"
+    "L3"
    ],
    [
     "Offense",
-    "108.9 points per game (28th of 30)"
+    "110.0 points per game (23rd of 30)"
    ],
    [
     "Defense",
-    "115.8 points allowed per game (21st of 30)"
+    "116.4 points allowed per game (24th of 30)"
    ]
   ],
   "keys": [],
@@ -977,25 +978,25 @@
  },
  "teamStats": [
   {
-   "v": "111.6",
+   "v": "111.9",
    "k": "Points per game",
    "rank": 19,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3014 points in 27 games"
+   "d": "3133 points in 28 games"
   },
   {
-   "v": "102.1",
+   "v": "102.5",
    "k": "Points allowed per game",
    "rank": 1,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2757 allowed"
+   "d": "2871 allowed"
   },
   {
-   "v": "+257",
+   "v": "+262",
    "k": "Point differential",
    "rank": 2,
    "of": 30,

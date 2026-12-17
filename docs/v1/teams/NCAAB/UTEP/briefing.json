@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "UTEP",
   "name": "UTEP Miners",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-3",
- "divisionPlace": "6th in Mountain West by overall record",
- "streak": "L2",
+ "record": "7-3",
+ "divisionPlace": "T-5th in Mountain West by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 10",
-  "opponent": "UT Permian Basin",
-  "opponentRecord": null,
+  "week": "Game 11",
+  "opponent": "Howard",
+  "opponentRecord": "6-6",
   "home": true,
-  "kickoffISO": "2026-12-17T02:00:00Z",
-  "dateLabel": "Wed, Dec 16",
+  "kickoffISO": "2026-12-21T02:00:00Z",
+  "dateLabel": "Sun, Dec 20",
   "timeLabel": "9:00 PM ET",
   "venue": "Don Haskins Center",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 75-79 vs. North Dakota",
-     "body": "UTEP lost to North Dakota 75-79 at home (Sat, Dec 5). That puts them at 6-3, 6th in Mountain West by overall record.",
+     "tag": "new",
+     "title": "Win, 87-63 vs. UT Permian Basin",
+     "body": "UTEP beat UT Permian Basin 87-63 at home (Wed, Dec 16). That puts them at 7-3, T-5th in Mountain West by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. UT Permian Basin",
-     "body": "Game 10: vs. UT Permian Basin, Wed, Dec 16 at 9:00 PM ET, Don Haskins Center.",
+     "title": "Up next: vs. Howard",
+     "body": "Game 11: vs. Howard (6-6), Sun, Dec 20 at 9:00 PM ET, Don Haskins Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "UTEP Shoots Past Division II UTPB, 87-63, Behind Seventh-Best Percentage In School History",
+     "body": "From the UTEP athletics site · Thu, Dec 17.",
+     "sources": [
+      {
+       "name": "UTEP athletics",
+       "url": "https://utepminers.com/news/2026/12/16/mens-basketball-utep-shoots-past-division-ii-utpb-87-63-behind-seventh-best-percentage-in-school-history.aspx"
+      }
+     ],
+     "image": "https://utepminers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/LeifMoeller-vs.UTPB.png",
+     "published": "2026-12-17T05:56:00Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -141,7 +155,7 @@
   {
    "team": "UTEP Miners",
    "abbr": "UTEP",
-   "w": 6,
+   "w": 7,
    "l": 3,
    "me": true
   },
@@ -272,8 +286,8 @@
    "label": "Gm 10",
    "labelSpoken": "Game 10",
    "date": "Wed, Dec 16",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "87-63"
   },
   {
    "wk": "11",
@@ -282,7 +296,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sun, Dec 20",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "12",
@@ -441,32 +456,67 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Howard Bison",
+  "facts": [
+   [
+    "Game",
+    "Sun, Dec 20 · 9:00 PM ET · Don Haskins Center"
+   ],
+   [
+    "Record",
+    "6-6 · 1st in MEAC by overall record"
+   ],
+   [
+    "Last game",
+    "L 49-78 vs. Towson"
+   ],
+   [
+    "Streak",
+    "L2"
+   ],
+   [
+    "Offense",
+    "71.8 points per game (286th of 365)"
+   ],
+   [
+    "Defense",
+    "72.2 points allowed per game (187th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "73.4",
+   "v": "74.8",
    "k": "Points per game",
-   "rank": 257,
+   "rank": 235,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "661 points in 9 games"
+   "d": "748 points in 10 games"
   },
   {
-   "v": "67.4",
+   "v": "67.0",
    "k": "Points allowed per game",
-   "rank": 71,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "607 allowed"
-  },
-  {
-   "v": "+54",
-   "k": "Point differential",
-   "rank": 194,
+   "rank": 64,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "670 allowed"
+  },
+  {
+   "v": "+78",
+   "k": "Point differential",
+   "rank": 165,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

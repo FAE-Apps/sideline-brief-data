@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "CHSO",
   "name": "Charleston Southern Buccaneers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
- "divisionPlace": "3rd in Big South by overall record",
- "streak": "W1",
+ "record": "6-7",
+ "divisionPlace": "T-3rd in Big South by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "North Florida",
-  "opponentRecord": "7-5",
-  "home": false,
-  "kickoffISO": "2026-12-17T00:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "7:00 PM ET",
-  "venue": "UNF Arena",
+  "week": "Game 14",
+  "opponent": "Piedmont",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-18T19:00:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Buccaneer Fieldhouse",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 112-76 vs. Warren Wilson",
-     "body": "Charleston Southern beat Warren Wilson 112-76 at home (Mon, Dec 7). That puts them at 6-6, 3rd in Big South by overall record.",
+     "tag": "new",
+     "title": "Loss, 86-91 at North Florida",
+     "body": "Charleston Southern lost to North Florida 86-91 on the road (Wed, Dec 16). That puts them at 6-7, T-3rd in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at North Florida",
-     "body": "Game 13: at North Florida (7-5), Wed, Dec 16 at 7:00 PM ET, UNF Arena.",
+     "title": "Up next: vs. Piedmont",
+     "body": "Game 14: vs. Piedmont, Fri, Dec 18 at 2:00 PM ET, Buccaneer Fieldhouse.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Buccaneers Fall to Ospreys in Back-and-Forth Contest",
+     "body": "JACKSONVILLE, Fla. – Charleston Southern fell to North Florida on Wednesday night by a score of 91-86 inside UNF Arena. The Buccaneers led by as many as eight in the second half before the Ospreys rallied to hand CSU its seventh loss of the season, dropping the Bucs to 6-7 overall.",
+     "sources": [
+      {
+       "name": "Charleston Southern athletics",
+       "url": "https://csusports.com/news/2026/12/16/mens-basketball-buccaneers-fall-to-ospreys-in-back-and-forth-contest"
+      }
+     ],
+     "image": "https://csusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/MBB_UNF.jpg",
+     "published": "2026-12-17T03:12:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://csusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/2026_11_14_Men_sBasketball__CharlestonSouthernvsUniversityofWestGeorgia_0559.JPG",
      "published": "2026-11-25T03:30:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Hubbard Leads CSU in Scoring, but Buccaneers Fall at Mercer Saturday Night",
-     "body": "Charleston Southern fell 69-64 to Mercer Saturday night at Hawkins Arena in Macon, Georgia.",
-     "sources": [
-      {
-       "name": "Charleston Southern athletics",
-       "url": "https://csusports.com/news/2026/11/21/mens-basketball-hubbard-leads-csu-in-scoring-but-buccaneers-fall-at-mercer-saturday-night"
-      }
-     ],
-     "image": "https://csusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/21/DSC04061.JPG",
-     "published": "2026-11-22T02:58:00Z"
     }
    ]
   }
@@ -184,15 +184,8 @@
    "team": "Longwood Lancers",
    "abbr": "LONG",
    "w": 7,
-   "l": 5,
-   "me": false
-  },
-  {
-   "team": "Charleston Southern Buccaneers",
-   "abbr": "CHSO",
-   "w": 6,
    "l": 6,
-   "me": true
+   "me": false
   },
   {
    "team": "Radford Highlanders",
@@ -200,6 +193,13 @@
    "w": 6,
    "l": 7,
    "me": false
+  },
+  {
+   "team": "Charleston Southern Buccaneers",
+   "abbr": "CHSO",
+   "w": 6,
+   "l": 7,
+   "me": true
   },
   {
    "team": "Presbyterian Blue Hose",
@@ -212,14 +212,14 @@
    "team": "UNC Asheville Bulldogs",
    "abbr": "UNCA",
    "w": 5,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
    "team": "South Carolina Upstate Spartans",
    "abbr": "UPST",
    "w": 5,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
@@ -233,7 +233,7 @@
    "team": "Winthrop Eagles",
    "abbr": "WIN",
    "w": 3,
-   "l": 10,
+   "l": 11,
    "me": false
   }
  ],
@@ -365,8 +365,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "86-91"
   },
   {
    "wk": "14",
@@ -375,7 +375,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Fri, Dec 18",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -536,67 +537,32 @@
    "time": "2:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "North Florida Ospreys",
-  "facts": [
-   [
-    "Game",
-    "Wed, Dec 16 · 7:00 PM ET · UNF Arena"
-   ],
-   [
-    "Record",
-    "7-5 · 1st in ASUN by overall record"
-   ],
-   [
-    "Last game",
-    "W 89-82 at South Dakota"
-   ],
-   [
-    "Streak",
-    "W2"
-   ],
-   [
-    "Offense",
-    "79.7 points per game (143rd of 365)"
-   ],
-   [
-    "Defense",
-    "80.1 points allowed per game (326th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "77.1",
+   "v": "77.8",
    "k": "Points per game",
-   "rank": 187,
+   "rank": 171,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "925 points in 12 games"
+   "d": "1011 points in 13 games"
   },
   {
-   "v": "74.2",
+   "v": "75.5",
    "k": "Points allowed per game",
-   "rank": 223,
+   "rank": 253,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "890 allowed"
+   "d": "981 allowed"
   },
   {
-   "v": "+35",
+   "v": "+30",
    "k": "Point differential",
-   "rank": 217,
+   "rank": 220,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

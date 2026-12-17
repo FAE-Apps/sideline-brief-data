@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "TOR",
   "name": "Toronto Raptors",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "10-15",
- "divisionPlace": "T-8th in the Eastern Conference",
- "streak": "L2",
+ "record": "10-16",
+ "divisionPlace": "11th in the Eastern Conference",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 26",
-  "opponent": "Spurs",
-  "opponentRecord": "22-6",
+  "week": "Game 27",
+  "opponent": "Warriors",
+  "opponentRecord": "14-12",
   "home": true,
-  "kickoffISO": "2026-12-17T00:30:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "7:30 PM ET",
+  "kickoffISO": "2026-12-19T00:00:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 99-110 at Hornets",
-     "body": "The Raptors lost to the Hornets 99-110 on the road (Mon, Dec 14). They are 10-15, T-8th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Loss, 93-106 vs. Spurs",
+     "body": "The Raptors lost to the Spurs 93-106 at home (Wed, Dec 16). They are 10-16, 11th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Spurs",
-     "body": "Game 26: vs. the Spurs (22-6), Wed, Dec 16 at 7:30 PM ET.",
+     "title": "Up next: vs. Warriors",
+     "body": "Game 27: vs. the Warriors (14-12), Fri, Dec 18 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -59,14 +59,7 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 19,
-   "l": 8,
-   "me": false
-  },
-  {
-   "team": "Miami Heat",
-   "abbr": "MIA",
-   "w": 17,
+   "w": 20,
    "l": 8,
    "me": false
   },
@@ -74,6 +67,13 @@
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
    "w": 18,
+   "l": 9,
+   "me": false
+  },
+  {
+   "team": "Miami Heat",
+   "abbr": "MIA",
+   "w": 17,
    "l": 9,
    "me": false
   },
@@ -88,69 +88,69 @@
    "team": "Detroit Pistons",
    "abbr": "DET",
    "w": 15,
-   "l": 10,
-   "me": false
-  },
-  {
-   "team": "Orlando Magic",
-   "abbr": "ORL",
-   "w": 13,
    "l": 11,
    "me": false
   },
   {
    "team": "New York Knicks",
    "abbr": "NYK",
-   "w": 14,
+   "w": 15,
+   "l": 12,
+   "me": false
+  },
+  {
+   "team": "Orlando Magic",
+   "abbr": "ORL",
+   "w": 13,
    "l": 12,
    "me": false
   },
   {
    "team": "Chicago Bulls",
    "abbr": "CHI",
-   "w": 10,
+   "w": 11,
    "l": 15,
    "me": false
   },
   {
    "team": "Indiana Pacers",
    "abbr": "IND",
-   "w": 10,
+   "w": 11,
    "l": 15,
+   "me": false
+  },
+  {
+   "team": "Cleveland Cavaliers",
+   "abbr": "CLE",
+   "w": 11,
+   "l": 16,
    "me": false
   },
   {
    "team": "Toronto Raptors",
    "abbr": "TOR",
    "w": 10,
-   "l": 15,
-   "me": true
-  },
-  {
-   "team": "Cleveland Cavaliers",
-   "abbr": "CLE",
-   "w": 10,
    "l": 16,
-   "me": false
+   "me": true
   },
   {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
    "w": 9,
-   "l": 16,
+   "l": 17,
    "me": false
   },
   {
    "team": "Washington Wizards",
    "abbr": "WAS",
    "w": 9,
-   "l": 17,
+   "l": 18,
    "me": false
   },
   {
    "team": "Charlotte Hornets",
    "abbr": "CHA",
-   "w": 7,
+   "w": 8,
    "l": 17,
    "me": false
   },
@@ -158,7 +158,7 @@
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 22,
+   "l": 23,
    "me": false
   }
  ],
@@ -420,8 +420,8 @@
    "label": "Gm 26",
    "labelSpoken": "Game 26",
    "date": "Wed, Dec 16",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "93-106"
   },
   {
    "wk": "27",
@@ -430,7 +430,8 @@
    "label": "Gm 27",
    "labelSpoken": "Game 27",
    "date": "Fri, Dec 18",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "28",
@@ -929,31 +930,31 @@
   }
  ],
  "scouting": {
-  "title": "San Antonio Spurs",
+  "title": "Golden State Warriors",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 7:30 PM ET"
+    "Fri, Dec 18 · 7:00 PM ET"
    ],
    [
     "Record",
-    "22-6 · 1st in the Western Conference"
+    "14-12 · T-9th in the Western Conference"
    ],
    [
     "Last game",
-    "W 117-113 at Cavaliers"
+    "L 106-129 at Pacers"
    ],
    [
     "Streak",
-    "W2"
+    "L2"
    ],
    [
     "Offense",
-    "116.0 points per game (5th of 30)"
+    "113.2 points per game (16th of 30)"
    ],
    [
     "Defense",
-    "106.5 points allowed per game (4th of 30)"
+    "113.6 points allowed per game (17th of 30)"
    ]
   ],
   "keys": [],
@@ -966,25 +967,25 @@
  },
  "teamStats": [
   {
-   "v": "112.7",
+   "v": "111.9",
    "k": "Points per game",
-   "rank": 17,
+   "rank": 18,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2817 points in 25 games"
+   "d": "2910 points in 26 games"
   },
   {
-   "v": "111.9",
+   "v": "111.7",
    "k": "Points allowed per game",
-   "rank": 14,
+   "rank": 12,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2798 allowed"
+   "d": "2904 allowed"
   },
   {
-   "v": "+19",
+   "v": "+6",
    "k": "Point differential",
    "rank": 14,
    "of": 30,

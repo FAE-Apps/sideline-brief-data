@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "BALL",
   "name": "Ball State Cardinals",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-6",
- "divisionPlace": "T-3rd in MAC (1-1 conference)",
- "streak": "L1",
+ "record": "4-7",
+ "divisionPlace": "T-8th in MAC (1-2 conference)",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Ohio",
-  "opponentRecord": "6-3",
-  "home": true,
-  "kickoffISO": "2026-12-17T00:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Worthen Arena",
+  "week": "Game 12",
+  "opponent": "Miami (OH)",
+  "opponentRecord": "8-2",
+  "home": false,
+  "kickoffISO": "2026-12-19T18:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Millett Hall",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 67-76 vs. Evansville",
-     "body": "Ball State lost to Evansville 67-76 at home (Tue, Dec 8). That puts them at 4-6, T-3rd in MAC (1-1 conference).",
+     "tag": "new",
+     "title": "Loss, 78-83 vs. Ohio",
+     "body": "Ball State lost to Ohio 78-83 at home (Wed, Dec 16). That puts them at 4-7, T-8th in MAC (1-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Ohio",
-     "body": "Game 11: vs. Ohio (6-3), Wed, Dec 16 at 7:00 PM ET, Worthen Arena.",
+     "title": "Up next: at Miami (OH)",
+     "body": "Game 12: at Miami (OH) (8-2), Sat, Dec 19 at 1:00 PM ET, Millett Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Cardinals Can't Complete Late Comeback Attempt in 83-78 Setback to Ohio",
+     "body": "MUNCIE, Ind. – The Ball State men's basketball team made a late comeback run to get within two points with just over a minute to play but fell 83-78 to Ohio on Wednesday night at Worthen Arena.",
+     "sources": [
+      {
+       "name": "Ball State athletics",
+       "url": "https://ballstatesports.com/news/2026/12/16/mens-basketball-cardinals-can-t-complete-late-comeback-attempt-in-83-78-setback-to-ohio"
+      }
+     ],
+     "image": "https://ballstatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/ZCollins_vs_Ohio.jpg",
+     "published": "2026-12-17T03:22:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://ballstatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/JSmith_vs_Purdue_Fort_Wayne.jpg",
      "published": "2026-12-01T19:01:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men's Basketball Secures 62-60 Road Win at USI",
-     "body": "EVANSVILLE, Ind. – The Ball State men's basketball team got two late offensive rebounds by Babatunde Durodola and critical free throws from K'Jei Parker and Sean Blake in the final seconds to claim a 62-60 win against Southern Indiana on Saturday afternoon at Liberty Arena.",
-     "sources": [
-      {
-       "name": "Ball State athletics",
-       "url": "https://ballstatesports.com/news/2026/11/28/mens-basketball-secures-62-60-road-win-at-usi"
-      }
-     ],
-     "image": "https://ballstatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/BDurodola_at_USI.jpg",
-     "published": "2026-11-28T22:24:00Z"
     }
    ]
   }
@@ -190,7 +190,14 @@
   {
    "team": "Miami (OH) RedHawks",
    "abbr": "MOH",
-   "w": 1,
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Ohio Bobcats",
+   "abbr": "OHIO",
+   "w": 2,
    "l": 1,
    "me": false
   },
@@ -202,24 +209,10 @@
    "me": false
   },
   {
-   "team": "Ohio Bobcats",
-   "abbr": "OHIO",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Eastern Michigan Eagles",
    "abbr": "EMU",
    "w": 2,
    "l": 2,
-   "me": false
-  },
-  {
-   "team": "Bowling Green Falcons",
-   "abbr": "BGSU",
-   "w": 1,
-   "l": 1,
    "me": false
   },
   {
@@ -230,15 +223,15 @@
    "me": false
   },
   {
-   "team": "Ball State Cardinals",
-   "abbr": "BALL",
-   "w": 1,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Massachusetts Minutemen",
    "abbr": "MASS",
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Bowling Green Falcons",
+   "abbr": "BGSU",
    "w": 1,
    "l": 2,
    "me": false
@@ -249,6 +242,13 @@
    "w": 1,
    "l": 2,
    "me": false
+  },
+  {
+   "team": "Ball State Cardinals",
+   "abbr": "BALL",
+   "w": 1,
+   "l": 2,
+   "me": true
   },
   {
    "team": "Central Michigan Chippewas",
@@ -366,8 +366,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "78-83"
   },
   {
    "wk": "12",
@@ -376,7 +376,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -536,31 +537,31 @@
   }
  ],
  "scouting": {
-  "title": "Ohio Bobcats",
+  "title": "Miami (OH) RedHawks",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 7:00 PM ET · Worthen Arena"
+    "Sat, Dec 19 · 1:00 PM ET · Millett Hall"
    ],
    [
     "Record",
-    "6-3 · T-3rd in MAC (1-1 conference)"
+    "8-2 · T-3rd in MAC (2-1 conference)"
    ],
    [
     "Last game",
-    "W 113-51 vs. Kent State Tuscarawas"
+    "W 86-83 at Bowling Green"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "83.1 points per game (78th of 365)"
+    "81.9 points per game (107th of 365)"
    ],
    [
     "Defense",
-    "74.1 points allowed per game (221st of 365)"
+    "76.2 points allowed per game (268th of 365)"
    ]
   ],
   "keys": [],
@@ -573,27 +574,27 @@
  },
  "teamStats": [
   {
-   "v": "70.9",
+   "v": "71.5",
    "k": "Points per game",
-   "rank": 294,
+   "rank": 289,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "709 points in 10 games"
+   "d": "787 points in 11 games"
   },
   {
-   "v": "70.1",
+   "v": "71.3",
    "k": "Points allowed per game",
-   "rank": 140,
+   "rank": 167,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "701 allowed"
+   "d": "784 allowed"
   },
   {
-   "v": "+8",
+   "v": "+3",
    "k": "Point differential",
-   "rank": 242,
+   "rank": 248,
    "of": 365,
    "tie": true,
    "lowIsGood": false

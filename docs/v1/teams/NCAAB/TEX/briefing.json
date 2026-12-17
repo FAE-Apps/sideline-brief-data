@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "TEX",
   "name": "Texas Longhorns",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "11-0",
+ "record": "12-0",
  "divisionPlace": "T-1st in SEC by overall record",
- "streak": "W11",
+ "streak": "W12",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Memphis",
-  "opponentRecord": "7-4",
+  "week": "Game 13",
+  "opponent": "Prairie View A&M",
+  "opponentRecord": "4-8",
   "home": true,
-  "kickoffISO": "2026-12-17T02:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "9:00 PM ET",
+  "kickoffISO": "2026-12-22T01:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "8:00 PM ET",
   "venue": "Moody Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 85-80 vs. Miami",
-     "body": "Texas beat No. 19 Miami 85-80 on a neutral site (Sat, Dec 12). That puts them at 11-0, T-1st in SEC by overall record.",
+     "tag": "new",
+     "title": "Win, 88-76 vs. Memphis",
+     "body": "Texas beat Memphis 88-76 at home (Wed, Dec 16). That puts them at 12-0, T-1st in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Memphis",
-     "body": "Game 12: vs. Memphis (7-4), Wed, Dec 16 at 9:00 PM ET, Moody Center.",
+     "title": "Up next: vs. Prairie View A&M",
+     "body": "Game 13: vs. Prairie View A&M (4-8), Mon, Dec 21 at 8:00 PM ET, Moody Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 2 in the AP Top 25",
-     "body": "Texas is ranked No. 2 in the latest AP Top 25, at 11-0.",
+     "body": "Texas is ranked No. 2 in the latest AP Top 25, at 12-0.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -73,6 +73,13 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Texas Longhorns",
+   "abbr": "TEX",
+   "w": 12,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "LSU Tigers",
    "abbr": "LSU",
    "w": 11,
@@ -85,13 +92,6 @@
    "w": 11,
    "l": 0,
    "me": false
-  },
-  {
-   "team": "Texas Longhorns",
-   "abbr": "TEX",
-   "w": 11,
-   "l": 0,
-   "me": true
   },
   {
    "team": "Texas A&M Aggies",
@@ -122,6 +122,13 @@
    "me": false
   },
   {
+   "team": "Tennessee Volunteers",
+   "abbr": "TENN",
+   "w": 9,
+   "l": 3,
+   "me": false
+  },
+  {
    "team": "Georgia Bulldogs",
    "abbr": "UGA",
    "w": 9,
@@ -131,13 +138,6 @@
   {
    "team": "Auburn Tigers",
    "abbr": "AUB",
-   "w": 8,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Tennessee Volunteers",
-   "abbr": "TENN",
    "w": 8,
    "l": 3,
    "me": false
@@ -157,16 +157,16 @@
    "me": false
   },
   {
-   "team": "Mississippi State Bulldogs",
-   "abbr": "MSST",
+   "team": "Alabama Crimson Tide",
+   "abbr": "ALA",
    "w": 8,
    "l": 4,
    "me": false
   },
   {
-   "team": "Alabama Crimson Tide",
-   "abbr": "ALA",
-   "w": 7,
+   "team": "Mississippi State Bulldogs",
+   "abbr": "MSST",
+   "w": 8,
    "l": 4,
    "me": false
   },
@@ -303,8 +303,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "88-76"
   },
   {
    "wk": "13",
@@ -313,7 +313,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 21",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -487,31 +488,31 @@
   }
  ],
  "scouting": {
-  "title": "Memphis Tigers",
+  "title": "Prairie View A&M Panthers",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 9:00 PM ET · Moody Center"
+    "Mon, Dec 21 · 8:00 PM ET · Moody Center"
    ],
    [
     "Record",
-    "7-4 · T-6th in American by overall record"
+    "4-8 · T-3rd in SWAC by overall record"
    ],
    [
     "Last game",
-    "L 78-84 vs. Grand Canyon"
+    "W 103-51 vs. Texas College"
    ],
    [
     "Streak",
-    "L2"
+    "W1"
    ],
    [
     "Offense",
-    "82.5 points per game (91st of 365)"
+    "72.1 points per game (282nd of 365)"
    ],
    [
     "Defense",
-    "79.4 points allowed per game (319th of 365)"
+    "74.9 points allowed per game (241st of 365)"
    ]
   ],
   "keys": [],
@@ -530,21 +531,21 @@
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "977 points in 11 games"
+   "d": "1065 points in 12 games"
   },
   {
-   "v": "64.8",
+   "v": "65.8",
    "k": "Points allowed per game",
-   "rank": 38,
+   "rank": 51,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "713 allowed"
+   "d": "789 allowed"
   },
   {
-   "v": "+264",
+   "v": "+276",
    "k": "Point differential",
-   "rank": 7,
+   "rank": 5,
    "of": 365,
    "tie": false,
    "lowIsGood": false

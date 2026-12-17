@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "UNCA",
   "name": "UNC Asheville Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-7",
- "divisionPlace": "T-5th in Big South by overall record",
- "streak": "L1",
+ "record": "5-8",
+ "divisionPlace": "6th in Big South by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Queens University",
-  "opponentRecord": "6-7",
-  "home": false,
-  "kickoffISO": "2026-12-17T00:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Curry Arena",
+  "week": "Game 14",
+  "opponent": "Morehead State",
+  "opponentRecord": "5-8",
+  "home": true,
+  "kickoffISO": "2026-12-19T21:30:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "4:30 PM ET",
+  "venue": "Kimmel Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 75-82 at St. Thomas-Minnesota",
-     "body": "UNC Asheville lost to St. Thomas-Minnesota 75-82 on the road (Thu, Dec 10). That puts them at 5-7, T-5th in Big South by overall record.",
+     "tag": "new",
+     "title": "Loss, 58-76 at Queens University",
+     "body": "UNC Asheville lost to Queens University 58-76 on the road (Wed, Dec 16). That puts them at 5-8, 6th in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Queens University",
-     "body": "Game 13: at Queens University (6-7), Wed, Dec 16 at 7:00 PM ET, Curry Arena.",
+     "title": "Up next: vs. Morehead State",
+     "body": "Game 14: vs. Morehead State (5-8), Sat, Dec 19 at 4:30 PM ET, Kimmel Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Bulldogs Fall at Queens",
+     "body": "CHARLOTTE, N.C. – The UNC Asheville men's basketball team fell to Queens, 76-58, on Wednesday (Dec. 16) inside Curry Arena.",
+     "sources": [
+      {
+       "name": "UNC Asheville athletics",
+       "url": "https://uncabulldogs.com/news/2026/12/16/mens-basketball-bulldogs-fall-at-queens"
+      }
+     ],
+     "image": "https://uncabulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/mbb-queens-47.jpg",
+     "published": "2026-12-17T02:48:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -114,19 +128,19 @@
    "team": "Longwood Lancers",
    "abbr": "LONG",
    "w": 7,
-   "l": 5,
-   "me": false
-  },
-  {
-   "team": "Charleston Southern Buccaneers",
-   "abbr": "CHSO",
-   "w": 6,
    "l": 6,
    "me": false
   },
   {
    "team": "Radford Highlanders",
    "abbr": "RAD",
+   "w": 6,
+   "l": 7,
+   "me": false
+  },
+  {
+   "team": "Charleston Southern Buccaneers",
+   "abbr": "CHSO",
    "w": 6,
    "l": 7,
    "me": false
@@ -142,14 +156,14 @@
    "team": "UNC Asheville Bulldogs",
    "abbr": "UNCA",
    "w": 5,
-   "l": 7,
+   "l": 8,
    "me": true
   },
   {
    "team": "South Carolina Upstate Spartans",
    "abbr": "UPST",
    "w": 5,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
@@ -163,7 +177,7 @@
    "team": "Winthrop Eagles",
    "abbr": "WIN",
    "w": 3,
-   "l": 10,
+   "l": 11,
    "me": false
   }
  ],
@@ -295,8 +309,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "58-76"
   },
   {
    "wk": "14",
@@ -305,7 +319,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "4:30 PM ET"
+   "time": "4:30 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -468,31 +483,31 @@
   }
  ],
  "scouting": {
-  "title": "Queens University Royals",
+  "title": "Morehead State Eagles",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 7:00 PM ET · Curry Arena"
+    "Sat, Dec 19 · 4:30 PM ET · Kimmel Arena"
    ],
    [
     "Record",
-    "6-7 · 3rd in ASUN by overall record"
+    "5-8 · T-2nd in OVC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 89-85 at Sacred Heart"
+    "L 41-82 at Tennessee"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "81.8 points per game (108th of 365)"
+    "73.4 points per game (258th of 365)"
    ],
    [
     "Defense",
-    "91.0 points allowed per game (362nd of 365)"
+    "77.5 points allowed per game (290th of 365)"
    ]
   ],
   "keys": [],
@@ -505,27 +520,27 @@
  },
  "teamStats": [
   {
-   "v": "80.4",
+   "v": "78.7",
    "k": "Points per game",
-   "rank": 130,
+   "rank": 159,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "965 points in 12 games"
+   "d": "1023 points in 13 games"
   },
   {
-   "v": "80.2",
+   "v": "79.8",
    "k": "Points allowed per game",
-   "rank": 328,
+   "rank": 324,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "962 allowed"
+   "d": "1038 allowed"
   },
   {
-   "v": "+3",
+   "v": "-15",
    "k": "Point differential",
-   "rank": 250,
+   "rank": 268,
    "of": 365,
    "tie": true,
    "lowIsGood": false

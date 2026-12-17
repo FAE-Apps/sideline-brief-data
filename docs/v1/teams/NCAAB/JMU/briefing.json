@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "JMU",
   "name": "James Madison Dukes",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
- "divisionPlace": "T-2nd in Sun Belt (0-0 conference)",
- "streak": "W1",
+ "record": "8-4",
+ "divisionPlace": "T-1st in Sun Belt (1-0 conference)",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Georgia State",
-  "opponentRecord": "5-7",
-  "home": true,
-  "kickoffISO": "2026-12-17T00:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Atlantic Union Bank Center",
+  "week": "Game 13",
+  "opponent": "Southern Miss",
+  "opponentRecord": "6-7",
+  "home": false,
+  "kickoffISO": "2026-12-19T20:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "3:00 PM ET",
+  "venue": "Reed Green Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 78-65 at North Carolina A&T",
-     "body": "James Madison beat North Carolina A&T 78-65 on the road (Wed, Dec 9). That puts them at 7-4, T-2nd in Sun Belt (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 71-66 vs. Georgia State",
+     "body": "James Madison beat Georgia State 71-66 at home (Wed, Dec 16). That puts them at 8-4, T-1st in Sun Belt (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Georgia State",
-     "body": "Game 12: vs. Georgia State (5-7), Wed, Dec 16 at 7:00 PM ET, Atlantic Union Bank Center.",
+     "title": "Up next: at Southern Miss",
+     "body": "Game 13: at Southern Miss (6-7), Sat, Dec 19 at 3:00 PM ET, Reed Green Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men's Basketball: Dukes Secure 71-66 Victory in Sun Belt Opener",
+     "body": "HARRISONBURG, Va. - James Madison men's basketball opened Sun Belt play holding on to earn a 71-66 victory over the visiting Georgia State Panthers on Wednesday night at the Atlantic Union Bank Center",
+     "sources": [
+      {
+       "name": "James Madison athletics",
+       "url": "https://jmusports.com/news/2026/12/16/mens-basketball-dukes-host-gsu"
+      }
+     ],
+     "image": "https://jmusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/Ad_story_.png",
+     "published": "2026-12-17T03:30:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://jmusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/2526_Game_Preview_ELON.png",
      "published": "2026-12-02T14:21:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men's Basketball: Dukes Earn 90-86 Win Over W&M",
-     "body": "HARRISONBURG, Va. - James Madison men's basketball extended its winning streak to six with a 90-86 nail-biting victory over William & Mary at the Atlantic Union Bank Center on Sunday afternoon.",
-     "sources": [
-      {
-       "name": "James Madison athletics",
-       "url": "https://jmusports.com/news/2026/11/29/mens-basketball-jmu-vs-w-m-mbb-sunday"
-      }
-     ],
-     "image": "https://jmusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/P_age.png",
-     "published": "2026-11-30T00:02:00Z"
     }
    ]
   }
@@ -174,22 +174,57 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Georgia State Panthers",
-   "abbr": "GAST",
+   "team": "Arkansas State Red Wolves",
+   "abbr": "ARST",
    "w": 1,
    "l": 0,
    "me": false
   },
   {
-   "team": "Arkansas State Red Wolves",
-   "abbr": "ARST",
-   "w": 0,
+   "team": "James Madison Dukes",
+   "abbr": "JMU",
+   "w": 1,
    "l": 0,
+   "me": true
+  },
+  {
+   "team": "Marshall Thundering Herd",
+   "abbr": "MRSH",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Coastal Carolina Chanticleers",
+   "abbr": "CCU",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Georgia State Panthers",
+   "abbr": "GAST",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "UL Monroe Warhawks",
+   "abbr": "ULM",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
    "team": "Old Dominion Monarchs",
    "abbr": "ODU",
+   "w": 0,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Louisiana Tech Bulldogs",
+   "abbr": "LT",
    "w": 0,
    "l": 0,
    "me": false
@@ -202,38 +237,10 @@
    "me": false
   },
   {
-   "team": "Louisiana Tech Bulldogs",
-   "abbr": "LT",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "James Madison Dukes",
-   "abbr": "JMU",
-   "w": 0,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "South Alabama Jaguars",
    "abbr": "USA",
    "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Marshall Thundering Herd",
-   "abbr": "MRSH",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Coastal Carolina Chanticleers",
-   "abbr": "CCU",
-   "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -254,19 +261,12 @@
    "team": "Georgia Southern Eagles",
    "abbr": "GASO",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Louisiana Ragin' Cajuns",
    "abbr": "UL",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "UL Monroe Warhawks",
-   "abbr": "ULM",
    "w": 0,
    "l": 1,
    "me": false
@@ -390,8 +390,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "71-66"
   },
   {
    "wk": "13",
@@ -400,7 +400,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -564,19 +565,19 @@
   }
  ],
  "scouting": {
-  "title": "Georgia State Panthers",
+  "title": "Southern Miss Golden Eagles",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 7:00 PM ET · Atlantic Union Bank Center"
+    "Sat, Dec 19 · 3:00 PM ET · Reed Green Coliseum"
    ],
    [
     "Record",
-    "5-7 · 1st in Sun Belt (1-0 conference)"
+    "6-7 · T-7th in Sun Belt (0-0 conference)"
    ],
    [
     "Last game",
-    "W 85-80 vs. Texas Southern"
+    "W 70-43 vs. Tuskegee"
    ],
    [
     "Streak",
@@ -584,11 +585,11 @@
    ],
    [
     "Offense",
-    "80.6 points per game (127th of 365)"
+    "77.5 points per game (178th of 365)"
    ],
    [
     "Defense",
-    "75.1 points allowed per game (246th of 365)"
+    "77.9 points allowed per game (297th of 365)"
    ]
   ],
   "keys": [],
@@ -601,29 +602,29 @@
  },
  "teamStats": [
   {
-   "v": "83.0",
+   "v": "82.0",
    "k": "Points per game",
-   "rank": 82,
+   "rank": 102,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "913 points in 11 games"
+   "d": "984 points in 12 games"
   },
   {
-   "v": "70.2",
+   "v": "69.8",
    "k": "Points allowed per game",
-   "rank": 142,
+   "rank": 133,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "772 allowed"
+   "d": "838 allowed"
   },
   {
-   "v": "+141",
+   "v": "+146",
    "k": "Point differential",
-   "rank": 91,
+   "rank": 85,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

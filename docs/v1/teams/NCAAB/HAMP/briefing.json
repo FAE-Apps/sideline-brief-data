@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "HAMP",
   "name": "Hampton Pirates",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-9",
+ "record": "3-9",
  "divisionPlace": "12th in CAA by overall record",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Mid-Atlantic Christian",
-  "opponentRecord": null,
+  "week": "Game 13",
+  "opponent": "Maryland Eastern Shore",
+  "opponentRecord": "2-13",
   "home": true,
-  "kickoffISO": "2026-12-17T00:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-19T19:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "2:00 PM ET",
   "venue": "Convocation Center (VA)",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 86-73 vs. Norfolk State",
-     "body": "Hampton beat Norfolk State 86-73 at home (Sat, Dec 12). That puts them at 2-9, 12th in CAA by overall record.",
+     "tag": "new",
+     "title": "Win, 122-59 vs. Mid-Atlantic Christian",
+     "body": "Hampton beat Mid-Atlantic Christian 122-59 at home (Wed, Dec 16). That puts them at 3-9, 12th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Mid-Atlantic Christian",
-     "body": "Game 12: vs. Mid-Atlantic Christian, Wed, Dec 16 at 7:00 PM ET, Convocation Center (VA).",
+     "title": "Up next: vs. Maryland Eastern Shore",
+     "body": "Game 13: vs. Maryland Eastern Shore (2-13), Sat, Dec 19 at 2:00 PM ET, Convocation Center (VA).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Pirates Run Past Mustangs 122-59",
+     "body": "HAMPTON, Va. (December 16, 2026) … Mid-Atlantic Christian (0-7) scored the first three points of the game but Hampton (3-9) took control the rest of the way to post a 122-59 victory over the Mustangs at the Convocation Center.",
+     "sources": [
+      {
+       "name": "Hampton athletics",
+       "url": "https://hamptonpirates.com/news/2026/12/16/mens-basketball-pirates-run-past-mustangs-122-59"
+      }
+     ],
+     "image": "https://hamptonpirates.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/2.16_in_game__K_GILMORE_-11.jpg",
+     "published": "2026-12-17T02:48:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -160,15 +174,15 @@
    "me": false
   },
   {
-   "team": "Drexel Dragons",
-   "abbr": "DREX",
-   "w": 5,
+   "team": "Elon Phoenix",
+   "abbr": "ELON",
+   "w": 6,
    "l": 6,
    "me": false
   },
   {
-   "team": "Elon Phoenix",
-   "abbr": "ELON",
+   "team": "Drexel Dragons",
+   "abbr": "DREX",
    "w": 5,
    "l": 6,
    "me": false
@@ -197,7 +211,7 @@
   {
    "team": "Hampton Pirates",
    "abbr": "HAMP",
-   "w": 2,
+   "w": 3,
    "l": 9,
    "me": true
   },
@@ -327,8 +341,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "122-59"
   },
   {
    "wk": "13",
@@ -337,7 +351,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -494,32 +509,67 @@
    "date": "Tue, Mar 2"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Maryland Eastern Shore Hawks",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 19 · 2:00 PM ET · Convocation Center (VA)"
+   ],
+   [
+    "Record",
+    "2-13 · 8th in MEAC by overall record"
+   ],
+   [
+    "Last game",
+    "L 41-77 at Saint Joseph's"
+   ],
+   [
+    "Streak",
+    "L8"
+   ],
+   [
+    "Offense",
+    "55.7 points per game (365th of 365)"
+   ],
+   [
+    "Defense",
+    "74.3 points allowed per game (226th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "61.6",
+   "v": "66.7",
    "k": "Points per game",
-   "rank": 359,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "678 points in 11 games"
-  },
-  {
-   "v": "72.9",
-   "k": "Points allowed per game",
-   "rank": 200,
+   "rank": 330,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "802 allowed"
+   "lowIsGood": false,
+   "d": "800 points in 12 games"
   },
   {
-   "v": "-124",
-   "k": "Point differential",
-   "rank": 340,
+   "v": "71.8",
+   "k": "Points allowed per game",
+   "rank": 174,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "861 allowed"
+  },
+  {
+   "v": "-61",
+   "k": "Point differential",
+   "rank": 311,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

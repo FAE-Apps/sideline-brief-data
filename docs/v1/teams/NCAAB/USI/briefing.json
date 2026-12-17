@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "USI",
   "name": "Southern Indiana Screaming Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-8",
+ "record": "4-8",
  "divisionPlace": "T-2nd in OVC (0-0 conference)",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Bellarmine",
-  "opponentRecord": "7-6",
-  "home": true,
-  "kickoffISO": "2026-12-17T01:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Screaming Eagles Arena",
+  "week": "Game 13",
+  "opponent": "No. 8 Vanderbilt",
+  "opponentRecord": "11-0",
+  "home": false,
+  "kickoffISO": "2026-12-18T22:00:00Z",
+  "dateLabel": "Fri, Dec 18",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Memorial Gymnasium (TN)",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 65-64 at Indiana State",
-     "body": "Southern Indiana beat Indiana State 65-64 on the road (Sun, Dec 6). That puts them at 3-8, T-2nd in OVC (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 74-67 vs. Bellarmine",
+     "body": "Southern Indiana beat Bellarmine 74-67 at home (Wed, Dec 16). That puts them at 4-8, T-2nd in OVC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bellarmine",
-     "body": "Game 12: vs. Bellarmine (7-6), Wed, Dec 16 at 8:00 PM ET, Screaming Eagles Arena.",
+     "title": "Up next: at Vanderbilt",
+     "body": "Game 13: at No. 8 Vanderbilt (11-0), Fri, Dec 18 at 5:00 PM ET, Memorial Gymnasium (TN).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Screaming Eagles rally past Knights",
+     "body": "EVANSVILLE, Ind. – University of Southern Indiana Men's Basketball has won back-to-back games after a thrilling victory over Bellarmine University on Wednesday at Liberty Arena.",
+     "sources": [
+      {
+       "name": "Southern Indiana athletics",
+       "url": "https://usiscreamingeagles.com/news/2026/12/16/mens-basketball-screaming-eagles-rally-past-knights.aspx"
+      }
+     ],
+     "image": "https://usiscreamingeagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/MBB-vs-Bellarmine_DSC6897.jpg",
+     "published": "2026-12-17T04:15:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://usiscreamingeagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/20261122_MBB_vs_Texas_NDB02749.jpg",
      "published": "2026-11-27T14:45:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "USI loses overtime battle to VMI",
-     "body": "LEXINGTON, Va. – University of Southern Indiana Men's Basketball suffered an overtime loss at Cameron Hall Tuesday night at the hands of Virginia Military Institute.",
-     "sources": [
-      {
-       "name": "Southern Indiana athletics",
-       "url": "https://usiscreamingeagles.com/news/2026/11/24/mens-basketball-usi-loses-overtime-battle-to-vmi.aspx"
-      }
-     ],
-     "image": "https://usiscreamingeagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/MBB-vs-VMI-NDB03786.jpg",
-     "published": "2026-11-25T03:07:00Z"
     }
    ]
   }
@@ -202,15 +202,15 @@
    "me": false
   },
   {
-   "team": "Morehead State Eagles",
-   "abbr": "MORE",
+   "team": "Southeast Missouri State Redhawks",
+   "abbr": "SEMO",
    "w": 0,
    "l": 0,
    "me": false
   },
   {
-   "team": "Southeast Missouri State Redhawks",
-   "abbr": "SEMO",
+   "team": "Morehead State Eagles",
+   "abbr": "MORE",
    "w": 0,
    "l": 0,
    "me": false
@@ -355,8 +355,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "74-67"
   },
   {
    "wk": "13",
@@ -365,7 +365,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -528,31 +529,35 @@
   }
  ],
  "scouting": {
-  "title": "Bellarmine Knights",
+  "title": "Vanderbilt Commodores",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 8:00 PM ET · Screaming Eagles Arena"
+    "Fri, Dec 18 · 5:00 PM ET · Memorial Gymnasium (TN)"
    ],
    [
     "Record",
-    "7-6 · 2nd in ASUN by overall record"
+    "11-0 · T-1st in SEC by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 8 in the AP Top 25"
    ],
    [
     "Last game",
-    "W 80-44 vs. Spalding"
+    "W 109-59 vs. West Georgia"
    ],
    [
     "Streak",
-    "W3"
+    "W11"
    ],
    [
     "Offense",
-    "70.1 points per game (304th of 365)"
+    "90.9 points per game (11th of 365)"
    ],
    [
     "Defense",
-    "72.9 points allowed per game (203rd of 365)"
+    "62.1 points allowed per game (14th of 365)"
    ]
   ],
   "keys": [],
@@ -565,27 +570,27 @@
  },
  "teamStats": [
   {
-   "v": "72.3",
+   "v": "72.4",
    "k": "Points per game",
-   "rank": 274,
+   "rank": 272,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "795 points in 11 games"
+   "d": "869 points in 12 games"
   },
   {
-   "v": "74.6",
+   "v": "74.0",
    "k": "Points allowed per game",
-   "rank": 236,
+   "rank": 217,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "821 allowed"
+   "d": "888 allowed"
   },
   {
-   "v": "-26",
+   "v": "-19",
    "k": "Point differential",
-   "rank": 281,
+   "rank": 274,
    "of": 365,
    "tie": false,
    "lowIsGood": false

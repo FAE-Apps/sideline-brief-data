@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "WIN",
   "name": "Winthrop Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-10",
+ "record": "3-11",
  "divisionPlace": "9th in Big South by overall record",
- "streak": "L2",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "North Texas",
-  "opponentRecord": "7-4",
-  "home": false,
-  "kickoffISO": "2026-12-17T01:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "8:00 PM ET",
-  "venue": "The Super Pit",
+  "week": "Game 15",
+  "opponent": "Toccoa Falls",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-21T17:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "12:00 PM ET",
+  "venue": "Winthrop Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 79-88 at Wyoming",
-     "body": "Winthrop lost to Wyoming 79-88 on the road (Mon, Dec 14). That puts them at 3-10, 9th in Big South by overall record.",
+     "tag": "new",
+     "title": "Loss, 67-74 at North Texas",
+     "body": "Winthrop lost to North Texas 67-74 on the road (Wed, Dec 16). That puts them at 3-11, 9th in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at North Texas",
-     "body": "Game 14: at North Texas (7-4), Wed, Dec 16 at 8:00 PM ET, The Super Pit.",
+     "title": "Up next: vs. Toccoa Falls",
+     "body": "Game 15: vs. Toccoa Falls, Mon, Dec 21 at 12:00 PM ET, Winthrop Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Eagles Fall At North Texas, Natsvlishvili Posts Double-Double",
+     "body": "Denton, Texas – George Natsvlishvili's double-double led Winthrop as it fell 74-67 in a hard fought road game, Wednesday night.",
+     "sources": [
+      {
+       "name": "Winthrop athletics",
+       "url": "https://winthropeagles.com/news/2026/12/16/mens-basketball-eagles-fall-at-north-texas-natsvlishvili-posts-double-double.aspx"
+      }
+     ],
+     "image": "https://winthropeagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/RECAP_NTX.png",
+     "published": "2026-12-17T03:50:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -142,19 +156,19 @@
    "team": "Longwood Lancers",
    "abbr": "LONG",
    "w": 7,
-   "l": 5,
-   "me": false
-  },
-  {
-   "team": "Charleston Southern Buccaneers",
-   "abbr": "CHSO",
-   "w": 6,
    "l": 6,
    "me": false
   },
   {
    "team": "Radford Highlanders",
    "abbr": "RAD",
+   "w": 6,
+   "l": 7,
+   "me": false
+  },
+  {
+   "team": "Charleston Southern Buccaneers",
+   "abbr": "CHSO",
    "w": 6,
    "l": 7,
    "me": false
@@ -170,14 +184,14 @@
    "team": "UNC Asheville Bulldogs",
    "abbr": "UNCA",
    "w": 5,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
    "team": "South Carolina Upstate Spartans",
    "abbr": "UPST",
    "w": 5,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
@@ -191,7 +205,7 @@
    "team": "Winthrop Eagles",
    "abbr": "WIN",
    "w": 3,
-   "l": 10,
+   "l": 11,
    "me": true
   }
  ],
@@ -333,8 +347,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 16",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "67-74"
   },
   {
    "wk": "15",
@@ -343,7 +357,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Mon, Dec 21",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -495,65 +510,30 @@
    "time": "6:30 PM ET"
   }
  ],
- "scouting": {
-  "title": "North Texas Mean Green",
-  "facts": [
-   [
-    "Game",
-    "Wed, Dec 16 · 8:00 PM ET · The Super Pit"
-   ],
-   [
-    "Record",
-    "7-4 · T-6th in American by overall record"
-   ],
-   [
-    "Last game",
-    "L 73-83 vs. Texas State"
-   ],
-   [
-    "Streak",
-    "L1"
-   ],
-   [
-    "Offense",
-    "75.9 points per game (214th of 365)"
-   ],
-   [
-    "Defense",
-    "66.8 points allowed per game (60th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "86.5",
+   "v": "85.1",
    "k": "Points per game",
-   "rank": 36,
+   "rank": 46,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1124 points in 13 games"
+   "d": "1191 points in 14 games"
   },
   {
-   "v": "91.6",
+   "v": "90.4",
    "k": "Points allowed per game",
    "rank": 363,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1191 allowed"
+   "d": "1265 allowed"
   },
   {
-   "v": "-67",
+   "v": "-74",
    "k": "Point differential",
-   "rank": 313,
+   "rank": 318,
    "of": 365,
    "tie": true,
    "lowIsGood": false

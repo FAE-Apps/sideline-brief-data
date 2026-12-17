@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "MIA",
   "name": "Miami Heat",
@@ -10,16 +10,16 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "17-8",
- "divisionPlace": "2nd in the Eastern Conference",
- "streak": "W3",
+ "record": "17-9",
+ "divisionPlace": "3rd in the Eastern Conference",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 26",
-  "opponent": "Grizzlies",
-  "opponentRecord": "18-9",
-  "home": false,
-  "kickoffISO": "2026-12-17T01:00:00Z",
-  "dateLabel": "Wed, Dec 16",
+  "week": "Game 27",
+  "opponent": "Clippers",
+  "opponentRecord": "5-20",
+  "home": true,
+  "kickoffISO": "2026-12-19T01:00:00Z",
+  "dateLabel": "Fri, Dec 18",
   "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 125-120 at Bulls",
-     "body": "The Heat beat the Bulls 125-120 on the road (Mon, Dec 14). They are 17-8, 2nd in the Eastern Conference.",
+     "tag": "new",
+     "title": "Loss, 106-113 at Grizzlies",
+     "body": "The Heat lost to the Grizzlies 106-113 on the road (Wed, Dec 16). They are 17-9, 3rd in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Grizzlies",
-     "body": "Game 26: at the Grizzlies (18-9), Wed, Dec 16 at 8:00 PM ET.",
+     "title": "Up next: vs. Clippers",
+     "body": "Game 27: vs. the Clippers (5-20), Fri, Dec 18 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -59,16 +59,9 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 19,
+   "w": 20,
    "l": 8,
    "me": false
-  },
-  {
-   "team": "Miami Heat",
-   "abbr": "MIA",
-   "w": 17,
-   "l": 8,
-   "me": true
   },
   {
    "team": "Philadelphia 76ers",
@@ -76,6 +69,13 @@
    "w": 18,
    "l": 9,
    "me": false
+  },
+  {
+   "team": "Miami Heat",
+   "abbr": "MIA",
+   "w": 17,
+   "l": 9,
+   "me": true
   },
   {
    "team": "Atlanta Hawks",
@@ -88,47 +88,47 @@
    "team": "Detroit Pistons",
    "abbr": "DET",
    "w": 15,
-   "l": 10,
-   "me": false
-  },
-  {
-   "team": "Orlando Magic",
-   "abbr": "ORL",
-   "w": 13,
    "l": 11,
    "me": false
   },
   {
    "team": "New York Knicks",
    "abbr": "NYK",
-   "w": 14,
+   "w": 15,
+   "l": 12,
+   "me": false
+  },
+  {
+   "team": "Orlando Magic",
+   "abbr": "ORL",
+   "w": 13,
    "l": 12,
    "me": false
   },
   {
    "team": "Chicago Bulls",
    "abbr": "CHI",
-   "w": 10,
+   "w": 11,
    "l": 15,
    "me": false
   },
   {
    "team": "Indiana Pacers",
    "abbr": "IND",
-   "w": 10,
-   "l": 15,
-   "me": false
-  },
-  {
-   "team": "Toronto Raptors",
-   "abbr": "TOR",
-   "w": 10,
+   "w": 11,
    "l": 15,
    "me": false
   },
   {
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
+   "w": 11,
+   "l": 16,
+   "me": false
+  },
+  {
+   "team": "Toronto Raptors",
+   "abbr": "TOR",
    "w": 10,
    "l": 16,
    "me": false
@@ -137,20 +137,20 @@
    "team": "Brooklyn Nets",
    "abbr": "BKN",
    "w": 9,
-   "l": 16,
+   "l": 17,
    "me": false
   },
   {
    "team": "Washington Wizards",
    "abbr": "WAS",
    "w": 9,
-   "l": 17,
+   "l": 18,
    "me": false
   },
   {
    "team": "Charlotte Hornets",
    "abbr": "CHA",
-   "w": 7,
+   "w": 8,
    "l": 17,
    "me": false
   },
@@ -158,7 +158,7 @@
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 22,
+   "l": 23,
    "me": false
   }
  ],
@@ -420,8 +420,8 @@
    "label": "Gm 26",
    "labelSpoken": "Game 26",
    "date": "Wed, Dec 16",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "106-113"
   },
   {
    "wk": "27",
@@ -430,7 +430,8 @@
    "label": "Gm 27",
    "labelSpoken": "Game 27",
    "date": "Fri, Dec 18",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "28",
@@ -929,31 +930,31 @@
   }
  ],
  "scouting": {
-  "title": "Memphis Grizzlies",
+  "title": "LA Clippers",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 8:00 PM ET"
+    "Fri, Dec 18 · 8:00 PM ET"
    ],
    [
     "Record",
-    "18-9 · 5th in the Western Conference"
+    "5-20 · 14th in the Western Conference"
    ],
    [
     "Last game",
-    "W 135-129 vs. Warriors"
+    "L 86-109 at Hornets"
    ],
    [
     "Streak",
-    "W2"
+    "L5"
    ],
    [
     "Offense",
-    "116.3 points per game (4th of 30)"
+    "108.4 points per game (28th of 30)"
    ],
    [
     "Defense",
-    "109.0 points allowed per game (7th of 30)"
+    "115.0 points allowed per game (20th of 30)"
    ]
   ],
   "keys": [],
@@ -966,29 +967,29 @@
  },
  "teamStats": [
   {
-   "v": "119.0",
+   "v": "118.5",
    "k": "Points per game",
    "rank": 1,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2975 points in 25 games"
+   "d": "3081 points in 26 games"
   },
   {
-   "v": "116.5",
+   "v": "116.3",
    "k": "Points allowed per game",
-   "rank": 25,
+   "rank": 23,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2912 allowed"
+   "d": "3025 allowed"
   },
   {
-   "v": "+63",
+   "v": "+56",
    "k": "Point differential",
-   "rank": 10,
+   "rank": 11,
    "of": 30,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

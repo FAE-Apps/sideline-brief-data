@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-16T07:39:08Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 2:39 AM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "IND",
   "name": "Indiana Pacers",
@@ -10,16 +10,16 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "10-15",
+ "record": "11-15",
  "divisionPlace": "T-8th in the Eastern Conference",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 26",
-  "opponent": "Warriors",
-  "opponentRecord": "14-11",
+  "week": "Game 27",
+  "opponent": "Trail Blazers",
+  "opponentRecord": "15-11",
   "home": true,
-  "kickoffISO": "2026-12-17T00:00:00Z",
-  "dateLabel": "Wed, Dec 16",
+  "kickoffISO": "2026-12-18T00:00:00Z",
+  "dateLabel": "Thu, Dec 17",
   "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 122-108 vs. Pistons",
-     "body": "The Pacers beat the Pistons 122-108 at home (Sun, Dec 13). They are 10-15, T-8th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Win, 129-106 vs. Warriors",
+     "body": "The Pacers beat the Warriors 129-106 at home (Wed, Dec 16). They are 11-15, T-8th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Warriors",
-     "body": "Game 26: vs. the Warriors (14-11), Wed, Dec 16 at 7:00 PM ET.",
+     "title": "Up next: vs. Trail Blazers",
+     "body": "Game 27: vs. the Trail Blazers (15-11), Thu, Dec 17 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -59,14 +59,7 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 19,
-   "l": 8,
-   "me": false
-  },
-  {
-   "team": "Miami Heat",
-   "abbr": "MIA",
-   "w": 17,
+   "w": 20,
    "l": 8,
    "me": false
   },
@@ -74,6 +67,13 @@
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
    "w": 18,
+   "l": 9,
+   "me": false
+  },
+  {
+   "team": "Miami Heat",
+   "abbr": "MIA",
+   "w": 17,
    "l": 9,
    "me": false
   },
@@ -88,47 +88,47 @@
    "team": "Detroit Pistons",
    "abbr": "DET",
    "w": 15,
-   "l": 10,
-   "me": false
-  },
-  {
-   "team": "Orlando Magic",
-   "abbr": "ORL",
-   "w": 13,
    "l": 11,
    "me": false
   },
   {
    "team": "New York Knicks",
    "abbr": "NYK",
-   "w": 14,
+   "w": 15,
+   "l": 12,
+   "me": false
+  },
+  {
+   "team": "Orlando Magic",
+   "abbr": "ORL",
+   "w": 13,
    "l": 12,
    "me": false
   },
   {
    "team": "Chicago Bulls",
    "abbr": "CHI",
-   "w": 10,
+   "w": 11,
    "l": 15,
    "me": false
   },
   {
    "team": "Indiana Pacers",
    "abbr": "IND",
-   "w": 10,
+   "w": 11,
    "l": 15,
    "me": true
   },
   {
-   "team": "Toronto Raptors",
-   "abbr": "TOR",
-   "w": 10,
-   "l": 15,
+   "team": "Cleveland Cavaliers",
+   "abbr": "CLE",
+   "w": 11,
+   "l": 16,
    "me": false
   },
   {
-   "team": "Cleveland Cavaliers",
-   "abbr": "CLE",
+   "team": "Toronto Raptors",
+   "abbr": "TOR",
    "w": 10,
    "l": 16,
    "me": false
@@ -137,20 +137,20 @@
    "team": "Brooklyn Nets",
    "abbr": "BKN",
    "w": 9,
-   "l": 16,
+   "l": 17,
    "me": false
   },
   {
    "team": "Washington Wizards",
    "abbr": "WAS",
    "w": 9,
-   "l": 17,
+   "l": 18,
    "me": false
   },
   {
    "team": "Charlotte Hornets",
    "abbr": "CHA",
-   "w": 7,
+   "w": 8,
    "l": 17,
    "me": false
   },
@@ -158,7 +158,7 @@
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 22,
+   "l": 23,
    "me": false
   }
  ],
@@ -420,8 +420,8 @@
    "label": "Gm 26",
    "labelSpoken": "Game 26",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "129-106"
   },
   {
    "wk": "27",
@@ -430,7 +430,8 @@
    "label": "Gm 27",
    "labelSpoken": "Game 27",
    "date": "Thu, Dec 17",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "28",
@@ -929,31 +930,31 @@
   }
  ],
  "scouting": {
-  "title": "Golden State Warriors",
+  "title": "Portland Trail Blazers",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 7:00 PM ET"
+    "Thu, Dec 17 · 7:00 PM ET"
    ],
    [
     "Record",
-    "14-11 · 9th in the Western Conference"
+    "15-11 · 8th in the Western Conference"
    ],
    [
     "Last game",
-    "L 129-135 at Grizzlies"
+    "L 111-120 vs. Nuggets"
    ],
    [
     "Streak",
-    "L1"
+    "L4"
    ],
    [
     "Offense",
-    "113.4 points per game (13th of 30)"
+    "113.8 points per game (13th of 30)"
    ],
    [
     "Defense",
-    "113.0 points allowed per game (17th of 30)"
+    "110.9 points allowed per game (11th of 30)"
    ]
   ],
   "keys": [],
@@ -966,27 +967,27 @@
  },
  "teamStats": [
   {
-   "v": "113.3",
+   "v": "113.9",
    "k": "Points per game",
-   "rank": 14,
+   "rank": 12,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2833 points in 25 games"
+   "d": "2962 points in 26 games"
   },
   {
-   "v": "114.1",
+   "v": "113.8",
    "k": "Points allowed per game",
    "rank": 18,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2852 allowed"
+   "d": "2958 allowed"
   },
   {
-   "v": "-19",
+   "v": "+4",
    "k": "Point differential",
-   "rank": 18,
+   "rank": 15,
    "of": 30,
    "tie": false,
    "lowIsGood": false

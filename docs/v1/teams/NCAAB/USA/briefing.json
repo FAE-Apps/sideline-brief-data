@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "USA",
   "name": "South Alabama Jaguars",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-5",
- "divisionPlace": "T-2nd in Sun Belt (0-0 conference)",
- "streak": "W2",
+ "record": "7-6",
+ "divisionPlace": "T-7th in Sun Belt (0-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Arkansas State",
-  "opponentRecord": "9-3",
-  "home": false,
-  "kickoffISO": "2026-12-17T01:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "8:00 PM ET",
-  "venue": "First National Bank Arena",
+  "week": "Game 14",
+  "opponent": "Old Dominion",
+  "opponentRecord": "8-4",
+  "home": true,
+  "kickoffISO": "2026-12-19T23:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Mitchell Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 75-65 vs. UTSA",
-     "body": "South Alabama beat UTSA 75-65 at home (Sat, Dec 5). That puts them at 7-5, T-2nd in Sun Belt (0-0 conference).",
+     "tag": "new",
+     "title": "Loss, 53-83 at Arkansas State",
+     "body": "South Alabama lost to Arkansas State 53-83 on the road (Wed, Dec 16). That puts them at 7-6, T-7th in Sun Belt (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Arkansas State",
-     "body": "Game 13: at Arkansas State (9-3), Wed, Dec 16 at 8:00 PM ET, First National Bank Arena.",
+     "title": "Up next: vs. Old Dominion",
+     "body": "Game 14: vs. Old Dominion (8-4), Sat, Dec 19 at 6:00 PM ET, Mitchell Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "South Alabama Falls to Arkansas State in Sun Belt Opener",
+     "body": "From the South Alabama athletics site · Thu, Dec 17.",
+     "sources": [
+      {
+       "name": "South Alabama athletics",
+       "url": "https://usajaguars.com/news/2026/12/16/mens-basketball-south-alabama-falls-to-arkansas-state-in-sun-belt-opener.aspx"
+      }
+     ],
+     "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/DSC05287__2_.JPG",
+     "published": "2026-12-17T05:14:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/DSC07163.jpg",
      "published": "2026-11-25T04:44:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men’s Basketball Hosts Florida A&M, Eyes Fourth Straight Home Win",
-     "body": "From the South Alabama athletics site · Mon, Nov 23.",
-     "sources": [
-      {
-       "name": "South Alabama athletics",
-       "url": "https://usajaguars.com/news/2026/11/23/mens-basketball-mens-basketball-hosts-florida-am-eyes-fourth-straight-home-win.aspx"
-      }
-     ],
-     "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/23/DSC05692__1_.jpg",
-     "published": "2026-11-24T02:30:00Z"
     }
    ]
   }
@@ -174,22 +174,57 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Georgia State Panthers",
-   "abbr": "GAST",
+   "team": "Arkansas State Red Wolves",
+   "abbr": "ARST",
    "w": 1,
    "l": 0,
    "me": false
   },
   {
-   "team": "Arkansas State Red Wolves",
-   "abbr": "ARST",
-   "w": 0,
+   "team": "James Madison Dukes",
+   "abbr": "JMU",
+   "w": 1,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Marshall Thundering Herd",
+   "abbr": "MRSH",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Coastal Carolina Chanticleers",
+   "abbr": "CCU",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Georgia State Panthers",
+   "abbr": "GAST",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "UL Monroe Warhawks",
+   "abbr": "ULM",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
    "team": "Old Dominion Monarchs",
    "abbr": "ODU",
+   "w": 0,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Louisiana Tech Bulldogs",
+   "abbr": "LT",
    "w": 0,
    "l": 0,
    "me": false
@@ -202,39 +237,11 @@
    "me": false
   },
   {
-   "team": "Louisiana Tech Bulldogs",
-   "abbr": "LT",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "James Madison Dukes",
-   "abbr": "JMU",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "South Alabama Jaguars",
    "abbr": "USA",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": true
-  },
-  {
-   "team": "Marshall Thundering Herd",
-   "abbr": "MRSH",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Coastal Carolina Chanticleers",
-   "abbr": "CCU",
-   "w": 0,
-   "l": 0,
-   "me": false
   },
   {
    "team": "Southern Miss Golden Eagles",
@@ -254,19 +261,12 @@
    "team": "Georgia Southern Eagles",
    "abbr": "GASO",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Louisiana Ragin' Cajuns",
    "abbr": "UL",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "UL Monroe Warhawks",
-   "abbr": "ULM",
    "w": 0,
    "l": 1,
    "me": false
@@ -400,8 +400,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 16",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "53-83"
   },
   {
    "wk": "14",
@@ -410,7 +410,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -567,31 +568,31 @@
   }
  ],
  "scouting": {
-  "title": "Arkansas State Red Wolves",
+  "title": "Old Dominion Monarchs",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 8:00 PM ET · First National Bank Arena"
+    "Sat, Dec 19 · 6:00 PM ET · Mitchell Center"
    ],
    [
     "Record",
-    "9-3 · T-2nd in Sun Belt (0-0 conference)"
+    "8-4 · T-7th in Sun Belt (0-1 conference)"
    ],
    [
     "Last game",
-    "L 84-96 at St. Thomas-Minnesota"
+    "L 75-88 at Marshall"
    ],
    [
     "Streak",
-    "L1"
+    "L2"
    ],
    [
     "Offense",
-    "91.8 points per game (8th of 365)"
+    "71.5 points per game (291st of 365)"
    ],
    [
     "Defense",
-    "84.6 points allowed per game (353rd of 365)"
+    "65.6 points allowed per game (49th of 365)"
    ]
   ],
   "keys": [],
@@ -604,27 +605,27 @@
  },
  "teamStats": [
   {
-   "v": "76.8",
+   "v": "74.9",
    "k": "Points per game",
-   "rank": 196,
+   "rank": 233,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "921 points in 12 games"
+   "d": "974 points in 13 games"
   },
   {
-   "v": "73.6",
+   "v": "74.3",
    "k": "Points allowed per game",
-   "rank": 210,
+   "rank": 225,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "883 allowed"
+   "d": "966 allowed"
   },
   {
-   "v": "+38",
+   "v": "+8",
    "k": "Point differential",
-   "rank": 211,
+   "rank": 238,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "LIU",
   "name": "Long Island University Sharks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-10",
+ "record": "2-11",
  "divisionPlace": "9th in NEC by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Louisville",
-  "opponentRecord": "7-4",
+  "week": "Game 14",
+  "opponent": "San Diego State",
+  "opponentRecord": "8-2",
   "home": false,
-  "kickoffISO": "2026-12-17T02:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "9:00 PM ET",
-  "venue": "KFC Yum! Center",
+  "kickoffISO": "2026-12-22T23:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Viejas Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 84-83 vs. Princeton",
-     "body": "Long Island University beat Princeton 84-83 at home (Sat, Dec 12). That puts them at 2-10, 9th in NEC by overall record.",
+     "tag": "new",
+     "title": "Loss, 57-73 at Louisville",
+     "body": "Long Island University lost to Louisville 57-73 on the road (Wed, Dec 16). That puts them at 2-11, 9th in NEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Louisville",
-     "body": "Game 13: at Louisville (7-4), Wed, Dec 16 at 9:00 PM ET, KFC Yum! Center.",
+     "title": "Up next: at San Diego State",
+     "body": "Game 14: at San Diego State (8-2), Tue, Dec 22 at 6:00 PM ET, Viejas Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -111,13 +111,6 @@
    "me": false
   },
   {
-   "team": "Mercyhurst Lakers",
-   "abbr": "MERC",
-   "w": 7,
-   "l": 7,
-   "me": false
-  },
-  {
    "team": "Central Connecticut Blue Devils",
    "abbr": "CCSU",
    "w": 6,
@@ -136,6 +129,13 @@
    "abbr": "NHVN",
    "w": 6,
    "l": 6,
+   "me": false
+  },
+  {
+   "team": "Mercyhurst Lakers",
+   "abbr": "MERC",
+   "w": 7,
+   "l": 8,
    "me": false
   },
   {
@@ -163,7 +163,7 @@
    "team": "Long Island University Sharks",
    "abbr": "LIU",
    "w": 2,
-   "l": 10,
+   "l": 11,
    "me": true
   }
  ],
@@ -295,8 +295,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 16",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "57-73"
   },
   {
    "wk": "14",
@@ -305,7 +305,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -449,31 +450,31 @@
   }
  ],
  "scouting": {
-  "title": "Louisville Cardinals",
+  "title": "San Diego State Aztecs",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 9:00 PM ET · KFC Yum! Center"
+    "Tue, Dec 22 · 6:00 PM ET · Viejas Arena"
    ],
    [
     "Record",
-    "7-4 · T-2nd in ACC (0-0 conference)"
+    "8-2 · 4th in Pac-12 by overall record"
    ],
    [
     "Last game",
-    "L 66-68 at Kentucky"
+    "W 81-60 vs. Montana State"
    ],
    [
     "Streak",
-    "L3"
+    "W2"
    ],
    [
     "Offense",
-    "81.9 points per game (106th of 365)"
+    "82.3 points per game (100th of 365)"
    ],
    [
     "Defense",
-    "74.3 points allowed per game (227th of 365)"
+    "68.3 points allowed per game (97th of 365)"
    ]
   ],
   "keys": [],
@@ -486,29 +487,29 @@
  },
  "teamStats": [
   {
-   "v": "69.0",
+   "v": "68.1",
    "k": "Points per game",
-   "rank": 313,
+   "rank": 321,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": false,
+   "d": "885 points in 13 games"
+  },
+  {
+   "v": "81.4",
+   "k": "Points allowed per game",
+   "rank": 339,
    "of": 365,
    "tie": true,
-   "lowIsGood": false,
-   "d": "828 points in 12 games"
-  },
-  {
-   "v": "82.1",
-   "k": "Points allowed per game",
-   "rank": 342,
-   "of": 365,
-   "tie": false,
    "lowIsGood": true,
-   "d": "985 allowed"
+   "d": "1058 allowed"
   },
   {
-   "v": "-157",
+   "v": "-173",
    "k": "Point differential",
-   "rank": 348,
+   "rank": 352,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

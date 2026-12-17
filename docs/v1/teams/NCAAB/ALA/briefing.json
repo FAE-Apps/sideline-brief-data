@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "ALA",
   "name": "Alabama Crimson Tide",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
- "divisionPlace": "T-14th in SEC by overall record",
- "streak": "W1",
+ "record": "8-4",
+ "divisionPlace": "T-13th in SEC by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "South Florida",
-  "opponentRecord": "8-3",
-  "home": false,
-  "kickoffISO": "2026-12-17T00:00:00Z",
-  "dateLabel": "Wed, Dec 16",
+  "week": "Game 13",
+  "opponent": "Iowa",
+  "opponentRecord": "7-4",
+  "home": true,
+  "kickoffISO": "2026-12-22T00:00:00Z",
+  "dateLabel": "Mon, Dec 21",
   "timeLabel": "7:00 PM ET",
-  "venue": "Yuengling Center",
-  "note": null
+  "venue": "Casey's Center",
+  "note": "Neutral site"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 90-83 vs. St. John's",
-     "body": "Alabama beat No. 14 St. John's 90-83 on a neutral site (Sat, Dec 12). That puts them at 7-4, T-14th in SEC by overall record.",
+     "tag": "new",
+     "title": "Win, 102-91 at South Florida",
+     "body": "Alabama beat South Florida 102-91 on the road (Wed, Dec 16). That puts them at 8-4, T-13th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at South Florida",
-     "body": "Game 12: at South Florida (8-3), Wed, Dec 16 at 7:00 PM ET, Yuengling Center.",
+     "title": "Up next: vs. Iowa",
+     "body": "Game 13: vs. Iowa (7-4), Mon, Dec 21 at 7:00 PM ET, Casey's Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men's Basketball Downs South Florida, 102-91, on the Road",
+     "body": "The Alabama men's basketball team (8-4) defeated South Florida (8-4), 102-91, inside the Yuengling Center Wednesday evening to pick up its first road win of the season.",
+     "sources": [
+      {
+       "name": "Alabama athletics",
+       "url": "https://rolltide.com/news/2026/12/16/mens-basketball-downs-south-florida-102-91-on-the-road"
+      }
+     ],
+     "image": "https://rolltide.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/Brandon_Garrison_Dunk_at_USF.jpg",
+     "published": "2026-12-17T03:37:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -118,6 +132,13 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Texas Longhorns",
+   "abbr": "TEX",
+   "w": 12,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "LSU Tigers",
    "abbr": "LSU",
    "w": 11,
@@ -127,13 +148,6 @@
   {
    "team": "Vanderbilt Commodores",
    "abbr": "VAN",
-   "w": 11,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Texas Longhorns",
-   "abbr": "TEX",
    "w": 11,
    "l": 0,
    "me": false
@@ -167,6 +181,13 @@
    "me": false
   },
   {
+   "team": "Tennessee Volunteers",
+   "abbr": "TENN",
+   "w": 9,
+   "l": 3,
+   "me": false
+  },
+  {
    "team": "Georgia Bulldogs",
    "abbr": "UGA",
    "w": 9,
@@ -176,13 +197,6 @@
   {
    "team": "Auburn Tigers",
    "abbr": "AUB",
-   "w": 8,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Tennessee Volunteers",
-   "abbr": "TENN",
    "w": 8,
    "l": 3,
    "me": false
@@ -202,18 +216,18 @@
    "me": false
   },
   {
+   "team": "Alabama Crimson Tide",
+   "abbr": "ALA",
+   "w": 8,
+   "l": 4,
+   "me": true
+  },
+  {
    "team": "Mississippi State Bulldogs",
    "abbr": "MSST",
    "w": 8,
    "l": 4,
    "me": false
-  },
-  {
-   "team": "Alabama Crimson Tide",
-   "abbr": "ALA",
-   "w": 7,
-   "l": 4,
-   "me": true
   },
   {
    "team": "Oklahoma Sooners",
@@ -348,8 +362,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "102-91"
   },
   {
    "wk": "13",
@@ -358,7 +372,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -532,31 +547,31 @@
   }
  ],
  "scouting": {
-  "title": "South Florida Bulls",
+  "title": "Iowa Hawkeyes",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 7:00 PM ET · Yuengling Center"
+    "Mon, Dec 21 · 7:00 PM ET · Casey's Center"
    ],
    [
     "Record",
-    "8-3 · 5th in American by overall record"
+    "7-4 · T-6th in Big Ten (1-1 conference)"
    ],
    [
     "Last game",
-    "W 81-77 at Dayton"
+    "W 76-49 vs. Western Illinois"
    ],
    [
     "Streak",
-    "W5"
+    "W1"
    ],
    [
     "Offense",
-    "85.3 points per game (44th of 365)"
+    "77.9 points per game (170th of 365)"
    ],
    [
     "Defense",
-    "73.9 points allowed per game (217th of 365)"
+    "63.9 points allowed per game (30th of 365)"
    ]
   ],
   "keys": [],
@@ -569,29 +584,29 @@
  },
  "teamStats": [
   {
-   "v": "89.2",
+   "v": "90.2",
    "k": "Points per game",
-   "rank": 16,
+   "rank": 12,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "981 points in 11 games"
+   "d": "1083 points in 12 games"
   },
   {
-   "v": "82.6",
+   "v": "83.3",
    "k": "Points allowed per game",
-   "rank": 347,
+   "rank": 351,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "909 allowed"
+   "d": "1000 allowed"
   },
   {
-   "v": "+72",
+   "v": "+83",
    "k": "Point differential",
-   "rank": 174,
+   "rank": 157,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

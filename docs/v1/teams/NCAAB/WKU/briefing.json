@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "WKU",
   "name": "Western Kentucky Hilltoppers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
- "divisionPlace": "T-3rd in CUSA by overall record",
- "streak": "W1",
+ "record": "8-4",
+ "divisionPlace": "T-2nd in CUSA by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Lipscomb",
-  "opponentRecord": "5-8",
-  "home": true,
-  "kickoffISO": "2026-12-17T00:30:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "7:30 PM ET",
-  "venue": "E.A. Diddle Arena",
+  "week": "Game 13",
+  "opponent": "Tulane",
+  "opponentRecord": "6-6",
+  "home": false,
+  "kickoffISO": "2026-12-22T17:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "12:00 PM ET",
+  "venue": "Amerant Bank Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 89-68 vs. UAB",
-     "body": "Western Kentucky beat UAB 89-68 at home (Sat, Dec 12). That puts them at 7-4, T-3rd in CUSA by overall record.",
+     "tag": "new",
+     "title": "Win, 97-81 vs. Lipscomb",
+     "body": "Western Kentucky beat Lipscomb 97-81 at home (Wed, Dec 16). That puts them at 8-4, T-2nd in CUSA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Lipscomb",
-     "body": "Game 12: vs. Lipscomb (5-8), Wed, Dec 16 at 7:30 PM ET, E.A. Diddle Arena.",
+     "title": "Up next: at Tulane",
+     "body": "Game 13: at Tulane (6-6), Tue, Dec 22 at 12:00 PM ET, Amerant Bank Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Five in Double Figures Lift Hilltoppers Past Lipscomb, 97-81",
+     "body": "WKU Hilltopper Basketball (8-4) defeated Lipscomb (5-9) 97-81 on Wednesday night inside E.A. Diddle Arena. The Hilltoppers improve to 6-0 at home.",
+     "sources": [
+      {
+       "name": "Western Kentucky athletics",
+       "url": "https://wkusports.com/news/2026/12/16/mens-basketball-five-in-double-figures-lift-hilltoppers-past-lipscomb-97-81"
+      }
+     ],
+     "image": "https://wkusports.com/common/controls/image_handler.aspx?thumb_prefix=6fsvovrm&image_path=/images/2026/12/16/ej_walker_post.png",
+     "published": "2026-12-17T03:47:00Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -139,6 +153,13 @@
    "me": false
   },
   {
+   "team": "Western Kentucky Hilltoppers",
+   "abbr": "WKU",
+   "w": 8,
+   "l": 4,
+   "me": true
+  },
+  {
    "team": "Delaware Blue Hens",
    "abbr": "DEL",
    "w": 8,
@@ -146,23 +167,16 @@
    "me": false
   },
   {
-   "team": "Western Kentucky Hilltoppers",
-   "abbr": "WKU",
-   "w": 7,
-   "l": 4,
-   "me": true
-  },
-  {
-   "team": "Liberty Flames",
-   "abbr": "LIB",
+   "team": "Florida International Panthers",
+   "abbr": "FIU",
    "w": 7,
    "l": 4,
    "me": false
   },
   {
-   "team": "Florida International Panthers",
-   "abbr": "FIU",
-   "w": 6,
+   "team": "Liberty Flames",
+   "abbr": "LIB",
+   "w": 7,
    "l": 4,
    "me": false
   },
@@ -320,8 +334,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 16",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "97-81"
   },
   {
    "wk": "13",
@@ -330,7 +344,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -489,31 +504,31 @@
   }
  ],
  "scouting": {
-  "title": "Lipscomb Bisons",
+  "title": "Tulane Green Wave",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 7:30 PM ET · E.A. Diddle Arena"
+    "Tue, Dec 22 · 12:00 PM ET · Amerant Bank Arena"
    ],
    [
     "Record",
-    "5-8 · 5th in ASUN by overall record"
+    "6-6 · T-9th in American by overall record"
    ],
    [
     "Last game",
-    "L 103-105 at Eastern Kentucky"
+    "W 79-65 vs. Rhode Island"
    ],
    [
     "Streak",
-    "L1"
+    "W2"
    ],
    [
     "Offense",
-    "76.8 points per game (195th of 365)"
+    "76.2 points per game (204th of 365)"
    ],
    [
     "Defense",
-    "82.0 points allowed per game (340th of 365)"
+    "72.9 points allowed per game (204th of 365)"
    ]
   ],
   "keys": [],
@@ -526,27 +541,27 @@
  },
  "teamStats": [
   {
-   "v": "79.4",
+   "v": "80.8",
    "k": "Points per game",
-   "rank": 148,
+   "rank": 125,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "873 points in 11 games"
+   "d": "970 points in 12 games"
   },
   {
-   "v": "72.0",
+   "v": "72.8",
    "k": "Points allowed per game",
-   "rank": 178,
+   "rank": 200,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "792 allowed"
+   "d": "873 allowed"
   },
   {
-   "v": "+81",
+   "v": "+97",
    "k": "Point differential",
-   "rank": 157,
+   "rank": 139,
    "of": 365,
    "tie": true,
    "lowIsGood": false

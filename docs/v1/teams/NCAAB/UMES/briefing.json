@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "UMES",
   "name": "Maryland Eastern Shore Hawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-12",
+ "record": "2-13",
  "divisionPlace": "8th in MEAC by overall record",
- "streak": "L7",
+ "streak": "L8",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Saint Joseph's",
-  "opponentRecord": "8-2",
+  "week": "Game 17",
+  "opponent": "Hampton",
+  "opponentRecord": "3-9",
   "home": false,
-  "kickoffISO": "2026-12-17T00:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Michael J. Hagan '85 Arena",
+  "kickoffISO": "2026-12-19T19:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Convocation Center (VA)",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 42-75 vs. American University",
-     "body": "Maryland Eastern Shore lost to American University 42-75 at home (Sun, Dec 13). That puts them at 2-12, 8th in MEAC by overall record.",
+     "tag": "new",
+     "title": "Loss, 41-77 at Saint Joseph's",
+     "body": "Maryland Eastern Shore lost to Saint Joseph's 41-77 on the road (Wed, Dec 16). That puts them at 2-13, 8th in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Saint Joseph's",
-     "body": "Game 16: at Saint Joseph's (8-2), Wed, Dec 16 at 7:00 PM ET, Michael J. Hagan '85 Arena.",
+     "title": "Up next: at Hampton",
+     "body": "Game 17: at Hampton (3-9), Sat, Dec 19 at 2:00 PM ET, Convocation Center (VA).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -71,15 +71,15 @@
    "me": false
   },
   {
-   "team": "South Carolina State Bulldogs",
-   "abbr": "SCST",
+   "team": "Morgan State Bears",
+   "abbr": "MORG",
    "w": 4,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
-   "team": "Morgan State Bears",
-   "abbr": "MORG",
+   "team": "South Carolina State Bulldogs",
+   "abbr": "SCST",
    "w": 4,
    "l": 8,
    "me": false
@@ -109,7 +109,7 @@
    "team": "Maryland Eastern Shore Hawks",
    "abbr": "UMES",
    "w": 2,
-   "l": 12,
+   "l": 13,
    "me": true
   }
  ],
@@ -270,8 +270,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Wed, Dec 16",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "41-77"
   },
   {
    "wk": "17",
@@ -280,7 +280,8 @@
    "label": "Gm 17",
    "labelSpoken": "Game 17",
    "date": "Sat, Dec 19",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "18",
@@ -415,31 +416,31 @@
   }
  ],
  "scouting": {
-  "title": "Saint Joseph's Hawks",
+  "title": "Hampton Pirates",
   "facts": [
    [
     "Game",
-    "Wed, Dec 16 · 7:00 PM ET · Michael J. Hagan '85 Arena"
+    "Sat, Dec 19 · 2:00 PM ET · Convocation Center (VA)"
    ],
    [
     "Record",
-    "8-2 · 7th in A-10 by overall record"
+    "3-9 · 12th in CAA by overall record"
    ],
    [
     "Last game",
-    "W 74-63 vs. Boston University"
+    "W 122-59 vs. Mid-Atlantic Christian"
    ],
    [
     "Streak",
-    "W1"
+    "W2"
    ],
    [
     "Offense",
-    "78.8 points per game (156th of 365)"
+    "66.7 points per game (330th of 365)"
    ],
    [
     "Defense",
-    "68.0 points allowed per game (82nd of 365)"
+    "71.8 points allowed per game (174th of 365)"
    ]
   ],
   "keys": [],
@@ -452,27 +453,27 @@
  },
  "teamStats": [
   {
-   "v": "56.7",
+   "v": "55.7",
    "k": "Points per game",
-   "rank": 364,
+   "rank": 365,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "794 points in 14 games"
+   "d": "835 points in 15 games"
   },
   {
-   "v": "74.1",
+   "v": "74.3",
    "k": "Points allowed per game",
-   "rank": 222,
+   "rank": 226,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "1038 allowed"
+   "d": "1115 allowed"
   },
   {
-   "v": "-244",
+   "v": "-280",
    "k": "Point differential",
-   "rank": 359,
+   "rank": 362,
    "of": 365,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:35:18Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:35 PM ET",
+ "updated": "2026-12-17T07:39:29Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
  "team": {
   "abbr": "DEN",
   "name": "Denver Pioneers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-9",
+ "record": "5-9",
  "divisionPlace": "10th in WCC by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Colorado Christian",
-  "opponentRecord": null,
+  "week": "Game 15",
+  "opponent": "Rice",
+  "opponentRecord": "9-3",
   "home": true,
-  "kickoffISO": "2026-12-17T02:00:00Z",
-  "dateLabel": "Wed, Dec 16",
-  "timeLabel": "9:00 PM ET",
+  "kickoffISO": "2026-12-19T20:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "3:00 PM ET",
   "venue": "Hamilton Gymnasium",
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Loss, 78-89 at Utah Tech",
-     "body": "Denver lost to Utah Tech 78-89 on the road (Mon, Dec 14). That puts them at 4-9, 10th in WCC by overall record.",
+     "title": "Win, 71-40 vs. Colorado Christian",
+     "body": "Denver beat Colorado Christian 71-40 at home (Wed, Dec 16). That puts them at 5-9, 10th in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Colorado Christian",
-     "body": "Game 14: vs. Colorado Christian, Wed, Dec 16 at 9:00 PM ET, Hamilton Gymnasium.",
+     "title": "Up next: vs. Rice",
+     "body": "Game 15: vs. Rice (9-3), Sat, Dec 19 at 3:00 PM ET, Hamilton Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Denver Defeats Colorado Christian in Return to Hamilton",
+     "body": "DENVER – The University of Denver men's basketball program outscored Colorado Christian by 20 in the second half en-route to a 71-40 win on Wednesday night inside Hamilton Gymnasium.",
+     "sources": [
+      {
+       "name": "Denver athletics",
+       "url": "https://denverpioneers.com/news/2026/12/16/mens-basketball-denver-defeats-colorado-christian-in-return-to-hamilton"
+      }
+     ],
+     "image": "https://denverpioneers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/0Z4A2063.jpg",
+     "published": "2026-12-17T03:49:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://denverpioneers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/23/Johnson_Carson_20261102_Wisconsin_DS__2_.jpg",
      "published": "2026-12-11T19:26:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Denver Heads to Former WAC Foe UTSA Friday Morning",
-     "body": "DENVER – The University of Denver men's basketball program will continue its nine-game road swing on Friday when the Pioneers take on UTSA. Opening tip for the Roadrunners Hoops and Education Day is set for 11 a.m. CT/10 a.m. MT, and the game will be broadcast on ESPN+.",
-     "sources": [
-      {
-       "name": "Denver athletics",
-       "url": "https://denverpioneers.com/news/2026/12/10/mens-basketball-denver-heads-to-former-wac-foe-utsa-friday-morning"
-      }
-     ],
-     "image": "https://denverpioneers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/Mahoney_Spencer_20261102_Wisconsin_DS__1_.jpg",
-     "published": "2026-12-10T16:09:00Z"
     }
    ]
   }
@@ -195,16 +195,16 @@
    "me": false
   },
   {
-   "team": "Pepperdine Waves",
-   "abbr": "PEPP",
+   "team": "San Francisco Dons",
+   "abbr": "SF",
    "w": 9,
    "l": 4,
    "me": false
   },
   {
-   "team": "San Francisco Dons",
-   "abbr": "SF",
-   "w": 8,
+   "team": "Pepperdine Waves",
+   "abbr": "PEPP",
+   "w": 9,
    "l": 4,
    "me": false
   },
@@ -226,7 +226,7 @@
    "team": "Portland Pilots",
    "abbr": "PORT",
    "w": 6,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
@@ -239,7 +239,7 @@
   {
    "team": "Denver Pioneers",
    "abbr": "DEN",
-   "w": 4,
+   "w": 5,
    "l": 9,
    "me": true
   }
@@ -382,8 +382,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 16",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "71-40"
   },
   {
    "wk": "15",
@@ -392,7 +392,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Sat, Dec 19",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -532,32 +533,67 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Rice Owls",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 19 · 3:00 PM ET · Hamilton Gymnasium"
+   ],
+   [
+    "Record",
+    "9-3 · T-3rd in American by overall record"
+   ],
+   [
+    "Last game",
+    "W 74-64 vs. College Of Biblical Studies"
+   ],
+   [
+    "Streak",
+    "W3"
+   ],
+   [
+    "Offense",
+    "83.1 points per game (82nd of 365)"
+   ],
+   [
+    "Defense",
+    "75.3 points allowed per game (248th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "70.3",
+   "v": "70.4",
    "k": "Points per game",
-   "rank": 302,
+   "rank": 301,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "914 points in 13 games"
+   "d": "985 points in 14 games"
   },
   {
-   "v": "72.5",
+   "v": "70.2",
    "k": "Points allowed per game",
-   "rank": 194,
+   "rank": 145,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "943 allowed"
+   "d": "983 allowed"
   },
   {
-   "v": "-29",
+   "v": "+2",
    "k": "Point differential",
-   "rank": 282,
+   "rank": 251,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],
