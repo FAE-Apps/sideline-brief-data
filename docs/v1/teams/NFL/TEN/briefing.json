@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:11:32Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:11 PM ET",
+ "updated": "2026-12-17T07:11:56Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:11 AM ET",
  "team": {
   "abbr": "TEN",
   "name": "Tennessee Titans",
@@ -22,8 +22,8 @@
   "dateLabel": "Sun, Dec 20",
   "timeLabel": "1:00 PM ET",
   "venue": "Nissan Stadium",
-  "line": "IND -1.5 · O/U 48.5",
-  "moneyline": "IND -113 · TEN -104"
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: vs. Colts",
-     "body": "Week 15: vs. the Indianapolis Colts (4-9), Sun, Dec 20 at 1:00 PM ET, Nissan Stadium. Line: IND -1.5 · O/U 48.5.",
+     "body": "Week 15: vs. the Indianapolis Colts (4-9), Sun, Dec 20 at 1:00 PM ET, Nissan Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "2 OUT",
-     "title": "Week 14 injury report",
-     "body": "Out: Dan Moore Jr. (T), Truman Jones (DE). Questionable or limited: Chandler Zavala (G), Jackson Slater (G), John Franklin-Myers (DE), Micah Robinson (CB).",
+     "tag": "q",
+     "tagText": "9 Q",
+     "title": "Week 15 injury report",
+     "body": "Questionable or limited: Dan Moore Jr. (T), JC Latham (T), James Williams (LB), John Franklin-Myers (DE), Peter Skoronski (G), Solomon Thomas (DT)….",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -197,52 +197,76 @@
    "player": "Dan Moore Jr.",
    "pos": "T",
    "injury": "Biceps",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Truman Jones",
-   "pos": "DE",
-   "injury": "Hamstring",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Chandler Zavala",
-   "pos": "G",
-   "injury": "Hamstring",
-   "status": "Questionable",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 14 report · practice: Full Participation in Practice"
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Jackson Slater",
-   "pos": "G",
-   "injury": "Foot",
-   "status": "Questionable",
+   "player": "JC Latham",
+   "pos": "T",
+   "injury": "Shoulder",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 14 report · practice: Full Participation in Practice"
+   "note": "Week 15 report"
+  },
+  {
+   "player": "James Williams",
+   "pos": "LB",
+   "injury": "Groin",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
    "player": "John Franklin-Myers",
    "pos": "DE",
    "injury": "Back",
-   "status": "Questionable",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 14 report · practice: Full Participation in Practice"
+   "note": "Week 15 report"
   },
   {
-   "player": "Micah Robinson",
-   "pos": "CB",
-   "injury": "Illness",
-   "status": "Questionable",
+   "player": "Peter Skoronski",
+   "pos": "G",
+   "injury": "Hamstring",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Solomon Thomas",
+   "pos": "DT",
+   "injury": "Illness",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
+  },
+  {
+   "player": "Tommy Townsend",
+   "pos": "P",
+   "injury": "Knee",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Tony Pollard",
+   "pos": "RB",
+   "injury": "Ankle",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
+  },
+  {
+   "player": "Truman Jones",
+   "pos": "DE",
+   "injury": "Hamstring",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 15 injury report (via nflverse).",
  "standings": [
   {
    "team": "Jacksonville Jaguars",
@@ -424,10 +448,6 @@
     "4-9 · 3rd in AFC South (5 games back)"
    ],
    [
-    "Line",
-    "IND -1.5 · O/U 48.5 · IND -113 · TEN -104"
-   ],
-   [
     "Last game",
     "W 27-0 at Eagles"
    ],
@@ -445,7 +465,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 2 ruled out (Arden Key, Will Mallory)"
+    "Week 15: 0 ruled out"
    ]
   ],
   "keys": [],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T03:51:58Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 10:51 PM ET",
+ "updated": "2026-12-17T07:11:56Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:11 AM ET",
  "team": {
   "abbr": "CAR",
   "name": "Carolina Panthers",
@@ -22,8 +22,8 @@
   "dateLabel": "Sun, Dec 20",
   "timeLabel": "1:00 PM ET",
   "venue": "Bank of America Stadium",
-  "line": "CIN -3.5 · O/U 55.5",
-  "moneyline": "CIN -194 · CAR +162"
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: vs. Bengals",
-     "body": "Week 15: vs. the Cincinnati Bengals (9-4), Sun, Dec 20 at 1:00 PM ET, Bank of America Stadium. Line: CIN -3.5 · O/U 55.5.",
+     "body": "Week 15: vs. the Cincinnati Bengals (9-4), Sun, Dec 20 at 1:00 PM ET, Bank of America Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "1 OUT",
-     "title": "Week 14 injury report",
-     "body": "Out: Patrick Jones II (LB). Questionable or limited: Darren Waller (TE), Devin Lloyd (LB), Feleipe Franks (TE), Ikem Ekwonu (T).",
+     "tag": "q",
+     "tagText": "8 Q",
+     "title": "Week 15 injury report",
+     "body": "Questionable or limited: Damien Lewis (G), Darren Waller (TE), Derrick Brown (DT), Devin Lloyd (LB), Feleipe Franks (TE), Ikem Ekwonu (T)….",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -194,47 +194,71 @@
  ],
  "injuries": [
   {
-   "player": "Patrick Jones II",
-   "pos": "LB",
+   "player": "Damien Lewis",
+   "pos": "G",
    "injury": "Ankle",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
   },
   {
    "player": "Darren Waller",
    "pos": "TE",
    "injury": "Knee",
-   "status": "Questionable",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
+   "note": "Week 15 report"
+  },
+  {
+   "player": "Derrick Brown",
+   "pos": "DT",
+   "injury": "Calf",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Devin Lloyd",
    "pos": "LB",
-   "injury": "Ankle",
-   "status": "Limited",
+   "injury": "Groin",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "note": "Week 15 report"
   },
   {
    "player": "Feleipe Franks",
    "pos": "TE",
    "injury": "Wrist",
-   "status": "Questionable",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 14 report · practice: Full Participation in Practice"
+   "note": "Week 15 report"
   },
   {
    "player": "Ikem Ekwonu",
    "pos": "T",
    "injury": "Knee",
-   "status": "Questionable",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Jaycee Horn",
+   "pos": "CB",
+   "injury": "Quadricep",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Patrick Jones II",
+   "pos": "LB",
+   "injury": "Ankle",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 15 injury report (via nflverse).",
  "standings": [
   {
    "team": "Carolina Panthers",
@@ -416,10 +440,6 @@
     "9-4 · 1st in AFC North (leads by 1 game)"
    ],
    [
-    "Line",
-    "CIN -3.5 · O/U 55.5 · CIN -194 · CAR +162"
-   ],
-   [
     "Last game",
     "W 30-20 vs. Chiefs"
    ],
@@ -437,7 +457,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 0 ruled out"
+    "Week 15: 0 ruled out"
    ]
   ],
   "keys": [],

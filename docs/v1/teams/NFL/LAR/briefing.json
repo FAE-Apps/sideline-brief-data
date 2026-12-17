@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:11:32Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:11 PM ET",
+ "updated": "2026-12-17T07:11:56Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:11 AM ET",
  "team": {
   "abbr": "LAR",
   "name": "Los Angeles Rams",
@@ -22,8 +22,8 @@
   "dateLabel": "Sun, Dec 20",
   "timeLabel": "4:25 PM ET",
   "venue": "SoFi Stadium",
-  "line": "LAR -3.5 · O/U 51.5",
-  "moneyline": "DAL +159 · LAR -190"
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: vs. Cowboys",
-     "body": "Week 15: vs. the Dallas Cowboys (5-8), Sun, Dec 20 at 4:25 PM ET, SoFi Stadium. Line: LAR -3.5 · O/U 51.5.",
+     "body": "Week 15: vs. the Dallas Cowboys (5-8), Sun, Dec 20 at 4:25 PM ET, SoFi Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "1 OUT",
-     "title": "Week 14 injury report",
-     "body": "Out: Omar Speights (LB). Questionable or limited: Josh Wallace (CB), Myles Garrett (LB).",
+     "tag": "q",
+     "tagText": "6 Q",
+     "title": "Week 15 injury report",
+     "body": "Questionable or limited: Josh Wallace (CB), Konata Mumpfield (WR), Kyren Williams (RB), Myles Garrett (LB), Omar Speights (LB), Trent McDuffie (CB).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -194,31 +194,55 @@
  ],
  "injuries": [
   {
-   "player": "Omar Speights",
-   "pos": "LB",
-   "injury": "Knee",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
-  },
-  {
    "player": "Josh Wallace",
    "pos": "CB",
    "injury": "Hamstring",
-   "status": "Doubtful",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "note": "Week 15 report"
+  },
+  {
+   "player": "Konata Mumpfield",
+   "pos": "WR",
+   "injury": "Chest",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Kyren Williams",
+   "pos": "RB",
+   "injury": "Toe",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Myles Garrett",
    "pos": "LB",
-   "injury": "Hamstring",
-   "status": "Questionable",
+   "injury": "Knee",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "note": "Week 15 report"
+  },
+  {
+   "player": "Omar Speights",
+   "pos": "LB",
+   "injury": "Knee",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
+  },
+  {
+   "player": "Trent McDuffie",
+   "pos": "CB",
+   "injury": "Ankle",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 15 injury report (via nflverse).",
  "standings": [
   {
    "team": "San Francisco 49ers",
@@ -400,10 +424,6 @@
     "5-8 · 3rd in NFC East (2.5 games back)"
    ],
    [
-    "Line",
-    "LAR -3.5 · O/U 51.5 · DAL +159 · LAR -190"
-   ],
-   [
     "Last game",
     "L 10-36 at Seahawks"
    ],
@@ -421,7 +441,7 @@
    ],
    [
     "Injuries",
-    "Week 13: 5 ruled out (KaVontae Turpin, Jake Ferguson, TJ Bass…)"
+    "Week 15: 0 ruled out"
    ]
   ],
   "keys": [],

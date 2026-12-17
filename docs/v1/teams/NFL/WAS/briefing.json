@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:11:32Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:11 PM ET",
+ "updated": "2026-12-17T07:11:56Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:11 AM ET",
  "team": {
   "abbr": "WAS",
   "name": "Washington Commanders",
@@ -22,8 +22,8 @@
   "dateLabel": "Sun, Dec 20",
   "timeLabel": "1:00 PM ET",
   "venue": "Northwest Stadium",
-  "line": "WAS -5.5 · O/U 41.5",
-  "moneyline": "ATL +201 · WAS -243"
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: vs. Falcons",
-     "body": "Week 15: vs. the Atlanta Falcons (3-10), Sun, Dec 20 at 1:00 PM ET, Northwest Stadium. Line: WAS -5.5 · O/U 41.5.",
+     "body": "Week 15: vs. the Atlanta Falcons (3-10), Sun, Dec 20 at 1:00 PM ET, Northwest Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "3 OUT",
-     "title": "Week 14 injury report",
-     "body": "Out: Antonio Williams (WR), Charles Omenihu (DE), Luke McCaffrey (WR). Questionable or limited: Jordan Magee (LB).",
+     "tag": "q",
+     "tagText": "10 Q",
+     "title": "Week 15 injury report",
+     "body": "Questionable or limited: Amik Robertson (CB), Antonio Williams (WR), Charles Omenihu (DE), Colson Yankoff (TE), Dyami Brown (WR), Jordan Magee (LB)….",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -96,39 +96,87 @@
  ],
  "injuries": [
   {
+   "player": "Amik Robertson",
+   "pos": "CB",
+   "injury": "Ankle",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
+  },
+  {
    "player": "Antonio Williams",
    "pos": "WR",
    "injury": "Knee",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Charles Omenihu",
    "pos": "DE",
    "injury": "Calf",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
   },
   {
-   "player": "Luke McCaffrey",
-   "pos": "WR",
+   "player": "Colson Yankoff",
+   "pos": "TE",
    "injury": "Neck",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Dyami Brown",
+   "pos": "WR",
+   "injury": "Knee",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
   },
   {
    "player": "Jordan Magee",
    "pos": "LB",
    "injury": "Ankle",
-   "status": "Questionable",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
+   "note": "Week 15 report"
+  },
+  {
+   "player": "K'Lavon Chaisson",
+   "pos": "LB",
+   "injury": "Knee",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
+  },
+  {
+   "player": "Lucas Patrick",
+   "pos": "C",
+   "injury": "Knee",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Rachaad White",
+   "pos": "RB",
+   "injury": "Illness",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
+  },
+  {
+   "player": "Sam Cosmi",
+   "pos": "G",
+   "injury": "Ankle",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 15 injury report (via nflverse).",
  "standings": [
   {
    "team": "New York Giants",
@@ -312,10 +360,6 @@
     "3-10 · T-3rd in NFC South (4 games back)"
    ],
    [
-    "Line",
-    "WAS -5.5 · O/U 41.5 · ATL +201 · WAS -243"
-   ],
-   [
     "Last game",
     "L 13-27 at Browns"
    ],
@@ -333,7 +377,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 3 ruled out (LaCale London, Billy Bowman Jr., Beaux Collins)"
+    "Week 15: 0 ruled out"
    ]
   ],
   "keys": [],

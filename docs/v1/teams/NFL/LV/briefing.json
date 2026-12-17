@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T03:51:58Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 10:51 PM ET",
+ "updated": "2026-12-17T07:11:56Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:11 AM ET",
  "team": {
   "abbr": "LV",
   "name": "Las Vegas Raiders",
@@ -22,8 +22,8 @@
   "dateLabel": "Sun, Dec 20",
   "timeLabel": "4:25 PM ET",
   "venue": "Allegiant Stadium",
-  "line": "DEN -7 · O/U 45.5",
-  "moneyline": "DEN -323 · LV +261"
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: vs. Broncos",
-     "body": "Week 15: vs. the Denver Broncos (10-3), Sun, Dec 20 at 4:25 PM ET, Allegiant Stadium. Line: DEN -7 · O/U 45.5.",
+     "body": "Week 15: vs. the Denver Broncos (10-3), Sun, Dec 20 at 4:25 PM ET, Allegiant Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "2 OUT",
-     "title": "Week 14 injury report",
-     "body": "Out: Darrell Luter Jr. (CB), JJ Pegues (DT). Questionable or limited: Brock Bowers (TE).",
+     "tag": "q",
+     "tagText": "5 Q",
+     "title": "Week 15 injury report",
+     "body": "Questionable or limited: Brock Bowers (TE), Darrell Luter Jr. (CB), Jack Bech (WR), Jalen Nailor (WR), Spencer Burford (G).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -194,31 +194,47 @@
  ],
  "injuries": [
   {
-   "player": "Darrell Luter Jr.",
-   "pos": "CB",
-   "injury": "Hamstring",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "JJ Pegues",
-   "pos": "DT",
-   "injury": "Elbow",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
-  },
-  {
    "player": "Brock Bowers",
    "pos": "TE",
    "injury": "Ankle",
-   "status": "Questionable",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Darrell Luter Jr.",
+   "pos": "CB",
+   "injury": "Hamstring",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Jack Bech",
+   "pos": "WR",
+   "injury": "Concussion",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
+  },
+  {
+   "player": "Jalen Nailor",
+   "pos": "WR",
+   "injury": "Knee",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Spencer Burford",
+   "pos": "G",
+   "injury": "Concussion",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 15 injury report (via nflverse).",
  "standings": [
   {
    "team": "Denver Broncos",
@@ -400,10 +416,6 @@
     "10-3 · 1st in AFC West (leads by 1 game)"
    ],
    [
-    "Line",
-    "DEN -7 · O/U 45.5 · DEN -323 · LV +261"
-   ],
-   [
     "Last game",
     "W 24-22 at Jets"
    ],
@@ -421,7 +433,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 0 ruled out"
+    "Week 15: 0 ruled out"
    ]
   ],
   "keys": [],

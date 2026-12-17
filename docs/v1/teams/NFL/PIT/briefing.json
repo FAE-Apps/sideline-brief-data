@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T01:11:32Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 8:11 PM ET",
+ "updated": "2026-12-17T07:11:56Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:11 AM ET",
  "team": {
   "abbr": "PIT",
   "name": "Pittsburgh Steelers",
@@ -22,8 +22,8 @@
   "dateLabel": "Sun, Dec 20",
   "timeLabel": "1:00 PM ET",
   "venue": "Acrisure Stadium",
-  "line": "PIT -2.5 · O/U 39.5",
-  "moneyline": "BAL +116 · PIT -137"
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: vs. Ravens",
-     "body": "Week 15: vs. the Baltimore Ravens (4-9), Sun, Dec 20 at 1:00 PM ET, Acrisure Stadium. Line: PIT -2.5 · O/U 39.5.",
+     "body": "Week 15: vs. the Baltimore Ravens (4-9), Sun, Dec 20 at 1:00 PM ET, Acrisure Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "3 OUT",
-     "title": "Week 14 injury report",
-     "body": "Out: Brandin Echols (CB), Donte Kent (CB), Jack Sawyer (LB). Questionable or limited: Rico Dowdle (RB).",
+     "tag": "q",
+     "tagText": "6 Q",
+     "title": "Week 15 injury report",
+     "body": "Questionable or limited: Brandin Echols (CB), Chris Boswell (K), Cole Holcomb (LB), Jack Sawyer (LB), Sean Murphy-Bunting (CB), Zach Frazier (C).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -197,36 +197,52 @@
    "player": "Brandin Echols",
    "pos": "CB",
    "injury": "Quadricep",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Donte Kent",
-   "pos": "CB",
+   "player": "Chris Boswell",
+   "pos": "K",
+   "injury": "Back",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Cole Holcomb",
+   "pos": "LB",
    "injury": "Knee",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Full Participation in Practice"
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Jack Sawyer",
    "pos": "LB",
    "injury": "Knee",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Rico Dowdle",
-   "pos": "RB",
-   "injury": "Concussion",
-   "status": "Questionable",
+   "player": "Sean Murphy-Bunting",
+   "pos": "CB",
+   "injury": "Quadricep",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
+   "note": "Week 15 report"
+  },
+  {
+   "player": "Zach Frazier",
+   "pos": "C",
+   "injury": "Knee",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 15 injury report (via nflverse).",
  "standings": [
   {
    "team": "Cincinnati Bengals",
@@ -408,10 +424,6 @@
     "4-9 · 4th in AFC North (5 games back)"
    ],
    [
-    "Line",
-    "PIT -2.5 · O/U 39.5 · BAL +116 · PIT -137"
-   ],
-   [
     "Last game",
     "L 32-33 vs. Buccaneers"
    ],
@@ -429,7 +441,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 1 ruled out (Trey Hendrickson)"
+    "Week 15: 0 ruled out"
    ]
   ],
   "keys": [],

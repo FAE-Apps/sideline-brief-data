@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T03:51:58Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 10:51 PM ET",
+ "updated": "2026-12-17T07:11:56Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:11 AM ET",
  "team": {
   "abbr": "HOU",
   "name": "Houston Texans",
@@ -22,8 +22,8 @@
   "dateLabel": "Sun, Dec 20",
   "timeLabel": "1:00 PM ET",
   "venue": "Reliant Stadium",
-  "line": "HOU -3 · O/U 42.5",
-  "moneyline": "JAX +127 · HOU -151"
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: vs. Jaguars",
-     "body": "Week 15: vs. the Jacksonville Jaguars (9-4), Sun, Dec 20 at 1:00 PM ET, Reliant Stadium. Line: HOU -3 · O/U 42.5.",
+     "body": "Week 15: vs. the Jacksonville Jaguars (9-4), Sun, Dec 20 at 1:00 PM ET, Reliant Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "4 OUT",
-     "title": "Week 14 injury report",
-     "body": "Out: Aireontae Ersery (T), Jake Hansen (LB), Kayshon Boutte (WR), Trent Brown (T). Questionable or limited: Tank Dell (WR).",
+     "tag": "q",
+     "tagText": "10 Q",
+     "title": "Week 15 injury report",
+     "body": "Questionable or limited: Aireontae Ersery (T), Ed Ingram (G), Jake Hansen (LB), Logan Hall (DE), Marlin Klein (TE), Naquan Jones (DT)….",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -197,44 +197,84 @@
    "player": "Aireontae Ersery",
    "pos": "T",
    "injury": "Groin",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Ed Ingram",
+   "pos": "G",
+   "injury": "Ankle",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
   },
   {
    "player": "Jake Hansen",
    "pos": "LB",
    "injury": "Back",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Kayshon Boutte",
-   "pos": "WR",
+   "player": "Logan Hall",
+   "pos": "DE",
+   "injury": "Knee",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
+  },
+  {
+   "player": "Marlin Klein",
+   "pos": "TE",
+   "injury": "Concussion",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
+  },
+  {
+   "player": "Naquan Jones",
+   "pos": "DT",
    "injury": "Hip",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Trent Brown",
-   "pos": "T",
-   "injury": "Finger",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
+   "player": "Reed Blankenship",
+   "pos": "S",
+   "injury": "Elbow",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Tank Dell",
    "pos": "WR",
    "injury": "Shoulder",
-   "status": "Questionable",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 14 report · practice: Full Participation in Practice"
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Trent Brown",
+   "pos": "T",
+   "injury": "Finger",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
+  },
+  {
+   "player": "Xavier Hutchinson",
+   "pos": "WR",
+   "injury": "Hip",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 15 injury report (via nflverse).",
  "standings": [
   {
    "team": "Jacksonville Jaguars",
@@ -416,10 +456,6 @@
     "9-4 · 1st in AFC South (leads by 4 games)"
    ],
    [
-    "Line",
-    "HOU -3 · O/U 42.5 · JAX +127 · HOU -151"
-   ],
-   [
     "Last game",
     "W 27-9 vs. Steelers"
    ],
@@ -437,7 +473,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 1 ruled out (Parker Washington)"
+    "Week 15: 0 ruled out"
    ]
   ],
   "keys": [],

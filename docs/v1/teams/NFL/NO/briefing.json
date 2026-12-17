@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T03:51:58Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 10:51 PM ET",
+ "updated": "2026-12-17T07:11:56Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:11 AM ET",
  "team": {
   "abbr": "NO",
   "name": "New Orleans Saints",
@@ -22,8 +22,8 @@
   "dateLabel": "Sun, Dec 20",
   "timeLabel": "1:00 PM ET",
   "venue": "Raymond James Stadium",
-  "line": "TB -6.5 · O/U 42.5",
-  "moneyline": "NO +261 · TB -323"
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: at Buccaneers",
-     "body": "Week 15: at the Tampa Bay Buccaneers (5-8), Sun, Dec 20 at 1:00 PM ET, Raymond James Stadium. Line: TB -6.5 · O/U 42.5.",
+     "body": "Week 15: at the Tampa Bay Buccaneers (5-8), Sun, Dec 20 at 1:00 PM ET, Raymond James Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "4 OUT",
-     "title": "Week 14 injury report",
-     "body": "Out: Barion Brown (WR), CJ Donaldson (RB), Martin Emerson (CB), Tyler Shough (QB). Questionable or limited: Carl Granderson (LB), Charlie Smyth (K).",
+     "tag": "q",
+     "tagText": "9 Q",
+     "title": "Week 15 injury report",
+     "body": "Questionable or limited: Barion Brown (WR), Charlie Smyth (K), Isaiah Stalbird (LB), Kaden Elliss (LB), Kelvin Banks Jr. (T), Martin Emerson (CB)….",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -197,52 +197,76 @@
    "player": "Barion Brown",
    "pos": "WR",
    "injury": "Knee",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "CJ Donaldson",
-   "pos": "RB",
-   "injury": "Knee",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Martin Emerson",
-   "pos": "CB",
-   "injury": "Shin",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Tyler Shough",
-   "pos": "QB",
-   "injury": "Shoulder",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Carl Granderson",
-   "pos": "LB",
-   "injury": "Hip",
-   "status": "Questionable",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
+   "note": "Week 15 report"
   },
   {
    "player": "Charlie Smyth",
    "pos": "K",
    "injury": "Hip",
-   "status": "Questionable",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 14 report · practice: Full Participation in Practice"
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Isaiah Stalbird",
+   "pos": "LB",
+   "injury": "Illness",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
+  },
+  {
+   "player": "Kaden Elliss",
+   "pos": "LB",
+   "injury": "Hamstring",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Kelvin Banks Jr.",
+   "pos": "T",
+   "injury": "Toe",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Martin Emerson",
+   "pos": "CB",
+   "injury": "Shin",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Pete Werner",
+   "pos": "LB",
+   "injury": "Hamstring",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
+  },
+  {
+   "player": "Quincy Riley",
+   "pos": "CB",
+   "injury": "Back",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Tyler Shough",
+   "pos": "QB",
+   "injury": "Shoulder",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 15 injury report (via nflverse).",
  "standings": [
   {
    "team": "Carolina Panthers",
@@ -424,10 +448,6 @@
     "5-8 · 2nd in NFC South (2 games back)"
    ],
    [
-    "Line",
-    "TB -6.5 · O/U 42.5 · NO +261 · TB -323"
-   ],
-   [
     "Last game",
     "W 33-32 at Ravens"
    ],
@@ -445,7 +465,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 2 ruled out (Justin Skule, Antoine Winfield Jr.)"
+    "Week 15: 0 ruled out"
    ]
   ],
   "keys": [],

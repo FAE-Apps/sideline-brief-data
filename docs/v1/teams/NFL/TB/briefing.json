@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T03:51:58Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 10:51 PM ET",
+ "updated": "2026-12-17T07:11:56Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:11 AM ET",
  "team": {
   "abbr": "TB",
   "name": "Tampa Bay Buccaneers",
@@ -22,8 +22,8 @@
   "dateLabel": "Sun, Dec 20",
   "timeLabel": "1:00 PM ET",
   "venue": "Raymond James Stadium",
-  "line": "TB -6.5 · O/U 42.5",
-  "moneyline": "NO +261 · TB -323"
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: vs. Saints",
-     "body": "Week 15: vs. the New Orleans Saints (3-10), Sun, Dec 20 at 1:00 PM ET, Raymond James Stadium. Line: TB -6.5 · O/U 42.5.",
+     "body": "Week 15: vs. the New Orleans Saints (3-10), Sun, Dec 20 at 1:00 PM ET, Raymond James Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "2 OUT",
-     "title": "Week 14 injury report",
-     "body": "Out: Antoine Winfield Jr. (S), Justin Skule (T). Questionable or limited: Chris Godwin Jr. (WR), Cody Mauch (G).",
+     "tag": "q",
+     "tagText": "6 Q",
+     "title": "Week 15 injury report",
+     "body": "Questionable or limited: Alex Anzalone (LB), Anthony Nelson (LB), Antoine Winfield Jr. (S), Bucky Irving (RB), Justin Skule (T), Tykee Smith (S).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -194,39 +194,55 @@
  ],
  "injuries": [
   {
+   "player": "Alex Anzalone",
+   "pos": "LB",
+   "injury": "Ankle",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
+  },
+  {
+   "player": "Anthony Nelson",
+   "pos": "LB",
+   "injury": "Knee",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
+  },
+  {
    "player": "Antoine Winfield Jr.",
    "pos": "S",
    "injury": "Ankle",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
+  },
+  {
+   "player": "Bucky Irving",
+   "pos": "RB",
+   "injury": "Ankle",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
   },
   {
    "player": "Justin Skule",
    "pos": "T",
    "injury": "Calf",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
   },
   {
-   "player": "Chris Godwin Jr.",
-   "pos": "WR",
-   "injury": "Shoulder",
-   "status": "Questionable",
+   "player": "Tykee Smith",
+   "pos": "S",
+   "injury": "Ankle",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 14 report · practice: Full Participation in Practice"
-  },
-  {
-   "player": "Cody Mauch",
-   "pos": "G",
-   "injury": "Knee",
-   "status": "Questionable",
-   "cls": "q",
-   "note": "Week 14 report · practice: Full Participation in Practice"
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 15 injury report (via nflverse).",
  "standings": [
   {
    "team": "Carolina Panthers",
@@ -408,10 +424,6 @@
     "3-10 · T-3rd in NFC South (4 games back)"
    ],
    [
-    "Line",
-    "TB -6.5 · O/U 42.5 · NO +261 · TB -323"
-   ],
-   [
     "Last game",
     "L 35-52 at Panthers"
    ],
@@ -429,7 +441,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 4 ruled out (Martin Emerson, Tyler Shough, Barion Brown…)"
+    "Week 15: 0 ruled out"
    ]
   ],
   "keys": [],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T03:51:58Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 10:51 PM ET",
+ "updated": "2026-12-17T07:11:56Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:11 AM ET",
  "team": {
   "abbr": "CIN",
   "name": "Cincinnati Bengals",
@@ -22,8 +22,8 @@
   "dateLabel": "Sun, Dec 20",
   "timeLabel": "1:00 PM ET",
   "venue": "Bank of America Stadium",
-  "line": "CIN -3.5 · O/U 55.5",
-  "moneyline": "CIN -194 · CAR +162"
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
@@ -47,7 +47,24 @@
     {
      "tag": "",
      "title": "Up next: at Panthers",
-     "body": "Week 15: at the Carolina Panthers (7-6), Sun, Dec 20 at 1:00 PM ET, Bank of America Stadium. Line: CIN -3.5 · O/U 55.5.",
+     "body": "Week 15: at the Carolina Panthers (7-6), Sun, Dec 20 at 1:00 PM ET, Bank of America Stadium.",
+     "sources": [
+      {
+       "name": "nflverse (CC BY 4.0)",
+       "url": "https://github.com/nflverse/nflverse-data"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Injuries",
+   "items": [
+    {
+     "tag": "q",
+     "tagText": "1 Q",
+     "title": "Week 15 injury report",
+     "body": "Questionable or limited: B.J. Hill (DT).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -175,8 +192,17 @@
    ]
   }
  ],
- "injuries": [],
- "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
+ "injuries": [
+  {
+   "player": "B.J. Hill",
+   "pos": "DT",
+   "injury": "Illness",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 15 report"
+  }
+ ],
+ "injuryNote": "From the official Week 15 injury report (via nflverse).",
  "standings": [
   {
    "team": "Cincinnati Bengals",
@@ -358,10 +384,6 @@
     "7-6 · 1st in NFC South (leads by 2 games)"
    ],
    [
-    "Line",
-    "CIN -3.5 · O/U 55.5 · CIN -194 · CAR +162"
-   ],
-   [
     "Last game",
     "W 52-35 vs. Saints"
    ],
@@ -379,7 +401,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 1 ruled out (Patrick Jones II)"
+    "Week 15: 0 ruled out"
    ]
   ],
   "keys": [],

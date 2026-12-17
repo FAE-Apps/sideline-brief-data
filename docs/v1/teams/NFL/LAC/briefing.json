@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T03:51:58Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 10:51 PM ET",
+ "updated": "2026-12-17T07:11:56Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:11 AM ET",
  "team": {
   "abbr": "LAC",
   "name": "Los Angeles Chargers",
@@ -23,7 +23,7 @@
   "timeLabel": "8:15 PM ET",
   "venue": "SoFi Stadium",
   "line": "SF -10.5 · O/U 50.5",
-  "moneyline": "SF -650 · LAC +477"
+  "moneyline": "SF -640 · LAC +470"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "7 Q",
+     "tag": "out",
+     "tagText": "2 OUT",
      "title": "Week 15 injury report",
-     "body": "Questionable or limited: Daiyan Henley (LB), David Njoku (TE), Derwin James (S), Kimani Vidal (RB), Scott Matlock (FB), Travis Burke (T)….",
+     "body": "Out: Daiyan Henley (LB), Kimani Vidal (RB). Questionable or limited: David Njoku (TE), Derwin James (S), Travis Burke (T), Tre Harris (WR).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -197,9 +197,17 @@
    "player": "Daiyan Henley",
    "pos": "LB",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Kimani Vidal",
+   "pos": "RB",
+   "injury": "Knee",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "David Njoku",
@@ -213,41 +221,25 @@
    "player": "Derwin James",
    "pos": "S",
    "injury": "Hamstring",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 15 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Kimani Vidal",
-   "pos": "RB",
-   "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
-  },
-  {
-   "player": "Scott Matlock",
-   "pos": "FB",
-   "injury": "Illness",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
   },
   {
    "player": "Travis Burke",
    "pos": "T",
    "injury": "Shoulder",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
+   "note": "Week 15 report · practice: Full Participation in Practice"
   },
   {
    "player": "Tre Harris",
    "pos": "WR",
    "injury": "Back",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
   }
  ],
  "injuryNote": "From the official Week 15 injury report (via nflverse).",
@@ -433,7 +425,7 @@
    ],
    [
     "Line",
-    "SF -10.5 · O/U 50.5 · SF -650 · LAC +477"
+    "SF -10.5 · O/U 50.5 · SF -640 · LAC +470"
    ],
    [
     "Last game",
@@ -453,7 +445,7 @@
    ],
    [
     "Injuries",
-    "Week 15: 0 ruled out"
+    "Week 15: 1 ruled out (Deommodore Lenoir)"
    ]
   ],
   "keys": [],

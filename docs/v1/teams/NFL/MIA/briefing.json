@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T03:51:58Z",
- "updatedLabel": "Wed, Dec 16, 2026 · 10:51 PM ET",
+ "updated": "2026-12-17T07:11:56Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 2:11 AM ET",
  "team": {
   "abbr": "MIA",
   "name": "Miami Dolphins",
@@ -22,8 +22,8 @@
   "dateLabel": "Sun, Dec 20",
   "timeLabel": "1:00 PM ET",
   "venue": "Lambeau Field",
-  "line": "GB -13.5 · O/U 42.5",
-  "moneyline": "MIA +596 · GB -870"
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: at Packers",
-     "body": "Week 15: at the Green Bay Packers (7-6), Sun, Dec 20 at 1:00 PM ET, Lambeau Field. Line: GB -13.5 · O/U 42.5.",
+     "body": "Week 15: at the Green Bay Packers (7-6), Sun, Dec 20 at 1:00 PM ET, Lambeau Field.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "1 OUT",
-     "title": "Week 14 injury report",
-     "body": "Out: Jared Wayne (WR). Questionable or limited: Austin Jackson (T), Dante Trader Jr. (S), Julius Brents (CB), Malik Willis (QB), Ollie Gordon II (RB), Trey Moore (LB).",
+     "tag": "q",
+     "tagText": "10 Q",
+     "title": "Week 15 injury report",
+     "body": "Questionable or limited: Caleb Douglas (WR), Chop Robinson (LB), Dante Trader Jr. (S), Greg Dulcich (TE), Joshua Uche (LB), Malik Willis (QB)….",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -194,63 +194,87 @@
  ],
  "injuries": [
   {
-   "player": "Jared Wayne",
+   "player": "Caleb Douglas",
    "pos": "WR",
    "injury": "Quadricep",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Austin Jackson",
-   "pos": "T",
-   "injury": "Elbow",
-   "status": "Doubtful",
+   "player": "Chop Robinson",
+   "pos": "LB",
+   "injury": "Knee",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Dante Trader Jr.",
    "pos": "S",
    "injury": "Groin",
-   "status": "Questionable",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "note": "Week 15 report"
   },
   {
-   "player": "Julius Brents",
-   "pos": "CB",
-   "injury": "Neck",
+   "player": "Greg Dulcich",
+   "pos": "TE",
+   "injury": "Ankle",
    "status": "Limited",
    "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Joshua Uche",
+   "pos": "LB",
+   "injury": "Hand",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Malik Willis",
    "pos": "QB",
    "injury": "Groin",
-   "status": "Questionable",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Ollie Gordon II",
    "pos": "RB",
    "injury": "Ankle",
-   "status": "Doubtful",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 14 report · practice: Did Not Participate In Practice"
+   "note": "Week 15 report"
   },
   {
    "player": "Trey Moore",
    "pos": "LB",
    "injury": "Ankle",
-   "status": "Doubtful",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 14 report · practice: Limited Participation in Practice"
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Will Kacmarek",
+   "pos": "TE",
+   "injury": "Ankle",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Zayne Anderson",
+   "pos": "S",
+   "injury": "Neck",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 14 injury report (via nflverse). The Week 15 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 15 injury report (via nflverse).",
  "standings": [
   {
    "team": "Buffalo Bills",
@@ -432,10 +456,6 @@
     "7-6 · 4th in NFC North (4 games back)"
    ],
    [
-    "Line",
-    "GB -13.5 · O/U 42.5 · MIA +596 · GB -870"
-   ],
-   [
     "Last game",
     "L 37-40 vs. Bills"
    ],
@@ -453,7 +473,7 @@
    ],
    [
     "Injuries",
-    "Week 14: 2 ruled out (Skyy Moore, Collin Oliver)"
+    "Week 15: 0 ruled out"
    ]
   ],
   "keys": [],
