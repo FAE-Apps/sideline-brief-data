@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-18T01:09:27Z",
- "updatedLabel": "Thu, Dec 17, 2026 · 8:09 PM ET",
+ "updated": "2026-12-18T07:15:50Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 2:15 AM ET",
  "team": {
   "abbr": "CHI",
   "name": "Chicago Bears",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "6 Q",
+     "tag": "out",
+     "tagText": "4 OUT",
      "title": "Week 15 injury report",
-     "body": "Questionable or limited: Austin Booker (DE), Cam Lewis (S), Clark Phillips III (CB), Coby Bryant (S), Colston Loveland (TE), Ozzy Trapilo (T).",
+     "body": "Out: Cam Lewis (S), Clark Phillips III (CB), Colston Loveland (TE), Ozzy Trapilo (T). Questionable or limited: Austin Booker (DE), Coby Bryant (S), Hayden Large (TE).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -77,6 +77,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Chicago Bears up-to-date playoff scenarios",
+     "body": "With an 11-2 record, the Bears enter Saturday night’s showdown with the AFC-leading Bills (11-2) one game ahead of both the Vikings (10-3) and Lions (10-3) atop the NFC North. They can clinch a playoff spot this weekend with a win or tie against the Bills or a Packers (7-6) loss or tie versus the Dolphins (1-12).",
+     "sources": [
+      {
+       "name": "Chicago Bears official site",
+       "url": "https://www.chicagobears.com/news/chicago-bears-playoff-scenarios-standings-2026-wild-card-nfc-north-division"
+      }
+     ],
+     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/gbkd1vtd5c0gb68qyu1q.jpg",
+     "published": "2026-12-18T04:34:00Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -174,72 +188,66 @@
      ],
      "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/z2tpjf1fqlgerzfin93q.jpg",
      "published": "2026-12-16T14:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Chicago Bears up-to-date playoff scenarios",
-     "body": "With an 11-2 record, the Bears enter Saturday night’s showdown with the AFC-leading Bills (11-2) one game ahead of both the Vikings (10-3) and Lions (10-3) atop the NFC North. They can clinch a playoff spot this weekend with a win or tie against the Bills or a Packers (7-6) loss or tie versus the Dolphins (1-12).",
-     "sources": [
-      {
-       "name": "Chicago Bears official site",
-       "url": "https://www.chicagobears.com/news/chicago-bears-playoff-scenarios-standings-2026-wild-card-nfc-north-division"
-      }
-     ],
-     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/gbkd1vtd5c0gb68qyu1q.jpg",
-     "published": "2026-12-15T23:42:00Z"
     }
    ]
   }
  ],
  "injuries": [
   {
-   "player": "Austin Booker",
-   "pos": "DE",
-   "injury": "Oblique",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
-  },
-  {
    "player": "Cam Lewis",
    "pos": "S",
    "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Clark Phillips III",
    "pos": "CB",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
-  },
-  {
-   "player": "Coby Bryant",
-   "pos": "S",
-   "injury": "Knee",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Colston Loveland",
    "pos": "TE",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Ozzy Trapilo",
    "pos": "T",
    "injury": "Foot",
-   "status": "Did Not Participate In Practice",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Austin Booker",
+   "pos": "DE",
+   "injury": "Oblique",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 15 report"
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Coby Bryant",
+   "pos": "S",
+   "injury": "Knee",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Hayden Large",
+   "pos": "TE",
+   "injury": "Abdomen",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 15 report · practice: Full Participation in Practice"
   }
  ],
  "injuryNote": "From the official Week 15 injury report (via nflverse).",
@@ -445,7 +453,7 @@
    ],
    [
     "Injuries",
-    "Week 15: 0 ruled out"
+    "Week 15: 1 ruled out (Keleki Latu)"
    ]
   ],
   "keys": [],
@@ -498,7 +506,7 @@
   {
    "v": "136.5",
    "k": "Rushing yards per game",
-   "rank": 5,
+   "rank": 4,
    "of": 32,
    "tie": false,
    "lowIsGood": false
@@ -531,7 +539,7 @@
    "tie": true
   }
  ],
- "statsNote": "Regular season stats and ranks through Week 14.",
+ "statsNote": "Regular season stats and ranks through Week 15.",
  "sources": [
   {
    "name": "nflverse (CC BY 4.0)",

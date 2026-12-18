@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-18T03:56:48Z",
- "updatedLabel": "Thu, Dec 17, 2026 · 10:56 PM ET",
+ "updated": "2026-12-18T07:15:50Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 2:15 AM ET",
  "team": {
   "abbr": "PHI",
   "name": "Philadelphia Eagles",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "9 Q",
+     "tag": "out",
+     "tagText": "4 OUT",
      "title": "Week 15 injury report",
-     "body": "Questionable or limited: Dallas Goedert (TE), Darius Cooper (WR), Drew Kendall (C), Jalen Carter (DT), Jeremiah Trotter Jr. (LB), Jihaad Campbell (LB)….",
+     "body": "Out: Dallas Goedert (TE), Darius Cooper (WR), Kelee Ringo (CB), Riq Woolen (CB). Questionable or limited: Drew Kendall (C), Jalen Carter (DT), Jihaad Campbell (LB), Jonathan Jones (CB), Mac McWilliams (CB).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -197,38 +197,46 @@
    "player": "Dallas Goedert",
    "pos": "TE",
    "injury": "Shoulder",
-   "status": "Limited",
-   "cls": "q",
+   "status": "Out",
+   "cls": "out",
    "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Darius Cooper",
    "pos": "WR",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Kelee Ringo",
+   "pos": "CB",
+   "injury": "Hamstring",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Riq Woolen",
+   "pos": "CB",
+   "injury": "Quadricep",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Drew Kendall",
    "pos": "C",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 15 report"
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Jalen Carter",
    "pos": "DT",
    "injury": "Neck",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Jeremiah Trotter Jr.",
-   "pos": "LB",
-   "injury": "Concussion",
    "status": "Limited",
    "cls": "q",
    "note": "Week 15 report · practice: Limited Participation in Practice"
@@ -245,25 +253,17 @@
    "player": "Jonathan Jones",
    "pos": "CB",
    "injury": "Ankle",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Kelee Ringo",
+   "player": "Mac McWilliams",
    "pos": "CB",
-   "injury": "Hamstring",
-   "status": "Did Not Participate In Practice",
+   "injury": "Ankle",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 15 report"
-  },
-  {
-   "player": "Riq Woolen",
-   "pos": "CB",
-   "injury": "Quadricep",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   }
  ],
  "injuryNote": "From the official Week 15 injury report (via nflverse).",
@@ -447,7 +447,7 @@
    ],
    [
     "Record",
-    "8-5 · 2nd in NFC West (4 games back)"
+    "8-5 · 2nd in NFC West (4.5 games back)"
    ],
    [
     "Line",
@@ -471,7 +471,7 @@
    ],
    [
     "Injuries",
-    "Week 15: 0 ruled out"
+    "Week 15: 3 ruled out (DeMarcus Lawrence, Ty Okada, Nehemiah Pritchett)"
    ]
   ],
   "keys": [],
@@ -499,7 +499,7 @@
   {
    "v": "26.2",
    "k": "Points allowed per game",
-   "rank": 24,
+   "rank": 23,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
@@ -556,7 +556,7 @@
    "rankNote": "Outside top 10"
   }
  ],
- "statsNote": "Regular season stats and ranks through Week 14.",
+ "statsNote": "Regular season stats and ranks through Week 15.",
  "sources": [
   {
    "name": "nflverse (CC BY 4.0)",

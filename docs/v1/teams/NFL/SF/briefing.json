@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-18T03:56:48Z",
- "updatedLabel": "Thu, Dec 17, 2026 · 10:56 PM ET",
+ "updated": "2026-12-18T07:15:50Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 2:15 AM ET",
  "team": {
   "abbr": "SF",
   "name": "San Francisco 49ers",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "12-1",
- "divisionPlace": "1st in NFC West (leads by 4 games)",
- "streak": "W6",
+ "record": "13-1",
+ "divisionPlace": "1st in NFC West (leads by 4.5 games)",
+ "streak": "W7",
  "nextGame": {
-  "week": "Week 15",
-  "opponent": "Chargers",
-  "opponentRecord": "2-11",
+  "week": "Week 16",
+  "opponent": "Chiefs",
+  "opponentRecord": "9-4",
   "home": false,
-  "kickoffISO": "2026-12-18T01:15:00Z",
-  "dateLabel": "Thu, Dec 17",
-  "timeLabel": "8:15 PM ET",
-  "venue": "SoFi Stadium",
-  "line": "SF -9.5 · O/U 50.5",
-  "moneyline": "SF -522 · LAC +397"
+  "kickoffISO": "2026-12-27T21:25:00Z",
+  "dateLabel": "Sun, Dec 27",
+  "timeLabel": "4:25 PM ET",
+  "venue": "GEHA Field at Arrowhead Stadium",
+  "line": "SF -2.5 · O/U 48.5",
+  "moneyline": "SF -130 · KC +110"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 27-12 vs. Rams",
-     "body": "The 49ers beat the Rams 27-12 at home in Week 14 (Sun, Dec 13). That puts them at 12-1, 1st in NFC West (leads by 4 games).",
+     "tag": "new",
+     "title": "Win, 31-21 at Chargers",
+     "body": "The 49ers beat the Chargers 31-21 on the road in Week 15 (Thu, Dec 17). That puts them at 13-1, 1st in NFC West (leads by 4.5 games).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202612130sfo.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612170sdg.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Chargers",
-     "body": "Week 15: at the Los Angeles Chargers (2-11), Thu, Dec 17 at 8:15 PM ET, SoFi Stadium. Line: SF -9.5 · O/U 50.5.",
+     "title": "Up next: at Chiefs",
+     "body": "Week 16: at the Kansas City Chiefs (9-4), Sun, Dec 27 at 4:25 PM ET, GEHA Field at Arrowhead Stadium. Line: SF -2.5 · O/U 48.5.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -77,6 +77,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "49ers Extend Winning Streak to Seven on 'Thursday Night Football'; Takeaways from #SFvsLAC",
+     "body": "The San Francisco 49ers secured a 31-21 win over the Los Angeles Chargers at SoFi Stadium. Here are the top takeaways.",
+     "sources": [
+      {
+       "name": "San Francisco 49ers official site",
+       "url": "https://www.49ers.com/news/49ers-extend-winning-streak-to-seven-on-thursday-night-football-takeaways-from-sfvslac"
+      }
+     ],
+     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/psdtfht24bfheyklhsbg.png",
+     "published": "2026-12-18T06:42:19Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -174,20 +188,6 @@
      ],
      "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/eyhhlf2mfme1a7wypkbj.jpg",
      "published": "2026-12-16T17:26:56Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Morning Report: 49ers Lead the Way in Rankings Heading into Week 15  🗞️",
-     "body": "Catch up on the latest San Francisco 49ers headlines, powered by Cisco.",
-     "sources": [
-      {
-       "name": "San Francisco 49ers official site",
-       "url": "https://www.49ers.com/news/morning-reports/morning-report-49ers-lead-the-way-in-rankings-heading-into-week-15"
-      }
-     ],
-     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/pxksjjruccfxuob3iwut.jpg",
-     "published": "2026-12-16T17:04:48Z"
     }
    ]
   }
@@ -250,12 +250,12 @@
    "note": "Week 15 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 15 injury report (via nflverse).",
+ "injuryNote": "From the official Week 15 injury report (via nflverse). The Week 16 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "San Francisco 49ers",
    "abbr": "SF",
-   "w": 12,
+   "w": 13,
    "l": 1,
    "me": true
   },
@@ -395,15 +395,16 @@
    "opp": "Los Angeles Chargers",
    "home": false,
    "date": "Thu, Dec 17",
-   "time": "8:15 PM ET",
-   "next": true
+   "result": "W",
+   "score": "31-21"
   },
   {
    "wk": "16",
    "opp": "Kansas City Chiefs",
    "home": false,
    "date": "Sun, Dec 27",
-   "time": "4:25 PM ET"
+   "time": "4:25 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -421,39 +422,39 @@
   }
  ],
  "scouting": {
-  "title": "Los Angeles Chargers",
+  "title": "Kansas City Chiefs",
   "facts": [
    [
     "Game",
-    "Thu, Dec 17 · 8:15 PM ET · SoFi Stadium"
+    "Sun, Dec 27 · 4:25 PM ET · GEHA Field at Arrowhead Stadium"
    ],
    [
     "Record",
-    "2-11 · 4th in AFC West (8 games back)"
+    "9-4 · 2nd in AFC West (1 game back)"
    ],
    [
     "Line",
-    "SF -9.5 · O/U 50.5 · SF -522 · LAC +397"
+    "SF -2.5 · O/U 48.5 · SF -130 · KC +110"
    ],
    [
     "Last game",
-    "W 41-18 at Raiders"
+    "L 20-30 at Bengals"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "17.8 points per game (31st of 32)"
+    "24.5 points per game (9th of 32)"
    ],
    [
     "Defense",
-    "26.1 points allowed per game (23rd of 32)"
+    "16.6 points allowed per game (3rd of 32)"
    ],
    [
     "Injuries",
-    "Week 15: 2 ruled out (Daiyan Henley, Kimani Vidal)"
+    "Week 15: 0 ruled out"
    ]
   ],
   "keys": [],
@@ -463,8 +464,8 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Los Angeles Chargers official site",
-    "url": "https://www.chargers.com"
+    "name": "Kansas City Chiefs official site",
+    "url": "https://www.chiefs.com"
    }
   ]
  },
@@ -476,19 +477,19 @@
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "396 points in 13 games"
+   "d": "427 points in 14 games"
   },
   {
-   "v": "19.8",
+   "v": "19.9",
    "k": "Points allowed per game",
-   "rank": 7,
+   "rank": 8,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "258 allowed"
+   "d": "279 allowed"
   },
   {
-   "v": "+138",
+   "v": "+148",
    "k": "Point differential",
    "rank": 1,
    "of": 32,
@@ -496,17 +497,17 @@
    "lowIsGood": false
   },
   {
-   "v": "259.9",
+   "v": "264.7",
    "k": "Passing yards per game",
-   "rank": 8,
+   "rank": 7,
    "of": 32,
    "tie": false,
    "lowIsGood": false
   },
   {
-   "v": "136.8",
+   "v": "135.7",
    "k": "Rushing yards per game",
-   "rank": 4,
+   "rank": 5,
    "of": 32,
    "tie": false,
    "lowIsGood": false
@@ -514,32 +515,32 @@
  ],
  "playerStats": [
   {
-   "v": "3,149",
+   "v": "3,476",
    "k": "Purdy pass yds",
-   "d": "Brock Purdy · 29 TD · 5 INT",
-   "rank": 10,
+   "d": "Brock Purdy · 32 TD · 6 INT",
+   "rank": 8,
    "tie": false
   },
   {
-   "v": "787",
+   "v": "826",
    "k": "McCaffrey rush yds",
-   "d": "Christian McCaffrey · 171 car · 11 TD",
+   "d": "Christian McCaffrey · 186 car · 11 TD",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "724",
+   "v": "762",
    "k": "Kittle rec yds",
-   "d": "George Kittle · 55 rec · 10 TD",
+   "d": "George Kittle · 59 rec · 11 TD",
    "rankNote": "Outside top 10"
   },
   {
-   "v": "6",
+   "v": "7.5",
    "k": "Buckner sacks",
-   "d": "DeForest Buckner · 20 solo tackles",
+   "d": "DeForest Buckner · 21 solo tackles",
    "rankNote": "Outside top 10"
   }
  ],
- "statsNote": "Regular season stats and ranks through Week 14.",
+ "statsNote": "Regular season stats and ranks through Week 15.",
  "sources": [
   {
    "name": "nflverse (CC BY 4.0)",

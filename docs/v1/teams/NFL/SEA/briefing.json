@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-18T03:56:48Z",
- "updatedLabel": "Thu, Dec 17, 2026 · 10:56 PM ET",
+ "updated": "2026-12-18T07:15:50Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 2:15 AM ET",
  "team": {
   "abbr": "SEA",
   "name": "Seattle Seahawks",
@@ -11,7 +11,7 @@
  },
  "season": "2026",
  "record": "8-5",
- "divisionPlace": "2nd in NFC West (4 games back)",
+ "divisionPlace": "2nd in NFC West (4.5 games back)",
  "streak": "W2",
  "nextGame": {
   "week": "Week 15",
@@ -32,7 +32,7 @@
     {
      "tag": "",
      "title": "Win, 38-10 vs. Giants",
-     "body": "The Seahawks beat the Giants 38-10 at home in Week 14 (Sun, Dec 13). That puts them at 8-5, 2nd in NFC West (4 games back).",
+     "body": "The Seahawks beat the Giants 38-10 at home in Week 14 (Sun, Dec 13). That puts them at 8-5, 2nd in NFC West (4.5 games back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "4 Q",
+     "tag": "out",
+     "tagText": "3 OUT",
      "title": "Week 15 injury report",
-     "body": "Questionable or limited: DeMarcus Lawrence (LB), Nehemiah Pritchett (CB), Quenton Nelson (G), Ty Okada (S).",
+     "body": "Out: DeMarcus Lawrence (LB), Nehemiah Pritchett (CB), Ty Okada (S). Questionable or limited: Jarran Reed (DT), Quenton Nelson (G), Zach Charbonnet (RB).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -197,33 +197,49 @@
    "player": "DeMarcus Lawrence",
    "pos": "LB",
    "injury": "Shoulder",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Nehemiah Pritchett",
    "pos": "CB",
    "injury": "Hamstring",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
-  },
-  {
-   "player": "Quenton Nelson",
-   "pos": "G",
-   "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Ty Okada",
    "pos": "S",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Jarran Reed",
+   "pos": "DT",
+   "injury": "Toe",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 15 report"
+   "note": "Week 15 report · practice: Full Participation in Practice"
+  },
+  {
+   "player": "Quenton Nelson",
+   "pos": "G",
+   "injury": "Knee",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Zach Charbonnet",
+   "pos": "RB",
+   "injury": "Knee",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   }
  ],
  "injuryNote": "From the official Week 15 injury report (via nflverse).",
@@ -231,7 +247,7 @@
   {
    "team": "San Francisco 49ers",
    "abbr": "SF",
-   "w": 12,
+   "w": 13,
    "l": 1,
    "me": false
   },
@@ -425,11 +441,11 @@
    ],
    [
     "Defense",
-    "26.2 points allowed per game (24th of 32)"
+    "26.2 points allowed per game (23rd of 32)"
    ],
    [
     "Injuries",
-    "Week 15: 0 ruled out"
+    "Week 15: 4 ruled out (Dallas Goedert, Riq Woolen, Kelee Ringo…)"
    ]
   ],
   "keys": [],
@@ -515,7 +531,7 @@
    "rankNote": "Outside top 10"
   }
  ],
- "statsNote": "Regular season stats and ranks through Week 14.",
+ "statsNote": "Regular season stats and ranks through Week 15.",
  "sources": [
   {
    "name": "nflverse (CC BY 4.0)",
