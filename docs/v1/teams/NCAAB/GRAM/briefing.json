@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-18T01:35:38Z",
- "updatedLabel": "Thu, Dec 17, 2026 · 8:35 PM ET",
+ "updated": "2026-12-18T07:42:44Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 2:42 AM ET",
  "team": {
   "abbr": "GRAM",
   "name": "Grambling Tigers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-5",
- "divisionPlace": "T-1st in SWAC by overall record",
- "streak": "W2",
+ "record": "6-6",
+ "divisionPlace": "2nd in SWAC by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "No. 6 Duke",
-  "opponentRecord": "9-2",
-  "home": false,
-  "kickoffISO": "2026-12-18T01:00:00Z",
-  "dateLabel": "Thu, Dec 17",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Cameron Indoor Stadium",
+  "week": "Game 13",
+  "opponent": "App State",
+  "opponentRecord": "8-4",
+  "home": true,
+  "kickoffISO": "2026-12-21T19:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Fredrick C. Hobdy Assembly Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 81-80 vs. New Orleans",
-     "body": "Grambling beat New Orleans 81-80 at home (Sun, Dec 13). That puts them at 6-5, T-1st in SWAC by overall record.",
+     "tag": "new",
+     "title": "Loss, 64-99 at Duke",
+     "body": "Grambling lost to No. 6 Duke 64-99 on the road (Thu, Dec 17). That puts them at 6-6, 2nd in SWAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Duke",
-     "body": "Game 12: at No. 6 Duke (9-2), Thu, Dec 17 at 8:00 PM ET, Cameron Indoor Stadium.",
+     "title": "Up next: vs. App State",
+     "body": "Game 13: vs. App State (8-4), Mon, Dec 21 at 2:00 PM ET, Fredrick C. Hobdy Assembly Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Duke Pulls Away in Second Half as Tigers Fall at Cameron Indoor",
+     "body": "DURHAM, N.C. | Grambling State matched Duke early Thursday night, but the Blue Devils used a late first-half surge and a lopsided rebounding edge to beat the Tigers 99-64 at Cameron Indoor Stadium.",
+     "sources": [
+      {
+       "name": "Grambling athletics",
+       "url": "https://gsutigers.com/news/2026/12/17/mens-basketball-duke-pulls-away-in-second-half-as-tigers-fall-at-cameron-indoor.aspx"
+      }
+     ],
+     "image": "https://gsutigers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/17/DSC02735.jpeg",
+     "published": "2026-12-18T04:14:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://gsutigers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/23/DSC09635.jpg",
      "published": "2026-11-23T22:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Grambling State falters late, falls to Southern Miss in double overtime, 103-100",
-     "body": "MONROE, La. | Grambling State battled Southern Miss for 50 minutes Thursday night, but the Tigers came up short in a 103-100 double-overtime loss at b1BANK Fant Coliseum.",
-     "sources": [
-      {
-       "name": "Grambling athletics",
-       "url": "https://gsutigers.com/news/2026/11/20/mens-basketball-grambling-state-rallies-late-but-falls-to-southern-miss-in-double-overtime-103-100.aspx"
-      }
-     ],
-     "image": "https://gsutigers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/20/DSC09667-3.JPG",
-     "published": "2026-11-20T06:46:00Z"
     }
    ]
   }
@@ -174,18 +174,18 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Grambling Tigers",
-   "abbr": "GRAM",
-   "w": 6,
-   "l": 5,
-   "me": true
-  },
-  {
    "team": "Alabama A&M Bulldogs",
    "abbr": "AAMU",
    "w": 6,
    "l": 5,
    "me": false
+  },
+  {
+   "team": "Grambling Tigers",
+   "abbr": "GRAM",
+   "w": 6,
+   "l": 6,
+   "me": true
   },
   {
    "team": "Prairie View A&M Panthers",
@@ -205,7 +205,7 @@
    "team": "Jackson State Tigers",
    "abbr": "JKST",
    "w": 2,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
@@ -219,7 +219,7 @@
    "team": "Bethune-Cookman Wildcats",
    "abbr": "BCU",
    "w": 1,
-   "l": 9,
+   "l": 10,
    "me": false
   },
   {
@@ -376,8 +376,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Thu, Dec 17",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "64-99"
   },
   {
    "wk": "13",
@@ -386,7 +386,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 21",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -547,35 +548,31 @@
   }
  ],
  "scouting": {
-  "title": "Duke Blue Devils",
+  "title": "App State Mountaineers",
   "facts": [
    [
     "Game",
-    "Thu, Dec 17 · 8:00 PM ET · Cameron Indoor Stadium"
+    "Mon, Dec 21 · 2:00 PM ET · Fredrick C. Hobdy Assembly Center"
    ],
    [
     "Record",
-    "9-2 · T-2nd in ACC (0-0 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 6 in the AP Top 25"
+    "8-4 · T-7th in Sun Belt (0-0 conference)"
    ],
    [
     "Last game",
-    "W 80-69 vs. Campbell"
+    "W 89-62 vs. East Carolina"
    ],
    [
     "Streak",
-    "W6"
+    "W1"
    ],
    [
     "Offense",
-    "81.7 points per game (110th of 365)"
+    "74.9 points per game (234th of 365)"
    ],
    [
     "Defense",
-    "64.1 points allowed per game (32nd of 365)"
+    "63.8 points allowed per game (27th of 365)"
    ]
   ],
   "keys": [],
@@ -588,27 +585,27 @@
  },
  "teamStats": [
   {
-   "v": "79.4",
+   "v": "78.1",
    "k": "Points per game",
-   "rank": 149,
+   "rank": 168,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "873 points in 11 games"
+   "d": "937 points in 12 games"
   },
   {
-   "v": "75.5",
+   "v": "77.5",
    "k": "Points allowed per game",
-   "rank": 254,
+   "rank": 290,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "831 allowed"
+   "d": "930 allowed"
   },
   {
-   "v": "+42",
+   "v": "+7",
    "k": "Point differential",
-   "rank": 208,
+   "rank": 242,
    "of": 365,
    "tie": true,
    "lowIsGood": false

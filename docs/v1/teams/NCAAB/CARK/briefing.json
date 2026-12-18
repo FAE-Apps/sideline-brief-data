@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-18T01:35:38Z",
- "updatedLabel": "Thu, Dec 17, 2026 · 8:35 PM ET",
+ "updated": "2026-12-18T07:42:44Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 2:42 AM ET",
  "team": {
   "abbr": "CARK",
   "name": "Central Arkansas Bears",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-4",
- "divisionPlace": "T-1st in UAC by overall record",
- "streak": "W3",
+ "record": "9-4",
+ "divisionPlace": "1st in UAC by overall record",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Champion Christian",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-18T01:30:00Z",
-  "dateLabel": "Thu, Dec 17",
-  "timeLabel": "8:30 PM ET",
-  "venue": "Farris Center",
+  "week": "Game 14",
+  "opponent": "Oral Roberts",
+  "opponentRecord": "6-5",
+  "home": false,
+  "kickoffISO": "2026-12-20T01:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Mabee Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 93-87 vs. East Texas A&M",
-     "body": "Central Arkansas beat East Texas A&M 93-87 at home (Tue, Dec 15). That puts them at 8-4, T-1st in UAC by overall record.",
+     "tag": "new",
+     "title": "Win, 123-54 vs. Champion Christian",
+     "body": "Central Arkansas beat Champion Christian 123-54 at home (Thu, Dec 17). That puts them at 9-4, 1st in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Champion Christian",
-     "body": "Game 13: vs. Champion Christian, Thu, Dec 17 at 8:30 PM ET, Farris Center.",
+     "title": "Up next: at Oral Roberts",
+     "body": "Game 14: at Oral Roberts (6-5), Sat, Dec 19 at 8:00 PM ET, Mabee Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Bears Set 3 Point Record, Win 123-54",
+     "body": "Conway, Ark. - Central Arkansas (9-4) defeated Champion Christian College (5-6) 123-54 on Thursday at the Farris Center, using a 30-0 first-half run to turn a 3-3 game into a 33-3 lead.",
+     "sources": [
+      {
+       "name": "Central Arkansas athletics",
+       "url": "https://ucasports.com/news/2026/12/17/mens-basketball-bears-set-3-point-record-win-123-54.aspx"
+      }
+     ],
+     "image": "https://ucasports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/17/Recap__3_.jpg",
+     "published": "2026-12-18T03:55:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -134,7 +148,7 @@
   {
    "team": "Central Arkansas Bears",
    "abbr": "CARK",
-   "w": 8,
+   "w": 9,
    "l": 4,
    "me": true
   },
@@ -323,8 +337,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Thu, Dec 17",
-   "time": "8:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "123-54"
   },
   {
    "wk": "14",
@@ -333,7 +347,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -491,32 +506,67 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Oral Roberts Golden Eagles",
+  "facts": [
+   [
+    "Game",
+    "Sat, Dec 19 · 8:00 PM ET · Mabee Center"
+   ],
+   [
+    "Record",
+    "6-5 · 4th in Summit by overall record"
+   ],
+   [
+    "Last game",
+    "L 64-79 at Oklahoma State"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "73.5 points per game (257th of 365)"
+   ],
+   [
+    "Defense",
+    "69.5 points allowed per game (123rd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "83.8",
+   "v": "86.8",
    "k": "Points per game",
-   "rank": 58,
+   "rank": 32,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "1006 points in 12 games"
+   "d": "1129 points in 13 games"
   },
   {
-   "v": "72.2",
+   "v": "70.8",
    "k": "Points allowed per game",
-   "rank": 187,
+   "rank": 152,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "866 allowed"
+   "d": "920 allowed"
   },
   {
-   "v": "+140",
+   "v": "+209",
    "k": "Point differential",
-   "rank": 93,
+   "rank": 34,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

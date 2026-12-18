@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T07:39:29Z",
- "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
+ "updated": "2026-12-18T07:42:44Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 2:42 AM ET",
  "team": {
   "abbr": "POR",
   "name": "Portland Trail Blazers",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "15-11",
- "divisionPlace": "8th in the Western Conference",
- "streak": "L4",
+ "record": "16-11",
+ "divisionPlace": "6th in the Western Conference",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 27",
-  "opponent": "Pacers",
-  "opponentRecord": "11-15",
+  "week": "Game 28",
+  "opponent": "Hornets",
+  "opponentRecord": "8-17",
   "home": false,
-  "kickoffISO": "2026-12-18T00:00:00Z",
-  "dateLabel": "Thu, Dec 17",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-19T23:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "6:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Loss, 111-120 vs. Nuggets",
-     "body": "The Trail Blazers lost to the Nuggets 111-120 at home (Tue, Dec 15). They are 15-11, 8th in the Western Conference.",
+     "title": "Win, 108-100 at Pacers",
+     "body": "The Trail Blazers beat the Pacers 108-100 on the road (Thu, Dec 17). They are 16-11, 6th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Pacers",
-     "body": "Game 27: at the Pacers (11-15), Thu, Dec 17 at 7:00 PM ET.",
+     "title": "Up next: at Hornets",
+     "body": "Game 28: at the Hornets (8-17), Sat, Dec 19 at 6:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -92,25 +92,25 @@
    "me": false
   },
   {
+   "team": "Portland Trail Blazers",
+   "abbr": "POR",
+   "w": 16,
+   "l": 11,
+   "me": true
+  },
+  {
    "team": "Dallas Mavericks",
    "abbr": "DAL",
    "w": 15,
-   "l": 10,
+   "l": 11,
    "me": false
   },
   {
    "team": "Denver Nuggets",
    "abbr": "DEN",
    "w": 14,
-   "l": 10,
-   "me": false
-  },
-  {
-   "team": "Portland Trail Blazers",
-   "abbr": "POR",
-   "w": 15,
    "l": 11,
-   "me": true
+   "me": false
   },
   {
    "team": "Golden State Warriors",
@@ -430,8 +430,8 @@
    "label": "Gm 27",
    "labelSpoken": "Game 27",
    "date": "Thu, Dec 17",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "108-100"
   },
   {
    "wk": "28",
@@ -440,7 +440,8 @@
    "label": "Gm 28",
    "labelSpoken": "Game 28",
    "date": "Sat, Dec 19",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "29",
@@ -930,31 +931,31 @@
   }
  ],
  "scouting": {
-  "title": "Indiana Pacers",
+  "title": "Charlotte Hornets",
   "facts": [
    [
     "Game",
-    "Thu, Dec 17 · 7:00 PM ET"
+    "Sat, Dec 19 · 6:00 PM ET"
    ],
    [
     "Record",
-    "11-15 · T-8th in the Eastern Conference"
+    "8-17 · 14th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 129-106 vs. Warriors"
+    "W 109-86 vs. Clippers"
    ],
    [
     "Streak",
-    "W2"
+    "W3"
    ],
    [
     "Offense",
-    "113.9 points per game (12th of 30)"
+    "103.0 points per game (30th of 30)"
    ],
    [
     "Defense",
-    "113.8 points allowed per game (18th of 30)"
+    "108.5 points allowed per game (6th of 30)"
    ]
   ],
   "keys": [],
@@ -967,27 +968,27 @@
  },
  "teamStats": [
   {
-   "v": "113.8",
+   "v": "113.6",
    "k": "Points per game",
-   "rank": 13,
+   "rank": 12,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2960 points in 26 games"
+   "d": "3068 points in 27 games"
   },
   {
-   "v": "110.9",
+   "v": "110.5",
    "k": "Points allowed per game",
    "rank": 11,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2884 allowed"
+   "d": "2984 allowed"
   },
   {
-   "v": "+76",
+   "v": "+84",
    "k": "Point differential",
-   "rank": 9,
+   "rank": 8,
    "of": 30,
    "tie": false,
    "lowIsGood": false

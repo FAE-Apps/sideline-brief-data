@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-18T01:35:38Z",
- "updatedLabel": "Thu, Dec 17, 2026 · 8:35 PM ET",
+ "updated": "2026-12-18T07:42:44Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 2:42 AM ET",
  "team": {
   "abbr": "IDST",
   "name": "Idaho State Bengals",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-7",
+ "record": "4-8",
  "divisionPlace": "T-5th in Big Sky (1-1 conference)",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "UC Davis",
-  "opponentRecord": "7-4",
+  "week": "Game 13",
+  "opponent": "North Dakota State",
+  "opponentRecord": "4-11",
   "home": false,
-  "kickoffISO": "2026-12-18T02:00:00Z",
-  "dateLabel": "Thu, Dec 17",
-  "timeLabel": "9:00 PM ET",
-  "venue": "University Credit Union Center",
+  "kickoffISO": "2026-12-20T19:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Scheels Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 97-81 vs. Justice College",
-     "body": "Idaho State beat Justice College 97-81 at home (Sat, Dec 12). That puts them at 4-7, T-5th in Big Sky (1-1 conference).",
+     "tag": "new",
+     "title": "Loss, 58-83 at UC Davis",
+     "body": "Idaho State lost to UC Davis 58-83 on the road (Thu, Dec 17). That puts them at 4-8, T-5th in Big Sky (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at UC Davis",
-     "body": "Game 12: at UC Davis (7-4), Thu, Dec 17 at 9:00 PM ET, University Credit Union Center.",
+     "title": "Up next: at North Dakota State",
+     "body": "Game 13: at North Dakota State (4-11), Sun, Dec 20 at 2:00 PM ET, Scheels Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men's Hoops Can't Keep Pace with Aggies, Fall 58-83 in Davis",
+     "body": "DAVIS, California – Idaho State men's basketball couldn't keep up with UC Davis Wednesday evening at the University Credit Union Center, falling 58-83. The Bengals fell to 4-8 overall, while the Aggies improved to 8-4.",
+     "sources": [
+      {
+       "name": "Idaho State athletics",
+       "url": "https://isubengals.com/news/2026/12/17/mens-basketball-mens-hoops-can-t-keep-pace-with-aggies-fall-58-83-in-davis.aspx"
+      }
+     ],
+     "image": "https://isubengals.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/10/29/261023_IdahoState_MontanaWestern-48.jpg",
+     "published": "2026-12-18T04:34:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://isubengals.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/_DSC1037.jpg",
      "published": "2026-12-13T01:48:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Bengals Drop 51-81 Decision to Cal State Fullerton",
-     "body": "POCATELLO, Idaho – Idaho State fell 51-81 to Cal State Fullerton on Wednesday night at Reed Gym. The Bengals moved to 3-7 overall and 1-1 in Big Sky Conference play, while the Titans improved to 6-3 and 1-1 in Big West Conference action.",
-     "sources": [
-      {
-       "name": "Idaho State athletics",
-       "url": "https://isubengals.com/news/2026/12/10/mens-basketball-bengals-drop-51-81-decision-to-cal-state-fullerton.aspx"
-      }
-     ],
-     "image": "https://isubengals.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/_DSC8952.jpg",
-     "published": "2026-12-11T05:23:00Z"
     }
    ]
   }
@@ -299,8 +299,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Thu, Dec 17",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "58-83"
   },
   {
    "wk": "13",
@@ -309,7 +309,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -470,31 +471,31 @@
   }
  ],
  "scouting": {
-  "title": "UC Davis Aggies",
+  "title": "North Dakota State Bison",
   "facts": [
    [
     "Game",
-    "Thu, Dec 17 · 9:00 PM ET · University Credit Union Center"
+    "Sun, Dec 20 · 2:00 PM ET · Scheels Center"
    ],
    [
     "Record",
-    "7-4 · T-7th in Mountain West by overall record"
+    "4-11 · 8th in Summit by overall record"
    ],
    [
     "Last game",
-    "W 71-53 vs. California Baptist"
+    "L 73-94 at Illinois State"
    ],
    [
     "Streak",
-    "W2"
+    "L2"
    ],
    [
     "Offense",
-    "72.9 points per game (264th of 365)"
+    "76.7 points per game (196th of 365)"
    ],
    [
     "Defense",
-    "69.5 points allowed per game (117th of 365)"
+    "82.2 points allowed per game (343rd of 365)"
    ]
   ],
   "keys": [],
@@ -507,27 +508,27 @@
  },
  "teamStats": [
   {
-   "v": "76.3",
+   "v": "74.8",
    "k": "Points per game",
-   "rank": 202,
+   "rank": 236,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "839 points in 11 games"
+   "d": "897 points in 12 games"
   },
   {
-   "v": "80.6",
+   "v": "80.8",
    "k": "Points allowed per game",
-   "rank": 334,
+   "rank": 336,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "887 allowed"
+   "d": "970 allowed"
   },
   {
-   "v": "-48",
+   "v": "-73",
    "k": "Point differential",
-   "rank": 295,
+   "rank": 317,
    "of": 365,
    "tie": false,
    "lowIsGood": false

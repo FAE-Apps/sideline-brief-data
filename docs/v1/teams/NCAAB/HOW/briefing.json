@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-18T01:35:38Z",
- "updatedLabel": "Thu, Dec 17, 2026 · 8:35 PM ET",
+ "updated": "2026-12-18T07:42:44Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 2:42 AM ET",
  "team": {
   "abbr": "HOW",
   "name": "Howard Bison",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
+ "record": "7-6",
  "divisionPlace": "1st in MEAC by overall record",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "North Carolina A&T",
-  "opponentRecord": "7-4",
-  "home": true,
-  "kickoffISO": "2026-12-18T01:00:00Z",
-  "dateLabel": "Thu, Dec 17",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Burr Gymnasium",
+  "week": "Game 14",
+  "opponent": "UTEP",
+  "opponentRecord": "7-3",
+  "home": false,
+  "kickoffISO": "2026-12-21T02:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "9:00 PM ET",
+  "venue": "Don Haskins Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 49-78 vs. Towson",
-     "body": "Howard lost to Towson 49-78 at home (Mon, Dec 14). That puts them at 6-6, 1st in MEAC by overall record.",
+     "tag": "new",
+     "title": "Win, 82-56 vs. North Carolina A&T",
+     "body": "Howard beat North Carolina A&T 82-56 at home (Thu, Dec 17). That puts them at 7-6, 1st in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. North Carolina A&T",
-     "body": "Game 13: vs. North Carolina A&T (7-4), Thu, Dec 17 at 8:00 PM ET, Burr Gymnasium.",
+     "title": "Up next: at UTEP",
+     "body": "Game 14: at UTEP (7-3), Sun, Dec 20 at 9:00 PM ET, Don Haskins Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men’s Hoops Downs Aggies",
+     "body": "WASHINGTON (December 17, 2026) -- Cedric Taylor III (Atlanta) scored a team-high 17 points to lead five Bison in double figures as the Howard University men's basketball team used a second half explosion to down North Carolina A&T, 82-56, in a nonconference showdown at Burr Gymnasium.",
+     "sources": [
+      {
+       "name": "Howard athletics",
+       "url": "https://hubison.com/news/2026/12/17/mens-basketball-mens-hoops-downs-aggies.aspx"
+      }
+     ],
+     "image": "https://hubison.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/7-DSC_7190_d0JJS.jpg",
+     "published": "2026-12-18T04:31:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -124,20 +138,6 @@
      ],
      "image": "https://hubison.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/3M8A9586_LLGbA.jpg",
      "published": "2026-12-11T15:41:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men’s Hoops Drops First Home Loss to Loyola of Chicago",
-     "body": "WASHINGTON (December 10, 2026) - James Brown (Aurora, Ill.) and reserve Ose Okojie (Brampton, Canada) each scored 16 points and Cedric Taylor III (Atlanta) added 14 points but it was not enough as Loyola of Chicago muscled its way to a 71-61 win over the Howard University men's basketball team in a nonconference game…",
-     "sources": [
-      {
-       "name": "Howard athletics",
-       "url": "https://hubison.com/news/2026/12/10/mens-basketball-mens-hoops-drops-first-home-loss-to-loyola-of-chicago.aspx"
-      }
-     ],
-     "image": "https://hubison.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/MBB-vs-Loyola_FD4Sh.jpg",
-     "published": "2026-12-11T04:46:00Z"
     }
    ]
   }
@@ -148,7 +148,7 @@
   {
    "team": "Howard Bison",
    "abbr": "HOW",
-   "w": 6,
+   "w": 7,
    "l": 6,
    "me": true
   },
@@ -181,15 +181,15 @@
    "me": false
   },
   {
-   "team": "Coppin State Eagles",
-   "abbr": "COPP",
+   "team": "North Carolina Central Eagles",
+   "abbr": "NCCU",
    "w": 3,
-   "l": 10,
+   "l": 11,
    "me": false
   },
   {
-   "team": "North Carolina Central Eagles",
-   "abbr": "NCCU",
+   "team": "Coppin State Eagles",
+   "abbr": "COPP",
    "w": 3,
    "l": 11,
    "me": false
@@ -330,8 +330,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Thu, Dec 17",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "82-56"
   },
   {
    "wk": "14",
@@ -340,7 +340,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 20",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -470,31 +471,31 @@
   }
  ],
  "scouting": {
-  "title": "North Carolina A&T Aggies",
+  "title": "UTEP Miners",
   "facts": [
    [
     "Game",
-    "Thu, Dec 17 · 8:00 PM ET · Burr Gymnasium"
+    "Sun, Dec 20 · 9:00 PM ET · Don Haskins Center"
    ],
    [
     "Record",
-    "7-4 · T-3rd in CAA by overall record"
+    "7-3 · T-5th in Mountain West by overall record"
    ],
    [
     "Last game",
-    "L 76-91 at Furman"
+    "W 87-63 vs. UT Permian Basin"
    ],
    [
     "Streak",
-    "L2"
+    "W1"
    ],
    [
     "Offense",
-    "77.5 points per game (183rd of 365)"
+    "74.8 points per game (235th of 365)"
    ],
    [
     "Defense",
-    "68.1 points allowed per game (88th of 365)"
+    "67.0 points allowed per game (65th of 365)"
    ]
   ],
   "keys": [],
@@ -507,27 +508,27 @@
  },
  "teamStats": [
   {
-   "v": "71.8",
+   "v": "72.6",
    "k": "Points per game",
-   "rank": 286,
+   "rank": 270,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "862 points in 12 games"
+   "d": "944 points in 13 games"
   },
   {
-   "v": "72.2",
+   "v": "70.9",
    "k": "Points allowed per game",
-   "rank": 187,
+   "rank": 160,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "866 allowed"
+   "d": "922 allowed"
   },
   {
-   "v": "-4",
+   "v": "+22",
    "k": "Point differential",
-   "rank": 258,
+   "rank": 228,
    "of": 365,
    "tie": false,
    "lowIsGood": false

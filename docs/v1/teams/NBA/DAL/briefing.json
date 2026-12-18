@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T07:39:29Z",
- "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
+ "updated": "2026-12-18T07:42:44Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 2:42 AM ET",
  "team": {
   "abbr": "DAL",
   "name": "Dallas Mavericks",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "15-10",
- "divisionPlace": "6th in the Western Conference",
- "streak": "W3",
+ "record": "15-11",
+ "divisionPlace": "7th in the Western Conference",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 26",
-  "opponent": "76ers",
-  "opponentRecord": "18-9",
-  "home": false,
-  "kickoffISO": "2026-12-18T00:00:00Z",
-  "dateLabel": "Thu, Dec 17",
-  "timeLabel": "7:00 PM ET",
+  "week": "Game 27",
+  "opponent": "Bulls",
+  "opponentRecord": "11-15",
+  "home": true,
+  "kickoffISO": "2026-12-20T01:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Win, 124-118 at Nets",
-     "body": "The Mavericks beat the Nets 124-118 on the road (Wed, Dec 16). They are 15-10, 6th in the Western Conference.",
+     "title": "Loss, 108-111 at 76ers",
+     "body": "The Mavericks lost to the 76ers 108-111 on the road (Thu, Dec 17). They are 15-11, 7th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at 76ers",
-     "body": "Game 26: at the 76ers (18-9), Thu, Dec 17 at 7:00 PM ET.",
+     "title": "Up next: vs. Bulls",
+     "body": "Game 27: vs. the Bulls (11-15), Sat, Dec 19 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -92,23 +92,23 @@
    "me": false
   },
   {
+   "team": "Portland Trail Blazers",
+   "abbr": "POR",
+   "w": 16,
+   "l": 11,
+   "me": false
+  },
+  {
    "team": "Dallas Mavericks",
    "abbr": "DAL",
    "w": 15,
-   "l": 10,
+   "l": 11,
    "me": true
   },
   {
    "team": "Denver Nuggets",
    "abbr": "DEN",
    "w": 14,
-   "l": 10,
-   "me": false
-  },
-  {
-   "team": "Portland Trail Blazers",
-   "abbr": "POR",
-   "w": 15,
    "l": 11,
    "me": false
   },
@@ -420,8 +420,8 @@
    "label": "Gm 26",
    "labelSpoken": "Game 26",
    "date": "Thu, Dec 17",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "108-111"
   },
   {
    "wk": "27",
@@ -430,7 +430,8 @@
    "label": "Gm 27",
    "labelSpoken": "Game 27",
    "date": "Sat, Dec 19",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "28",
@@ -929,31 +930,31 @@
   }
  ],
  "scouting": {
-  "title": "Philadelphia 76ers",
+  "title": "Chicago Bulls",
   "facts": [
    [
     "Game",
-    "Thu, Dec 17 · 7:00 PM ET"
+    "Sat, Dec 19 · 8:00 PM ET"
    ],
    [
     "Record",
-    "18-9 · 2nd in the Eastern Conference"
+    "11-15 · 8th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 101-133 at Magic"
+    "W 131-96 vs. Jazz"
    ],
    [
     "Streak",
-    "L4"
+    "W1"
    ],
    [
     "Offense",
-    "111.3 points per game (20th of 30)"
+    "115.1 points per game (9th of 30)"
    ],
    [
     "Defense",
-    "112.3 points allowed per game (16th of 30)"
+    "119.0 points allowed per game (28th of 30)"
    ]
   ],
   "keys": [],
@@ -966,25 +967,25 @@
  },
  "teamStats": [
   {
-   "v": "113.4",
+   "v": "113.2",
    "k": "Points per game",
    "rank": 14,
    "of": 30,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "2835 points in 25 games"
+   "d": "2943 points in 26 games"
   },
   {
-   "v": "111.9",
+   "v": "111.8",
    "k": "Points allowed per game",
    "rank": 13,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2797 allowed"
+   "d": "2908 allowed"
   },
   {
-   "v": "+38",
+   "v": "+35",
    "k": "Point differential",
    "rank": 13,
    "of": 30,

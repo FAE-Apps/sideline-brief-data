@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T13:37:04Z",
- "updatedLabel": "Thu, Dec 17, 2026 · 8:37 AM ET",
+ "updated": "2026-12-18T07:42:44Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 2:42 AM ET",
  "team": {
   "abbr": "NCAT",
   "name": "North Carolina A&T Aggies",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
- "divisionPlace": "T-3rd in CAA by overall record",
- "streak": "L2",
+ "record": "7-5",
+ "divisionPlace": "T-4th in CAA by overall record",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Howard",
-  "opponentRecord": "6-6",
+  "week": "Game 13",
+  "opponent": "Charlotte",
+  "opponentRecord": "10-2",
   "home": false,
-  "kickoffISO": "2026-12-18T01:00:00Z",
-  "dateLabel": "Thu, Dec 17",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Burr Gymnasium",
+  "kickoffISO": "2026-12-22T23:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Halton Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 76-91 at Furman",
-     "body": "North Carolina A&T lost to Furman 76-91 on the road (Sat, Dec 12). That puts them at 7-4, T-3rd in CAA by overall record.",
+     "tag": "new",
+     "title": "Loss, 56-82 at Howard",
+     "body": "North Carolina A&T lost to Howard 56-82 on the road (Thu, Dec 17). That puts them at 7-5, T-4th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Howard",
-     "body": "Game 12: at Howard (6-6), Thu, Dec 17 at 8:00 PM ET, Burr Gymnasium.",
+     "title": "Up next: at Charlotte",
+     "body": "Game 13: at Charlotte (10-2), Tue, Dec 22 at 6:00 PM ET, Halton Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -118,13 +118,6 @@
    "me": false
   },
   {
-   "team": "North Carolina A&T Aggies",
-   "abbr": "NCAT",
-   "w": 7,
-   "l": 4,
-   "me": true
-  },
-  {
    "team": "Towson Tigers",
    "abbr": "TOW",
    "w": 7,
@@ -137,6 +130,13 @@
    "w": 7,
    "l": 5,
    "me": false
+  },
+  {
+   "team": "North Carolina A&T Aggies",
+   "abbr": "NCAT",
+   "w": 7,
+   "l": 5,
+   "me": true
   },
   {
    "team": "William & Mary Tribe",
@@ -313,8 +313,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Thu, Dec 17",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "56-82"
   },
   {
    "wk": "13",
@@ -323,7 +323,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -472,31 +473,31 @@
   }
  ],
  "scouting": {
-  "title": "Howard Bison",
+  "title": "Charlotte 49ers",
   "facts": [
    [
     "Game",
-    "Thu, Dec 17 · 8:00 PM ET · Burr Gymnasium"
+    "Tue, Dec 22 · 6:00 PM ET · Halton Arena"
    ],
    [
     "Record",
-    "6-6 · 1st in MEAC by overall record"
+    "10-2 · T-1st in American by overall record"
    ],
    [
     "Last game",
-    "L 49-78 vs. Towson"
+    "W 84-71 vs. Iona"
    ],
    [
     "Streak",
-    "L2"
+    "W8"
    ],
    [
     "Offense",
-    "71.8 points per game (286th of 365)"
+    "78.3 points per game (161st of 365)"
    ],
    [
     "Defense",
-    "72.2 points allowed per game (187th of 365)"
+    "67.4 points allowed per game (74th of 365)"
    ]
   ],
   "keys": [],
@@ -509,27 +510,27 @@
  },
  "teamStats": [
   {
-   "v": "77.5",
+   "v": "75.7",
    "k": "Points per game",
-   "rank": 183,
+   "rank": 216,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "852 points in 11 games"
+   "d": "908 points in 12 games"
   },
   {
-   "v": "68.1",
+   "v": "69.2",
    "k": "Points allowed per game",
-   "rank": 88,
+   "rank": 113,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "749 allowed"
+   "d": "831 allowed"
   },
   {
-   "v": "+103",
+   "v": "+77",
    "k": "Point differential",
-   "rank": 132,
+   "rank": 165,
    "of": 365,
    "tie": true,
    "lowIsGood": false

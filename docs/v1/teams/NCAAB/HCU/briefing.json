@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-18T01:35:38Z",
- "updatedLabel": "Thu, Dec 17, 2026 · 8:35 PM ET",
+ "updated": "2026-12-18T07:42:44Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 2:42 AM ET",
  "team": {
   "abbr": "HCU",
   "name": "Houston Christian Huskies",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
- "divisionPlace": "T-8th in Southland (0-2 conference)",
- "streak": "L2",
+ "record": "8-3",
+ "divisionPlace": "8th in Southland (1-2 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Nicholls",
-  "opponentRecord": "2-9",
+  "week": "Game 12",
+  "opponent": "New Orleans",
+  "opponentRecord": "3-8",
   "home": true,
-  "kickoffISO": "2026-12-18T01:30:00Z",
-  "dateLabel": "Thu, Dec 17",
-  "timeLabel": "8:30 PM ET",
+  "kickoffISO": "2026-12-19T21:30:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "4:30 PM ET",
   "venue": "Sharp Gymnasium",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 77-84 at SE Louisiana",
-     "body": "Houston Christian lost to SE Louisiana 77-84 on the road (Mon, Dec 7). That puts them at 7-3, T-8th in Southland (0-2 conference).",
+     "tag": "new",
+     "title": "Win, 85-61 vs. Nicholls",
+     "body": "Houston Christian beat Nicholls 85-61 at home (Thu, Dec 17). That puts them at 8-3, 8th in Southland (1-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Nicholls",
-     "body": "Game 11: vs. Nicholls (2-9), Thu, Dec 17 at 8:30 PM ET, Sharp Gymnasium.",
+     "title": "Up next: vs. New Orleans",
+     "body": "Game 12: vs. New Orleans (3-8), Sat, Dec 19 at 4:30 PM ET, Sharp Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "MBB: Huskies cruise past Colonels for first conference victory",
+     "body": "HOUSTON --- Houston Christian University used a huge run to close the first half and never looked back, cruising to an 85-61 victory over visiting Nicholls State University on Thursday evening in Historic Frank and Lucille Sharp Gymnasium.",
+     "sources": [
+      {
+       "name": "Houston Christian athletics",
+       "url": "https://hcuhuskies.com/news/2026/12/17/mens-basketball-mbb-huskies-cruise-past-colonels-for-first-conference-victory.aspx"
+      }
+     ],
+     "image": "https://hcuhuskies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/17/12_-_Bubz_05.jpg",
+     "published": "2026-12-18T04:24:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://hcuhuskies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/14/24_-_Pippa-White_1_rUWvg.jpg",
      "published": "2026-12-01T23:47:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "MBB: Huskies pull away from Leathernecks to sweep season series",
-     "body": "HOUSTON --- Houston Christian University saw a double-digit leads in both halves dissipate before pulling away down the stretch to post a hard-earned 80-65 victory over Western Illinois University on Monday night in Historic Sharp Gymnasium.",
-     "sources": [
-      {
-       "name": "Houston Christian athletics",
-       "url": "https://hcuhuskies.com/news/2026/11/30/mens-basketball-mbb-huskies-pull-away-from-leathernecks-to-sweep-season-series.aspx"
-      }
-     ],
-     "image": "https://hcuhuskies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/21_-_Mara__WIU_FT_.jpg",
-     "published": "2026-12-01T04:19:00Z"
     }
    ]
   }
@@ -225,7 +225,7 @@
   {
    "team": "Houston Christian Huskies",
    "abbr": "HCU",
-   "w": 0,
+   "w": 1,
    "l": 2,
    "me": true
   },
@@ -247,7 +247,7 @@
    "team": "Nicholls Colonels",
    "abbr": "NICH",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
@@ -366,8 +366,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Thu, Dec 17",
-   "time": "8:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "85-61"
   },
   {
    "wk": "12",
@@ -376,7 +376,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "4:30 PM ET"
+   "time": "4:30 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -554,31 +555,31 @@
   }
  ],
  "scouting": {
-  "title": "Nicholls Colonels",
+  "title": "New Orleans Privateers",
   "facts": [
    [
     "Game",
-    "Thu, Dec 17 · 8:30 PM ET · Sharp Gymnasium"
+    "Sat, Dec 19 · 4:30 PM ET · Sharp Gymnasium"
    ],
    [
     "Record",
-    "2-9 · T-8th in Southland (0-2 conference)"
+    "3-8 · T-9th in Southland (0-2 conference)"
    ],
    [
     "Last game",
-    "L 59-88 at Rice"
+    "L 80-81 at Grambling"
    ],
    [
     "Streak",
-    "L7"
+    "L6"
    ],
    [
     "Offense",
-    "68.4 points per game (319th of 365)"
+    "74.5 points per game (239th of 365)"
    ],
    [
     "Defense",
-    "76.2 points allowed per game (267th of 365)"
+    "83.7 points allowed per game (352nd of 365)"
    ]
   ],
   "keys": [],
@@ -591,27 +592,27 @@
  },
  "teamStats": [
   {
-   "v": "83.7",
+   "v": "83.8",
    "k": "Points per game",
-   "rank": 63,
+   "rank": 60,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "837 points in 10 games"
+   "d": "922 points in 11 games"
   },
   {
-   "v": "70.9",
+   "v": "70.0",
    "k": "Points allowed per game",
-   "rank": 157,
+   "rank": 136,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "709 allowed"
+   "d": "770 allowed"
   },
   {
-   "v": "+128",
+   "v": "+152",
    "k": "Point differential",
-   "rank": 103,
+   "rank": 82,
    "of": 365,
    "tie": false,
    "lowIsGood": false

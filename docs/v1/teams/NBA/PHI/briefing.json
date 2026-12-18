@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T07:39:29Z",
- "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
+ "updated": "2026-12-18T07:42:44Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 2:42 AM ET",
  "team": {
   "abbr": "PHI",
   "name": "Philadelphia 76ers",
@@ -10,16 +10,16 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "18-9",
+ "record": "19-9",
  "divisionPlace": "2nd in the Eastern Conference",
- "streak": "L4",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 28",
-  "opponent": "Mavericks",
-  "opponentRecord": "15-10",
-  "home": true,
-  "kickoffISO": "2026-12-18T00:00:00Z",
-  "dateLabel": "Thu, Dec 17",
+  "week": "Game 29",
+  "opponent": "Hornets",
+  "opponentRecord": "8-17",
+  "home": false,
+  "kickoffISO": "2026-12-22T00:00:00Z",
+  "dateLabel": "Mon, Dec 21",
   "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 101-133 at Magic",
-     "body": "The 76ers lost to the Magic 101-133 on the road (Mon, Dec 14). They are 18-9, 2nd in the Eastern Conference.",
+     "tag": "new",
+     "title": "Win, 111-108 vs. Mavericks",
+     "body": "The 76ers beat the Mavericks 111-108 at home (Thu, Dec 17). They are 19-9, 2nd in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Mavericks",
-     "body": "Game 28: vs. the Mavericks (15-10), Thu, Dec 17 at 7:00 PM ET.",
+     "title": "Up next: at Hornets",
+     "body": "Game 29: at the Hornets (8-17), Mon, Dec 21 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -66,7 +66,7 @@
   {
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
-   "w": 18,
+   "w": 19,
    "l": 9,
    "me": true
   },
@@ -80,7 +80,7 @@
   {
    "team": "Atlanta Hawks",
    "abbr": "ATL",
-   "w": 15,
+   "w": 16,
    "l": 10,
    "me": false
   },
@@ -113,15 +113,15 @@
    "me": false
   },
   {
-   "team": "Indiana Pacers",
-   "abbr": "IND",
+   "team": "Cleveland Cavaliers",
+   "abbr": "CLE",
    "w": 11,
-   "l": 15,
+   "l": 16,
    "me": false
   },
   {
-   "team": "Cleveland Cavaliers",
-   "abbr": "CLE",
+   "team": "Indiana Pacers",
+   "abbr": "IND",
    "w": 11,
    "l": 16,
    "me": false
@@ -440,8 +440,8 @@
    "label": "Gm 28",
    "labelSpoken": "Game 28",
    "date": "Thu, Dec 17",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "111-108"
   },
   {
    "wk": "29",
@@ -450,7 +450,8 @@
    "label": "Gm 29",
    "labelSpoken": "Game 29",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "30",
@@ -931,19 +932,19 @@
   }
  ],
  "scouting": {
-  "title": "Dallas Mavericks",
+  "title": "Charlotte Hornets",
   "facts": [
    [
     "Game",
-    "Thu, Dec 17 · 7:00 PM ET"
+    "Mon, Dec 21 · 7:00 PM ET"
    ],
    [
     "Record",
-    "15-10 · 6th in the Western Conference"
+    "8-17 · 14th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 124-118 at Nets"
+    "W 109-86 vs. Clippers"
    ],
    [
     "Streak",
@@ -951,11 +952,11 @@
    ],
    [
     "Offense",
-    "113.4 points per game (14th of 30)"
+    "103.0 points per game (30th of 30)"
    ],
    [
     "Defense",
-    "111.9 points allowed per game (13th of 30)"
+    "108.5 points allowed per game (6th of 30)"
    ]
   ],
   "keys": [],
@@ -968,25 +969,25 @@
  },
  "teamStats": [
   {
-   "v": "111.3",
+   "v": "111.2",
    "k": "Points per game",
    "rank": 20,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3004 points in 27 games"
+   "d": "3115 points in 28 games"
   },
   {
-   "v": "112.3",
+   "v": "112.1",
    "k": "Points allowed per game",
-   "rank": 16,
+   "rank": 15,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3032 allowed"
+   "d": "3140 allowed"
   },
   {
-   "v": "-28",
+   "v": "-25",
    "k": "Point differential",
    "rank": 19,
    "of": 30,
