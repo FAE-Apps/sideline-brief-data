@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T19:22:16Z",
- "updatedLabel": "Thu, Dec 17, 2026 · 2:22 PM ET",
+ "updated": "2026-12-18T01:35:38Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 8:35 PM ET",
  "team": {
   "abbr": "IUIN",
   "name": "IU Indianapolis Jaguars",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
+ "record": "7-6",
  "divisionPlace": "T-1st in Horizon (2-0 conference)",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Judson University",
-  "opponentRecord": null,
+  "week": "Game 14",
+  "opponent": "Charleston Southern",
+  "opponentRecord": "6-7",
   "home": true,
-  "kickoffISO": "2026-12-17T19:00:00Z",
-  "dateLabel": "Thu, Dec 17",
-  "timeLabel": "2:00 PM ET",
-  "venue": "James T. Morris Arena",
+  "kickoffISO": "2026-12-22T17:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "12:00 PM ET",
+  "venue": "The Jungle",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 66-69 at Loyola Chicago",
-     "body": "IU Indianapolis lost to Loyola Chicago 66-69 on the road (Sat, Dec 12). That puts them at 6-6, T-1st in Horizon (2-0 conference).",
+     "tag": "new",
+     "title": "Win, 122-61 vs. Judson University",
+     "body": "IU Indianapolis beat Judson University 122-61 at home (Thu, Dec 17). That puts them at 7-6, T-1st in Horizon (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Judson University",
-     "body": "Game 13: vs. Judson University, Thu, Dec 17 at 2:00 PM ET, James T. Morris Arena.",
+     "title": "Up next: vs. Charleston Southern",
+     "body": "Game 14: vs. Charleston Southern (6-7), Tue, Dec 22 at 12:00 PM ET, The Jungle.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "MEN'S BASKETBALL DOUBLES UP JUDSON, 122-61",
+     "body": "INDIANAPOLIS - The IU Indianapolis men's basketball team breezed past visiting Judson University on Thursday (Dec. 17) inside James T. Morris Arena, 122-61. Seven different Jaguars finished in double-figures as Manasseh Stackhouse registered a double-double of 14 points and 10 rebounds.",
+     "sources": [
+      {
+       "name": "IU Indianapolis athletics",
+       "url": "https://iuindyjags.com/news/2026/12/17/mens-basketball-mens-basketball-doubles-up-judson-122-61.aspx"
+      }
+     ],
+     "image": "https://iuindyjags.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/17/celebrate-judson-202627-FINAL-1.jpg",
+     "published": "2026-12-17T22:47:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -118,18 +132,18 @@
    "me": false
   },
   {
-   "team": "Youngstown State Penguins",
-   "abbr": "YSU",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "IU Indianapolis Jaguars",
    "abbr": "IUIN",
    "w": 2,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "Youngstown State Penguins",
+   "abbr": "YSU",
+   "w": 2,
+   "l": 0,
+   "me": false
   },
   {
    "team": "Wright State Raiders",
@@ -316,8 +330,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Thu, Dec 17",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "122-61"
   },
   {
    "wk": "14",
@@ -326,7 +340,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -488,30 +503,65 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Charleston Southern Buccaneers",
+  "facts": [
+   [
+    "Game",
+    "Tue, Dec 22 · 12:00 PM ET · The Jungle"
+   ],
+   [
+    "Record",
+    "6-7 · T-3rd in Big South by overall record"
+   ],
+   [
+    "Last game",
+    "L 86-91 at North Florida"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "77.8 points per game (171st of 365)"
+   ],
+   [
+    "Defense",
+    "75.5 points allowed per game (253rd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "78.5",
+   "v": "81.8",
    "k": "Points per game",
-   "rank": 162,
+   "rank": 108,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "942 points in 12 games"
+   "d": "1064 points in 13 games"
   },
   {
-   "v": "78.2",
+   "v": "76.9",
    "k": "Points allowed per game",
-   "rank": 299,
+   "rank": 280,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "939 allowed"
+   "d": "1000 allowed"
   },
   {
-   "v": "+3",
+   "v": "+64",
    "k": "Point differential",
-   "rank": 248,
+   "rank": 180,
    "of": 365,
    "tie": true,
    "lowIsGood": false

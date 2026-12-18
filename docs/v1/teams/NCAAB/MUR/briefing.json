@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-17T07:39:29Z",
- "updatedLabel": "Thu, Dec 17, 2026 · 2:39 AM ET",
+ "updated": "2026-12-18T01:35:38Z",
+ "updatedLabel": "Thu, Dec 17, 2026 · 8:35 PM ET",
  "team": {
   "abbr": "MUR",
   "name": "Murray State Racers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "11-1",
- "divisionPlace": "T-3rd in MVC (0-0 conference)",
- "streak": "W6",
+ "record": "12-1",
+ "divisionPlace": "T-1st in MVC (1-0 conference)",
+ "streak": "W7",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Illinois State",
-  "opponentRecord": "7-5",
-  "home": true,
-  "kickoffISO": "2026-12-17T23:00:00Z",
-  "dateLabel": "Thu, Dec 17",
-  "timeLabel": "6:00 PM ET",
-  "venue": "CFSB Center",
+  "week": "Game 14",
+  "opponent": "Indiana State",
+  "opponentRecord": "5-7",
+  "home": false,
+  "kickoffISO": "2026-12-19T18:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Hulman Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 83-65 vs. Santa Clara",
-     "body": "Murray State beat Santa Clara 83-65 at home (Sat, Dec 12). That puts them at 11-1, T-3rd in MVC (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 95-69 vs. Illinois State",
+     "body": "Murray State beat Illinois State 95-69 at home (Thu, Dec 17). That puts them at 12-1, T-1st in MVC (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Illinois State",
-     "body": "Game 13: vs. Illinois State (7-5), Thu, Dec 17 at 6:00 PM ET, CFSB Center.",
+     "title": "Up next: at Indiana State",
+     "body": "Game 14: at Indiana State (5-7), Sat, Dec 19 at 1:00 PM ET, Hulman Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "National Television Matchup Kicks Off MVC Play Thursday Night",
      "body": "MURRAY - The Murray State men's basketball team opens up Missouri Valley Conference play on Thursday night inside the CFSB Center with a nationally televised 5 p.m. tipoff against Illinois State on ESPN2.",
@@ -160,6 +160,13 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Murray State Racers",
+   "abbr": "MUR",
+   "w": 1,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "UIC Flames",
    "abbr": "UIC",
    "w": 2,
@@ -172,13 +179,6 @@
    "w": 1,
    "l": 0,
    "me": false
-  },
-  {
-   "team": "Murray State Racers",
-   "abbr": "MUR",
-   "w": 0,
-   "l": 0,
-   "me": true
   },
   {
    "team": "Belmont Bruins",
@@ -195,13 +195,6 @@
    "me": false
   },
   {
-   "team": "Illinois State Redbirds",
-   "abbr": "ILST",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Evansville Purple Aces",
    "abbr": "EVAN",
    "w": 0,
@@ -213,6 +206,13 @@
    "abbr": "SIU",
    "w": 0,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Illinois State Redbirds",
+   "abbr": "ILST",
+   "w": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -365,8 +365,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Thu, Dec 17",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "95-69"
   },
   {
    "wk": "14",
@@ -375,7 +375,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -524,31 +525,31 @@
   }
  ],
  "scouting": {
-  "title": "Illinois State Redbirds",
+  "title": "Indiana State Sycamores",
   "facts": [
    [
     "Game",
-    "Thu, Dec 17 · 6:00 PM ET · CFSB Center"
+    "Sat, Dec 19 · 1:00 PM ET · Hulman Center"
    ],
    [
     "Record",
-    "7-5 · T-3rd in MVC (0-0 conference)"
+    "5-7 · T-4th in MVC (0-1 conference)"
    ],
    [
     "Last game",
-    "W 94-73 vs. North Dakota State"
+    "L 64-79 at UIC"
    ],
    [
     "Streak",
-    "W2"
+    "L3"
    ],
    [
     "Offense",
-    "83.5 points per game (67th of 365)"
+    "73.8 points per game (251st of 365)"
    ],
    [
     "Defense",
-    "68.8 points allowed per game (108th of 365)"
+    "67.8 points allowed per game (78th of 365)"
    ]
   ],
   "keys": [],
@@ -561,29 +562,29 @@
  },
  "teamStats": [
   {
-   "v": "87.8",
+   "v": "88.4",
    "k": "Points per game",
-   "rank": 22,
+   "rank": 21,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1054 points in 12 games"
+   "d": "1149 points in 13 games"
   },
   {
-   "v": "68.0",
+   "v": "68.1",
    "k": "Points allowed per game",
    "rank": 83,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "816 allowed"
+   "d": "885 allowed"
   },
   {
-   "v": "+238",
+   "v": "+264",
    "k": "Point differential",
-   "rank": 16,
+   "rank": 7,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],
