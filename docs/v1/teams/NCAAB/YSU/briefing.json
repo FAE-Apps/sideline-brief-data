@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-18T13:31:42Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 8:31 AM ET",
+ "updated": "2026-12-18T19:22:44Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 2:22 PM ET",
  "team": {
   "abbr": "YSU",
   "name": "Youngstown State Penguins",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
+ "record": "7-6",
  "divisionPlace": "T-1st in Horizon (2-0 conference)",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Penn State-Shenango",
+  "week": "Game 14",
+  "opponent": "Bethany (WV)",
   "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-18T16:00:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "11:00 AM ET",
+  "kickoffISO": "2026-12-20T19:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "2:00 PM ET",
   "venue": "Beeghly Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 64-94 at Ole Miss",
-     "body": "Youngstown State lost to No. 20 Ole Miss 64-94 on the road (Tue, Dec 15). That puts them at 6-6, T-1st in Horizon (2-0 conference).",
+     "tag": "new",
+     "title": "Win, 127-56 vs. Penn State-Shenango",
+     "body": "Youngstown State beat Penn State-Shenango 127-56 at home (Fri, Dec 18). That puts them at 7-6, T-1st in Horizon (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Penn State-Shenango",
-     "body": "Game 13: vs. Penn State-Shenango, Fri, Dec 18 at 11:00 AM ET, Beeghly Center.",
+     "title": "Up next: vs. Bethany (WV)",
+     "body": "Game 14: vs. Bethany (WV), Sun, Dec 20 at 2:00 PM ET, Beeghly Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Penguins-Jaguars Selected For ESPNU on Jan. 3",
+     "body": "The Youngstown State men's basketball team will ring in 2027 on national television after ESPN informed the Horizon League the Penguins at IU Indy game on Jan. 3 will be televised on ESPNU, the conference announced.",
+     "sources": [
+      {
+       "name": "Youngstown State athletics",
+       "url": "https://ysusports.com/news/2026/12/18/mens-basketball-penguins-jaguars-selected-for-espnu-on-jan-3"
+      }
+     ],
+     "image": "https://ysusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/17/lokhmanchuk-tv-ESPNU.jpg",
+     "published": "2026-12-18T15:00:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "Penguins Host Penn State Shenango Friday Morning",
      "body": "The Youngstown State men's basketball team (6-6, 2-0 Horizon League) closes out non-conference play with a two-straight home contests beginning with a matchup against Penn State Shenango, Friday, Dec. 18.",
@@ -146,18 +160,18 @@
    "me": false
   },
   {
-   "team": "IU Indianapolis Jaguars",
-   "abbr": "IUIN",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Youngstown State Penguins",
    "abbr": "YSU",
    "w": 2,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "IU Indianapolis Jaguars",
+   "abbr": "IUIN",
+   "w": 2,
+   "l": 0,
+   "me": false
   },
   {
    "team": "Wright State Raiders",
@@ -344,8 +358,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "11:00 AM ET",
-   "next": true
+   "result": "W",
+   "score": "127-56"
   },
   {
    "wk": "14",
@@ -354,7 +368,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 20",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -521,29 +536,29 @@
  "scouting": null,
  "teamStats": [
   {
-   "v": "72.1",
+   "v": "76.3",
    "k": "Points per game",
-   "rank": 283,
+   "rank": 202,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "865 points in 12 games"
+   "d": "992 points in 13 games"
   },
   {
-   "v": "77.1",
+   "v": "75.5",
    "k": "Points allowed per game",
-   "rank": 279,
+   "rank": 252,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "925 allowed"
+   "d": "981 allowed"
   },
   {
-   "v": "-60",
+   "v": "+11",
    "k": "Point differential",
-   "rank": 311,
+   "rank": 238,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

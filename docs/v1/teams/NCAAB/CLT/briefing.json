@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-18T07:42:44Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 2:42 AM ET",
+ "updated": "2026-12-18T19:22:44Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 2:22 PM ET",
  "team": {
   "abbr": "CLT",
   "name": "Charlotte 49ers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-2",
- "divisionPlace": "T-1st in American by overall record",
- "streak": "W8",
+ "record": "11-2",
+ "divisionPlace": "1st in American by overall record",
+ "streak": "W9",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "UIC",
-  "opponentRecord": "9-3",
-  "home": false,
-  "kickoffISO": "2026-12-18T17:00:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Credit Union 1 Arena",
+  "week": "Game 14",
+  "opponent": "North Carolina A&T",
+  "opponentRecord": "7-5",
+  "home": true,
+  "kickoffISO": "2026-12-22T23:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Halton Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 84-71 vs. Iona",
-     "body": "Charlotte beat Iona 84-71 at home (Tue, Dec 15). That puts them at 10-2, T-1st in American by overall record.",
+     "tag": "new",
+     "title": "Win, 67-63 at UIC",
+     "body": "Charlotte beat UIC 67-63 on the road (Fri, Dec 18). That puts them at 11-2, 1st in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at UIC",
-     "body": "Game 13: at UIC (9-3), Fri, Dec 18 at 12:00 PM ET, Credit Union 1 Arena.",
+     "title": "Up next: vs. North Carolina A&T",
+     "body": "Game 14: vs. North Carolina A&T (7-5), Tue, Dec 22 at 6:00 PM ET, Halton Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -132,18 +132,18 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Charlotte 49ers",
+   "abbr": "CLT",
+   "w": 11,
+   "l": 2,
+   "me": true
+  },
+  {
    "team": "Wichita State Shockers",
    "abbr": "WICH",
    "w": 10,
    "l": 2,
    "me": false
-  },
-  {
-   "team": "Charlotte 49ers",
-   "abbr": "CLT",
-   "w": 10,
-   "l": 2,
-   "me": true
   },
   {
    "team": "Rice Owls",
@@ -351,8 +351,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "67-63"
   },
   {
    "wk": "14",
@@ -361,7 +361,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -510,31 +511,31 @@
   }
  ],
  "scouting": {
-  "title": "UIC Flames",
+  "title": "North Carolina A&T Aggies",
   "facts": [
    [
     "Game",
-    "Fri, Dec 18 · 12:00 PM ET · Credit Union 1 Arena"
+    "Tue, Dec 22 · 6:00 PM ET · Halton Arena"
    ],
    [
     "Record",
-    "9-3 · T-1st in MVC (2-0 conference)"
+    "7-5 · T-4th in CAA by overall record"
    ],
    [
     "Last game",
-    "W 79-64 vs. Indiana State"
+    "L 56-82 at Howard"
    ],
    [
     "Streak",
-    "W5"
+    "L3"
    ],
    [
     "Offense",
-    "79.2 points per game (150th of 365)"
+    "75.7 points per game (217th of 365)"
    ],
    [
     "Defense",
-    "63.8 points allowed per game (27th of 365)"
+    "69.2 points allowed per game (113th of 365)"
    ]
   ],
   "keys": [],
@@ -547,29 +548,29 @@
  },
  "teamStats": [
   {
-   "v": "78.3",
+   "v": "77.5",
    "k": "Points per game",
-   "rank": 161,
+   "rank": 181,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "940 points in 12 games"
+   "d": "1007 points in 13 games"
   },
   {
-   "v": "67.4",
+   "v": "67.1",
    "k": "Points allowed per game",
-   "rank": 74,
+   "rank": 68,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "809 allowed"
+   "d": "872 allowed"
   },
   {
-   "v": "+131",
+   "v": "+135",
    "k": "Point differential",
-   "rank": 99,
+   "rank": 96,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

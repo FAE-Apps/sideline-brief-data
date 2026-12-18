@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-18T07:42:44Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 2:42 AM ET",
+ "updated": "2026-12-18T19:22:44Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 2:22 PM ET",
  "team": {
   "abbr": "UAPB",
   "name": "Arkansas-Pine Bluff Golden Lions",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "1-12",
- "divisionPlace": "9th in SWAC by overall record",
- "streak": "W1",
+ "record": "2-12",
+ "divisionPlace": "7th in SWAC by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Champion Christian",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-18T17:00:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "12:00 PM ET",
-  "venue": "H.O. Clemmons Arena",
+  "week": "Game 15",
+  "opponent": "Alabama A&M",
+  "opponentRecord": "6-5",
+  "home": false,
+  "kickoffISO": "2027-01-02T21:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Event Center",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Win, 128-70 vs. Ecclesia",
-     "body": "Arkansas-Pine Bluff beat Ecclesia 128-70 at home (Wed, Dec 16). That puts them at 1-12, 9th in SWAC by overall record.",
+     "title": "Win, 109-56 vs. Champion Christian",
+     "body": "Arkansas-Pine Bluff beat Champion Christian 109-56 at home (Fri, Dec 18). That puts them at 2-12, 7th in SWAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Champion Christian",
-     "body": "Game 14: vs. Champion Christian, Fri, Dec 18 at 12:00 PM ET, H.O. Clemmons Arena.",
+     "title": "Up next: at Alabama A&M",
+     "body": "Game 15: at Alabama A&M (6-5), Sat, Jan 2 at 4:00 PM ET, Event Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -132,6 +132,13 @@
    "me": false
   },
   {
+   "team": "Arkansas-Pine Bluff Golden Lions",
+   "abbr": "UAPB",
+   "w": 2,
+   "l": 12,
+   "me": true
+  },
+  {
    "team": "Bethune-Cookman Wildcats",
    "abbr": "BCU",
    "w": 1,
@@ -144,13 +151,6 @@
    "w": 1,
    "l": 10,
    "me": false
-  },
-  {
-   "team": "Arkansas-Pine Bluff Golden Lions",
-   "abbr": "UAPB",
-   "w": 1,
-   "l": 12,
-   "me": true
   },
   {
    "team": "Mississippi Valley State Delta Devils",
@@ -312,8 +312,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Fri, Dec 18",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "109-56"
   },
   {
    "wk": "15",
@@ -322,7 +322,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -457,28 +458,63 @@
    "time": "8:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Alabama A&M Bulldogs",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 4:00 PM ET · Event Center"
+   ],
+   [
+    "Record",
+    "6-5 · 1st in SWAC by overall record"
+   ],
+   [
+    "Last game",
+    "W 82-34 vs. LeMoyne-Owen"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "76.1 points per game (205th of 365)"
+   ],
+   [
+    "Defense",
+    "70.9 points allowed per game (159th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "60.5",
+   "v": "63.9",
    "k": "Points per game",
-   "rank": 361,
+   "rank": 349,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "786 points in 13 games"
+   "d": "895 points in 14 games"
   },
   {
-   "v": "97.8",
+   "v": "94.8",
    "k": "Points allowed per game",
-   "rank": 365,
+   "rank": 364,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1271 allowed"
+   "d": "1327 allowed"
   },
   {
-   "v": "-485",
+   "v": "-432",
    "k": "Point differential",
    "rank": 365,
    "of": 365,
