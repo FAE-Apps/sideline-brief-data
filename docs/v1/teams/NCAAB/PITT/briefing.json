@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T01:34:31Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
+ "updated": "2026-12-19T07:27:41Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "PITT",
   "name": "Pittsburgh Panthers",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "11-1",
+ "record": "12-1",
  "divisionPlace": "T-2nd in ACC (0-0 conference)",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Georgia State",
-  "opponentRecord": "5-8",
+  "week": "Game 14",
+  "opponent": "Cleveland State",
+  "opponentRecord": "6-6",
   "home": true,
-  "kickoffISO": "2026-12-19T00:00:00Z",
-  "dateLabel": "Fri, Dec 18",
+  "kickoffISO": "2026-12-22T00:00:00Z",
+  "dateLabel": "Mon, Dec 21",
   "timeLabel": "7:00 PM ET",
   "venue": "Petersen Events Center",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 93-67 vs. Drexel",
-     "body": "Pittsburgh beat Drexel 93-67 at home (Tue, Dec 15). That puts them at 11-1, T-2nd in ACC (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 77-70 vs. Georgia State",
+     "body": "Pittsburgh beat Georgia State 77-70 at home (Fri, Dec 18). That puts them at 12-1, T-2nd in ACC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Georgia State",
-     "body": "Game 13: vs. Georgia State (5-8), Fri, Dec 18 at 7:00 PM ET, Petersen Events Center.",
+     "title": "Up next: vs. Cleveland State",
+     "body": "Game 14: vs. Cleveland State (6-6), Mon, Dec 21 at 7:00 PM ET, Petersen Events Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Pitt Improves to 12-1 with Win Over Georgia State",
+     "body": "Naithan George and Jalil Bethea paced the Panthers with 20-point performances as Pitt improved to 12-1 with a 77-70 win over Georgia State at the Petersen Events Center Friday night.",
+     "sources": [
+      {
+       "name": "Pittsburgh athletics",
+       "url": "https://pittsburghpanthers.com/news/2026/12/18/mens-basketball-pitt-improves-to-12-1-with-win-over-georgia-state"
+      }
+     ],
+     "image": "https://pittsburghpanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/MBB27_score-update_1920x1080.png",
+     "published": "2026-12-19T03:38:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -111,18 +125,18 @@
    "me": false
   },
   {
-   "team": "Virginia Cavaliers",
-   "abbr": "UVA",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Pittsburgh Panthers",
    "abbr": "PITT",
    "w": 0,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "Virginia Cavaliers",
+   "abbr": "UVA",
+   "w": 0,
+   "l": 0,
+   "me": false
   },
   {
    "team": "Duke Blue Devils",
@@ -358,8 +372,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "77-70"
   },
   {
    "wk": "14",
@@ -368,7 +382,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -531,19 +546,19 @@
   }
  ],
  "scouting": {
-  "title": "Georgia State Panthers",
+  "title": "Cleveland State Vikings",
   "facts": [
    [
     "Game",
-    "Fri, Dec 18 · 7:00 PM ET · Petersen Events Center"
+    "Mon, Dec 21 · 7:00 PM ET · Petersen Events Center"
    ],
    [
     "Record",
-    "5-8 · T-5th in Sun Belt (1-1 conference)"
+    "6-6 · T-5th in Horizon (1-1 conference)"
    ],
    [
     "Last game",
-    "L 66-71 at James Madison"
+    "L 76-107 at Oregon State"
    ],
    [
     "Streak",
@@ -551,11 +566,11 @@
    ],
    [
     "Offense",
-    "79.5 points per game (148th of 365)"
+    "74.2 points per game (244th of 365)"
    ],
    [
     "Defense",
-    "74.8 points allowed per game (238th of 365)"
+    "77.7 points allowed per game (293rd of 365)"
    ]
   ],
   "keys": [],
@@ -568,27 +583,27 @@
  },
  "teamStats": [
   {
-   "v": "80.3",
+   "v": "80.1",
    "k": "Points per game",
-   "rank": 131,
+   "rank": 139,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "964 points in 12 games"
+   "d": "1041 points in 13 games"
   },
   {
-   "v": "67.0",
+   "v": "67.2",
    "k": "Points allowed per game",
-   "rank": 65,
+   "rank": 70,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "804 allowed"
+   "d": "874 allowed"
   },
   {
-   "v": "+160",
+   "v": "+167",
    "k": "Point differential",
-   "rank": 72,
+   "rank": 63,
    "of": 365,
    "tie": true,
    "lowIsGood": false

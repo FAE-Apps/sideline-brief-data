@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T01:34:31Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
+ "updated": "2026-12-19T07:27:41Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "UNI",
   "name": "Northern Iowa Panthers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-7",
- "divisionPlace": "T-4th in MVC (0-0 conference)",
- "streak": "L1",
+ "record": "5-8",
+ "divisionPlace": "T-6th in MVC (0-1 conference)",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Southern Illinois",
-  "opponentRecord": "6-5",
-  "home": false,
-  "kickoffISO": "2026-12-19T01:00:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Banterra Center",
+  "week": "Game 14",
+  "opponent": "Bradley",
+  "opponentRecord": "4-8",
+  "home": true,
+  "kickoffISO": "2026-12-22T00:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "7:00 PM ET",
+  "venue": "McLeod Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 79-89 at UC Irvine",
-     "body": "Northern Iowa lost to UC Irvine 79-89 on the road (Fri, Dec 11). That puts them at 5-7, T-4th in MVC (0-0 conference).",
+     "tag": "new",
+     "title": "Loss, 63-66 at Southern Illinois",
+     "body": "Northern Iowa lost to Southern Illinois 63-66 on the road (Fri, Dec 18). That puts them at 5-8, T-6th in MVC (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Southern Illinois",
-     "body": "Game 13: at Southern Illinois (6-5), Fri, Dec 18 at 8:00 PM ET, Banterra Center.",
+     "title": "Up next: vs. Bradley",
+     "body": "Game 14: vs. Bradley (4-8), Mon, Dec 21 at 7:00 PM ET, McLeod Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Panther men’s basketball drops MVC opener at Southern Illinois",
+     "body": "CARBONDALE, Ill. --- The UNI men's basketball team battled the Southern Illinois Salukis down to the final possession on Saturday night as the Panthers dropped their 2026-27 Missouri Valley Conference (MVC) opener on the road at the Banterra Center, 66-63.",
+     "sources": [
+      {
+       "name": "Northern Iowa athletics",
+       "url": "https://unipanthers.com/news/2026/12/18/mens-basketball-panther-mens-basketball-drops-mvc-opener-at-southern-illinois"
+      }
+     ],
+     "image": "https://unipanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/DSC01492.jpg",
+     "published": "2026-12-19T03:38:00Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://unipanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/279-DSC01270.jpg",
      "published": "2026-12-16T19:15:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "UNI men’s basketball falls at UC Irvine, 89-79",
-     "body": "IRVINE, Calif. --- Both Greyson Uelmen and Isaiah Johnson-Arigu posted 20+ point performances on Friday night as the UNI men's basketball team dropped its non-conference finale at reigning Big West Conference champion UC Irvine inside the Bren Events Center.",
-     "sources": [
-      {
-       "name": "Northern Iowa athletics",
-       "url": "https://unipanthers.com/news/2026/12/11/mens-basketball-uni-mens-basketball-falls-at-uc-irvine-89-79"
-      }
-     ],
-     "image": "https://unipanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/DSC00339.jpg",
-     "published": "2026-12-12T05:30:00Z"
     }
    ]
   }
@@ -118,16 +118,23 @@
    "me": false
   },
   {
-   "team": "Drake Bulldogs",
-   "abbr": "DRKE",
+   "team": "Belmont Bruins",
+   "abbr": "BEL",
    "w": 1,
    "l": 0,
    "me": false
   },
   {
-   "team": "Belmont Bruins",
-   "abbr": "BEL",
-   "w": 0,
+   "team": "Southern Illinois Salukis",
+   "abbr": "SIU",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Drake Bulldogs",
+   "abbr": "DRKE",
+   "w": 1,
    "l": 0,
    "me": false
   },
@@ -146,25 +153,11 @@
    "me": false
   },
   {
-   "team": "Southern Illinois Salukis",
-   "abbr": "SIU",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Illinois State Redbirds",
    "abbr": "ILST",
    "w": 0,
    "l": 1,
    "me": false
-  },
-  {
-   "team": "Northern Iowa Panthers",
-   "abbr": "UNI",
-   "w": 0,
-   "l": 0,
-   "me": true
   },
   {
    "team": "Indiana State Sycamores",
@@ -174,10 +167,17 @@
    "me": false
   },
   {
+   "team": "Northern Iowa Panthers",
+   "abbr": "UNI",
+   "w": 0,
+   "l": 1,
+   "me": true
+  },
+  {
    "team": "Bradley Braves",
    "abbr": "BRAD",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   }
  ],
@@ -309,8 +309,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "63-66"
   },
   {
    "wk": "14",
@@ -319,7 +319,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -468,31 +469,31 @@
   }
  ],
  "scouting": {
-  "title": "Southern Illinois Salukis",
+  "title": "Bradley Braves",
   "facts": [
    [
     "Game",
-    "Fri, Dec 18 · 8:00 PM ET · Banterra Center"
+    "Mon, Dec 21 · 7:00 PM ET · McLeod Center"
    ],
    [
     "Record",
-    "6-5 · T-4th in MVC (0-0 conference)"
+    "4-8 · T-6th in MVC (0-1 conference)"
    ],
    [
     "Last game",
-    "W 99-93 at Little Rock"
+    "L 68-75 vs. Belmont"
    ],
    [
     "Streak",
-    "W3"
+    "L3"
    ],
    [
     "Offense",
-    "82.5 points per game (95th of 365)"
+    "62.6 points per game (357th of 365)"
    ],
    [
     "Defense",
-    "74.6 points allowed per game (236th of 365)"
+    "61.7 points allowed per game (11th of 365)"
    ]
   ],
   "keys": [],
@@ -505,29 +506,29 @@
  },
  "teamStats": [
   {
-   "v": "76.3",
+   "v": "75.3",
    "k": "Points per game",
-   "rank": 202,
+   "rank": 223,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "916 points in 12 games"
+   "d": "979 points in 13 games"
   },
   {
-   "v": "79.9",
+   "v": "78.8",
    "k": "Points allowed per game",
-   "rank": 326,
+   "rank": 309,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "959 allowed"
+   "d": "1025 allowed"
   },
   {
-   "v": "-43",
+   "v": "-46",
    "k": "Point differential",
-   "rank": 295,
+   "rank": 296,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

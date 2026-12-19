@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T01:34:31Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
+ "updated": "2026-12-19T07:27:41Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "SPU",
   "name": "Saint Peter's Peacocks",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-8",
+ "record": "2-9",
  "divisionPlace": "T-1st in Metro (2-0 conference)",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Le Moyne",
-  "opponentRecord": "4-9",
+  "week": "Game 12",
+  "opponent": "Kean",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-19T00:00:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-22T18:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "1:00 PM ET",
   "venue": "Yanitelli Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 67-85 at Rutgers",
-     "body": "Saint Peter's lost to Rutgers 67-85 on the road (Wed, Dec 16). That puts them at 2-8, T-1st in Metro (2-0 conference).",
+     "tag": "new",
+     "title": "Loss, 67-77 vs. Le Moyne",
+     "body": "Saint Peter's lost to Le Moyne 67-77 at home (Fri, Dec 18). That puts them at 2-9, T-1st in Metro (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Le Moyne",
-     "body": "Game 11: vs. Le Moyne (4-9), Fri, Dec 18 at 7:00 PM ET, Yanitelli Center.",
+     "title": "Up next: vs. Kean",
+     "body": "Game 12: vs. Kean, Tue, Dec 22 at 1:00 PM ET, Yanitelli Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -331,8 +331,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Fri, Dec 18",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "67-77"
   },
   {
    "wk": "12",
@@ -341,7 +341,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 22",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -505,65 +506,30 @@
    "time": "1:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Le Moyne Dolphins",
-  "facts": [
-   [
-    "Game",
-    "Fri, Dec 18 · 7:00 PM ET · Yanitelli Center"
-   ],
-   [
-    "Record",
-    "4-9 · T-6th in NEC by overall record"
-   ],
-   [
-    "Last game",
-    "L 63-75 at Fairfield"
-   ],
-   [
-    "Streak",
-    "L4"
-   ],
-   [
-    "Offense",
-    "68.9 points per game (318th of 365)"
-   ],
-   [
-    "Defense",
-    "73.6 points allowed per game (210th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "56.2",
+   "v": "57.2",
    "k": "Points per game",
    "rank": 364,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "562 points in 10 games"
+   "d": "629 points in 11 games"
   },
   {
-   "v": "67.4",
+   "v": "68.3",
    "k": "Points allowed per game",
-   "rank": 75,
+   "rank": 92,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "674 allowed"
+   "d": "751 allowed"
   },
   {
-   "v": "-112",
+   "v": "-122",
    "k": "Point differential",
-   "rank": 336,
+   "rank": 341,
    "of": 365,
    "tie": false,
    "lowIsGood": false

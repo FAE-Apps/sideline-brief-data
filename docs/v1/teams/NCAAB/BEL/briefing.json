@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T01:34:31Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
+ "updated": "2026-12-19T07:27:41Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "BEL",
   "name": "Belmont Bruins",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-4",
- "divisionPlace": "T-4th in MVC (0-0 conference)",
- "streak": "W3",
+ "record": "9-4",
+ "divisionPlace": "T-1st in MVC (1-0 conference)",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Bradley",
-  "opponentRecord": "4-7",
+  "week": "Game 14",
+  "opponent": "Illinois State",
+  "opponentRecord": "7-6",
   "home": false,
-  "kickoffISO": "2026-12-19T01:00:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Carver Arena",
+  "kickoffISO": "2026-12-22T02:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "9:00 PM ET",
+  "venue": "CEFCU Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 81-74 vs. Charleston",
-     "body": "Belmont beat Charleston 81-74 at home (Mon, Dec 14). That puts them at 8-4, T-4th in MVC (0-0 conference).",
+     "tag": "new",
+     "title": "Win, 75-68 at Bradley",
+     "body": "Belmont beat Bradley 75-68 on the road (Fri, Dec 18). That puts them at 9-4, T-1st in MVC (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Bradley",
-     "body": "Game 13: at Bradley (4-7), Fri, Dec 18 at 8:00 PM ET, Carver Arena.",
+     "title": "Up next: at Illinois State",
+     "body": "Game 14: at Illinois State (7-6), Mon, Dec 21 at 9:00 PM ET, CEFCU Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men's Basketball Defeats Bradley",
+     "body": "Rebounding, Smiley, & Neugebauer Lead the Way",
+     "sources": [
+      {
+       "name": "Belmont athletics",
+       "url": "https://belmontbruins.com/news/2026/12/19/mens-basketball-defeats-bradley.aspx"
+      }
+     ],
+     "image": "https://belmontbruins.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/DSC_7834_yf0Qh.JPG",
+     "published": "2026-12-19T06:06:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -146,18 +160,25 @@
    "me": false
   },
   {
-   "team": "Drake Bulldogs",
-   "abbr": "DRKE",
+   "team": "Belmont Bruins",
+   "abbr": "BEL",
+   "w": 1,
+   "l": 0,
+   "me": true
+  },
+  {
+   "team": "Southern Illinois Salukis",
+   "abbr": "SIU",
    "w": 1,
    "l": 0,
    "me": false
   },
   {
-   "team": "Belmont Bruins",
-   "abbr": "BEL",
-   "w": 0,
+   "team": "Drake Bulldogs",
+   "abbr": "DRKE",
+   "w": 1,
    "l": 0,
-   "me": true
+   "me": false
   },
   {
    "team": "Valparaiso Beacons",
@@ -174,24 +195,10 @@
    "me": false
   },
   {
-   "team": "Southern Illinois Salukis",
-   "abbr": "SIU",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Illinois State Redbirds",
    "abbr": "ILST",
    "w": 0,
    "l": 1,
-   "me": false
-  },
-  {
-   "team": "Northern Iowa Panthers",
-   "abbr": "UNI",
-   "w": 0,
-   "l": 0,
    "me": false
   },
   {
@@ -202,10 +209,17 @@
    "me": false
   },
   {
+   "team": "Northern Iowa Panthers",
+   "abbr": "UNI",
+   "w": 0,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Bradley Braves",
    "abbr": "BRAD",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   }
  ],
@@ -337,8 +351,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "75-68"
   },
   {
    "wk": "14",
@@ -347,7 +361,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -497,31 +512,31 @@
   }
  ],
  "scouting": {
-  "title": "Bradley Braves",
+  "title": "Illinois State Redbirds",
   "facts": [
    [
     "Game",
-    "Fri, Dec 18 · 8:00 PM ET · Carver Arena"
+    "Mon, Dec 21 · 9:00 PM ET · CEFCU Arena"
    ],
    [
     "Record",
-    "4-7 · T-4th in MVC (0-0 conference)"
+    "7-6 · T-6th in MVC (0-1 conference)"
    ],
    [
     "Last game",
-    "L 60-70 vs. Green Bay"
+    "L 69-95 at Murray State"
    ],
    [
     "Streak",
-    "L2"
+    "L1"
    ],
    [
     "Offense",
-    "62.1 points per game (356th of 365)"
+    "82.4 points per game (95th of 365)"
    ],
    [
     "Defense",
-    "60.5 points allowed per game (7th of 365)"
+    "70.8 points allowed per game (157th of 365)"
    ]
   ],
   "keys": [],
@@ -534,27 +549,27 @@
  },
  "teamStats": [
   {
-   "v": "71.8",
+   "v": "72.1",
    "k": "Points per game",
-   "rank": 289,
+   "rank": 286,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "862 points in 12 games"
+   "d": "937 points in 13 games"
   },
   {
-   "v": "65.5",
+   "v": "65.7",
    "k": "Points allowed per game",
    "rank": 48,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "786 allowed"
+   "d": "854 allowed"
   },
   {
-   "v": "+76",
+   "v": "+83",
    "k": "Point differential",
-   "rank": 167,
+   "rank": 155,
    "of": 365,
    "tie": true,
    "lowIsGood": false

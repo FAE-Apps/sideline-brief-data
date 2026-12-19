@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T01:34:31Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
+ "updated": "2026-12-19T07:27:41Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "HPU",
   "name": "High Point Panthers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "13-0",
+ "record": "13-1",
  "divisionPlace": "1st in Big South by overall record",
- "streak": "W13",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "No. 5 LSU",
-  "opponentRecord": "11-0",
-  "home": false,
-  "kickoffISO": "2026-12-19T01:00:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Pete Maravich Assembly Center",
+  "week": "Game 15",
+  "opponent": "Loyola Maryland",
+  "opponentRecord": "4-8",
+  "home": true,
+  "kickoffISO": "2026-12-22T00:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Qubein Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 86-58 vs. North Carolina Central",
-     "body": "High Point beat North Carolina Central 86-58 at home (Tue, Dec 15). That puts them at 13-0, 1st in Big South by overall record.",
+     "tag": "new",
+     "title": "Loss, 74-113 at LSU",
+     "body": "High Point lost to No. 5 LSU 74-113 on the road (Fri, Dec 18). That puts them at 13-1, 1st in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at LSU",
-     "body": "Game 14: at No. 5 LSU (11-0), Fri, Dec 18 at 8:00 PM ET, Pete Maravich Assembly Center.",
+     "title": "Up next: vs. Loyola Maryland",
+     "body": "Game 15: vs. Loyola Maryland (4-8), Mon, Dec 21 at 7:00 PM ET, Qubein Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "HPU Falls at No. 5 LSU",
+     "body": "BATON ROUGE, La. – The third-best start in program history and the best in the Division I era came to an end on Friday night for the High Point University men's basketball team as the Panthers, one of the final six undefeated teams in the country, faced off against fellow undefeated No.",
+     "sources": [
+      {
+       "name": "High Point athletics",
+       "url": "https://highpointpanthers.com/news/2026/12/18/mens-basketball-hpu-falls-at-no-5-lsu.aspx"
+      }
+     ],
+     "image": "https://highpointpanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/KY1_8008.JPG",
+     "published": "2026-12-19T04:05:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -135,7 +149,7 @@
    "team": "High Point Panthers",
    "abbr": "HPU",
    "w": 13,
-   "l": 0,
+   "l": 1,
    "me": true
   },
   {
@@ -333,8 +347,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Fri, Dec 18",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "74-113"
   },
   {
    "wk": "15",
@@ -343,7 +357,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -497,35 +512,31 @@
   }
  ],
  "scouting": {
-  "title": "LSU Tigers",
+  "title": "Loyola Maryland Greyhounds",
   "facts": [
    [
     "Game",
-    "Fri, Dec 18 · 8:00 PM ET · Pete Maravich Assembly Center"
+    "Mon, Dec 21 · 7:00 PM ET · Qubein Center"
    ],
    [
     "Record",
-    "11-0 · T-1st in SEC by overall record"
-   ],
-   [
-    "Ranking",
-    "No. 5 in the AP Top 25"
+    "4-8 · 8th in Patriot by overall record"
    ],
    [
     "Last game",
-    "W 76-63 vs. Houston"
+    "L 60-68 vs. Fairleigh Dickinson"
    ],
    [
     "Streak",
-    "W11"
+    "L1"
    ],
    [
     "Offense",
-    "89.4 points per game (14th of 365)"
+    "64.2 points per game (348th of 365)"
    ],
    [
     "Defense",
-    "69.5 points allowed per game (116th of 365)"
+    "71.5 points allowed per game (172nd of 365)"
    ]
   ],
   "keys": [],
@@ -538,27 +549,27 @@
  },
  "teamStats": [
   {
-   "v": "83.5",
+   "v": "82.8",
    "k": "Points per game",
-   "rank": 67,
+   "rank": 89,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1085 points in 13 games"
+   "d": "1159 points in 14 games"
   },
   {
-   "v": "62.3",
+   "v": "65.9",
    "k": "Points allowed per game",
-   "rank": 16,
+   "rank": 52,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "810 allowed"
+   "d": "923 allowed"
   },
   {
-   "v": "+275",
+   "v": "+236",
    "k": "Point differential",
-   "rank": 6,
+   "rank": 23,
    "of": 365,
    "tie": false,
    "lowIsGood": false

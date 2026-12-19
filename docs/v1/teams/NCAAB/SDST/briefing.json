@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T01:34:31Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
+ "updated": "2026-12-19T07:27:41Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "SDST",
   "name": "South Dakota State Jackrabbits",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-4",
+ "record": "10-4",
  "divisionPlace": "1st in Summit by overall record",
- "streak": "W4",
+ "streak": "W5",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Eastern Kentucky",
-  "opponentRecord": "6-6",
-  "home": false,
-  "kickoffISO": "2026-12-19T00:00:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Baptist Health Arena",
+  "week": "Game 15",
+  "opponent": "Green Bay",
+  "opponentRecord": "6-7",
+  "home": true,
+  "kickoffISO": "2026-12-22T01:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "8:00 PM ET",
+  "venue": "First Bank & Trust Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 93-39 vs. Buena Vista",
-     "body": "South Dakota State beat Buena Vista 93-39 at home (Mon, Dec 14). That puts them at 9-4, 1st in Summit by overall record.",
+     "tag": "new",
+     "title": "Win, 69-62 at Eastern Kentucky",
+     "body": "South Dakota State beat Eastern Kentucky 69-62 on the road (Fri, Dec 18). That puts them at 10-4, 1st in Summit by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Eastern Kentucky",
-     "body": "Game 14: at Eastern Kentucky (6-6), Fri, Dec 18 at 7:00 PM ET, Baptist Health Arena.",
+     "title": "Up next: vs. Green Bay",
+     "body": "Game 15: vs. Green Bay (6-7), Mon, Dec 21 at 8:00 PM ET, First Bank & Trust Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "TOUGH PLAY CARRIES JACKS TO WIN OVER COLONELS",
+     "body": "RICHMOND, Ky. – South Dakota State held off a stingy Eastern Kentucky squad on Friday, Dec. 18, to claim a 69-62 non-conference victory inside Baptist Health Arena.",
+     "sources": [
+      {
+       "name": "South Dakota State athletics",
+       "url": "https://gojacks.com/news/2026/12/18/mens-basketball-tough-play-carries-jacks-to-win-over-colonels"
+      }
+     ],
+     "image": "https://gojacks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/trey.jpg",
+     "published": "2026-12-19T02:34:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -134,7 +148,7 @@
   {
    "team": "South Dakota State Jackrabbits",
    "abbr": "SDST",
-   "w": 9,
+   "w": 10,
    "l": 4,
    "me": true
   },
@@ -326,8 +340,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Fri, Dec 18",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "69-62"
   },
   {
    "wk": "15",
@@ -336,7 +350,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Mon, Dec 21",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -481,31 +496,31 @@
   }
  ],
  "scouting": {
-  "title": "Eastern Kentucky Colonels",
+  "title": "Green Bay Phoenix",
   "facts": [
    [
     "Game",
-    "Fri, Dec 18 · 7:00 PM ET · Baptist Health Arena"
+    "Mon, Dec 21 · 8:00 PM ET · First Bank & Trust Arena"
    ],
    [
     "Record",
-    "6-6 · T-5th in UAC by overall record"
+    "6-7 · T-5th in Horizon (1-1 conference)"
    ],
    [
     "Last game",
-    "W 105-103 vs. Lipscomb"
+    "L 80-87 at North Dakota"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "84.8 points per game (48th of 365)"
+    "73.5 points per game (260th of 365)"
    ],
    [
     "Defense",
-    "77.4 points allowed per game (285th of 365)"
+    "73.2 points allowed per game (204th of 365)"
    ]
   ],
   "keys": [],
@@ -518,29 +533,29 @@
  },
  "teamStats": [
   {
-   "v": "81.6",
+   "v": "80.7",
    "k": "Points per game",
-   "rank": 114,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "1061 points in 13 games"
-  },
-  {
-   "v": "69.8",
-   "k": "Points allowed per game",
    "rank": 129,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "907 allowed"
+   "lowIsGood": false,
+   "d": "1130 points in 14 games"
   },
   {
-   "v": "+154",
-   "k": "Point differential",
-   "rank": 79,
+   "v": "69.2",
+   "k": "Points allowed per game",
+   "rank": 110,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "969 allowed"
+  },
+  {
+   "v": "+161",
+   "k": "Point differential",
+   "rank": 73,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

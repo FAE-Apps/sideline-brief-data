@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T01:34:31Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
+ "updated": "2026-12-19T07:27:41Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "GAST",
   "name": "Georgia State Panthers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-8",
+ "record": "5-9",
  "divisionPlace": "T-5th in Sun Belt (1-1 conference)",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Pittsburgh",
-  "opponentRecord": "11-1",
-  "home": false,
-  "kickoffISO": "2026-12-19T00:00:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Petersen Events Center",
+  "week": "Game 15",
+  "opponent": "Coastal Georgia",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-22T18:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "1:00 PM ET",
+  "venue": "GSU Convocation Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 66-71 at James Madison",
-     "body": "Georgia State lost to James Madison 66-71 on the road (Wed, Dec 16). That puts them at 5-8, T-5th in Sun Belt (1-1 conference).",
+     "tag": "new",
+     "title": "Loss, 70-77 at Pittsburgh",
+     "body": "Georgia State lost to Pittsburgh 70-77 on the road (Fri, Dec 18). That puts them at 5-9, T-5th in Sun Belt (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Pittsburgh",
-     "body": "Game 14: at Pittsburgh (11-1), Fri, Dec 18 at 7:00 PM ET, Petersen Events Center.",
+     "title": "Up next: vs. Coastal Georgia",
+     "body": "Game 15: vs. Coastal Georgia, Tue, Dec 22 at 1:00 PM ET, GSU Convocation Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Meyer Leads Panthers with 32 Points at Pittsburgh",
+     "body": "From the Georgia State athletics site · Fri, Dec 18.",
+     "sources": [
+      {
+       "name": "Georgia State athletics",
+       "url": "https://georgiastatesports.com/news/2026/12/18/mens-basketball-meyer-scores-32-points-in-georgia-states-77-70-loss-to-pittsburgh.aspx"
+      }
+     ],
+     "image": "https://georgiastatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/DSC00737.jpeg",
+     "published": "2026-12-19T02:03:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -354,8 +368,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Fri, Dec 18",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "70-77"
   },
   {
    "wk": "15",
@@ -364,7 +378,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -501,65 +516,30 @@
    "date": "Fri, Feb 26"
   }
  ],
- "scouting": {
-  "title": "Pittsburgh Panthers",
-  "facts": [
-   [
-    "Game",
-    "Fri, Dec 18 · 7:00 PM ET · Petersen Events Center"
-   ],
-   [
-    "Record",
-    "11-1 · T-2nd in ACC (0-0 conference)"
-   ],
-   [
-    "Last game",
-    "W 93-67 vs. Drexel"
-   ],
-   [
-    "Streak",
-    "W1"
-   ],
-   [
-    "Offense",
-    "80.3 points per game (131st of 365)"
-   ],
-   [
-    "Defense",
-    "67.0 points allowed per game (65th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "79.5",
+   "v": "78.8",
    "k": "Points per game",
-   "rank": 148,
+   "rank": 154,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1033 points in 13 games"
+   "d": "1103 points in 14 games"
   },
   {
-   "v": "74.8",
+   "v": "74.9",
    "k": "Points allowed per game",
-   "rank": 238,
+   "rank": 241,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "972 allowed"
+   "d": "1049 allowed"
   },
   {
-   "v": "+61",
+   "v": "+54",
    "k": "Point differential",
-   "rank": 187,
+   "rank": 197,
    "of": 365,
    "tie": true,
    "lowIsGood": false

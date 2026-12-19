@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T01:34:31Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
+ "updated": "2026-12-19T07:27:41Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "WM",
   "name": "William & Mary Tribe",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-5",
+ "record": "8-5",
  "divisionPlace": "T-4th in CAA by overall record",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Richmond",
-  "opponentRecord": "8-4",
-  "home": false,
-  "kickoffISO": "2026-12-19T00:00:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Robins Center",
+  "week": "Game 14",
+  "opponent": "Coastal Carolina",
+  "opponentRecord": "7-6",
+  "home": true,
+  "kickoffISO": "2026-12-22T17:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "12:00 PM ET",
+  "venue": "Kaplan Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 69-84 at Delaware",
-     "body": "William & Mary lost to Delaware 69-84 on the road (Thu, Dec 10). That puts them at 7-5, T-4th in CAA by overall record.",
+     "tag": "new",
+     "title": "Win, 96-87 at Richmond",
+     "body": "William & Mary beat Richmond 96-87 on the road (Fri, Dec 18). That puts them at 8-5, T-4th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Richmond",
-     "body": "Game 13: at Richmond (8-4), Fri, Dec 18 at 7:00 PM ET, Robins Center.",
+     "title": "Up next: vs. Coastal Carolina",
+     "body": "Game 14: vs. Coastal Carolina (7-6), Tue, Dec 22 at 12:00 PM ET, Kaplan Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "William & Mary Bests Richmond in Overtime Thriller, 96-87",
+     "body": "RICHMOND, Va. - Josh Baldwin came up with the pivotal game-tying lay-up with 1.9 seconds remaining in regulation to send William & Mary past Richmond in overtime, 96-87, in a Friday night thriller.",
+     "sources": [
+      {
+       "name": "William & Mary athletics",
+       "url": "https://tribeathletics.com/news/2026/12/18/mens-basketball-william-mary-bests-richmond-in-overtime-thriller-96-87.aspx"
+      }
+     ],
+     "image": "https://tribeathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_hl&image_path=/images/2026/12/18/_F0A4258.jpg",
+     "published": "2026-12-19T04:24:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://tribeathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_hl&image_path=/images/2026/12/1/2E8A5500.JPG",
      "published": "2026-12-02T03:21:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men’s Basketball Returns to Kaplan Arena to Host Winston-Salem State on Tuesday",
-     "body": "WILLIAMSBURG, Va. (Nov. 30, 2026)- William & Mary (6-3, 0-0 CAA) will return home after a three-game road swing to host Division II opponent Winston-Salem State (2-4, 0-2 CIAA) on Tuesday night at 7 p.m.",
-     "sources": [
-      {
-       "name": "William & Mary athletics",
-       "url": "https://tribeathletics.com/news/2026/11/30/mens-basketball-mens-basketball-returns-to-kaplan-arena-to-host-winston-salem-state-on-tuesday.aspx"
-      }
-     ],
-     "image": "https://tribeathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_hl&image_path=/images/2026/11/30/26_JMU_038.jpg",
-     "published": "2026-11-30T21:20:00Z"
     }
    ]
   }
@@ -197,9 +197,16 @@
   {
    "team": "Charleston Cougars",
    "abbr": "COFC",
-   "w": 7,
+   "w": 8,
    "l": 5,
    "me": false
+  },
+  {
+   "team": "William & Mary Tribe",
+   "abbr": "WM",
+   "w": 8,
+   "l": 5,
+   "me": true
   },
   {
    "team": "North Carolina A&T Aggies",
@@ -209,17 +216,17 @@
    "me": false
   },
   {
-   "team": "William & Mary Tribe",
-   "abbr": "WM",
-   "w": 7,
-   "l": 5,
-   "me": true
-  },
-  {
    "team": "Elon Phoenix",
    "abbr": "ELON",
    "w": 6,
    "l": 6,
+   "me": false
+  },
+  {
+   "team": "Campbell Fighting Camels",
+   "abbr": "CAM",
+   "w": 6,
+   "l": 7,
    "me": false
   },
   {
@@ -232,13 +239,6 @@
   {
    "team": "Northeastern Huskies",
    "abbr": "NE",
-   "w": 5,
-   "l": 7,
-   "me": false
-  },
-  {
-   "team": "Campbell Fighting Camels",
-   "abbr": "CAM",
    "w": 5,
    "l": 7,
    "me": false
@@ -393,8 +393,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "96-87"
   },
   {
    "wk": "14",
@@ -403,7 +403,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -552,31 +553,31 @@
   }
  ],
  "scouting": {
-  "title": "Richmond Spiders",
+  "title": "Coastal Carolina Chanticleers",
   "facts": [
    [
     "Game",
-    "Fri, Dec 18 · 7:00 PM ET · Robins Center"
+    "Tue, Dec 22 · 12:00 PM ET · Kaplan Arena"
    ],
    [
     "Record",
-    "8-4 · T-9th in A-10 by overall record"
+    "7-6 · T-1st in Sun Belt (1-0 conference)"
    ],
    [
     "Last game",
-    "W 87-68 vs. Elon"
+    "W 90-77 at Georgia Southern"
    ],
    [
     "Streak",
-    "W1"
+    "W4"
    ],
    [
     "Offense",
-    "82.7 points per game (88th of 365)"
+    "72.2 points per game (282nd of 365)"
    ],
    [
     "Defense",
-    "74.2 points allowed per game (219th of 365)"
+    "71.8 points allowed per game (178th of 365)"
    ]
   ],
   "keys": [],
@@ -589,29 +590,29 @@
  },
  "teamStats": [
   {
-   "v": "82.9",
+   "v": "83.9",
    "k": "Points per game",
-   "rank": 86,
+   "rank": 57,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "995 points in 12 games"
+   "d": "1091 points in 13 games"
   },
   {
-   "v": "79.2",
+   "v": "79.8",
    "k": "Points allowed per game",
-   "rank": 313,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "950 allowed"
-  },
-  {
-   "v": "+45",
-   "k": "Point differential",
-   "rank": 206,
+   "rank": 323,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "1037 allowed"
+  },
+  {
+   "v": "+54",
+   "k": "Point differential",
+   "rank": 197,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

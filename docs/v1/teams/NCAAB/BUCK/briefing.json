@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T01:34:31Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
+ "updated": "2026-12-19T07:27:41Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "BUCK",
   "name": "Bucknell Bison",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-9",
+ "record": "4-9",
  "divisionPlace": "9th in Patriot by overall record",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Immaculata",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-19T00:00:00Z",
-  "dateLabel": "Fri, Dec 18",
+  "week": "Game 14",
+  "opponent": "Hofstra",
+  "opponentRecord": "4-8",
+  "home": false,
+  "kickoffISO": "2026-12-22T00:00:00Z",
+  "dateLabel": "Mon, Dec 21",
   "timeLabel": "7:00 PM ET",
-  "venue": "Sojka Pavilion",
+  "venue": "David S. Mack Sports and Exhibition Complex",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 51-49 at UMBC",
-     "body": "Bucknell beat UMBC 51-49 on the road (Tue, Dec 8). That puts them at 3-9, 9th in Patriot by overall record.",
+     "tag": "new",
+     "title": "Win, 101-45 vs. Immaculata",
+     "body": "Bucknell beat Immaculata 101-45 at home (Fri, Dec 18). That puts them at 4-9, 9th in Patriot by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Immaculata",
-     "body": "Game 13: vs. Immaculata, Fri, Dec 18 at 7:00 PM ET, Sojka Pavilion.",
+     "title": "Up next: at Hofstra",
+     "body": "Game 14: at Hofstra (4-8), Mon, Dec 21 at 7:00 PM ET, David S. Mack Sports and Exhibition Complex.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men's Basketball Rolls to Third Straight Win, 101-45 over Immaculata",
+     "body": "LEWISBURG, Pa. - Bucknell men's basketball forced 31 turnovers and recorded 24 steals in a 101-45 victory over Immaculata Friday evening in Sojka Pavilion. Rocco Lamuno led the Bison with 21 points and Luke Soden recorded a double-double with 10 points and 13 rebounds.",
+     "sources": [
+      {
+       "name": "Bucknell athletics",
+       "url": "https://bucknellbison.com/news/2026/12/18/mens-basketball-defeats-immaculata-101-45"
+      }
+     ],
+     "image": "https://bucknellbison.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/Kennard_Imm.JPG",
+     "published": "2026-12-19T01:57:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://bucknellbison.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/13/Kocagozoglu_Mert11726.JPG",
      "published": "2026-12-01T21:13:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Liggio, Soroa Schaller Earn Bison of Week Honors",
-     "body": "LEWISBURG, Pa. – A pair of basketball newcomers earned Bison of the Week honors on Monday, as freshman Tessa Liggio of the women's team and junior Luca Soroa Schaller of the men's squad were honored after some impressive Thanksgiving-week performances.",
-     "sources": [
-      {
-       "name": "Bucknell athletics",
-       "url": "https://bucknellbison.com/news/2026/11/30/mens-basketball-liggio-soroa-schaller-earn-bison-of-week-honors"
-      }
-     ],
-     "image": "https://bucknellbison.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/SoroaSchaller_Liggio_Bison_Week.jpg",
-     "published": "2026-11-30T21:18:00Z"
     }
    ]
   }
@@ -226,13 +226,13 @@
    "team": "Loyola Maryland Greyhounds",
    "abbr": "LMD",
    "w": 4,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
    "team": "Bucknell Bison",
    "abbr": "BUCK",
-   "w": 3,
+   "w": 4,
    "l": 9,
    "me": true
   },
@@ -372,8 +372,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "101-45"
   },
   {
    "wk": "14",
@@ -382,7 +382,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -532,30 +533,65 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Hofstra Pride",
+  "facts": [
+   [
+    "Game",
+    "Mon, Dec 21 · 7:00 PM ET · David S. Mack Sports and Exhibition Complex"
+   ],
+   [
+    "Record",
+    "4-8 · 11th in CAA by overall record"
+   ],
+   [
+    "Last game",
+    "L 63-66 at Quinnipiac"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "66.4 points per game (334th of 365)"
+   ],
+   [
+    "Defense",
+    "69.4 points allowed per game (117th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "66.5",
+   "v": "69.2",
    "k": "Points per game",
-   "rank": 333,
+   "rank": 316,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "798 points in 12 games"
+   "d": "899 points in 13 games"
   },
   {
-   "v": "79.4",
+   "v": "76.8",
    "k": "Points allowed per game",
-   "rank": 320,
+   "rank": 274,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "953 allowed"
+   "d": "998 allowed"
   },
   {
-   "v": "-155",
+   "v": "-99",
    "k": "Point differential",
-   "rank": 345,
+   "rank": 333,
    "of": 365,
    "tie": false,
    "lowIsGood": false

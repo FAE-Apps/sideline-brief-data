@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T01:34:31Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
+ "updated": "2026-12-19T07:27:41Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "BRAD",
   "name": "Bradley Braves",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-7",
- "divisionPlace": "T-4th in MVC (0-0 conference)",
- "streak": "L2",
+ "record": "4-8",
+ "divisionPlace": "T-6th in MVC (0-1 conference)",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Belmont",
-  "opponentRecord": "8-4",
-  "home": true,
-  "kickoffISO": "2026-12-19T01:00:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Carver Arena",
+  "week": "Game 13",
+  "opponent": "Northern Iowa",
+  "opponentRecord": "5-8",
+  "home": false,
+  "kickoffISO": "2026-12-22T00:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "7:00 PM ET",
+  "venue": "McLeod Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 60-70 vs. Green Bay",
-     "body": "Bradley lost to Green Bay 60-70 at home (Tue, Dec 8). That puts them at 4-7, T-4th in MVC (0-0 conference).",
+     "tag": "new",
+     "title": "Loss, 68-75 vs. Belmont",
+     "body": "Bradley lost to Belmont 68-75 at home (Fri, Dec 18). That puts them at 4-8, T-6th in MVC (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Belmont",
-     "body": "Game 12: vs. Belmont (8-4), Fri, Dec 18 at 8:00 PM ET, Carver Arena.",
+     "title": "Up next: at Northern Iowa",
+     "body": "Game 13: at Northern Iowa (5-8), Mon, Dec 21 at 7:00 PM ET, McLeod Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Alarie and Pavlovic Set Career Highs in Conference Opening Loss",
+     "body": "Timely baskets down the stretch gave the Bruins the edge over the Braves in the conference opener, Friday night. Bradley falls to 4-8 on the year, while Belmont improves to 9-4.",
+     "sources": [
+      {
+       "name": "Bradley athletics",
+       "url": "https://bradleybraves.com/news/2026/12/18/mens-basketball-alarie-and-pavlovic-set-career-highs-in-conference-opening-loss.aspx"
+      }
+     ],
+     "image": "https://bradleybraves.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/26_RecapArticle.jpg",
+     "published": "2026-12-19T05:22:00Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -132,16 +146,23 @@
    "me": false
   },
   {
-   "team": "Drake Bulldogs",
-   "abbr": "DRKE",
+   "team": "Belmont Bruins",
+   "abbr": "BEL",
    "w": 1,
    "l": 0,
    "me": false
   },
   {
-   "team": "Belmont Bruins",
-   "abbr": "BEL",
-   "w": 0,
+   "team": "Southern Illinois Salukis",
+   "abbr": "SIU",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Drake Bulldogs",
+   "abbr": "DRKE",
+   "w": 1,
    "l": 0,
    "me": false
   },
@@ -160,24 +181,10 @@
    "me": false
   },
   {
-   "team": "Southern Illinois Salukis",
-   "abbr": "SIU",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Illinois State Redbirds",
    "abbr": "ILST",
    "w": 0,
    "l": 1,
-   "me": false
-  },
-  {
-   "team": "Northern Iowa Panthers",
-   "abbr": "UNI",
-   "w": 0,
-   "l": 0,
    "me": false
   },
   {
@@ -188,10 +195,17 @@
    "me": false
   },
   {
+   "team": "Northern Iowa Panthers",
+   "abbr": "UNI",
+   "w": 0,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Bradley Braves",
    "abbr": "BRAD",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": true
   }
  ],
@@ -313,8 +327,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Fri, Dec 18",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "68-75"
   },
   {
    "wk": "13",
@@ -323,7 +337,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -472,31 +487,31 @@
   }
  ],
  "scouting": {
-  "title": "Belmont Bruins",
+  "title": "Northern Iowa Panthers",
   "facts": [
    [
     "Game",
-    "Fri, Dec 18 · 8:00 PM ET · Carver Arena"
+    "Mon, Dec 21 · 7:00 PM ET · McLeod Center"
    ],
    [
     "Record",
-    "8-4 · T-4th in MVC (0-0 conference)"
+    "5-8 · T-6th in MVC (0-1 conference)"
    ],
    [
     "Last game",
-    "W 81-74 vs. Charleston"
+    "L 63-66 at Southern Illinois"
    ],
    [
     "Streak",
-    "W3"
+    "L2"
    ],
    [
     "Offense",
-    "71.8 points per game (289th of 365)"
+    "75.3 points per game (223rd of 365)"
    ],
    [
     "Defense",
-    "65.5 points allowed per game (48th of 365)"
+    "78.8 points allowed per game (309th of 365)"
    ]
   ],
   "keys": [],
@@ -509,27 +524,27 @@
  },
  "teamStats": [
   {
-   "v": "62.1",
+   "v": "62.6",
    "k": "Points per game",
-   "rank": 356,
+   "rank": 357,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "683 points in 11 games"
+   "d": "751 points in 12 games"
   },
   {
-   "v": "60.5",
+   "v": "61.7",
    "k": "Points allowed per game",
-   "rank": 7,
+   "rank": 11,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "665 allowed"
+   "d": "740 allowed"
   },
   {
-   "v": "+18",
+   "v": "+11",
    "k": "Point differential",
-   "rank": 228,
+   "rank": 237,
    "of": 365,
    "tie": true,
    "lowIsGood": false

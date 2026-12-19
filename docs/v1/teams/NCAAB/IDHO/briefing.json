@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T01:34:31Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
+ "updated": "2026-12-19T07:27:41Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "IDHO",
   "name": "Idaho Vandals",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-7",
+ "record": "6-7",
  "divisionPlace": "T-8th in Big Sky (0-2 conference)",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Northwest Indian",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-19T02:00:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "9:00 PM ET",
-  "venue": "ICCU Arena",
+  "week": "Game 14",
+  "opponent": "Arizona State",
+  "opponentRecord": "8-3",
+  "home": false,
+  "kickoffISO": "2026-12-24T01:00:00Z",
+  "dateLabel": "Wed, Dec 23",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Desert Financial Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 87-94 at South Dakota State",
-     "body": "Idaho lost to South Dakota State 87-94 on the road (Sat, Dec 12). That puts them at 5-7, T-8th in Big Sky (0-2 conference).",
+     "tag": "new",
+     "title": "Win, 104-52 vs. Northwest Indian",
+     "body": "Idaho beat Northwest Indian 104-52 at home (Fri, Dec 18). That puts them at 6-7, T-8th in Big Sky (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Northwest Indian",
-     "body": "Game 13: vs. Northwest Indian, Fri, Dec 18 at 9:00 PM ET, ICCU Arena.",
+     "title": "Up next: at Arizona State",
+     "body": "Game 14: at Arizona State (8-3), Wed, Dec 23 at 8:00 PM ET, Desert Financial Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -111,15 +111,15 @@
    "me": false
   },
   {
-   "team": "Northern Colorado Bears",
-   "abbr": "UNCO",
+   "team": "Utah Tech Trailblazers",
+   "abbr": "UTU",
    "w": 2,
    "l": 0,
    "me": false
   },
   {
-   "team": "Utah Tech Trailblazers",
-   "abbr": "UTU",
+   "team": "Northern Colorado Bears",
+   "abbr": "UNCO",
    "w": 2,
    "l": 0,
    "me": false
@@ -153,18 +153,18 @@
    "me": false
   },
   {
-   "team": "Montana State Bobcats",
-   "abbr": "MTST",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Idaho Vandals",
    "abbr": "IDHO",
    "w": 0,
    "l": 2,
    "me": true
+  },
+  {
+   "team": "Montana State Bobcats",
+   "abbr": "MTST",
+   "w": 0,
+   "l": 1,
+   "me": false
   },
   {
    "team": "Eastern Washington Eagles",
@@ -309,8 +309,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "104-52"
   },
   {
    "wk": "14",
@@ -319,7 +319,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 23",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -471,30 +472,65 @@
    "date": "Mon, Mar 1"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Arizona State Sun Devils",
+  "facts": [
+   [
+    "Game",
+    "Wed, Dec 23 · 8:00 PM ET · Desert Financial Arena"
+   ],
+   [
+    "Record",
+    "8-3 · 11th in Big 12 by overall record"
+   ],
+   [
+    "Last game",
+    "L 81-83 at Oregon State"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "79.5 points per game (145th of 365)"
+   ],
+   [
+    "Defense",
+    "68.1 points allowed per game (87th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "81.5",
+   "v": "83.2",
    "k": "Points per game",
-   "rank": 116,
+   "rank": 74,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "978 points in 12 games"
+   "d": "1082 points in 13 games"
   },
   {
-   "v": "74.2",
+   "v": "72.5",
    "k": "Points allowed per game",
-   "rank": 219,
+   "rank": 195,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "890 allowed"
+   "d": "942 allowed"
   },
   {
-   "v": "+88",
+   "v": "+140",
    "k": "Point differential",
-   "rank": 150,
+   "rank": 94,
    "of": 365,
    "tie": true,
    "lowIsGood": false

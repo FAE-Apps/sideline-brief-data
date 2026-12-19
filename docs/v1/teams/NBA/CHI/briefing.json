@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T01:34:31Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
+ "updated": "2026-12-19T07:27:41Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "CHI",
   "name": "Chicago Bulls",
@@ -10,16 +10,16 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "11-15",
+ "record": "12-15",
  "divisionPlace": "8th in the Eastern Conference",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 27",
-  "opponent": "Spurs",
-  "opponentRecord": "23-6",
+  "week": "Game 28",
+  "opponent": "Mavericks",
+  "opponentRecord": "15-11",
   "home": false,
-  "kickoffISO": "2026-12-19T01:00:00Z",
-  "dateLabel": "Fri, Dec 18",
+  "kickoffISO": "2026-12-20T01:00:00Z",
+  "dateLabel": "Sat, Dec 19",
   "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 131-96 vs. Jazz",
-     "body": "The Bulls beat the Jazz 131-96 at home (Wed, Dec 16). They are 11-15, 8th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Win, 111-107 at Spurs",
+     "body": "The Bulls beat the Spurs 111-107 on the road (Fri, Dec 18). They are 12-15, 8th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Spurs",
-     "body": "Game 27: at the Spurs (23-6), Fri, Dec 18 at 8:00 PM ET.",
+     "title": "Up next: at Mavericks",
+     "body": "Game 28: at the Mavericks (15-11), Sat, Dec 19 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -59,7 +59,7 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 20,
+   "w": 21,
    "l": 8,
    "me": false
   },
@@ -73,7 +73,7 @@
   {
    "team": "Miami Heat",
    "abbr": "MIA",
-   "w": 17,
+   "w": 18,
    "l": 9,
    "me": false
   },
@@ -87,37 +87,30 @@
   {
    "team": "Detroit Pistons",
    "abbr": "DET",
-   "w": 15,
+   "w": 16,
    "l": 11,
+   "me": false
+  },
+  {
+   "team": "Orlando Magic",
+   "abbr": "ORL",
+   "w": 14,
+   "l": 12,
    "me": false
   },
   {
    "team": "New York Knicks",
    "abbr": "NYK",
    "w": 15,
-   "l": 12,
-   "me": false
-  },
-  {
-   "team": "Orlando Magic",
-   "abbr": "ORL",
-   "w": 13,
-   "l": 12,
+   "l": 13,
    "me": false
   },
   {
    "team": "Chicago Bulls",
    "abbr": "CHI",
-   "w": 11,
+   "w": 12,
    "l": 15,
    "me": true
-  },
-  {
-   "team": "Cleveland Cavaliers",
-   "abbr": "CLE",
-   "w": 11,
-   "l": 16,
-   "me": false
   },
   {
    "team": "Indiana Pacers",
@@ -129,36 +122,43 @@
   {
    "team": "Toronto Raptors",
    "abbr": "TOR",
-   "w": 10,
+   "w": 11,
    "l": 16,
    "me": false
   },
   {
-   "team": "Brooklyn Nets",
-   "abbr": "BKN",
-   "w": 9,
+   "team": "Cleveland Cavaliers",
+   "abbr": "CLE",
+   "w": 11,
    "l": 17,
    "me": false
   },
   {
    "team": "Washington Wizards",
    "abbr": "WAS",
-   "w": 9,
+   "w": 10,
    "l": 18,
    "me": false
   },
   {
    "team": "Charlotte Hornets",
    "abbr": "CHA",
-   "w": 8,
+   "w": 9,
    "l": 17,
+   "me": false
+  },
+  {
+   "team": "Brooklyn Nets",
+   "abbr": "BKN",
+   "w": 9,
+   "l": 18,
    "me": false
   },
   {
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 23,
+   "l": 24,
    "me": false
   }
  ],
@@ -430,8 +430,8 @@
    "label": "Gm 27",
    "labelSpoken": "Game 27",
    "date": "Fri, Dec 18",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "111-107"
   },
   {
    "wk": "28",
@@ -440,7 +440,8 @@
    "label": "Gm 28",
    "labelSpoken": "Game 28",
    "date": "Sat, Dec 19",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "29",
@@ -930,31 +931,31 @@
   }
  ],
  "scouting": {
-  "title": "San Antonio Spurs",
+  "title": "Dallas Mavericks",
   "facts": [
    [
     "Game",
-    "Fri, Dec 18 · 8:00 PM ET"
+    "Sat, Dec 19 · 8:00 PM ET"
    ],
    [
     "Record",
-    "23-6 · 1st in the Western Conference"
+    "15-11 · 7th in the Western Conference"
    ],
    [
     "Last game",
-    "W 106-93 at Raptors"
+    "L 108-111 at 76ers"
    ],
    [
     "Streak",
-    "W3"
+    "L1"
    ],
    [
     "Offense",
-    "115.7 points per game (6th of 30)"
+    "113.2 points per game (14th of 30)"
    ],
    [
     "Defense",
-    "106.0 points allowed per game (2nd of 30)"
+    "111.8 points allowed per game (13th of 30)"
    ]
   ],
   "keys": [],
@@ -967,25 +968,25 @@
  },
  "teamStats": [
   {
-   "v": "115.1",
+   "v": "115.0",
    "k": "Points per game",
    "rank": 9,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2993 points in 26 games"
+   "d": "3104 points in 27 games"
   },
   {
-   "v": "119.0",
+   "v": "118.5",
    "k": "Points allowed per game",
    "rank": 28,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3093 allowed"
+   "d": "3200 allowed"
   },
   {
-   "v": "-100",
+   "v": "-96",
    "k": "Point differential",
    "rank": 22,
    "of": 30,

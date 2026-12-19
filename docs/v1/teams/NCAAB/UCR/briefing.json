@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T01:34:31Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
+ "updated": "2026-12-19T07:27:41Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "UCR",
   "name": "UC Riverside Highlanders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-6",
+ "record": "4-7",
  "divisionPlace": "T-9th in Big West (0-2 conference)",
- "streak": "L3",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Utah Tech",
-  "opponentRecord": "6-6",
-  "home": true,
-  "kickoffISO": "2026-12-19T01:00:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "8:00 PM ET",
-  "venue": "SRC Arena",
+  "week": "Game 12",
+  "opponent": "No. 9 UCLA",
+  "opponentRecord": "10-1",
+  "home": false,
+  "kickoffISO": "2026-12-22T21:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Pauley Pavilion",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 72-90 at California",
-     "body": "UC Riverside lost to California 72-90 on the road (Sat, Dec 12). That puts them at 4-6, T-9th in Big West (0-2 conference).",
+     "tag": "new",
+     "title": "Loss, 93-97 vs. Utah Tech",
+     "body": "UC Riverside lost to Utah Tech 93-97 at home (Fri, Dec 18). That puts them at 4-7, T-9th in Big West (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Utah Tech",
-     "body": "Game 11: vs. Utah Tech (6-6), Fri, Dec 18 at 8:00 PM ET, SRC Arena.",
+     "title": "Up next: at UCLA",
+     "body": "Game 12: at No. 9 UCLA (10-1), Tue, Dec 22 at 4:00 PM ET, Pauley Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "UC Riverside Battles Utah Tech in Hard-Fought 97-93 Overtime Loss",
+     "body": "RIVERSIDE, Calif. – UC Riverside men's basketball battled back from a 13-point second-half deficit to force overtime against Utah Tech on Friday evening before falling 97-93 at SRC Arena.",
+     "sources": [
+      {
+       "name": "UC Riverside athletics",
+       "url": "https://gohighlanders.com/news/2026/12/18/mens-basketball-uc-riverside-battles-utah-tech-in-hard-fought-97-93-overtime-loss"
+      }
+     ],
+     "image": "https://gohighlanders.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/PIC00716.PNG",
+     "published": "2026-12-19T04:45:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -296,8 +310,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Fri, Dec 18",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "93-97"
   },
   {
    "wk": "12",
@@ -306,7 +320,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 22",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -490,19 +505,23 @@
   }
  ],
  "scouting": {
-  "title": "Utah Tech Trailblazers",
+  "title": "UCLA Bruins",
   "facts": [
    [
     "Game",
-    "Fri, Dec 18 · 8:00 PM ET · SRC Arena"
+    "Tue, Dec 22 · 4:00 PM ET · Pauley Pavilion"
    ],
    [
     "Record",
-    "6-6 · T-1st in Big Sky (2-0 conference)"
+    "10-1 · T-1st in Big Ten (2-0 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 9 in the AP Top 25"
    ],
    [
     "Last game",
-    "W 89-78 vs. Denver"
+    "W 91-78 at Washington"
    ],
    [
     "Streak",
@@ -510,11 +529,11 @@
    ],
    [
     "Offense",
-    "83.8 points per game (61st of 365)"
+    "89.3 points per game (15th of 365)"
    ],
    [
     "Defense",
-    "78.8 points allowed per game (309th of 365)"
+    "67.3 points allowed per game (73rd of 365)"
    ]
   ],
   "keys": [],
@@ -527,29 +546,29 @@
  },
  "teamStats": [
   {
-   "v": "76.8",
+   "v": "78.3",
    "k": "Points per game",
-   "rank": 195,
+   "rank": 162,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "768 points in 10 games"
+   "d": "861 points in 11 games"
   },
   {
-   "v": "70.9",
+   "v": "73.3",
    "k": "Points allowed per game",
-   "rank": 158,
+   "rank": 208,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "709 allowed"
+   "d": "806 allowed"
   },
   {
-   "v": "+59",
+   "v": "+55",
    "k": "Point differential",
-   "rank": 190,
+   "rank": 196,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

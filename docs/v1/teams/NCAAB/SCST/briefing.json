@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T01:34:31Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
+ "updated": "2026-12-19T07:27:41Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "SCST",
   "name": "South Carolina State Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-8",
- "divisionPlace": "T-3rd in MEAC by overall record",
- "streak": "L2",
+ "record": "4-9",
+ "divisionPlace": "5th in MEAC by overall record",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Wichita State",
+  "week": "Game 14",
+  "opponent": "No. 22 West Virginia",
   "opponentRecord": "10-2",
   "home": false,
-  "kickoffISO": "2026-12-19T00:30:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "7:30 PM ET",
-  "venue": "Charles Koch Arena",
+  "kickoffISO": "2026-12-22T00:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "7:00 PM ET",
+  "venue": "WVU Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 63-74 at Chattanooga",
-     "body": "South Carolina State lost to Chattanooga 63-74 on the road (Wed, Dec 16). That puts them at 4-8, T-3rd in MEAC by overall record.",
+     "tag": "new",
+     "title": "Loss, 65-91 at Wichita State",
+     "body": "South Carolina State lost to Wichita State 65-91 on the road (Fri, Dec 18). That puts them at 4-9, 5th in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Wichita State",
-     "body": "Game 13: at Wichita State (10-2), Fri, Dec 18 at 7:30 PM ET, Charles Koch Arena.",
+     "title": "Up next: at West Virginia",
+     "body": "Game 14: at No. 22 West Virginia (10-2), Mon, Dec 21 at 7:00 PM ET, WVU Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -139,18 +139,18 @@
    "me": false
   },
   {
+   "team": "Norfolk State Spartans",
+   "abbr": "NORF",
+   "w": 5,
+   "l": 11,
+   "me": false
+  },
+  {
    "team": "South Carolina State Bulldogs",
    "abbr": "SCST",
    "w": 4,
-   "l": 8,
+   "l": 9,
    "me": true
-  },
-  {
-   "team": "Norfolk State Spartans",
-   "abbr": "NORF",
-   "w": 4,
-   "l": 11,
-   "me": false
   },
   {
    "team": "North Carolina Central Eagles",
@@ -302,8 +302,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "65-91"
   },
   {
    "wk": "14",
@@ -312,7 +312,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -460,31 +461,35 @@
   }
  ],
  "scouting": {
-  "title": "Wichita State Shockers",
+  "title": "West Virginia Mountaineers",
   "facts": [
    [
     "Game",
-    "Fri, Dec 18 · 7:30 PM ET · Charles Koch Arena"
+    "Mon, Dec 21 · 7:00 PM ET · WVU Coliseum"
    ],
    [
     "Record",
-    "10-2 · 2nd in American by overall record"
+    "10-2 · T-3rd in Big 12 by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 22 in the AP Top 25"
    ],
    [
     "Last game",
-    "W 102-65 vs. Cameron"
+    "W 82-65 vs. Northern Arizona"
    ],
    [
     "Streak",
-    "W1"
+    "W6"
    ],
    [
     "Offense",
-    "86.9 points per game (32nd of 365)"
+    "81.2 points per game (122nd of 365)"
    ],
    [
     "Defense",
-    "70.3 points allowed per game (146th of 365)"
+    "61.3 points allowed per game (8th of 365)"
    ]
   ],
   "keys": [],
@@ -497,29 +502,29 @@
  },
  "teamStats": [
   {
-   "v": "69.4",
+   "v": "69.1",
    "k": "Points per game",
-   "rank": 313,
+   "rank": 318,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "833 points in 12 games"
+   "d": "898 points in 13 games"
   },
   {
-   "v": "74.3",
+   "v": "75.6",
    "k": "Points allowed per game",
-   "rank": 224,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "892 allowed"
-  },
-  {
-   "v": "-59",
-   "k": "Point differential",
-   "rank": 311,
+   "rank": 252,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "983 allowed"
+  },
+  {
+   "v": "-85",
+   "k": "Point differential",
+   "rank": 322,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

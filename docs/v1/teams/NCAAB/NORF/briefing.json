@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T01:34:31Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
+ "updated": "2026-12-19T07:27:41Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "NORF",
   "name": "Norfolk State Spartans",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-11",
- "divisionPlace": "5th in MEAC by overall record",
- "streak": "L2",
+ "record": "5-11",
+ "divisionPlace": "4th in MEAC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Virginia-Lynchburg",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-19T00:00:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Joseph G. Echols Hall",
+  "week": "Game 17",
+  "opponent": "Drexel",
+  "opponentRecord": "5-6",
+  "home": false,
+  "kickoffISO": "2026-12-22T23:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Daskalakis Athletic Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 77-89 at Columbia",
-     "body": "Norfolk State lost to Columbia 77-89 on the road (Wed, Dec 16). That puts them at 4-11, 5th in MEAC by overall record.",
+     "tag": "new",
+     "title": "Win, 124-72 vs. Virginia-Lynchburg",
+     "body": "Norfolk State beat Virginia-Lynchburg 124-72 at home (Fri, Dec 18). That puts them at 5-11, 4th in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Virginia-Lynchburg",
-     "body": "Game 16: vs. Virginia-Lynchburg, Fri, Dec 18 at 7:00 PM ET, Joseph G. Echols Hall.",
+     "title": "Up next: at Drexel",
+     "body": "Game 17: at Drexel (5-6), Tue, Dec 22 at 6:00 PM ET, Daskalakis Athletic Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Norfolk State Men’s Basketball’s Laster Finishes with a Triple-Double in 124-72 Win Over Virginia-Lynchburg",
+     "body": "NORFOLK, Va – Bahsil Laster recorded a triple-double with 24 points, 13 assists, and 12 rebounds as the Norfolk State men's basketball team (5-11) cruised to a 124-72 victory over Virginia-Lynchburg (0-18) on Friday night at Joseph G. Echols Memorial Hall.",
+     "sources": [
+      {
+       "name": "Norfolk State athletics",
+       "url": "https://nsuspartans.com/news/2026/12/18/norfolk-state-mens-basketballs-laster-finishes-with-a-triple-double-in-124-72-win-over-virginia-lynchburg.aspx"
+      }
+     ],
+     "image": "https://nsuspartans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/Bahsil_vs._VUL.png",
+     "published": "2026-12-19T03:36:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -181,18 +195,18 @@
    "me": false
   },
   {
+   "team": "Norfolk State Spartans",
+   "abbr": "NORF",
+   "w": 5,
+   "l": 11,
+   "me": true
+  },
+  {
    "team": "South Carolina State Bulldogs",
    "abbr": "SCST",
    "w": 4,
-   "l": 8,
+   "l": 9,
    "me": false
-  },
-  {
-   "team": "Norfolk State Spartans",
-   "abbr": "NORF",
-   "w": 4,
-   "l": 11,
-   "me": true
   },
   {
    "team": "North Carolina Central Eagles",
@@ -374,8 +388,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Fri, Dec 18",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "124-72"
   },
   {
    "wk": "17",
@@ -384,7 +398,8 @@
    "label": "Gm 17",
    "labelSpoken": "Game 17",
    "date": "Tue, Dec 22",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "18",
@@ -522,32 +537,67 @@
    "time": "8:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Drexel Dragons",
+  "facts": [
+   [
+    "Game",
+    "Tue, Dec 22 · 6:00 PM ET · Daskalakis Athletic Center"
+   ],
+   [
+    "Record",
+    "5-6 · 9th in CAA by overall record"
+   ],
+   [
+    "Last game",
+    "L 67-93 at Pittsburgh"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "66.7 points per game (330th of 365)"
+   ],
+   [
+    "Defense",
+    "71.6 points allowed per game (175th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "68.1",
+   "v": "71.6",
    "k": "Points per game",
-   "rank": 322,
+   "rank": 291,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1021 points in 15 games"
+   "d": "1145 points in 16 games"
   },
   {
-   "v": "76.9",
+   "v": "76.6",
    "k": "Points allowed per game",
-   "rank": 275,
+   "rank": 268,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1153 allowed"
+   "d": "1225 allowed"
   },
   {
-   "v": "-132",
+   "v": "-80",
    "k": "Point differential",
-   "rank": 340,
+   "rank": 318,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

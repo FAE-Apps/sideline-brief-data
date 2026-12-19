@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T01:34:31Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
+ "updated": "2026-12-19T07:27:41Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 2:27 AM ET",
  "team": {
   "abbr": "CHA",
   "name": "Charlotte Hornets",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "8-17",
- "divisionPlace": "14th in the Eastern Conference",
- "streak": "W3",
+ "record": "9-17",
+ "divisionPlace": "13th in the Eastern Conference",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 26",
-  "opponent": "Thunder",
-  "opponentRecord": "14-12",
+  "week": "Game 27",
+  "opponent": "Trail Blazers",
+  "opponentRecord": "16-11",
   "home": true,
-  "kickoffISO": "2026-12-19T00:00:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-19T23:00:00Z",
+  "dateLabel": "Sat, Dec 19",
+  "timeLabel": "6:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 109-86 vs. Clippers",
-     "body": "The Hornets beat the Clippers 109-86 at home (Wed, Dec 16). They are 8-17, 14th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Win, 121-109 vs. Thunder",
+     "body": "The Hornets beat the Thunder 121-109 at home (Fri, Dec 18). They are 9-17, 13th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Thunder",
-     "body": "Game 26: vs. the Thunder (14-12), Fri, Dec 18 at 7:00 PM ET.",
+     "title": "Up next: vs. Trail Blazers",
+     "body": "Game 27: vs. the Trail Blazers (16-11), Sat, Dec 19 at 6:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -59,7 +59,7 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 20,
+   "w": 21,
    "l": 8,
    "me": false
   },
@@ -73,7 +73,7 @@
   {
    "team": "Miami Heat",
    "abbr": "MIA",
-   "w": 17,
+   "w": 18,
    "l": 9,
    "me": false
   },
@@ -87,36 +87,29 @@
   {
    "team": "Detroit Pistons",
    "abbr": "DET",
-   "w": 15,
+   "w": 16,
    "l": 11,
+   "me": false
+  },
+  {
+   "team": "Orlando Magic",
+   "abbr": "ORL",
+   "w": 14,
+   "l": 12,
    "me": false
   },
   {
    "team": "New York Knicks",
    "abbr": "NYK",
    "w": 15,
-   "l": 12,
-   "me": false
-  },
-  {
-   "team": "Orlando Magic",
-   "abbr": "ORL",
-   "w": 13,
-   "l": 12,
+   "l": 13,
    "me": false
   },
   {
    "team": "Chicago Bulls",
    "abbr": "CHI",
-   "w": 11,
+   "w": 12,
    "l": 15,
-   "me": false
-  },
-  {
-   "team": "Cleveland Cavaliers",
-   "abbr": "CLE",
-   "w": 11,
-   "l": 16,
    "me": false
   },
   {
@@ -129,36 +122,43 @@
   {
    "team": "Toronto Raptors",
    "abbr": "TOR",
-   "w": 10,
+   "w": 11,
    "l": 16,
    "me": false
   },
   {
-   "team": "Brooklyn Nets",
-   "abbr": "BKN",
-   "w": 9,
+   "team": "Cleveland Cavaliers",
+   "abbr": "CLE",
+   "w": 11,
    "l": 17,
    "me": false
   },
   {
    "team": "Washington Wizards",
    "abbr": "WAS",
-   "w": 9,
+   "w": 10,
    "l": 18,
    "me": false
   },
   {
    "team": "Charlotte Hornets",
    "abbr": "CHA",
-   "w": 8,
+   "w": 9,
    "l": 17,
    "me": true
+  },
+  {
+   "team": "Brooklyn Nets",
+   "abbr": "BKN",
+   "w": 9,
+   "l": 18,
+   "me": false
   },
   {
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 23,
+   "l": 24,
    "me": false
   }
  ],
@@ -420,8 +420,8 @@
    "label": "Gm 26",
    "labelSpoken": "Game 26",
    "date": "Fri, Dec 18",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "121-109"
   },
   {
    "wk": "27",
@@ -430,7 +430,8 @@
    "label": "Gm 27",
    "labelSpoken": "Game 27",
    "date": "Sat, Dec 19",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "28",
@@ -929,31 +930,31 @@
   }
  ],
  "scouting": {
-  "title": "Oklahoma City Thunder",
+  "title": "Portland Trail Blazers",
   "facts": [
    [
     "Game",
-    "Fri, Dec 18 · 7:00 PM ET"
+    "Sat, Dec 19 · 6:00 PM ET"
    ],
    [
     "Record",
-    "14-12 · T-9th in the Western Conference"
+    "16-11 · 6th in the Western Conference"
    ],
    [
     "Last game",
-    "W 113-102 vs. Kings"
+    "W 108-100 at Pacers"
    ],
    [
     "Streak",
-    "W3"
+    "W1"
    ],
    [
     "Offense",
-    "113.2 points per game (14th of 30)"
+    "113.6 points per game (12th of 30)"
    ],
    [
     "Defense",
-    "110.3 points allowed per game (10th of 30)"
+    "110.5 points allowed per game (10th of 30)"
    ]
   ],
   "keys": [],
@@ -966,13 +967,13 @@
  },
  "teamStats": [
   {
-   "v": "103.0",
+   "v": "103.7",
    "k": "Points per game",
    "rank": 30,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2574 points in 25 games"
+   "d": "2695 points in 26 games"
   },
   {
    "v": "108.5",
@@ -981,10 +982,10 @@
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2713 allowed"
+   "d": "2822 allowed"
   },
   {
-   "v": "-139",
+   "v": "-127",
    "k": "Point differential",
    "rank": 23,
    "of": 30,
