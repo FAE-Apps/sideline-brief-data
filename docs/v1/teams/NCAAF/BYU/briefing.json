@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T07:27:41Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:27 AM ET",
+ "updated": "2026-12-19T12:32:36Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 7:32 AM ET",
  "team": {
   "abbr": "BYU",
   "name": "BYU Cougars",
@@ -13,15 +13,36 @@
  "record": "11-2",
  "divisionPlace": "3rd in Big 12 (7-2 conference)",
  "streak": "W4",
- "nextGame": null,
+ "nextGame": {
+  "week": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
+  "opponent": "No. 1 Georgia",
+  "opponentRecord": "12-1",
+  "home": false,
+  "kickoffISO": "2027-01-01T21:00:00Z",
+  "dateLabel": "Fri, Jan 1",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Mercedes-Benz Stadium",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
      "tag": "new",
-     "title": "Win, 31-21 vs. Indiana",
+     "title": "Won 31-21 vs. Indiana",
      "body": "BYU beat No. 9 Indiana 31-21 at home (Fri, Dec 18). That puts them at 11-2, 3rd in Big 12 (7-2 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Georgia",
+     "body": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl: vs. No. 1 Georgia (12-1), Fri, Jan 1 at 4:00 PM ET, Mercedes-Benz Stadium.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -294,9 +315,58 @@
    "date": "Fri, Dec 18",
    "result": "W",
    "score": "31-21"
+  },
+  {
+   "wk": "14",
+   "opp": "Georgia",
+   "home": false,
+   "label": "Bowl",
+   "labelSpoken": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
+   "date": "Fri, Jan 1",
+   "time": "4:00 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Georgia Bulldogs",
+  "facts": [
+   [
+    "Game",
+    "Fri, Jan 1 · 4:00 PM ET · Mercedes-Benz Stadium"
+   ],
+   [
+    "Record",
+    "12-1 · 1st in SEC (8-1 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 1 in the Playoff Committee Rankings"
+   ],
+   [
+    "Last game",
+    "W 34-17 vs. Texas"
+   ],
+   [
+    "Streak",
+    "W6"
+   ],
+   [
+    "Offense",
+    "42.2 points per game (2nd of 138)"
+   ],
+   [
+    "Defense",
+    "13.1 points allowed per game (2nd of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "31.6",
