@@ -50,16 +50,18 @@ UA = "SidelineBriefBot/1.0 (+https://fae-apps.github.io/sideline-brief-data/)"
 
 
 def _when(text):
+    """A timezone-aware date (UTC when the feed gives none), or None."""
     if not text:
         return None
+    d = None
     try:
-        return datetime.fromisoformat(text.strip().replace("Z", "+00:00"))
+        d = datetime.fromisoformat(text.strip().replace("Z", "+00:00"))
     except ValueError:
-        pass
-    try:
-        return parsedate_to_datetime(text)
-    except Exception:
-        return None
+        try:
+            d = parsedate_to_datetime(text)
+        except Exception:
+            return None
+    return d.replace(tzinfo=timezone.utc) if d.tzinfo is None else d
 
 
 def fetch(site, now, days=7, limit=4, timeout=20):
@@ -88,7 +90,15 @@ def fetch(site, now, days=7, limit=4, timeout=20):
 
 
 def category(league_sites, abbr, now):
-    """The "Around the team" briefing category, or None when the site has nothing recent."""
+    """The "Around the team" briefing category, or None when the site has nothing recent. Never raises."""
+    try:
+        return _category(league_sites, abbr, now)
+    except Exception as e:  # a bad feed must never stop the briefing build
+        print(f"warning: fan site for {abbr}: {e}")
+        return None
+
+
+def _category(league_sites, abbr, now):
     entry = league_sites.get(abbr)
     if not entry:
         return None
@@ -99,7 +109,7 @@ def category(league_sites, abbr, now):
             "tag": "new" if now - when < timedelta(days=1) else "",
             "kind": "link",
             "title": title,
-            "body": f"From {name}, an independent fan site. Open it to read the full story there.",
+            "body": f"From {name}, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
             "sources": [{"name": name, "url": link}],
             "published": when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         })
