@@ -4971,7 +4971,7 @@
       {
         "id": "fullBrief",
         "title": "The full daily brief",
-        "line": "Story summaries, the in-app reader, the injury report, stats and scouting.",
+        "line": "Story summaries, the in-app reader, the injury report, game leaders, the depth chart, stats and scouting.",
         "leagues": [
           "NFL"
         ]
@@ -4988,7 +4988,7 @@
       {
         "id": "fullBrief",
         "title": "The full daily brief",
-        "line": "Team stats plus scouting for every opponent.",
+        "line": "Headlines from an independent fan site, team stats and scouting for every opponent.",
         "leagues": [
           "NBA"
         ]
@@ -5034,6 +5034,7 @@
     "teamOrder": [
       "standings",
       "playoffs",
+      "depth",
       "stats"
     ],
     "hidden": [],
@@ -5054,7 +5055,7 @@
   "faqV1": [
     {
       "q": "Where does the briefing come from?",
-      "a": "Each team's briefing is built automatically from free public sources, and every item links to where it came from. NFL: nflverse game, injury and stats data (CC BY 4.0) and the team's official news feed, about every 3 hours. NBA: scores and schedules from BALLDONTLIE. College football and basketball: CollegeFootballData.com and CollegeBasketballData.com, plus headlines from each school's official athletics site. NBA and college briefings refresh about every 6 hours."
+      "a": "Each team's briefing is built automatically from free public sources, and every item links to where it came from. NFL: nflverse game, injury and stats data (CC BY 4.0) and the team's official news feed, about every 3 hours. NBA: scores and schedules from BALLDONTLIE. NFL and NBA teams also get headlines from an independent SB Nation fan site; tap one to read it on that site. NFL game leaders and depth charts come from nflverse. College football and basketball: CollegeFootballData.com and CollegeBasketballData.com, plus headlines from each school's official athletics site. NBA and college briefings refresh about every 6 hours."
     },
     {
       "q": "How fresh is it?",
@@ -5098,7 +5099,7 @@
     },
     {
       "q": "Which leagues are covered?",
-      "a": "All 32 NFL teams, all 30 NBA teams, every FBS college football team and every Division I men's college basketball team. College teams get headlines from their school's athletics site where it publishes a news feed. NBA teams don't have team news yet, and NBA and college teams don't have injury reports yet. More leagues will appear as soon as they're ready, without an app update."
+      "a": "All 32 NFL teams, all 30 NBA teams, every FBS college football team and every Division I men's college basketball team. College teams get headlines from their school's athletics site where it publishes a news feed. NBA teams get headlines from an independent fan site rather than the team. NBA and college teams don't have injury reports yet, because no free source licensed for apps publishes them. More leagues will appear as soon as they're ready, without an app update."
     }
   ]
 }

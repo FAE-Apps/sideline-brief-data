@@ -8,6 +8,7 @@ Output: docs/v1/teams/NFL/<ABBR>/briefing.json, served by GitHub Pages.
 Standard library only, so the GitHub Actions job needs no installs.
 """
 import csv
+import fan_sites
 import io
 import html
 import json
@@ -64,6 +65,23 @@ def csv_rows(url):
         with open(os.path.join(cache, url.rsplit("/", 1)[-1]), encoding="utf-8") as f:
             return list(csv.DictReader(f))
     return list(csv.DictReader(io.StringIO(get(url).decode("utf-8"))))
+
+
+def latest_depth_rows(url):
+    """Only each team's newest depth chart from the season file (it holds every daily snapshot)."""
+    cache = os.environ.get("NFL_CACHE")
+    if cache:
+        text = open(os.path.join(cache, url.rsplit("/", 1)[-1]), encoding="utf-8").read()
+    else:
+        text = get(url, timeout=180).decode("utf-8")
+    newest, keep = {}, {}
+    for r in csv.DictReader(io.StringIO(text)):
+        t, dt = r.get("team", ""), r.get("dt", "")
+        if dt > newest.get(t, ""):
+            newest[t], keep[t] = dt, [r]
+        elif dt == newest.get(t):
+            keep[t].append(r)
+    return [r for rows in keep.values() for r in rows]
 
 
 def code(c):
@@ -324,7 +342,75 @@ def fetch_headlines(t):
     return [], None
 
 
-def build_team(s, t, inj, pstats, tstats, headlines):
+def game_leaders(week_rows, game_id, t):
+    """One line each for the team's top passer, rusher and receiver in a game, from nflverse weekly stats."""
+    rows = [r for r in week_rows if r.get("game_id") == game_id and code(r.get("team", "")) == t]
+    if not rows:
+        return None
+    n = lambda r, k: int(num(r.get(k)) or 0)
+    parts = []
+    qb = max(rows, key=lambda r: n(r, "attempts"))
+    if n(qb, "attempts"):
+        line = f"{qb['player_display_name']} {n(qb, 'completions')}/{n(qb, 'attempts')}, {n(qb, 'passing_yards')} yds"
+        if n(qb, "passing_tds"):
+            line += f", {n(qb, 'passing_tds')} TD"
+        if n(qb, "passing_interceptions"):
+            line += f", {n(qb, 'passing_interceptions')} INT"
+        parts.append("Passing: " + line)
+    rb = max(rows, key=lambda r: n(r, "rushing_yards"))
+    if n(rb, "carries"):
+        parts.append(f"Rushing: {rb['player_display_name']} {n(rb, 'carries')} car, {n(rb, 'rushing_yards')} yds"
+                     + (f", {n(rb, 'rushing_tds')} TD" if n(rb, "rushing_tds") else ""))
+    wr = max(rows, key=lambda r: n(r, "receiving_yards"))
+    if n(wr, "receptions"):
+        parts.append(f"Receiving: {wr['player_display_name']} {n(wr, 'receptions')} rec, {n(wr, 'receiving_yards')} yds"
+                     + (f", {n(wr, 'receiving_tds')} TD" if n(wr, "receiving_tds") else ""))
+    return parts or None
+
+
+# Offense and specialists in reading order; defense by front then back.
+DEPTH_ORDER = ["QB", "RB", "FB", "WR", "TE", "LT", "LG", "C", "RG", "RT",
+               "LDE", "LDT", "NT", "RDT", "RDE", "LOLB", "SLB", "WLB", "MLB", "LILB", "RILB", "ROLB",
+               "LCB", "NB", "RCB", "SS", "FS", "PK", "P", "LS", "H", "KR", "PR"]
+DEPTH_GROUP = {**{p: "Offense" for p in DEPTH_ORDER[:10]}, **{p: "Special teams" for p in ["PK", "P", "LS", "H", "KR", "PR"]}}
+
+
+def depth_chart(depth_rows, t):
+    """The team's latest depth chart: per position, the starters (one per slot) and the next man up."""
+    mine = [r for r in depth_rows if code(r.get("team", "")) == t]
+    if not mine:
+        return None
+    latest = max(r["dt"] for r in mine)
+    mine = [r for r in mine if r["dt"] == latest]
+    slots = {}
+    for r in mine:
+        try:
+            key = (r["pos_abb"], int(r["pos_slot"]))
+            slots.setdefault(key, []).append((int(r["pos_rank"]), r["player_name"]))
+        except (KeyError, ValueError):
+            continue
+    rows = []
+    for pos in sorted({p for p, _ in slots}, key=lambda p: DEPTH_ORDER.index(p) if p in DEPTH_ORDER else 99):
+        lists = [sorted(v) for (p, _), v in sorted(slots.items()) if p == pos]
+        starters, backups = [], []
+        for lst in lists:
+            names = [nm for _, nm in lst]
+            if names and names[0] not in starters:
+                starters.append(names[0])
+            for nm in names[1:2]:
+                if nm not in starters and nm not in backups:
+                    backups.append(nm)
+        if starters:
+            rows.append({"group": DEPTH_GROUP.get(pos, "Defense"), "pos": pos,
+                         "starters": starters, "backups": [b for b in backups if b not in starters][:2]})
+    if not rows:
+        return None
+    day = datetime.fromisoformat(latest.replace("Z", "+00:00")).astimezone(ET_TZ)
+    return {"updatedLabel": f"As of {day.strftime('%a, %b %-d')}", "rows": rows,
+            "source": {"name": "nflverse depth charts (CC BY 4.0)", "url": "https://github.com/nflverse/nflverse-data"}}
+
+
+def build_team(s, t, inj, pstats, tstats, headlines, week_rows=(), depth_rows=()):
     row = s.teams[t]
     nick, name = row["team_nick"], row["team_name"]
     games = s.team_games(t)
@@ -526,6 +612,9 @@ def build_team(s, t, inj, pstats, tstats, headlines):
                 f" ({date_label(last['ko']) if last['ko'] else ''}). That puts them at {s.record_text(t)}, "
                 f"{s.division_place(t)}.")
         src = [x for x in (pfr_link(last), NFLVERSE) if x]
+        leaders = game_leaders(week_rows, last.get("game_id"), t)
+        if leaders:
+            body += " " + ". ".join(leaders) + "."
         game_items.append({"tag": "new" if last["ko"] and NOW - last["ko"] < timedelta(days=3) else "",
                            "title": f"{'Won' if r == 'W' else 'Lost' if r == 'L' else 'Tied'} {max(a, b)}-{min(a, b)} {'vs.' if last['home'] == t else 'at'} {s.teams[o]['team_nick']}",
                            "body": body, "sources": src})
@@ -571,6 +660,10 @@ def build_team(s, t, inj, pstats, tstats, headlines):
             break
     if news:
         briefing.append({"category": "Team News", "items": news})
+    if os.environ.get("SKIP_NEWS") != "1":
+        around = fan_sites.category(fan_sites.NFL, t, NOW)
+        if around:
+            briefing.append(around)
 
     weeks_done = max((int(g["week"]) for g in s.reg_done), default=0)
     upd = NOW.astimezone(ET_TZ)
@@ -589,6 +682,7 @@ def build_team(s, t, inj, pstats, tstats, headlines):
         "injuryNote": inj_note,
         "standings": standings,
         "playoffRace": s.playoff_race(t),
+        "depthChart": depth_chart(depth_rows, t),
         "schedule": sched,
         "scouting": scouting,
         "teamStats": team_stats,
@@ -619,6 +713,12 @@ def main():
     inj = optional(f"{REL}/injuries/injuries_{SEASON}.csv")
     pstats = optional(f"{REL}/stats_player/stats_player_reg_{SEASON}.csv")
     tstats = optional(f"{REL}/stats_team/stats_team_reg_{SEASON}.csv")
+    week_rows = optional(f"{REL}/stats_player/stats_player_week_{SEASON}.csv")
+    try:
+        depth_rows = latest_depth_rows(f"{REL}/depth_charts/depth_charts_{SEASON}.csv")
+    except Exception as e:
+        print(f"warning: depth charts: {e}", file=sys.stderr)
+        depth_rows = []
     s = Season(games, teams)
     if not s.games:
         sys.exit(f"no {SEASON} games in schedule")
@@ -628,7 +728,7 @@ def main():
     for t in sorted(teams):
         heads, feed = ([], None) if skip_news else fetch_headlines(t)
         feeds[t] = feed
-        doc = build_team(s, t, inj, pstats, tstats, heads)
+        doc = build_team(s, t, inj, pstats, tstats, heads, week_rows, depth_rows)
         d = os.path.join(OUT, t)
         os.makedirs(d, exist_ok=True)
         new = json.dumps(doc, ensure_ascii=False, indent=1)

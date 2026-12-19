@@ -19,6 +19,7 @@ docs/v1/app-config.json ("teams"). Whether a league shows in the app is still de
 Standard library only. MOCK_DIR=<dir> reads <dir>/<name>.json instead of calling the APIs (tests).
 """
 import html
+import fan_sites
 import json
 import os
 import re
@@ -399,6 +400,10 @@ def build_team(L, t, ranks, poll_name):
     team_news = news_items(L.news.get(t, []), team["short"]) if getattr(L, "news", None) else []
     if team_news:
         briefing.append({"category": "Team News", "items": team_news})
+    if L.code == "NBA" and os.environ.get("SKIP_NEWS") != "1":
+        around = fan_sites.category(fan_sites.NBA, team["abbr"], NOW)
+        if around:
+            briefing.append(around)
 
     upd = NOW.astimezone(ET_TZ)
     return {

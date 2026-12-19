@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["build_more.py", "college_sites.py", ".github/workflows/build-more.yml"]
+    paths: ["build_more.py", "college_sites.py", "fan_sites.py", ".github/workflows/build-more.yml"]
 
 permissions:
   contents: write
