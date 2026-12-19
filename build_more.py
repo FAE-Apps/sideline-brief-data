@@ -377,7 +377,7 @@ def build_team(L, t, ranks, poll_name):
         items.append({
             "tag": "new" if last["start"] and NOW - last["start"] < timedelta(days=2) else "",
             "title": f"{'Won' if r == 'W' else 'Lost' if r == 'L' else 'Tied'} {max(a, b)}-{min(a, b)} {vs(last)} {L.name_of(last, o)}",
-            "body": f"{('The ' + team['short']) if L.pro else team['short']} {verb} {the(ranked(last[o], L.name_of(last, o)))} {a}-{b} {where}{when}. "
+            "body": f"{('The ' + team['short']) if L.pro else team['short']} {verb} {the(ranked(last[o], L.name_of(last, o)))} {max(a, b)}-{min(a, b)} {where}{when}. "
                     f"{'They are' if L.pro else 'That puts them at'} {L.record_text(t)}, {L.place(t)}.",
             "sources": [L.source]})
     if nxt:

@@ -150,6 +150,9 @@ class Season:
     def playoff_race(self, t):
         """Conference race as it stands: the 4 division leaders take seeds 1-4, then everyone else by record.
         Sorted by win percentage only; NFL tiebreakers are not applied, so tied teams are flagged."""
+        reg = [g for g in self.games if g["game_type"] == "REG"]
+        if reg and all(g["done"] for g in reg):
+            return None  # regular season over: the real seeds are set, so don't show an untiebroken guess
         conf = self.teams[t]["team_division"].split()[0]
         teams = [x for x in self.teams if self.teams[x]["team_division"].split()[0] == conf]
         if not any(sum(self.record(x)) for x in teams):
@@ -167,13 +170,14 @@ class Season:
                 tied = (sum(1 for y in div_rows if self.pct(y) == p) > 1
                         or sum(1 for y in leaders if self.pct(y) == p) > 1)
             else:
-                tied = sum(1 for y in order if y not in leaders and self.pct(y) == p) > 1
+                tied = (sum(1 for y in order if y not in leaders and self.pct(y) == p) > 1
+                        or any(self.pct(y) == p for y in self.division(x)[1] if y in leaders))
             r = {"seed": i + 1, "team": self.teams[x]["team_name"], "abbr": x, "w": w, "l": l,
                  "divisionLeader": x in leaders, "tied": tied, "me": x == t}
             if ti:
                 r["t"] = ti
             rows.append(r)
-        return {"conference": conf, "rows": rows,
+        return {"conference": conf, "title": f"{conf} if the season ended today", "rows": rows,
                 "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take "
                         "the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."}
 
@@ -518,7 +522,7 @@ def build_team(s, t, inj, pstats, tstats, headlines):
         o = opp_of(last)
         verb = {"W": "beat", "L": "lost to", "T": "tied"}[r]
         where = "at home" if last["home"] == t else "on the road"
-        body = (f"The {nick} {verb} the {s.teams[o]['team_nick']} {a}-{b} {where} in {week_label(last)}"
+        body = (f"The {nick} {verb} the {s.teams[o]['team_nick']} {max(a, b)}-{min(a, b)} {where} in {week_label(last)}"
                 f" ({date_label(last['ko']) if last['ko'] else ''}). That puts them at {s.record_text(t)}, "
                 f"{s.division_place(t)}.")
         src = [x for x in (pfr_link(last), NFLVERSE) if x]

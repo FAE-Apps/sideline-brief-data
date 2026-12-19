@@ -4946,12 +4946,12 @@
       {
         "id": "fullBrief",
         "title": "The full daily brief",
-        "line": "Story summaries, the in-app reader and stats. NFL teams add injuries and scouting."
+        "line": "Stats and scouting, plus story summaries and the in-app reader where your team publishes news. NFL teams add the injury report."
       },
       {
         "id": "gameDay",
         "title": "Game day on your Lock Screen",
-        "line": "A countdown to the game, then the final, at a glance."
+        "line": "A countdown to the game, then the final score as your phone updates."
       },
       {
         "id": "multipleTeams",
@@ -4964,14 +4964,14 @@
         "line": "Know how the game ended. NFL teams also get injury alerts."
       }
     ],
-    "freeLine": "Next game, scores, standings and headlines stay free.",
+    "freeLine": "Next game, scores, standings and schedule stay free.",
     "onboardingLine": "Try everything free for a week.",
     "preselect": "yearly",
     "featuresV11": [
       {
         "id": "fullBrief",
         "title": "The full daily brief",
-        "line": "Story summaries, the in-app reader, injuries, stats and scouting.",
+        "line": "Story summaries, the in-app reader, the injury report, stats and scouting.",
         "leagues": [
           "NFL"
         ]
@@ -4979,7 +4979,7 @@
       {
         "id": "fullBrief",
         "title": "The full daily brief",
-        "line": "Story summaries from your school's site, the in-app reader and stats.",
+        "line": "Story summaries and the in-app reader where your school publishes news, plus stats and scouting.",
         "leagues": [
           "NCAAF",
           "NCAAB"
@@ -4988,7 +4988,7 @@
       {
         "id": "fullBrief",
         "title": "The full daily brief",
-        "line": "Results, schedule, stats and scouting in one place.",
+        "line": "Team stats plus scouting for every opponent.",
         "leagues": [
           "NBA"
         ]
@@ -4996,7 +4996,7 @@
       {
         "id": "gameDay",
         "title": "Game day on your Lock Screen",
-        "line": "A countdown to the game, then the final, at a glance."
+        "line": "A countdown to the game, then the final score as your phone updates."
       },
       {
         "id": "multipleTeams",
@@ -5014,7 +5014,7 @@
       {
         "id": "alerts",
         "title": "Final-score alerts",
-        "line": "Know how the game ended the moment the briefing updates.",
+        "line": "Know how the game ended when your phone next updates.",
         "leagues": [
           "NBA",
           "NCAAF",
@@ -5022,7 +5022,7 @@
         ]
       }
     ],
-    "teamHeadline": "Everything about {team}, every day.",
+    "teamHeadline": "Your daily brief on {team}.",
     "showsPreview": true
   },
   "home": {
@@ -5045,7 +5045,7 @@
   },
   "review": {
     "minDays": 4,
-    "afterWinOnly": false,
+    "afterWinOnly": true,
     "maxPrompts": 3,
     "spacingDays": 30,
     "afterPurchase": true,
@@ -5078,7 +5078,7 @@
     },
     {
       "q": "What's in Pro, and what does it cost?",
-      "a": "Pro adds the full daily brief (story summaries and the in-app reader and stats, plus the injury report and scouting for NFL teams), game day on your Lock Screen, as many teams as you like, and injury and final-score alerts. It's $2.99 a month or $19.99 a year in the US (local prices vary), with a 1-week free trial. The next game, scores, standings and headlines stay free, and free users get one full brief a week."
+      "a": "Pro adds the full daily brief (stats and scouting, plus story summaries and the in-app reader where your team publishes news, and the injury report for NFL teams), game day on your Lock Screen, as many teams as you like, and final-score alerts (plus injury alerts for NFL teams). It's $2.99 a month or $19.99 a year in the US (local prices vary). Eligible new subscribers get a 1-week free trial: you can cancel anytime in Settings at least 24 hours before it ends, and if notifications are on we'll remind you 2 days before. The next game, scores, standings and schedule stay free, and free users get one full brief a week."
     },
     {
       "q": "How do I cancel or restore Pro?",
