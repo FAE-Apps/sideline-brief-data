@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-18T19:22:44Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 2:22 PM ET",
+ "updated": "2026-12-19T01:34:31Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
  "team": {
   "abbr": "NIA",
   "name": "Niagara Purple Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-6",
+ "record": "5-7",
  "divisionPlace": "T-1st in Metro (2-0 conference)",
- "streak": "W4",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Binghamton",
-  "opponentRecord": "7-5",
-  "home": true,
-  "kickoffISO": "2026-12-18T23:30:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "6:30 PM ET",
-  "venue": "Gallagher Center",
+  "week": "Game 13",
+  "opponent": "Duquesne",
+  "opponentRecord": "8-4",
+  "home": false,
+  "kickoffISO": "2026-12-20T19:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "2:00 PM ET",
+  "venue": "UPMC Cooper Fieldhouse",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 96-70 vs. Mansfield",
-     "body": "Niagara beat Mansfield 96-70 at home (Sun, Dec 13). That puts them at 5-6, T-1st in Metro (2-0 conference).",
+     "tag": "new",
+     "title": "Loss, 82-91 vs. Binghamton",
+     "body": "Niagara lost to Binghamton 82-91 at home (Fri, Dec 18). That puts them at 5-7, T-1st in Metro (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Binghamton",
-     "body": "Game 12: vs. Binghamton (7-5), Fri, Dec 18 at 6:30 PM ET, Gallagher Center.",
+     "title": "Up next: at Duquesne",
+     "body": "Game 13: at Duquesne (8-4), Sun, Dec 20 at 2:00 PM ET, UPMC Cooper Fieldhouse.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -383,8 +383,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Fri, Dec 18",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "82-91"
   },
   {
    "wk": "13",
@@ -393,7 +393,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -555,19 +556,19 @@
   }
  ],
  "scouting": {
-  "title": "Binghamton Bearcats",
+  "title": "Duquesne Dukes",
   "facts": [
    [
     "Game",
-    "Fri, Dec 18 · 6:30 PM ET · Gallagher Center"
+    "Sun, Dec 20 · 2:00 PM ET · UPMC Cooper Fieldhouse"
    ],
    [
     "Record",
-    "7-5 · 1st in Am. East by overall record"
+    "8-4 · T-9th in A-10 by overall record"
    ],
    [
     "Last game",
-    "L 57-74 at Delaware State"
+    "L 68-71 vs. Delaware"
    ],
    [
     "Streak",
@@ -575,11 +576,11 @@
    ],
    [
     "Offense",
-    "69.0 points per game (316th of 365)"
+    "71.9 points per game (288th of 365)"
    ],
    [
     "Defense",
-    "69.2 points allowed per game (113th of 365)"
+    "65.8 points allowed per game (53rd of 365)"
    ]
   ],
   "keys": [],
@@ -592,29 +593,29 @@
  },
  "teamStats": [
   {
-   "v": "72.9",
+   "v": "73.7",
    "k": "Points per game",
-   "rank": 266,
+   "rank": 255,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "802 points in 11 games"
+   "d": "884 points in 12 games"
   },
   {
-   "v": "79.4",
+   "v": "80.3",
    "k": "Points allowed per game",
-   "rank": 319,
+   "rank": 332,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "873 allowed"
+   "d": "964 allowed"
   },
   {
-   "v": "-71",
+   "v": "-80",
    "k": "Point differential",
-   "rank": 315,
+   "rank": 320,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

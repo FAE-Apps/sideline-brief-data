@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-18T19:22:44Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 2:22 PM ET",
+ "updated": "2026-12-19T01:34:31Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
  "team": {
   "abbr": "CHSO",
   "name": "Charleston Southern Buccaneers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-7",
- "divisionPlace": "T-3rd in Big South by overall record",
- "streak": "L1",
+ "record": "7-7",
+ "divisionPlace": "3rd in Big South by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Piedmont",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-18T19:00:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Buccaneer Fieldhouse",
+  "week": "Game 15",
+  "opponent": "IU Indianapolis",
+  "opponentRecord": "7-6",
+  "home": false,
+  "kickoffISO": "2026-12-22T17:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "12:00 PM ET",
+  "venue": "The Jungle",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Loss, 86-91 at North Florida",
-     "body": "Charleston Southern lost to North Florida 86-91 on the road (Wed, Dec 16). That puts them at 6-7, T-3rd in Big South by overall record.",
+     "title": "Win, 102-65 vs. Piedmont",
+     "body": "Charleston Southern beat Piedmont 102-65 at home (Fri, Dec 18). That puts them at 7-7, 3rd in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Piedmont",
-     "body": "Game 14: vs. Piedmont, Fri, Dec 18 at 2:00 PM ET, Buccaneer Fieldhouse.",
+     "title": "Up next: at IU Indianapolis",
+     "body": "Game 15: at IU Indianapolis (7-6), Tue, Dec 22 at 12:00 PM ET, The Jungle.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Deng's Double-Double, Dominant Second Half Propel Buccaneers Past Piedmont",
+     "body": "From the Charleston Southern athletics site · Fri, Dec 18.",
+     "sources": [
+      {
+       "name": "Charleston Southern athletics",
+       "url": "https://csusports.com/news/2026/12/18/mens-basketball-dengs-double-double-dominant-second-half-propel-buccaneers-past-piedmont"
+      }
+     ],
+     "image": "https://csusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/Piedmont_Recap.jpg",
+     "published": "2026-12-18T21:42:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://csusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/2026_11_18_Men_sBasketball_WoffordCollegevsCharlestonSouthern_1709.jpg",
      "published": "2026-11-28T03:08:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "James Madison Uses Second Half Surge to Top Buccaneers on Tuesday",
-     "body": "HARRISONBURG, VA – James Madison defended their home court on Tuesday evening and defeated Charleston Southern by a final score of 82-58 in the teams' final matchup ahead of Thanksgiving.",
-     "sources": [
-      {
-       "name": "Charleston Southern athletics",
-       "url": "https://csusports.com/news/2026/11/24/mens-basketball-james-madison-uses-second-half-surge-to-top-buccaneers-on-tuesday"
-      }
-     ],
-     "image": "https://csusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/2026_11_14_Men_sBasketball__CharlestonSouthernvsUniversityofWestGeorgia_0559.JPG",
-     "published": "2026-11-25T03:30:00Z"
     }
    ]
   }
@@ -188,18 +188,18 @@
    "me": false
   },
   {
+   "team": "Charleston Southern Buccaneers",
+   "abbr": "CHSO",
+   "w": 7,
+   "l": 7,
+   "me": true
+  },
+  {
    "team": "Radford Highlanders",
    "abbr": "RAD",
    "w": 6,
    "l": 7,
    "me": false
-  },
-  {
-   "team": "Charleston Southern Buccaneers",
-   "abbr": "CHSO",
-   "w": 6,
-   "l": 7,
-   "me": true
   },
   {
    "team": "Presbyterian Blue Hose",
@@ -225,7 +225,7 @@
   {
    "team": "Gardner-Webb Runnin' Bulldogs",
    "abbr": "GWEB",
-   "w": 3,
+   "w": 4,
    "l": 9,
    "me": false
   },
@@ -375,8 +375,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Fri, Dec 18",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "102-65"
   },
   {
    "wk": "15",
@@ -385,7 +385,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -538,30 +539,65 @@
    "time": "2:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "IU Indianapolis Jaguars",
+  "facts": [
+   [
+    "Game",
+    "Tue, Dec 22 · 12:00 PM ET · The Jungle"
+   ],
+   [
+    "Record",
+    "7-6 · T-1st in Horizon (2-0 conference)"
+   ],
+   [
+    "Last game",
+    "W 122-61 vs. Judson University"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "81.8 points per game (109th of 365)"
+   ],
+   [
+    "Defense",
+    "76.9 points allowed per game (278th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "77.8",
+   "v": "79.5",
    "k": "Points per game",
-   "rank": 170,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "1011 points in 13 games"
-  },
-  {
-   "v": "75.5",
-   "k": "Points allowed per game",
-   "rank": 252,
+   "rank": 146,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "981 allowed"
+   "lowIsGood": false,
+   "d": "1113 points in 14 games"
   },
   {
-   "v": "+30",
+   "v": "74.7",
+   "k": "Points allowed per game",
+   "rank": 237,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "1046 allowed"
+  },
+  {
+   "v": "+67",
    "k": "Point differential",
-   "rank": 220,
+   "rank": 180,
    "of": 365,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-18T19:22:44Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 2:22 PM ET",
+ "updated": "2026-12-19T01:34:31Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
  "team": {
   "abbr": "LUC",
   "name": "Loyola Chicago Ramblers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
- "divisionPlace": "12th in A-10 by overall record",
- "streak": "W3",
+ "record": "8-4",
+ "divisionPlace": "T-9th in A-10 by overall record",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Florida Atlantic",
-  "opponentRecord": "7-4",
+  "week": "Game 13",
+  "opponent": "Nevada",
+  "opponentRecord": "10-2",
   "home": true,
-  "kickoffISO": "2026-12-18T19:00:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "2:00 PM ET",
+  "kickoffISO": "2026-12-21T01:30:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "8:30 PM ET",
   "venue": "Comerica Center",
   "note": "Neutral site"
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 69-66 vs. IU Indianapolis",
-     "body": "Loyola Chicago beat IU Indianapolis 69-66 at home (Sat, Dec 12). That puts them at 7-4, 12th in A-10 by overall record.",
+     "tag": "new",
+     "title": "Win, 72-50 vs. Florida Atlantic",
+     "body": "Loyola Chicago beat Florida Atlantic 72-50 on a neutral site (Fri, Dec 18). That puts them at 8-4, T-9th in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Florida Atlantic",
-     "body": "Game 12: vs. Florida Atlantic (7-4), Fri, Dec 18 at 2:00 PM ET, Comerica Center.",
+     "title": "Up next: vs. Nevada",
+     "body": "Game 13: vs. Nevada (10-2), Sun, Dec 20 at 8:30 PM ET, Comerica Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Dawson Leads Ramblers vs. FAU, Valentine Tallies 100th Career Win",
+     "body": "FRISCO, Texas – Loyola Chicago's dominant second half against Florida Atlantic snagged head coach Drew Valentine his 100th career win Friday afternoon in the opening game of the Texas Legends College Classic. The Ramblers downed the Owls, 72-50, and were led by Jayden Dawson who dropped a game-high 23 points.",
+     "sources": [
+      {
+       "name": "Loyola Chicago athletics",
+       "url": "https://loyolaramblers.com/news/2026/12/18/mens-basketball-dawson-leads-ramblers-vs-fau-valentine-tallies-100th-career-win.aspx"
+      }
+     ],
+     "image": "https://loyolaramblers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/LUC_-1-2__1_.jpg",
+     "published": "2026-12-18T23:51:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://loyolaramblers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/26_MBB_vsIUIndy_Horizontals-14.jpg",
      "published": "2026-12-13T04:38:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Ramblers Gear Up for Jaguars",
-     "body": "CHICAGO - After picking up a road win, Loyola Chicago looks to carry its momentum to Gentile Arena Saturday night against IU Indy. The Ramblers and Jaguars are set for tip off at 7 p.m. CT.",
-     "sources": [
-      {
-       "name": "Loyola Chicago athletics",
-       "url": "https://loyolaramblers.com/news/2026/12/11/mens-basketball-ramblers-gear-up-for-jaguars.aspx"
-      }
-     ],
-     "image": "https://loyolaramblers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/LUCMBB-12-4-23.jpg",
-     "published": "2026-12-11T21:31:00Z"
     }
    ]
   }
@@ -160,6 +160,13 @@
    "me": false
   },
   {
+   "team": "Loyola Chicago Ramblers",
+   "abbr": "LUC",
+   "w": 8,
+   "l": 4,
+   "me": true
+  },
+  {
    "team": "Saint Louis Billikens",
    "abbr": "SLU",
    "w": 8,
@@ -179,13 +186,6 @@
    "w": 8,
    "l": 4,
    "me": false
-  },
-  {
-   "team": "Loyola Chicago Ramblers",
-   "abbr": "LUC",
-   "w": 7,
-   "l": 4,
-   "me": true
   },
   {
    "team": "La Salle Explorers",
@@ -320,8 +320,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Fri, Dec 18",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "72-50"
   },
   {
    "wk": "13",
@@ -330,7 +330,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
-   "time": "8:30 PM ET"
+   "time": "8:30 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -479,31 +480,31 @@
   }
  ],
  "scouting": {
-  "title": "Florida Atlantic Owls",
+  "title": "Nevada Wolf Pack",
   "facts": [
    [
     "Game",
-    "Fri, Dec 18 · 2:00 PM ET · Comerica Center"
+    "Sun, Dec 20 · 8:30 PM ET · Comerica Center"
    ],
    [
     "Record",
-    "7-4 · 7th in American by overall record"
+    "10-2 · 2nd in Mountain West by overall record"
    ],
    [
     "Last game",
-    "L 71-82 vs. VCU"
+    "W 96-83 vs. Colorado State"
    ],
    [
     "Streak",
-    "L1"
+    "W8"
    ],
    [
     "Offense",
-    "81.7 points per game (111th of 365)"
+    "81.8 points per game (110th of 365)"
    ],
    [
     "Defense",
-    "77.4 points allowed per game (285th of 365)"
+    "68.8 points allowed per game (104th of 365)"
    ]
   ],
   "keys": [],
@@ -516,29 +517,29 @@
  },
  "teamStats": [
   {
-   "v": "74.3",
+   "v": "74.1",
    "k": "Points per game",
-   "rank": 246,
+   "rank": 247,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "817 points in 11 games"
+   "d": "889 points in 12 games"
   },
   {
-   "v": "66.1",
+   "v": "64.8",
    "k": "Points allowed per game",
-   "rank": 54,
+   "rank": 37,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "727 allowed"
+   "d": "777 allowed"
   },
   {
-   "v": "+90",
+   "v": "+112",
    "k": "Point differential",
-   "rank": 146,
+   "rank": 127,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

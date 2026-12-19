@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-18T19:22:44Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 2:22 PM ET",
+ "updated": "2026-12-19T01:34:31Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
  "team": {
   "abbr": "FAU",
   "name": "Florida Atlantic Owls",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
- "divisionPlace": "7th in American by overall record",
- "streak": "L1",
+ "record": "7-5",
+ "divisionPlace": "T-7th in American by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Loyola Chicago",
-  "opponentRecord": "7-4",
-  "home": false,
-  "kickoffISO": "2026-12-18T19:00:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "2:00 PM ET",
+  "week": "Game 13",
+  "opponent": "Colorado State",
+  "opponentRecord": "8-5",
+  "home": true,
+  "kickoffISO": "2026-12-20T23:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "6:00 PM ET",
   "venue": "Comerica Center",
   "note": "Neutral site"
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 71-82 vs. VCU",
-     "body": "Florida Atlantic lost to VCU 71-82 on a neutral site (Sat, Dec 12). That puts them at 7-4, 7th in American by overall record.",
+     "tag": "new",
+     "title": "Loss, 50-72 vs. Loyola Chicago",
+     "body": "Florida Atlantic lost to Loyola Chicago 50-72 on a neutral site (Fri, Dec 18). That puts them at 7-5, T-7th in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Loyola Chicago",
-     "body": "Game 12: vs. Loyola Chicago (7-4), Fri, Dec 18 at 2:00 PM ET, Comerica Center.",
+     "title": "Up next: vs. Colorado State",
+     "body": "Game 13: vs. Colorado State (8-5), Sun, Dec 20 at 6:00 PM ET, Comerica Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Owls Fall in First Game in Frisco",
+     "body": "FRISCO, Texas – Florida Atlantic men's basketball lost to Loyola Chicago on Friday afternoon in the opening game of the Texas Legends College Classic, 72-50, at the Comerica Center.",
+     "sources": [
+      {
+       "name": "Florida Atlantic athletics",
+       "url": "https://fausports.com/news/2026/12/18/owls-fall-in-first-game-in-frisco"
+      }
+     ],
+     "image": "https://fausports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/MBBLoyolaRecap.jpg",
+     "published": "2026-12-18T22:19:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -146,18 +160,18 @@
    "me": false
   },
   {
-   "team": "Florida Atlantic Owls",
-   "abbr": "FAU",
-   "w": 7,
-   "l": 4,
-   "me": true
-  },
-  {
    "team": "Memphis Tigers",
    "abbr": "MEM",
    "w": 7,
    "l": 5,
    "me": false
+  },
+  {
+   "team": "Florida Atlantic Owls",
+   "abbr": "FAU",
+   "w": 7,
+   "l": 5,
+   "me": true
   },
   {
    "team": "Temple Owls",
@@ -313,8 +327,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Fri, Dec 18",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "50-72"
   },
   {
    "wk": "13",
@@ -323,7 +337,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -481,31 +496,31 @@
   }
  ],
  "scouting": {
-  "title": "Loyola Chicago Ramblers",
+  "title": "Colorado State Rams",
   "facts": [
    [
     "Game",
-    "Fri, Dec 18 · 2:00 PM ET · Comerica Center"
+    "Sun, Dec 20 · 6:00 PM ET · Comerica Center"
    ],
    [
     "Record",
-    "7-4 · 12th in A-10 by overall record"
+    "8-5 · 8th in Pac-12 by overall record"
    ],
    [
     "Last game",
-    "W 69-66 vs. IU Indianapolis"
+    "L 83-96 vs. Nevada"
    ],
    [
     "Streak",
-    "W3"
+    "L1"
    ],
    [
     "Offense",
-    "74.3 points per game (246th of 365)"
+    "79.5 points per game (148th of 365)"
    ],
    [
     "Defense",
-    "66.1 points allowed per game (54th of 365)"
+    "78.3 points allowed per game (299th of 365)"
    ]
   ],
   "keys": [],
@@ -518,29 +533,29 @@
  },
  "teamStats": [
   {
-   "v": "81.7",
+   "v": "79.1",
    "k": "Points per game",
-   "rank": 111,
+   "rank": 151,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "899 points in 11 games"
+   "d": "949 points in 12 games"
   },
   {
-   "v": "77.4",
+   "v": "76.9",
    "k": "Points allowed per game",
-   "rank": 285,
+   "rank": 276,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "851 allowed"
+   "d": "923 allowed"
   },
   {
-   "v": "+48",
+   "v": "+26",
    "k": "Point differential",
-   "rank": 203,
+   "rank": 220,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

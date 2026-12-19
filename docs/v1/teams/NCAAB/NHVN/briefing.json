@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-18T19:22:44Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 2:22 PM ET",
+ "updated": "2026-12-19T01:34:31Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
  "team": {
   "abbr": "NHVN",
   "name": "New Haven Chargers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
- "divisionPlace": "T-2nd in NEC by overall record",
- "streak": "L1",
+ "record": "6-7",
+ "divisionPlace": "5th in NEC by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Stony Brook",
+  "week": "Game 14",
+  "opponent": "Boston College",
   "opponentRecord": "9-3",
   "home": false,
-  "kickoffISO": "2026-12-18T23:30:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "6:30 PM ET",
-  "venue": "Stony Brook Arena",
+  "kickoffISO": "2026-12-20T17:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "12:00 PM ET",
+  "venue": "Conte Forum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 60-63 vs. NJIT",
-     "body": "New Haven lost to NJIT 60-63 at home (Wed, Dec 9). That puts them at 6-6, T-2nd in NEC by overall record.",
+     "tag": "new",
+     "title": "Loss, 53-86 at Stony Brook",
+     "body": "New Haven lost to Stony Brook 53-86 on the road (Fri, Dec 18). That puts them at 6-7, 5th in NEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Stony Brook",
-     "body": "Game 13: at Stony Brook (9-3), Fri, Dec 18 at 6:30 PM ET, Stony Brook Arena.",
+     "title": "Up next: at Boston College",
+     "body": "Game 14: at Boston College (9-3), Sun, Dec 20 at 12:00 PM ET, Conte Forum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "New Haven Falls to Stony Brook",
+     "body": "STONY BROOK, N.Y. — New Haven Men's Basketball (6-7) lost 86-53 to Stony Brook (10-3) on Friday night on the road, with the Chargers trailing 44-24 at halftime.",
+     "sources": [
+      {
+       "name": "New Haven athletics",
+       "url": "https://newhavenchargers.com/news/2026/12/18/mens-basketball-new-haven-falls-to-stony-brook.aspx"
+      }
+     ],
+     "image": "https://newhavenchargers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/danny.png",
+     "published": "2026-12-19T01:22:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -110,20 +124,6 @@
      ],
      "image": "https://newhavenchargers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/teshaun.png",
      "published": "2026-12-05T01:59:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Delaware State Outlasts New Haven in Overtime",
-     "body": "DOVER, Del. — New Haven Men's Basketball (5-4) fell 72-68 in overtime on the road at Delaware St. (3-6) Tuesday night after the teams were tied 29-29 at halftime and 59-59 after regulation.",
-     "sources": [
-      {
-       "name": "New Haven athletics",
-       "url": "https://newhavenchargers.com/news/2026/12/1/mens-basketball-delaware-state-outlasts-new-haven-in-overtime.aspx"
-      }
-     ],
-     "image": "https://newhavenchargers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/danny_young_jr.png",
-     "published": "2026-12-02T02:55:00Z"
     }
    ]
   }
@@ -153,18 +153,18 @@
    "me": false
   },
   {
-   "team": "New Haven Chargers",
-   "abbr": "NHVN",
-   "w": 6,
-   "l": 6,
-   "me": true
-  },
-  {
    "team": "Mercyhurst Lakers",
    "abbr": "MERC",
    "w": 7,
    "l": 8,
    "me": false
+  },
+  {
+   "team": "New Haven Chargers",
+   "abbr": "NHVN",
+   "w": 6,
+   "l": 7,
+   "me": true
   },
   {
    "team": "Chicago State Cougars",
@@ -323,8 +323,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "53-86"
   },
   {
    "wk": "14",
@@ -333,7 +333,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 20",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -479,19 +480,19 @@
   }
  ],
  "scouting": {
-  "title": "Stony Brook Seawolves",
+  "title": "Boston College Eagles",
   "facts": [
    [
     "Game",
-    "Fri, Dec 18 · 6:30 PM ET · Stony Brook Arena"
+    "Sun, Dec 20 · 12:00 PM ET · Conte Forum"
    ],
    [
     "Record",
-    "9-3 · 2nd in CAA by overall record"
+    "9-3 · T-2nd in ACC (0-0 conference)"
    ],
    [
     "Last game",
-    "L 76-99 at Ohio State"
+    "L 74-77 vs. George Washington"
    ],
    [
     "Streak",
@@ -499,11 +500,11 @@
    ],
    [
     "Offense",
-    "75.8 points per game (211th of 365)"
+    "72.8 points per game (267th of 365)"
    ],
    [
     "Defense",
-    "59.8 points allowed per game (4th of 365)"
+    "62.2 points allowed per game (14th of 365)"
    ]
   ],
   "keys": [],
@@ -516,27 +517,27 @@
  },
  "teamStats": [
   {
-   "v": "66.7",
+   "v": "65.6",
    "k": "Points per game",
-   "rank": 331,
+   "rank": 339,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "800 points in 12 games"
+   "d": "853 points in 13 games"
   },
   {
-   "v": "63.4",
+   "v": "65.2",
    "k": "Points allowed per game",
-   "rank": 20,
+   "rank": 42,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "761 allowed"
+   "d": "847 allowed"
   },
   {
-   "v": "+39",
+   "v": "+6",
    "k": "Point differential",
-   "rank": 211,
+   "rank": 246,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-18T19:22:44Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 2:22 PM ET",
+ "updated": "2026-12-19T01:34:31Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
  "team": {
   "abbr": "CSU",
   "name": "Colorado State Rams",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-4",
- "divisionPlace": "T-6th in Pac-12 by overall record",
- "streak": "W2",
+ "record": "8-5",
+ "divisionPlace": "8th in Pac-12 by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Nevada",
-  "opponentRecord": "9-2",
+  "week": "Game 14",
+  "opponent": "Florida Atlantic",
+  "opponentRecord": "7-5",
   "home": false,
-  "kickoffISO": "2026-12-18T21:30:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "4:30 PM ET",
+  "kickoffISO": "2026-12-20T23:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "6:00 PM ET",
   "venue": "Comerica Center",
   "note": "Neutral site"
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Win, 88-84 vs. Wyoming",
-     "body": "Colorado State beat Wyoming 88-84 at home (Fri, Dec 11). That puts them at 8-4, T-6th in Pac-12 by overall record.",
+     "tag": "new",
+     "title": "Loss, 83-96 vs. Nevada",
+     "body": "Colorado State lost to Nevada 83-96 on a neutral site (Fri, Dec 18). That puts them at 8-5, 8th in Pac-12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Nevada",
-     "body": "Game 13: vs. Nevada (9-2), Fri, Dec 18 at 4:30 PM ET, Comerica Center.",
+     "title": "Up next: vs. Florida Atlantic",
+     "body": "Game 14: vs. Florida Atlantic (7-5), Sun, Dec 20 at 6:00 PM ET, Comerica Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Rams fall to Nevada in Frisco",
+     "body": "Pascarelli shines with eight 3-pointers",
+     "sources": [
+      {
+       "name": "Colorado State athletics",
+       "url": "https://csurams.com/news/2026/12/18/mens-basketball-rams-fall-to-nevada-in-frisco"
+      }
+     ],
+     "image": "https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/DSC06836.jpg",
+     "published": "2026-12-19T00:00:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -139,13 +153,6 @@
    "me": false
   },
   {
-   "team": "Colorado State Rams",
-   "abbr": "CSU",
-   "w": 8,
-   "l": 4,
-   "me": true
-  },
-  {
    "team": "Fresno State Bulldogs",
    "abbr": "FRES",
    "w": 8,
@@ -158,6 +165,13 @@
    "w": 7,
    "l": 4,
    "me": false
+  },
+  {
+   "team": "Colorado State Rams",
+   "abbr": "CSU",
+   "w": 8,
+   "l": 5,
+   "me": true
   },
   {
    "team": "Washington State Cougars",
@@ -295,8 +309,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "4:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "83-96"
   },
   {
    "wk": "14",
@@ -305,7 +319,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 20",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -454,31 +469,31 @@
   }
  ],
  "scouting": {
-  "title": "Nevada Wolf Pack",
+  "title": "Florida Atlantic Owls",
   "facts": [
    [
     "Game",
-    "Fri, Dec 18 · 4:30 PM ET · Comerica Center"
+    "Sun, Dec 20 · 6:00 PM ET · Comerica Center"
    ],
    [
     "Record",
-    "9-2 · 2nd in Mountain West by overall record"
+    "7-5 · T-7th in American by overall record"
    ],
    [
     "Last game",
-    "W 79-64 vs. Sam Houston"
+    "L 50-72 vs. Loyola Chicago"
    ],
    [
     "Streak",
-    "W7"
+    "L2"
    ],
    [
     "Offense",
-    "80.5 points per game (129th of 365)"
+    "79.1 points per game (151st of 365)"
    ],
    [
     "Defense",
-    "67.5 points allowed per game (75th of 365)"
+    "76.9 points allowed per game (276th of 365)"
    ]
   ],
   "keys": [],
@@ -491,27 +506,27 @@
  },
  "teamStats": [
   {
-   "v": "79.2",
+   "v": "79.5",
    "k": "Points per game",
-   "rank": 150,
+   "rank": 148,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "950 points in 12 games"
+   "d": "1033 points in 13 games"
   },
   {
-   "v": "76.8",
+   "v": "78.3",
    "k": "Points allowed per game",
-   "rank": 275,
+   "rank": 299,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "922 allowed"
+   "d": "1018 allowed"
   },
   {
-   "v": "+28",
+   "v": "+15",
    "k": "Point differential",
-   "rank": 221,
+   "rank": 232,
    "of": 365,
    "tie": true,
    "lowIsGood": false

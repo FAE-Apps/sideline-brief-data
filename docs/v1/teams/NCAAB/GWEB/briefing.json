@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-18T19:22:44Z",
- "updatedLabel": "Fri, Dec 18, 2026 · 2:22 PM ET",
+ "updated": "2026-12-19T01:34:31Z",
+ "updatedLabel": "Fri, Dec 18, 2026 · 8:34 PM ET",
  "team": {
   "abbr": "GWEB",
   "name": "Gardner-Webb Runnin' Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-9",
+ "record": "4-9",
  "divisionPlace": "8th in Big South by overall record",
- "streak": "L3",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Toccoa Falls",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-18T23:00:00Z",
-  "dateLabel": "Fri, Dec 18",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Paul Porter Arena",
+  "week": "Game 14",
+  "opponent": "Georgia",
+  "opponentRecord": "9-3",
+  "home": false,
+  "kickoffISO": "2026-12-20T19:00:00Z",
+  "dateLabel": "Sun, Dec 20",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Stegeman Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Loss, 61-96 at Wake Forest",
-     "body": "Gardner-Webb lost to Wake Forest 61-96 on the road (Tue, Dec 15). That puts them at 3-9, 8th in Big South by overall record.",
+     "tag": "new",
+     "title": "Win, 100-68 vs. Toccoa Falls",
+     "body": "Gardner-Webb beat Toccoa Falls 100-68 at home (Fri, Dec 18). That puts them at 4-9, 8th in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Toccoa Falls",
-     "body": "Game 13: vs. Toccoa Falls, Fri, Dec 18 at 6:00 PM ET, Paul Porter Arena.",
+     "title": "Up next: at Georgia",
+     "body": "Game 14: at Georgia (9-3), Sun, Dec 20 at 2:00 PM ET, Stegeman Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Gardner-Webb Welcomes Toccoa Falls for Christmas Game",
      "body": "BOILING SPRINGS, N.C. — Gardner-Webb returns to Paul Porter Arena on Friday night, welcoming Toccoa Falls College for a 6 p.m. matchup.",
@@ -132,15 +132,15 @@
    "me": false
   },
   {
-   "team": "Radford Highlanders",
-   "abbr": "RAD",
-   "w": 6,
+   "team": "Charleston Southern Buccaneers",
+   "abbr": "CHSO",
+   "w": 7,
    "l": 7,
    "me": false
   },
   {
-   "team": "Charleston Southern Buccaneers",
-   "abbr": "CHSO",
+   "team": "Radford Highlanders",
+   "abbr": "RAD",
    "w": 6,
    "l": 7,
    "me": false
@@ -169,7 +169,7 @@
   {
    "team": "Gardner-Webb Runnin' Bulldogs",
    "abbr": "GWEB",
-   "w": 3,
+   "w": 4,
    "l": 9,
    "me": true
   },
@@ -309,8 +309,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Dec 18",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "100-68"
   },
   {
    "wk": "14",
@@ -319,7 +319,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 20",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -465,32 +466,67 @@
    "time": "2:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Georgia Bulldogs",
+  "facts": [
+   [
+    "Game",
+    "Sun, Dec 20 · 2:00 PM ET · Stegeman Coliseum"
+   ],
+   [
+    "Record",
+    "9-3 · T-8th in SEC by overall record"
+   ],
+   [
+    "Last game",
+    "W 90-71 vs. West Georgia"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "82.7 points per game (88th of 365)"
+   ],
+   [
+    "Defense",
+    "71.5 points allowed per game (173rd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "70.0",
+   "v": "72.3",
    "k": "Points per game",
-   "rank": 304,
+   "rank": 275,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "840 points in 12 games"
+   "d": "940 points in 13 games"
   },
   {
-   "v": "80.2",
+   "v": "79.3",
    "k": "Points allowed per game",
-   "rank": 331,
+   "rank": 319,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "963 allowed"
+   "d": "1031 allowed"
   },
   {
-   "v": "-123",
+   "v": "-91",
    "k": "Point differential",
-   "rank": 339,
+   "rank": 327,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],
