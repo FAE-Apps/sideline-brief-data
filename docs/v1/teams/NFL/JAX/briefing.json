@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T06:59:17Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 1:59 AM ET",
+ "updated": "2026-12-19T09:46:38Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 4:46 AM ET",
  "team": {
   "abbr": "JAX",
   "name": "Jacksonville Jaguars",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "6 Q",
+     "tag": "out",
+     "tagText": "2 OUT",
      "title": "Week 15 injury report",
-     "body": "Questionable or limited: Antonio Johnson (S), Bhayshul Tuten (RB), Dennis Gardeck (LB), Jalen McLeod (LB), Kaevon Merriweather (S), Trevor Lawrence (QB).",
+     "body": "Out: Jalen McLeod (LB), Trevor Lawrence (QB). Questionable or limited: Antonio Johnson (S), Bhayshul Tuten (RB), Kaevon Merriweather (S).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -194,6 +194,22 @@
  ],
  "injuries": [
   {
+   "player": "Jalen McLeod",
+   "pos": "LB",
+   "injury": "Concussion",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Trevor Lawrence",
+   "pos": "QB",
+   "injury": "Concussion",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
+  },
+  {
    "player": "Antonio Johnson",
    "pos": "S",
    "injury": "Shoulder",
@@ -210,36 +226,12 @@
    "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Dennis Gardeck",
-   "pos": "LB",
-   "injury": "Neck",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Jalen McLeod",
-   "pos": "LB",
-   "injury": "Concussion",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
-  },
-  {
    "player": "Kaevon Merriweather",
    "pos": "S",
    "injury": "Foot",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 15 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Trevor Lawrence",
-   "pos": "QB",
-   "injury": "Concussion",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
   }
  ],
  "injuryNote": "From the official Week 15 injury report (via nflverse).",
@@ -445,7 +437,7 @@
    ],
    [
     "Injuries",
-    "Week 15: 0 ruled out"
+    "Week 15: 2 ruled out (Ed Ingram, Marlin Klein)"
    ]
   ],
   "keys": [],

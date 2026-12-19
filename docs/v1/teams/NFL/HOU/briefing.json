@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T06:59:17Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 1:59 AM ET",
+ "updated": "2026-12-19T09:46:38Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 4:46 AM ET",
  "team": {
   "abbr": "HOU",
   "name": "Houston Texans",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "11 Q",
+     "tag": "out",
+     "tagText": "2 OUT",
      "title": "Week 15 injury report",
-     "body": "Questionable or limited: Aireontae Ersery (T), Christian Barmore (DT), Ed Ingram (G), Henry To'oTo'o (LB), Jake Hansen (LB), Logan Hall (DE)….",
+     "body": "Out: Ed Ingram (G), Marlin Klein (TE). Questionable or limited: Aireontae Ersery (T), Christian Barmore (DT), Henry To'oTo'o (LB), Jake Hansen (LB), Logan Hall (DE), Trent Brown (T).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -194,74 +194,58 @@
  ],
  "injuries": [
   {
-   "player": "Aireontae Ersery",
-   "pos": "T",
-   "injury": "Groin",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Christian Barmore",
-   "pos": "DT",
-   "injury": "Knee",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
-  },
-  {
    "player": "Ed Ingram",
    "pos": "G",
    "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
-  },
-  {
-   "player": "Henry To'oTo'o",
-   "pos": "LB",
-   "injury": "Hand",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Jake Hansen",
-   "pos": "LB",
-   "injury": "Back",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Logan Hall",
-   "pos": "DE",
-   "injury": "Knee",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Marlin Klein",
    "pos": "TE",
    "injury": "Concussion",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
   },
   {
-   "player": "Naquan Jones",
+   "player": "Aireontae Ersery",
+   "pos": "T",
+   "injury": "Groin",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 15 report · practice: Full Participation in Practice"
+  },
+  {
+   "player": "Christian Barmore",
    "pos": "DT",
-   "injury": "Hip",
-   "status": "Limited",
+   "injury": "Knee",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Tank Dell",
-   "pos": "WR",
-   "injury": "Shoulder",
-   "status": "Limited",
+   "player": "Henry To'oTo'o",
+   "pos": "LB",
+   "injury": "Hand",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Jake Hansen",
+   "pos": "LB",
+   "injury": "Back",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 15 report · practice: Full Participation in Practice"
+  },
+  {
+   "player": "Logan Hall",
+   "pos": "DE",
+   "injury": "Knee",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 15 report · practice: Limited Participation in Practice"
   },
@@ -269,17 +253,9 @@
    "player": "Trent Brown",
    "pos": "T",
    "injury": "Finger",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Xavier Hutchinson",
-   "pos": "WR",
-   "injury": "Hip",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
+   "note": "Week 15 report · practice: Full Participation in Practice"
   }
  ],
  "injuryNote": "From the official Week 15 injury report (via nflverse).",
@@ -485,7 +461,7 @@
    ],
    [
     "Injuries",
-    "Week 15: 0 ruled out"
+    "Week 15: 2 ruled out (Trevor Lawrence, Jalen McLeod)"
    ]
   ],
   "keys": [],

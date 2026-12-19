@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T06:59:17Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 1:59 AM ET",
+ "updated": "2026-12-19T09:46:38Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 4:46 AM ET",
  "team": {
   "abbr": "IND",
   "name": "Indianapolis Colts",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "4 Q",
+     "tag": "out",
+     "tagText": "3 OUT",
      "title": "Week 15 injury report",
-     "body": "Questionable or limited: Andrew Ogletree (TE), Arden Key (DE), Sauce Gardner (CB), Will Mallory (TE).",
+     "body": "Out: Andrew Ogletree (TE), Arden Key (DE), Will Mallory (TE). Questionable or limited: Johnathan Edwards (CB), Justin Walley (CB), Micheal Clemons (DE), Sauce Gardner (CB).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -197,30 +197,54 @@
    "player": "Andrew Ogletree",
    "pos": "TE",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Arden Key",
    "pos": "DE",
    "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
-  },
-  {
-   "player": "Sauce Gardner",
-   "pos": "CB",
-   "injury": "Neck",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Will Mallory",
    "pos": "TE",
    "injury": "Hamstring",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Johnathan Edwards",
+   "pos": "CB",
+   "injury": "Illness",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Justin Walley",
+   "pos": "CB",
+   "injury": "Hip",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Micheal Clemons",
+   "pos": "DE",
+   "injury": "Toe",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 15 report · practice: Full Participation in Practice"
+  },
+  {
+   "player": "Sauce Gardner",
+   "pos": "CB",
+   "injury": "Neck",
    "status": "Did Not Participate In Practice",
    "cls": "q",
    "note": "Week 15 report"
@@ -429,7 +453,7 @@
    ],
    [
     "Injuries",
-    "Week 15: 0 ruled out"
+    "Week 15: 1 ruled out (Truman Jones)"
    ]
   ],
   "keys": [],

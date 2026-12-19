@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T06:59:17Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 1:59 AM ET",
+ "updated": "2026-12-19T09:46:38Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 4:46 AM ET",
  "team": {
   "abbr": "WAS",
   "name": "Washington Commanders",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "9 Q",
+     "tag": "out",
+     "tagText": "2 OUT",
      "title": "Week 15 injury report",
-     "body": "Questionable or limited: Amik Robertson (CB), Antonio Williams (WR), Charles Omenihu (DE), Colson Yankoff (TE), Dyami Brown (WR), Jordan Magee (LB)….",
+     "body": "Out: Charles Omenihu (DE), Dyami Brown (WR). Questionable or limited: Antonio Williams (WR), Jordan Magee (LB), Sam Cosmi (G).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -110,44 +110,28 @@
  ],
  "injuries": [
   {
-   "player": "Amik Robertson",
-   "pos": "CB",
-   "injury": "Ankle",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Antonio Williams",
-   "pos": "WR",
-   "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
-  },
-  {
    "player": "Charles Omenihu",
    "pos": "DE",
    "injury": "Calf",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
-  },
-  {
-   "player": "Colson Yankoff",
-   "pos": "TE",
-   "injury": "Neck",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Dyami Brown",
    "pos": "WR",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Antonio Williams",
+   "pos": "WR",
+   "injury": "Knee",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 15 report"
+   "note": "Week 15 report · practice: Full Participation in Practice"
   },
   {
    "player": "Jordan Magee",
@@ -158,28 +142,12 @@
    "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "K'Lavon Chaisson",
-   "pos": "LB",
-   "injury": "Knee",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Lucas Patrick",
-   "pos": "C",
-   "injury": "Knee",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
-  },
-  {
    "player": "Sam Cosmi",
    "pos": "G",
    "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 15 report"
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   }
  ],
  "injuryNote": "From the official Week 15 injury report (via nflverse).",
@@ -387,7 +355,7 @@
    ],
    [
     "Injuries",
-    "Week 15: 0 ruled out"
+    "Week 15: 1 ruled out (Billy Bowman Jr.)"
    ]
   ],
   "keys": [],

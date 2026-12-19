@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T06:59:17Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 1:59 AM ET",
+ "updated": "2026-12-19T09:46:38Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 4:46 AM ET",
  "team": {
   "abbr": "TB",
   "name": "Tampa Bay Buccaneers",
@@ -23,7 +23,7 @@
   "timeLabel": "1:00 PM ET",
   "venue": "Raymond James Stadium",
   "line": "TB -6.5 · O/U 42.5",
-  "moneyline": "NO +245 · TB -302"
+  "moneyline": "NO +245 · TB -301"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "6 Q",
+     "tag": "out",
+     "tagText": "3 OUT",
      "title": "Week 15 injury report",
-     "body": "Questionable or limited: Alex Anzalone (LB), Antoine Winfield Jr. (S), Bucky Irving (RB), Chris Godwin Jr. (WR), Justin Skule (T), Tykee Smith (S).",
+     "body": "Out: Antoine Winfield Jr. (S), Bucky Irving (RB), Justin Skule (T). Questionable or limited: Alex Anzalone (LB).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -194,52 +194,36 @@
  ],
  "injuries": [
   {
-   "player": "Alex Anzalone",
-   "pos": "LB",
-   "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
-  },
-  {
    "player": "Antoine Winfield Jr.",
    "pos": "S",
    "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Bucky Irving",
    "pos": "RB",
    "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
-  },
-  {
-   "player": "Chris Godwin Jr.",
-   "pos": "WR",
-   "injury": "Shoulder",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Justin Skule",
    "pos": "T",
    "injury": "Calf",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
   },
   {
-   "player": "Tykee Smith",
-   "pos": "S",
+   "player": "Alex Anzalone",
+   "pos": "LB",
    "injury": "Ankle",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
+   "note": "Week 15 report · practice: Full Participation in Practice"
   }
  ],
  "injuryNote": "From the official Week 15 injury report (via nflverse).",
@@ -425,7 +409,7 @@
    ],
    [
     "Line",
-    "TB -6.5 · O/U 42.5 · NO +245 · TB -302"
+    "TB -6.5 · O/U 42.5 · NO +245 · TB -301"
    ],
    [
     "Last game",
@@ -445,7 +429,7 @@
    ],
    [
     "Injuries",
-    "Week 15: 0 ruled out"
+    "Week 15: 4 ruled out (Pete Werner, Martin Emerson, Tyler Shough…)"
    ]
   ],
   "keys": [],

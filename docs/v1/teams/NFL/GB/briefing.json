@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T06:59:17Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 1:59 AM ET",
+ "updated": "2026-12-19T09:46:38Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 4:46 AM ET",
  "team": {
   "abbr": "GB",
   "name": "Green Bay Packers",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "8 Q",
+     "tag": "out",
+     "tagText": "4 OUT",
      "title": "Week 15 injury report",
-     "body": "Questionable or limited: Aaron Banks (G), Brandon Cisse (CB), Josh Jacobs (RB), Karl Brooks (DT), Lukas Van Ness (LB), Micah Parsons (LB)….",
+     "body": "Out: Brandon Cisse (CB), Collin Oliver (LB), Karl Brooks (DT), Warren Brinson (DT). Questionable or limited: Aaron Banks (G), Josh Jacobs (RB), Kamal Hadden (CB), Lukas Van Ness (LB), Micah Parsons (LB), Skyy Moore (WR).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -194,44 +194,68 @@
  ],
  "injuries": [
   {
-   "player": "Aaron Banks",
-   "pos": "G",
-   "injury": "Elbow",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
-  },
-  {
    "player": "Brandon Cisse",
    "pos": "CB",
    "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
   },
   {
-   "player": "Josh Jacobs",
-   "pos": "RB",
-   "injury": "Finger",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
+   "player": "Collin Oliver",
+   "pos": "LB",
+   "injury": "Calf",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Full Participation in Practice"
   },
   {
    "player": "Karl Brooks",
    "pos": "DT",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Warren Brinson",
+   "pos": "DT",
+   "injury": "Groin",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Aaron Banks",
+   "pos": "G",
+   "injury": "Elbow",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 15 report"
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Josh Jacobs",
+   "pos": "RB",
+   "injury": "Finger",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Kamal Hadden",
+   "pos": "CB",
+   "injury": "Hamstring",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Lukas Van Ness",
    "pos": "LB",
    "injury": "Toe",
-   "status": "Did Not Participate In Practice",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 15 report"
+   "note": "Week 15 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Micah Parsons",
@@ -245,15 +269,7 @@
    "player": "Skyy Moore",
    "pos": "WR",
    "injury": "Rib",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Warren Brinson",
-   "pos": "DT",
-   "injury": "Groin",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 15 report · practice: Limited Participation in Practice"
   }
