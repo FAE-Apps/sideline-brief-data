@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-19",
   "links": {
     "help": "https://fae-apps.github.io/sideline-brief-data/help.html",
     "privacy": "https://fae-apps.github.io/sideline-brief-data/privacy.html",
@@ -36,7 +36,7 @@
     },
     {
       "q": "What's in Pro, and what does it cost?",
-      "a": "Pro lets you follow as many teams as you like and adds injury and final-score alerts. It's $0.99 a month or $9.99 a year in the US (local prices vary), with a 1-week free trial. Your team's full daily briefing is always free."
+      "a": "Pro lets you follow as many teams as you like and adds injury and final-score alerts. It's $2.99 a month or $19.99 a year in the US (local prices vary), with a 1-week free trial. Your team's full daily briefing is free in this version."
     },
     {
       "q": "How do I cancel or restore Pro?",
@@ -118,7 +118,8 @@
     "onboardingOffer": true,
     "liveActivity": true,
     "attribution": true,
-    "widgets": true
+    "widgets": true,
+    "trialReminder": true
   },
   "analytics": {
     "token": "phc_CkQkNpPN8JWxdJfx52Yyfta6esJxbkYAMWwcp56r4j4Z",
@@ -4945,27 +4946,84 @@
       {
         "id": "fullBrief",
         "title": "The full daily brief",
-        "line": "Story summaries, the in-app reader, injuries, stats and scouting."
+        "line": "Story summaries, the in-app reader and stats. NFL teams add injuries and scouting."
       },
       {
         "id": "gameDay",
         "title": "Game day on your Lock Screen",
-        "line": "A live countdown to the game, then the final, at a glance."
+        "line": "A countdown to the game, then the final, at a glance."
       },
       {
         "id": "multipleTeams",
         "title": "Every team you follow",
-        "line": "Your team and its division rivals, one tap apart."
+        "line": "Your team and its rivals, one tap apart."
       },
       {
         "id": "alerts",
-        "title": "Injury and final-score alerts",
-        "line": "Know when a player's status changes and how the game ended."
+        "title": "Final-score alerts",
+        "line": "Know how the game ended. NFL teams also get injury alerts."
       }
     ],
     "freeLine": "Next game, scores, standings and headlines stay free.",
     "onboardingLine": "Try everything free for a week.",
-    "preselect": "yearly"
+    "preselect": "yearly",
+    "featuresV11": [
+      {
+        "id": "fullBrief",
+        "title": "The full daily brief",
+        "line": "Story summaries, the in-app reader, injuries, stats and scouting.",
+        "leagues": [
+          "NFL"
+        ]
+      },
+      {
+        "id": "fullBrief",
+        "title": "The full daily brief",
+        "line": "Story summaries from your school's site, the in-app reader and stats.",
+        "leagues": [
+          "NCAAF",
+          "NCAAB"
+        ]
+      },
+      {
+        "id": "fullBrief",
+        "title": "The full daily brief",
+        "line": "Results, schedule, stats and scouting in one place.",
+        "leagues": [
+          "NBA"
+        ]
+      },
+      {
+        "id": "gameDay",
+        "title": "Game day on your Lock Screen",
+        "line": "A countdown to the game, then the final, at a glance."
+      },
+      {
+        "id": "multipleTeams",
+        "title": "Every team you follow",
+        "line": "Your team and its rivals, one tap apart."
+      },
+      {
+        "id": "alerts",
+        "title": "Injury and final-score alerts",
+        "line": "Know when a player's status changes and how the game ended.",
+        "leagues": [
+          "NFL"
+        ]
+      },
+      {
+        "id": "alerts",
+        "title": "Final-score alerts",
+        "line": "Know how the game ended the moment the briefing updates.",
+        "leagues": [
+          "NBA",
+          "NCAAF",
+          "NCAAB"
+        ]
+      }
+    ],
+    "teamHeadline": "Everything about {team}, every day.",
+    "showsPreview": true
   },
   "home": {
     "todayOrder": [
@@ -4975,6 +5033,7 @@
     ],
     "teamOrder": [
       "standings",
+      "playoffs",
       "stats"
     ],
     "hidden": [],
@@ -4986,7 +5045,11 @@
   },
   "review": {
     "minDays": 4,
-    "afterWinOnly": true
+    "afterWinOnly": false,
+    "maxPrompts": 3,
+    "spacingDays": 30,
+    "afterPurchase": true,
+    "afterStoriesRead": 3
   },
   "faqV1": [
     {
@@ -5015,7 +5078,7 @@
     },
     {
       "q": "What's in Pro, and what does it cost?",
-      "a": "Pro adds the full daily brief (story summaries and the in-app reader, the injury report, stats and scouting), game day on your Lock Screen, as many teams as you like, and injury and final-score alerts. It's $2.99 a month or $19.99 a year in the US (local prices vary), with a 1-week free trial. The next game, scores, standings and headlines stay free, and free users get one full brief a week."
+      "a": "Pro adds the full daily brief (story summaries and the in-app reader and stats, plus the injury report and scouting for NFL teams), game day on your Lock Screen, as many teams as you like, and injury and final-score alerts. It's $2.99 a month or $19.99 a year in the US (local prices vary), with a 1-week free trial. The next game, scores, standings and headlines stay free, and free users get one full brief a week."
     },
     {
       "q": "How do I cancel or restore Pro?",

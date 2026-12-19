@@ -147,6 +147,36 @@ class Season:
         n = w + l + ti
         return (w + 0.5 * ti) / n if n else 0.0
 
+    def playoff_race(self, t):
+        """Conference race as it stands: the 4 division leaders take seeds 1-4, then everyone else by record.
+        Sorted by win percentage only; NFL tiebreakers are not applied, so tied teams are flagged."""
+        conf = self.teams[t]["team_division"].split()[0]
+        teams = [x for x in self.teams if self.teams[x]["team_division"].split()[0] == conf]
+        if not any(sum(self.record(x)) for x in teams):
+            return None
+        key = lambda x: (-self.pct(x), -self.record(x)[0], x)
+        divs = sorted({self.teams[x]["team_division"] for x in teams})
+        leaders = [self.division(x)[1][0] for x in [next(y for y in teams if self.teams[y]["team_division"] == d) for d in divs]]
+        order = sorted(leaders, key=key) + sorted([x for x in teams if x not in leaders], key=key)
+        rows = []
+        for i, x in enumerate(order):
+            w, l, ti = self.record(x)
+            p = self.pct(x)
+            if x in leaders:
+                div_rows = self.division(x)[1]
+                tied = (sum(1 for y in div_rows if self.pct(y) == p) > 1
+                        or sum(1 for y in leaders if self.pct(y) == p) > 1)
+            else:
+                tied = sum(1 for y in order if y not in leaders and self.pct(y) == p) > 1
+            r = {"seed": i + 1, "team": self.teams[x]["team_name"], "abbr": x, "w": w, "l": l,
+                 "divisionLeader": x in leaders, "tied": tied, "me": x == t}
+            if ti:
+                r["t"] = ti
+            rows.append(r)
+        return {"conference": conf, "rows": rows,
+                "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take "
+                        "the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."}
+
     def division(self, t):
         div = self.teams[t]["team_division"]
         rows = [x for x in self.teams if self.teams[x]["team_division"] == div]
@@ -493,7 +523,7 @@ def build_team(s, t, inj, pstats, tstats, headlines):
                 f"{s.division_place(t)}.")
         src = [x for x in (pfr_link(last), NFLVERSE) if x]
         game_items.append({"tag": "new" if last["ko"] and NOW - last["ko"] < timedelta(days=3) else "",
-                           "title": f"{'Win' if r == 'W' else 'Loss' if r == 'L' else 'Tie'}, {a}-{b} {'vs.' if last['home'] == t else 'at'} {s.teams[o]['team_nick']}",
+                           "title": f"{'Won' if r == 'W' else 'Lost' if r == 'L' else 'Tied'} {max(a, b)}-{min(a, b)} {'vs.' if last['home'] == t else 'at'} {s.teams[o]['team_nick']}",
                            "body": body, "sources": src})
     if nxt:
         o = opp_of(nxt)
@@ -554,6 +584,7 @@ def build_team(s, t, inj, pstats, tstats, headlines):
         "injuries": injuries,
         "injuryNote": inj_note,
         "standings": standings,
+        "playoffRace": s.playoff_race(t),
         "schedule": sched,
         "scouting": scouting,
         "teamStats": team_stats,
