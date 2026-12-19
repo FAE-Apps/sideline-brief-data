@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T09:46:38Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 4:46 AM ET",
+ "updated": "2026-12-19T12:32:16Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 7:32 AM ET",
  "team": {
   "abbr": "KC",
   "name": "Kansas City Chiefs",
@@ -23,7 +23,7 @@
   "timeLabel": "8:15 PM ET",
   "venue": "GEHA Field at Arrowhead Stadium",
   "line": "KC -10.5 · O/U 37.5",
-  "moneyline": "NE +442 · KC -593"
+  "moneyline": "NE +443 · KC -594"
  },
  "briefing": [
   {
@@ -31,8 +31,8 @@
    "items": [
     {
      "tag": "",
-     "title": "Loss, 20-30 at Bengals",
-     "body": "The Chiefs lost to the Bengals 20-30 on the road in Week 14 (Sun, Dec 13). That puts them at 9-4, 2nd in AFC West (1 game back).",
+     "title": "Lost 30-20 at Bengals",
+     "body": "The Chiefs lost to the Bengals 30-20 on the road in Week 14 (Sun, Dec 13). That puts them at 9-4, 2nd in AFC West (1 game back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
@@ -257,6 +257,173 @@
    "me": false
   }
  ],
+ "playoffRace": {
+  "conference": "AFC",
+  "title": "AFC if the season ended today",
+  "rows": [
+   {
+    "seed": 1,
+    "team": "Buffalo Bills",
+    "abbr": "BUF",
+    "w": 11,
+    "l": 2,
+    "divisionLeader": true,
+    "tied": false,
+    "me": false
+   },
+   {
+    "seed": 2,
+    "team": "Denver Broncos",
+    "abbr": "DEN",
+    "w": 10,
+    "l": 3,
+    "divisionLeader": true,
+    "tied": false,
+    "me": false
+   },
+   {
+    "seed": 3,
+    "team": "Cincinnati Bengals",
+    "abbr": "CIN",
+    "w": 9,
+    "l": 4,
+    "divisionLeader": true,
+    "tied": true,
+    "me": false
+   },
+   {
+    "seed": 4,
+    "team": "Jacksonville Jaguars",
+    "abbr": "JAX",
+    "w": 9,
+    "l": 4,
+    "divisionLeader": true,
+    "tied": true,
+    "me": false
+   },
+   {
+    "seed": 5,
+    "team": "Kansas City Chiefs",
+    "abbr": "KC",
+    "w": 9,
+    "l": 4,
+    "divisionLeader": false,
+    "tied": false,
+    "me": true
+   },
+   {
+    "seed": 6,
+    "team": "Cleveland Browns",
+    "abbr": "CLE",
+    "w": 8,
+    "l": 5,
+    "divisionLeader": false,
+    "tied": true,
+    "me": false
+   },
+   {
+    "seed": 7,
+    "team": "Pittsburgh Steelers",
+    "abbr": "PIT",
+    "w": 8,
+    "l": 5,
+    "divisionLeader": false,
+    "tied": true,
+    "me": false
+   },
+   {
+    "seed": 8,
+    "team": "New England Patriots",
+    "abbr": "NE",
+    "w": 7,
+    "l": 6,
+    "divisionLeader": false,
+    "tied": false,
+    "me": false
+   },
+   {
+    "seed": 9,
+    "team": "Houston Texans",
+    "abbr": "HOU",
+    "w": 5,
+    "l": 8,
+    "divisionLeader": false,
+    "tied": true,
+    "me": false
+   },
+   {
+    "seed": 10,
+    "team": "Las Vegas Raiders",
+    "abbr": "LV",
+    "w": 5,
+    "l": 8,
+    "divisionLeader": false,
+    "tied": true,
+    "me": false
+   },
+   {
+    "seed": 11,
+    "team": "Baltimore Ravens",
+    "abbr": "BAL",
+    "w": 4,
+    "l": 9,
+    "divisionLeader": false,
+    "tied": true,
+    "me": false
+   },
+   {
+    "seed": 12,
+    "team": "Indianapolis Colts",
+    "abbr": "IND",
+    "w": 4,
+    "l": 9,
+    "divisionLeader": false,
+    "tied": true,
+    "me": false
+   },
+   {
+    "seed": 13,
+    "team": "New York Jets",
+    "abbr": "NYJ",
+    "w": 4,
+    "l": 9,
+    "divisionLeader": false,
+    "tied": true,
+    "me": false
+   },
+   {
+    "seed": 14,
+    "team": "Tennessee Titans",
+    "abbr": "TEN",
+    "w": 2,
+    "l": 11,
+    "divisionLeader": false,
+    "tied": false,
+    "me": false
+   },
+   {
+    "seed": 15,
+    "team": "Los Angeles Chargers",
+    "abbr": "LAC",
+    "w": 2,
+    "l": 12,
+    "divisionLeader": false,
+    "tied": false,
+    "me": false
+   },
+   {
+    "seed": 16,
+    "team": "Miami Dolphins",
+    "abbr": "MIA",
+    "w": 1,
+    "l": 12,
+    "divisionLeader": false,
+    "tied": false,
+    "me": false
+   }
+  ],
+  "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
+ },
  "schedule": [
   {
    "wk": "1",
@@ -409,7 +576,7 @@
    ],
    [
     "Line",
-    "KC -10.5 · O/U 37.5 · NE +442 · KC -593"
+    "KC -10.5 · O/U 37.5 · NE +443 · KC -594"
    ],
    [
     "Last game",
