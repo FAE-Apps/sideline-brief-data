@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T12:32:36Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 7:32 AM ET",
+ "updated": "2026-12-19T19:15:20Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
  "team": {
   "abbr": "MERC",
   "name": "Mercyhurst Lakers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-8",
- "divisionPlace": "4th in NEC by overall record",
- "streak": "L1",
+ "record": "8-8",
+ "divisionPlace": "T-2nd in NEC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "St. Bonaventure",
-  "opponentRecord": "9-3",
+  "week": "Game 17",
+  "opponent": "New Haven",
+  "opponentRecord": "6-7",
   "home": false,
-  "kickoffISO": "2026-12-19T17:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Reilly Center",
+  "kickoffISO": "2027-01-02T18:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Jeffery P. Hazell Athletics Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 75-67 at Northwestern",
-     "body": "Mercyhurst lost to Northwestern 75-67 on the road (Wed, Dec 16). That puts them at 7-8, 4th in NEC by overall record.",
+     "tag": "new",
+     "title": "Won 67-64 at St. Bonaventure",
+     "body": "Mercyhurst beat St. Bonaventure 67-64 on the road (Sat, Dec 19). That puts them at 8-8, T-2nd in NEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at St. Bonaventure",
-     "body": "Game 16: at St. Bonaventure (9-3), Sat, Dec 19 at 12:00 PM ET, Reilly Center.",
+     "title": "Up next: at New Haven",
+     "body": "Game 17: at New Haven (6-7), Sat, Jan 2 at 1:00 PM ET, Jeffery P. Hazell Athletics Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -153,6 +153,13 @@
    "me": false
   },
   {
+   "team": "Mercyhurst Lakers",
+   "abbr": "MERC",
+   "w": 8,
+   "l": 8,
+   "me": true
+  },
+  {
    "team": "Central Connecticut Blue Devils",
    "abbr": "CCSU",
    "w": 6,
@@ -165,13 +172,6 @@
    "w": 6,
    "l": 6,
    "me": false
-  },
-  {
-   "team": "Mercyhurst Lakers",
-   "abbr": "MERC",
-   "w": 7,
-   "l": 8,
-   "me": true
   },
   {
    "team": "New Haven Chargers",
@@ -191,7 +191,7 @@
    "team": "Chicago State Cougars",
    "abbr": "CHST",
    "w": 4,
-   "l": 9,
+   "l": 10,
    "me": false
   },
   {
@@ -367,8 +367,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Sat, Dec 19",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "67-64"
   },
   {
    "wk": "17",
@@ -377,7 +377,8 @@
    "label": "Gm 17",
    "labelSpoken": "Game 17",
    "date": "Sat, Jan 2",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "18",
@@ -394,7 +395,8 @@
    "home": true,
    "label": "Gm 19",
    "labelSpoken": "Game 19",
-   "date": "Fri, Jan 8"
+   "date": "Fri, Jan 8",
+   "time": "7:00 PM ET"
   },
   {
    "wk": "20",
@@ -503,31 +505,31 @@
   }
  ],
  "scouting": {
-  "title": "St. Bonaventure Bonnies",
+  "title": "New Haven Chargers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 12:00 PM ET · Reilly Center"
+    "Sat, Jan 2 · 1:00 PM ET · Jeffery P. Hazell Athletics Center"
    ],
    [
     "Record",
-    "9-3 · 8th in A-10 by overall record"
+    "6-7 · 5th in NEC by overall record"
    ],
    [
     "Last game",
-    "W 77-60 vs. UAlbany"
+    "L 53-86 at Stony Brook"
    ],
    [
     "Streak",
-    "W1"
+    "L2"
    ],
    [
     "Offense",
-    "77.7 points per game (171st of 365)"
+    "65.6 points per game (339th of 365)"
    ],
    [
     "Defense",
-    "68.2 points allowed per game (88th of 365)"
+    "65.2 points allowed per game (41st of 365)"
    ]
   ],
   "keys": [],
@@ -540,27 +542,27 @@
  },
  "teamStats": [
   {
-   "v": "68.3",
+   "v": "68.2",
    "k": "Points per game",
    "rank": 322,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1024 points in 15 games"
+   "d": "1091 points in 16 games"
   },
   {
-   "v": "72.1",
+   "v": "71.6",
    "k": "Points allowed per game",
-   "rank": 187,
+   "rank": 176,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1082 allowed"
+   "d": "1146 allowed"
   },
   {
-   "v": "-58",
+   "v": "-55",
    "k": "Point differential",
-   "rank": 310,
+   "rank": 306,
    "of": 365,
    "tie": true,
    "lowIsGood": false

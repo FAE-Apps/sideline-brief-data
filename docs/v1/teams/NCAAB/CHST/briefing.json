@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T12:32:36Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 7:32 AM ET",
+ "updated": "2026-12-19T19:15:20Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
  "team": {
   "abbr": "CHST",
   "name": "Chicago State Cougars",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-9",
+ "record": "4-10",
  "divisionPlace": "7th in NEC by overall record",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "South Dakota",
-  "opponentRecord": "7-8",
+  "week": "Game 15",
+  "opponent": "Missouri",
+  "opponentRecord": "7-5",
   "home": false,
-  "kickoffISO": "2026-12-19T17:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Sanford Coyote Sports Center",
+  "kickoffISO": "2026-12-23T01:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Mizzou Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 87-57 at Valparaiso",
-     "body": "Chicago State lost to Valparaiso 87-57 on the road (Sat, Dec 12). That puts them at 4-9, 7th in NEC by overall record.",
+     "tag": "new",
+     "title": "Lost 71-53 at South Dakota",
+     "body": "Chicago State lost to South Dakota 71-53 on the road (Sat, Dec 19). That puts them at 4-10, 7th in NEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at South Dakota",
-     "body": "Game 14: at South Dakota (7-8), Sat, Dec 19 at 12:00 PM ET, Sanford Coyote Sports Center.",
+     "title": "Up next: at Missouri",
+     "body": "Game 15: at Missouri (7-5), Tue, Dec 22 at 8:00 PM ET, Mizzou Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -139,6 +139,13 @@
    "me": false
   },
   {
+   "team": "Mercyhurst Lakers",
+   "abbr": "MERC",
+   "w": 8,
+   "l": 8,
+   "me": false
+  },
+  {
    "team": "Central Connecticut Blue Devils",
    "abbr": "CCSU",
    "w": 6,
@@ -150,13 +157,6 @@
    "abbr": "STO",
    "w": 6,
    "l": 6,
-   "me": false
-  },
-  {
-   "team": "Mercyhurst Lakers",
-   "abbr": "MERC",
-   "w": 7,
-   "l": 8,
    "me": false
   },
   {
@@ -177,7 +177,7 @@
    "team": "Chicago State Cougars",
    "abbr": "CHST",
    "w": 4,
-   "l": 9,
+   "l": 10,
    "me": true
   },
   {
@@ -333,8 +333,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "53-71"
   },
   {
    "wk": "15",
@@ -343,7 +343,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -369,7 +370,8 @@
    "home": false,
    "label": "Gm 18",
    "labelSpoken": "Game 18",
-   "date": "Fri, Jan 8"
+   "date": "Fri, Jan 8",
+   "time": "7:00 PM ET"
   },
   {
    "wk": "19",
@@ -485,31 +487,31 @@
   }
  ],
  "scouting": {
-  "title": "South Dakota Coyotes",
+  "title": "Missouri Tigers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 12:00 PM ET · Sanford Coyote Sports Center"
+    "Tue, Dec 22 · 8:00 PM ET · Mizzou Arena"
    ],
    [
     "Record",
-    "7-8 · 6th in Summit by overall record"
+    "7-5 · 16th in SEC by overall record"
    ],
    [
     "Last game",
-    "L 82-89 vs. North Florida"
+    "L 57-92 at Indiana"
    ],
    [
     "Streak",
-    "L1"
+    "L4"
    ],
    [
     "Offense",
-    "77.6 points per game (175th of 365)"
+    "82.1 points per game (102nd of 365)"
    ],
    [
     "Defense",
-    "72.7 points allowed per game (197th of 365)"
+    "70.1 points allowed per game (140th of 365)"
    ]
   ],
   "keys": [],
@@ -522,27 +524,27 @@
  },
  "teamStats": [
   {
-   "v": "62.6",
+   "v": "61.9",
    "k": "Points per game",
-   "rank": 356,
+   "rank": 357,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "814 points in 13 games"
+   "d": "867 points in 14 games"
   },
   {
-   "v": "77.7",
+   "v": "77.2",
    "k": "Points allowed per game",
-   "rank": 294,
+   "rank": 284,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "1010 allowed"
+   "d": "1081 allowed"
   },
   {
-   "v": "-196",
+   "v": "-214",
    "k": "Point differential",
-   "rank": 354,
+   "rank": 357,
    "of": 365,
    "tie": false,
    "lowIsGood": false

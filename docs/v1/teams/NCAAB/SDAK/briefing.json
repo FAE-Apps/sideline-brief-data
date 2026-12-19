@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T12:32:36Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 7:32 AM ET",
+ "updated": "2026-12-19T19:15:20Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
  "team": {
   "abbr": "SDAK",
   "name": "South Dakota Coyotes",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-8",
- "divisionPlace": "6th in Summit by overall record",
- "streak": "L1",
+ "record": "8-8",
+ "divisionPlace": "T-5th in Summit by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Chicago State",
-  "opponentRecord": "4-9",
-  "home": true,
-  "kickoffISO": "2026-12-19T17:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Sanford Coyote Sports Center",
+  "week": "Game 17",
+  "opponent": "Iowa",
+  "opponentRecord": "8-4",
+  "home": false,
+  "kickoffISO": "2026-12-30T01:30:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "8:30 PM ET",
+  "venue": "Carver-Hawkeye Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 89-82 vs. North Florida",
-     "body": "South Dakota lost to North Florida 89-82 at home (Sat, Dec 12). That puts them at 7-8, 6th in Summit by overall record.",
+     "tag": "new",
+     "title": "Won 71-53 vs. Chicago State",
+     "body": "South Dakota beat Chicago State 71-53 at home (Sat, Dec 19). That puts them at 8-8, T-5th in Summit by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Chicago State",
-     "body": "Game 16: vs. Chicago State (4-9), Sat, Dec 19 at 12:00 PM ET, Sanford Coyote Sports Center.",
+     "title": "Up next: at Iowa",
+     "body": "Game 17: at Iowa (8-4), Tue, Dec 29 at 8:30 PM ET, Carver-Hawkeye Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -132,18 +132,18 @@
    "me": false
   },
   {
+   "team": "South Dakota Coyotes",
+   "abbr": "SDAK",
+   "w": 8,
+   "l": 8,
+   "me": true
+  },
+  {
    "team": "Kansas City Roos",
    "abbr": "KC",
    "w": 7,
    "l": 7,
    "me": false
-  },
-  {
-   "team": "South Dakota Coyotes",
-   "abbr": "SDAK",
-   "w": 7,
-   "l": 8,
-   "me": true
   },
   {
    "team": "Omaha Mavericks",
@@ -318,8 +318,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Sat, Dec 19",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "71-53"
   },
   {
    "wk": "17",
@@ -328,7 +328,8 @@
    "label": "Gm 17",
    "labelSpoken": "Game 17",
    "date": "Tue, Dec 29",
-   "time": "8:30 PM ET"
+   "time": "8:30 PM ET",
+   "next": true
   },
   {
    "wk": "18",
@@ -458,31 +459,31 @@
   }
  ],
  "scouting": {
-  "title": "Chicago State Cougars",
+  "title": "Iowa Hawkeyes",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 12:00 PM ET · Sanford Coyote Sports Center"
+    "Tue, Dec 29 · 8:30 PM ET · Carver-Hawkeye Arena"
    ],
    [
     "Record",
-    "4-9 · 7th in NEC by overall record"
+    "8-4 · T-6th in Big Ten (1-1 conference)"
    ],
    [
     "Last game",
-    "L 57-87 at Valparaiso"
+    "W 66-58 vs. Bethune-Cookman"
    ],
    [
     "Streak",
-    "L1"
+    "W2"
    ],
    [
     "Offense",
-    "62.6 points per game (356th of 365)"
+    "76.9 points per game (192nd of 365)"
    ],
    [
     "Defense",
-    "77.7 points allowed per game (294th of 365)"
+    "63.4 points allowed per game (19th of 365)"
    ]
   ],
   "keys": [],
@@ -495,29 +496,29 @@
  },
  "teamStats": [
   {
-   "v": "77.6",
+   "v": "77.2",
    "k": "Points per game",
-   "rank": 175,
+   "rank": 187,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1164 points in 15 games"
+   "d": "1235 points in 16 games"
   },
   {
-   "v": "72.7",
+   "v": "71.5",
    "k": "Points allowed per game",
-   "rank": 197,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "1091 allowed"
-  },
-  {
-   "v": "+73",
-   "k": "Point differential",
-   "rank": 173,
+   "rank": 172,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "1144 allowed"
+  },
+  {
+   "v": "+91",
+   "k": "Point differential",
+   "rank": 149,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],
