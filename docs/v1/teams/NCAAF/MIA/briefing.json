@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T07:30:45Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
+ "updated": "2026-12-20T13:24:54Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 8:24 AM ET",
  "team": {
   "abbr": "MIA",
   "name": "Miami Hurricanes",
@@ -13,7 +13,17 @@
  "record": "12-2",
  "divisionPlace": "1st in ACC (9-0 conference)",
  "streak": "W1",
- "nextGame": null,
+ "nextGame": {
+  "week": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl",
+  "opponent": "No. 2 Utah",
+  "opponentRecord": "13-0",
+  "home": false,
+  "kickoffISO": "2026-12-31T00:30:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "7:30 PM ET",
+  "venue": "State Farm Stadium",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "new",
      "title": "Won 35-33 vs. Texas Tech",
      "body": "Miami beat No. 10 Texas Tech 35-33 at home (Sat, Dec 19). That puts them at 12-2, 1st in ACC (9-0 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Utah",
+     "body": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl: vs. No. 2 Utah (13-0), Wed, Dec 30 at 7:30 PM ET, State Farm Stadium.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -54,7 +75,7 @@
      "tag": "new",
      "kind": "article",
      "title": "No. 7 Miami Rallies to Beat No. 10 Texas Tech in Wild CFP Opener",
-     "body": "The seventh-ranked Hurricanes advanced to the College Football Playoff quarterfinals after a wild, 35-33 double overtime win over 10th-ranked Texas Tech at Hard Rock Stadium on Saturday night.",
+     "body": "The seventh-ranked Hurricanes advanced to the College Football Playoff quarterfinals after a wild 35-33 double overtime win over 10th-ranked Texas Tech at Hard Rock Stadium on Saturday night.",
      "sources": [
       {
        "name": "Miami athletics",
@@ -428,9 +449,58 @@
    "date": "Sat, Dec 19",
    "result": "W",
    "score": "35-33"
+  },
+  {
+   "wk": "15",
+   "opp": "Utah",
+   "home": false,
+   "label": "Bowl",
+   "labelSpoken": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl",
+   "date": "Wed, Dec 30",
+   "time": "7:30 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Utah Utes",
+  "facts": [
+   [
+    "Game",
+    "Wed, Dec 30 · 7:30 PM ET · State Farm Stadium"
+   ],
+   [
+    "Record",
+    "13-0 · 1st in Big 12 (9-0 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 2 in the Playoff Committee Rankings"
+   ],
+   [
+    "Last game",
+    "W 34-33 vs. Texas Tech"
+   ],
+   [
+    "Streak",
+    "W13"
+   ],
+   [
+    "Offense",
+    "38.7 points per game (8th of 138)"
+   ],
+   [
+    "Defense",
+    "20.3 points allowed per game (31st of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "41.4",

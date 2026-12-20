@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T07:30:45Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
+ "updated": "2026-12-20T13:24:54Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 8:24 AM ET",
  "team": {
   "abbr": "UTAH",
   "name": "Utah Utes",
@@ -13,7 +13,17 @@
  "record": "13-0",
  "divisionPlace": "1st in Big 12 (9-0 conference)",
  "streak": "W13",
- "nextGame": null,
+ "nextGame": {
+  "week": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl",
+  "opponent": "No. 7 Miami",
+  "opponentRecord": "12-2",
+  "home": true,
+  "kickoffISO": "2026-12-31T00:30:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "7:30 PM ET",
+  "venue": "State Farm Stadium",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
@@ -22,6 +32,17 @@
      "tag": "",
      "title": "Won 34-33 vs. Texas Tech",
      "body": "Utah beat No. 10 Texas Tech 34-33 on a neutral site (Fri, Dec 4). That puts them at 13-0, 1st in Big 12 (9-0 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Miami",
+     "body": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl: vs. No. 7 Miami (12-2), Wed, Dec 30 at 7:30 PM ET, State Farm Stadium.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -355,9 +376,58 @@
    "date": "Fri, Dec 4",
    "result": "W",
    "score": "34-33"
+  },
+  {
+   "wk": "14",
+   "opp": "Miami",
+   "home": true,
+   "label": "Bowl",
+   "labelSpoken": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl",
+   "date": "Wed, Dec 30",
+   "time": "7:30 PM ET",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Miami Hurricanes",
+  "facts": [
+   [
+    "Game",
+    "Wed, Dec 30 · 7:30 PM ET · State Farm Stadium"
+   ],
+   [
+    "Record",
+    "12-2 · 1st in ACC (9-0 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 7 in the Playoff Committee Rankings"
+   ],
+   [
+    "Last game",
+    "W 35-33 vs. Texas Tech"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "41.4 points per game (4th of 138)"
+   ],
+   [
+    "Defense",
+    "21.1 points allowed per game (38th of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "38.7",
