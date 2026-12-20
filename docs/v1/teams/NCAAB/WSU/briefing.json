@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T01:27:57Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
+ "updated": "2026-12-20T07:30:45Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
  "team": {
   "abbr": "WSU",
   "name": "Washington State Cougars",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-8",
+ "record": "5-9",
  "divisionPlace": "9th in Pac-12 by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Seattle U",
-  "opponentRecord": "9-3",
-  "home": true,
-  "kickoffISO": "2026-12-20T00:30:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "7:30 PM ET",
-  "venue": "Climate Pledge Arena",
+  "week": "Game 15",
+  "opponent": "Eastern Washington",
+  "opponentRecord": "5-8",
+  "home": false,
+  "kickoffISO": "2026-12-23T03:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "10:00 PM ET",
+  "venue": "Spokane Arena",
   "note": "Neutral site"
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 72-66 vs. UNLV",
-     "body": "Washington State beat UNLV 72-66 on a neutral site (Sat, Dec 12). That puts them at 5-8, 9th in Pac-12 by overall record.",
+     "tag": "new",
+     "title": "Lost 78-48 vs. Seattle U",
+     "body": "Washington State lost to Seattle U 78-48 on a neutral site (Sat, Dec 19). That puts them at 5-9, 9th in Pac-12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Seattle U",
-     "body": "Game 14: vs. Seattle U (9-3), Sat, Dec 19 at 7:30 PM ET, Climate Pledge Arena.",
+     "title": "Up next: vs. Eastern Washington",
+     "body": "Game 15: vs. Eastern Washington (5-8), Tue, Dec 22 at 10:00 PM ET, Spokane Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -66,7 +66,7 @@
   {
    "team": "Utah State Aggies",
    "abbr": "USU",
-   "w": 10,
+   "w": 11,
    "l": 1,
    "me": false
   },
@@ -80,7 +80,7 @@
   {
    "team": "San Diego State Aztecs",
    "abbr": "SDSU",
-   "w": 8,
+   "w": 9,
    "l": 2,
    "me": false
   },
@@ -116,7 +116,7 @@
    "team": "Washington State Cougars",
    "abbr": "WSU",
    "w": 5,
-   "l": 8,
+   "l": 9,
    "me": true
   }
  ],
@@ -258,8 +258,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "48-78"
   },
   {
    "wk": "15",
@@ -268,7 +268,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -411,31 +412,31 @@
   }
  ],
  "scouting": {
-  "title": "Seattle U Redhawks",
+  "title": "Eastern Washington Eagles",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 7:30 PM ET · Climate Pledge Arena"
+    "Tue, Dec 22 · 10:00 PM ET · Spokane Arena"
    ],
    [
     "Record",
-    "9-3 · T-1st in WCC by overall record"
+    "5-8 · T-8th in Big Sky (0-2 conference)"
    ],
    [
     "Last game",
-    "W 81-61 vs. Austin Peay"
+    "W 91-68 vs. Seattle Pacific"
    ],
    [
     "Streak",
-    "W4"
+    "W3"
    ],
    [
     "Offense",
-    "78.8 points per game (156th of 365)"
+    "77.4 points per game (178th of 365)"
    ],
    [
     "Defense",
-    "63.6 points allowed per game (26th of 365)"
+    "80.3 points allowed per game (330th of 365)"
    ]
   ],
   "keys": [],
@@ -448,27 +449,27 @@
  },
  "teamStats": [
   {
-   "v": "77.1",
+   "v": "75.0",
    "k": "Points per game",
-   "rank": 185,
+   "rank": 226,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1002 points in 13 games"
+   "d": "1050 points in 14 games"
   },
   {
-   "v": "76.2",
+   "v": "76.3",
    "k": "Points allowed per game",
-   "rank": 263,
+   "rank": 265,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "990 allowed"
+   "d": "1068 allowed"
   },
   {
-   "v": "+12",
+   "v": "-18",
    "k": "Point differential",
-   "rank": 239,
+   "rank": 268,
    "of": 365,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T01:27:57Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
+ "updated": "2026-12-20T07:30:45Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
  "team": {
   "abbr": "SHSU",
   "name": "Sam Houston Bearkats",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
- "divisionPlace": "8th in CUSA by overall record",
- "streak": "W1",
+ "record": "7-6",
+ "divisionPlace": "T-7th in CUSA by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Utah",
-  "opponentRecord": "6-5",
-  "home": false,
-  "kickoffISO": "2026-12-20T00:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Jon M. Huntsman Center",
+  "week": "Game 14",
+  "opponent": "Our Lady Of The Lake",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-27T20:30:00Z",
+  "dateLabel": "Sun, Dec 27",
+  "timeLabel": "3:30 PM ET",
+  "venue": "Bernard G. Johnson Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 71-67 at Omaha",
-     "body": "Sam Houston beat Omaha 71-67 on the road (Tue, Dec 15). That puts them at 6-6, 8th in CUSA by overall record.",
+     "tag": "new",
+     "title": "Won 79-68 at Utah",
+     "body": "Sam Houston beat Utah 79-68 on the road (Sat, Dec 19). That puts them at 7-6, T-7th in CUSA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Utah",
-     "body": "Game 13: at Utah (6-5), Sat, Dec 19 at 7:00 PM ET, Jon M. Huntsman Center.",
+     "title": "Up next: vs. Our Lady Of The Lake",
+     "body": "Game 14: vs. Our Lady Of The Lake, Sun, Dec 27 at 3:30 PM ET, Bernard G. Johnson Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Kats have Utes' number again",
+     "body": "Sam Houston hit some clutch shots down the stretch to knock off the Utes 79-68 at the Jon M. Huntsman Center on Saturday night. It was the Bearkats' second win over Utah in four years and their first win over a current Big 12 team since upsetting the Utes 65-55 on Nov. 17, 2022.",
+     "sources": [
+      {
+       "name": "Sam Houston athletics",
+       "url": "https://gobearkats.com/news/2026/12/19/mens-basketball-kats-have-utes-number-again"
+      }
+     ],
+     "image": "https://gobearkats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/_DSC0740.jpg",
+     "published": "2026-12-20T02:32:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -211,7 +225,7 @@
   {
    "team": "Sam Houston Bearkats",
    "abbr": "SHSU",
-   "w": 6,
+   "w": 7,
    "l": 6,
    "me": true
   },
@@ -358,8 +372,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "79-68"
   },
   {
    "wk": "14",
@@ -368,7 +382,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 27",
-   "time": "3:30 PM ET"
+   "time": "3:30 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -521,67 +536,32 @@
    "time": "1:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Utah Utes",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 19 · 7:00 PM ET · Jon M. Huntsman Center"
-   ],
-   [
-    "Record",
-    "6-5 · 13th in Big 12 by overall record"
-   ],
-   [
-    "Last game",
-    "W 75-68 vs. Portland"
-   ],
-   [
-    "Streak",
-    "W2"
-   ],
-   [
-    "Offense",
-    "72.3 points per game (280th of 365)"
-   ],
-   [
-    "Defense",
-    "71.3 points allowed per game (167th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
    "v": "78.2",
    "k": "Points per game",
-   "rank": 164,
+   "rank": 163,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "938 points in 12 games"
+   "d": "1017 points in 13 games"
   },
   {
-   "v": "76.7",
+   "v": "76.0",
    "k": "Points allowed per game",
-   "rank": 273,
+   "rank": 260,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "920 allowed"
+   "d": "988 allowed"
   },
   {
-   "v": "+18",
+   "v": "+29",
    "k": "Point differential",
-   "rank": 232,
+   "rank": 221,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T12:32:36Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 7:32 AM ET",
+ "updated": "2026-12-20T07:30:45Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
  "team": {
   "abbr": "CHI",
   "name": "Chicago Bulls",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "12-15",
+ "record": "12-16",
  "divisionPlace": "8th in the Eastern Conference",
- "streak": "W2",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 28",
-  "opponent": "Mavericks",
-  "opponentRecord": "15-11",
+  "week": "Game 29",
+  "opponent": "Heat",
+  "opponentRecord": "18-9",
   "home": false,
-  "kickoffISO": "2026-12-20T01:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2026-12-22T00:30:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "7:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 111-107 at Spurs",
-     "body": "The Bulls beat the Spurs 111-107 on the road (Fri, Dec 18). They are 12-15, 8th in the Eastern Conference.",
+     "title": "Lost 128-107 at Mavericks",
+     "body": "The Bulls lost to the Mavericks 128-107 on the road (Sat, Dec 19). They are 12-16, 8th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Mavericks",
-     "body": "Game 28: at the Mavericks (15-11), Sat, Dec 19 at 8:00 PM ET.",
+     "title": "Up next: at Heat",
+     "body": "Game 29: at the Heat (18-9), Mon, Dec 21 at 7:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -80,7 +80,7 @@
   {
    "team": "Atlanta Hawks",
    "abbr": "ATL",
-   "w": 16,
+   "w": 17,
    "l": 10,
    "me": false
   },
@@ -92,13 +92,6 @@
    "me": false
   },
   {
-   "team": "Orlando Magic",
-   "abbr": "ORL",
-   "w": 14,
-   "l": 12,
-   "me": false
-  },
-  {
    "team": "New York Knicks",
    "abbr": "NYK",
    "w": 15,
@@ -106,10 +99,17 @@
    "me": false
   },
   {
+   "team": "Orlando Magic",
+   "abbr": "ORL",
+   "w": 14,
+   "l": 13,
+   "me": false
+  },
+  {
    "team": "Chicago Bulls",
    "abbr": "CHI",
    "w": 12,
-   "l": 15,
+   "l": 16,
    "me": true
   },
   {
@@ -141,15 +141,15 @@
    "me": false
   },
   {
-   "team": "Charlotte Hornets",
-   "abbr": "CHA",
+   "team": "Brooklyn Nets",
+   "abbr": "BKN",
    "w": 9,
-   "l": 17,
+   "l": 18,
    "me": false
   },
   {
-   "team": "Brooklyn Nets",
-   "abbr": "BKN",
+   "team": "Charlotte Hornets",
+   "abbr": "CHA",
    "w": 9,
    "l": 18,
    "me": false
@@ -440,8 +440,8 @@
    "label": "Gm 28",
    "labelSpoken": "Game 28",
    "date": "Sat, Dec 19",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "107-128"
   },
   {
    "wk": "29",
@@ -450,7 +450,8 @@
    "label": "Gm 29",
    "labelSpoken": "Game 29",
    "date": "Mon, Dec 21",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "30",
@@ -931,31 +932,31 @@
   }
  ],
  "scouting": {
-  "title": "Dallas Mavericks",
+  "title": "Miami Heat",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 8:00 PM ET"
+    "Mon, Dec 21 · 7:30 PM ET"
    ],
    [
     "Record",
-    "15-11 · 7th in the Western Conference"
+    "18-9 · 3rd in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 108-111 at 76ers"
+    "W 117-106 vs. Clippers"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "113.2 points per game (14th of 30)"
+    "118.4 points per game (2nd of 30)"
    ],
    [
     "Defense",
-    "111.8 points allowed per game (13th of 30)"
+    "116.0 points allowed per game (22nd of 30)"
    ]
   ],
   "keys": [],
@@ -968,25 +969,25 @@
  },
  "teamStats": [
   {
-   "v": "115.0",
+   "v": "114.7",
    "k": "Points per game",
    "rank": 9,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3104 points in 27 games"
+   "d": "3211 points in 28 games"
   },
   {
-   "v": "118.5",
+   "v": "118.9",
    "k": "Points allowed per game",
    "rank": 28,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3200 allowed"
+   "d": "3328 allowed"
   },
   {
-   "v": "-96",
+   "v": "-117",
    "k": "Point differential",
    "rank": 22,
    "of": 30,

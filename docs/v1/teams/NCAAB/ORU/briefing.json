@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T01:27:57Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
+ "updated": "2026-12-20T07:30:45Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
  "team": {
   "abbr": "ORU",
   "name": "Oral Roberts Golden Eagles",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-5",
- "divisionPlace": "4th in Summit by overall record",
- "streak": "L1",
+ "record": "6-6",
+ "divisionPlace": "T-5th in Summit by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Central Arkansas",
-  "opponentRecord": "9-4",
+  "week": "Game 13",
+  "opponent": "Central Baptist College",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-20T01:00:00Z",
-  "dateLabel": "Sat, Dec 19",
+  "kickoffISO": "2026-12-23T01:00:00Z",
+  "dateLabel": "Tue, Dec 22",
   "timeLabel": "8:00 PM ET",
   "venue": "Mabee Center",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 79-64 at Oklahoma State",
-     "body": "Oral Roberts lost to Oklahoma State 79-64 on the road (Wed, Dec 16). That puts them at 6-5, 4th in Summit by overall record.",
+     "tag": "new",
+     "title": "Lost 96-93 vs. Central Arkansas",
+     "body": "Oral Roberts lost to Central Arkansas 96-93 at home (Sat, Dec 19). That puts them at 6-6, T-5th in Summit by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Central Arkansas",
-     "body": "Game 12: vs. Central Arkansas (9-4), Sat, Dec 19 at 8:00 PM ET, Mabee Center.",
+     "title": "Up next: vs. Central Baptist College",
+     "body": "Game 13: vs. Central Baptist College, Tue, Dec 22 at 8:00 PM ET, Mabee Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "#ORUMBB Falls to Central Arkansas, 96-93, on Last-Second Three",
+     "body": "TULSA, Okla. – The Oral Roberts men's basketball team rallied from eight down in the final two minutes, but Central Arkansas' Luke Moore hit a 3-pointer with 0.6 seconds left to beat the Golden Eagles 96-93 Saturday night at the Mabee Center.",
+     "sources": [
+      {
+       "name": "Oral Roberts athletics",
+       "url": "https://oruathletics.com/news/2026/12/19/mens-basketball-orumbb-falls-to-central-arkansas-96-93-on-last-second-three.aspx"
+      }
+     ],
+     "image": "https://oruathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/MBB_Recap_UCA_Home.png",
+     "published": "2026-12-20T03:48:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -125,13 +139,6 @@
    "me": false
   },
   {
-   "team": "Oral Roberts Golden Eagles",
-   "abbr": "ORU",
-   "w": 6,
-   "l": 5,
-   "me": true
-  },
-  {
    "team": "Kansas City Roos",
    "abbr": "KC",
    "w": 8,
@@ -144,6 +151,13 @@
    "w": 8,
    "l": 8,
    "me": false
+  },
+  {
+   "team": "Oral Roberts Golden Eagles",
+   "abbr": "ORU",
+   "w": 6,
+   "l": 6,
+   "me": true
   },
   {
    "team": "Omaha Mavericks",
@@ -278,8 +292,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "93-96"
   },
   {
    "wk": "13",
@@ -288,7 +302,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -433,65 +448,30 @@
    "time": "8:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Central Arkansas Bears",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 19 · 8:00 PM ET · Mabee Center"
-   ],
-   [
-    "Record",
-    "9-4 · 1st in UAC by overall record"
-   ],
-   [
-    "Last game",
-    "W 123-54 vs. Champion Christian"
-   ],
-   [
-    "Streak",
-    "W4"
-   ],
-   [
-    "Offense",
-    "86.8 points per game (32nd of 365)"
-   ],
-   [
-    "Defense",
-    "70.8 points allowed per game (152nd of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "73.5",
+   "v": "75.2",
    "k": "Points per game",
-   "rank": 260,
+   "rank": 220,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "809 points in 11 games"
+   "d": "902 points in 12 games"
   },
   {
-   "v": "69.5",
+   "v": "71.8",
    "k": "Points allowed per game",
-   "rank": 121,
+   "rank": 177,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "765 allowed"
+   "d": "861 allowed"
   },
   {
-   "v": "+44",
+   "v": "+41",
    "k": "Point differential",
-   "rank": 207,
+   "rank": 211,
    "of": 365,
    "tie": false,
    "lowIsGood": false

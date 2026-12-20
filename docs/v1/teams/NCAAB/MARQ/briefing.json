@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T01:27:57Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
+ "updated": "2026-12-20T07:30:45Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
  "team": {
   "abbr": "MARQ",
   "name": "Marquette Golden Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-4",
- "divisionPlace": "T-3rd in Big East (0-0 conference)",
- "streak": "W4",
+ "record": "9-4",
+ "divisionPlace": "T-1st in Big East (1-0 conference)",
+ "streak": "W5",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Xavier",
-  "opponentRecord": "9-3",
-  "home": true,
-  "kickoffISO": "2026-12-19T23:30:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "6:30 PM ET",
-  "venue": "Fiserv Forum",
+  "week": "Game 14",
+  "opponent": "Butler",
+  "opponentRecord": "8-5",
+  "home": false,
+  "kickoffISO": "2026-12-23T23:00:00Z",
+  "dateLabel": "Wed, Dec 23",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Hinkle Fieldhouse",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 73-59 vs. Mississippi State",
-     "body": "Marquette beat Mississippi State 73-59 at home (Sat, Dec 12). That puts them at 8-4, T-3rd in Big East (0-0 conference).",
+     "tag": "new",
+     "title": "Won 75-53 vs. Xavier",
+     "body": "Marquette beat Xavier 75-53 at home (Sat, Dec 19). That puts them at 9-4, T-1st in Big East (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Xavier",
-     "body": "Game 13: vs. Xavier (9-3), Sat, Dec 19 at 6:30 PM ET, Fiserv Forum.",
+     "title": "Up next: at Butler",
+     "body": "Game 14: at Butler (8-5), Wed, Dec 23 at 6:00 PM ET, Hinkle Fieldhouse.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -82,6 +82,20 @@
      ],
      "image": "https://gomarquette.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/20261216_MB_072_FG.jpg",
      "published": "2026-12-19T21:23:00Z"
+    },
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "#MUBB Defeats Xavier, 75-53, in Fiserv Forum",
+     "body": "The Marquette men's basketball team (9-4, 1-0 BIG EAST) opened BIG EAST play and concluded its five-game homestand with a 75-53 win on Saturday evening against Xavier (9-4, 0-1 BIG EAST) at Fiserv Forum.",
+     "sources": [
+      {
+       "name": "Marquette athletics",
+       "url": "https://gomarquette.com/news/2026/12/19/mens-basketball-mubb-vs-xavier"
+      }
+     ],
+     "image": "https://gomarquette.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/DSC06059.jpg",
+     "published": "2026-12-19T11:20:00Z"
     },
     {
      "tag": "",
@@ -124,20 +138,6 @@
      ],
      "image": "https://gomarquette.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/25/DSC03999.jpg",
      "published": "2026-12-14T16:04:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "#MUBB Defeats Mississippi State, 73-59, at Fiserv Forum",
-     "body": "The Marquette men's basketball team (8-4, 0-0 BIG EAST) concluded its non-conference schedule with a win on Saturday evening, defeating Mississippi State (7-4, 0-0 SEC), 73-59, at Fiserv Forum.",
-     "sources": [
-      {
-       "name": "Marquette athletics",
-       "url": "https://gomarquette.com/news/2026/12/12/mens-basketball-mubb-vs-mississippi-state"
-      }
-     ],
-     "image": "https://gomarquette.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/20250218_TK-1__3_.jpg",
-     "published": "2026-12-13T02:38:00Z"
     }
    ]
   }
@@ -153,6 +153,27 @@
    "me": false
   },
   {
+   "team": "St. John's Red Storm",
+   "abbr": "SJU",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Creighton Bluejays",
+   "abbr": "CREI",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Marquette Golden Eagles",
+   "abbr": "MARQ",
+   "w": 1,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "Providence Friars",
    "abbr": "PROV",
    "w": 1,
@@ -160,43 +181,8 @@
    "me": false
   },
   {
-   "team": "St. John's Red Storm",
-   "abbr": "SJU",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Xavier Musketeers",
-   "abbr": "XAV",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Creighton Bluejays",
-   "abbr": "CREI",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "UConn Huskies",
    "abbr": "CONN",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Villanova Wildcats",
-   "abbr": "VILL",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "DePaul Blue Demons",
-   "abbr": "DEP",
    "w": 0,
    "l": 0,
    "me": false
@@ -209,11 +195,25 @@
    "me": false
   },
   {
-   "team": "Marquette Golden Eagles",
-   "abbr": "MARQ",
+   "team": "Xavier Musketeers",
+   "abbr": "XAV",
    "w": 0,
-   "l": 0,
-   "me": true
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Villanova Wildcats",
+   "abbr": "VILL",
+   "w": 0,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "DePaul Blue Demons",
+   "abbr": "DEP",
+   "w": 0,
+   "l": 1,
+   "me": false
   },
   {
    "team": "Butler Bulldogs",
@@ -351,8 +351,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "75-53"
   },
   {
    "wk": "14",
@@ -361,7 +361,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 23",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -526,19 +527,19 @@
   }
  ],
  "scouting": {
-  "title": "Xavier Musketeers",
+  "title": "Butler Bulldogs",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 6:30 PM ET · Fiserv Forum"
+    "Wed, Dec 23 · 6:00 PM ET · Hinkle Fieldhouse"
    ],
    [
     "Record",
-    "9-3 · T-3rd in Big East (0-0 conference)"
+    "8-5 · T-6th in Big East (0-1 conference)"
    ],
    [
     "Last game",
-    "W 92-73 vs. Florida International"
+    "W 76-68 vs. Georgia Tech"
    ],
    [
     "Streak",
@@ -546,11 +547,11 @@
    ],
    [
     "Offense",
-    "84.8 points per game (50th of 365)"
+    "81.8 points per game (104th of 365)"
    ],
    [
     "Defense",
-    "69.2 points allowed per game (104th of 365)"
+    "72.4 points allowed per game (193rd of 365)"
    ]
   ],
   "keys": [],
@@ -563,29 +564,29 @@
  },
  "teamStats": [
   {
-   "v": "78.9",
+   "v": "78.6",
    "k": "Points per game",
-   "rank": 152,
+   "rank": 157,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "947 points in 12 games"
+   "d": "1022 points in 13 games"
   },
   {
-   "v": "58.0",
+   "v": "57.6",
    "k": "Points allowed per game",
    "rank": 2,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "696 allowed"
+   "d": "749 allowed"
   },
   {
-   "v": "+251",
+   "v": "+273",
    "k": "Point differential",
-   "rank": 20,
+   "rank": 10,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T01:27:57Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
+ "updated": "2026-12-20T07:30:45Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
  "team": {
   "abbr": "ATL",
   "name": "Atlanta Hawks",
@@ -10,16 +10,16 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "16-10",
+ "record": "17-10",
  "divisionPlace": "4th in the Eastern Conference",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 27",
-  "opponent": "Magic",
-  "opponentRecord": "14-12",
+  "week": "Game 28",
+  "opponent": "Thunder",
+  "opponentRecord": "14-13",
   "home": true,
-  "kickoffISO": "2026-12-20T00:00:00Z",
-  "dateLabel": "Sat, Dec 19",
+  "kickoffISO": "2026-12-21T00:00:00Z",
+  "dateLabel": "Sun, Dec 20",
   "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 122-115 at Nuggets",
-     "body": "The Hawks beat the Nuggets 122-115 on the road (Thu, Dec 17). They are 16-10, 4th in the Eastern Conference.",
+     "title": "Won 99-91 vs. Magic",
+     "body": "The Hawks beat the Magic 99-91 at home (Sat, Dec 19). They are 17-10, 4th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Magic",
-     "body": "Game 27: vs. the Magic (14-12), Sat, Dec 19 at 7:00 PM ET.",
+     "title": "Up next: vs. Thunder",
+     "body": "Game 28: vs. the Thunder (14-13), Sun, Dec 20 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -137,7 +137,7 @@
   {
    "team": "Atlanta Hawks",
    "abbr": "ATL",
-   "w": 16,
+   "w": 17,
    "l": 10,
    "me": true
   },
@@ -149,13 +149,6 @@
    "me": false
   },
   {
-   "team": "Orlando Magic",
-   "abbr": "ORL",
-   "w": 14,
-   "l": 12,
-   "me": false
-  },
-  {
    "team": "New York Knicks",
    "abbr": "NYK",
    "w": 15,
@@ -163,10 +156,17 @@
    "me": false
   },
   {
+   "team": "Orlando Magic",
+   "abbr": "ORL",
+   "w": 14,
+   "l": 13,
+   "me": false
+  },
+  {
    "team": "Chicago Bulls",
    "abbr": "CHI",
    "w": 12,
-   "l": 15,
+   "l": 16,
    "me": false
   },
   {
@@ -198,15 +198,15 @@
    "me": false
   },
   {
-   "team": "Charlotte Hornets",
-   "abbr": "CHA",
+   "team": "Brooklyn Nets",
+   "abbr": "BKN",
    "w": 9,
-   "l": 17,
+   "l": 18,
    "me": false
   },
   {
-   "team": "Brooklyn Nets",
-   "abbr": "BKN",
+   "team": "Charlotte Hornets",
+   "abbr": "CHA",
    "w": 9,
    "l": 18,
    "me": false
@@ -487,8 +487,8 @@
    "label": "Gm 27",
    "labelSpoken": "Game 27",
    "date": "Sat, Dec 19",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "99-91"
   },
   {
    "wk": "28",
@@ -497,7 +497,8 @@
    "label": "Gm 28",
    "labelSpoken": "Game 28",
    "date": "Sun, Dec 20",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "29",
@@ -987,31 +988,31 @@
   }
  ],
  "scouting": {
-  "title": "Orlando Magic",
+  "title": "Oklahoma City Thunder",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 7:00 PM ET"
+    "Sun, Dec 20 · 7:00 PM ET"
    ],
    [
     "Record",
-    "14-12 · 6th in the Eastern Conference"
+    "14-13 · T-9th in the Western Conference"
    ],
    [
     "Last game",
-    "W 101-97 at Nets"
+    "L 109-121 at Hornets"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "109.1 points per game (26th of 30)"
+    "113.0 points per game (17th of 30)"
    ],
    [
     "Defense",
-    "109.1 points allowed per game (7th of 30)"
+    "110.7 points allowed per game (11th of 30)"
    ]
   ],
   "keys": [],
@@ -1024,27 +1025,27 @@
  },
  "teamStats": [
   {
-   "v": "114.4",
+   "v": "113.9",
    "k": "Points per game",
-   "rank": 10,
+   "rank": 11,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2975 points in 26 games"
+   "d": "3074 points in 27 games"
   },
   {
-   "v": "112.3",
+   "v": "111.5",
    "k": "Points allowed per game",
-   "rank": 16,
+   "rank": 12,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2919 allowed"
+   "d": "3010 allowed"
   },
   {
-   "v": "+56",
+   "v": "+64",
    "k": "Point differential",
-   "rank": 12,
+   "rank": 11,
    "of": 30,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T12:32:36Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 7:32 AM ET",
+ "updated": "2026-12-20T07:30:45Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
  "team": {
   "abbr": "CHA",
   "name": "Charlotte Hornets",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "9-17",
- "divisionPlace": "13th in the Eastern Conference",
- "streak": "W4",
+ "record": "9-18",
+ "divisionPlace": "T-13th in the Eastern Conference",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 27",
-  "opponent": "Trail Blazers",
-  "opponentRecord": "16-11",
+  "week": "Game 28",
+  "opponent": "76ers",
+  "opponentRecord": "19-9",
   "home": true,
-  "kickoffISO": "2026-12-19T23:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "6:00 PM ET",
+  "kickoffISO": "2026-12-22T00:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 121-109 vs. Thunder",
-     "body": "The Hornets beat the Thunder 121-109 at home (Fri, Dec 18). They are 9-17, 13th in the Eastern Conference.",
+     "title": "Lost 119-108 vs. Trail Blazers",
+     "body": "The Hornets lost to the Trail Blazers 119-108 at home (Sat, Dec 19). They are 9-18, T-13th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Trail Blazers",
-     "body": "Game 27: vs. the Trail Blazers (16-11), Sat, Dec 19 at 6:00 PM ET.",
+     "title": "Up next: vs. 76ers",
+     "body": "Game 28: vs. the 76ers (19-9), Mon, Dec 21 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -80,7 +80,7 @@
   {
    "team": "Atlanta Hawks",
    "abbr": "ATL",
-   "w": 16,
+   "w": 17,
    "l": 10,
    "me": false
   },
@@ -92,13 +92,6 @@
    "me": false
   },
   {
-   "team": "Orlando Magic",
-   "abbr": "ORL",
-   "w": 14,
-   "l": 12,
-   "me": false
-  },
-  {
    "team": "New York Knicks",
    "abbr": "NYK",
    "w": 15,
@@ -106,10 +99,17 @@
    "me": false
   },
   {
+   "team": "Orlando Magic",
+   "abbr": "ORL",
+   "w": 14,
+   "l": 13,
+   "me": false
+  },
+  {
    "team": "Chicago Bulls",
    "abbr": "CHI",
    "w": 12,
-   "l": 15,
+   "l": 16,
    "me": false
   },
   {
@@ -141,18 +141,18 @@
    "me": false
   },
   {
-   "team": "Charlotte Hornets",
-   "abbr": "CHA",
-   "w": 9,
-   "l": 17,
-   "me": true
-  },
-  {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
    "w": 9,
    "l": 18,
    "me": false
+  },
+  {
+   "team": "Charlotte Hornets",
+   "abbr": "CHA",
+   "w": 9,
+   "l": 18,
+   "me": true
   },
   {
    "team": "Milwaukee Bucks",
@@ -430,8 +430,8 @@
    "label": "Gm 27",
    "labelSpoken": "Game 27",
    "date": "Sat, Dec 19",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "108-119"
   },
   {
    "wk": "28",
@@ -440,7 +440,8 @@
    "label": "Gm 28",
    "labelSpoken": "Game 28",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "29",
@@ -930,19 +931,19 @@
   }
  ],
  "scouting": {
-  "title": "Portland Trail Blazers",
+  "title": "Philadelphia 76ers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 6:00 PM ET"
+    "Mon, Dec 21 · 7:00 PM ET"
    ],
    [
     "Record",
-    "16-11 · 6th in the Western Conference"
+    "19-9 · 2nd in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 108-100 at Pacers"
+    "W 111-108 vs. Mavericks"
    ],
    [
     "Streak",
@@ -950,11 +951,11 @@
    ],
    [
     "Offense",
-    "113.6 points per game (12th of 30)"
+    "111.2 points per game (20th of 30)"
    ],
    [
     "Defense",
-    "110.5 points allowed per game (10th of 30)"
+    "112.1 points allowed per game (16th of 30)"
    ]
   ],
   "keys": [],
@@ -967,25 +968,25 @@
  },
  "teamStats": [
   {
-   "v": "103.7",
+   "v": "103.8",
    "k": "Points per game",
    "rank": 30,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2695 points in 26 games"
+   "d": "2803 points in 27 games"
   },
   {
-   "v": "108.5",
+   "v": "108.9",
    "k": "Points allowed per game",
-   "rank": 6,
+   "rank": 7,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2822 allowed"
+   "d": "2941 allowed"
   },
   {
-   "v": "-127",
+   "v": "-138",
    "k": "Point differential",
    "rank": 23,
    "of": 30,

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T01:27:57Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
+ "updated": "2026-12-20T07:30:45Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
  "team": {
   "abbr": "CLEM",
   "name": "Clemson Tigers",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
+ "record": "6-7",
  "divisionPlace": "T-2nd in ACC (0-0 conference)",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Cincinnati",
-  "opponentRecord": "10-1",
-  "home": false,
-  "kickoffISO": "2026-12-20T02:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "9:00 PM ET",
-  "venue": "Heritage Bank Center",
-  "note": "Neutral site"
+  "week": "Game 14",
+  "opponent": "Colgate",
+  "opponentRecord": "6-6",
+  "home": true,
+  "kickoffISO": "2026-12-22T19:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Littlejohn Coliseum",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 66-57 at South Carolina",
-     "body": "Clemson beat South Carolina 66-57 on the road (Tue, Dec 15). That puts them at 6-6, T-2nd in ACC (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 63-50 vs. Cincinnati",
+     "body": "Clemson lost to Cincinnati 63-50 on a neutral site (Sat, Dec 19). That puts them at 6-7, T-2nd in ACC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Cincinnati",
-     "body": "Game 13: vs. Cincinnati (10-1), Sat, Dec 19 at 9:00 PM ET, Heritage Bank Center.",
+     "title": "Up next: vs. Colgate",
+     "body": "Game 14: vs. Colgate (6-6), Tue, Dec 22 at 2:00 PM ET, Littlejohn Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -127,13 +127,6 @@
    "me": false
   },
   {
-   "team": "NC State Wolfpack",
-   "abbr": "NCSU",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Florida State Seminoles",
    "abbr": "FSU",
    "w": 0,
@@ -152,6 +145,13 @@
    "abbr": "STAN",
    "w": 0,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "NC State Wolfpack",
+   "abbr": "NCSU",
+   "w": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -311,8 +311,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "50-63"
   },
   {
    "wk": "14",
@@ -321,7 +321,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -486,31 +487,31 @@
   }
  ],
  "scouting": {
-  "title": "Cincinnati Bearcats",
+  "title": "Colgate Raiders",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 9:00 PM ET · Heritage Bank Center"
+    "Tue, Dec 22 · 2:00 PM ET · Littlejohn Coliseum"
    ],
    [
     "Record",
-    "10-1 · 2nd in Big 12 by overall record"
+    "6-6 · T-4th in Patriot by overall record"
    ],
    [
     "Last game",
-    "W 89-64 vs. Stetson"
+    "L 48-69 at Iona"
    ],
    [
     "Streak",
-    "W8"
+    "L2"
    ],
    [
     "Offense",
-    "81.5 points per game (116th of 365)"
+    "70.8 points per game (296th of 365)"
    ],
    [
     "Defense",
-    "64.7 points allowed per game (36th of 365)"
+    "67.6 points allowed per game (74th of 365)"
    ]
   ],
   "keys": [],
@@ -523,29 +524,29 @@
  },
  "teamStats": [
   {
-   "v": "71.5",
+   "v": "69.8",
    "k": "Points per game",
-   "rank": 292,
+   "rank": 306,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "858 points in 12 games"
+   "d": "908 points in 13 games"
   },
   {
-   "v": "68.6",
+   "v": "68.2",
    "k": "Points allowed per game",
-   "rank": 94,
+   "rank": 82,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "823 allowed"
+   "d": "886 allowed"
   },
   {
-   "v": "+35",
+   "v": "+22",
    "k": "Point differential",
-   "rank": 217,
+   "rank": 228,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

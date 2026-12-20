@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T01:27:57Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
+ "updated": "2026-12-20T07:30:45Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
  "team": {
   "abbr": "BYU",
   "name": "BYU Cougars",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-2",
- "divisionPlace": "T-4th in Big 12 by overall record",
- "streak": "W2",
+ "record": "10-3",
+ "divisionPlace": "8th in Big 12 by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "San Diego State",
-  "opponentRecord": "8-2",
-  "home": false,
-  "kickoffISO": "2026-12-20T03:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "10:00 PM ET",
-  "venue": "Acrisure Arena",
-  "note": "Neutral site"
+  "week": "Game 14",
+  "opponent": "La Salle",
+  "opponentRecord": "8-5",
+  "home": true,
+  "kickoffISO": "2026-12-23T02:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "9:00 PM ET",
+  "venue": "Marriott Center",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 106-57 vs. Weber State",
-     "body": "BYU beat Weber State 106-57 at home (Tue, Dec 15). That puts them at 10-2, T-4th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Lost 70-69 vs. San Diego State",
+     "body": "BYU lost to San Diego State 70-69 on a neutral site (Sat, Dec 19). That puts them at 10-3, 8th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. San Diego State",
-     "body": "Game 13: vs. San Diego State (8-2), Sat, Dec 19 at 10:00 PM ET, Acrisure Arena.",
+     "title": "Up next: vs. La Salle",
+     "body": "Game 14: vs. La Salle (8-5), Tue, Dec 22 at 9:00 PM ET, Marriott Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 24 in the AP Top 25",
-     "body": "BYU is ranked No. 24 in the latest AP Top 25, at 10-2.",
+     "body": "BYU is ranked No. 24 in the latest AP Top 25, at 10-3.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -82,7 +82,7 @@
   {
    "team": "Cincinnati Bearcats",
    "abbr": "CIN",
-   "w": 10,
+   "w": 11,
    "l": 1,
    "me": false
   },
@@ -94,11 +94,11 @@
    "me": false
   },
   {
-   "team": "BYU Cougars",
-   "abbr": "BYU",
+   "team": "Arizona Wildcats",
+   "abbr": "ARIZ",
    "w": 10,
    "l": 2,
-   "me": true
+   "me": false
   },
   {
    "team": "Kansas Jayhawks",
@@ -115,18 +115,18 @@
    "me": false
   },
   {
-   "team": "Arizona Wildcats",
-   "abbr": "ARIZ",
-   "w": 9,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "Texas Tech Red Raiders",
    "abbr": "TTU",
    "w": 9,
    "l": 2,
    "me": false
+  },
+  {
+   "team": "BYU Cougars",
+   "abbr": "BYU",
+   "w": 10,
+   "l": 3,
+   "me": true
   },
   {
    "team": "Iowa State Cyclones",
@@ -152,15 +152,8 @@
   {
    "team": "Baylor Bears",
    "abbr": "BAY",
-   "w": 7,
+   "w": 8,
    "l": 3,
-   "me": false
-  },
-  {
-   "team": "Utah Utes",
-   "abbr": "UTAH",
-   "w": 6,
-   "l": 5,
    "me": false
   },
   {
@@ -173,6 +166,13 @@
   {
    "team": "Kansas State Wildcats",
    "abbr": "KSU",
+   "w": 6,
+   "l": 6,
+   "me": false
+  },
+  {
+   "team": "Utah Utes",
+   "abbr": "UTAH",
    "w": 6,
    "l": 6,
    "me": false
@@ -313,8 +313,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "69-70"
   },
   {
    "wk": "14",
@@ -323,7 +323,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -489,31 +490,31 @@
   }
  ],
  "scouting": {
-  "title": "San Diego State Aztecs",
+  "title": "La Salle Explorers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 10:00 PM ET · Acrisure Arena"
+    "Tue, Dec 22 · 9:00 PM ET · Marriott Center"
    ],
    [
     "Record",
-    "8-2 · 4th in Pac-12 by overall record"
+    "8-5 · T-12th in A-10 by overall record"
    ],
    [
     "Last game",
-    "W 81-60 vs. Montana State"
+    "W 89-64 vs. Delaware Valley"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "82.3 points per game (92nd of 365)"
+    "76.4 points per game (196th of 365)"
    ],
    [
     "Defense",
-    "68.3 points allowed per game (87th of 365)"
+    "74.5 points allowed per game (234th of 365)"
    ]
   ],
   "keys": [],
@@ -526,29 +527,29 @@
  },
  "teamStats": [
   {
-   "v": "91.0",
+   "v": "89.3",
    "k": "Points per game",
-   "rank": 13,
+   "rank": 14,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1092 points in 12 games"
+   "d": "1161 points in 13 games"
   },
   {
    "v": "71.2",
    "k": "Points allowed per game",
-   "rank": 164,
+   "rank": 160,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "855 allowed"
+   "d": "925 allowed"
   },
   {
-   "v": "+237",
+   "v": "+236",
    "k": "Point differential",
-   "rank": 26,
+   "rank": 25,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T01:27:57Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
+ "updated": "2026-12-20T07:30:45Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
  "team": {
   "abbr": "TLSA",
   "name": "Tulsa Golden Hurricane",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-3",
- "divisionPlace": "3rd in American by overall record",
- "streak": "W5",
+ "record": "9-4",
+ "divisionPlace": "T-3rd in American by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "No. 18 Utah State",
-  "opponentRecord": "10-1",
-  "home": true,
-  "kickoffISO": "2026-12-20T01:30:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "8:30 PM ET",
+  "week": "Game 14",
+  "opponent": "San Francisco",
+  "opponentRecord": "9-5",
+  "home": false,
+  "kickoffISO": "2026-12-21T21:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "4:00 PM ET",
   "venue": "Comerica Center",
   "note": "Neutral site"
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 86-66 vs. Jackson State",
-     "body": "Tulsa beat Jackson State 86-66 at home (Tue, Dec 15). That puts them at 9-3, 3rd in American by overall record.",
+     "tag": "new",
+     "title": "Lost 80-69 vs. Utah State",
+     "body": "Tulsa lost to No. 18 Utah State 80-69 on a neutral site (Sat, Dec 19). That puts them at 9-4, T-3rd in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Utah State",
-     "body": "Game 13: vs. No. 18 Utah State (10-1), Sat, Dec 19 at 8:30 PM ET, Comerica Center.",
+     "title": "Up next: vs. San Francisco",
+     "body": "Game 14: vs. San Francisco (9-5), Mon, Dec 21 at 4:00 PM ET, Comerica Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Comeback Bid Comes Up Short Against No. 18 Utah State",
+     "body": "FRISCO, Texas - Trailing by as many as 19 in the first half to No. 18 Utah State, Tulsa's second half comeback bid came up short in an 80-69 defeat in the first game of the Texas Legends Collegiate Classic on Saturday in Fifth Third Arena.",
+     "sources": [
+      {
+       "name": "Tulsa athletics",
+       "url": "https://tulsahurricane.com/news/2026/12/19/mens-basketball-comeback-bid-comes-up-short-against-no-18-utah-state"
+      }
+     ],
+     "image": "https://tulsahurricane.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/halftime_9_large.jpg",
+     "published": "2026-12-20T04:34:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -118,18 +132,18 @@
    "me": false
   },
   {
-   "team": "Tulsa Golden Hurricane",
-   "abbr": "TLSA",
-   "w": 9,
-   "l": 3,
-   "me": true
-  },
-  {
    "team": "Rice Owls",
    "abbr": "RICE",
    "w": 9,
    "l": 4,
    "me": false
+  },
+  {
+   "team": "Tulsa Golden Hurricane",
+   "abbr": "TLSA",
+   "w": 9,
+   "l": 4,
+   "me": true
   },
   {
    "team": "North Texas Mean Green",
@@ -323,8 +337,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "8:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "69-80"
   },
   {
    "wk": "14",
@@ -333,7 +347,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -484,35 +499,31 @@
   }
  ],
  "scouting": {
-  "title": "Utah State Aggies",
+  "title": "San Francisco Dons",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 8:30 PM ET · Comerica Center"
+    "Mon, Dec 21 · 4:00 PM ET · Comerica Center"
    ],
    [
     "Record",
-    "10-1 · 2nd in Pac-12 by overall record"
-   ],
-   [
-    "Ranking",
-    "No. 18 in the AP Top 25"
+    "9-5 · T-5th in WCC by overall record"
    ],
    [
     "Last game",
-    "W 127-72 vs. Winthrop"
+    "L 75-79 vs. George Washington"
    ],
    [
     "Streak",
-    "W3"
+    "L1"
    ],
    [
     "Offense",
-    "98.5 points per game (3rd of 365)"
+    "73.1 points per game (267th of 365)"
    ],
    [
     "Defense",
-    "69.5 points allowed per game (114th of 365)"
+    "66.3 points allowed per game (58th of 365)"
    ]
   ],
   "keys": [],
@@ -525,27 +536,27 @@
  },
  "teamStats": [
   {
-   "v": "83.8",
+   "v": "82.7",
    "k": "Points per game",
-   "rank": 62,
+   "rank": 83,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1006 points in 12 games"
+   "d": "1075 points in 13 games"
   },
   {
-   "v": "63.5",
+   "v": "64.8",
    "k": "Points allowed per game",
-   "rank": 23,
+   "rank": 38,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "762 allowed"
+   "d": "842 allowed"
   },
   {
-   "v": "+244",
+   "v": "+233",
    "k": "Point differential",
-   "rank": 22,
+   "rank": 27,
    "of": 365,
    "tie": true,
    "lowIsGood": false

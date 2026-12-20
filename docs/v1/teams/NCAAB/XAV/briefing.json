@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T01:27:57Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
+ "updated": "2026-12-20T07:30:45Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
  "team": {
   "abbr": "XAV",
   "name": "Xavier Musketeers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-3",
- "divisionPlace": "T-3rd in Big East (0-0 conference)",
- "streak": "W2",
+ "record": "9-4",
+ "divisionPlace": "T-6th in Big East (0-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Marquette",
-  "opponentRecord": "8-4",
-  "home": false,
-  "kickoffISO": "2026-12-19T23:30:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "6:30 PM ET",
-  "venue": "Fiserv Forum",
+  "week": "Game 14",
+  "opponent": "Creighton",
+  "opponentRecord": "10-3",
+  "home": true,
+  "kickoffISO": "2026-12-23T01:30:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "8:30 PM ET",
+  "venue": "Cintas Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 92-73 vs. Florida International",
-     "body": "Xavier beat Florida International 92-73 at home (Sat, Dec 12). That puts them at 9-3, T-3rd in Big East (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 75-53 at Marquette",
+     "body": "Xavier lost to Marquette 75-53 on the road (Sat, Dec 19). That puts them at 9-4, T-6th in Big East (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Marquette",
-     "body": "Game 13: at Marquette (8-4), Sat, Dec 19 at 6:30 PM ET, Fiserv Forum.",
+     "title": "Up next: vs. Creighton",
+     "body": "Game 14: vs. Creighton (10-3), Tue, Dec 22 at 8:30 PM ET, Cintas Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men's Basketball Falls at Marquette",
+     "body": "MILWAUKEE - Xavier opened up BIG EAST play on Saturday evening at Fiserv Forum.",
+     "sources": [
+      {
+       "name": "Xavier athletics",
+       "url": "https://goxavier.com/news/2026/12/19/mens-basketball-at-marquette"
+      }
+     ],
+     "image": "https://goxavier.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/DSC08737.jpg",
+     "published": "2026-12-20T00:40:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://goxavier.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/XU_at_MARQUETTE_MBB_PREVIEW.png",
      "published": "2026-12-16T17:47:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Xavier Closes Non-Conference Action, Posts 92-73 Win Over FIU",
-     "body": "CINCINNATI - Xavier closed non-conference action with a 92-73 win over FIU at Cintas Center on Saturday night.",
-     "sources": [
-      {
-       "name": "Xavier athletics",
-       "url": "https://goxavier.com/news/2026/12/12/mens-basketball-xavier-closes-non-conference-action-posts-92-73-win-over-fiu"
-      }
-     ],
-     "image": "https://goxavier.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/DSC06463.png",
-     "published": "2026-12-13T02:06:00Z"
     }
    ]
   }
@@ -111,6 +111,27 @@
    "me": false
   },
   {
+   "team": "St. John's Red Storm",
+   "abbr": "SJU",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Creighton Bluejays",
+   "abbr": "CREI",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Marquette Golden Eagles",
+   "abbr": "MARQ",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Providence Friars",
    "abbr": "PROV",
    "w": 1,
@@ -118,43 +139,8 @@
    "me": false
   },
   {
-   "team": "St. John's Red Storm",
-   "abbr": "SJU",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Xavier Musketeers",
-   "abbr": "XAV",
-   "w": 0,
-   "l": 0,
-   "me": true
-  },
-  {
-   "team": "Creighton Bluejays",
-   "abbr": "CREI",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "UConn Huskies",
    "abbr": "CONN",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Villanova Wildcats",
-   "abbr": "VILL",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "DePaul Blue Demons",
-   "abbr": "DEP",
    "w": 0,
    "l": 0,
    "me": false
@@ -167,10 +153,24 @@
    "me": false
   },
   {
-   "team": "Marquette Golden Eagles",
-   "abbr": "MARQ",
+   "team": "Xavier Musketeers",
+   "abbr": "XAV",
    "w": 0,
-   "l": 0,
+   "l": 1,
+   "me": true
+  },
+  {
+   "team": "Villanova Wildcats",
+   "abbr": "VILL",
+   "w": 0,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "DePaul Blue Demons",
+   "abbr": "DEP",
+   "w": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -309,8 +309,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "53-75"
   },
   {
    "wk": "14",
@@ -319,7 +319,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "8:30 PM ET"
+   "time": "8:30 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -484,31 +485,31 @@
   }
  ],
  "scouting": {
-  "title": "Marquette Golden Eagles",
+  "title": "Creighton Bluejays",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 6:30 PM ET · Fiserv Forum"
+    "Tue, Dec 22 · 8:30 PM ET · Cintas Center"
    ],
    [
     "Record",
-    "8-4 · T-3rd in Big East (0-0 conference)"
+    "10-3 · T-1st in Big East (1-0 conference)"
    ],
    [
     "Last game",
-    "W 73-59 vs. Mississippi State"
+    "W 86-77 vs. Villanova"
    ],
    [
     "Streak",
-    "W4"
+    "W3"
    ],
    [
     "Offense",
-    "78.9 points per game (152nd of 365)"
+    "82.8 points per game (81st of 365)"
    ],
    [
     "Defense",
-    "58.0 points allowed per game (2nd of 365)"
+    "73.9 points allowed per game (218th of 365)"
    ]
   ],
   "keys": [],
@@ -521,27 +522,27 @@
  },
  "teamStats": [
   {
-   "v": "84.8",
+   "v": "82.3",
    "k": "Points per game",
-   "rank": 50,
+   "rank": 89,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1017 points in 12 games"
+   "d": "1070 points in 13 games"
   },
   {
-   "v": "69.2",
+   "v": "69.6",
    "k": "Points allowed per game",
-   "rank": 104,
+   "rank": 120,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "830 allowed"
+   "d": "905 allowed"
   },
   {
-   "v": "+187",
+   "v": "+165",
    "k": "Point differential",
-   "rank": 49,
+   "rank": 66,
    "of": 365,
    "tie": true,
    "lowIsGood": false

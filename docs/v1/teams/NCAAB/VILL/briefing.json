@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T01:27:57Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
+ "updated": "2026-12-20T07:30:45Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
  "team": {
   "abbr": "VILL",
   "name": "Villanova Wildcats",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-3",
- "divisionPlace": "T-3rd in Big East (0-0 conference)",
- "streak": "W3",
+ "record": "8-4",
+ "divisionPlace": "T-6th in Big East (0-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Creighton",
-  "opponentRecord": "9-3",
-  "home": false,
-  "kickoffISO": "2026-12-20T01:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "8:00 PM ET",
-  "venue": "CHI Health Center Omaha",
+  "week": "Game 13",
+  "opponent": "Providence",
+  "opponentRecord": "8-5",
+  "home": true,
+  "kickoffISO": "2026-12-22T23:30:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "6:30 PM ET",
+  "venue": "Finneran Pavilion",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 60-52 vs. Wisconsin",
-     "body": "Villanova beat Wisconsin 60-52 on a neutral site (Sat, Dec 12). That puts them at 8-3, T-3rd in Big East (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 86-77 at Creighton",
+     "body": "Villanova lost to Creighton 86-77 on the road (Sat, Dec 19). That puts them at 8-4, T-6th in Big East (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Creighton",
-     "body": "Game 12: at Creighton (9-3), Sat, Dec 19 at 8:00 PM ET, CHI Health Center Omaha.",
+     "title": "Up next: vs. Providence",
+     "body": "Game 13: vs. Providence (8-5), Tue, Dec 22 at 6:30 PM ET, Finneran Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Creighton Outlasts Wildcats 86-77",
+     "body": "Villanova closed the gap several times in the second half but was unable to complete the rally",
+     "sources": [
+      {
+       "name": "Villanova athletics",
+       "url": "https://villanova.com/news/2026/12/19/mens-basketball-creighton-outlasts-wildcats-86-77.aspx"
+      }
+     ],
+     "image": "https://villanova.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/1st_Half-10.jpg",
+     "published": "2026-12-20T04:04:00Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -125,6 +139,27 @@
    "me": false
   },
   {
+   "team": "St. John's Red Storm",
+   "abbr": "SJU",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Creighton Bluejays",
+   "abbr": "CREI",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Marquette Golden Eagles",
+   "abbr": "MARQ",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Providence Friars",
    "abbr": "PROV",
    "w": 1,
@@ -132,43 +167,8 @@
    "me": false
   },
   {
-   "team": "St. John's Red Storm",
-   "abbr": "SJU",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Xavier Musketeers",
-   "abbr": "XAV",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Creighton Bluejays",
-   "abbr": "CREI",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "UConn Huskies",
    "abbr": "CONN",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Villanova Wildcats",
-   "abbr": "VILL",
-   "w": 0,
-   "l": 0,
-   "me": true
-  },
-  {
-   "team": "DePaul Blue Demons",
-   "abbr": "DEP",
    "w": 0,
    "l": 0,
    "me": false
@@ -181,10 +181,24 @@
    "me": false
   },
   {
-   "team": "Marquette Golden Eagles",
-   "abbr": "MARQ",
+   "team": "Xavier Musketeers",
+   "abbr": "XAV",
    "w": 0,
-   "l": 0,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Villanova Wildcats",
+   "abbr": "VILL",
+   "w": 0,
+   "l": 1,
+   "me": true
+  },
+  {
+   "team": "DePaul Blue Demons",
+   "abbr": "DEP",
+   "w": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -313,8 +327,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "77-86"
   },
   {
    "wk": "13",
@@ -323,7 +337,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "6:30 PM ET"
+   "time": "6:30 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -496,31 +511,31 @@
   }
  ],
  "scouting": {
-  "title": "Creighton Bluejays",
+  "title": "Providence Friars",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 8:00 PM ET · CHI Health Center Omaha"
+    "Tue, Dec 22 · 6:30 PM ET · Finneran Pavilion"
    ],
    [
     "Record",
-    "9-3 · T-3rd in Big East (0-0 conference)"
+    "8-5 · T-1st in Big East (1-0 conference)"
    ],
    [
     "Last game",
-    "W 85-53 vs. Mount St. Mary's"
+    "L 60-80 vs. Syracuse"
    ],
    [
     "Streak",
-    "W2"
+    "L1"
    ],
    [
     "Offense",
-    "82.5 points per game (88th of 365)"
+    "74.9 points per game (231st of 365)"
    ],
    [
     "Defense",
-    "73.7 points allowed per game (216th of 365)"
+    "66.4 points allowed per game (61st of 365)"
    ]
   ],
   "keys": [],
@@ -533,27 +548,27 @@
  },
  "teamStats": [
   {
-   "v": "74.7",
+   "v": "74.9",
    "k": "Points per game",
-   "rank": 238,
+   "rank": 232,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "822 points in 11 games"
+   "d": "899 points in 12 games"
   },
   {
-   "v": "66.2",
+   "v": "67.8",
    "k": "Points allowed per game",
-   "rank": 56,
+   "rank": 78,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "728 allowed"
+   "d": "814 allowed"
   },
   {
-   "v": "+94",
+   "v": "+85",
    "k": "Point differential",
-   "rank": 143,
+   "rank": 159,
    "of": 365,
    "tie": false,
    "lowIsGood": false

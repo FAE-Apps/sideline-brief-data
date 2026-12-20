@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T01:27:57Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
+ "updated": "2026-12-20T07:30:45Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
  "team": {
   "abbr": "CSUN",
   "name": "Cal State Northridge Matadors",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-5",
+ "record": "6-5",
  "divisionPlace": "T-1st in Big West (2-0 conference)",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "La Sierra",
-  "opponentRecord": null,
+  "week": "Game 12",
+  "opponent": "North Dakota State",
+  "opponentRecord": "4-11",
   "home": true,
-  "kickoffISO": "2026-12-20T03:00:00Z",
-  "dateLabel": "Sat, Dec 19",
+  "kickoffISO": "2026-12-23T03:00:00Z",
+  "dateLabel": "Tue, Dec 22",
   "timeLabel": "10:00 PM ET",
   "venue": "Premier America Credit Union Arena",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 82-72 vs. North Dakota",
-     "body": "Cal State Northridge beat North Dakota 82-72 at home (Sat, Dec 12). That puts them at 5-5, T-1st in Big West (2-0 conference).",
+     "tag": "new",
+     "title": "Won 123-65 vs. La Sierra",
+     "body": "Cal State Northridge beat La Sierra 123-65 at home (Sat, Dec 19). That puts them at 6-5, T-1st in Big West (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. La Sierra",
-     "body": "Game 11: vs. La Sierra, Sat, Dec 19 at 10:00 PM ET, Premier America Credit Union Arena.",
+     "title": "Up next: vs. North Dakota State",
+     "body": "Game 12: vs. North Dakota State (4-11), Tue, Dec 22 at 10:00 PM ET, Premier America Credit Union Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "CSUN Tops Century Mark in Points in Win Over La Sierra",
+     "body": "CSUN Men's Basketball scored its second-most points in team history in a 123-65 victory over La Sierra on Saturday night at Premier America Credit Union Arena.",
+     "sources": [
+      {
+       "name": "Cal State Northridge athletics",
+       "url": "https://gomatadors.com/news/2026/12/19/mens-basketball-csun-spreads-wealth-in-victory-over-la-sierra"
+      }
+     ],
+     "image": "https://gomatadors.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/_14_Omer_Dahan8.jpg",
+     "published": "2026-12-20T05:15:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://gomatadors.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/Team23.jpg",
      "published": "2026-12-02T19:49:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "CSUN Knocks Off Weber State on the Road, 89-67",
-     "body": "CSUN Men's Basketball collected its first road victory of the season with a near wire-to-wire 89-67 win over Weber State on Wednesday at Dee Events Center. Five Matadors scored in double figures with Brooklyn Hicks leading the way with a career-best 23 points.",
-     "sources": [
-      {
-       "name": "Cal State Northridge athletics",
-       "url": "https://gomatadors.com/news/2026/11/25/mens-basketball-csun-knocks-off-weber-state-on-the-road-89-67"
-      }
-     ],
-     "image": "https://gomatadors.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/25/1K7A2954.jpg",
-     "published": "2026-11-26T02:20:00Z"
     }
    ]
   }
@@ -209,15 +209,15 @@
    "me": false
   },
   {
-   "team": "Cal State Fullerton Titans",
-   "abbr": "CSUF",
+   "team": "Cal State Bakersfield Roadrunners",
+   "abbr": "CSUB",
    "w": 1,
    "l": 1,
    "me": false
   },
   {
-   "team": "Cal State Bakersfield Roadrunners",
-   "abbr": "CSUB",
+   "team": "Cal State Fullerton Titans",
+   "abbr": "CSUF",
    "w": 1,
    "l": 1,
    "me": false
@@ -366,8 +366,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 19",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "123-65"
   },
   {
    "wk": "12",
@@ -376,7 +376,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 22",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -559,30 +560,65 @@
    "time": "8:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "North Dakota State Bison",
+  "facts": [
+   [
+    "Game",
+    "Tue, Dec 22 · 10:00 PM ET · Premier America Credit Union Arena"
+   ],
+   [
+    "Record",
+    "4-11 · 8th in Summit by overall record"
+   ],
+   [
+    "Last game",
+    "L 73-94 at Illinois State"
+   ],
+   [
+    "Streak",
+    "L2"
+   ],
+   [
+    "Offense",
+    "76.7 points per game (191st of 365)"
+   ],
+   [
+    "Defense",
+    "82.2 points allowed per game (343rd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "85.1",
+   "v": "88.5",
    "k": "Points per game",
-   "rank": 45,
+   "rank": 21,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "851 points in 10 games"
+   "d": "974 points in 11 games"
   },
   {
-   "v": "82.8",
+   "v": "81.2",
    "k": "Points allowed per game",
-   "rank": 347,
+   "rank": 338,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "828 allowed"
+   "d": "893 allowed"
   },
   {
-   "v": "+23",
+   "v": "+81",
    "k": "Point differential",
-   "rank": 223,
+   "rank": 164,
    "of": 365,
    "tie": true,
    "lowIsGood": false

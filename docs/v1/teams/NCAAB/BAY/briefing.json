@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T01:27:57Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
+ "updated": "2026-12-20T07:30:45Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
  "team": {
   "abbr": "BAY",
   "name": "Baylor Bears",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
- "divisionPlace": "12th in Big 12 by overall record",
- "streak": "W2",
+ "record": "8-3",
+ "divisionPlace": "T-11th in Big 12 by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Washington",
-  "opponentRecord": "7-5",
-  "home": false,
-  "kickoffISO": "2026-12-20T03:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "10:00 PM ET",
-  "venue": "Alaska Airlines Arena",
+  "week": "Game 12",
+  "opponent": "University of The Ozarks",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-21T20:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "3:00 PM ET",
+  "venue": "Foster Pavilion",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 85-60 vs. Queens University",
-     "body": "Baylor beat Queens University 85-60 at home (Wed, Dec 9). That puts them at 7-3, 12th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Won 79-70 at Washington",
+     "body": "Baylor beat Washington 79-70 on the road (Sat, Dec 19). That puts them at 8-3, T-11th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Washington",
-     "body": "Game 11: at Washington (7-5), Sat, Dec 19 at 10:00 PM ET, Alaska Airlines Arena.",
+     "title": "Up next: vs. University of The Ozarks",
+     "body": "Game 12: vs. University of The Ozarks, Mon, Dec 21 at 3:00 PM ET, Foster Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Williams Leads MBB Past Washington With Career Performance in 79-70 Victory",
+     "body": "SEATTLE – Baylor men's basketball snagged a 79-70 win over Washington on Saturday night at Climate Pledge Arena in Seattle, thanks in part to a career performance by junior guard Isaac Williams IV.",
+     "sources": [
+      {
+       "name": "Baylor athletics",
+       "url": "https://baylorbears.com/news/2026/12/19/mens-basketball-williams-leads-mbb-past-washington-with-career-performance-in-79-70-victory"
+      }
+     ],
+     "image": "https://baylorbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/Web_Header-_0000_IMG_4590.jpeg",
+     "published": "2026-12-20T05:59:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://baylorbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/MBB_Isaac_Web.jpg",
      "published": "2026-11-27T05:59:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "MBB Greets No. 22/20 Gonzaga at Players Era 16",
-     "body": "From the Baylor athletics site · Wed, Nov 25.",
-     "sources": [
-      {
-       "name": "Baylor athletics",
-       "url": "https://baylorbears.com/news/2026/11/25/mens-basketball-mbb-greets-no-22-20-gonzaga-at-players-era-16"
-      }
-     ],
-     "image": "https://baylorbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/25/MBB_Elijah_Web.jpeg",
-     "published": "2026-11-25T20:15:00Z"
     }
    ]
   }
@@ -183,7 +183,7 @@
   {
    "team": "Cincinnati Bearcats",
    "abbr": "CIN",
-   "w": 10,
+   "w": 11,
    "l": 1,
    "me": false
   },
@@ -195,8 +195,8 @@
    "me": false
   },
   {
-   "team": "BYU Cougars",
-   "abbr": "BYU",
+   "team": "Arizona Wildcats",
+   "abbr": "ARIZ",
    "w": 10,
    "l": 2,
    "me": false
@@ -216,17 +216,17 @@
    "me": false
   },
   {
-   "team": "Arizona Wildcats",
-   "abbr": "ARIZ",
+   "team": "Texas Tech Red Raiders",
+   "abbr": "TTU",
    "w": 9,
    "l": 2,
    "me": false
   },
   {
-   "team": "Texas Tech Red Raiders",
-   "abbr": "TTU",
-   "w": 9,
-   "l": 2,
+   "team": "BYU Cougars",
+   "abbr": "BYU",
+   "w": 10,
+   "l": 3,
    "me": false
   },
   {
@@ -253,16 +253,9 @@
   {
    "team": "Baylor Bears",
    "abbr": "BAY",
-   "w": 7,
+   "w": 8,
    "l": 3,
    "me": true
-  },
-  {
-   "team": "Utah Utes",
-   "abbr": "UTAH",
-   "w": 6,
-   "l": 5,
-   "me": false
   },
   {
    "team": "UCF Knights",
@@ -274,6 +267,13 @@
   {
    "team": "Kansas State Wildcats",
    "abbr": "KSU",
+   "w": 6,
+   "l": 6,
+   "me": false
+  },
+  {
+   "team": "Utah Utes",
+   "abbr": "UTAH",
    "w": 6,
    "l": 6,
    "me": false
@@ -394,8 +394,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 19",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "79-70"
   },
   {
    "wk": "12",
@@ -404,7 +404,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Mon, Dec 21",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -584,67 +585,32 @@
    "time": "1:30 PM ET"
   }
  ],
- "scouting": {
-  "title": "Washington Huskies",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 19 · 10:00 PM ET · Alaska Airlines Arena"
-   ],
-   [
-    "Record",
-    "7-5 · T-14th in Big Ten (0-2 conference)"
-   ],
-   [
-    "Last game",
-    "L 78-91 vs. UCLA"
-   ],
-   [
-    "Streak",
-    "L1"
-   ],
-   [
-    "Offense",
-    "78.0 points per game (168th of 365)"
-   ],
-   [
-    "Defense",
-    "71.7 points allowed per game (178th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "83.8",
+   "v": "83.4",
    "k": "Points per game",
-   "rank": 63,
+   "rank": 67,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "838 points in 10 games"
+   "d": "917 points in 11 games"
   },
   {
-   "v": "66.8",
+   "v": "67.1",
    "k": "Points allowed per game",
-   "rank": 65,
+   "rank": 69,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "668 allowed"
+   "d": "738 allowed"
   },
   {
-   "v": "+170",
+   "v": "+179",
    "k": "Point differential",
-   "rank": 64,
+   "rank": 55,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],
