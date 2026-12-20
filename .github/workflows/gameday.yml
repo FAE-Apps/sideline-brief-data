@@ -1,0 +1,92 @@
+name: Game-day briefings
+
+# NFL finals within about 30 minutes on game days.
+#
+# GitHub starts scheduled runs late (often 30-45 minutes), so instead of one cron per half hour,
+# one job stays up through the game window and rebuilds on its own clock at :02 and :32 (ET).
+# A job can run at most 6 hours, so before 5h45m it starts the next run of this workflow
+# (allowed with the built-in token for workflow_dispatch) and exits.
+#
+# Game windows (ET): Thu, Fri, Sat, Sun noon to 1 a.m.; Mon 7 p.m. to 1 a.m.
+# Free: public repo, Linux runner. "Build briefings" still runs every 3 hours all week.
+
+on:
+  schedule:
+    # Window starts, UTC (ET + 5): 11:30 a.m. ET Thu-Sun, 6:30 p.m. ET Mon.
+    - cron: "30 16 * * 0,4,5,6"
+    - cron: "30 23 * * 1"
+    # Backups mid-window, in case a hand-off is ever lost. If a run is already going, these wait
+    # in line and exit at once if the window has closed.
+    - cron: "45 21 * * 0,4,5,6"
+    - cron: "45 2 * * 0,1,2,5,6"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: gameday
+  cancel-in-progress: false
+
+jobs:
+  loop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Rebuild every 30 minutes through the game window
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # In a window? Shift the clock back an hour so 12:00-12:59 a.m. counts as the night before.
+          in_window() {
+            local d h
+            d=$(TZ=America/New_York date -d '-1 hour' +%u)   # 1 = Mon ... 7 = Sun
+            h=$(TZ=America/New_York date -d '-1 hour' +%H)
+            h=$((10#$h))
+            if [[ $d -ge 4 && $h -ge 11 ]]; then return 0; fi   # Thu-Sun noon to 1 a.m.
+            if [[ $d -eq 1 && $h -ge 18 ]]; then return 0; fi   # Mon 7 p.m. to 1 a.m.
+            return 1
+          }
+
+          build_and_push() {
+            python build.py || { echo "::warning::build.py failed; trying again next slot"; return 0; }
+            git add docs
+            if git diff --cached --quiet; then echo "No changes"; return 0; fi
+            git commit -q -m "Update briefings $(date -u +%Y-%m-%dT%H:%MZ) (game day)"
+            for i in 1 2 3; do
+              git pull -q --rebase origin main && git push -q origin HEAD:main && return 0
+              sleep 10
+            done
+            echo "::warning::push failed; trying again next slot"
+            git reset -q --hard origin/main
+          }
+
+          start=$(date +%s)
+          limit=$((5 * 3600 + 45 * 60))
+
+          # The window-start runs fire before noon (or 7 p.m.) ET; wait up to 45 minutes for it to open.
+          for i in $(seq 1 45); do in_window && break; sleep 60; done
+          if ! in_window; then echo "Outside the game window; nothing to do."; exit 0; fi
+
+          while in_window && (( $(date +%s) - start < limit )); do
+            build_and_push
+            # Sleep to the next :02 or :32.
+            now=$(date +%s)
+            min=$((10#$(date -u +%M)))
+            if (( min < 2 )); then next=2; elif (( min < 32 )); then next=32; else next=62; fi
+            target=$(( now - now % 3600 + next * 60 ))
+            (( target - now > 0 )) && sleep $(( target - now ))
+          done
+
+          if in_window; then
+            echo "Handing off to a fresh run."
+            gh workflow run gameday.yml --ref main -R "$GITHUB_REPOSITORY"
+          fi
