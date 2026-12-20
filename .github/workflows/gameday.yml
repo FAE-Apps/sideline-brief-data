@@ -56,17 +56,20 @@ jobs:
             return 1
           }
 
+          # The briefings are generated files, so never merge: start each slot from the latest
+          # main, build, push; if someone else pushed first, start over from their commit.
           build_and_push() {
-            python build.py || { echo "::warning::build.py failed; trying again next slot"; return 0; }
-            git add docs
-            if git diff --cached --quiet; then echo "No changes"; return 0; fi
-            git commit -q -m "Update briefings $(date -u +%Y-%m-%dT%H:%MZ) (game day)"
             for i in 1 2 3; do
-              git pull -q --rebase origin main && git push -q origin HEAD:main && return 0
+              git rebase --abort >/dev/null 2>&1 || true
+              git fetch -q --depth=1 origin main && git reset -q --hard origin/main || { sleep 10; continue; }
+              python build.py || { echo "::warning::build.py failed; trying again next slot"; return 0; }
+              git add docs
+              if git diff --cached --quiet; then echo "No changes"; return 0; fi
+              git commit -q -m "Update briefings $(date -u +%Y-%m-%dT%H:%MZ) (game day)"
+              if git push -q origin HEAD:main; then echo "Pushed"; return 0; fi
               sleep 10
             done
-            echo "::warning::push failed; trying again next slot"
-            git reset -q --hard origin/main
+            echo "::warning::push failed 3 times; trying again next slot"
           }
 
           start=$(date +%s)
