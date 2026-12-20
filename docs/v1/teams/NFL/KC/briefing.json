@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T03:51:31Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 10:51 PM ET",
+ "updated": "2026-12-20T07:01:46Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 2:01 AM ET",
  "team": {
   "abbr": "KC",
   "name": "Kansas City Chiefs",
@@ -62,9 +62,9 @@
    "items": [
     {
      "tag": "q",
-     "tagText": "4 Q",
+     "tagText": "5 Q",
      "title": "Week 15 injury report",
-     "body": "Questionable or limited: Jaydn Ott (RB), Jaylon Moore (T), Jeffrey Bassa (LB), Omarr Norman-Lott (DT).",
+     "body": "Questionable or limited: Bryson Eason (DT), Jaylon Moore (T), Jeffrey Bassa (LB), L'Jarius Sneed (CB), Omarr Norman-Lott (DT).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -197,6 +197,19 @@
     {
      "tag": "new",
      "kind": "link",
+     "title": "AFC playoff picture: How far back are the Chiefs after the Bills game?",
+     "body": "From Arrowhead Pride, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Arrowhead Pride",
+       "url": "https://www.arrowheadpride.com/kansas-city-chiefs-nfl-playoffs/219759/afc-playoff-picture-chiefs-bills-one-seed-afc-west"
+      }
+     ],
+     "published": "2026-12-20T04:35:00Z"
+    },
+    {
+     "tag": "new",
+     "kind": "link",
      "title": "Chiefs-Patriots Week 15 Final injury report: 5 Chiefs listed questionable",
      "body": "From Arrowhead Pride, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
      "sources": [
@@ -232,37 +245,24 @@
       }
      ],
      "published": "2026-12-19T17:00:00Z"
-    },
-    {
-     "tag": "new",
-     "kind": "link",
-     "title": "Travis Kelce apologized to Eric Bieniemy after Week 13 sideline outburst",
-     "body": "From Arrowhead Pride, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Arrowhead Pride",
-       "url": "https://www.arrowheadpride.com/kansas-city-chiefs-news/219736/travis-kelce-apologized-eric-bieniemy-week-13-sideline-outburst"
-      }
-     ],
-     "published": "2026-12-19T15:00:00Z"
     }
    ]
   }
  ],
  "injuries": [
   {
-   "player": "Jaydn Ott",
-   "pos": "RB",
+   "player": "Bryson Eason",
+   "pos": "DT",
    "injury": "Illness",
-   "status": "Did Not Participate In Practice",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 15 report"
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Jaylon Moore",
    "pos": "T",
    "injury": "Ankle",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 15 report · practice: Limited Participation in Practice"
   },
@@ -270,15 +270,23 @@
    "player": "Jeffrey Bassa",
    "pos": "LB",
    "injury": "Ankle",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 15 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "L'Jarius Sneed",
+   "pos": "CB",
+   "injury": "Knee",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 15 report · practice: Full Participation in Practice"
   },
   {
    "player": "Omarr Norman-Lott",
    "pos": "DT",
    "injury": "Knee",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 15 report · practice: Limited Participation in Practice"
   }
@@ -322,7 +330,7 @@
     "seed": 1,
     "team": "Buffalo Bills",
     "abbr": "BUF",
-    "w": 11,
+    "w": 12,
     "l": 2,
     "divisionLeader": true,
     "tied": false,
@@ -482,7 +490,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Sat, Dec 19",
+  "updatedLabel": "As of Sun, Dec 20",
   "rows": [
    {
     "group": "Offense",
@@ -911,7 +919,7 @@
    ],
    [
     "Record",
-    "7-6 · 2nd in AFC East (4 games back)"
+    "7-6 · 2nd in AFC East (4.5 games back)"
    ],
    [
     "Line",
@@ -931,11 +939,11 @@
    ],
    [
     "Defense",
-    "22.0 points allowed per game (14th of 32)"
+    "22.0 points allowed per game (13th of 32)"
    ],
    [
     "Injuries",
-    "Week 15: 0 ruled out"
+    "Week 15: 2 ruled out (Drake Maye, Caleb Lomu)"
    ]
   ],
   "keys": [],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T03:51:31Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 10:51 PM ET",
+ "updated": "2026-12-20T07:01:46Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 2:01 AM ET",
  "team": {
   "abbr": "NE",
   "name": "New England Patriots",
@@ -11,7 +11,7 @@
  },
  "season": "2026",
  "record": "7-6",
- "divisionPlace": "2nd in AFC East (4 games back)",
+ "divisionPlace": "2nd in AFC East (4.5 games back)",
  "streak": "L1",
  "nextGame": {
   "week": "Week 15",
@@ -32,7 +32,7 @@
     {
      "tag": "",
      "title": "Lost 10-9 vs. Vikings",
-     "body": "The Patriots lost to the Vikings 10-9 at home in Week 14 (Thu, Dec 10). That puts them at 7-6, 2nd in AFC East (4 games back). Passing: Tommy DeVito 16/33, 163 yds, 2 INT. Rushing: Rhamondre Stevenson 13 car, 34 yds. Receiving: Romeo Doubs 4 rec, 54 yds.",
+     "body": "The Patriots lost to the Vikings 10-9 at home in Week 14 (Thu, Dec 10). That puts them at 7-6, 2nd in AFC East (4.5 games back). Passing: Tommy DeVito 16/33, 163 yds, 2 INT. Rushing: Rhamondre Stevenson 13 car, 34 yds. Receiving: Romeo Doubs 4 rec, 54 yds.",
      "sources": [
       {
        "name": "Pro Football Reference box score",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "11 Q",
+     "tag": "out",
+     "tagText": "2 OUT",
      "title": "Week 15 injury report",
-     "body": "Questionable or limited: Caleb Lomu (T), Darius Muasau (LB), DeMario Douglas (WR), Drake Maye (QB), Matt Pryor (G), Morgan Moses (T)….",
+     "body": "Out: Caleb Lomu (T), Drake Maye (QB). Questionable or limited: DeMario Douglas (WR), Tommy DeVito (QB), TreVeyon Henderson (RB).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -212,63 +212,23 @@
    "player": "Caleb Lomu",
    "pos": "T",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
-  },
-  {
-   "player": "Darius Muasau",
-   "pos": "LB",
-   "injury": "Shoulder",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "DeMario Douglas",
-   "pos": "WR",
-   "injury": "Ankle",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
   },
   {
    "player": "Drake Maye",
    "pos": "QB",
    "injury": "Fibula",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 15 report"
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 15 report · practice: Did Not Participate In Practice"
   },
   {
-   "player": "Matt Pryor",
-   "pos": "G",
-   "injury": "Thumb",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Morgan Moses",
-   "pos": "T",
-   "injury": "Knee",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Reggie Gilliam",
-   "pos": "FB",
-   "injury": "Back",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Rhamondre Stevenson",
-   "pos": "RB",
-   "injury": "Knee",
-   "status": "Limited",
+   "player": "DeMario Douglas",
+   "pos": "WR",
+   "injury": "Ankle",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 15 report · practice: Limited Participation in Practice"
   },
@@ -276,7 +236,7 @@
    "player": "Tommy DeVito",
    "pos": "QB",
    "injury": "Chest",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
    "note": "Week 15 report · practice: Limited Participation in Practice"
   },
@@ -284,17 +244,9 @@
    "player": "TreVeyon Henderson",
    "pos": "RB",
    "injury": "Illness",
-   "status": "Limited",
+   "status": "Questionable",
    "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Will Campbell",
-   "pos": "T",
-   "injury": "Ankle",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
+   "note": "Week 15 report · practice: Full Participation in Practice"
   }
  ],
  "injuryNote": "From the official Week 15 injury report (via nflverse).",
@@ -302,7 +254,7 @@
   {
    "team": "Buffalo Bills",
    "abbr": "BUF",
-   "w": 11,
+   "w": 12,
    "l": 2,
    "me": false
   },
@@ -336,7 +288,7 @@
     "seed": 1,
     "team": "Buffalo Bills",
     "abbr": "BUF",
-    "w": 11,
+    "w": 12,
     "l": 2,
     "divisionLeader": true,
     "tied": false,
@@ -496,7 +448,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Sat, Dec 19",
+  "updatedLabel": "As of Sun, Dec 20",
   "rows": [
    {
     "group": "Offense",
@@ -977,7 +929,7 @@
   {
    "v": "22.0",
    "k": "Points allowed per game",
-   "rank": 14,
+   "rank": 13,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
