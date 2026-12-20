@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T12:32:36Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 7:32 AM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "LOU",
   "name": "Louisville Cardinals",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-4",
+ "record": "9-4",
  "divisionPlace": "T-2nd in ACC (0-0 conference)",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Eastern Michigan",
-  "opponentRecord": "7-4",
-  "home": true,
-  "kickoffISO": "2026-12-19T18:30:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "1:30 PM ET",
-  "venue": "KFC Yum! Center",
+  "week": "Game 14",
+  "opponent": "Virginia Tech",
+  "opponentRecord": "10-3",
+  "home": false,
+  "kickoffISO": "2026-12-31T01:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Cassell Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 73-57 vs. Long Island University",
-     "body": "Louisville beat Long Island University 73-57 at home (Wed, Dec 16). That puts them at 8-4, T-2nd in ACC (0-0 conference).",
+     "tag": "new",
+     "title": "Won 61-55 vs. Eastern Michigan",
+     "body": "Louisville beat Eastern Michigan 61-55 at home (Sat, Dec 19). That puts them at 9-4, T-2nd in ACC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Eastern Michigan",
-     "body": "Game 13: vs. Eastern Michigan (7-4), Sat, Dec 19 at 1:30 PM ET, KFC Yum! Center.",
+     "title": "Up next: at Virginia Tech",
+     "body": "Game 14: at Virginia Tech (10-3), Wed, Dec 30 at 8:00 PM ET, Cassell Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Cards Stave Off Eagles with 61-55 Win",
+     "body": "LOUISVILLE, Ky. – RV/No. 25 Louisville men's basketball staved off Eastern Michigan on Saturday afternoon at the KFC Yum! Center and will head to the holiday break on a 61-55 victory.",
+     "sources": [
+      {
+       "name": "Louisville athletics",
+       "url": "https://gocards.com/news/2026/12/19/mens-basketball-cards-stave-off-eagles-with-61-55-win"
+      }
+     ],
+     "image": "https://gocards.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/MS_BKCM2026-27vEASTERN_MICHIGAN_05227.JPG",
+     "published": "2026-12-19T21:57:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "Louisville Hosts Eastern Michigan on Saturday",
      "body": "LOUISVILLE, Ky. - Louisville men's basketball looks to close out its slate before the holiday break with a matchup against Eastern Michigan. The Cards and Eagles face off on Saturday afternoon at 1:30 p.m. ET. The game will be televised on The CW.",
@@ -153,15 +167,15 @@
    "me": false
   },
   {
-   "team": "Duke Blue Devils",
-   "abbr": "DUKE",
+   "team": "SMU Mustangs",
+   "abbr": "SMU",
    "w": 0,
    "l": 0,
    "me": false
   },
   {
-   "team": "SMU Mustangs",
-   "abbr": "SMU",
+   "team": "Duke Blue Devils",
+   "abbr": "DUKE",
    "w": 0,
    "l": 0,
    "me": false
@@ -176,6 +190,13 @@
   {
    "team": "Miami Hurricanes",
    "abbr": "MIA",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Virginia Tech Hokies",
+   "abbr": "VT",
    "w": 0,
    "l": 0,
    "me": false
@@ -209,20 +230,6 @@
    "me": false
   },
   {
-   "team": "Virginia Tech Hokies",
-   "abbr": "VT",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Wake Forest Demon Deacons",
-   "abbr": "WAKE",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Boston College Eagles",
    "abbr": "BC",
    "w": 0,
@@ -242,6 +249,13 @@
    "w": 0,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "Wake Forest Demon Deacons",
+   "abbr": "WAKE",
+   "w": 0,
+   "l": 0,
+   "me": false
   },
   {
    "team": "Georgia Tech Yellow Jackets",
@@ -386,8 +400,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "1:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "61-55"
   },
   {
    "wk": "14",
@@ -396,7 +410,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 30",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -561,31 +576,31 @@
   }
  ],
  "scouting": {
-  "title": "Eastern Michigan Eagles",
+  "title": "Virginia Tech Hokies",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 1:30 PM ET · KFC Yum! Center"
+    "Wed, Dec 30 · 8:00 PM ET · Cassell Coliseum"
    ],
    [
     "Record",
-    "7-4 · T-5th in MAC (2-2 conference)"
+    "10-3 · T-2nd in ACC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 67-44 vs. Central Michigan"
+    "W 69-68 vs. UCF"
    ],
    [
     "Streak",
-    "W1"
+    "W3"
    ],
    [
     "Offense",
-    "72.7 points per game (270th of 365)"
+    "80.3 points per game (131st of 365)"
    ],
    [
     "Defense",
-    "65.7 points allowed per game (49th of 365)"
+    "67.6 points allowed per game (76th of 365)"
    ]
   ],
   "keys": [],
@@ -598,27 +613,27 @@
  },
  "teamStats": [
   {
-   "v": "81.2",
+   "v": "79.6",
    "k": "Points per game",
-   "rank": 122,
+   "rank": 139,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "974 points in 12 games"
+   "d": "1035 points in 13 games"
   },
   {
-   "v": "72.8",
+   "v": "71.5",
    "k": "Points allowed per game",
-   "rank": 201,
+   "rank": 171,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "874 allowed"
+   "d": "929 allowed"
   },
   {
-   "v": "+100",
+   "v": "+106",
    "k": "Point differential",
-   "rank": 137,
+   "rank": 131,
    "of": 365,
    "tie": true,
    "lowIsGood": false

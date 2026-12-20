@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "LIB",
   "name": "Liberty Flames",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-4",
- "divisionPlace": "T-2nd in CUSA by overall record",
- "streak": "W3",
+ "record": "9-4",
+ "divisionPlace": "2nd in CUSA by overall record",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Dayton",
-  "opponentRecord": "6-6",
+  "week": "Game 14",
+  "opponent": "Maryland Eastern Shore",
+  "opponentRecord": "2-14",
   "home": true,
-  "kickoffISO": "2026-12-19T23:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "6:00 PM ET",
+  "kickoffISO": "2026-12-22T21:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "4:00 PM ET",
   "venue": "Liberty Arena",
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 81-62 vs. Coppin State",
-     "body": "Liberty beat Coppin State 81-62 at home (Thu, Dec 17). That puts them at 8-4, T-2nd in CUSA by overall record.",
+     "title": "Won 85-81 vs. Dayton",
+     "body": "Liberty beat Dayton 85-81 at home (Sat, Dec 19). That puts them at 9-4, 2nd in CUSA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Dayton",
-     "body": "Game 13: vs. Dayton (6-6), Sat, Dec 19 at 6:00 PM ET, Liberty Arena.",
+     "title": "Up next: vs. Maryland Eastern Shore",
+     "body": "Game 14: vs. Maryland Eastern Shore (2-14), Tue, Dec 22 at 4:00 PM ET, Liberty Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "MBB Game Day: Dayton",
      "body": "From the Liberty athletics site · Fri, Dec 18.",
@@ -106,9 +106,16 @@
   {
    "team": "Kennesaw State Owls",
    "abbr": "KENN",
-   "w": 8,
+   "w": 9,
    "l": 3,
    "me": false
+  },
+  {
+   "team": "Liberty Flames",
+   "abbr": "LIB",
+   "w": 9,
+   "l": 4,
+   "me": true
   },
   {
    "team": "Western Kentucky Hilltoppers",
@@ -123,13 +130,6 @@
    "w": 8,
    "l": 4,
    "me": false
-  },
-  {
-   "team": "Liberty Flames",
-   "abbr": "LIB",
-   "w": 8,
-   "l": 4,
-   "me": true
   },
   {
    "team": "Florida International Panthers",
@@ -302,8 +302,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "85-81"
   },
   {
    "wk": "14",
@@ -312,7 +312,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -464,31 +465,31 @@
   }
  ],
  "scouting": {
-  "title": "Dayton Flyers",
+  "title": "Maryland Eastern Shore Hawks",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 6:00 PM ET · Liberty Arena"
+    "Tue, Dec 22 · 4:00 PM ET · Liberty Arena"
    ],
    [
     "Record",
-    "6-6 · 14th in A-10 by overall record"
+    "2-14 · 8th in MEAC by overall record"
    ],
    [
     "Last game",
-    "W 67-55 vs. UT Rio Grande Valley"
+    "L 49-58 at Hampton"
    ],
    [
     "Streak",
-    "W1"
+    "L9"
    ],
    [
     "Offense",
-    "76.8 points per game (194th of 365)"
+    "55.2 points per game (365th of 365)"
    ],
    [
     "Defense",
-    "72.1 points allowed per game (188th of 365)"
+    "73.3 points allowed per game (210th of 365)"
    ]
   ],
   "keys": [],
@@ -501,25 +502,25 @@
  },
  "teamStats": [
   {
-   "v": "84.0",
+   "v": "84.1",
    "k": "Points per game",
-   "rank": 56,
+   "rank": 58,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1008 points in 12 games"
+   "d": "1093 points in 13 games"
   },
   {
-   "v": "68.1",
+   "v": "69.1",
    "k": "Points allowed per game",
-   "rank": 84,
+   "rank": 102,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "817 allowed"
+   "d": "898 allowed"
   },
   {
-   "v": "+191",
+   "v": "+195",
    "k": "Point differential",
    "rank": 46,
    "of": 365,

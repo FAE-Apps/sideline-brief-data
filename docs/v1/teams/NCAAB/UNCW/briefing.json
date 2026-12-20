@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "UNCW",
   "name": "UNC Wilmington Seahawks",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "11-1",
+ "record": "12-1",
  "divisionPlace": "1st in CAA by overall record",
- "streak": "W7",
+ "streak": "W8",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Radford",
-  "opponentRecord": "6-7",
+  "week": "Game 14",
+  "opponent": "Columbia College (SC)",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-19T19:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "2:00 PM ET",
+  "kickoffISO": "2026-12-28T22:00:00Z",
+  "dateLabel": "Mon, Dec 28",
+  "timeLabel": "5:00 PM ET",
   "venue": "Trask Coliseum",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 78-68 at Georgia Southern",
-     "body": "UNC Wilmington beat Georgia Southern 78-68 on the road (Sat, Dec 12). That puts them at 11-1, 1st in CAA by overall record.",
+     "tag": "new",
+     "title": "Won 92-64 vs. Radford",
+     "body": "UNC Wilmington beat Radford 92-64 at home (Sat, Dec 19). That puts them at 12-1, 1st in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Radford",
-     "body": "Game 13: vs. Radford (6-7), Sat, Dec 19 at 2:00 PM ET, Trask Coliseum.",
+     "title": "Up next: vs. Columbia College (SC)",
+     "body": "Game 14: vs. Columbia College (SC), Mon, Dec 28 at 5:00 PM ET, Trask Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men's Hoops Races Past Highlanders, 92-64",
+     "body": "The UNCW men's basketball team secured its best 13-game start in program history with a 92-64 wire-to-wire victory over Radford on Saturday afternoon at a sold-out Trask Coliseum.",
+     "sources": [
+      {
+       "name": "UNC Wilmington athletics",
+       "url": "https://uncwsports.com/news/2026/12/19/mens-basketball-mens-hoops-races-past-highlanders-92-64.aspx"
+      }
+     ],
+     "image": "https://uncwsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/IMG_6975.jpeg",
+     "published": "2026-12-19T21:32:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://uncwsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/IMG_6749.jpeg",
      "published": "2026-12-14T16:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Seahawks Run Win Streak to Seven Games",
-     "body": "Sophomore guard Tahlan Pettway poured in 17 points, a career-high seven rebounds, six assists and matched a career best with five steals as the UNCW men's basketball team ran its season-long win streak to seven games with a 78-68 road win at Georgia Southern on Saturday evening at the Hill Convocation Center.",
-     "sources": [
-      {
-       "name": "UNC Wilmington athletics",
-       "url": "https://uncwsports.com/news/2026/12/12/mens-basketball-seahawks-run-win-streak-to-seven-games.aspx"
-      }
-     ],
-     "image": "https://uncwsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/IMG_6761.jpeg",
-     "published": "2026-12-13T00:28:00Z"
     }
    ]
   }
@@ -106,7 +106,7 @@
   {
    "team": "UNC Wilmington Seahawks",
    "abbr": "UNCW",
-   "w": 11,
+   "w": 12,
    "l": 1,
    "me": true
   },
@@ -115,13 +115,6 @@
    "abbr": "STBK",
    "w": 10,
    "l": 3,
-   "me": false
-  },
-  {
-   "team": "Towson Tigers",
-   "abbr": "TOW",
-   "w": 7,
-   "l": 4,
    "me": false
   },
   {
@@ -146,6 +139,20 @@
    "me": false
   },
   {
+   "team": "Towson Tigers",
+   "abbr": "TOW",
+   "w": 7,
+   "l": 5,
+   "me": false
+  },
+  {
+   "team": "Drexel Dragons",
+   "abbr": "DREX",
+   "w": 6,
+   "l": 6,
+   "me": false
+  },
+  {
    "team": "Elon Phoenix",
    "abbr": "ELON",
    "w": 6,
@@ -160,17 +167,10 @@
    "me": false
   },
   {
-   "team": "Drexel Dragons",
-   "abbr": "DREX",
-   "w": 5,
-   "l": 6,
-   "me": false
-  },
-  {
    "team": "Northeastern Huskies",
    "abbr": "NE",
    "w": 5,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
@@ -183,7 +183,7 @@
   {
    "team": "Hampton Pirates",
    "abbr": "HAMP",
-   "w": 3,
+   "w": 4,
    "l": 9,
    "me": false
   },
@@ -191,7 +191,7 @@
    "team": "Monmouth Hawks",
    "abbr": "MONM",
    "w": 1,
-   "l": 11,
+   "l": 12,
    "me": false
   }
  ],
@@ -323,8 +323,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "92-64"
   },
   {
    "wk": "14",
@@ -333,7 +333,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 28",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -483,67 +484,32 @@
    "date": "Tue, Mar 2"
   }
  ],
- "scouting": {
-  "title": "Radford Highlanders",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 19 · 2:00 PM ET · Trask Coliseum"
-   ],
-   [
-    "Record",
-    "6-7 · 4th in Big South by overall record"
-   ],
-   [
-    "Last game",
-    "W 93-43 vs. Bluefield University"
-   ],
-   [
-    "Streak",
-    "W1"
-   ],
-   [
-    "Offense",
-    "77.2 points per game (186th of 365)"
-   ],
-   [
-    "Defense",
-    "68.9 points allowed per game (104th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "88.4",
+   "v": "88.7",
    "k": "Points per game",
    "rank": 20,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1061 points in 12 games"
+   "d": "1153 points in 13 games"
   },
   {
-   "v": "74.3",
+   "v": "73.5",
    "k": "Points allowed per game",
-   "rank": 224,
+   "rank": 213,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "892 allowed"
+   "d": "956 allowed"
   },
   {
-   "v": "+169",
+   "v": "+197",
    "k": "Point differential",
-   "rank": 60,
+   "rank": 44,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

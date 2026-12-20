@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "UMES",
   "name": "Maryland Eastern Shore Hawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-13",
+ "record": "2-14",
  "divisionPlace": "8th in MEAC by overall record",
- "streak": "L8",
+ "streak": "L9",
  "nextGame": {
-  "week": "Game 17",
-  "opponent": "Hampton",
-  "opponentRecord": "3-9",
+  "week": "Game 18",
+  "opponent": "Liberty",
+  "opponentRecord": "9-4",
   "home": false,
-  "kickoffISO": "2026-12-19T19:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Convocation Center (VA)",
+  "kickoffISO": "2026-12-22T21:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Liberty Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 77-41 at Saint Joseph's",
-     "body": "Maryland Eastern Shore lost to Saint Joseph's 77-41 on the road (Wed, Dec 16). That puts them at 2-13, 8th in MEAC by overall record.",
+     "tag": "new",
+     "title": "Lost 58-49 at Hampton",
+     "body": "Maryland Eastern Shore lost to Hampton 58-49 on the road (Sat, Dec 19). That puts them at 2-14, 8th in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Hampton",
-     "body": "Game 17: at Hampton (3-9), Sat, Dec 19 at 2:00 PM ET, Convocation Center (VA).",
+     "title": "Up next: at Liberty",
+     "body": "Game 18: at Liberty (9-4), Tue, Dec 22 at 4:00 PM ET, Liberty Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -66,14 +66,7 @@
   {
    "team": "Delaware State Hornets",
    "abbr": "DSU",
-   "w": 5,
-   "l": 8,
-   "me": false
-  },
-  {
-   "team": "Morgan State Bears",
-   "abbr": "MORG",
-   "w": 4,
+   "w": 6,
    "l": 8,
    "me": false
   },
@@ -82,6 +75,13 @@
    "abbr": "NORF",
    "w": 5,
    "l": 11,
+   "me": false
+  },
+  {
+   "team": "Morgan State Bears",
+   "abbr": "MORG",
+   "w": 4,
+   "l": 9,
    "me": false
   },
   {
@@ -102,14 +102,14 @@
    "team": "Coppin State Eagles",
    "abbr": "COPP",
    "w": 3,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
    "team": "Maryland Eastern Shore Hawks",
    "abbr": "UMES",
    "w": 2,
-   "l": 13,
+   "l": 14,
    "me": true
   }
  ],
@@ -280,8 +280,8 @@
    "label": "Gm 17",
    "labelSpoken": "Game 17",
    "date": "Sat, Dec 19",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "49-58"
   },
   {
    "wk": "18",
@@ -290,7 +290,8 @@
    "label": "Gm 18",
    "labelSpoken": "Game 18",
    "date": "Tue, Dec 22",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "19",
@@ -416,31 +417,31 @@
   }
  ],
  "scouting": {
-  "title": "Hampton Pirates",
+  "title": "Liberty Flames",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 2:00 PM ET · Convocation Center (VA)"
+    "Tue, Dec 22 · 4:00 PM ET · Liberty Arena"
    ],
    [
     "Record",
-    "3-9 · 12th in CAA by overall record"
+    "9-4 · 2nd in CUSA by overall record"
    ],
    [
     "Last game",
-    "W 122-59 vs. Mid-Atlantic Christian"
+    "W 85-81 vs. Dayton"
    ],
    [
     "Streak",
-    "W2"
+    "W4"
    ],
    [
     "Offense",
-    "66.7 points per game (332nd of 365)"
+    "84.1 points per game (58th of 365)"
    ],
    [
     "Defense",
-    "71.8 points allowed per game (179th of 365)"
+    "69.1 points allowed per game (102nd of 365)"
    ]
   ],
   "keys": [],
@@ -453,27 +454,27 @@
  },
  "teamStats": [
   {
-   "v": "55.7",
+   "v": "55.2",
    "k": "Points per game",
    "rank": 365,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "835 points in 15 games"
+   "d": "884 points in 16 games"
   },
   {
-   "v": "74.3",
+   "v": "73.3",
    "k": "Points allowed per game",
-   "rank": 224,
+   "rank": 210,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "1115 allowed"
+   "d": "1173 allowed"
   },
   {
-   "v": "-280",
+   "v": "-289",
    "k": "Point differential",
-   "rank": 361,
+   "rank": 362,
    "of": 365,
    "tie": false,
    "lowIsGood": false

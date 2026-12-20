@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "EIU",
   "name": "Eastern Illinois Panthers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-10",
+ "record": "3-11",
  "divisionPlace": "T-2nd in OVC (0-0 conference)",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Northern Illinois",
-  "opponentRecord": "8-4",
-  "home": false,
-  "kickoffISO": "2026-12-19T20:00:00Z",
-  "dateLabel": "Sat, Dec 19",
+  "week": "Game 15",
+  "opponent": "East-West University",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-22T20:00:00Z",
+  "dateLabel": "Tue, Dec 22",
   "timeLabel": "3:00 PM ET",
-  "venue": "NIU Convocation Center",
+  "venue": "Groniger Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 68-47 vs. Arkansas-Pine Bluff",
-     "body": "Eastern Illinois beat Arkansas-Pine Bluff 68-47 at home (Sat, Dec 12). That puts them at 3-10, T-2nd in OVC (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 73-54 at Northern Illinois",
+     "body": "Eastern Illinois lost to Northern Illinois 73-54 on the road (Sat, Dec 19). That puts them at 3-11, T-2nd in OVC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Northern Illinois",
-     "body": "Game 14: at Northern Illinois (8-4), Sat, Dec 19 at 3:00 PM ET, NIU Convocation Center.",
+     "title": "Up next: vs. East-West University",
+     "body": "Game 15: vs. East-West University, Tue, Dec 22 at 3:00 PM ET, Groniger Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Panthers Fall On The Road at NIU",
+     "body": "Northern Illinois used production from its bench to its advantage on Saturday afternoon as the Huskies beat Eastern Illinois, 73-54, from the NIU Convocation Center.",
+     "sources": [
+      {
+       "name": "Eastern Illinois athletics",
+       "url": "https://eiupanthers.com/news/2026/12/19/mens-basketball-panthers-fall-on-the-road-at-niu.aspx"
+      }
+     ],
+     "image": "https://eiupanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/_team_atIndiana_e5F2A7657.jpg",
+     "published": "2026-12-19T22:23:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -96,20 +110,6 @@
      ],
      "image": "https://eiupanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/player_week_calloway_mbb_pow_11288646.png",
      "published": "2026-12-14T20:31:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Balanced Effort Leads Panthers To 68-47 win",
-     "body": "Eastern Illinois received an all-around performance on Saturday afternoon as the Panthers pulled away in the second half for a 68-47 win over visiting Arkansas Pine Bluff at Groniger Arena.",
-     "sources": [
-      {
-       "name": "Eastern Illinois athletics",
-       "url": "https://eiupanthers.com/news/2026/12/12/mens-basketball-balanced-effort-leads-panthers-to-68-47-win.aspx"
-      }
-     ],
-     "image": "https://eiupanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/Vogel_Tanner_EIUMBBvsArk_9634.jpg",
-     "published": "2026-12-12T23:23:00Z"
     }
    ]
   }
@@ -139,13 +139,6 @@
    "me": false
   },
   {
-   "team": "Lindenwood Lions",
-   "abbr": "LIN",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Southeast Missouri State Redhawks",
    "abbr": "SEMO",
    "w": 0,
@@ -155,6 +148,13 @@
   {
    "team": "Morehead State Eagles",
    "abbr": "MORE",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Lindenwood Lions",
+   "abbr": "LIN",
    "w": 0,
    "l": 0,
    "me": false
@@ -319,8 +319,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "54-73"
   },
   {
    "wk": "15",
@@ -329,7 +329,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -481,67 +482,32 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "Northern Illinois Huskies",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 19 · 3:00 PM ET · NIU Convocation Center"
-   ],
-   [
-    "Record",
-    "8-4 · T-1st in Horizon (2-0 conference)"
-   ],
-   [
-    "Last game",
-    "L 61-67 at Lindenwood"
-   ],
-   [
-    "Streak",
-    "L1"
-   ],
-   [
-    "Offense",
-    "75.6 points per game (219th of 365)"
-   ],
-   [
-    "Defense",
-    "70.8 points allowed per game (154th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "66.8",
+   "v": "65.9",
    "k": "Points per game",
-   "rank": 328,
+   "rank": 337,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "868 points in 13 games"
+   "d": "922 points in 14 games"
   },
   {
-   "v": "79.7",
+   "v": "79.2",
    "k": "Points allowed per game",
-   "rank": 319,
+   "rank": 314,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1036 allowed"
+   "d": "1109 allowed"
   },
   {
-   "v": "-168",
+   "v": "-187",
    "k": "Point differential",
-   "rank": 347,
+   "rank": 352,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

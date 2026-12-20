@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T12:32:36Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 7:32 AM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "DSU",
   "name": "Delaware State Hornets",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-8",
+ "record": "6-8",
  "divisionPlace": "2nd in MEAC by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Franklin Pierce",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-19T18:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Memorial Hall (DE)",
+  "week": "Game 15",
+  "opponent": "Rutgers",
+  "opponentRecord": "7-4",
+  "home": false,
+  "kickoffISO": "2026-12-29T23:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Jersey Mike’s Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 97-54 at UConn",
-     "body": "Delaware State lost to No. 16 UConn 97-54 on the road (Tue, Dec 15). That puts them at 5-8, 2nd in MEAC by overall record.",
+     "tag": "new",
+     "title": "Won 77-68 vs. Franklin Pierce",
+     "body": "Delaware State beat Franklin Pierce 77-68 at home (Sat, Dec 19). That puts them at 6-8, 2nd in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Franklin Pierce",
-     "body": "Game 14: vs. Franklin Pierce, Sat, Dec 19 at 1:00 PM ET, Memorial Hall (DE).",
+     "title": "Up next: at Rutgers",
+     "body": "Game 15: at Rutgers (7-4), Tue, Dec 29 at 6:00 PM ET, Jersey Mike’s Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -110,20 +110,6 @@
      ],
      "image": "https://dsuhornets.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/BFP_3588.jpg",
      "published": "2026-12-14T13:43:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Parker, Sullivan lead Delaware State past Longwood 91-80 for signature Nonconference win",
-     "body": "From the Delaware State athletics site · Sat, Dec 12.",
-     "sources": [
-      {
-       "name": "Delaware State athletics",
-       "url": "https://dsuhornets.com/news/2026/12/12/mens-basketball-parker-and-sullivan-lead-delaware-state-over-longwood-91-80.aspx"
-      }
-     ],
-     "image": "https://dsuhornets.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/Screenshot_2026-12-12_at_4.14.48_PM.png",
-     "published": "2026-12-12T21:07:00Z"
     }
    ]
   }
@@ -141,22 +127,22 @@
   {
    "team": "Delaware State Hornets",
    "abbr": "DSU",
-   "w": 5,
+   "w": 6,
    "l": 8,
    "me": true
-  },
-  {
-   "team": "Morgan State Bears",
-   "abbr": "MORG",
-   "w": 4,
-   "l": 8,
-   "me": false
   },
   {
    "team": "Norfolk State Spartans",
    "abbr": "NORF",
    "w": 5,
    "l": 11,
+   "me": false
+  },
+  {
+   "team": "Morgan State Bears",
+   "abbr": "MORG",
+   "w": 4,
+   "l": 9,
    "me": false
   },
   {
@@ -177,14 +163,14 @@
    "team": "Coppin State Eagles",
    "abbr": "COPP",
    "w": 3,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
    "team": "Maryland Eastern Shore Hawks",
    "abbr": "UMES",
    "w": 2,
-   "l": 13,
+   "l": 14,
    "me": false
   }
  ],
@@ -326,8 +312,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "77-68"
   },
   {
    "wk": "15",
@@ -336,7 +322,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -457,30 +444,65 @@
    "date": "Thu, Mar 4"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Rutgers Scarlet Knights",
+  "facts": [
+   [
+    "Game",
+    "Tue, Dec 29 · 6:00 PM ET · Jersey Mike’s Arena"
+   ],
+   [
+    "Record",
+    "7-4 · T-6th in Big Ten (1-1 conference)"
+   ],
+   [
+    "Last game",
+    "W 85-67 vs. Saint Peter's"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "83.2 points per game (73rd of 365)"
+   ],
+   [
+    "Defense",
+    "71.9 points allowed per game (184th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "72.4",
+   "v": "72.7",
    "k": "Points per game",
-   "rank": 275,
+   "rank": 273,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "941 points in 13 games"
+   "d": "1018 points in 14 games"
   },
   {
-   "v": "74.1",
+   "v": "73.6",
    "k": "Points allowed per game",
-   "rank": 220,
+   "rank": 214,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "963 allowed"
+   "d": "1031 allowed"
   },
   {
-   "v": "-22",
+   "v": "-13",
    "k": "Point differential",
-   "rank": 276,
+   "rank": 263,
    "of": 365,
    "tie": true,
    "lowIsGood": false

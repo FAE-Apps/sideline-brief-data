@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "TCU",
   "name": "TCU Horned Frogs",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-2",
- "divisionPlace": "T-5th in Big 12 by overall record",
- "streak": "W4",
+ "record": "10-2",
+ "divisionPlace": "T-4th in Big 12 by overall record",
+ "streak": "W5",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Holy Cross",
-  "opponentRecord": "3-10",
+  "week": "Game 13",
+  "opponent": "Houston Christian",
+  "opponentRecord": "9-3",
   "home": true,
-  "kickoffISO": "2026-12-19T22:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "5:00 PM ET",
+  "kickoffISO": "2026-12-23T01:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "8:00 PM ET",
   "venue": "Schollmaier Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 69-53 vs. Clemson",
-     "body": "TCU beat Clemson 69-53 at home (Sat, Dec 12). That puts them at 9-2, T-5th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Won 90-67 vs. Holy Cross",
+     "body": "TCU beat Holy Cross 90-67 at home (Sat, Dec 19). That puts them at 10-2, T-4th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Holy Cross",
-     "body": "Game 12: vs. Holy Cross (3-10), Sat, Dec 19 at 5:00 PM ET, Schollmaier Arena.",
+     "title": "Up next: vs. Houston Christian",
+     "body": "Game 13: vs. Houston Christian (9-3), Tue, Dec 22 at 8:00 PM ET, Schollmaier Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -188,6 +188,13 @@
    "me": false
   },
   {
+   "team": "West Virginia Mountaineers",
+   "abbr": "WVU",
+   "w": 11,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "BYU Cougars",
    "abbr": "BYU",
    "w": 10,
@@ -195,11 +202,18 @@
    "me": false
   },
   {
-   "team": "West Virginia Mountaineers",
-   "abbr": "WVU",
+   "team": "Kansas Jayhawks",
+   "abbr": "KU",
    "w": 10,
    "l": 2,
    "me": false
+  },
+  {
+   "team": "TCU Horned Frogs",
+   "abbr": "TCU",
+   "w": 10,
+   "l": 2,
+   "me": true
   },
   {
    "team": "Arizona Wildcats",
@@ -214,20 +228,6 @@
    "w": 9,
    "l": 2,
    "me": false
-  },
-  {
-   "team": "Kansas Jayhawks",
-   "abbr": "KU",
-   "w": 9,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "TCU Horned Frogs",
-   "abbr": "TCU",
-   "w": 9,
-   "l": 2,
-   "me": true
   },
   {
    "team": "Iowa State Cyclones",
@@ -258,13 +258,6 @@
    "me": false
   },
   {
-   "team": "UCF Knights",
-   "abbr": "UCF",
-   "w": 7,
-   "l": 5,
-   "me": false
-  },
-  {
    "team": "Utah Utes",
    "abbr": "UTAH",
    "w": 6,
@@ -272,15 +265,22 @@
    "me": false
   },
   {
-   "team": "Colorado Buffaloes",
-   "abbr": "COLO",
-   "w": 6,
-   "l": 5,
+   "team": "UCF Knights",
+   "abbr": "UCF",
+   "w": 7,
+   "l": 6,
    "me": false
   },
   {
    "team": "Kansas State Wildcats",
    "abbr": "KSU",
+   "w": 6,
+   "l": 6,
+   "me": false
+  },
+  {
+   "team": "Colorado Buffaloes",
+   "abbr": "COLO",
    "w": 6,
    "l": 6,
    "me": false
@@ -404,8 +404,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "90-67"
   },
   {
    "wk": "13",
@@ -414,7 +414,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -586,31 +587,31 @@
   }
  ],
  "scouting": {
-  "title": "Holy Cross Crusaders",
+  "title": "Houston Christian Huskies",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 5:00 PM ET · Schollmaier Arena"
+    "Tue, Dec 22 · 8:00 PM ET · Schollmaier Arena"
    ],
    [
     "Record",
-    "3-10 · 10th in Patriot by overall record"
+    "9-3 · T-5th in Southland (2-2 conference)"
    ],
    [
     "Last game",
-    "L 70-86 at Texas A&M"
+    "W 91-67 vs. New Orleans"
    ],
    [
     "Streak",
-    "L1"
+    "W2"
    ],
    [
     "Offense",
-    "67.8 points per game (324th of 365)"
+    "84.4 points per game (55th of 365)"
    ],
    [
     "Defense",
-    "75.4 points allowed per game (247th of 365)"
+    "69.8 points allowed per game (125th of 365)"
    ]
   ],
   "keys": [],
@@ -623,29 +624,29 @@
  },
  "teamStats": [
   {
-   "v": "87.6",
+   "v": "87.8",
    "k": "Points per game",
-   "rank": 25,
+   "rank": 23,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "964 points in 11 games"
+   "d": "1054 points in 12 games"
   },
   {
-   "v": "70.7",
+   "v": "70.4",
    "k": "Points allowed per game",
-   "rank": 149,
+   "rank": 143,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "778 allowed"
+   "d": "845 allowed"
   },
   {
-   "v": "+186",
+   "v": "+209",
    "k": "Point differential",
-   "rank": 49,
+   "rank": 38,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "APP",
   "name": "App State Mountaineers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-4",
- "divisionPlace": "T-7th in Sun Belt (0-0 conference)",
- "streak": "W1",
+ "record": "9-4",
+ "divisionPlace": "T-9th in Sun Belt (0-0 conference)",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Louisiana Tech",
-  "opponentRecord": "8-4",
+  "week": "Game 14",
+  "opponent": "Grambling",
+  "opponentRecord": "6-6",
   "home": false,
-  "kickoffISO": "2026-12-19T21:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Thomas Assembly Center",
+  "kickoffISO": "2026-12-21T19:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Fredrick C. Hobdy Assembly Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 89-62 vs. East Carolina",
-     "body": "App State beat East Carolina 89-62 at home (Sun, Dec 13). That puts them at 8-4, T-7th in Sun Belt (0-0 conference).",
+     "tag": "new",
+     "title": "Won 51-47 at Louisiana Tech",
+     "body": "App State beat Louisiana Tech 51-47 on the road (Sat, Dec 19). That puts them at 9-4, T-9th in Sun Belt (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Louisiana Tech",
-     "body": "Game 13: at Louisiana Tech (8-4), Sat, Dec 19 at 4:00 PM ET, Thomas Assembly Center.",
+     "title": "Up next: at Grambling",
+     "body": "Game 14: at Grambling (6-6), Mon, Dec 21 at 2:00 PM ET, Fredrick C. Hobdy Assembly Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -106,34 +106,48 @@
   {
    "team": "Arkansas State Red Wolves",
    "abbr": "ARST",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "James Madison Dukes",
    "abbr": "JMU",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Marshall Thundering Herd",
-   "abbr": "MRSH",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "Coastal Carolina Chanticleers",
    "abbr": "CCU",
-   "w": 1,
+   "w": 2,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Old Dominion Monarchs",
+   "abbr": "ODU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Marshall Thundering Herd",
+   "abbr": "MRSH",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
    "team": "Georgia State Panthers",
    "abbr": "GAST",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Louisiana Ragin' Cajuns",
+   "abbr": "UL",
    "w": 1,
    "l": 1,
    "me": false
@@ -146,11 +160,11 @@
    "me": false
   },
   {
-   "team": "Old Dominion Monarchs",
-   "abbr": "ODU",
+   "team": "App State Mountaineers",
+   "abbr": "APP",
    "w": 0,
-   "l": 1,
-   "me": false
+   "l": 0,
+   "me": true
   },
   {
    "team": "Louisiana Tech Bulldogs",
@@ -160,45 +174,31 @@
    "me": false
   },
   {
-   "team": "App State Mountaineers",
-   "abbr": "APP",
-   "w": 0,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "South Alabama Jaguars",
    "abbr": "USA",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Southern Miss Golden Eagles",
    "abbr": "USM",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Troy Trojans",
    "abbr": "TROY",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Georgia Southern Eagles",
    "abbr": "GASO",
    "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Louisiana Ragin' Cajuns",
-   "abbr": "UL",
-   "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -330,8 +330,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "51-47"
   },
   {
    "wk": "14",
@@ -340,7 +340,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -495,31 +496,31 @@
   }
  ],
  "scouting": {
-  "title": "Louisiana Tech Bulldogs",
+  "title": "Grambling Tigers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 4:00 PM ET · Thomas Assembly Center"
+    "Mon, Dec 21 · 2:00 PM ET · Fredrick C. Hobdy Assembly Center"
    ],
    [
     "Record",
-    "8-4 · T-7th in Sun Belt (0-0 conference)"
+    "6-6 · T-1st in SWAC by overall record"
    ],
    [
     "Last game",
-    "W 73-70 at Troy"
+    "L 64-99 at Duke"
    ],
    [
     "Streak",
-    "W3"
+    "L1"
    ],
    [
     "Offense",
-    "69.9 points per game (308th of 365)"
+    "78.1 points per game (166th of 365)"
    ],
    [
     "Defense",
-    "64.2 points allowed per game (32nd of 365)"
+    "77.5 points allowed per game (290th of 365)"
    ]
   ],
   "keys": [],
@@ -532,29 +533,29 @@
  },
  "teamStats": [
   {
-   "v": "74.9",
+   "v": "73.1",
    "k": "Points per game",
-   "rank": 234,
+   "rank": 269,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "899 points in 12 games"
+   "d": "950 points in 13 games"
   },
   {
-   "v": "63.8",
+   "v": "62.5",
    "k": "Points allowed per game",
-   "rank": 26,
+   "rank": 15,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "765 allowed"
+   "d": "812 allowed"
   },
   {
-   "v": "+134",
+   "v": "+138",
    "k": "Point differential",
-   "rank": 98,
+   "rank": 97,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

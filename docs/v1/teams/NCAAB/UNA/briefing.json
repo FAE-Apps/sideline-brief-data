@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "UNA",
   "name": "North Alabama Lions",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
- "divisionPlace": "5th in UAC by overall record",
- "streak": "L1",
+ "record": "6-7",
+ "divisionPlace": "T-5th in UAC by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Queens University",
-  "opponentRecord": "7-7",
+  "week": "Game 14",
+  "opponent": "West Florida",
+  "opponentRecord": "4-10",
   "home": true,
-  "kickoffISO": "2026-12-19T21:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "4:00 PM ET",
+  "kickoffISO": "2026-12-22T00:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "7:00 PM ET",
   "venue": "Flowers Hall",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 80-69 at Morehead State",
-     "body": "North Alabama lost to Morehead State 80-69 on the road (Tue, Dec 15). That puts them at 6-6, 5th in UAC by overall record.",
+     "tag": "new",
+     "title": "Lost 84-68 vs. Queens University",
+     "body": "North Alabama lost to Queens University 84-68 at home (Sat, Dec 19). That puts them at 6-7, T-5th in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Queens University",
-     "body": "Game 13: vs. Queens University (7-7), Sat, Dec 19 at 4:00 PM ET, Flowers Hall.",
+     "title": "Up next: vs. West Florida",
+     "body": "Game 14: vs. West Florida (4-10), Mon, Dec 21 at 7:00 PM ET, Flowers Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men’s Basketball falls in second half to Queens",
+     "body": "FLORENCE, Ala. (December 19, 2026) – The University of North Alabama men's basketball team hosted Queens for the first of four games in the ASUN/UAC Crossover Series Powered by Unisun Sports on Saturday, falling 84-68 against defending Atlantic Sun Conference champion Queens inside CB&S Bank Arena.",
+     "sources": [
+      {
+       "name": "North Alabama athletics",
+       "url": "https://roarlions.com/news/2026/12/19/mens-basketball-mens-basketball-falls-in-second-half-to-queens.aspx"
+      }
+     ],
+     "image": "https://roarlions.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/CadenShoot.jpg",
+     "published": "2026-12-19T23:30:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -128,29 +142,22 @@
    "team": "Tarleton State Texans",
    "abbr": "TAR",
    "w": 8,
-   "l": 4,
+   "l": 5,
    "me": false
   },
   {
    "team": "UT Arlington Mavericks",
    "abbr": "UTA",
    "w": 7,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
    "team": "Abilene Christian Wildcats",
    "abbr": "ACU",
    "w": 7,
-   "l": 5,
-   "me": false
-  },
-  {
-   "team": "North Alabama Lions",
-   "abbr": "UNA",
-   "w": 6,
    "l": 6,
-   "me": true
+   "me": false
   },
   {
    "team": "Eastern Kentucky Colonels",
@@ -160,6 +167,13 @@
    "me": false
   },
   {
+   "team": "North Alabama Lions",
+   "abbr": "UNA",
+   "w": 6,
+   "l": 7,
+   "me": true
+  },
+  {
    "team": "Little Rock Trojans",
    "abbr": "LR",
    "w": 5,
@@ -167,15 +181,15 @@
    "me": false
   },
   {
-   "team": "Austin Peay Governors",
-   "abbr": "APSU",
-   "w": 4,
-   "l": 7,
+   "team": "West Georgia Wolves",
+   "abbr": "WGA",
+   "w": 5,
+   "l": 8,
    "me": false
   },
   {
-   "team": "West Georgia Wolves",
-   "abbr": "WGA",
+   "team": "Austin Peay Governors",
+   "abbr": "APSU",
    "w": 4,
    "l": 8,
    "me": false
@@ -309,8 +323,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "68-84"
   },
   {
    "wk": "14",
@@ -319,7 +333,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -482,31 +497,31 @@
   }
  ],
  "scouting": {
-  "title": "Queens University Royals",
+  "title": "West Florida Argonauts",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 4:00 PM ET · Flowers Hall"
+    "Mon, Dec 21 · 7:00 PM ET · Flowers Hall"
    ],
    [
     "Record",
-    "7-7 · T-2nd in ASUN by overall record"
+    "4-10 · T-7th in ASUN by overall record"
    ],
    [
     "Last game",
-    "W 76-58 vs. UNC Asheville"
+    "L 66-74 at West Georgia"
    ],
    [
     "Streak",
-    "W2"
+    "L3"
    ],
    [
     "Offense",
-    "81.4 points per game (119th of 365)"
+    "79.2 points per game (147th of 365)"
    ],
    [
     "Defense",
-    "88.6 points allowed per game (360th of 365)"
+    "70.5 points allowed per game (145th of 365)"
    ]
   ],
   "keys": [],
@@ -519,27 +534,27 @@
  },
  "teamStats": [
   {
-   "v": "77.0",
+   "v": "76.3",
    "k": "Points per game",
-   "rank": 191,
+   "rank": 197,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "924 points in 12 games"
+   "d": "992 points in 13 games"
   },
   {
-   "v": "77.6",
+   "v": "78.1",
    "k": "Points allowed per game",
-   "rank": 293,
+   "rank": 294,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "931 allowed"
+   "d": "1015 allowed"
   },
   {
-   "v": "-7",
+   "v": "-23",
    "k": "Point differential",
-   "rank": 260,
+   "rank": 273,
    "of": 365,
    "tie": true,
    "lowIsGood": false

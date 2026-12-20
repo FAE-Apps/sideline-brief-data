@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "SELA",
   "name": "SE Louisiana Lions",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-7",
- "divisionPlace": "T-1st in Southland (2-0 conference)",
- "streak": "L2",
+ "record": "6-7",
+ "divisionPlace": "T-1st in Southland (3-0 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "East Texas A&M",
-  "opponentRecord": "4-7",
+  "week": "Game 14",
+  "opponent": "Northwestern State",
+  "opponentRecord": "5-7",
   "home": false,
-  "kickoffISO": "2026-12-19T23:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "6:00 PM ET",
-  "venue": "The Field House",
+  "kickoffISO": "2026-12-22T00:30:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "7:30 PM ET",
+  "venue": "Prather Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 81-55 at Hawai'i",
-     "body": "SE Louisiana lost to Hawai'i 81-55 on the road (Sat, Dec 12). That puts them at 5-7, T-1st in Southland (2-0 conference).",
+     "tag": "new",
+     "title": "Won 96-79 at East Texas A&M",
+     "body": "SE Louisiana beat East Texas A&M 96-79 on the road (Sat, Dec 19). That puts them at 6-7, T-1st in Southland (3-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at East Texas A&M",
-     "body": "Game 13: at East Texas A&M (4-7), Sat, Dec 19 at 6:00 PM ET, The Field House.",
+     "title": "Up next: at Northwestern State",
+     "body": "Game 14: at Northwestern State (5-7), Mon, Dec 21 at 7:30 PM ET, Prather Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -176,76 +176,76 @@
   {
    "team": "McNeese Cowboys",
    "abbr": "MCN",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Stephen F. Austin Lumberjacks",
-   "abbr": "SFA",
-   "w": 1,
+   "w": 3,
    "l": 0,
    "me": false
   },
   {
    "team": "UT Rio Grande Valley Vaqueros",
    "abbr": "RGV",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Northwestern State Demons",
-   "abbr": "NWST",
-   "w": 1,
+   "w": 3,
    "l": 0,
    "me": false
   },
   {
    "team": "Texas A&M-Corpus Christi Islanders",
    "abbr": "AMCC",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
   {
    "team": "SE Louisiana Lions",
    "abbr": "SELA",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": true
   },
   {
-   "team": "Lamar Cardinals",
-   "abbr": "LAM",
+   "team": "Houston Christian Huskies",
+   "abbr": "HCU",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Stephen F. Austin Lumberjacks",
+   "abbr": "SFA",
    "w": 1,
    "l": 1,
    "me": false
   },
   {
-   "team": "Houston Christian Huskies",
-   "abbr": "HCU",
+   "team": "Northwestern State Demons",
+   "abbr": "NWST",
    "w": 1,
-   "l": 2,
+   "l": 1,
    "me": false
   },
   {
-   "team": "East Texas A&M Lions",
-   "abbr": "ETAM",
-   "w": 0,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "New Orleans Privateers",
-   "abbr": "UNO",
-   "w": 0,
+   "team": "Lamar Cardinals",
+   "abbr": "LAM",
+   "w": 1,
    "l": 2,
    "me": false
   },
   {
    "team": "Nicholls Colonels",
    "abbr": "NICH",
+   "w": 1,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "East Texas A&M Lions",
+   "abbr": "ETAM",
+   "w": 0,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "New Orleans Privateers",
+   "abbr": "UNO",
    "w": 0,
    "l": 3,
    "me": false
@@ -254,7 +254,7 @@
    "team": "Incarnate Word Cardinals",
    "abbr": "UIW",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   }
  ],
@@ -386,8 +386,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "96-79"
   },
   {
    "wk": "14",
@@ -396,7 +396,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -564,31 +565,31 @@
   }
  ],
  "scouting": {
-  "title": "East Texas A&M Lions",
+  "title": "Northwestern State Demons",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 6:00 PM ET · The Field House"
+    "Mon, Dec 21 · 7:30 PM ET · Prather Coliseum"
    ],
    [
     "Record",
-    "4-7 · T-9th in Southland (0-2 conference)"
+    "5-7 · T-5th in Southland (1-1 conference)"
    ],
    [
     "Last game",
-    "L 87-93 at Central Arkansas"
+    "L 70-73 vs. McNeese"
    ],
    [
     "Streak",
-    "L4"
+    "L1"
    ],
    [
     "Offense",
-    "72.7 points per game (270th of 365)"
+    "72.1 points per game (283rd of 365)"
    ],
    [
     "Defense",
-    "81.2 points allowed per game (338th of 365)"
+    "71.0 points allowed per game (157th of 365)"
    ]
   ],
   "keys": [],
@@ -601,29 +602,29 @@
  },
  "teamStats": [
   {
-   "v": "66.2",
+   "v": "68.5",
    "k": "Points per game",
-   "rank": 336,
+   "rank": 320,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "794 points in 12 games"
+   "d": "890 points in 13 games"
   },
   {
-   "v": "80.6",
+   "v": "80.5",
    "k": "Points allowed per game",
-   "rank": 334,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "967 allowed"
-  },
-  {
-   "v": "-173",
-   "k": "Point differential",
-   "rank": 350,
+   "rank": 333,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "1046 allowed"
+  },
+  {
+   "v": "-156",
+   "k": "Point differential",
+   "rank": 345,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

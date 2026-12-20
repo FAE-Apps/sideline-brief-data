@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T13:19:06Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 8:19 AM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "UCLA",
   "name": "UCLA Bruins",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-1",
+ "record": "11-1",
  "divisionPlace": "T-1st in Big Ten (2-0 conference)",
- "streak": "W4",
+ "streak": "W5",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Quinnipiac",
+  "week": "Game 13",
+  "opponent": "UC Riverside",
   "opponentRecord": "4-7",
   "home": true,
-  "kickoffISO": "2026-12-19T21:30:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "4:30 PM ET",
+  "kickoffISO": "2026-12-22T21:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "4:00 PM ET",
   "venue": "Pauley Pavilion",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 91-78 at Washington",
-     "body": "UCLA beat Washington 91-78 on the road (Sun, Dec 13). That puts them at 10-1, T-1st in Big Ten (2-0 conference).",
+     "tag": "new",
+     "title": "Won 114-46 vs. Quinnipiac",
+     "body": "UCLA beat Quinnipiac 114-46 at home (Sat, Dec 19). That puts them at 11-1, T-1st in Big Ten (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Quinnipiac",
-     "body": "Game 12: vs. Quinnipiac (4-7), Sat, Dec 19 at 4:30 PM ET, Pauley Pavilion.",
+     "title": "Up next: vs. UC Riverside",
+     "body": "Game 13: vs. UC Riverside (4-7), Tue, Dec 22 at 4:00 PM ET, Pauley Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 9 in the AP Top 25",
-     "body": "UCLA is ranked No. 9 in the latest AP Top 25, at 10-1.",
+     "body": "UCLA is ranked No. 9 in the latest AP Top 25, at 11-1.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -129,20 +129,6 @@
    "me": false
   },
   {
-   "team": "Michigan Wolverines",
-   "abbr": "MICH",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Ohio State Buckeyes",
-   "abbr": "OSU",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Wisconsin Badgers",
    "abbr": "WIS",
    "w": 1,
@@ -150,8 +136,22 @@
    "me": false
   },
   {
+   "team": "Michigan Wolverines",
+   "abbr": "MICH",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Purdue Boilermakers",
    "abbr": "PUR",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Ohio State Buckeyes",
+   "abbr": "OSU",
    "w": 1,
    "l": 1,
    "me": false
@@ -317,8 +317,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "4:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "114-46"
   },
   {
    "wk": "13",
@@ -327,7 +327,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -501,31 +502,31 @@
   }
  ],
  "scouting": {
-  "title": "Quinnipiac Bobcats",
+  "title": "UC Riverside Highlanders",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 4:30 PM ET · Pauley Pavilion"
+    "Tue, Dec 22 · 4:00 PM ET · Pauley Pavilion"
    ],
    [
     "Record",
-    "4-7 · T-10th in Metro (0-2 conference)"
+    "4-7 · T-9th in Big West (0-2 conference)"
    ],
    [
     "Last game",
-    "W 66-63 vs. Hofstra"
+    "L 93-97 vs. Utah Tech"
    ],
    [
     "Streak",
-    "W1"
+    "L4"
    ],
    [
     "Offense",
-    "70.5 points per game (303rd of 365)"
+    "78.3 points per game (162nd of 365)"
    ],
    [
     "Defense",
-    "73.7 points allowed per game (215th of 365)"
+    "73.3 points allowed per game (209th of 365)"
    ]
   ],
   "keys": [],
@@ -538,27 +539,27 @@
  },
  "teamStats": [
   {
-   "v": "89.3",
+   "v": "91.3",
    "k": "Points per game",
-   "rank": 15,
+   "rank": 8,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "982 points in 11 games"
+   "d": "1096 points in 12 games"
   },
   {
-   "v": "67.3",
+   "v": "65.5",
    "k": "Points allowed per game",
-   "rank": 73,
+   "rank": 46,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "740 allowed"
+   "d": "786 allowed"
   },
   {
-   "v": "+242",
+   "v": "+310",
    "k": "Point differential",
-   "rank": 20,
+   "rank": 5,
    "of": 365,
    "tie": false,
    "lowIsGood": false

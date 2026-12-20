@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "KENN",
   "name": "Kennesaw State Owls",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-3",
+ "record": "9-3",
  "divisionPlace": "1st in CUSA by overall record",
- "streak": "W3",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "South Florida",
-  "opponentRecord": "8-4",
-  "home": false,
-  "kickoffISO": "2026-12-19T19:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Yuengling Center",
+  "week": "Game 13",
+  "opponent": "Paine",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-23T00:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "7:00 PM ET",
+  "venue": "KSU Convocation Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 75-73 at Georgia State",
-     "body": "Kennesaw State beat Georgia State 75-73 on the road (Wed, Dec 9). That puts them at 8-3, 1st in CUSA by overall record.",
+     "tag": "new",
+     "title": "Won 90-82 at South Florida",
+     "body": "Kennesaw State beat South Florida 90-82 on the road (Sat, Dec 19). That puts them at 9-3, 1st in CUSA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at South Florida",
-     "body": "Game 12: at South Florida (8-4), Sat, Dec 19 at 2:00 PM ET, Yuengling Center.",
+     "title": "Up next: vs. Paine",
+     "body": "Game 13: vs. Paine, Tue, Dec 22 at 7:00 PM ET, KSU Convocation Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Fourth Straight Win with Second-Half Rally at South Florida",
+     "body": "TAMPA, Fla. – Kennesaw State men's basketball added another impressive comeback victory to its resume on Saturday afternoon, rallying from an 11-point first-half deficit to claim a 90-82 victory over South Florida in the second annual Love Wins Classic at the Yuengling Center.",
+     "sources": [
+      {
+       "name": "Kennesaw State athletics",
+       "url": "https://ksuowls.com/news/2026/12/19/mens-basketball-fourth-straight-win-with-second-half-rally-at-south-florida.aspx"
+      }
+     ],
+     "image": "https://ksuowls.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/261219-MBB_v_Kennesaw_State-CS0190.JPG",
+     "published": "2026-12-19T23:22:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -106,9 +120,16 @@
   {
    "team": "Kennesaw State Owls",
    "abbr": "KENN",
-   "w": 8,
+   "w": 9,
    "l": 3,
    "me": true
+  },
+  {
+   "team": "Liberty Flames",
+   "abbr": "LIB",
+   "w": 9,
+   "l": 4,
+   "me": false
   },
   {
    "team": "Western Kentucky Hilltoppers",
@@ -120,13 +141,6 @@
   {
    "team": "Delaware Blue Hens",
    "abbr": "DEL",
-   "w": 8,
-   "l": 4,
-   "me": false
-  },
-  {
-   "team": "Liberty Flames",
-   "abbr": "LIB",
    "w": 8,
    "l": 4,
    "me": false
@@ -292,8 +306,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "90-82"
   },
   {
    "wk": "13",
@@ -302,7 +316,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -328,7 +343,8 @@
    "home": true,
    "label": "Gm 16",
    "labelSpoken": "Game 16",
-   "date": "Sat, Jan 9"
+   "date": "Sat, Jan 9",
+   "time": "2:00 PM ET"
   },
   {
    "wk": "17",
@@ -453,67 +469,32 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": {
-  "title": "South Florida Bulls",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 19 · 2:00 PM ET · Yuengling Center"
-   ],
-   [
-    "Record",
-    "8-4 · T-5th in American by overall record"
-   ],
-   [
-    "Last game",
-    "L 91-102 vs. Alabama"
-   ],
-   [
-    "Streak",
-    "L1"
-   ],
-   [
-    "Offense",
-    "85.8 points per game (40th of 365)"
-   ],
-   [
-    "Defense",
-    "76.2 points allowed per game (264th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "84.6",
+   "v": "85.1",
    "k": "Points per game",
-   "rank": 52,
+   "rank": 46,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "931 points in 11 games"
+   "d": "1021 points in 12 games"
   },
   {
-   "v": "70.1",
+   "v": "71.1",
    "k": "Points allowed per game",
-   "rank": 141,
+   "rank": 160,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "771 allowed"
+   "d": "853 allowed"
   },
   {
-   "v": "+160",
+   "v": "+168",
    "k": "Point differential",
-   "rank": 76,
+   "rank": 65,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

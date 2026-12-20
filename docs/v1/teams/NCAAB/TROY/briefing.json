@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "TROY",
   "name": "Troy Trojans",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-7",
- "divisionPlace": "T-7th in Sun Belt (0-0 conference)",
- "streak": "L1",
+ "record": "5-8",
+ "divisionPlace": "T-9th in Sun Belt (0-1 conference)",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Coastal Carolina",
-  "opponentRecord": "7-6",
+  "week": "Game 14",
+  "opponent": "William Carey",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-19T21:30:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "4:30 PM ET",
+  "kickoffISO": "2026-12-21T18:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "1:00 PM ET",
   "venue": "Trojan Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 73-70 vs. Louisiana Tech",
-     "body": "Troy lost to Louisiana Tech 73-70 at home (Wed, Dec 16). That puts them at 5-7, T-7th in Sun Belt (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 86-71 vs. Coastal Carolina",
+     "body": "Troy lost to Coastal Carolina 86-71 at home (Sat, Dec 19). That puts them at 5-8, T-9th in Sun Belt (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Coastal Carolina",
-     "body": "Game 13: vs. Coastal Carolina (7-6), Sat, Dec 19 at 4:30 PM ET, Trojan Arena.",
+     "title": "Up next: vs. William Carey",
+     "body": "Game 14: vs. William Carey, Mon, Dec 21 at 1:00 PM ET, Trojan Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -134,34 +134,48 @@
   {
    "team": "Arkansas State Red Wolves",
    "abbr": "ARST",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "James Madison Dukes",
    "abbr": "JMU",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Marshall Thundering Herd",
-   "abbr": "MRSH",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "Coastal Carolina Chanticleers",
    "abbr": "CCU",
-   "w": 1,
+   "w": 2,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Old Dominion Monarchs",
+   "abbr": "ODU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Marshall Thundering Herd",
+   "abbr": "MRSH",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
    "team": "Georgia State Panthers",
    "abbr": "GAST",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Louisiana Ragin' Cajuns",
+   "abbr": "UL",
    "w": 1,
    "l": 1,
    "me": false
@@ -174,10 +188,10 @@
    "me": false
   },
   {
-   "team": "Old Dominion Monarchs",
-   "abbr": "ODU",
+   "team": "App State Mountaineers",
+   "abbr": "APP",
    "w": 0,
-   "l": 1,
+   "l": 0,
    "me": false
   },
   {
@@ -188,45 +202,31 @@
    "me": false
   },
   {
-   "team": "App State Mountaineers",
-   "abbr": "APP",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "South Alabama Jaguars",
    "abbr": "USA",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Southern Miss Golden Eagles",
    "abbr": "USM",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Troy Trojans",
    "abbr": "TROY",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": true
   },
   {
    "team": "Georgia Southern Eagles",
    "abbr": "GASO",
    "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Louisiana Ragin' Cajuns",
-   "abbr": "UL",
-   "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -358,8 +358,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "4:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "71-86"
   },
   {
    "wk": "14",
@@ -368,7 +368,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -390,183 +391,141 @@
   },
   {
    "wk": "17",
-   "opp": "Georgia State",
+   "opp": "Georgia Southern",
    "home": true,
    "label": "Gm 17",
    "labelSpoken": "Game 17",
-   "date": "Wed, Jan 6"
+   "date": "Sat, Jan 9",
+   "time": "4:30 PM ET"
   },
   {
    "wk": "18",
-   "opp": "Georgia Southern",
-   "home": true,
-   "label": "Gm 18",
-   "labelSpoken": "Game 18",
-   "date": "Sat, Jan 9"
-  },
-  {
-   "wk": "19",
    "opp": "Southern Miss",
    "home": false,
-   "label": "Gm 19",
-   "labelSpoken": "Game 19",
+   "label": "Gm 18",
+   "labelSpoken": "Game 18",
    "date": "Wed, Jan 13",
    "time": "8:30 PM ET"
   },
   {
-   "wk": "20",
+   "wk": "19",
    "opp": "UL Monroe",
    "home": true,
-   "label": "Gm 20",
-   "labelSpoken": "Game 20",
+   "label": "Gm 19",
+   "labelSpoken": "Game 19",
    "date": "Sat, Jan 16"
   },
   {
-   "wk": "21",
+   "wk": "20",
    "opp": "Louisiana Tech",
    "home": false,
-   "label": "Gm 21",
-   "labelSpoken": "Game 21",
+   "label": "Gm 20",
+   "labelSpoken": "Game 20",
    "date": "Thu, Jan 21",
    "time": "7:30 PM ET"
   },
   {
-   "wk": "22",
+   "wk": "21",
    "opp": "Louisiana",
    "home": false,
-   "label": "Gm 22",
-   "labelSpoken": "Game 22",
+   "label": "Gm 21",
+   "labelSpoken": "Game 21",
    "date": "Sat, Jan 23",
    "time": "5:00 PM ET"
   },
   {
-   "wk": "23",
+   "wk": "22",
    "opp": "South Alabama",
    "home": true,
-   "label": "Gm 23",
-   "labelSpoken": "Game 23",
+   "label": "Gm 22",
+   "labelSpoken": "Game 22",
    "date": "Wed, Jan 27",
    "time": "7:00 PM ET"
   },
   {
-   "wk": "24",
+   "wk": "23",
    "opp": "Arkansas State",
    "home": true,
-   "label": "Gm 24",
-   "labelSpoken": "Game 24",
+   "label": "Gm 23",
+   "labelSpoken": "Game 23",
    "date": "Sat, Jan 30"
   },
   {
-   "wk": "25",
+   "wk": "24",
    "opp": "UL Monroe",
    "home": false,
-   "label": "Gm 25",
-   "labelSpoken": "Game 25",
+   "label": "Gm 24",
+   "labelSpoken": "Game 24",
    "date": "Wed, Feb 3",
    "time": "7:30 PM ET"
   },
   {
-   "wk": "26",
+   "wk": "25",
    "opp": "Louisiana",
    "home": true,
-   "label": "Gm 26",
-   "labelSpoken": "Game 26",
+   "label": "Gm 25",
+   "labelSpoken": "Game 25",
    "date": "Wed, Feb 10"
   },
   {
-   "wk": "27",
+   "wk": "26",
    "opp": "Arkansas State",
    "home": false,
-   "label": "Gm 27",
-   "labelSpoken": "Game 27",
+   "label": "Gm 26",
+   "labelSpoken": "Game 26",
    "date": "Sat, Feb 13"
   },
   {
-   "wk": "28",
+   "wk": "27",
    "opp": "South Alabama",
    "home": false,
-   "label": "Gm 28",
-   "labelSpoken": "Game 28",
+   "label": "Gm 27",
+   "labelSpoken": "Game 27",
    "date": "Thu, Feb 18",
    "time": "8:00 PM ET"
   },
   {
-   "wk": "29",
+   "wk": "28",
    "opp": "Southern Miss",
    "home": true,
-   "label": "Gm 29",
-   "labelSpoken": "Game 29",
+   "label": "Gm 28",
+   "labelSpoken": "Game 28",
    "date": "Sat, Feb 20"
   },
   {
-   "wk": "30",
+   "wk": "29",
    "opp": "Marshall",
    "home": false,
-   "label": "Gm 30",
-   "labelSpoken": "Game 30",
+   "label": "Gm 29",
+   "labelSpoken": "Game 29",
    "date": "Fri, Feb 26",
    "time": "9:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Coastal Carolina Chanticleers",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 19 · 4:30 PM ET · Trojan Arena"
-   ],
-   [
-    "Record",
-    "7-6 · T-1st in Sun Belt (1-0 conference)"
-   ],
-   [
-    "Last game",
-    "W 90-77 at Georgia Southern"
-   ],
-   [
-    "Streak",
-    "W4"
-   ],
-   [
-    "Offense",
-    "72.2 points per game (282nd of 365)"
-   ],
-   [
-    "Defense",
-    "71.8 points allowed per game (180th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "72.1",
+   "v": "72.0",
    "k": "Points per game",
-   "rank": 284,
+   "rank": 286,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "865 points in 12 games"
+   "d": "936 points in 13 games"
   },
   {
-   "v": "76.8",
+   "v": "77.5",
    "k": "Points allowed per game",
-   "rank": 273,
+   "rank": 289,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "921 allowed"
+   "d": "1007 allowed"
   },
   {
-   "v": "-56",
+   "v": "-71",
    "k": "Point differential",
-   "rank": 308,
+   "rank": 311,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "SEMO",
   "name": "Southeast Missouri State Redhawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-8",
+ "record": "6-8",
  "divisionPlace": "T-2nd in OVC (0-0 conference)",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Lipscomb",
-  "opponentRecord": "5-9",
-  "home": false,
-  "kickoffISO": "2026-12-19T22:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "5:00 PM ET",
-  "venue": "Allen Arena",
+  "week": "Game 15",
+  "opponent": "Saint Mary of the Woods College",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-22T17:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "12:00 PM ET",
+  "venue": "Show Me Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 67-66 vs. Kansas City",
-     "body": "Southeast Missouri State beat Kansas City 67-66 at home (Sat, Dec 12). That puts them at 5-8, T-2nd in OVC (0-0 conference).",
+     "tag": "new",
+     "title": "Won 84-81 at Lipscomb",
+     "body": "Southeast Missouri State beat Lipscomb 84-81 on the road (Sat, Dec 19). That puts them at 6-8, T-2nd in OVC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Lipscomb",
-     "body": "Game 14: at Lipscomb (5-9), Sat, Dec 19 at 5:00 PM ET, Allen Arena.",
+     "title": "Up next: vs. Saint Mary of the Woods College",
+     "body": "Game 15: vs. Saint Mary of the Woods College, Tue, Dec 22 at 12:00 PM ET, Show Me Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Redhawks Hang on for 84-81 Road Win Over Lipscomb, Korn Gets 100th Career Victory",
+     "body": "NASHVILLE, Tenn. – Marqueas Bell scored a season-high 22 points and Fontaine Williams, Jr. had 20 to lead Southeast Missouri (6-8) to an 84-81 win over Lipscomb (5-10) Saturday at Allen Arena.",
+     "sources": [
+      {
+       "name": "Southeast Missouri State athletics",
+       "url": "https://semoredhawks.com/news/2026/12/19/mens-basketball-redhawks-hang-on-for-84-81-road-win-over-lipscomb-korn-gets-100th-career-victory"
+      }
+     ],
+     "image": "https://semoredhawks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/BellLipscombGame.jpg",
+     "published": "2026-12-20T00:30:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://semoredhawks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/SAINTLOUISPREVIEW.jpg",
      "published": "2026-12-05T15:16:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Redhawks Cruise to 97-70 Win Over Mission University",
-     "body": "CAPE GIRARDEAU, Mo. – Fontaine Williams, Jr. scored 18 points to lead a season-high seven players in double figures as Southeast Missouri (4-6) beat Mission University, 97-70, Thursday night at the Show Me Center.",
-     "sources": [
-      {
-       "name": "Southeast Missouri State athletics",
-       "url": "https://semoredhawks.com/news/2026/12/3/mens-basketball-redhawks-cruise-to-97-70-win-over-mission-university"
-      }
-     ],
-     "image": "https://semoredhawks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/3/WilliamsMissionUniversity.jpg",
-     "published": "2026-12-04T03:50:00Z"
     }
    ]
   }
@@ -195,13 +195,6 @@
    "me": false
   },
   {
-   "team": "Lindenwood Lions",
-   "abbr": "LIN",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Southeast Missouri State Redhawks",
    "abbr": "SEMO",
    "w": 0,
@@ -211,6 +204,13 @@
   {
    "team": "Morehead State Eagles",
    "abbr": "MORE",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Lindenwood Lions",
+   "abbr": "LIN",
    "w": 0,
    "l": 0,
    "me": false
@@ -375,8 +375,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "84-81"
   },
   {
    "wk": "15",
@@ -385,7 +385,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -526,65 +527,30 @@
    "time": "4:30 PM ET"
   }
  ],
- "scouting": {
-  "title": "Lipscomb Bisons",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 19 · 5:00 PM ET · Allen Arena"
-   ],
-   [
-    "Record",
-    "5-9 · 5th in ASUN by overall record"
-   ],
-   [
-    "Last game",
-    "L 81-97 at Western Kentucky"
-   ],
-   [
-    "Streak",
-    "L2"
-   ],
-   [
-    "Offense",
-    "77.1 points per game (190th of 365)"
-   ],
-   [
-    "Defense",
-    "83.1 points allowed per game (348th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "78.1",
+   "v": "78.5",
    "k": "Points per game",
-   "rank": 167,
+   "rank": 160,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1015 points in 13 games"
+   "d": "1099 points in 14 games"
   },
   {
-   "v": "79.0",
+   "v": "79.1",
    "k": "Points allowed per game",
    "rank": 311,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1027 allowed"
+   "d": "1108 allowed"
   },
   {
-   "v": "-12",
+   "v": "-9",
    "k": "Point differential",
-   "rank": 267,
+   "rank": 259,
    "of": 365,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "LT",
   "name": "Louisiana Tech Bulldogs",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-4",
- "divisionPlace": "T-7th in Sun Belt (0-0 conference)",
- "streak": "W3",
+ "record": "8-5",
+ "divisionPlace": "T-9th in Sun Belt (0-0 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "App State",
-  "opponentRecord": "8-4",
+  "week": "Game 15",
+  "opponent": "Jackson State",
+  "opponentRecord": "2-9",
   "home": true,
-  "kickoffISO": "2026-12-19T21:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "4:00 PM ET",
+  "kickoffISO": "2026-12-22T20:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "3:00 PM ET",
   "venue": "Thomas Assembly Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 73-70 at Troy",
-     "body": "Louisiana Tech beat Troy 73-70 on the road (Wed, Dec 16). That puts them at 8-4, T-7th in Sun Belt (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 51-47 vs. App State",
+     "body": "Louisiana Tech lost to App State 51-47 at home (Sat, Dec 19). That puts them at 8-5, T-9th in Sun Belt (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. App State",
-     "body": "Game 14: vs. App State (8-4), Sat, Dec 19 at 4:00 PM ET, Thomas Assembly Center.",
+     "title": "Up next: vs. Jackson State",
+     "body": "Game 15: vs. Jackson State (2-9), Tue, Dec 22 at 3:00 PM ET, Thomas Assembly Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Preview: LA Tech vs. App State",
      "body": "RUSTON – The Louisiana Tech men's basketball team returns to the TAC for their Sun Belt home opener against App State this Saturday. Tip off between the Bulldogs and Mountaineers is set for 3 p.m. CT.",
@@ -120,34 +120,48 @@
   {
    "team": "Arkansas State Red Wolves",
    "abbr": "ARST",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "James Madison Dukes",
    "abbr": "JMU",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Marshall Thundering Herd",
-   "abbr": "MRSH",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "Coastal Carolina Chanticleers",
    "abbr": "CCU",
-   "w": 1,
+   "w": 2,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Old Dominion Monarchs",
+   "abbr": "ODU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Marshall Thundering Herd",
+   "abbr": "MRSH",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
    "team": "Georgia State Panthers",
    "abbr": "GAST",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Louisiana Ragin' Cajuns",
+   "abbr": "UL",
    "w": 1,
    "l": 1,
    "me": false
@@ -160,10 +174,10 @@
    "me": false
   },
   {
-   "team": "Old Dominion Monarchs",
-   "abbr": "ODU",
+   "team": "App State Mountaineers",
+   "abbr": "APP",
    "w": 0,
-   "l": 1,
+   "l": 0,
    "me": false
   },
   {
@@ -174,45 +188,31 @@
    "me": true
   },
   {
-   "team": "App State Mountaineers",
-   "abbr": "APP",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "South Alabama Jaguars",
    "abbr": "USA",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Southern Miss Golden Eagles",
    "abbr": "USM",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Troy Trojans",
    "abbr": "TROY",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Georgia Southern Eagles",
    "abbr": "GASO",
    "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Louisiana Ragin' Cajuns",
-   "abbr": "UL",
-   "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -353,8 +353,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "47-51"
   },
   {
    "wk": "15",
@@ -363,7 +363,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -509,31 +510,31 @@
   }
  ],
  "scouting": {
-  "title": "App State Mountaineers",
+  "title": "Jackson State Tigers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 4:00 PM ET · Thomas Assembly Center"
+    "Tue, Dec 22 · 3:00 PM ET · Thomas Assembly Center"
    ],
    [
     "Record",
-    "8-4 · T-7th in Sun Belt (0-0 conference)"
+    "2-9 · 5th in SWAC by overall record"
    ],
    [
     "Last game",
-    "W 89-62 vs. East Carolina"
+    "L 58-100 at Oklahoma"
    ],
    [
     "Streak",
-    "W1"
+    "L6"
    ],
    [
     "Offense",
-    "74.9 points per game (234th of 365)"
+    "61.5 points per game (359th of 365)"
    ],
    [
     "Defense",
-    "63.8 points allowed per game (26th of 365)"
+    "87.6 points allowed per game (359th of 365)"
    ]
   ],
   "keys": [],
@@ -546,29 +547,29 @@
  },
  "teamStats": [
   {
-   "v": "69.9",
+   "v": "68.2",
    "k": "Points per game",
-   "rank": 308,
+   "rank": 323,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "839 points in 12 games"
+   "d": "886 points in 13 games"
   },
   {
-   "v": "64.2",
+   "v": "63.2",
    "k": "Points allowed per game",
-   "rank": 32,
+   "rank": 21,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "770 allowed"
+   "d": "821 allowed"
   },
   {
-   "v": "+69",
+   "v": "+65",
    "k": "Point differential",
-   "rank": 178,
+   "rank": 181,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

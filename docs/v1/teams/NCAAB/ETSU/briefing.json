@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "ETSU",
   "name": "East Tennessee State Buccaneers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-5",
- "divisionPlace": "T-1st in SoCon (1-0 conference)",
- "streak": "W1",
+ "record": "9-5",
+ "divisionPlace": "T-1st in SoCon (2-0 conference)",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "UNC Greensboro",
-  "opponentRecord": "4-8",
+  "week": "Game 15",
+  "opponent": "Furman",
+  "opponentRecord": "12-2",
   "home": true,
-  "kickoffISO": "2026-12-19T21:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "4:00 PM ET",
+  "kickoffISO": "2026-12-23T00:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "7:00 PM ET",
   "venue": "Freedom Hall (TN)",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 84-66 vs. Northern Kentucky",
-     "body": "East Tennessee State beat Northern Kentucky 84-66 at home (Tue, Dec 15). That puts them at 8-5, T-1st in SoCon (1-0 conference).",
+     "tag": "new",
+     "title": "Won 73-67 vs. UNC Greensboro",
+     "body": "East Tennessee State beat UNC Greensboro 73-67 at home (Sat, Dec 19). That puts them at 9-5, T-1st in SoCon (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. UNC Greensboro",
-     "body": "Game 14: vs. UNC Greensboro (4-8), Sat, Dec 19 at 4:00 PM ET, Freedom Hall (TN).",
+     "title": "Up next: vs. Furman",
+     "body": "Game 15: vs. Furman (12-2), Tue, Dec 22 at 7:00 PM ET, Freedom Hall (TN).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -120,35 +120,28 @@
   {
    "team": "Furman Paladins",
    "abbr": "FUR",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "Tennessee Tech Golden Eagles",
    "abbr": "TNTC",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "East Tennessee State Buccaneers",
    "abbr": "ETSU",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": true
   },
   {
-   "team": "Western Carolina Catamounts",
-   "abbr": "WCU",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Mercer Bears",
    "abbr": "MER",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -160,38 +153,45 @@
    "me": false
   },
   {
+   "team": "Wofford Terriers",
+   "abbr": "WOF",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Western Carolina Catamounts",
+   "abbr": "WCU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Chattanooga Mocs",
    "abbr": "UTC",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Samford Bulldogs",
    "abbr": "SAM",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "The Citadel Bulldogs",
    "abbr": "CIT",
    "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Wofford Terriers",
-   "abbr": "WOF",
-   "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "UNC Greensboro Spartans",
    "abbr": "UNCG",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   }
  ],
@@ -333,8 +333,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "73-67"
   },
   {
    "wk": "15",
@@ -343,7 +343,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -369,7 +370,8 @@
    "home": true,
    "label": "Gm 18",
    "labelSpoken": "Game 18",
-   "date": "Sat, Jan 9"
+   "date": "Sat, Jan 9",
+   "time": "4:00 PM ET"
   },
   {
    "wk": "19",
@@ -486,31 +488,31 @@
   }
  ],
  "scouting": {
-  "title": "UNC Greensboro Spartans",
+  "title": "Furman Paladins",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 4:00 PM ET · Freedom Hall (TN)"
+    "Tue, Dec 22 · 7:00 PM ET · Freedom Hall (TN)"
    ],
    [
     "Record",
-    "4-8 · T-7th in SoCon (0-2 conference)"
+    "12-2 · T-1st in SoCon (2-0 conference)"
    ],
    [
     "Last game",
-    "L 61-76 at Seton Hall"
+    "W 78-60 vs. Western Carolina"
    ],
    [
     "Streak",
-    "L6"
+    "W4"
    ],
    [
     "Offense",
-    "73.1 points per game (266th of 365)"
+    "87.2 points per game (29th of 365)"
    ],
    [
     "Defense",
-    "76.0 points allowed per game (258th of 365)"
+    "70.1 points allowed per game (136th of 365)"
    ]
   ],
   "keys": [],
@@ -523,27 +525,27 @@
  },
  "teamStats": [
   {
-   "v": "77.2",
+   "v": "76.9",
    "k": "Points per game",
-   "rank": 188,
+   "rank": 190,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1003 points in 13 games"
+   "d": "1076 points in 14 games"
   },
   {
-   "v": "69.7",
+   "v": "69.5",
    "k": "Points allowed per game",
-   "rank": 124,
+   "rank": 117,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "906 allowed"
+   "d": "973 allowed"
   },
   {
-   "v": "+97",
+   "v": "+103",
    "k": "Point differential",
-   "rank": 140,
+   "rank": 134,
    "of": 365,
    "tie": true,
    "lowIsGood": false

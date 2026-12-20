@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "HC",
   "name": "Holy Cross Crusaders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-10",
+ "record": "3-11",
  "divisionPlace": "10th in Patriot by overall record",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "TCU",
-  "opponentRecord": "9-2",
-  "home": false,
-  "kickoffISO": "2026-12-19T22:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "5:00 PM ET",
-  "venue": "Schollmaier Arena",
+  "week": "Game 15",
+  "opponent": "Army",
+  "opponentRecord": "6-7",
+  "home": true,
+  "kickoffISO": "2026-12-30T19:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Hart Center",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 86-70 at Texas A&M",
-     "body": "Holy Cross lost to No. 23 Texas A&M 86-70 on the road (Thu, Dec 17). That puts them at 3-10, 10th in Patriot by overall record.",
+     "title": "Lost 90-67 at TCU",
+     "body": "Holy Cross lost to TCU 90-67 on the road (Sat, Dec 19). That puts them at 3-11, 10th in Patriot by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at TCU",
-     "body": "Game 14: at TCU (9-2), Sat, Dec 19 at 5:00 PM ET, Schollmaier Arena.",
+     "title": "Up next: vs. Army",
+     "body": "Game 15: vs. Army (6-7), Wed, Dec 30 at 2:00 PM ET, Hart Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men’s basketball concludes nonconference slate at TCU on Saturday",
+     "body": "Junior guard Arius Alijosius scored a game-high 19 points as the Holy Cross men's basketball team was downed by nonconference foe TCU 90-67 Saturday in Schollmaier Arena.",
+     "sources": [
+      {
+       "name": "Holy Cross athletics",
+       "url": "https://goholycross.com/news/2026/12/19/mens-basketball-mens-basketball-concludes-nonconference-slate-at-tcu-on-saturday.aspx"
+      }
+     ],
+     "image": "https://goholycross.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/TWRI5337.jpg",
+     "published": "2026-12-20T00:10:00Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -96,20 +110,6 @@
      ],
      "image": "https://goholycross.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/6/30/MLax_PL_Honor_Roll.jpg",
      "published": "2026-12-17T19:32:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Football announces 2026 team awards",
-     "body": "The Holy Cross football program has announced its team awards for the 2026 season, highlighted by Offensive Player of the Year Joseph Williams, Defensive Player of the Year Adam Due and Team MVP Cam Nolan.",
-     "sources": [
-      {
-       "name": "Holy Cross athletics",
-       "url": "https://goholycross.com/news/2026/12/17/football-announces-2026-team-awards.aspx"
-      }
-     ],
-     "image": "https://goholycross.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/17/1P5A0163_3EhF9.jpeg",
-     "published": "2026-12-17T18:52:00Z"
     },
     {
      "tag": "",
@@ -198,7 +198,7 @@
    "team": "Navy Midshipmen",
    "abbr": "NAVY",
    "w": 7,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
@@ -219,7 +219,7 @@
    "team": "Lafayette Leopards",
    "abbr": "LAF",
    "w": 5,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
@@ -240,7 +240,7 @@
    "team": "Holy Cross Crusaders",
    "abbr": "HC",
    "w": 3,
-   "l": 10,
+   "l": 11,
    "me": true
   }
  ],
@@ -382,8 +382,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "67-90"
   },
   {
    "wk": "15",
@@ -392,7 +392,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -418,7 +419,8 @@
    "home": false,
    "label": "Gm 18",
    "labelSpoken": "Game 18",
-   "date": "Sat, Jan 9"
+   "date": "Sat, Jan 9",
+   "time": "2:00 PM ET"
   },
   {
    "wk": "19",
@@ -536,31 +538,31 @@
   }
  ],
  "scouting": {
-  "title": "TCU Horned Frogs",
+  "title": "Army Black Knights",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 5:00 PM ET · Schollmaier Arena"
+    "Wed, Dec 30 · 2:00 PM ET · Hart Center"
    ],
    [
     "Record",
-    "9-2 · T-5th in Big 12 by overall record"
+    "6-7 · 6th in Patriot by overall record"
    ],
    [
     "Last game",
-    "W 69-53 vs. Clemson"
+    "L 82-88 at Columbia"
    ],
    [
     "Streak",
-    "W4"
+    "L1"
    ],
    [
     "Offense",
-    "87.6 points per game (25th of 365)"
+    "73.8 points per game (247th of 365)"
    ],
    [
     "Defense",
-    "70.7 points allowed per game (149th of 365)"
+    "69.2 points allowed per game (106th of 365)"
    ]
   ],
   "keys": [],
@@ -575,25 +577,25 @@
   {
    "v": "67.8",
    "k": "Points per game",
-   "rank": 324,
+   "rank": 325,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "882 points in 13 games"
+   "d": "949 points in 14 games"
   },
   {
-   "v": "75.4",
+   "v": "76.4",
    "k": "Points allowed per game",
-   "rank": 247,
+   "rank": 267,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "980 allowed"
+   "d": "1070 allowed"
   },
   {
-   "v": "-98",
+   "v": "-121",
    "k": "Point differential",
-   "rank": 332,
+   "rank": 338,
    "of": 365,
    "tie": false,
    "lowIsGood": false

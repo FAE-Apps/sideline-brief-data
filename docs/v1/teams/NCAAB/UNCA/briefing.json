@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "UNCA",
   "name": "UNC Asheville Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-8",
- "divisionPlace": "6th in Big South by overall record",
- "streak": "L2",
+ "record": "5-9",
+ "divisionPlace": "T-6th in Big South by overall record",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Morehead State",
-  "opponentRecord": "5-8",
-  "home": true,
-  "kickoffISO": "2026-12-19T21:30:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "4:30 PM ET",
-  "venue": "Kimmel Arena",
+  "week": "Game 15",
+  "opponent": "UAB",
+  "opponentRecord": "6-7",
+  "home": false,
+  "kickoffISO": "2026-12-21T20:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "3:00 PM ET",
+  "venue": "Bartow Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 76-58 at Queens University",
-     "body": "UNC Asheville lost to Queens University 76-58 on the road (Wed, Dec 16). That puts them at 5-8, 6th in Big South by overall record.",
+     "tag": "new",
+     "title": "Lost 93-63 vs. Morehead State",
+     "body": "UNC Asheville lost to Morehead State 93-63 at home (Sat, Dec 19). That puts them at 5-9, T-6th in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Morehead State",
-     "body": "Game 14: vs. Morehead State (5-8), Sat, Dec 19 at 4:30 PM ET, Kimmel Arena.",
+     "title": "Up next: at UAB",
+     "body": "Game 15: at UAB (6-7), Mon, Dec 21 at 3:00 PM ET, Bartow Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Bulldogs Return to Kimmel Arena to Host Morehead State Saturday",
      "body": "From the UNC Asheville athletics site · Fri, Dec 18.",
@@ -127,7 +127,7 @@
   {
    "team": "Longwood Lancers",
    "abbr": "LONG",
-   "w": 7,
+   "w": 8,
    "l": 6,
    "me": false
   },
@@ -139,25 +139,18 @@
    "me": false
   },
   {
-   "team": "Radford Highlanders",
-   "abbr": "RAD",
+   "team": "Presbyterian Blue Hose",
+   "abbr": "PRES",
    "w": 6,
    "l": 7,
    "me": false
   },
   {
-   "team": "Presbyterian Blue Hose",
-   "abbr": "PRES",
-   "w": 5,
-   "l": 7,
-   "me": false
-  },
-  {
-   "team": "UNC Asheville Bulldogs",
-   "abbr": "UNCA",
-   "w": 5,
+   "team": "Radford Highlanders",
+   "abbr": "RAD",
+   "w": 6,
    "l": 8,
-   "me": true
+   "me": false
   },
   {
    "team": "South Carolina Upstate Spartans",
@@ -165,6 +158,13 @@
    "w": 5,
    "l": 9,
    "me": false
+  },
+  {
+   "team": "UNC Asheville Bulldogs",
+   "abbr": "UNCA",
+   "w": 5,
+   "l": 9,
+   "me": true
   },
   {
    "team": "Gardner-Webb Runnin' Bulldogs",
@@ -319,8 +319,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "4:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "63-93"
   },
   {
    "wk": "15",
@@ -329,7 +329,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Mon, Dec 21",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -484,31 +485,31 @@
   }
  ],
  "scouting": {
-  "title": "Morehead State Eagles",
+  "title": "UAB Blazers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 4:30 PM ET · Kimmel Arena"
+    "Mon, Dec 21 · 3:00 PM ET · Bartow Arena"
    ],
    [
     "Record",
-    "5-8 · T-2nd in OVC (0-0 conference)"
+    "6-7 · 11th in American by overall record"
    ],
    [
     "Last game",
-    "L 41-82 at Tennessee"
+    "L 70-83 vs. Middle Tennessee"
    ],
    [
     "Streak",
-    "L1"
+    "L3"
    ],
    [
     "Offense",
-    "73.4 points per game (262nd of 365)"
+    "78.2 points per game (165th of 365)"
    ],
    [
     "Defense",
-    "77.5 points allowed per game (290th of 365)"
+    "76.6 points allowed per game (271st of 365)"
    ]
   ],
   "keys": [],
@@ -521,27 +522,27 @@
  },
  "teamStats": [
   {
-   "v": "78.7",
+   "v": "77.6",
    "k": "Points per game",
-   "rank": 158,
+   "rank": 173,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1023 points in 13 games"
+   "d": "1086 points in 14 games"
   },
   {
-   "v": "79.8",
+   "v": "80.8",
    "k": "Points allowed per game",
-   "rank": 324,
+   "rank": 335,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1038 allowed"
+   "d": "1131 allowed"
   },
   {
-   "v": "-15",
+   "v": "-45",
    "k": "Point differential",
-   "rank": 270,
+   "rank": 295,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "LIN",
   "name": "Lindenwood Lions",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-7",
+ "record": "6-8",
  "divisionPlace": "T-2nd in OVC (0-0 conference)",
- "streak": "W3",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Kansas City",
-  "opponentRecord": "7-7",
+  "week": "Game 15",
+  "opponent": "Kansas State",
+  "opponentRecord": "6-6",
   "home": false,
-  "kickoffISO": "2026-12-19T20:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "3:00 PM ET",
-  "venue": "Swinney Center",
+  "kickoffISO": "2026-12-22T01:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Bramlage Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 104-48 vs. Westminster (MO)",
-     "body": "Lindenwood beat Westminster (MO) 104-48 at home (Tue, Dec 15). That puts them at 6-7, T-2nd in OVC (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 80-75 at Kansas City",
+     "body": "Lindenwood lost to Kansas City 80-75 on the road (Sat, Dec 19). That puts them at 6-8, T-2nd in OVC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Kansas City",
-     "body": "Game 14: at Kansas City (7-7), Sat, Dec 19 at 3:00 PM ET, Swinney Center.",
+     "title": "Up next: at Kansas State",
+     "body": "Game 15: at Kansas State (6-6), Mon, Dec 21 at 8:00 PM ET, Bramlage Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Men's Basketball Falls In Overtime At UMKC On Saturday Afternoon",
+     "body": "The Lindenwood Men's Basketball team (6-8, 0-0 OVC) fell in overtime on Saturday afternoon at Kansas City by a final score of 80-75. After a slow start in the opening half, the Lions held the Roos to just 28% shooting from the floor in the second half, erasing an 11 point halftime deficit to force overtime.",
+     "sources": [
+      {
+       "name": "Lindenwood athletics",
+       "url": "https://lindenwoodlions.com/news/2026/12/19/mens-basketball-falls-in-overtime-at-umkc-on-saturday-afternoon.aspx"
+      }
+     ],
+     "image": "https://lindenwoodlions.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/20261105_MBBvsCentralBible_73__1_-1920x1080.jpg",
+     "published": "2026-12-19T22:27:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "Men's Basketball Heads To UMKC On Saturday",
      "body": "From the Lindenwood athletics site · Fri, Dec 18.",
@@ -138,20 +152,6 @@
      ],
      "image": "https://lindenwoodlions.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/LUMBBvsOMUniv-bburnsSP-22-1920x1080.jpg",
      "published": "2026-12-14T20:30:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men's Basketball Shuts Down Northern Illinois Behind A Stellar Defensive Performance On Saturday",
-     "body": "The Lindenwood Men's Basketball team (5-7, 0-0 OVC) held the Northern Illinois Huskies (8-4, 2-0 Horizon) to just 30 percent shooting from the floor on Saturday afternoon, earning their third win in the last four games.",
-     "sources": [
-      {
-       "name": "Lindenwood athletics",
-       "url": "https://lindenwoodlions.com/news/2026/12/12/mens-basketball-shuts-down-northern-illinois-behind-a-stellar-defensive-performance-on-saturday.aspx"
-      }
-     ],
-     "image": "https://lindenwoodlions.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/_W__5106-1920x1080.jpg",
-     "published": "2026-12-12T21:59:00Z"
     }
    ]
   }
@@ -181,13 +181,6 @@
    "me": false
   },
   {
-   "team": "Lindenwood Lions",
-   "abbr": "LIN",
-   "w": 0,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "Southeast Missouri State Redhawks",
    "abbr": "SEMO",
    "w": 0,
@@ -200,6 +193,13 @@
    "w": 0,
    "l": 0,
    "me": false
+  },
+  {
+   "team": "Lindenwood Lions",
+   "abbr": "LIN",
+   "w": 0,
+   "l": 0,
+   "me": true
   },
   {
    "team": "Southern Indiana Screaming Eagles",
@@ -361,8 +361,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "75-80"
   },
   {
    "wk": "15",
@@ -371,7 +371,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Mon, Dec 21",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -518,31 +519,31 @@
   }
  ],
  "scouting": {
-  "title": "Kansas City Roos",
+  "title": "Kansas State Wildcats",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 3:00 PM ET · Swinney Center"
+    "Mon, Dec 21 · 8:00 PM ET · Bramlage Coliseum"
    ],
    [
     "Record",
-    "7-7 · T-5th in Summit by overall record"
+    "6-6 · T-15th in Big 12 by overall record"
    ],
    [
     "Last game",
-    "L 66-67 at Southeast Missouri State"
+    "W 88-76 vs. Little Rock"
    ],
    [
     "Streak",
-    "L1"
+    "W3"
    ],
    [
     "Offense",
-    "76.4 points per game (201st of 365)"
+    "77.3 points per game (181st of 365)"
    ],
    [
     "Defense",
-    "72.6 points allowed per game (197th of 365)"
+    "78.2 points allowed per game (297th of 365)"
    ]
   ],
   "keys": [],
@@ -555,29 +556,29 @@
  },
  "teamStats": [
   {
-   "v": "80.2",
+   "v": "79.8",
    "k": "Points per game",
-   "rank": 136,
+   "rank": 134,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1042 points in 13 games"
+   "d": "1117 points in 14 games"
   },
   {
-   "v": "67.4",
+   "v": "68.3",
    "k": "Points allowed per game",
-   "rank": 74,
+   "rank": 86,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "876 allowed"
+   "d": "956 allowed"
   },
   {
-   "v": "+166",
+   "v": "+161",
    "k": "Point differential",
-   "rank": 66,
+   "rank": 75,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

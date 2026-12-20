@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T12:32:36Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 7:32 AM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "AUB",
   "name": "Auburn Tigers",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-3",
- "divisionPlace": "T-10th in SEC by overall record",
- "streak": "W5",
+ "record": "8-4",
+ "divisionPlace": "T-13th in SEC by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Wisconsin",
+  "week": "Game 13",
+  "opponent": "Lehigh",
   "opponentRecord": "6-5",
   "home": true,
-  "kickoffISO": "2026-12-19T21:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Bridgestone Arena",
-  "note": "Neutral site"
+  "kickoffISO": "2026-12-23T01:30:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "8:30 PM ET",
+  "venue": "Neville Arena",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 87-64 vs. Middle Tennessee",
-     "body": "Auburn beat Middle Tennessee 87-64 on a neutral site (Tue, Dec 15). That puts them at 8-3, T-10th in SEC by overall record.",
+     "tag": "new",
+     "title": "Lost 74-60 vs. Wisconsin",
+     "body": "Auburn lost to Wisconsin 74-60 on a neutral site (Sat, Dec 19). That puts them at 8-4, T-13th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Wisconsin",
-     "body": "Game 12: vs. Wisconsin (6-5), Sat, Dec 19 at 4:00 PM ET, Bridgestone Arena.",
+     "title": "Up next: vs. Lehigh",
+     "body": "Game 13: vs. Lehigh (6-5), Tue, Dec 22 at 8:30 PM ET, Neville Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -101,7 +101,7 @@
   {
    "team": "South Carolina Gamecocks",
    "abbr": "SC",
-   "w": 9,
+   "w": 10,
    "l": 2,
    "me": false
   },
@@ -120,11 +120,11 @@
    "me": false
   },
   {
-   "team": "Auburn Tigers",
-   "abbr": "AUB",
-   "w": 8,
+   "team": "Kentucky Wildcats",
+   "abbr": "UK",
+   "w": 9,
    "l": 3,
-   "me": true
+   "me": false
   },
   {
    "team": "Arkansas Razorbacks",
@@ -134,10 +134,10 @@
    "me": false
   },
   {
-   "team": "Kentucky Wildcats",
-   "abbr": "UK",
-   "w": 8,
-   "l": 3,
+   "team": "Mississippi State Bulldogs",
+   "abbr": "MSST",
+   "w": 9,
+   "l": 4,
    "me": false
   },
   {
@@ -148,15 +148,15 @@
    "me": false
   },
   {
-   "team": "Oklahoma Sooners",
-   "abbr": "OU",
+   "team": "Auburn Tigers",
+   "abbr": "AUB",
    "w": 8,
    "l": 4,
-   "me": false
+   "me": true
   },
   {
-   "team": "Mississippi State Bulldogs",
-   "abbr": "MSST",
+   "team": "Oklahoma Sooners",
+   "abbr": "OU",
    "w": 8,
    "l": 4,
    "me": false
@@ -287,8 +287,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "60-74"
   },
   {
    "wk": "13",
@@ -297,7 +297,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "8:30 PM ET"
+   "time": "8:30 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -470,31 +471,31 @@
   }
  ],
  "scouting": {
-  "title": "Wisconsin Badgers",
+  "title": "Lehigh Mountain Hawks",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 4:00 PM ET · Bridgestone Arena"
+    "Tue, Dec 22 · 8:30 PM ET · Neville Arena"
    ],
    [
     "Record",
-    "6-5 · T-6th in Big Ten (1-1 conference)"
+    "6-5 · 2nd in Patriot by overall record"
    ],
    [
     "Last game",
-    "L 52-60 vs. Villanova"
+    "W 74-71 vs. Monmouth"
    ],
    [
     "Streak",
-    "L3"
+    "W2"
    ],
    [
     "Offense",
-    "71.5 points per game (292nd of 365)"
+    "76.9 points per game (189th of 365)"
    ],
    [
     "Defense",
-    "66.9 points allowed per game (64th of 365)"
+    "69.0 points allowed per game (99th of 365)"
    ]
   ],
   "keys": [],
@@ -507,27 +508,27 @@
  },
  "teamStats": [
   {
-   "v": "82.9",
+   "v": "81.0",
    "k": "Points per game",
-   "rank": 88,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "912 points in 11 games"
-  },
-  {
-   "v": "63.8",
-   "k": "Points allowed per game",
-   "rank": 27,
+   "rank": 123,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "702 allowed"
+   "lowIsGood": false,
+   "d": "972 points in 12 games"
   },
   {
-   "v": "+210",
+   "v": "64.7",
+   "k": "Points allowed per game",
+   "rank": 35,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "776 allowed"
+  },
+  {
+   "v": "+196",
    "k": "Point differential",
-   "rank": 36,
+   "rank": 45,
    "of": 365,
    "tie": false,
    "lowIsGood": false

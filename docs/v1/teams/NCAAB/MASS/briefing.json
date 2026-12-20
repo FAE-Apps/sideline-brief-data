@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "MASS",
   "name": "Massachusetts Minutemen",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-5",
- "divisionPlace": "T-8th in MAC (1-2 conference)",
- "streak": "L1",
+ "record": "6-5",
+ "divisionPlace": "8th in MAC (1-2 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Stonehill",
-  "opponentRecord": "6-6",
+  "week": "Game 12",
+  "opponent": "Massachusetts-Boston",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-19T18:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "1:00 PM ET",
+  "kickoffISO": "2026-12-21T16:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "11:00 AM ET",
   "venue": "Mullins Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 75-71 at Kent State",
-     "body": "Massachusetts lost to Kent State 75-71 on the road (Sat, Dec 12). That puts them at 5-5, T-8th in MAC (1-2 conference).",
+     "tag": "new",
+     "title": "Won 69-57 vs. Stonehill",
+     "body": "Massachusetts beat Stonehill 69-57 at home (Sat, Dec 19). That puts them at 6-5, 8th in MAC (1-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Stonehill",
-     "body": "Game 11: vs. Stonehill (6-6), Sat, Dec 19 at 1:00 PM ET, Mullins Center.",
+     "title": "Up next: vs. Massachusetts-Boston",
+     "body": "Game 12: vs. Massachusetts-Boston, Mon, Dec 21 at 11:00 AM ET, Mullins Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Balanced Effort Leads Minutemen Past Stonehill, 69-57",
+     "body": "The Massachusetts men's basketball team scored 19 of the final 27 first-half points to take a 36-26 halftime lead, riding the momentum into a 69-57 win over visiting Stonehill on Saturday at the Mullins Center.",
+     "sources": [
+      {
+       "name": "Massachusetts athletics",
+       "url": "https://umassathletics.com/news/2026/12/19/mens-basketball-balanced-effort-leads-minutemen-past-stonehill-69-57"
+      }
+     ],
+     "image": "https://umassathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/Men_s_Basketball_vs._Stonehill_Team_CAM_9035.png",
+     "published": "2026-12-19T21:42:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -104,6 +118,13 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Akron Zips",
+   "abbr": "AKR",
+   "w": 3,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Kent State Golden Flashes",
    "abbr": "KENT",
    "w": 4,
@@ -111,23 +132,16 @@
    "me": false
   },
   {
-   "team": "Akron Zips",
-   "abbr": "AKR",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Miami (OH) RedHawks",
    "abbr": "MOH",
-   "w": 2,
+   "w": 3,
    "l": 1,
    "me": false
   },
   {
    "team": "Ohio Bobcats",
    "abbr": "OHIO",
-   "w": 2,
+   "w": 3,
    "l": 1,
    "me": false
   },
@@ -163,21 +177,21 @@
    "team": "Bowling Green Falcons",
    "abbr": "BGSU",
    "w": 1,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
    "team": "Buffalo Bulls",
    "abbr": "BUF",
    "w": 1,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
    "team": "Ball State Cardinals",
    "abbr": "BALL",
    "w": 1,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
@@ -296,8 +310,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 19",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "69-57"
   },
   {
    "wk": "12",
@@ -306,7 +320,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Mon, Dec 21",
-   "time": "11:00 AM ET"
+   "time": "11:00 AM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -341,7 +356,8 @@
    "home": false,
    "label": "Gm 16",
    "labelSpoken": "Game 16",
-   "date": "Sat, Jan 9"
+   "date": "Sat, Jan 9",
+   "time": "2:00 PM ET"
   },
   {
    "wk": "17",
@@ -466,65 +482,30 @@
    "date": "Fri, Mar 5"
   }
  ],
- "scouting": {
-  "title": "Stonehill Skyhawks",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 19 · 1:00 PM ET · Mullins Center"
-   ],
-   [
-    "Record",
-    "6-6 · T-2nd in NEC by overall record"
-   ],
-   [
-    "Last game",
-    "W 100-46 vs. Regis"
-   ],
-   [
-    "Streak",
-    "W3"
-   ],
-   [
-    "Offense",
-    "71.8 points per game (290th of 365)"
-   ],
-   [
-    "Defense",
-    "70.8 points allowed per game (150th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
    "v": "69.0",
    "k": "Points per game",
-   "rank": 319,
+   "rank": 317,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "690 points in 10 games"
+   "d": "759 points in 11 games"
   },
   {
-   "v": "68.7",
+   "v": "67.6",
    "k": "Points allowed per game",
-   "rank": 99,
+   "rank": 77,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "687 allowed"
+   "d": "744 allowed"
   },
   {
-   "v": "+3",
+   "v": "+15",
    "k": "Point differential",
-   "rank": 252,
+   "rank": 234,
    "of": 365,
    "tie": true,
    "lowIsGood": false

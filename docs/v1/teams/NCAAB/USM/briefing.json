@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "USM",
   "name": "Southern Miss Golden Eagles",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-7",
- "divisionPlace": "T-7th in Sun Belt (0-0 conference)",
- "streak": "W1",
+ "record": "6-8",
+ "divisionPlace": "T-9th in Sun Belt (0-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "James Madison",
-  "opponentRecord": "8-4",
-  "home": true,
-  "kickoffISO": "2026-12-19T20:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "3:00 PM ET",
-  "venue": "Reed Green Coliseum",
-  "note": null
+  "week": "Game 15",
+  "opponent": "No. 20 Ole Miss",
+  "opponentRecord": "10-1",
+  "home": false,
+  "kickoffISO": "2026-12-22T21:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Mississippi Coast Coliseum",
+  "note": "Neutral site"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 70-43 vs. Tuskegee",
-     "body": "Southern Miss beat Tuskegee 70-43 at home (Mon, Dec 14). That puts them at 6-7, T-7th in Sun Belt (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 83-55 vs. James Madison",
+     "body": "Southern Miss lost to James Madison 83-55 at home (Sat, Dec 19). That puts them at 6-8, T-9th in Sun Belt (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. James Madison",
-     "body": "Game 14: vs. James Madison (8-4), Sat, Dec 19 at 3:00 PM ET, Reed Green Coliseum.",
+     "title": "Up next: vs. Ole Miss",
+     "body": "Game 15: vs. No. 20 Ole Miss (10-1), Tue, Dec 22 at 4:00 PM ET, Mississippi Coast Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Southern Miss Loses Sun Belt Opener to James Madison",
+     "body": "HATTIESBURG, Miss. – Southern Miss welcomed James Madison to Reed Green Coliseum on Saturday for its Sun Belt Conference opener, and the Dukes spoiled the day with an 83-55 win over the Golden Eagles.",
+     "sources": [
+      {
+       "name": "Southern Miss athletics",
+       "url": "https://southernmiss.com/news/2026/12/19/mens-basketball-southern-miss-loses-sun-belt-opener-to-james-madison"
+      }
+     ],
+     "image": "https://southernmiss.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/12.19.26_MBB_vs_JMU_Recap.jpg",
+     "published": "2026-12-19T22:31:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "USM hosts James Madison for Holiday Hoops, Sun Belt Opener",
      "body": "HATTIESBURG, Miss. – It'll be an eventful afternoon in Reed Green Coliseum on Saturday, as the Southern Miss Golden Eagles host James Madison for a Sun Belt Conference matchup. The game is USM's conference opener, and Southern Miss will celebrate the holidays with a handful of promotions.",
@@ -106,34 +120,48 @@
   {
    "team": "Arkansas State Red Wolves",
    "abbr": "ARST",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "James Madison Dukes",
    "abbr": "JMU",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Marshall Thundering Herd",
-   "abbr": "MRSH",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "Coastal Carolina Chanticleers",
    "abbr": "CCU",
-   "w": 1,
+   "w": 2,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Old Dominion Monarchs",
+   "abbr": "ODU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Marshall Thundering Herd",
+   "abbr": "MRSH",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
    "team": "Georgia State Panthers",
    "abbr": "GAST",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Louisiana Ragin' Cajuns",
+   "abbr": "UL",
    "w": 1,
    "l": 1,
    "me": false
@@ -146,10 +174,10 @@
    "me": false
   },
   {
-   "team": "Old Dominion Monarchs",
-   "abbr": "ODU",
+   "team": "App State Mountaineers",
+   "abbr": "APP",
    "w": 0,
-   "l": 1,
+   "l": 0,
    "me": false
   },
   {
@@ -160,45 +188,31 @@
    "me": false
   },
   {
-   "team": "App State Mountaineers",
-   "abbr": "APP",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "South Alabama Jaguars",
    "abbr": "USA",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Southern Miss Golden Eagles",
    "abbr": "USM",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": true
   },
   {
    "team": "Troy Trojans",
    "abbr": "TROY",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Georgia Southern Eagles",
    "abbr": "GASO",
    "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Louisiana Ragin' Cajuns",
-   "abbr": "UL",
-   "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -340,8 +354,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "55-83"
   },
   {
    "wk": "15",
@@ -350,7 +364,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -505,31 +520,35 @@
   }
  ],
  "scouting": {
-  "title": "James Madison Dukes",
+  "title": "Ole Miss Rebels",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 3:00 PM ET · Reed Green Coliseum"
+    "Tue, Dec 22 · 4:00 PM ET · Mississippi Coast Coliseum"
    ],
    [
     "Record",
-    "8-4 · T-1st in Sun Belt (1-0 conference)"
+    "10-1 · 5th in SEC by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 20 in the AP Top 25"
    ],
    [
     "Last game",
-    "W 71-66 vs. Georgia State"
+    "W 94-64 vs. Youngstown State"
    ],
    [
     "Streak",
-    "W2"
+    "W4"
    ],
    [
     "Offense",
-    "82.0 points per game (103rd of 365)"
+    "84.5 points per game (54th of 365)"
    ],
    [
     "Defense",
-    "69.8 points allowed per game (130th of 365)"
+    "61.7 points allowed per game (11th of 365)"
    ]
   ],
   "keys": [],
@@ -542,27 +561,27 @@
  },
  "teamStats": [
   {
-   "v": "77.5",
+   "v": "75.9",
    "k": "Points per game",
-   "rank": 175,
+   "rank": 204,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1008 points in 13 games"
+   "d": "1063 points in 14 games"
   },
   {
-   "v": "77.9",
+   "v": "78.3",
    "k": "Points allowed per game",
-   "rank": 297,
+   "rank": 298,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1013 allowed"
+   "d": "1096 allowed"
   },
   {
-   "v": "-5",
+   "v": "-33",
    "k": "Point differential",
-   "rank": 258,
+   "rank": 283,
    "of": 365,
    "tie": false,
    "lowIsGood": false

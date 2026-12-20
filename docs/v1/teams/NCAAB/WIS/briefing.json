@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T12:32:36Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 7:32 AM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "WIS",
   "name": "Wisconsin Badgers",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-5",
+ "record": "7-5",
  "divisionPlace": "T-6th in Big Ten (1-1 conference)",
- "streak": "L3",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Auburn",
-  "opponentRecord": "8-3",
-  "home": false,
-  "kickoffISO": "2026-12-19T21:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Bridgestone Arena",
-  "note": "Neutral site"
+  "week": "Game 13",
+  "opponent": "Purdue Fort Wayne",
+  "opponentRecord": "7-6",
+  "home": true,
+  "kickoffISO": "2026-12-23T01:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Kohl Center",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 60-52 vs. Villanova",
-     "body": "Wisconsin lost to Villanova 60-52 on a neutral site (Sat, Dec 12). That puts them at 6-5, T-6th in Big Ten (1-1 conference).",
+     "tag": "new",
+     "title": "Won 74-60 vs. Auburn",
+     "body": "Wisconsin beat Auburn 74-60 on a neutral site (Sat, Dec 19). That puts them at 7-5, T-6th in Big Ten (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Auburn",
-     "body": "Game 12: vs. Auburn (8-3), Sat, Dec 19 at 4:00 PM ET, Bridgestone Arena.",
+     "title": "Up next: vs. Purdue Fort Wayne",
+     "body": "Game 13: vs. Purdue Fort Wayne (7-6), Tue, Dec 22 at 8:00 PM ET, Kohl Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Music City Dub: Badgers earn 74-60 win over Auburn",
+     "body": "NASHVILLE, Tenn. – The Wisconsin men's basketball team defeated Auburn, 74-60, on Saturday afternoon at the Bridgestone Arena in Nashville.",
+     "sources": [
+      {
+       "name": "Wisconsin athletics",
+       "url": "https://uwbadgers.com/news/2026/12/19/mens-basketball-wisconsin-bounces-back-against-auburn-winning-74-60"
+      }
+     ],
+     "image": "https://uwbadgers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/MBB-20261219-aubu-49__1_.jpg",
+     "published": "2026-12-20T00:19:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://uwbadgers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/DSC09960.jpg",
      "published": "2026-12-05T21:49:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Five things to know: Wisconsin takes on Marquette at Fiserv Forum",
-     "body": "From the Wisconsin athletics site · Wed, Dec 2.",
-     "sources": [
-      {
-       "name": "Wisconsin athletics",
-       "url": "https://uwbadgers.com/news/2026/12/2/mens-basketball-five-things-to-know-wisconsin-takes-on-marquette-at-fiserv-forum"
-      }
-     ],
-     "image": "https://uwbadgers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/IMG_6559.jpg",
-     "published": "2026-12-02T18:31:00Z"
     }
    ]
   }
@@ -230,20 +230,6 @@
    "me": false
   },
   {
-   "team": "Michigan Wolverines",
-   "abbr": "MICH",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Ohio State Buckeyes",
-   "abbr": "OSU",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Wisconsin Badgers",
    "abbr": "WIS",
    "w": 1,
@@ -251,8 +237,22 @@
    "me": true
   },
   {
+   "team": "Michigan Wolverines",
+   "abbr": "MICH",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Purdue Boilermakers",
    "abbr": "PUR",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Ohio State Buckeyes",
+   "abbr": "OSU",
    "w": 1,
    "l": 1,
    "me": false
@@ -418,8 +418,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "74-60"
   },
   {
    "wk": "13",
@@ -428,7 +428,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -602,31 +603,31 @@
   }
  ],
  "scouting": {
-  "title": "Auburn Tigers",
+  "title": "Purdue Fort Wayne Mastodons",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 4:00 PM ET · Bridgestone Arena"
+    "Tue, Dec 22 · 8:00 PM ET · Kohl Center"
    ],
    [
     "Record",
-    "8-3 · T-10th in SEC by overall record"
+    "7-6 · T-9th in Horizon (0-2 conference)"
    ],
    [
     "Last game",
-    "W 87-64 vs. Middle Tennessee"
+    "W 96-44 vs. Kuyper"
    ],
    [
     "Streak",
-    "W5"
+    "W1"
    ],
    [
     "Offense",
-    "82.9 points per game (88th of 365)"
+    "76.1 points per game (202nd of 365)"
    ],
    [
     "Defense",
-    "63.8 points allowed per game (27th of 365)"
+    "71.6 points allowed per game (176th of 365)"
    ]
   ],
   "keys": [],
@@ -639,29 +640,29 @@
  },
  "teamStats": [
   {
-   "v": "71.5",
+   "v": "71.8",
    "k": "Points per game",
-   "rank": 292,
+   "rank": 290,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "787 points in 11 games"
+   "d": "861 points in 12 games"
   },
   {
-   "v": "66.9",
+   "v": "66.3",
    "k": "Points allowed per game",
-   "rank": 64,
+   "rank": 59,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "736 allowed"
+   "d": "796 allowed"
   },
   {
-   "v": "+51",
+   "v": "+65",
    "k": "Point differential",
-   "rank": 202,
+   "rank": 181,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

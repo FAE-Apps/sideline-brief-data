@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T12:32:36Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 7:32 AM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "GASO",
   "name": "Georgia Southern Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-9",
- "divisionPlace": "T-7th in Sun Belt (0-1 conference)",
- "streak": "L2",
+ "record": "5-10",
+ "divisionPlace": "T-9th in Sun Belt (0-2 conference)",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Arkansas State",
-  "opponentRecord": "10-3",
-  "home": false,
-  "kickoffISO": "2026-12-19T20:00:00Z",
-  "dateLabel": "Sat, Dec 19",
+  "week": "Game 16",
+  "opponent": "Louisiana",
+  "opponentRecord": "4-8",
+  "home": true,
+  "kickoffISO": "2026-12-31T20:00:00Z",
+  "dateLabel": "Thu, Dec 31",
   "timeLabel": "3:00 PM ET",
-  "venue": "First National Bank Arena",
+  "venue": "Jack and Ruth Ann Hill Convocation Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 90-77 vs. Coastal Carolina",
-     "body": "Georgia Southern lost to Coastal Carolina 90-77 at home (Wed, Dec 16). That puts them at 5-9, T-7th in Sun Belt (0-1 conference).",
+     "tag": "new",
+     "title": "Lost 93-69 at Arkansas State",
+     "body": "Georgia Southern lost to Arkansas State 93-69 on the road (Sat, Dec 19). That puts them at 5-10, T-9th in Sun Belt (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Arkansas State",
-     "body": "Game 15: at Arkansas State (10-3), Sat, Dec 19 at 3:00 PM ET, First National Bank Arena.",
+     "title": "Up next: vs. Louisiana",
+     "body": "Game 16: vs. Louisiana (4-8), Thu, Dec 31 at 3:00 PM ET, Jack and Ruth Ann Hill Convocation Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Georgia Southern Falls to Arkansas State, 93-69, Saturday",
+     "body": "Georgia Southern (5-10, 0-2 Sun Belt) lost to Arkansas State (11-3, 2-0 Sun Belt) 93-69 on Saturday at First National Bank Arena. Georgia Southern was outscored 54-30 in the first half before matching Arkansas State 39-39 after halftime.",
+     "sources": [
+      {
+       "name": "Georgia Southern athletics",
+       "url": "https://gseagles.com/news/2026/12/19/mens-basketball-georgia-southern-falls-to-arkansas-state-93-69-saturday"
+      }
+     ],
+     "image": "https://gseagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/Stock_2627MBB_MERCER_AJH-10.png",
+     "published": "2026-12-19T22:41:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "PREVIEW: Georgia Southern Embarks on First Conference Road Contest at Arkansas State",
      "body": "Georgia Southern men's basketball embarks on its first conference road trip of the season Saturday afternoon, traveling to Jonesboro, Arkansas, to face off against Arkansas State. Tipoff is scheduled for 3 p.m. ET and will be broadcast live on ESPN+ and the Varsity Network.",
@@ -96,20 +110,6 @@
      ],
      "image": "https://gseagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/GPA.png",
      "published": "2026-12-14T15:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Eagles Fall to UNCW Saturday",
-     "body": "Georgia Southern (5-8) lost to UNCW (11-1) 78-68 on Saturday night at Jack and Ruth Ann Hill Convocation Center. The Eagles forced 13 turnovers and scored 23 points off them, but shot 6-for-35 from 3-point range and were outrebounded 44-36.",
-     "sources": [
-      {
-       "name": "Georgia Southern athletics",
-       "url": "https://gseagles.com/news/2026/12/12/mens-basketball-eagles-fall-to-uncw-saturday"
-      }
-     ],
-     "image": "https://gseagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/QUICK_26MBB_UNCW_CH-4.png",
-     "published": "2026-12-13T00:42:00Z"
     }
    ]
   }
@@ -120,34 +120,48 @@
   {
    "team": "Arkansas State Red Wolves",
    "abbr": "ARST",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "James Madison Dukes",
    "abbr": "JMU",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Marshall Thundering Herd",
-   "abbr": "MRSH",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "Coastal Carolina Chanticleers",
    "abbr": "CCU",
-   "w": 1,
+   "w": 2,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Old Dominion Monarchs",
+   "abbr": "ODU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Marshall Thundering Herd",
+   "abbr": "MRSH",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
    "team": "Georgia State Panthers",
    "abbr": "GAST",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Louisiana Ragin' Cajuns",
+   "abbr": "UL",
    "w": 1,
    "l": 1,
    "me": false
@@ -160,10 +174,10 @@
    "me": false
   },
   {
-   "team": "Old Dominion Monarchs",
-   "abbr": "ODU",
+   "team": "App State Mountaineers",
+   "abbr": "APP",
    "w": 0,
-   "l": 1,
+   "l": 0,
    "me": false
   },
   {
@@ -174,46 +188,32 @@
    "me": false
   },
   {
-   "team": "App State Mountaineers",
-   "abbr": "APP",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "South Alabama Jaguars",
    "abbr": "USA",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Southern Miss Golden Eagles",
    "abbr": "USM",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Troy Trojans",
    "abbr": "TROY",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Georgia Southern Eagles",
    "abbr": "GASO",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": true
-  },
-  {
-   "team": "Louisiana Ragin' Cajuns",
-   "abbr": "UL",
-   "w": 0,
-   "l": 1,
-   "me": false
   }
  ],
  "schedule": [
@@ -364,8 +364,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Sat, Dec 19",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "69-93"
   },
   {
    "wk": "16",
@@ -374,7 +374,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Thu, Dec 31",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -400,7 +401,8 @@
    "home": false,
    "label": "Gm 19",
    "labelSpoken": "Game 19",
-   "date": "Sat, Jan 9"
+   "date": "Sat, Jan 9",
+   "time": "4:30 PM ET"
   },
   {
    "wk": "20",
@@ -505,19 +507,19 @@
   }
  ],
  "scouting": {
-  "title": "Arkansas State Red Wolves",
+  "title": "Louisiana Ragin' Cajuns",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 3:00 PM ET · First National Bank Arena"
+    "Thu, Dec 31 · 3:00 PM ET · Jack and Ruth Ann Hill Convocation Center"
    ],
    [
     "Record",
-    "10-3 · T-1st in Sun Belt (1-0 conference)"
+    "4-8 · T-4th in Sun Belt (1-1 conference)"
    ],
    [
     "Last game",
-    "W 83-53 vs. South Alabama"
+    "W 75-69 vs. Marshall"
    ],
    [
     "Streak",
@@ -525,11 +527,11 @@
    ],
    [
     "Offense",
-    "91.2 points per game (10th of 365)"
+    "64.0 points per game (349th of 365)"
    ],
    [
     "Defense",
-    "82.2 points allowed per game (342nd of 365)"
+    "62.8 points allowed per game (19th of 365)"
    ]
   ],
   "keys": [],
@@ -542,29 +544,29 @@
  },
  "teamStats": [
   {
-   "v": "79.6",
+   "v": "78.9",
    "k": "Points per game",
-   "rank": 143,
+   "rank": 151,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1115 points in 14 games"
+   "d": "1184 points in 15 games"
   },
   {
-   "v": "81.1",
+   "v": "81.9",
    "k": "Points allowed per game",
-   "rank": 337,
+   "rank": 341,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1136 allowed"
+   "d": "1229 allowed"
   },
   {
-   "v": "-21",
+   "v": "-45",
    "k": "Point differential",
-   "rank": 275,
+   "rank": 295,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "JOES",
   "name": "Saint Joseph's Hawks",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-2",
+ "record": "10-2",
  "divisionPlace": "T-4th in A-10 by overall record",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Coppin State",
-  "opponentRecord": "3-11",
-  "home": true,
-  "kickoffISO": "2026-12-19T19:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Michael J. Hagan '85 Arena",
-  "note": null
+  "week": "Game 13",
+  "opponent": "Penn State",
+  "opponentRecord": "9-4",
+  "home": false,
+  "kickoffISO": "2026-12-23T00:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Giant Center",
+  "note": "Neutral site"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 77-41 vs. Maryland Eastern Shore",
-     "body": "Saint Joseph's beat Maryland Eastern Shore 77-41 at home (Wed, Dec 16). That puts them at 9-2, T-4th in A-10 by overall record.",
+     "tag": "new",
+     "title": "Won 72-56 vs. Coppin State",
+     "body": "Saint Joseph's beat Coppin State 72-56 at home (Sat, Dec 19). That puts them at 10-2, T-4th in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Coppin State",
-     "body": "Game 12: vs. Coppin State (3-11), Sat, Dec 19 at 2:00 PM ET, Michael J. Hagan '85 Arena.",
+     "title": "Up next: vs. Penn State",
+     "body": "Game 13: vs. Penn State (9-4), Tue, Dec 22 at 7:00 PM ET, Giant Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men's Basketball Pulls Away in the Second Half to Beat Coppin State",
+     "body": "PHILADELPHIA – The Saint Joseph's men's basketball team shook off a rough shooting performance in the first half to pull away for a 72-56 win against the Coppin State Eagles on Saturday afternoon.",
+     "sources": [
+      {
+       "name": "Saint Joseph's athletics",
+       "url": "https://sjuhawks.com/news/2026/12/19/mens-basketball-pulls-away-in-the-second-half-to-beat-coppin-state.aspx"
+      }
+     ],
+     "image": "https://sjuhawks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/ranson1_121926.png",
+     "published": "2026-12-19T21:53:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -111,6 +125,13 @@
    "me": false
   },
   {
+   "team": "George Washington Revolutionaries",
+   "abbr": "GW",
+   "w": 11,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Davidson Wildcats",
    "abbr": "DAV",
    "w": 11,
@@ -118,8 +139,22 @@
    "me": false
   },
   {
-   "team": "George Washington Revolutionaries",
-   "abbr": "GW",
+   "team": "Saint Joseph's Hawks",
+   "abbr": "JOES",
+   "w": 10,
+   "l": 2,
+   "me": true
+  },
+  {
+   "team": "George Mason Patriots",
+   "abbr": "GMU",
+   "w": 10,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Rhode Island Rams",
+   "abbr": "URI",
    "w": 10,
    "l": 2,
    "me": false
@@ -128,28 +163,7 @@
    "team": "VCU Rams",
    "abbr": "VCU",
    "w": 9,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Saint Joseph's Hawks",
-   "abbr": "JOES",
-   "w": 9,
-   "l": 2,
-   "me": true
-  },
-  {
-   "team": "George Mason Patriots",
-   "abbr": "GMU",
-   "w": 9,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Rhode Island Rams",
-   "abbr": "URI",
-   "w": 9,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
@@ -198,7 +212,7 @@
    "team": "Dayton Flyers",
    "abbr": "DAY",
    "w": 6,
-   "l": 6,
+   "l": 7,
    "me": false
   }
  ],
@@ -320,8 +334,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "72-56"
   },
   {
    "wk": "13",
@@ -330,7 +344,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -365,7 +380,8 @@
    "home": true,
    "label": "Gm 17",
    "labelSpoken": "Game 17",
-   "date": "Sat, Jan 9"
+   "date": "Sat, Jan 9",
+   "time": "4:30 PM ET"
   },
   {
    "wk": "18",
@@ -481,31 +497,31 @@
   }
  ],
  "scouting": {
-  "title": "Coppin State Eagles",
+  "title": "Penn State Nittany Lions",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 2:00 PM ET · Michael J. Hagan '85 Arena"
+    "Tue, Dec 22 · 7:00 PM ET · Giant Center"
    ],
    [
     "Record",
-    "3-11 · T-6th in MEAC by overall record"
+    "9-4 · T-14th in Big Ten (0-2 conference)"
    ],
    [
     "Last game",
-    "L 62-81 at Liberty"
+    "W 68-45 vs. Lafayette"
    ],
    [
     "Streak",
-    "L2"
+    "W2"
    ],
    [
     "Offense",
-    "64.6 points per game (346th of 365)"
+    "79.2 points per game (148th of 365)"
    ],
    [
     "Defense",
-    "72.8 points allowed per game (200th of 365)"
+    "73.1 points allowed per game (202nd of 365)"
    ]
   ],
   "keys": [],
@@ -518,27 +534,27 @@
  },
  "teamStats": [
   {
-   "v": "78.6",
+   "v": "78.1",
    "k": "Points per game",
-   "rank": 159,
+   "rank": 166,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "865 points in 11 games"
+   "d": "937 points in 12 games"
   },
   {
-   "v": "65.5",
+   "v": "64.8",
    "k": "Points allowed per game",
-   "rank": 46,
+   "rank": 37,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "721 allowed"
+   "d": "777 allowed"
   },
   {
-   "v": "+144",
+   "v": "+160",
    "k": "Point differential",
-   "rank": 91,
+   "rank": 79,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "UTA",
   "name": "UT Arlington Mavericks",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-5",
+ "record": "7-6",
  "divisionPlace": "T-3rd in UAC by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "North Florida",
-  "opponentRecord": "8-5",
+  "week": "Game 14",
+  "opponent": "Arlington Baptist",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-19T23:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "6:00 PM ET",
+  "kickoffISO": "2026-12-21T18:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "1:00 PM ET",
   "venue": "College Park Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 102-60 vs. LeTourneau",
-     "body": "UT Arlington beat LeTourneau 102-60 at home (Tue, Dec 15). That puts them at 7-5, T-3rd in UAC by overall record.",
+     "tag": "new",
+     "title": "Lost 100-79 vs. North Florida",
+     "body": "UT Arlington lost to North Florida 100-79 at home (Sat, Dec 19). That puts them at 7-6, T-3rd in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. North Florida",
-     "body": "Game 13: vs. North Florida (8-5), Sat, Dec 19 at 6:00 PM ET, College Park Center.",
+     "title": "Up next: vs. Arlington Baptist",
+     "body": "Game 14: vs. Arlington Baptist, Mon, Dec 21 at 1:00 PM ET, College Park Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -128,33 +128,33 @@
    "team": "Tarleton State Texans",
    "abbr": "TAR",
    "w": 8,
-   "l": 4,
+   "l": 5,
    "me": false
   },
   {
    "team": "UT Arlington Mavericks",
    "abbr": "UTA",
    "w": 7,
-   "l": 5,
+   "l": 6,
    "me": true
   },
   {
    "team": "Abilene Christian Wildcats",
    "abbr": "ACU",
    "w": 7,
-   "l": 5,
-   "me": false
-  },
-  {
-   "team": "North Alabama Lions",
-   "abbr": "UNA",
-   "w": 6,
    "l": 6,
    "me": false
   },
   {
    "team": "Eastern Kentucky Colonels",
    "abbr": "EKU",
+   "w": 6,
+   "l": 7,
+   "me": false
+  },
+  {
+   "team": "North Alabama Lions",
+   "abbr": "UNA",
    "w": 6,
    "l": 7,
    "me": false
@@ -167,15 +167,15 @@
    "me": false
   },
   {
-   "team": "Austin Peay Governors",
-   "abbr": "APSU",
-   "w": 4,
-   "l": 7,
+   "team": "West Georgia Wolves",
+   "abbr": "WGA",
+   "w": 5,
+   "l": 8,
    "me": false
   },
   {
-   "team": "West Georgia Wolves",
-   "abbr": "WGA",
+   "team": "Austin Peay Governors",
+   "abbr": "APSU",
    "w": 4,
    "l": 8,
    "me": false
@@ -309,8 +309,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "79-100"
   },
   {
    "wk": "14",
@@ -319,7 +319,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -493,65 +494,30 @@
    "time": "8:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "North Florida Ospreys",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 19 · 6:00 PM ET · College Park Center"
-   ],
-   [
-    "Record",
-    "8-5 · 1st in ASUN by overall record"
-   ],
-   [
-    "Last game",
-    "W 91-86 vs. Charleston Southern"
-   ],
-   [
-    "Streak",
-    "W3"
-   ],
-   [
-    "Offense",
-    "80.5 points per game (131st of 365)"
-   ],
-   [
-    "Defense",
-    "80.5 points allowed per game (333rd of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "83.2",
+   "v": "82.9",
    "k": "Points per game",
-   "rank": 73,
+   "rank": 79,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "999 points in 12 games"
+   "d": "1078 points in 13 games"
   },
   {
-   "v": "76.5",
+   "v": "78.3",
    "k": "Points allowed per game",
-   "rank": 267,
+   "rank": 299,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "918 allowed"
+   "d": "1018 allowed"
   },
   {
-   "v": "+81",
+   "v": "+60",
    "k": "Point differential",
-   "rank": 160,
+   "rank": 189,
    "of": 365,
    "tie": true,
    "lowIsGood": false

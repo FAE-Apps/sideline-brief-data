@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "AAMU",
   "name": "Alabama A&M Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-5",
- "divisionPlace": "1st in SWAC by overall record",
- "streak": "W1",
+ "record": "6-6",
+ "divisionPlace": "T-1st in SWAC by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Tennessee State",
-  "opponentRecord": "6-4",
+  "week": "Game 13",
+  "opponent": "NC State",
+  "opponentRecord": "9-3",
   "home": false,
-  "kickoffISO": "2026-12-19T20:30:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "3:30 PM ET",
-  "venue": "Gentry Center",
+  "kickoffISO": "2026-12-22T18:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Lenovo Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 82-34 vs. LeMoyne-Owen",
-     "body": "Alabama A&M beat LeMoyne-Owen 82-34 at home (Tue, Dec 15). That puts them at 6-5, 1st in SWAC by overall record.",
+     "tag": "new",
+     "title": "Lost 81-63 at Tennessee State",
+     "body": "Alabama A&M lost to Tennessee State 81-63 on the road (Sat, Dec 19). That puts them at 6-6, T-1st in SWAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Tennessee State",
-     "body": "Game 12: at Tennessee State (6-4), Sat, Dec 19 at 3:30 PM ET, Gentry Center.",
+     "title": "Up next: at NC State",
+     "body": "Game 13: at NC State (9-3), Tue, Dec 22 at 1:00 PM ET, Lenovo Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Graham Scores 18 as Alabama A&M Falls at Tennessee State",
+     "body": "NASHVILLE, Tenn. | James Graham III scored a game-high 18 points and Kevin Paul Jr. pulled down a game-high 11 rebounds as the Alabama A&M University men's basketball team fell to Tennessee State, 81-63, on Saturday afternoon at the Gentry Center.",
+     "sources": [
+      {
+       "name": "Alabama A&M athletics",
+       "url": "https://aamusports.com/news/2026/12/19/mens-basketball-graham-scores-18-as-alabama-am-falls-at-tennessee-state.aspx"
+      }
+     ],
+     "image": "https://aamusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/IMGL4481.jpg",
+     "published": "2026-12-19T23:42:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://aamusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/Gameday_LO1.jpg",
      "published": "2026-12-14T18:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Brown Scores Career-High 19 Points at Georgia",
-     "body": "ATHENS, Ga. | Devin Brown came off the bench to score a career-high 19 points and grab a game-high-tying seven rebounds as the Alabama A&M University men's basketball team fell to Georgia, 92-56, on Sunday afternoon at Stegeman Coliseum.",
-     "sources": [
-      {
-       "name": "Alabama A&M athletics",
-       "url": "https://aamusports.com/news/2026/12/13/mens-basketball-brown-scores-career-high-19-points-at-georgia.aspx"
-      }
-     ],
-     "image": "https://aamusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/20/_DSC4017.jpg",
-     "published": "2026-12-13T21:16:00Z"
     }
    ]
   }
@@ -174,18 +174,18 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Alabama A&M Bulldogs",
-   "abbr": "AAMU",
-   "w": 6,
-   "l": 5,
-   "me": true
-  },
-  {
    "team": "Grambling Tigers",
    "abbr": "GRAM",
    "w": 6,
    "l": 6,
    "me": false
+  },
+  {
+   "team": "Alabama A&M Bulldogs",
+   "abbr": "AAMU",
+   "w": 6,
+   "l": 6,
+   "me": true
   },
   {
    "team": "Prairie View A&M Panthers",
@@ -233,7 +233,7 @@
    "team": "Texas Southern Tigers",
    "abbr": "TXSO",
    "w": 1,
-   "l": 10,
+   "l": 11,
    "me": false
   },
   {
@@ -376,8 +376,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "3:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "63-81"
   },
   {
    "wk": "13",
@@ -386,7 +386,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -553,31 +554,31 @@
   }
  ],
  "scouting": {
-  "title": "Tennessee State Tigers",
+  "title": "NC State Wolfpack",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 3:30 PM ET · Gentry Center"
+    "Tue, Dec 22 · 1:00 PM ET · Lenovo Center"
    ],
    [
     "Record",
-    "6-4 · 1st in OVC (1-0 conference)"
+    "9-3 · T-2nd in ACC (0-1 conference)"
    ],
    [
     "Last game",
-    "W 70-56 at Western Illinois"
+    "L 84-86 vs. North Carolina"
    ],
    [
     "Streak",
-    "W4"
+    "L1"
    ],
    [
     "Offense",
-    "87.5 points per game (28th of 365)"
+    "83.0 points per game (76th of 365)"
    ],
    [
     "Defense",
-    "72.2 points allowed per game (192nd of 365)"
+    "68.8 points allowed per game (97th of 365)"
    ]
   ],
   "keys": [],
@@ -590,27 +591,27 @@
  },
  "teamStats": [
   {
-   "v": "76.1",
+   "v": "75.0",
    "k": "Points per game",
-   "rank": 204,
+   "rank": 228,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "837 points in 11 games"
+   "d": "900 points in 12 games"
   },
   {
-   "v": "70.9",
+   "v": "71.8",
    "k": "Points allowed per game",
-   "rank": 158,
+   "rank": 181,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "780 allowed"
+   "d": "861 allowed"
   },
   {
-   "v": "+57",
+   "v": "+39",
    "k": "Point differential",
-   "rank": 191,
+   "rank": 213,
    "of": 365,
    "tie": true,
    "lowIsGood": false

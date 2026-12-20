@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "OHIO",
   "name": "Ohio Bobcats",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-3",
- "divisionPlace": "T-3rd in MAC (2-1 conference)",
- "streak": "W3",
+ "record": "8-3",
+ "divisionPlace": "T-3rd in MAC (3-1 conference)",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Buffalo",
-  "opponentRecord": "5-6",
-  "home": true,
-  "kickoffISO": "2026-12-19T19:00:00Z",
-  "dateLabel": "Sat, Dec 19",
+  "week": "Game 12",
+  "opponent": "Robert Morris",
+  "opponentRecord": "3-9",
+  "home": false,
+  "kickoffISO": "2026-12-23T19:00:00Z",
+  "dateLabel": "Wed, Dec 23",
   "timeLabel": "2:00 PM ET",
-  "venue": "Convocation Center (OH)",
+  "venue": "UPMC Events Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 83-78 at Ball State",
-     "body": "Ohio beat Ball State 83-78 on the road (Wed, Dec 16). That puts them at 7-3, T-3rd in MAC (2-1 conference).",
+     "tag": "new",
+     "title": "Won 79-73 vs. Buffalo",
+     "body": "Ohio beat Buffalo 79-73 at home (Sat, Dec 19). That puts them at 8-3, T-3rd in MAC (3-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Buffalo",
-     "body": "Game 11: vs. Buffalo (5-6), Sat, Dec 19 at 2:00 PM ET, Convocation Center (OH).",
+     "title": "Up next: at Robert Morris",
+     "body": "Game 12: at Robert Morris (3-9), Wed, Dec 23 at 2:00 PM ET, UPMC Events Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Ohio Men’s Basketball Defeats Buffalo at Home; Move to 3-1 in MAC Play",
+     "body": "ATHENS, Ohio – Another monster performance from redshirt senior forward Javan Simmons helped lead the Ohio men's basketball team (8-3, 3-1 MAC) to a 79-73 win over Buffalo (5-7, 1-3 MAC) Saturday afternoon (Dec. 19) inside the Convocation Center.",
+     "sources": [
+      {
+       "name": "Ohio athletics",
+       "url": "https://ohiobobcats.com/news/2026/12/19/mens-basketball-ohio-mens-basketball-defeats-buffalo-at-home-move-to-3-1-in-mac-play"
+      }
+     ],
+     "image": "https://ohiobobcats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/MBBvsBuffalo_12_18_2026_RG_364_3_large.jpg",
+     "published": "2026-12-19T22:10:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -132,6 +146,13 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Akron Zips",
+   "abbr": "AKR",
+   "w": 3,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Kent State Golden Flashes",
    "abbr": "KENT",
    "w": 4,
@@ -139,23 +160,16 @@
    "me": false
   },
   {
-   "team": "Akron Zips",
-   "abbr": "AKR",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Miami (OH) RedHawks",
    "abbr": "MOH",
-   "w": 2,
+   "w": 3,
    "l": 1,
    "me": false
   },
   {
    "team": "Ohio Bobcats",
    "abbr": "OHIO",
-   "w": 2,
+   "w": 3,
    "l": 1,
    "me": true
   },
@@ -191,21 +205,21 @@
    "team": "Bowling Green Falcons",
    "abbr": "BGSU",
    "w": 1,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
    "team": "Buffalo Bulls",
    "abbr": "BUF",
    "w": 1,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
    "team": "Ball State Cardinals",
    "abbr": "BALL",
    "w": 1,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
@@ -324,8 +338,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sat, Dec 19",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "79-73"
   },
   {
    "wk": "12",
@@ -334,7 +348,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 23",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -369,7 +384,8 @@
    "home": true,
    "label": "Gm 16",
    "labelSpoken": "Game 16",
-   "date": "Sat, Jan 9"
+   "date": "Sat, Jan 9",
+   "time": "2:00 PM ET"
   },
   {
    "wk": "17",
@@ -494,31 +510,31 @@
   }
  ],
  "scouting": {
-  "title": "Buffalo Bulls",
+  "title": "Robert Morris Colonials",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 2:00 PM ET · Convocation Center (OH)"
+    "Wed, Dec 23 · 2:00 PM ET · UPMC Events Center"
    ],
    [
     "Record",
-    "5-6 · T-8th in MAC (1-2 conference)"
+    "3-9 · T-9th in Horizon (0-2 conference)"
    ],
    [
     "Last game",
-    "L 73-85 vs. Akron"
+    "W 76-57 vs. Monmouth"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "75.3 points per game (224th of 365)"
+    "64.9 points per game (344th of 365)"
    ],
    [
     "Defense",
-    "69.7 points allowed per game (126th of 365)"
+    "72.3 points allowed per game (189th of 365)"
    ]
   ],
   "keys": [],
@@ -531,29 +547,29 @@
  },
  "teamStats": [
   {
-   "v": "83.1",
+   "v": "82.7",
    "k": "Points per game",
-   "rank": 79,
+   "rank": 85,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "831 points in 10 games"
+   "d": "910 points in 11 games"
   },
   {
-   "v": "74.5",
+   "v": "74.4",
    "k": "Points allowed per game",
-   "rank": 233,
+   "rank": 229,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "745 allowed"
+   "d": "818 allowed"
   },
   {
-   "v": "+86",
+   "v": "+92",
    "k": "Point differential",
-   "rank": 153,
+   "rank": 149,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

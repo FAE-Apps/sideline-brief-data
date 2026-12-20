@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "UNO",
   "name": "New Orleans Privateers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-8",
- "divisionPlace": "T-9th in Southland (0-2 conference)",
- "streak": "L6",
+ "record": "3-9",
+ "divisionPlace": "T-10th in Southland (0-3 conference)",
+ "streak": "L7",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Houston Christian",
-  "opponentRecord": "8-3",
+  "week": "Game 13",
+  "opponent": "Incarnate Word",
+  "opponentRecord": "1-12",
   "home": false,
-  "kickoffISO": "2026-12-19T21:30:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "4:30 PM ET",
-  "venue": "Sharp Gymnasium",
+  "kickoffISO": "2026-12-21T17:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "12:00 PM ET",
+  "venue": "McDermott Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 81-80 at Grambling",
-     "body": "New Orleans lost to Grambling 81-80 on the road (Sun, Dec 13). That puts them at 3-8, T-9th in Southland (0-2 conference).",
+     "tag": "new",
+     "title": "Lost 91-67 at Houston Christian",
+     "body": "New Orleans lost to Houston Christian 91-67 on the road (Sat, Dec 19). That puts them at 3-9, T-10th in Southland (0-3 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Houston Christian",
-     "body": "Game 12: at Houston Christian (8-3), Sat, Dec 19 at 4:30 PM ET, Sharp Gymnasium.",
+     "title": "Up next: at Incarnate Word",
+     "body": "Game 13: at Incarnate Word (1-12), Mon, Dec 21 at 12:00 PM ET, McDermott Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -59,85 +59,85 @@
   {
    "team": "McNeese Cowboys",
    "abbr": "MCN",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Stephen F. Austin Lumberjacks",
-   "abbr": "SFA",
-   "w": 1,
+   "w": 3,
    "l": 0,
    "me": false
   },
   {
    "team": "UT Rio Grande Valley Vaqueros",
    "abbr": "RGV",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Northwestern State Demons",
-   "abbr": "NWST",
-   "w": 1,
+   "w": 3,
    "l": 0,
    "me": false
   },
   {
    "team": "Texas A&M-Corpus Christi Islanders",
    "abbr": "AMCC",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
   {
    "team": "SE Louisiana Lions",
    "abbr": "SELA",
-   "w": 2,
+   "w": 3,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Houston Christian Huskies",
+   "abbr": "HCU",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Stephen F. Austin Lumberjacks",
+   "abbr": "SFA",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Northwestern State Demons",
+   "abbr": "NWST",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
    "team": "Lamar Cardinals",
    "abbr": "LAM",
    "w": 1,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
-   "team": "Houston Christian Huskies",
-   "abbr": "HCU",
+   "team": "Nicholls Colonels",
+   "abbr": "NICH",
    "w": 1,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
    "team": "East Texas A&M Lions",
    "abbr": "ETAM",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
    "team": "New Orleans Privateers",
    "abbr": "UNO",
    "w": 0,
-   "l": 2,
-   "me": true
-  },
-  {
-   "team": "Nicholls Colonels",
-   "abbr": "NICH",
-   "w": 0,
    "l": 3,
-   "me": false
+   "me": true
   },
   {
    "team": "Incarnate Word Cardinals",
    "abbr": "UIW",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   }
  ],
@@ -259,8 +259,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "4:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "67-91"
   },
   {
    "wk": "13",
@@ -269,7 +269,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 21",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -304,7 +305,8 @@
    "home": true,
    "label": "Gm 17",
    "labelSpoken": "Game 17",
-   "date": "Sat, Jan 9"
+   "date": "Sat, Jan 9",
+   "time": "6:00 PM ET"
   },
   {
    "wk": "18",
@@ -431,31 +433,31 @@
   }
  ],
  "scouting": {
-  "title": "Houston Christian Huskies",
+  "title": "Incarnate Word Cardinals",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 4:30 PM ET · Sharp Gymnasium"
+    "Mon, Dec 21 · 12:00 PM ET · McDermott Center"
    ],
    [
     "Record",
-    "8-3 · 8th in Southland (1-2 conference)"
+    "1-12 · T-10th in Southland (0-3 conference)"
    ],
    [
     "Last game",
-    "W 85-61 vs. Nicholls"
+    "L 62-64 vs. Nicholls"
    ],
    [
     "Streak",
-    "W1"
+    "L7"
    ],
    [
     "Offense",
-    "83.8 points per game (61st of 365)"
+    "65.0 points per game (343rd of 365)"
    ],
    [
     "Defense",
-    "70.0 points allowed per game (136th of 365)"
+    "78.1 points allowed per game (294th of 365)"
    ]
   ],
   "keys": [],
@@ -468,29 +470,29 @@
  },
  "teamStats": [
   {
-   "v": "74.5",
+   "v": "73.9",
    "k": "Points per game",
-   "rank": 239,
+   "rank": 245,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "820 points in 11 games"
+   "d": "887 points in 12 games"
   },
   {
-   "v": "83.7",
+   "v": "84.3",
    "k": "Points allowed per game",
-   "rank": 352,
+   "rank": 354,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "921 allowed"
+   "d": "1012 allowed"
   },
   {
-   "v": "-101",
+   "v": "-125",
    "k": "Point differential",
-   "rank": 335,
+   "rank": 340,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

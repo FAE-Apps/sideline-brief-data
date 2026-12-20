@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "SC",
   "name": "South Carolina Gamecocks",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-2",
- "divisionPlace": "7th in SEC by overall record",
- "streak": "L1",
+ "record": "10-2",
+ "divisionPlace": "T-6th in SEC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Maryland",
-  "opponentRecord": "6-6",
-  "home": false,
-  "kickoffISO": "2026-12-19T18:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "1:00 PM ET",
-  "venue": "CFG Bank Arena",
-  "note": "Neutral site"
+  "week": "Game 13",
+  "opponent": "North Carolina Central",
+  "opponentRecord": "3-11",
+  "home": true,
+  "kickoffISO": "2026-12-22T21:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Colonial Life Arena",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 66-57 vs. Clemson",
-     "body": "South Carolina lost to Clemson 66-57 at home (Tue, Dec 15). That puts them at 9-2, 7th in SEC by overall record.",
+     "tag": "new",
+     "title": "Won 75-66 vs. Maryland",
+     "body": "South Carolina beat Maryland 75-66 on a neutral site (Sat, Dec 19). That puts them at 10-2, T-6th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Maryland",
-     "body": "Game 12: vs. Maryland (6-6), Sat, Dec 19 at 1:00 PM ET, CFG Bank Arena.",
+     "title": "Up next: vs. North Carolina Central",
+     "body": "Game 13: vs. North Carolina Central (3-11), Tue, Dec 22 at 4:00 PM ET, Colonial Life Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,19 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Johnson’s 28 Points Lifts Men’s Basketball Past Maryland, 75-66",
+     "body": "From the South Carolina athletics site · Sat, Dec 19.",
+     "sources": [
+      {
+       "name": "South Carolina athletics",
+       "url": "https://gamecocksonline.com/news/2026/12/19/johnsons-28-points-lifts-mens-basketball-past-maryland-75-66/"
+      }
+     ],
+     "published": "2026-12-19T20:50:07Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "Gamecocks Set for High-Powered Weekend in Las Vegas",
      "body": "From the South Carolina athletics site · Fri, Dec 18.",
@@ -145,19 +158,6 @@
       }
      ],
      "published": "2026-12-16T18:41:20Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Former Gamecock Ella Chancey Named Softball Infield Coordinator",
-     "body": "From the South Carolina athletics site · Wed, Dec 16.",
-     "sources": [
-      {
-       "name": "South Carolina athletics",
-       "url": "https://gamecocksonline.com/news/2026/12/16/former-gamecock-ella-chancey-named-softball-infield-coordinator/"
-      }
-     ],
-     "published": "2026-12-16T18:37:45Z"
     }
    ]
   }
@@ -210,7 +210,7 @@
   {
    "team": "South Carolina Gamecocks",
    "abbr": "SC",
-   "w": 9,
+   "w": 10,
    "l": 2,
    "me": true
   },
@@ -229,9 +229,9 @@
    "me": false
   },
   {
-   "team": "Auburn Tigers",
-   "abbr": "AUB",
-   "w": 8,
+   "team": "Kentucky Wildcats",
+   "abbr": "UK",
+   "w": 9,
    "l": 3,
    "me": false
   },
@@ -243,10 +243,10 @@
    "me": false
   },
   {
-   "team": "Kentucky Wildcats",
-   "abbr": "UK",
-   "w": 8,
-   "l": 3,
+   "team": "Mississippi State Bulldogs",
+   "abbr": "MSST",
+   "w": 9,
+   "l": 4,
    "me": false
   },
   {
@@ -257,15 +257,15 @@
    "me": false
   },
   {
-   "team": "Oklahoma Sooners",
-   "abbr": "OU",
+   "team": "Auburn Tigers",
+   "abbr": "AUB",
    "w": 8,
    "l": 4,
    "me": false
   },
   {
-   "team": "Mississippi State Bulldogs",
-   "abbr": "MSST",
+   "team": "Oklahoma Sooners",
+   "abbr": "OU",
    "w": 8,
    "l": 4,
    "me": false
@@ -396,8 +396,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "75-66"
   },
   {
    "wk": "13",
@@ -406,7 +406,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -581,31 +582,31 @@
   }
  ],
  "scouting": {
-  "title": "Maryland Terrapins",
+  "title": "North Carolina Central Eagles",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 1:00 PM ET · CFG Bank Arena"
+    "Tue, Dec 22 · 4:00 PM ET · Colonial Life Arena"
    ],
    [
     "Record",
-    "6-6 · T-6th in Big Ten (1-1 conference)"
+    "3-11 · 6th in MEAC by overall record"
    ],
    [
     "Last game",
-    "W 95-51 vs. Morgan State"
+    "L 58-86 at High Point"
    ],
    [
     "Streak",
-    "W1"
+    "L5"
    ],
    [
     "Offense",
-    "79.7 points per game (142nd of 365)"
+    "69.5 points per game (308th of 365)"
    ],
    [
     "Defense",
-    "70.8 points allowed per game (154th of 365)"
+    "73.6 points allowed per game (214th of 365)"
    ]
   ],
   "keys": [],
@@ -618,27 +619,27 @@
  },
  "teamStats": [
   {
-   "v": "73.9",
+   "v": "74.0",
    "k": "Points per game",
-   "rank": 250,
+   "rank": 244,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "813 points in 11 games"
+   "d": "888 points in 12 games"
   },
   {
-   "v": "63.6",
+   "v": "63.8",
    "k": "Points allowed per game",
-   "rank": 25,
+   "rank": 27,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "700 allowed"
+   "d": "766 allowed"
   },
   {
-   "v": "+113",
+   "v": "+122",
    "k": "Point differential",
-   "rank": 124,
+   "rank": 117,
    "of": 365,
    "tie": true,
    "lowIsGood": false

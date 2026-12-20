@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "JAX",
   "name": "Jacksonville Dolphins",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-9",
- "divisionPlace": "T-6th in ASUN by overall record",
- "streak": "L1",
+ "record": "4-10",
+ "divisionPlace": "T-7th in ASUN by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "No. 15 USC",
-  "opponentRecord": "11-1",
-  "home": false,
-  "kickoffISO": "2026-12-19T21:30:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "4:30 PM ET",
-  "venue": "Galen Center",
+  "week": "Game 15",
+  "opponent": "Fort Lauderdale",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-28T19:00:00Z",
+  "dateLabel": "Mon, Dec 28",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Swisher Gymnasium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 84-71 at Florida State",
-     "body": "Jacksonville lost to Florida State 84-71 on the road (Wed, Dec 16). That puts them at 4-9, T-6th in ASUN by overall record.",
+     "tag": "new",
+     "title": "Lost 97-52 at USC",
+     "body": "Jacksonville lost to No. 15 USC 97-52 on the road (Sat, Dec 19). That puts them at 4-10, T-7th in ASUN by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at USC",
-     "body": "Game 14: at No. 15 USC (11-1), Sat, Dec 19 at 4:30 PM ET, Galen Center.",
+     "title": "Up next: vs. Fort Lauderdale",
+     "body": "Game 15: vs. Fort Lauderdale, Mon, Dec 28 at 2:00 PM ET, Swisher Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "California Trip Ends In Dolphins Loss",
+     "body": "LOS ANGELES – The Jacksonville Dolphins mounted their longest road trip of the year out to California to face #15 USC, falling at the Galen Center, 97-53.",
+     "sources": [
+      {
+       "name": "Jacksonville athletics",
+       "url": "https://judolphins.com/news/2026/12/19/mens-basketball-california-trip-ends-in-dolphins-loss.aspx"
+      }
+     ],
+     "image": "https://judolphins.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/DSC03265-Enhanced-NR.jpg",
+     "published": "2026-12-20T00:00:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://judolphins.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/DSC01729.jpg",
      "published": "2026-11-29T01:31:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Buckingham Jr., Phillips Jr. Lead Scoring Charge At Indiana",
-     "body": "BLOOMINGTON, In. – Inside one of college basketball's most historic gymnasiums, Assembly Hall, Jacksonville put up many historic moments itself in a competitive 82-64 loss.",
-     "sources": [
-      {
-       "name": "Jacksonville athletics",
-       "url": "https://judolphins.com/news/2026/11/24/mens-basketball-buckingham-jr-phillips-jr-lead-scoring-charge-at-indiana.aspx"
-      }
-     ],
-     "image": "https://judolphins.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/DSC00575-Enhanced-NR.jpg",
-     "published": "2026-11-25T03:00:00Z"
     }
    ]
   }
@@ -176,28 +176,28 @@
   {
    "team": "North Florida Ospreys",
    "abbr": "UNF",
-   "w": 8,
+   "w": 9,
    "l": 5,
    "me": false
   },
   {
    "team": "Bellarmine Knights",
    "abbr": "BELL",
-   "w": 7,
+   "w": 8,
    "l": 7,
    "me": false
   },
   {
    "team": "Queens University Royals",
    "abbr": "QUC",
-   "w": 7,
+   "w": 8,
    "l": 7,
    "me": false
   },
   {
    "team": "Florida Gulf Coast Eagles",
    "abbr": "FGCU",
-   "w": 5,
+   "w": 6,
    "l": 7,
    "me": false
   },
@@ -205,6 +205,13 @@
    "team": "Lipscomb Bisons",
    "abbr": "LIP",
    "w": 5,
+   "l": 10,
+   "me": false
+  },
+  {
+   "team": "Stetson Hatters",
+   "abbr": "STET",
+   "w": 4,
    "l": 9,
    "me": false
   },
@@ -212,21 +219,14 @@
    "team": "Jacksonville Dolphins",
    "abbr": "JAX",
    "w": 4,
-   "l": 9,
+   "l": 10,
    "me": true
   },
   {
    "team": "West Florida Argonauts",
    "abbr": "WEST",
    "w": 4,
-   "l": 9,
-   "me": false
-  },
-  {
-   "team": "Stetson Hatters",
-   "abbr": "STET",
-   "w": 3,
-   "l": 9,
+   "l": 10,
    "me": false
   }
  ],
@@ -368,8 +368,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "4:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "52-97"
   },
   {
    "wk": "15",
@@ -378,7 +378,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Mon, Dec 28",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -413,7 +414,8 @@
    "home": true,
    "label": "Gm 19",
    "labelSpoken": "Game 19",
-   "date": "Sat, Jan 9"
+   "date": "Sat, Jan 9",
+   "time": "6:00 PM ET"
   },
   {
    "wk": "20",
@@ -512,69 +514,30 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "USC Trojans",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 19 · 4:30 PM ET · Galen Center"
-   ],
-   [
-    "Record",
-    "11-1 · T-1st in Big Ten (2-0 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 15 in the AP Top 25"
-   ],
-   [
-    "Last game",
-    "W 69-63 vs. Texas Tech"
-   ],
-   [
-    "Streak",
-    "W4"
-   ],
-   [
-    "Offense",
-    "83.6 points per game (66th of 365)"
-   ],
-   [
-    "Defense",
-    "65.2 points allowed per game (42nd of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "77.5",
+   "v": "75.7",
    "k": "Points per game",
-   "rank": 175,
+   "rank": 211,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1008 points in 13 games"
+   "d": "1060 points in 14 games"
   },
   {
-   "v": "77.5",
+   "v": "78.9",
    "k": "Points allowed per game",
-   "rank": 290,
+   "rank": 309,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "1007 allowed"
+   "d": "1104 allowed"
   },
   {
-   "v": "+1",
+   "v": "-44",
    "k": "Point differential",
-   "rank": 255,
+   "rank": 294,
    "of": 365,
    "tie": false,
    "lowIsGood": false

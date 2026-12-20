@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "TXST",
   "name": "Texas State Bobcats",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "13-2",
+ "record": "14-2",
  "divisionPlace": "3rd in Pac-12 by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Texas Southern",
-  "opponentRecord": "1-10",
-  "home": true,
-  "kickoffISO": "2026-12-19T19:30:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "2:30 PM ET",
-  "venue": "Strahan Arena at the University Events Center",
+  "week": "Game 17",
+  "opponent": "Colorado State",
+  "opponentRecord": "8-5",
+  "home": false,
+  "kickoffISO": "2027-01-07T01:00:00Z",
+  "dateLabel": "Wed, Jan 6",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Moby Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 64-52 vs. San Francisco",
-     "body": "Texas State lost to San Francisco 64-52 at home (Wed, Dec 16). That puts them at 13-2, 3rd in Pac-12 by overall record.",
+     "tag": "new",
+     "title": "Won 102-55 vs. Texas Southern",
+     "body": "Texas State beat Texas Southern 102-55 at home (Sat, Dec 19). That puts them at 14-2, 3rd in Pac-12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Texas Southern",
-     "body": "Game 16: vs. Texas Southern (1-10), Sat, Dec 19 at 2:30 PM ET, Strahan Arena at the University Events Center.",
+     "title": "Up next: at Colorado State",
+     "body": "Game 17: at Colorado State (8-5), Wed, Jan 6 at 8:00 PM ET, Moby Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Bobcats Close 2026 in 47-Point Win over Texas Southern",
+     "body": "SAN MARCOS, Texas – Texas State (14-2) closed out 2026 with an offensive explosion, rolling past Texas Southern (1-11) 102-55 on Saturday afternoon at Strahan Arena. Five Bobcats reached double figures and eight connected from three as Texas State tied its season-high with 11 3-pointers.",
+     "sources": [
+      {
+       "name": "Texas State athletics",
+       "url": "https://txst.com/news/2026/12/19/mens-basketball-bobcats-close-2026-in-47-point-win-over-texas-southern.aspx"
+      }
+     ],
+     "image": "https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/261219_MBB_TSU_INGAME_AC.-5.jpg",
+     "published": "2026-12-19T23:37:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -110,20 +124,6 @@
      ],
      "image": "https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/Image__6_.jpeg",
      "published": "2026-12-14T01:30:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Texas State, North Texas Clash in Fort Worth",
-     "body": "FORT WORTH, Texas – Texas State (12-1) travels to take on North Texas (7-3) on Sunday afternoon as part of the USLBM Coast to Coast Challenge. The Mean Green bring in a three-game winning streak and meet the Bobcats for the first time since 2022.",
-     "sources": [
-      {
-       "name": "Texas State athletics",
-       "url": "https://txst.com/news/2026/12/12/mens-basketball-texas-state-north-texas-clash-in-fort-worth.aspx"
-      }
-     ],
-     "image": "https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/26125_MBB_UH_AC_INGAME-046.jpg",
-     "published": "2026-12-12T22:02:00Z"
     }
    ]
   }
@@ -148,7 +148,7 @@
   {
    "team": "Texas State Bobcats",
    "abbr": "TXST",
-   "w": 13,
+   "w": 14,
    "l": 2,
    "me": true
   },
@@ -167,23 +167,23 @@
    "me": false
   },
   {
+   "team": "Colorado State Rams",
+   "abbr": "CSU",
+   "w": 8,
+   "l": 5,
+   "me": false
+  },
+  {
    "team": "Fresno State Bulldogs",
    "abbr": "FRES",
    "w": 8,
-   "l": 4,
+   "l": 5,
    "me": false
   },
   {
    "team": "Gonzaga Bulldogs",
    "abbr": "GONZ",
    "w": 7,
-   "l": 4,
-   "me": false
-  },
-  {
-   "team": "Colorado State Rams",
-   "abbr": "CSU",
-   "w": 8,
    "l": 5,
    "me": false
   },
@@ -353,8 +353,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Sat, Dec 19",
-   "time": "2:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "102-55"
   },
   {
    "wk": "17",
@@ -363,7 +363,8 @@
    "label": "Gm 17",
    "labelSpoken": "Game 17",
    "date": "Wed, Jan 6",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "18",
@@ -487,31 +488,31 @@
   }
  ],
  "scouting": {
-  "title": "Texas Southern Tigers",
+  "title": "Colorado State Rams",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 2:30 PM ET · Strahan Arena at the University Events Center"
+    "Wed, Jan 6 · 8:00 PM ET · Moby Arena"
    ],
    [
     "Record",
-    "1-10 · T-8th in SWAC by overall record"
+    "8-5 · T-6th in Pac-12 by overall record"
    ],
    [
     "Last game",
-    "L 55-72 at Minnesota"
+    "L 83-96 vs. Nevada"
    ],
    [
     "Streak",
-    "L8"
+    "L1"
    ],
    [
     "Offense",
-    "70.6 points per game (302nd of 365)"
+    "79.5 points per game (145th of 365)"
    ],
    [
     "Defense",
-    "88.2 points allowed per game (359th of 365)"
+    "78.3 points allowed per game (299th of 365)"
    ]
   ],
   "keys": [],
@@ -524,27 +525,27 @@
  },
  "teamStats": [
   {
-   "v": "80.5",
+   "v": "81.8",
    "k": "Points per game",
-   "rank": 132,
+   "rank": 111,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1207 points in 15 games"
+   "d": "1309 points in 16 games"
   },
   {
-   "v": "63.6",
+   "v": "63.1",
    "k": "Points allowed per game",
-   "rank": 24,
+   "rank": 20,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "954 allowed"
+   "d": "1009 allowed"
   },
   {
-   "v": "+253",
+   "v": "+300",
    "k": "Point differential",
-   "rank": 13,
+   "rank": 6,
    "of": 365,
    "tie": false,
    "lowIsGood": false

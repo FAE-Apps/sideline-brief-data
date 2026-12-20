@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "USA",
   "name": "South Alabama Jaguars",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
- "divisionPlace": "T-7th in Sun Belt (0-1 conference)",
- "streak": "L1",
+ "record": "7-7",
+ "divisionPlace": "T-9th in Sun Belt (0-2 conference)",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Old Dominion",
-  "opponentRecord": "8-4",
+  "week": "Game 15",
+  "opponent": "Mobile",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-19T22:30:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "5:30 PM ET",
+  "kickoffISO": "2026-12-29T01:00:00Z",
+  "dateLabel": "Mon, Dec 28",
+  "timeLabel": "8:00 PM ET",
   "venue": "Mitchell Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 83-53 at Arkansas State",
-     "body": "South Alabama lost to Arkansas State 83-53 on the road (Wed, Dec 16). That puts them at 7-6, T-7th in Sun Belt (0-1 conference).",
+     "tag": "new",
+     "title": "Lost 84-56 vs. Old Dominion",
+     "body": "South Alabama lost to Old Dominion 84-56 at home (Sat, Dec 19). That puts them at 7-7, T-9th in Sun Belt (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Old Dominion",
-     "body": "Game 14: vs. Old Dominion (8-4), Sat, Dec 19 at 5:30 PM ET, Mitchell Center.",
+     "title": "Up next: vs. Mobile",
+     "body": "Game 15: vs. Mobile, Mon, Dec 28 at 8:00 PM ET, Mitchell Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Jaguars Welcome Old Dominion for Sun Belt Home Opener",
      "body": "From the South Alabama athletics site · Fri, Dec 18.",
@@ -106,34 +106,48 @@
   {
    "team": "Arkansas State Red Wolves",
    "abbr": "ARST",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "James Madison Dukes",
    "abbr": "JMU",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Marshall Thundering Herd",
-   "abbr": "MRSH",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "Coastal Carolina Chanticleers",
    "abbr": "CCU",
-   "w": 1,
+   "w": 2,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Old Dominion Monarchs",
+   "abbr": "ODU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Marshall Thundering Herd",
+   "abbr": "MRSH",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
    "team": "Georgia State Panthers",
    "abbr": "GAST",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Louisiana Ragin' Cajuns",
+   "abbr": "UL",
    "w": 1,
    "l": 1,
    "me": false
@@ -146,10 +160,10 @@
    "me": false
   },
   {
-   "team": "Old Dominion Monarchs",
-   "abbr": "ODU",
+   "team": "App State Mountaineers",
+   "abbr": "APP",
    "w": 0,
-   "l": 1,
+   "l": 0,
    "me": false
   },
   {
@@ -160,45 +174,31 @@
    "me": false
   },
   {
-   "team": "App State Mountaineers",
-   "abbr": "APP",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "South Alabama Jaguars",
    "abbr": "USA",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": true
   },
   {
    "team": "Southern Miss Golden Eagles",
    "abbr": "USM",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Troy Trojans",
    "abbr": "TROY",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Georgia Southern Eagles",
    "abbr": "GASO",
    "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Louisiana Ragin' Cajuns",
-   "abbr": "UL",
-   "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -340,8 +340,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "5:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "56-84"
   },
   {
    "wk": "15",
@@ -350,7 +350,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Mon, Dec 28",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -497,67 +498,32 @@
    "time": "9:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Old Dominion Monarchs",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 19 · 5:30 PM ET · Mitchell Center"
-   ],
-   [
-    "Record",
-    "8-4 · T-7th in Sun Belt (0-1 conference)"
-   ],
-   [
-    "Last game",
-    "L 75-88 at Marshall"
-   ],
-   [
-    "Streak",
-    "L2"
-   ],
-   [
-    "Offense",
-    "71.5 points per game (294th of 365)"
-   ],
-   [
-    "Defense",
-    "65.6 points allowed per game (47th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "74.9",
+   "v": "73.6",
    "k": "Points per game",
-   "rank": 233,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "974 points in 13 games"
-  },
-  {
-   "v": "74.3",
-   "k": "Points allowed per game",
-   "rank": 223,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "966 allowed"
-  },
-  {
-   "v": "+8",
-   "k": "Point differential",
-   "rank": 241,
+   "rank": 258,
    "of": 365,
    "tie": true,
+   "lowIsGood": false,
+   "d": "1030 points in 14 games"
+  },
+  {
+   "v": "75.0",
+   "k": "Points allowed per game",
+   "rank": 242,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "1050 allowed"
+  },
+  {
+   "v": "-20",
+   "k": "Point differential",
+   "rank": 270,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

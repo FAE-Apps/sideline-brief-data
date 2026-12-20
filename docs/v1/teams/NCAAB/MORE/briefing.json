@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "MORE",
   "name": "Morehead State Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-8",
+ "record": "6-8",
  "divisionPlace": "T-2nd in OVC (0-0 conference)",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "UNC Asheville",
-  "opponentRecord": "5-8",
-  "home": false,
-  "kickoffISO": "2026-12-19T21:30:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "4:30 PM ET",
-  "venue": "Kimmel Arena",
+  "week": "Game 15",
+  "opponent": "Kentucky Christian",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-21T18:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Ellis T. Johnson Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 82-41 at Tennessee",
-     "body": "Morehead State lost to No. 25 Tennessee 82-41 on the road (Wed, Dec 16). That puts them at 5-8, T-2nd in OVC (0-0 conference).",
+     "tag": "new",
+     "title": "Won 93-63 at UNC Asheville",
+     "body": "Morehead State beat UNC Asheville 93-63 on the road (Sat, Dec 19). That puts them at 6-8, T-2nd in OVC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at UNC Asheville",
-     "body": "Game 14: at UNC Asheville (5-8), Sat, Dec 19 at 4:30 PM ET, Kimmel Arena.",
+     "title": "Up next: vs. Kentucky Christian",
+     "body": "Game 15: vs. Kentucky Christian, Mon, Dec 21 at 1:00 PM ET, Ellis T. Johnson Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Eagle Men Dominate in 30-Point Victory at UNC Asheville",
+     "body": "MOREHEAD, Ky. -- In arguably one of the most dominating performances in a non-conference game in the last 15 seasons, the Morehead State men's basketball team blasted UNC Asheville 93-63 on the Bulldogs' home floor at Kimmel Arena Saturday.",
+     "sources": [
+      {
+       "name": "Morehead State athletics",
+       "url": "https://msueagles.com/news/2026/12/19/mens-basketball-eagle-men-dominate-in-30-point-victory-at-unc-asheville.aspx"
+      }
+     ],
+     "image": "https://msueagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/6K8A9082_PJXUY.JPG",
+     "published": "2026-12-19T23:48:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -153,13 +167,6 @@
    "me": false
   },
   {
-   "team": "Lindenwood Lions",
-   "abbr": "LIN",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Southeast Missouri State Redhawks",
    "abbr": "SEMO",
    "w": 0,
@@ -172,6 +179,13 @@
    "w": 0,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "Lindenwood Lions",
+   "abbr": "LIN",
+   "w": 0,
+   "l": 0,
+   "me": false
   },
   {
    "team": "Southern Indiana Screaming Eagles",
@@ -333,8 +347,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "4:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "93-63"
   },
   {
    "wk": "15",
@@ -343,7 +357,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Mon, Dec 21",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -493,67 +508,32 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "UNC Asheville Bulldogs",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 19 · 4:30 PM ET · Kimmel Arena"
-   ],
-   [
-    "Record",
-    "5-8 · 6th in Big South by overall record"
-   ],
-   [
-    "Last game",
-    "L 58-76 at Queens University"
-   ],
-   [
-    "Streak",
-    "L2"
-   ],
-   [
-    "Offense",
-    "78.7 points per game (158th of 365)"
-   ],
-   [
-    "Defense",
-    "79.8 points allowed per game (324th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "73.4",
+   "v": "74.8",
    "k": "Points per game",
-   "rank": 262,
+   "rank": 235,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "954 points in 13 games"
+   "d": "1047 points in 14 games"
   },
   {
-   "v": "77.5",
+   "v": "76.4",
    "k": "Points allowed per game",
-   "rank": 290,
+   "rank": 267,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "1007 allowed"
+   "d": "1070 allowed"
   },
   {
-   "v": "-53",
+   "v": "-23",
    "k": "Point differential",
-   "rank": 302,
+   "rank": 273,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

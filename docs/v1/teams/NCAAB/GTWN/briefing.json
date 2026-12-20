@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T13:19:06Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 8:19 AM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "GTWN",
   "name": "Georgetown Hoyas",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-3",
- "divisionPlace": "T-2nd in Big East (0-0 conference)",
- "streak": "W1",
+ "record": "9-4",
+ "divisionPlace": "T-3rd in Big East (0-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Seton Hall",
-  "opponentRecord": "11-1",
-  "home": true,
-  "kickoffISO": "2026-12-19T17:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Capital One Arena",
+  "week": "Game 14",
+  "opponent": "No. 16 UConn",
+  "opponentRecord": "8-3",
+  "home": false,
+  "kickoffISO": "2026-12-23T20:00:00Z",
+  "dateLabel": "Wed, Dec 23",
+  "timeLabel": "3:00 PM ET",
+  "venue": "XL Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 97-79 vs. Sacred Heart",
-     "body": "Georgetown beat Sacred Heart 97-79 at home (Wed, Dec 16). That puts them at 9-3, T-2nd in Big East (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 69-66 vs. Seton Hall",
+     "body": "Georgetown lost to Seton Hall 69-66 at home (Sat, Dec 19). That puts them at 9-4, T-3rd in Big East (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Seton Hall",
-     "body": "Game 13: vs. Seton Hall (11-1), Sat, Dec 19 at 12:00 PM ET, Capital One Arena.",
+     "title": "Up next: at UConn",
+     "body": "Game 14: at No. 16 UConn (8-3), Wed, Dec 23 at 3:00 PM ET, XL Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Hoyas Drop Close 69-66 Decision to Seton Hall",
+     "body": "WASHINGTON – In a battle that went down to the wire, the Georgetown University men's basketball team fell short to the visiting Seton Hall University Pirates 69-66 on Saturday afternoon at Capital One Arena. With the setback in Washington, D.C.",
+     "sources": [
+      {
+       "name": "Georgetown athletics",
+       "url": "https://guhoyas.com/news/2026/12/19/mens-basketball-hoyas-drop-close-69-66-decision-to-seton-hall.aspx"
+      }
+     ],
+     "image": "https://guhoyas.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/20261219MBB010.jpg",
+     "published": "2026-12-19T20:02:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -96,20 +110,6 @@
      ],
      "image": "https://guhoyas.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/20261212MBB003.jpg",
      "published": "2026-12-15T23:30:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Hoyas Fall 79-71 to North Carolina",
-     "body": "WASHINGTON – Despite Jaland Lowe (22) and Elmarko Jackson (20) combining for 42 points, the Georgetown University men's basketball team couldn't contain the University of North Carolina Tar Heels, falling 79-71 on Saturday afternoon at Capital One Arena. With the loss in Washington, D.C.",
-     "sources": [
-      {
-       "name": "Georgetown athletics",
-       "url": "https://guhoyas.com/news/2026/12/12/mens-basketball-hoyas-fall-79-71-to-north-carolina.aspx"
-      }
-     ],
-     "image": "https://guhoyas.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/20261212MBB022.jpg",
-     "published": "2026-12-12T20:28:00Z"
     }
    ]
   }
@@ -118,16 +118,16 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Providence Friars",
-   "abbr": "PROV",
+   "team": "Seton Hall Pirates",
+   "abbr": "HALL",
    "w": 1,
    "l": 0,
    "me": false
   },
   {
-   "team": "Seton Hall Pirates",
-   "abbr": "HALL",
-   "w": 0,
+   "team": "Providence Friars",
+   "abbr": "PROV",
+   "w": 1,
    "l": 0,
    "me": false
   },
@@ -137,13 +137,6 @@
    "w": 0,
    "l": 0,
    "me": false
-  },
-  {
-   "team": "Georgetown Hoyas",
-   "abbr": "GTWN",
-   "w": 0,
-   "l": 0,
-   "me": true
   },
   {
    "team": "Xavier Musketeers",
@@ -179,6 +172,13 @@
    "w": 0,
    "l": 0,
    "me": false
+  },
+  {
+   "team": "Georgetown Hoyas",
+   "abbr": "GTWN",
+   "w": 0,
+   "l": 1,
+   "me": true
   },
   {
    "team": "Marquette Golden Eagles",
@@ -323,8 +323,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "66-69"
   },
   {
    "wk": "14",
@@ -333,7 +333,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 23",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -499,31 +500,35 @@
   }
  ],
  "scouting": {
-  "title": "Seton Hall Pirates",
+  "title": "UConn Huskies",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 12:00 PM ET · Capital One Arena"
+    "Wed, Dec 23 · 3:00 PM ET · XL Center"
    ],
    [
     "Record",
-    "11-1 · T-2nd in Big East (0-0 conference)"
+    "8-3 · T-3rd in Big East (0-0 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 16 in the AP Top 25"
    ],
    [
     "Last game",
-    "W 76-61 vs. UNC Greensboro"
+    "W 97-54 vs. Delaware State"
    ],
    [
     "Streak",
-    "W8"
+    "W3"
    ],
    [
     "Offense",
-    "74.0 points per game (248th of 365)"
+    "83.5 points per game (69th of 365)"
    ],
    [
     "Defense",
-    "60.6 points allowed per game (6th of 365)"
+    "64.9 points allowed per game (42nd of 365)"
    ]
   ],
   "keys": [],
@@ -536,27 +541,27 @@
  },
  "teamStats": [
   {
-   "v": "85.7",
+   "v": "84.2",
    "k": "Points per game",
-   "rank": 41,
+   "rank": 56,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1028 points in 12 games"
+   "d": "1094 points in 13 games"
   },
   {
-   "v": "74.6",
+   "v": "74.2",
    "k": "Points allowed per game",
-   "rank": 236,
+   "rank": 220,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "895 allowed"
+   "d": "964 allowed"
   },
   {
-   "v": "+133",
+   "v": "+130",
    "k": "Point differential",
-   "rank": 100,
+   "rank": 103,
    "of": 365,
    "tie": false,
    "lowIsGood": false

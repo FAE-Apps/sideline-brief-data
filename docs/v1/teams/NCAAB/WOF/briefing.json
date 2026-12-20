@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "WOF",
   "name": "Wofford Terriers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-7",
- "divisionPlace": "T-7th in SoCon (0-1 conference)",
- "streak": "W1",
+ "record": "7-7",
+ "divisionPlace": "T-5th in SoCon (1-1 conference)",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Samford",
-  "opponentRecord": "7-4",
-  "home": false,
-  "kickoffISO": "2026-12-19T22:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "5:00 PM ET",
-  "venue": "Pete Hanna Center",
+  "week": "Game 15",
+  "opponent": "Western Carolina",
+  "opponentRecord": "6-7",
+  "home": true,
+  "kickoffISO": "2026-12-22T23:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Jerry Richardson Indoor Stadium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 128-41 vs. Virginia-Lynchburg",
-     "body": "Wofford beat Virginia-Lynchburg 128-41 at home (Sat, Dec 12). That puts them at 6-7, T-7th in SoCon (0-1 conference).",
+     "tag": "new",
+     "title": "Won 74-72 at Samford",
+     "body": "Wofford beat Samford 74-72 on the road (Sat, Dec 19). That puts them at 7-7, T-5th in SoCon (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Samford",
-     "body": "Game 14: at Samford (7-4), Sat, Dec 19 at 5:00 PM ET, Pete Hanna Center.",
+     "title": "Up next: vs. Western Carolina",
+     "body": "Game 15: vs. Western Carolina (6-7), Tue, Dec 22 at 6:00 PM ET, Jerry Richardson Indoor Stadium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -176,35 +176,28 @@
   {
    "team": "Furman Paladins",
    "abbr": "FUR",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "Tennessee Tech Golden Eagles",
    "abbr": "TNTC",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "East Tennessee State Buccaneers",
    "abbr": "ETSU",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Western Carolina Catamounts",
-   "abbr": "WCU",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "Mercer Bears",
    "abbr": "MER",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -216,38 +209,45 @@
    "me": false
   },
   {
+   "team": "Wofford Terriers",
+   "abbr": "WOF",
+   "w": 1,
+   "l": 1,
+   "me": true
+  },
+  {
+   "team": "Western Carolina Catamounts",
+   "abbr": "WCU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Chattanooga Mocs",
    "abbr": "UTC",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Samford Bulldogs",
    "abbr": "SAM",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "The Citadel Bulldogs",
    "abbr": "CIT",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
-  },
-  {
-   "team": "Wofford Terriers",
-   "abbr": "WOF",
-   "w": 0,
-   "l": 1,
-   "me": true
   },
   {
    "team": "UNC Greensboro Spartans",
    "abbr": "UNCG",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   }
  ],
@@ -389,8 +389,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "74-72"
   },
   {
    "wk": "15",
@@ -399,7 +399,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -544,31 +545,31 @@
   }
  ],
  "scouting": {
-  "title": "Samford Bulldogs",
+  "title": "Western Carolina Catamounts",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 5:00 PM ET · Pete Hanna Center"
+    "Tue, Dec 22 · 6:00 PM ET · Jerry Richardson Indoor Stadium"
    ],
    [
     "Record",
-    "7-4 · T-7th in SoCon (0-1 conference)"
+    "6-7 · T-5th in SoCon (1-1 conference)"
    ],
    [
     "Last game",
-    "W 86-51 vs. Bryan (TN)"
+    "L 60-78 at Furman"
    ],
    [
     "Streak",
-    "W1"
+    "L2"
    ],
    [
     "Offense",
-    "83.2 points per game (76th of 365)"
+    "80.8 points per game (128th of 365)"
    ],
    [
     "Defense",
-    "76.0 points allowed per game (258th of 365)"
+    "70.4 points allowed per game (142nd of 365)"
    ]
   ],
   "keys": [],
@@ -581,29 +582,29 @@
  },
  "teamStats": [
   {
-   "v": "85.4",
+   "v": "84.6",
    "k": "Points per game",
-   "rank": 45,
+   "rank": 53,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1110 points in 13 games"
+   "d": "1184 points in 14 games"
   },
   {
-   "v": "78.9",
+   "v": "78.4",
    "k": "Points allowed per game",
-   "rank": 310,
+   "rank": 304,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1026 allowed"
+   "d": "1098 allowed"
   },
   {
-   "v": "+84",
+   "v": "+86",
    "k": "Point differential",
-   "rank": 155,
+   "rank": 157,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

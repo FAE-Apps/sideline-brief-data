@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "WGA",
   "name": "West Georgia Wolves",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-8",
- "divisionPlace": "9th in UAC by overall record",
- "streak": "L2",
+ "record": "5-8",
+ "divisionPlace": "T-7th in UAC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "West Florida",
-  "opponentRecord": "4-9",
+  "week": "Game 14",
+  "opponent": "Queens University",
+  "opponentRecord": "8-7",
   "home": true,
-  "kickoffISO": "2026-12-19T19:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "2:00 PM ET",
+  "kickoffISO": "2026-12-22T00:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "7:00 PM ET",
   "venue": "The Coliseum",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 90-71 at Georgia",
-     "body": "West Georgia lost to Georgia 90-71 on the road (Wed, Dec 16). That puts them at 4-8, 9th in UAC by overall record.",
+     "tag": "new",
+     "title": "Won 74-66 vs. West Florida",
+     "body": "West Georgia beat West Florida 74-66 at home (Sat, Dec 19). That puts them at 5-8, T-7th in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. West Florida",
-     "body": "Game 13: vs. West Florida (4-9), Sat, Dec 19 at 2:00 PM ET, The Coliseum.",
+     "title": "Up next: vs. Queens University",
+     "body": "Game 14: vs. Queens University (8-7), Mon, Dec 21 at 7:00 PM ET, The Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -67,33 +67,33 @@
    "team": "Tarleton State Texans",
    "abbr": "TAR",
    "w": 8,
-   "l": 4,
+   "l": 5,
    "me": false
   },
   {
    "team": "UT Arlington Mavericks",
    "abbr": "UTA",
    "w": 7,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
    "team": "Abilene Christian Wildcats",
    "abbr": "ACU",
    "w": 7,
-   "l": 5,
-   "me": false
-  },
-  {
-   "team": "North Alabama Lions",
-   "abbr": "UNA",
-   "w": 6,
    "l": 6,
    "me": false
   },
   {
    "team": "Eastern Kentucky Colonels",
    "abbr": "EKU",
+   "w": 6,
+   "l": 7,
+   "me": false
+  },
+  {
+   "team": "North Alabama Lions",
+   "abbr": "UNA",
    "w": 6,
    "l": 7,
    "me": false
@@ -106,18 +106,18 @@
    "me": false
   },
   {
+   "team": "West Georgia Wolves",
+   "abbr": "WGA",
+   "w": 5,
+   "l": 8,
+   "me": true
+  },
+  {
    "team": "Austin Peay Governors",
    "abbr": "APSU",
    "w": 4,
-   "l": 7,
-   "me": false
-  },
-  {
-   "team": "West Georgia Wolves",
-   "abbr": "WGA",
-   "w": 4,
    "l": 8,
-   "me": true
+   "me": false
   }
  ],
  "schedule": [
@@ -248,8 +248,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "74-66"
   },
   {
    "wk": "14",
@@ -258,7 +258,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -418,31 +419,31 @@
   }
  ],
  "scouting": {
-  "title": "West Florida Argonauts",
+  "title": "Queens University Royals",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 2:00 PM ET · The Coliseum"
+    "Mon, Dec 21 · 7:00 PM ET · The Coliseum"
    ],
    [
     "Record",
-    "4-9 · T-6th in ASUN by overall record"
+    "8-7 · T-2nd in ASUN by overall record"
    ],
    [
     "Last game",
-    "L 57-58 vs. Alabama State"
+    "W 84-68 at North Alabama"
    ],
    [
     "Streak",
-    "L2"
+    "W3"
    ],
    [
     "Offense",
-    "80.2 points per game (135th of 365)"
+    "81.6 points per game (115th of 365)"
    ],
    [
     "Defense",
-    "70.2 points allowed per game (146th of 365)"
+    "87.3 points allowed per game (358th of 365)"
    ]
   ],
   "keys": [],
@@ -455,27 +456,27 @@
  },
  "teamStats": [
   {
-   "v": "75.2",
+   "v": "75.1",
    "k": "Points per game",
-   "rank": 227,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "902 points in 12 games"
-  },
-  {
-   "v": "79.2",
-   "k": "Points allowed per game",
-   "rank": 313,
+   "rank": 226,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "951 allowed"
+   "lowIsGood": false,
+   "d": "976 points in 13 games"
   },
   {
-   "v": "-49",
+   "v": "78.2",
+   "k": "Points allowed per game",
+   "rank": 296,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "1017 allowed"
+  },
+  {
+   "v": "-41",
    "k": "Point differential",
-   "rank": 298,
+   "rank": 291,
    "of": 365,
    "tie": true,
    "lowIsGood": false

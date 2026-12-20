@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "PFW",
   "name": "Purdue Fort Wayne Mastodons",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
+ "record": "7-6",
  "divisionPlace": "T-9th in Horizon (0-2 conference)",
- "streak": "L4",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Kuyper",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-19T19:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Hilliard Gates Sports Center",
+  "week": "Game 14",
+  "opponent": "Wisconsin",
+  "opponentRecord": "7-5",
+  "home": false,
+  "kickoffISO": "2026-12-23T01:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Kohl Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 73-45 at Buffalo",
-     "body": "Purdue Fort Wayne lost to Buffalo 73-45 on the road (Sat, Dec 12). That puts them at 6-6, T-9th in Horizon (0-2 conference).",
+     "tag": "new",
+     "title": "Won 96-44 vs. Kuyper",
+     "body": "Purdue Fort Wayne beat Kuyper 96-44 at home (Sat, Dec 19). That puts them at 7-6, T-9th in Horizon (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Kuyper",
-     "body": "Game 13: vs. Kuyper, Sat, Dec 19 at 2:00 PM ET, Hilliard Gates Sports Center.",
+     "title": "Up next: at Wisconsin",
+     "body": "Game 14: at Wisconsin (7-5), Tue, Dec 22 at 8:00 PM ET, Kohl Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,6 +58,20 @@
     {
      "tag": "new",
      "kind": "article",
+     "title": "Mastodons Win Wire-To-Wire Over Kuyper 96-44",
+     "body": "FORT WAYNE, Ind. - The Purdue Fort Wayne men's basketball team picked up a 96-44 win over Kuyper on Saturday (Dec. 19), never trailing in the game.",
+     "sources": [
+      {
+       "name": "Purdue Fort Wayne athletics",
+       "url": "https://gomastodons.com/news/2026/12/19/mens-basketball-mastodons-win-wire-to-wire-over-kuyper"
+      }
+     ],
+     "image": "https://gomastodons.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/12182026-PFWvsKuyperMBBALL-21.jpg",
+     "published": "2026-12-19T21:41:00Z"
+    },
+    {
+     "tag": "",
+     "kind": "article",
      "title": "Mastodon MBB Officially Signs Team IMPACT's Dom Durnell to NLI",
      "body": "FORT WAYNE, Ind. - The Purdue Fort Wayne men's basketball program officially welcomed Dom Durnell of Team IMPACT to join the Mastodon roster on Friday (Dec. 18).",
      "sources": [
@@ -70,7 +84,7 @@
      "published": "2026-12-18T21:33:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Mastodon MBB Hosts Kuyper on Saturday",
      "body": "From the Purdue Fort Wayne athletics site · Fri, Dec 18.",
@@ -82,20 +96,6 @@
      ],
      "image": "https://gomastodons.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/1219_Kuyper.jpg",
      "published": "2026-12-18T19:46:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "MBB Falls at Buffalo",
-     "body": "BUFFALO, N.Y. - The Purdue Fort Wayne men's basketball team fell to Buffalo on Saturday (Dec. 12) in a road non-league game 73-45.",
-     "sources": [
-      {
-       "name": "Purdue Fort Wayne athletics",
-       "url": "https://gomastodons.com/news/2026/12/12/mens-basketball-mbb-falls-at-buffalo"
-      }
-     ],
-     "image": "https://gomastodons.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/IMG_9040.jpg",
-     "published": "2026-12-12T21:09:00Z"
     }
    ]
   }
@@ -316,8 +316,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "96-44"
   },
   {
    "wk": "14",
@@ -326,7 +326,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -490,30 +491,65 @@
    "time": "2:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Wisconsin Badgers",
+  "facts": [
+   [
+    "Game",
+    "Tue, Dec 22 · 8:00 PM ET · Kohl Center"
+   ],
+   [
+    "Record",
+    "7-5 · T-6th in Big Ten (1-1 conference)"
+   ],
+   [
+    "Last game",
+    "W 74-60 vs. Auburn"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "71.8 points per game (290th of 365)"
+   ],
+   [
+    "Defense",
+    "66.3 points allowed per game (59th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "74.4",
+   "v": "76.1",
    "k": "Points per game",
-   "rank": 241,
+   "rank": 202,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "893 points in 12 games"
+   "d": "989 points in 13 games"
   },
   {
-   "v": "73.9",
+   "v": "71.6",
    "k": "Points allowed per game",
-   "rank": 217,
+   "rank": 176,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "887 allowed"
+   "d": "931 allowed"
   },
   {
-   "v": "+6",
+   "v": "+58",
    "k": "Point differential",
-   "rank": 247,
+   "rank": 192,
    "of": 365,
    "tie": true,
    "lowIsGood": false

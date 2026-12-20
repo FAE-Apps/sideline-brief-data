@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "INST",
   "name": "Indiana State Sycamores",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-7",
- "divisionPlace": "T-6th in MVC (0-1 conference)",
- "streak": "L3",
+ "record": "5-8",
+ "divisionPlace": "T-6th in MVC (0-2 conference)",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Murray State",
-  "opponentRecord": "12-1",
-  "home": true,
-  "kickoffISO": "2026-12-19T18:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Hulman Center",
+  "week": "Game 14",
+  "opponent": "No. 12 Kansas",
+  "opponentRecord": "10-2",
+  "home": false,
+  "kickoffISO": "2026-12-22T23:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Allen Fieldhouse",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 79-64 at UIC",
-     "body": "Indiana State lost to UIC 79-64 on the road (Tue, Dec 15). That puts them at 5-7, T-6th in MVC (0-1 conference).",
+     "tag": "new",
+     "title": "Lost 99-72 vs. Murray State",
+     "body": "Indiana State lost to Murray State 99-72 at home (Sat, Dec 19). That puts them at 5-8, T-6th in MVC (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Murray State",
-     "body": "Game 13: vs. Murray State (12-1), Sat, Dec 19 at 1:00 PM ET, Hulman Center.",
+     "title": "Up next: at Kansas",
+     "body": "Game 14: at No. 12 Kansas (10-2), Tue, Dec 22 at 6:00 PM ET, Allen Fieldhouse.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Early first-half run leads Murray State past Indiana State on Saturday",
+     "body": "TERRE HAUTE, Ind. – Murray State took advantage of a 20-point halftime lead and overcame strong play from Indiana State in the second half as the Sycamores fell to the host Racers inside Hulman Center on Saturday afternoon, 99-72.",
+     "sources": [
+      {
+       "name": "Indiana State athletics",
+       "url": "https://gosycamores.com/news/2026/12/19/basketball-early-first-half-run-leads-murray-state-past-indiana-state-on-saturday.aspx"
+      }
+     ],
+     "image": "https://gosycamores.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/DSC08072.jpg",
+     "published": "2026-12-19T22:22:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -96,20 +110,6 @@
      ],
      "image": "https://gosycamores.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/DSC08721.jpg",
      "published": "2026-12-13T18:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Late first half run propels Oregon past Indiana State on Saturday afternoon",
-     "body": "EUGENE, Ore. – Oregon utilized a 10-0 run at the end of the first half and carried the double-digit lead throughout the majority of the second half as Indiana State fell on the road at Matthew Knight Arena on Saturday afternoon, 79-65.",
-     "sources": [
-      {
-       "name": "Indiana State athletics",
-       "url": "https://gosycamores.com/news/2026/12/12/basketball-late-first-half-run-propels-oregon-past-indiana-state-on-saturday-afternoon.aspx"
-      }
-     ],
-     "image": "https://gosycamores.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/DSC08608.jpg",
-     "published": "2026-12-13T00:11:00Z"
     }
    ]
   }
@@ -120,7 +120,7 @@
   {
    "team": "Murray State Racers",
    "abbr": "MUR",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -174,18 +174,18 @@
    "me": false
   },
   {
-   "team": "Indiana State Sycamores",
-   "abbr": "INST",
-   "w": 0,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Northern Iowa Panthers",
    "abbr": "UNI",
    "w": 0,
    "l": 1,
    "me": false
+  },
+  {
+   "team": "Indiana State Sycamores",
+   "abbr": "INST",
+   "w": 0,
+   "l": 2,
+   "me": true
   },
   {
    "team": "Bradley Braves",
@@ -323,8 +323,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "72-99"
   },
   {
    "wk": "14",
@@ -333,7 +333,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -367,7 +368,8 @@
    "home": true,
    "label": "Gm 18",
    "labelSpoken": "Game 18",
-   "date": "Sat, Jan 9"
+   "date": "Sat, Jan 9",
+   "time": "1:00 PM ET"
   },
   {
    "wk": "19",
@@ -483,31 +485,35 @@
   }
  ],
  "scouting": {
-  "title": "Murray State Racers",
+  "title": "Kansas Jayhawks",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 1:00 PM ET · Hulman Center"
+    "Tue, Dec 22 · 6:00 PM ET · Allen Fieldhouse"
    ],
    [
     "Record",
-    "12-1 · T-1st in MVC (1-0 conference)"
+    "10-2 · T-4th in Big 12 by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 12 in the AP Top 25"
    ],
    [
     "Last game",
-    "W 95-69 vs. Illinois State"
+    "W 90-82 vs. Ohio State"
    ],
    [
     "Streak",
-    "W7"
+    "W1"
    ],
    [
     "Offense",
-    "88.4 points per game (21st of 365)"
+    "86.4 points per game (35th of 365)"
    ],
    [
     "Defense",
-    "68.1 points allowed per game (82nd of 365)"
+    "69.5 points allowed per game (117th of 365)"
    ]
   ],
   "keys": [],
@@ -520,29 +526,29 @@
  },
  "teamStats": [
   {
-   "v": "73.8",
+   "v": "73.7",
    "k": "Points per game",
-   "rank": 252,
+   "rank": 250,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "886 points in 12 games"
+   "d": "958 points in 13 games"
   },
   {
-   "v": "67.8",
+   "v": "70.2",
    "k": "Points allowed per game",
-   "rank": 78,
+   "rank": 137,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "813 allowed"
+   "d": "912 allowed"
   },
   {
-   "v": "+73",
+   "v": "+46",
    "k": "Point differential",
-   "rank": 174,
+   "rank": 206,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

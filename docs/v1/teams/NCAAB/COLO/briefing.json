@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "COLO",
   "name": "Colorado Buffaloes",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-5",
- "divisionPlace": "T-14th in Big 12 by overall record",
- "streak": "W1",
+ "record": "6-6",
+ "divisionPlace": "T-15th in Big 12 by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Purdue",
-  "opponentRecord": "6-6",
-  "home": false,
-  "kickoffISO": "2026-12-19T22:30:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "5:30 PM ET",
-  "venue": "Gainbridge Fieldhouse",
-  "note": "Neutral site"
+  "week": "Game 13",
+  "opponent": "North Dakota",
+  "opponentRecord": "8-6",
+  "home": true,
+  "kickoffISO": "2026-12-22T20:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "3:00 PM ET",
+  "venue": "CU Events Center",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 99-79 vs. Cal Poly",
-     "body": "Colorado beat Cal Poly 99-79 at home (Tue, Dec 15). That puts them at 6-5, T-14th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Lost 77-70 vs. Purdue",
+     "body": "Colorado lost to Purdue 77-70 on a neutral site (Sat, Dec 19). That puts them at 6-6, T-15th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Purdue",
-     "body": "Game 12: vs. Purdue (6-6), Sat, Dec 19 at 5:30 PM ET, Gainbridge Fieldhouse.",
+     "title": "Up next: vs. North Dakota",
+     "body": "Game 13: vs. North Dakota (8-6), Tue, Dec 22 at 3:00 PM ET, CU Events Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Buffs Rally But Fall To Purdue In Indy Classic",
+     "body": "INDIANAPOLIS — The Colorado men's basketball team erased a 10-point second-half deficit and took a late lead, but Purdue outscored the Buffaloes 13-3 over the final 2:33 to win 77-70 on Saturday in the Indy Classic at Gainbridge Fieldhouse.",
+     "sources": [
+      {
+       "name": "Colorado athletics",
+       "url": "https://cubuffs.com/news/2026/12/19/mens-basketball-buffs-rally-but-fall-to-purdue-in-indy-classic"
+      }
+     ],
+     "image": "https://cubuffs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/TY106432.jpg",
+     "published": "2026-12-20T01:10:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -132,6 +146,13 @@
    "me": false
   },
   {
+   "team": "West Virginia Mountaineers",
+   "abbr": "WVU",
+   "w": 11,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "BYU Cougars",
    "abbr": "BYU",
    "w": 10,
@@ -139,8 +160,15 @@
    "me": false
   },
   {
-   "team": "West Virginia Mountaineers",
-   "abbr": "WVU",
+   "team": "Kansas Jayhawks",
+   "abbr": "KU",
+   "w": 10,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "TCU Horned Frogs",
+   "abbr": "TCU",
    "w": 10,
    "l": 2,
    "me": false
@@ -155,20 +183,6 @@
   {
    "team": "Texas Tech Red Raiders",
    "abbr": "TTU",
-   "w": 9,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Kansas Jayhawks",
-   "abbr": "KU",
-   "w": 9,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "TCU Horned Frogs",
-   "abbr": "TCU",
    "w": 9,
    "l": 2,
    "me": false
@@ -202,13 +216,6 @@
    "me": false
   },
   {
-   "team": "UCF Knights",
-   "abbr": "UCF",
-   "w": 7,
-   "l": 5,
-   "me": false
-  },
-  {
    "team": "Utah Utes",
    "abbr": "UTAH",
    "w": 6,
@@ -216,11 +223,11 @@
    "me": false
   },
   {
-   "team": "Colorado Buffaloes",
-   "abbr": "COLO",
-   "w": 6,
-   "l": 5,
-   "me": true
+   "team": "UCF Knights",
+   "abbr": "UCF",
+   "w": 7,
+   "l": 6,
+   "me": false
   },
   {
    "team": "Kansas State Wildcats",
@@ -228,6 +235,13 @@
    "w": 6,
    "l": 6,
    "me": false
+  },
+  {
+   "team": "Colorado Buffaloes",
+   "abbr": "COLO",
+   "w": 6,
+   "l": 6,
+   "me": true
   }
  ],
  "schedule": [
@@ -348,8 +362,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sat, Dec 19",
-   "time": "5:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "70-77"
   },
   {
    "wk": "13",
@@ -358,7 +372,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -393,7 +408,8 @@
    "home": true,
    "label": "Gm 17",
    "labelSpoken": "Game 17",
-   "date": "Sat, Jan 9"
+   "date": "Sat, Jan 9",
+   "time": "3:00 PM ET"
   },
   {
    "wk": "18",
@@ -525,31 +541,31 @@
   }
  ],
  "scouting": {
-  "title": "Purdue Boilermakers",
+  "title": "North Dakota Fighting Hawks",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 5:30 PM ET · Gainbridge Fieldhouse"
+    "Tue, Dec 22 · 3:00 PM ET · CU Events Center"
    ],
    [
     "Record",
-    "6-6 · T-6th in Big Ten (1-1 conference)"
+    "8-6 · 2nd in Summit by overall record"
    ],
    [
     "Last game",
-    "W 90-63 vs. Tennessee"
+    "W 87-80 vs. Green Bay"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "73.4 points per game (261st of 365)"
+    "78.2 points per game (163rd of 365)"
    ],
    [
     "Defense",
-    "67.1 points allowed per game (69th of 365)"
+    "77.1 points allowed per game (283rd of 365)"
    ]
   ],
   "keys": [],
@@ -562,29 +578,29 @@
  },
  "teamStats": [
   {
-   "v": "76.8",
+   "v": "76.2",
    "k": "Points per game",
-   "rank": 195,
+   "rank": 200,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "845 points in 11 games"
+   "d": "915 points in 12 games"
   },
   {
-   "v": "69.6",
+   "v": "70.2",
    "k": "Points allowed per game",
-   "rank": 123,
+   "rank": 140,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "766 allowed"
+   "d": "843 allowed"
   },
   {
-   "v": "+79",
+   "v": "+72",
    "k": "Point differential",
-   "rank": 164,
+   "rank": 178,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

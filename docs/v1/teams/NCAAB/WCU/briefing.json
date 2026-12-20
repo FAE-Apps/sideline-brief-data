@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "WCU",
   "name": "Western Carolina Catamounts",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
- "divisionPlace": "T-1st in SoCon (1-0 conference)",
- "streak": "L1",
+ "record": "6-7",
+ "divisionPlace": "T-5th in SoCon (1-1 conference)",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Furman",
-  "opponentRecord": "11-2",
+  "week": "Game 14",
+  "opponent": "Wofford",
+  "opponentRecord": "7-7",
   "home": false,
-  "kickoffISO": "2026-12-19T21:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Timmons Arena",
+  "kickoffISO": "2026-12-22T23:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Jerry Richardson Indoor Stadium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 92-54 at Virginia",
-     "body": "Western Carolina lost to No. 10 Virginia 92-54 on the road (Sun, Dec 13). That puts them at 6-6, T-1st in SoCon (1-0 conference).",
+     "tag": "new",
+     "title": "Lost 78-60 at Furman",
+     "body": "Western Carolina lost to Furman 78-60 on the road (Sat, Dec 19). That puts them at 6-7, T-5th in SoCon (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Furman",
-     "body": "Game 13: at Furman (11-2), Sat, Dec 19 at 4:00 PM ET, Timmons Arena.",
+     "title": "Up next: at Wofford",
+     "body": "Game 14: at Wofford (7-7), Tue, Dec 22 at 6:00 PM ET, Jerry Richardson Indoor Stadium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -176,35 +176,28 @@
   {
    "team": "Furman Paladins",
    "abbr": "FUR",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "Tennessee Tech Golden Eagles",
    "abbr": "TNTC",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "East Tennessee State Buccaneers",
    "abbr": "ETSU",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
-   "team": "Western Carolina Catamounts",
-   "abbr": "WCU",
-   "w": 1,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "Mercer Bears",
    "abbr": "MER",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -216,38 +209,45 @@
    "me": false
   },
   {
+   "team": "Wofford Terriers",
+   "abbr": "WOF",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Western Carolina Catamounts",
+   "abbr": "WCU",
+   "w": 1,
+   "l": 1,
+   "me": true
+  },
+  {
    "team": "Chattanooga Mocs",
    "abbr": "UTC",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Samford Bulldogs",
    "abbr": "SAM",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "The Citadel Bulldogs",
    "abbr": "CIT",
    "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Wofford Terriers",
-   "abbr": "WOF",
-   "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "UNC Greensboro Spartans",
    "abbr": "UNCG",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   }
  ],
@@ -379,8 +379,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "60-78"
   },
   {
    "wk": "14",
@@ -389,7 +389,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -424,7 +425,8 @@
    "home": false,
    "label": "Gm 18",
    "labelSpoken": "Game 18",
-   "date": "Sat, Jan 9"
+   "date": "Sat, Jan 9",
+   "time": "4:00 PM ET"
   },
   {
    "wk": "19",
@@ -533,31 +535,31 @@
   }
  ],
  "scouting": {
-  "title": "Furman Paladins",
+  "title": "Wofford Terriers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 4:00 PM ET · Timmons Arena"
+    "Tue, Dec 22 · 6:00 PM ET · Jerry Richardson Indoor Stadium"
    ],
    [
     "Record",
-    "11-2 · T-1st in SoCon (1-0 conference)"
+    "7-7 · T-5th in SoCon (1-1 conference)"
    ],
    [
     "Last game",
-    "W 106-67 vs. Tennessee Wesleyan"
+    "W 74-72 at Samford"
    ],
    [
     "Streak",
-    "W3"
+    "W2"
    ],
    [
     "Offense",
-    "87.9 points per game (23rd of 365)"
+    "84.6 points per game (53rd of 365)"
    ],
    [
     "Defense",
-    "70.9 points allowed per game (159th of 365)"
+    "78.4 points allowed per game (304th of 365)"
    ]
   ],
   "keys": [],
@@ -570,27 +572,27 @@
  },
  "teamStats": [
   {
-   "v": "82.5",
+   "v": "80.8",
    "k": "Points per game",
-   "rank": 92,
+   "rank": 128,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "990 points in 12 games"
+   "d": "1050 points in 13 games"
   },
   {
-   "v": "69.8",
+   "v": "70.4",
    "k": "Points allowed per game",
-   "rank": 127,
+   "rank": 142,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "837 allowed"
+   "d": "915 allowed"
   },
   {
-   "v": "+153",
+   "v": "+135",
    "k": "Point differential",
-   "rank": 83,
+   "rank": 98,
    "of": 365,
    "tie": true,
    "lowIsGood": false

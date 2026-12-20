@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "SF",
   "name": "San Francisco Dons",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-4",
- "divisionPlace": "5th in WCC by overall record",
- "streak": "W4",
+ "record": "9-5",
+ "divisionPlace": "T-5th in WCC by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "George Washington",
-  "opponentRecord": "10-2",
-  "home": false,
-  "kickoffISO": "2026-12-19T23:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "6:00 PM ET",
+  "week": "Game 15",
+  "opponent": "Tulsa",
+  "opponentRecord": "9-3",
+  "home": true,
+  "kickoffISO": "2026-12-21T21:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "4:00 PM ET",
   "venue": "Comerica Center",
   "note": "Neutral site"
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 64-52 at Texas State",
-     "body": "San Francisco beat Texas State 64-52 on the road (Wed, Dec 16). That puts them at 9-4, 5th in WCC by overall record.",
+     "tag": "new",
+     "title": "Lost 79-75 vs. George Washington",
+     "body": "San Francisco lost to George Washington 79-75 on a neutral site (Sat, Dec 19). That puts them at 9-5, T-5th in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. George Washington",
-     "body": "Game 14: vs. George Washington (10-2), Sat, Dec 19 at 6:00 PM ET, Comerica Center.",
+     "title": "Up next: vs. Tulsa",
+     "body": "Game 15: vs. Tulsa (9-3), Mon, Dec 21 at 4:00 PM ET, Comerica Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "USF Looks To Continue Winning Streak Against George Washington",
      "body": "Having won its last four in a row, the San Francisco men's basketball team continues its trip in the Lone Star State in Frisco in the the Texas Legends College Classic in Frisco for a pair of neutral-site games against George Washington and Tulsa.",
@@ -160,18 +160,18 @@
    "me": false
   },
   {
-   "team": "San Francisco Dons",
-   "abbr": "SF",
-   "w": 9,
-   "l": 4,
-   "me": true
-  },
-  {
    "team": "Pacific Tigers",
    "abbr": "PAC",
    "w": 9,
    "l": 5,
    "me": false
+  },
+  {
+   "team": "San Francisco Dons",
+   "abbr": "SF",
+   "w": 9,
+   "l": 5,
+   "me": true
   },
   {
    "team": "Santa Clara Broncos",
@@ -197,7 +197,7 @@
   {
    "team": "Denver Pioneers",
    "abbr": "DEN",
-   "w": 5,
+   "w": 6,
    "l": 9,
    "me": false
   }
@@ -340,8 +340,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "75-79"
   },
   {
    "wk": "15",
@@ -350,7 +350,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Mon, Dec 21",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -493,19 +494,19 @@
   }
  ],
  "scouting": {
-  "title": "George Washington Revolutionaries",
+  "title": "Tulsa Golden Hurricane",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 6:00 PM ET · Comerica Center"
+    "Mon, Dec 21 · 4:00 PM ET · Comerica Center"
    ],
    [
     "Record",
-    "10-2 · 3rd in A-10 by overall record"
+    "9-3 · 3rd in American by overall record"
    ],
    [
     "Last game",
-    "W 77-74 at Boston College"
+    "W 86-66 vs. Jackson State"
    ],
    [
     "Streak",
@@ -513,11 +514,11 @@
    ],
    [
     "Offense",
-    "82.5 points per game (92nd of 365)"
+    "83.8 points per game (62nd of 365)"
    ],
    [
     "Defense",
-    "61.8 points allowed per game (13th of 365)"
+    "63.5 points allowed per game (23rd of 365)"
    ]
   ],
   "keys": [],
@@ -530,27 +531,27 @@
  },
  "teamStats": [
   {
-   "v": "73.0",
+   "v": "73.1",
    "k": "Points per game",
    "rank": 267,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "949 points in 13 games"
+   "d": "1024 points in 14 games"
   },
   {
-   "v": "65.3",
+   "v": "66.3",
    "k": "Points allowed per game",
-   "rank": 45,
+   "rank": 58,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "849 allowed"
+   "d": "928 allowed"
   },
   {
-   "v": "+100",
+   "v": "+96",
    "k": "Point differential",
-   "rank": 137,
+   "rank": 140,
    "of": 365,
    "tie": true,
    "lowIsGood": false

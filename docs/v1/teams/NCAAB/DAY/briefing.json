@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "DAY",
   "name": "Dayton Flyers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
+ "record": "6-7",
  "divisionPlace": "14th in A-10 by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Liberty",
-  "opponentRecord": "8-4",
-  "home": false,
-  "kickoffISO": "2026-12-19T23:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Liberty Arena",
+  "week": "Game 14",
+  "opponent": "SE Louisiana",
+  "opponentRecord": "6-7",
+  "home": true,
+  "kickoffISO": "2026-12-24T00:00:00Z",
+  "dateLabel": "Wed, Dec 23",
+  "timeLabel": "7:00 PM ET",
+  "venue": "UD Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 67-55 vs. UT Rio Grande Valley",
-     "body": "Dayton beat UT Rio Grande Valley 67-55 at home (Tue, Dec 15). That puts them at 6-6, 14th in A-10 by overall record.",
+     "tag": "new",
+     "title": "Lost 85-81 at Liberty",
+     "body": "Dayton lost to Liberty 85-81 on the road (Sat, Dec 19). That puts them at 6-7, 14th in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Liberty",
-     "body": "Game 13: at Liberty (8-4), Sat, Dec 19 at 6:00 PM ET, Liberty Arena.",
+     "title": "Up next: vs. SE Louisiana",
+     "body": "Game 14: vs. SE Louisiana (6-7), Wed, Dec 23 at 7:00 PM ET, UD Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -125,6 +125,13 @@
    "me": false
   },
   {
+   "team": "George Washington Revolutionaries",
+   "abbr": "GW",
+   "w": 11,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Davidson Wildcats",
    "abbr": "DAV",
    "w": 11,
@@ -132,8 +139,22 @@
    "me": false
   },
   {
-   "team": "George Washington Revolutionaries",
-   "abbr": "GW",
+   "team": "Saint Joseph's Hawks",
+   "abbr": "JOES",
+   "w": 10,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "George Mason Patriots",
+   "abbr": "GMU",
+   "w": 10,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Rhode Island Rams",
+   "abbr": "URI",
    "w": 10,
    "l": 2,
    "me": false
@@ -142,28 +163,7 @@
    "team": "VCU Rams",
    "abbr": "VCU",
    "w": 9,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Saint Joseph's Hawks",
-   "abbr": "JOES",
-   "w": 9,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "George Mason Patriots",
-   "abbr": "GMU",
-   "w": 9,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Rhode Island Rams",
-   "abbr": "URI",
-   "w": 9,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
@@ -212,7 +212,7 @@
    "team": "Dayton Flyers",
    "abbr": "DAY",
    "w": 6,
-   "l": 6,
+   "l": 7,
    "me": true
   }
  ],
@@ -344,8 +344,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "81-85"
   },
   {
    "wk": "14",
@@ -354,7 +354,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 23",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -389,7 +390,8 @@
    "home": false,
    "label": "Gm 18",
    "labelSpoken": "Game 18",
-   "date": "Sat, Jan 9"
+   "date": "Sat, Jan 9",
+   "time": "6:00 PM ET"
   },
   {
    "wk": "19",
@@ -505,31 +507,31 @@
   }
  ],
  "scouting": {
-  "title": "Liberty Flames",
+  "title": "SE Louisiana Lions",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 6:00 PM ET · Liberty Arena"
+    "Wed, Dec 23 · 7:00 PM ET · UD Arena"
    ],
    [
     "Record",
-    "8-4 · T-2nd in CUSA by overall record"
+    "6-7 · T-1st in Southland (3-0 conference)"
    ],
    [
     "Last game",
-    "W 81-62 vs. Coppin State"
+    "W 96-79 at East Texas A&M"
    ],
    [
     "Streak",
-    "W3"
+    "W1"
    ],
    [
     "Offense",
-    "84.0 points per game (56th of 365)"
+    "68.5 points per game (320th of 365)"
    ],
    [
     "Defense",
-    "68.1 points allowed per game (84th of 365)"
+    "80.5 points allowed per game (333rd of 365)"
    ]
   ],
   "keys": [],
@@ -542,29 +544,29 @@
  },
  "teamStats": [
   {
-   "v": "76.8",
+   "v": "77.2",
    "k": "Points per game",
-   "rank": 194,
+   "rank": 184,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "922 points in 12 games"
+   "d": "1003 points in 13 games"
   },
   {
-   "v": "72.1",
+   "v": "73.1",
    "k": "Points allowed per game",
-   "rank": 188,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "865 allowed"
-  },
-  {
-   "v": "+57",
-   "k": "Point differential",
-   "rank": 191,
+   "rank": 202,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "950 allowed"
+  },
+  {
+   "v": "+53",
+   "k": "Point differential",
+   "rank": 199,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

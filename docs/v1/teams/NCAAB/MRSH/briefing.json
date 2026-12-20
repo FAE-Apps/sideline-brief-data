@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "MRSH",
   "name": "Marshall Thundering Herd",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-5",
- "divisionPlace": "T-1st in Sun Belt (1-0 conference)",
- "streak": "W3",
+ "record": "7-6",
+ "divisionPlace": "T-4th in Sun Belt (1-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Louisiana",
-  "opponentRecord": "3-8",
-  "home": false,
-  "kickoffISO": "2026-12-19T21:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Cajundome",
+  "week": "Game 14",
+  "opponent": "WVU Tech",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-24T00:00:00Z",
+  "dateLabel": "Wed, Dec 23",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Cam Henderson Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 88-75 vs. Old Dominion",
-     "body": "Marshall beat Old Dominion 88-75 at home (Wed, Dec 16). That puts them at 7-5, T-1st in Sun Belt (1-0 conference).",
+     "tag": "new",
+     "title": "Lost 75-69 at Louisiana",
+     "body": "Marshall lost to Louisiana 75-69 on the road (Sat, Dec 19). That puts them at 7-6, T-4th in Sun Belt (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Louisiana",
-     "body": "Game 13: at Louisiana (3-8), Sat, Dec 19 at 4:00 PM ET, Cajundome.",
+     "title": "Up next: vs. WVU Tech",
+     "body": "Game 14: vs. WVU Tech, Wed, Dec 23 at 7:00 PM ET, Cam Henderson Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Herd Men’s Basketball’s Rally Comes up Short at Louisiana",
+     "body": "LAFAYETTE, La. - Marshall Men's Basketball trailed by as much as 12 in the second half Saturday at the Cajundome in Louisiana, cut the deficit to two, but eventually fell by a 75-69 score to the Ragin' Cajuns.",
+     "sources": [
+      {
+       "name": "Marshall athletics",
+       "url": "https://herdzone.com/news/2026/12/19/mens-basketball-herd-mens-basketballs-rally-comes-up-short-at-louisiana"
+      }
+     ],
+     "image": "https://herdzone.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/DSC01927.JPG",
+     "published": "2026-12-20T01:01:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -120,34 +134,48 @@
   {
    "team": "Arkansas State Red Wolves",
    "abbr": "ARST",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "James Madison Dukes",
    "abbr": "JMU",
-   "w": 1,
+   "w": 2,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Coastal Carolina Chanticleers",
+   "abbr": "CCU",
+   "w": 2,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Old Dominion Monarchs",
+   "abbr": "ODU",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
    "team": "Marshall Thundering Herd",
    "abbr": "MRSH",
    "w": 1,
-   "l": 0,
+   "l": 1,
    "me": true
-  },
-  {
-   "team": "Coastal Carolina Chanticleers",
-   "abbr": "CCU",
-   "w": 1,
-   "l": 0,
-   "me": false
   },
   {
    "team": "Georgia State Panthers",
    "abbr": "GAST",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Louisiana Ragin' Cajuns",
+   "abbr": "UL",
    "w": 1,
    "l": 1,
    "me": false
@@ -160,10 +188,10 @@
    "me": false
   },
   {
-   "team": "Old Dominion Monarchs",
-   "abbr": "ODU",
+   "team": "App State Mountaineers",
+   "abbr": "APP",
    "w": 0,
-   "l": 1,
+   "l": 0,
    "me": false
   },
   {
@@ -174,45 +202,31 @@
    "me": false
   },
   {
-   "team": "App State Mountaineers",
-   "abbr": "APP",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "South Alabama Jaguars",
    "abbr": "USA",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Southern Miss Golden Eagles",
    "abbr": "USM",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Troy Trojans",
    "abbr": "TROY",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Georgia Southern Eagles",
    "abbr": "GASO",
    "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Louisiana Ragin' Cajuns",
-   "abbr": "UL",
-   "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -344,8 +358,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sat, Dec 19",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "69-75"
   },
   {
    "wk": "14",
@@ -354,7 +368,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 23",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -499,67 +514,32 @@
    "time": "9:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Louisiana Ragin' Cajuns",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 19 · 4:00 PM ET · Cajundome"
-   ],
-   [
-    "Record",
-    "3-8 · T-7th in Sun Belt (0-1 conference)"
-   ],
-   [
-    "Last game",
-    "L 56-58 vs. UL Monroe"
-   ],
-   [
-    "Streak",
-    "L2"
-   ],
-   [
-    "Offense",
-    "63.0 points per game (353rd of 365)"
-   ],
-   [
-    "Defense",
-    "62.3 points allowed per game (15th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "80.7",
+   "v": "79.8",
    "k": "Points per game",
-   "rank": 130,
+   "rank": 135,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "968 points in 12 games"
+   "d": "1037 points in 13 games"
   },
   {
-   "v": "72.4",
+   "v": "72.6",
    "k": "Points allowed per game",
-   "rank": 195,
+   "rank": 197,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "869 allowed"
+   "d": "944 allowed"
   },
   {
-   "v": "+99",
+   "v": "+93",
    "k": "Point differential",
-   "rank": 139,
+   "rank": 144,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

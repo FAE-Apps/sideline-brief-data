@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "BELL",
   "name": "Bellarmine Knights",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-7",
+ "record": "8-7",
  "divisionPlace": "T-2nd in ASUN by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Austin Peay",
-  "opponentRecord": "4-7",
-  "home": false,
-  "kickoffISO": "2026-12-19T20:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "3:00 PM ET",
-  "venue": "F&M Bank Arena",
+  "week": "Game 16",
+  "opponent": "IU Columbus",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-21T19:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Knights Hall",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 74-67 at Southern Indiana",
-     "body": "Bellarmine lost to Southern Indiana 74-67 on the road (Wed, Dec 16). That puts them at 7-7, T-2nd in ASUN by overall record.",
+     "tag": "new",
+     "title": "Won 72-65 at Austin Peay",
+     "body": "Bellarmine beat Austin Peay 72-65 on the road (Sat, Dec 19). That puts them at 8-7, T-2nd in ASUN by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Austin Peay",
-     "body": "Game 15: at Austin Peay (4-7), Sat, Dec 19 at 3:00 PM ET, F&M Bank Arena.",
+     "title": "Up next: vs. IU Columbus",
+     "body": "Game 16: vs. IU Columbus, Mon, Dec 21 at 2:00 PM ET, Knights Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Doyle sets new career-high in win over Austin Peay",
+     "body": "CLARKSVILLE, Tenn. — The Bellarmine University men's basketball team picked up a road victory over former Atlantic Sun Conference rival Austin Peay, earning a 72-65 win Saturday at F&M Bank Arena.",
+     "sources": [
+      {
+       "name": "Bellarmine athletics",
+       "url": "https://athletics.bellarmine.edu/news/2026/12/19/mens-basketball-doyle-sets-new-career-high-in-win-over-austin-peay.aspx"
+      }
+     ],
+     "image": "https://athletics.bellarmine.edu/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/a07-0G3A5280.jpg",
+     "published": "2026-12-19T23:03:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "Men's basketball renews familiar rivalry at Austin Peay",
      "body": "LOUISVILLE, Ky. — Bellarmine University men's basketball returns to the road Saturday for a matchup against former Atlantic Sun Conference rival Austin Peay. Tipoff is set for 3 p.m. ET at F&M Bank Arena.",
@@ -120,28 +134,28 @@
   {
    "team": "North Florida Ospreys",
    "abbr": "UNF",
-   "w": 8,
+   "w": 9,
    "l": 5,
    "me": false
   },
   {
    "team": "Bellarmine Knights",
    "abbr": "BELL",
-   "w": 7,
+   "w": 8,
    "l": 7,
    "me": true
   },
   {
    "team": "Queens University Royals",
    "abbr": "QUC",
-   "w": 7,
+   "w": 8,
    "l": 7,
    "me": false
   },
   {
    "team": "Florida Gulf Coast Eagles",
    "abbr": "FGCU",
-   "w": 5,
+   "w": 6,
    "l": 7,
    "me": false
   },
@@ -149,6 +163,13 @@
    "team": "Lipscomb Bisons",
    "abbr": "LIP",
    "w": 5,
+   "l": 10,
+   "me": false
+  },
+  {
+   "team": "Stetson Hatters",
+   "abbr": "STET",
+   "w": 4,
    "l": 9,
    "me": false
   },
@@ -156,21 +177,14 @@
    "team": "Jacksonville Dolphins",
    "abbr": "JAX",
    "w": 4,
-   "l": 9,
+   "l": 10,
    "me": false
   },
   {
    "team": "West Florida Argonauts",
    "abbr": "WEST",
    "w": 4,
-   "l": 9,
-   "me": false
-  },
-  {
-   "team": "Stetson Hatters",
-   "abbr": "STET",
-   "w": 3,
-   "l": 9,
+   "l": 10,
    "me": false
   }
  ],
@@ -322,8 +336,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Sat, Dec 19",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "72-65"
   },
   {
    "wk": "16",
@@ -332,7 +346,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Mon, Dec 21",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -367,7 +382,8 @@
    "home": false,
    "label": "Gm 20",
    "labelSpoken": "Game 20",
-   "date": "Sat, Jan 9"
+   "date": "Sat, Jan 9",
+   "time": "6:00 PM ET"
   },
   {
    "wk": "21",
@@ -466,67 +482,32 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "Austin Peay Governors",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 19 · 3:00 PM ET · F&M Bank Arena"
-   ],
-   [
-    "Record",
-    "4-7 · 8th in UAC by overall record"
-   ],
-   [
-    "Last game",
-    "L 61-81 at Seattle U"
-   ],
-   [
-    "Streak",
-    "L1"
-   ],
-   [
-    "Offense",
-    "74.5 points per game (240th of 365)"
-   ],
-   [
-    "Defense",
-    "75.0 points allowed per game (242nd of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "69.9",
+   "v": "70.0",
    "k": "Points per game",
-   "rank": 309,
+   "rank": 305,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "978 points in 14 games"
+   "d": "1050 points in 15 games"
   },
   {
-   "v": "73.0",
+   "v": "72.5",
    "k": "Points allowed per game",
-   "rank": 202,
+   "rank": 196,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1022 allowed"
+   "d": "1087 allowed"
   },
   {
-   "v": "-44",
+   "v": "-37",
    "k": "Point differential",
-   "rank": 295,
+   "rank": 286,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

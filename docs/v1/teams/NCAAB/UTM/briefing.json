@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "UTM",
   "name": "UT Martin Skyhawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-6",
+ "record": "9-6",
  "divisionPlace": "T-2nd in OVC (0-0 conference)",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Champion Christian",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-19T20:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "3:00 PM ET",
-  "venue": "Kathleen and Tom Elam Center",
+  "week": "Game 16",
+  "opponent": "Davidson",
+  "opponentRecord": "11-2",
+  "home": false,
+  "kickoffISO": "2026-12-22T19:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "2:00 PM ET",
+  "venue": "John M. Belk Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 85-67 at Penn State",
-     "body": "UT Martin lost to Penn State 85-67 on the road (Wed, Dec 16). That puts them at 8-6, T-2nd in OVC (0-0 conference).",
+     "tag": "new",
+     "title": "Won 125-35 vs. Champion Christian",
+     "body": "UT Martin beat Champion Christian 125-35 at home (Sat, Dec 19). That puts them at 9-6, T-2nd in OVC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Champion Christian",
-     "body": "Game 15: vs. Champion Christian, Sat, Dec 19 at 3:00 PM ET, Kathleen and Tom Elam Center.",
+     "title": "Up next: at Davidson",
+     "body": "Game 16: at Davidson (11-2), Tue, Dec 22 at 2:00 PM ET, John M. Belk Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "UT Martin Sets Record For Margin Of Victory Against Champion Christian",
+     "body": "MARTIN, Tenn. – Nine University of Tennessee at Martin players scored at least nine points apiece as the Skyhawks rolled to a 125-35 win over NAIA opponent Champion Christian this afternoon at the Kathleen and Tom Elam Center.",
+     "sources": [
+      {
+       "name": "UT Martin athletics",
+       "url": "https://utmsports.com/news/2026/12/19/mens-basketball-ut-martin-sets-record-for-margin-of-victory-against-champion-christian"
+      }
+     ],
+     "image": "https://utmsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/champion_christian_recap2.jpg",
+     "published": "2026-12-19T23:45:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -153,13 +167,6 @@
    "me": false
   },
   {
-   "team": "Lindenwood Lions",
-   "abbr": "LIN",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Southeast Missouri State Redhawks",
    "abbr": "SEMO",
    "w": 0,
@@ -169,6 +176,13 @@
   {
    "team": "Morehead State Eagles",
    "abbr": "MORE",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Lindenwood Lions",
+   "abbr": "LIN",
    "w": 0,
    "l": 0,
    "me": false
@@ -343,8 +357,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Sat, Dec 19",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "125-35"
   },
   {
    "wk": "16",
@@ -353,7 +367,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 22",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -500,30 +515,65 @@
    "time": "8:30 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Davidson Wildcats",
+  "facts": [
+   [
+    "Game",
+    "Tue, Dec 22 · 2:00 PM ET · John M. Belk Arena"
+   ],
+   [
+    "Record",
+    "11-2 · T-1st in A-10 by overall record"
+   ],
+   [
+    "Last game",
+    "W 56-45 vs. Drake"
+   ],
+   [
+    "Streak",
+    "W8"
+   ],
+   [
+    "Offense",
+    "73.7 points per game (250th of 365)"
+   ],
+   [
+    "Defense",
+    "61.6 points allowed per game (8th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "83.0",
+   "v": "85.8",
    "k": "Points per game",
-   "rank": 84,
+   "rank": 38,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1162 points in 14 games"
+   "d": "1287 points in 15 games"
   },
   {
-   "v": "70.9",
+   "v": "68.5",
    "k": "Points allowed per game",
-   "rank": 161,
+   "rank": 93,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "993 allowed"
+   "d": "1028 allowed"
   },
   {
-   "v": "+169",
+   "v": "+259",
    "k": "Point differential",
-   "rank": 60,
+   "rank": 13,
    "of": 365,
    "tie": true,
    "lowIsGood": false

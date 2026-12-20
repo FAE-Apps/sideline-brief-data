@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-19T19:15:20Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 2:15 PM ET",
+ "updated": "2026-12-20T01:27:57Z",
+ "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
  "team": {
   "abbr": "FUR",
   "name": "Furman Paladins",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "11-2",
- "divisionPlace": "T-1st in SoCon (1-0 conference)",
- "streak": "W3",
+ "record": "12-2",
+ "divisionPlace": "T-1st in SoCon (2-0 conference)",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Western Carolina",
-  "opponentRecord": "6-6",
-  "home": true,
-  "kickoffISO": "2026-12-19T21:00:00Z",
-  "dateLabel": "Sat, Dec 19",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Timmons Arena",
+  "week": "Game 15",
+  "opponent": "East Tennessee State",
+  "opponentRecord": "9-5",
+  "home": false,
+  "kickoffISO": "2026-12-23T00:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Freedom Hall (TN)",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 106-67 vs. Tennessee Wesleyan",
-     "body": "Furman beat Tennessee Wesleyan 106-67 at home (Wed, Dec 16). That puts them at 11-2, T-1st in SoCon (1-0 conference).",
+     "tag": "new",
+     "title": "Won 78-60 vs. Western Carolina",
+     "body": "Furman beat Western Carolina 78-60 at home (Sat, Dec 19). That puts them at 12-2, T-1st in SoCon (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Western Carolina",
-     "body": "Game 14: vs. Western Carolina (6-6), Sat, Dec 19 at 4:00 PM ET, Timmons Arena.",
+     "title": "Up next: at East Tennessee State",
+     "body": "Game 15: at East Tennessee State (9-5), Tue, Dec 22 at 7:00 PM ET, Freedom Hall (TN).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "House Shoots Furman Past Western Carolina, 78-60",
+     "body": "Greenville, S.C. – Tom House poured in 28 points and Furman held Western Carolina to 31.8% shooting as the Paladins improved to 2-0 in the Southern Conference with a 78-60 victory over the Catamounts Saturday afternoon at Timmons Arena.",
+     "sources": [
+      {
+       "name": "Furman athletics",
+       "url": "https://furmanpaladins.com/news/2026/12/19/mens-basketball-house-shoots-furman-past-western-carolina-78-60.aspx"
+      }
+     ],
+     "image": "https://furmanpaladins.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/1I7A7409.JPG",
+     "published": "2026-12-20T00:16:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -110,20 +124,6 @@
      ],
      "image": "https://furmanpaladins.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/MBB_POTW_WEB_MK.jpg",
      "published": "2026-12-14T20:01:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Kell Fuels 91-76 Furman Victory Over North Carolina A&T",
-     "body": "Greenville, S.C. – Marcus Kell poured in a season-high 28 point to pace five Paladins in double figures and Furman connected on a season-best 48.1% of its three-point attempts to down North Carolina A&T, 91-76, Saturday afternoon at Timmons Arena.",
-     "sources": [
-      {
-       "name": "Furman athletics",
-       "url": "https://furmanpaladins.com/news/2026/12/12/mens-basketball-kell-fuels-91-76-furman-victory-over-north-carolina-a-t.aspx"
-      }
-     ],
-     "image": "https://furmanpaladins.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/1I7A5256.JPG",
-     "published": "2026-12-12T23:44:00Z"
     }
    ]
   }
@@ -134,35 +134,28 @@
   {
    "team": "Furman Paladins",
    "abbr": "FUR",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": true
   },
   {
    "team": "Tennessee Tech Golden Eagles",
    "abbr": "TNTC",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "East Tennessee State Buccaneers",
    "abbr": "ETSU",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Western Carolina Catamounts",
-   "abbr": "WCU",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
    "team": "Mercer Bears",
    "abbr": "MER",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -174,38 +167,45 @@
    "me": false
   },
   {
+   "team": "Wofford Terriers",
+   "abbr": "WOF",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Western Carolina Catamounts",
+   "abbr": "WCU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Chattanooga Mocs",
    "abbr": "UTC",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Samford Bulldogs",
    "abbr": "SAM",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "The Citadel Bulldogs",
    "abbr": "CIT",
    "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Wofford Terriers",
-   "abbr": "WOF",
-   "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "UNC Greensboro Spartans",
    "abbr": "UNCG",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   }
  ],
@@ -347,8 +347,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Dec 19",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "78-60"
   },
   {
    "wk": "15",
@@ -357,7 +357,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -501,31 +502,31 @@
   }
  ],
  "scouting": {
-  "title": "Western Carolina Catamounts",
+  "title": "East Tennessee State Buccaneers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 19 · 4:00 PM ET · Timmons Arena"
+    "Tue, Dec 22 · 7:00 PM ET · Freedom Hall (TN)"
    ],
    [
     "Record",
-    "6-6 · T-1st in SoCon (1-0 conference)"
+    "9-5 · T-1st in SoCon (2-0 conference)"
    ],
    [
     "Last game",
-    "L 54-92 at Virginia"
+    "W 73-67 vs. UNC Greensboro"
    ],
    [
     "Streak",
-    "L1"
+    "W2"
    ],
    [
     "Offense",
-    "82.5 points per game (92nd of 365)"
+    "76.9 points per game (190th of 365)"
    ],
    [
     "Defense",
-    "69.8 points allowed per game (127th of 365)"
+    "69.5 points allowed per game (117th of 365)"
    ]
   ],
   "keys": [],
@@ -538,27 +539,27 @@
  },
  "teamStats": [
   {
-   "v": "87.9",
+   "v": "87.2",
    "k": "Points per game",
-   "rank": 23,
+   "rank": 29,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1143 points in 13 games"
+   "d": "1221 points in 14 games"
   },
   {
-   "v": "70.9",
+   "v": "70.1",
    "k": "Points allowed per game",
-   "rank": 159,
+   "rank": 136,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "922 allowed"
+   "d": "982 allowed"
   },
   {
-   "v": "+221",
+   "v": "+239",
    "k": "Point differential",
-   "rank": 32,
+   "rank": 25,
    "of": 365,
    "tie": false,
    "lowIsGood": false
