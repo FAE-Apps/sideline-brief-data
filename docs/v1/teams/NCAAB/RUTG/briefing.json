@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T07:30:45Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
+ "updated": "2026-12-20T19:20:01Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 2:20 PM ET",
  "team": {
   "abbr": "RUTG",
   "name": "Rutgers Scarlet Knights",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
+ "record": "8-4",
  "divisionPlace": "T-6th in Big Ten (1-1 conference)",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Army",
-  "opponentRecord": "6-7",
+  "week": "Game 13",
+  "opponent": "Delaware State",
+  "opponentRecord": "6-8",
   "home": true,
-  "kickoffISO": "2026-12-20T17:00:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "12:00 PM ET",
+  "kickoffISO": "2026-12-29T23:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "6:00 PM ET",
   "venue": "Jersey Mike’s Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 85-67 vs. Saint Peter's",
-     "body": "Rutgers beat Saint Peter's 85-67 at home (Wed, Dec 16). That puts them at 7-4, T-6th in Big Ten (1-1 conference).",
+     "tag": "new",
+     "title": "Won 85-54 vs. Army",
+     "body": "Rutgers beat Army 85-54 at home (Sun, Dec 20). That puts them at 8-4, T-6th in Big Ten (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Army",
-     "body": "Game 12: vs. Army (6-7), Sun, Dec 20 at 12:00 PM ET, Jersey Mike’s Arena.",
+     "title": "Up next: vs. Delaware State",
+     "body": "Game 13: vs. Delaware State (6-8), Tue, Dec 29 at 6:00 PM ET, Jersey Mike’s Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Lino Mark’s Triple-Double Pushes Men’s Basketball Past Army",
+     "body": "From the Rutgers athletics site · Sun, Dec 20.",
+     "sources": [
+      {
+       "name": "Rutgers athletics",
+       "url": "https://scarletknights.com/news/2026/12/20/mens-basketball-lino-marks-triple-double-pushes-mens-basketball-past-army"
+      }
+     ],
+     "image": "https://scarletknights.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/20/BS3_3013__1_.JPG",
+     "published": "2026-12-20T18:54:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -348,8 +362,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 20",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "85-54"
   },
   {
    "wk": "13",
@@ -358,7 +372,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 29",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -533,31 +548,31 @@
   }
  ],
  "scouting": {
-  "title": "Army Black Knights",
+  "title": "Delaware State Hornets",
   "facts": [
    [
     "Game",
-    "Sun, Dec 20 · 12:00 PM ET · Jersey Mike’s Arena"
+    "Tue, Dec 29 · 6:00 PM ET · Jersey Mike’s Arena"
    ],
    [
     "Record",
-    "6-7 · 6th in Patriot by overall record"
+    "6-8 · 2nd in MEAC by overall record"
    ],
    [
     "Last game",
-    "L 82-88 at Columbia"
+    "W 77-68 vs. Franklin Pierce"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "73.8 points per game (248th of 365)"
+    "72.7 points per game (273rd of 365)"
    ],
    [
     "Defense",
-    "69.2 points allowed per game (104th of 365)"
+    "73.6 points allowed per game (214th of 365)"
    ]
   ],
   "keys": [],
@@ -570,27 +585,27 @@
  },
  "teamStats": [
   {
-   "v": "83.2",
+   "v": "83.3",
    "k": "Points per game",
-   "rank": 70,
+   "rank": 68,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "915 points in 11 games"
+   "d": "1000 points in 12 games"
   },
   {
-   "v": "71.9",
+   "v": "70.4",
    "k": "Points allowed per game",
-   "rank": 181,
+   "rank": 142,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "791 allowed"
+   "d": "845 allowed"
   },
   {
-   "v": "+124",
+   "v": "+155",
    "k": "Point differential",
-   "rank": 113,
+   "rank": 86,
    "of": 365,
    "tie": false,
    "lowIsGood": false

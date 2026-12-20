@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T07:30:45Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
+ "updated": "2026-12-20T19:20:01Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 2:20 PM ET",
  "team": {
   "abbr": "COLG",
   "name": "Colgate Raiders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
- "divisionPlace": "T-4th in Patriot by overall record",
- "streak": "L2",
+ "record": "7-6",
+ "divisionPlace": "T-3rd in Patriot by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Siena",
-  "opponentRecord": "10-3",
-  "home": true,
-  "kickoffISO": "2026-12-20T17:00:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Cotterell Court",
+  "week": "Game 14",
+  "opponent": "Clemson",
+  "opponentRecord": "6-7",
+  "home": false,
+  "kickoffISO": "2026-12-22T19:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Littlejohn Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 69-48 at Iona",
-     "body": "Colgate lost to Iona 69-48 on the road (Sat, Dec 12). That puts them at 6-6, T-4th in Patriot by overall record.",
+     "tag": "new",
+     "title": "Won 102-82 vs. Siena",
+     "body": "Colgate beat Siena 102-82 at home (Sun, Dec 20). That puts them at 7-6, T-3rd in Patriot by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Siena",
-     "body": "Game 13: vs. Siena (10-3), Sun, Dec 20 at 12:00 PM ET, Cotterell Court.",
+     "title": "Up next: at Clemson",
+     "body": "Game 14: at Clemson (6-7), Tue, Dec 22 at 2:00 PM ET, Littlejohn Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -78,6 +78,13 @@
    "me": false
   },
   {
+   "team": "Colgate Raiders",
+   "abbr": "COLG",
+   "w": 7,
+   "l": 6,
+   "me": true
+  },
+  {
    "team": "Navy Midshipmen",
    "abbr": "NAVY",
    "w": 7,
@@ -85,17 +92,10 @@
    "me": false
   },
   {
-   "team": "Colgate Raiders",
-   "abbr": "COLG",
-   "w": 6,
-   "l": 6,
-   "me": true
-  },
-  {
    "team": "Army Black Knights",
    "abbr": "ARMY",
    "w": 6,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
@@ -255,8 +255,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "102-82"
   },
   {
    "wk": "14",
@@ -265,7 +265,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -419,31 +420,31 @@
   }
  ],
  "scouting": {
-  "title": "Siena Saints",
+  "title": "Clemson Tigers",
   "facts": [
    [
     "Game",
-    "Sun, Dec 20 · 12:00 PM ET · Cotterell Court"
+    "Tue, Dec 22 · 2:00 PM ET · Littlejohn Coliseum"
    ],
    [
     "Record",
-    "10-3 · T-1st in Metro (2-0 conference)"
+    "6-7 · T-2nd in ACC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 78-77 at Monmouth"
+    "L 50-63 vs. Cincinnati"
    ],
    [
     "Streak",
-    "W5"
+    "L1"
    ],
    [
     "Offense",
-    "87.5 points per game (25th of 365)"
+    "69.8 points per game (306th of 365)"
    ],
    [
     "Defense",
-    "83.8 points allowed per game (352nd of 365)"
+    "68.2 points allowed per game (81st of 365)"
    ]
   ],
   "keys": [],
@@ -456,27 +457,27 @@
  },
  "teamStats": [
   {
-   "v": "70.8",
+   "v": "73.2",
    "k": "Points per game",
-   "rank": 296,
+   "rank": 267,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "849 points in 12 games"
+   "d": "951 points in 13 games"
   },
   {
-   "v": "67.6",
+   "v": "68.7",
    "k": "Points allowed per game",
-   "rank": 74,
+   "rank": 94,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "811 allowed"
+   "d": "893 allowed"
   },
   {
-   "v": "+38",
+   "v": "+58",
    "k": "Point differential",
-   "rank": 216,
+   "rank": 190,
    "of": 365,
    "tie": true,
    "lowIsGood": false

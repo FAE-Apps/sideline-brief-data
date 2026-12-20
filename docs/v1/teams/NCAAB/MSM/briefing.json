@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T01:27:57Z",
- "updatedLabel": "Sat, Dec 19, 2026 · 8:27 PM ET",
+ "updated": "2026-12-20T19:20:01Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 2:20 PM ET",
  "team": {
   "abbr": "MSM",
   "name": "Mount St. Mary's Mountaineers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-9",
+ "record": "4-9",
  "divisionPlace": "T-5th in Metro (1-1 conference)",
- "streak": "L3",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Central Penn",
-  "opponentRecord": null,
+  "week": "Game 14",
+  "opponent": "Marist",
+  "opponentRecord": "4-6",
   "home": true,
-  "kickoffISO": "2026-12-20T17:00:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "12:00 PM ET",
+  "kickoffISO": "2026-12-30T00:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "7:00 PM ET",
   "venue": "Knott Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 105-47 at Nebraska",
-     "body": "Mount St. Mary's lost to No. 21 Nebraska 105-47 on the road (Thu, Dec 17). That puts them at 3-9, T-5th in Metro (1-1 conference).",
+     "tag": "new",
+     "title": "Won 122-37 vs. Central Penn",
+     "body": "Mount St. Mary's beat Central Penn 122-37 at home (Sun, Dec 20). That puts them at 4-9, T-5th in Metro (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Central Penn",
-     "body": "Game 13: vs. Central Penn, Sun, Dec 20 at 12:00 PM ET, Knott Arena.",
+     "title": "Up next: vs. Marist",
+     "body": "Game 14: vs. Marist (4-6), Tue, Dec 29 at 7:00 PM ET, Knott Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Mount St. Mary's Welcomes Central Penn to Knott Arena on Sunday",
      "body": "MOUNT ST. MARY'S (3-9) vs. CENTRAL PENN COLLEGE (0-10)",
@@ -351,8 +351,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "122-37"
   },
   {
    "wk": "14",
@@ -361,7 +361,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -516,30 +517,65 @@
    "time": "2:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Marist Red Foxes",
+  "facts": [
+   [
+    "Game",
+    "Tue, Dec 29 · 7:00 PM ET · Knott Arena"
+   ],
+   [
+    "Record",
+    "4-6 · T-10th in Metro (0-2 conference)"
+   ],
+   [
+    "Last game",
+    "W 77-49 vs. SUNY-Oneonta"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "63.0 points per game (355th of 365)"
+   ],
+   [
+    "Defense",
+    "64.6 points allowed per game (34th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "61.8",
+   "v": "66.4",
    "k": "Points per game",
-   "rank": 358,
+   "rank": 334,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "741 points in 12 games"
+   "d": "863 points in 13 games"
   },
   {
-   "v": "78.4",
+   "v": "75.2",
    "k": "Points allowed per game",
-   "rank": 303,
+   "rank": 248,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "941 allowed"
+   "d": "978 allowed"
   },
   {
-   "v": "-200",
+   "v": "-115",
    "k": "Point differential",
-   "rank": 353,
+   "rank": 337,
    "of": 365,
    "tie": false,
    "lowIsGood": false

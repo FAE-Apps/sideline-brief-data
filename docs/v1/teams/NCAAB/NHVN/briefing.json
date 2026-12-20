@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T07:30:45Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
+ "updated": "2026-12-20T19:20:01Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 2:20 PM ET",
  "team": {
   "abbr": "NHVN",
   "name": "New Haven Chargers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-7",
- "divisionPlace": "T-4th in NEC by overall record",
- "streak": "L2",
+ "record": "6-8",
+ "divisionPlace": "5th in NEC by overall record",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Boston College",
-  "opponentRecord": "9-3",
+  "week": "Game 15",
+  "opponent": "No. 21 Nebraska",
+  "opponentRecord": "11-1",
   "home": false,
-  "kickoffISO": "2026-12-20T17:00:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Conte Forum",
+  "kickoffISO": "2026-12-30T19:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Pinnacle Bank Arena",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 86-53 at Stony Brook",
-     "body": "New Haven lost to Stony Brook 86-53 on the road (Fri, Dec 18). That puts them at 6-7, T-4th in NEC by overall record.",
+     "title": "Lost 82-46 at Boston College",
+     "body": "New Haven lost to Boston College 82-46 on the road (Sun, Dec 20). That puts them at 6-8, 5th in NEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Boston College",
-     "body": "Game 14: at Boston College (9-3), Sun, Dec 20 at 12:00 PM ET, Conte Forum.",
+     "title": "Up next: at Nebraska",
+     "body": "Game 15: at No. 21 Nebraska (11-1), Wed, Dec 30 at 2:00 PM ET, Pinnacle Bank Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Boston College Tops New Haven on Sunday Afternoon",
+     "body": "CHESTNUT HILL, Mass. — New Haven (6-8) lost 82-46 to Boston College (10-3) on the road Sunday, as Kheni Briggs (Kennapolis, N.C./The Burlington School) finished with 16 points and the Chargers were outrebounded 43-13.",
+     "sources": [
+      {
+       "name": "New Haven athletics",
+       "url": "https://newhavenchargers.com/news/2026/12/20/mens-basketball-boston-college-tops-new-haven-on-sunday-afternoon.aspx"
+      }
+     ],
+     "image": "https://newhavenchargers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/20/recap.png",
+     "published": "2026-12-20T19:06:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -110,20 +124,6 @@
      ],
      "image": "https://newhavenchargers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/teshaun.jpg",
      "published": "2026-12-06T23:58:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Big Second Half Earns Columbia Win over New Haven",
-     "body": "WEST HAVEN, Conn. — New Haven Men's Basketball (5-5) fell at home to Columbia (7-3), 79-64, on Friday night at The Hazell Center despite 20 points from Teshaun Steele (Worcester, Mass./Darrow School) and a 34-24 halftime lead.",
-     "sources": [
-      {
-       "name": "New Haven athletics",
-       "url": "https://newhavenchargers.com/news/2026/12/4/mens-basketball-big-second-half-earns-columbia-win-over-new-haven.aspx"
-      }
-     ],
-     "image": "https://newhavenchargers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/teshaun.png",
-     "published": "2026-12-05T01:59:00Z"
     }
    ]
   }
@@ -163,7 +163,7 @@
    "team": "New Haven Chargers",
    "abbr": "NHVN",
    "w": 6,
-   "l": 7,
+   "l": 8,
    "me": true
   },
   {
@@ -333,8 +333,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 20",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "46-82"
   },
   {
    "wk": "15",
@@ -343,7 +343,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -480,31 +481,35 @@
   }
  ],
  "scouting": {
-  "title": "Boston College Eagles",
+  "title": "Nebraska Cornhuskers",
   "facts": [
    [
     "Game",
-    "Sun, Dec 20 · 12:00 PM ET · Conte Forum"
+    "Wed, Dec 30 · 2:00 PM ET · Pinnacle Bank Arena"
    ],
    [
     "Record",
-    "9-3 · T-2nd in ACC (0-0 conference)"
+    "11-1 · T-6th in Big Ten (1-1 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 21 in the AP Top 25"
    ],
    [
     "Last game",
-    "L 74-77 vs. George Washington"
+    "W 105-47 vs. Mount St. Mary's"
    ],
    [
     "Streak",
-    "L1"
+    "W4"
    ],
    [
     "Offense",
-    "72.8 points per game (272nd of 365)"
+    "88.2 points per game (23rd of 365)"
    ],
    [
     "Defense",
-    "62.2 points allowed per game (13th of 365)"
+    "66.6 points allowed per game (63rd of 365)"
    ]
   ],
   "keys": [],
@@ -517,27 +522,27 @@
  },
  "teamStats": [
   {
-   "v": "65.6",
+   "v": "64.2",
    "k": "Points per game",
-   "rank": 339,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "853 points in 13 games"
-  },
-  {
-   "v": "65.2",
-   "k": "Points allowed per game",
-   "rank": 44,
+   "rank": 348,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "847 allowed"
+   "lowIsGood": false,
+   "d": "899 points in 14 games"
   },
   {
-   "v": "+6",
+   "v": "66.4",
+   "k": "Points allowed per game",
+   "rank": 59,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "929 allowed"
+  },
+  {
+   "v": "-30",
    "k": "Point differential",
-   "rank": 248,
+   "rank": 280,
    "of": 365,
    "tie": true,
    "lowIsGood": false

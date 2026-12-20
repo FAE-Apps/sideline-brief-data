@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T07:30:45Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
+ "updated": "2026-12-20T19:20:01Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 2:20 PM ET",
  "team": {
   "abbr": "BC",
   "name": "Boston College Eagles",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-3",
+ "record": "10-3",
  "divisionPlace": "T-2nd in ACC (0-0 conference)",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "New Haven",
+  "week": "Game 14",
+  "opponent": "Stonehill",
   "opponentRecord": "6-7",
   "home": true,
-  "kickoffISO": "2026-12-20T17:00:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "12:00 PM ET",
+  "kickoffISO": "2026-12-23T00:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "7:00 PM ET",
   "venue": "Conte Forum",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 77-74 vs. George Washington",
-     "body": "Boston College lost to George Washington 77-74 at home (Sat, Dec 12). That puts them at 9-3, T-2nd in ACC (0-0 conference).",
+     "tag": "new",
+     "title": "Won 82-46 vs. New Haven",
+     "body": "Boston College beat New Haven 82-46 at home (Sun, Dec 20). That puts them at 10-3, T-2nd in ACC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. New Haven",
-     "body": "Game 13: vs. New Haven (6-7), Sun, Dec 20 at 12:00 PM ET, Conte Forum.",
+     "title": "Up next: vs. Stonehill",
+     "body": "Game 14: vs. Stonehill (6-7), Tue, Dec 22 at 7:00 PM ET, Conte Forum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Men's Basketball Welcomes New Haven to Conte Forum",
      "body": "Eagles to face the Chargers on Sunday at 12:00 p.m. on ACC Network Extra",
@@ -230,6 +230,13 @@
    "me": false
   },
   {
+   "team": "Boston College Eagles",
+   "abbr": "BC",
+   "w": 0,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "Notre Dame Fighting Irish",
    "abbr": "ND",
    "w": 0,
@@ -249,13 +256,6 @@
    "w": 0,
    "l": 0,
    "me": false
-  },
-  {
-   "team": "Boston College Eagles",
-   "abbr": "BC",
-   "w": 0,
-   "l": 0,
-   "me": true
   },
   {
    "team": "Stanford Cardinal",
@@ -428,8 +428,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "82-46"
   },
   {
    "wk": "14",
@@ -438,7 +438,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -604,31 +605,31 @@
   }
  ],
  "scouting": {
-  "title": "New Haven Chargers",
+  "title": "Stonehill Skyhawks",
   "facts": [
    [
     "Game",
-    "Sun, Dec 20 · 12:00 PM ET · Conte Forum"
+    "Tue, Dec 22 · 7:00 PM ET · Conte Forum"
    ],
    [
     "Record",
-    "6-7 · T-4th in NEC by overall record"
+    "6-7 · 4th in NEC by overall record"
    ],
    [
     "Last game",
-    "L 53-86 at Stony Brook"
+    "L 57-69 at Massachusetts"
    ],
    [
     "Streak",
-    "L2"
+    "L1"
    ],
    [
     "Offense",
-    "65.6 points per game (339th of 365)"
+    "70.6 points per game (300th of 365)"
    ],
    [
     "Defense",
-    "65.2 points allowed per game (44th of 365)"
+    "70.6 points allowed per game (150th of 365)"
    ]
   ],
   "keys": [],
@@ -641,27 +642,27 @@
  },
  "teamStats": [
   {
-   "v": "72.8",
+   "v": "73.5",
    "k": "Points per game",
-   "rank": 272,
+   "rank": 261,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "873 points in 12 games"
+   "d": "955 points in 13 games"
   },
   {
-   "v": "62.2",
+   "v": "61.0",
    "k": "Points allowed per game",
-   "rank": 13,
+   "rank": 6,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "747 allowed"
+   "d": "793 allowed"
   },
   {
-   "v": "+126",
+   "v": "+162",
    "k": "Point differential",
-   "rank": 108,
+   "rank": 71,
    "of": 365,
    "tie": true,
    "lowIsGood": false
