@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T18:56:59Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 1:56 PM ET",
+ "updated": "2026-12-20T21:52:29Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 4:52 PM ET",
  "team": {
   "abbr": "BAL",
   "name": "Baltimore Ravens",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "4-9",
- "divisionPlace": "4th in AFC North (5 games back)",
- "streak": "L8",
+ "record": "4-9-1",
+ "divisionPlace": "4th in AFC North (4.5 games back)",
+ "streak": "T1",
  "nextGame": {
-  "week": "Week 15",
-  "opponent": "Steelers",
-  "opponentRecord": "8-5",
-  "home": false,
-  "kickoffISO": "2026-12-20T18:00:00Z",
-  "dateLabel": "Sun, Dec 20",
+  "week": "Week 16",
+  "opponent": "Browns",
+  "opponentRecord": "8-6",
+  "home": true,
+  "kickoffISO": "2026-12-27T18:00:00Z",
+  "dateLabel": "Sun, Dec 27",
   "timeLabel": "1:00 PM ET",
-  "venue": "Acrisure Stadium",
-  "line": "PIT -2.5 · O/U 39.5",
-  "moneyline": "BAL +120 · PIT -142"
+  "venue": "M&T Bank Stadium",
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 33-32 vs. Buccaneers",
-     "body": "The Ravens lost to the Buccaneers 33-32 at home in Week 14 (Sun, Dec 13). That puts them at 4-9, 4th in AFC North (5 games back). Passing: Jacoby Brissett 19/28, 303 yds, 3 TD, 1 INT. Rushing: Justice Hill 4 car, 84 yds. Receiving: Zay Flowers 4 rec, 104 yds, 1 TD.",
+     "tag": "new",
+     "title": "Tied 13-13 at Steelers",
+     "body": "The Ravens tied the Steelers 13-13 on the road in Week 15 (Sun, Dec 20). That puts them at 4-9-1, 4th in AFC North (4.5 games back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202612130rav.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612200pit.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Steelers",
-     "body": "Week 15: at the Pittsburgh Steelers (8-5), Sun, Dec 20 at 1:00 PM ET, Acrisure Stadium. Line: PIT -2.5 · O/U 39.5.",
+     "title": "Up next: vs. Browns",
+     "body": "Week 16: vs. the Cleveland Browns (8-6), Sun, Dec 27 at 1:00 PM ET, M&T Bank Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -120,7 +120,7 @@
      "published": "2026-12-20T13:00:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Ravens Make Flurry of Roster Moves Before Facing Steelers",
      "body": "OLB Adisa Isaac and S Rayshawn Jenkins have been signed to the 53-man roster.",
@@ -315,19 +315,12 @@
    "note": "Week 15 report · practice: Full Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 15 injury report (via nflverse).",
+ "injuryNote": "From the official Week 15 injury report (via nflverse). The Week 16 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "Cincinnati Bengals",
    "abbr": "CIN",
    "w": 9,
-   "l": 4,
-   "me": false
-  },
-  {
-   "team": "Cleveland Browns",
-   "abbr": "CLE",
-   "w": 8,
    "l": 5,
    "me": false
   },
@@ -336,6 +329,14 @@
    "abbr": "PIT",
    "w": 8,
    "l": 5,
+   "me": false,
+   "t": 1
+  },
+  {
+   "team": "Cleveland Browns",
+   "abbr": "CLE",
+   "w": 8,
+   "l": 6,
    "me": false
   },
   {
@@ -343,7 +344,8 @@
    "abbr": "BAL",
    "w": 4,
    "l": 9,
-   "me": true
+   "me": true,
+   "t": 1
   }
  ],
  "playoffRace": {
@@ -372,22 +374,22 @@
    },
    {
     "seed": 3,
-    "team": "Cincinnati Bengals",
-    "abbr": "CIN",
-    "w": 9,
+    "team": "Jacksonville Jaguars",
+    "abbr": "JAX",
+    "w": 10,
     "l": 4,
     "divisionLeader": true,
-    "tied": true,
+    "tied": false,
     "me": false
    },
    {
     "seed": 4,
-    "team": "Jacksonville Jaguars",
-    "abbr": "JAX",
+    "team": "Cincinnati Bengals",
+    "abbr": "CIN",
     "w": 9,
-    "l": 4,
+    "l": 5,
     "divisionLeader": true,
-    "tied": true,
+    "tied": false,
     "me": false
    },
    {
@@ -402,22 +404,23 @@
    },
    {
     "seed": 6,
-    "team": "Cleveland Browns",
-    "abbr": "CLE",
-    "w": 8,
-    "l": 5,
-    "divisionLeader": false,
-    "tied": true,
-    "me": false
-   },
-   {
-    "seed": 7,
     "team": "Pittsburgh Steelers",
     "abbr": "PIT",
     "w": 8,
     "l": 5,
     "divisionLeader": false,
-    "tied": true,
+    "tied": false,
+    "me": false,
+    "t": 1
+   },
+   {
+    "seed": 7,
+    "team": "Cleveland Browns",
+    "abbr": "CLE",
+    "w": 8,
+    "l": 6,
+    "divisionLeader": false,
+    "tied": false,
     "me": false
    },
    {
@@ -432,22 +435,22 @@
    },
    {
     "seed": 9,
-    "team": "Houston Texans",
-    "abbr": "HOU",
-    "w": 5,
-    "l": 8,
-    "divisionLeader": false,
-    "tied": true,
-    "me": false
-   },
-   {
-    "seed": 10,
     "team": "Las Vegas Raiders",
     "abbr": "LV",
     "w": 5,
     "l": 8,
     "divisionLeader": false,
-    "tied": true,
+    "tied": false,
+    "me": false
+   },
+   {
+    "seed": 10,
+    "team": "Houston Texans",
+    "abbr": "HOU",
+    "w": 5,
+    "l": 9,
+    "divisionLeader": false,
+    "tied": false,
     "me": false
    },
    {
@@ -457,34 +460,35 @@
     "w": 4,
     "l": 9,
     "divisionLeader": false,
-    "tied": true,
-    "me": true
+    "tied": false,
+    "me": true,
+    "t": 1
    },
    {
     "seed": 12,
-    "team": "Indianapolis Colts",
-    "abbr": "IND",
-    "w": 4,
-    "l": 9,
-    "divisionLeader": false,
-    "tied": true,
-    "me": false
-   },
-   {
-    "seed": 13,
     "team": "New York Jets",
     "abbr": "NYJ",
     "w": 4,
     "l": 9,
     "divisionLeader": false,
-    "tied": true,
+    "tied": false,
+    "me": false
+   },
+   {
+    "seed": 13,
+    "team": "Indianapolis Colts",
+    "abbr": "IND",
+    "w": 4,
+    "l": 10,
+    "divisionLeader": false,
+    "tied": false,
     "me": false
    },
    {
     "seed": 14,
     "team": "Tennessee Titans",
     "abbr": "TEN",
-    "w": 2,
+    "w": 3,
     "l": 11,
     "divisionLeader": false,
     "tied": false,
@@ -505,7 +509,7 @@
     "team": "Miami Dolphins",
     "abbr": "MIA",
     "w": 1,
-    "l": 12,
+    "l": 13,
     "divisionLeader": false,
     "tied": false,
     "me": false
@@ -901,15 +905,16 @@
    "opp": "Pittsburgh Steelers",
    "home": false,
    "date": "Sun, Dec 20",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "T",
+   "score": "13-13"
   },
   {
    "wk": "16",
    "opp": "Cleveland Browns",
    "home": true,
    "date": "Sun, Dec 27",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -927,23 +932,19 @@
   }
  ],
  "scouting": {
-  "title": "Pittsburgh Steelers",
+  "title": "Cleveland Browns",
   "facts": [
    [
     "Game",
-    "Sun, Dec 20 · 1:00 PM ET · Acrisure Stadium"
+    "Sun, Dec 27 · 1:00 PM ET · M&T Bank Stadium"
    ],
    [
     "Record",
-    "8-5 · T-2nd in AFC North (1 game back)"
-   ],
-   [
-    "Line",
-    "PIT -2.5 · O/U 39.5 · BAL +120 · PIT -142"
+    "8-6 · 3rd in AFC North (1 game back)"
    ],
    [
     "Last game",
-    "L 9-27 at Jaguars"
+    "L 13-21 at Giants"
    ],
    [
     "Streak",
@@ -951,15 +952,15 @@
    ],
    [
     "Offense",
-    "20.2 points per game (25th of 32)"
+    "19.1 points per game (27th of 32)"
    ],
    [
     "Defense",
-    "18.7 points allowed per game (5th of 32)"
+    "20.0 points allowed per game (8th of 32)"
    ],
    [
     "Injuries",
-    "Week 15: 3 ruled out (Sean Murphy-Bunting, Jack Sawyer, Donte Kent)"
+    "Week 15: 2 ruled out (Mike Hall Jr., Quinshon Judkins)"
    ]
   ],
   "keys": [],
@@ -969,29 +970,29 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Pittsburgh Steelers official site",
-    "url": "https://www.steelers.com"
+    "name": "Cleveland Browns official site",
+    "url": "https://www.clevelandbrowns.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "22.8",
+   "v": "22.1",
    "k": "Points per game",
-   "rank": 15,
+   "rank": 20,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "297 points in 13 games"
+   "d": "310 points in 14 games"
   },
   {
-   "v": "27.2",
+   "v": "26.1",
    "k": "Points allowed per game",
-   "rank": 26,
+   "rank": 23,
    "of": 32,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "353 allowed"
+   "d": "366 allowed"
   },
   {
    "v": "-56",
