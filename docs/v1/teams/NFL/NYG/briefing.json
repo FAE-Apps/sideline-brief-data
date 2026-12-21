@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T00:02:00Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 7:02 PM ET",
+ "updated": "2026-12-21T00:32:00Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 7:32 PM ET",
  "team": {
   "abbr": "NYG",
   "name": "New York Giants",
@@ -22,8 +22,8 @@
   "dateLabel": "Mon, Dec 28",
   "timeLabel": "8:15 PM ET",
   "venue": "Ford Field",
-  "line": null,
-  "moneyline": null
+  "line": "DET -6.5 · O/U 49.5",
+  "moneyline": "NYG +238 · DET -292"
  },
  "briefing": [
   {
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: at Lions",
-     "body": "Week 16: at the Detroit Lions (10-3), Mon, Dec 28 at 8:15 PM ET, Ford Field.",
+     "body": "Week 16: at the Detroit Lions (10-3), Mon, Dec 28 at 8:15 PM ET, Ford Field. Line: DET -6.5 · O/U 49.5.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -136,6 +136,20 @@
     {
      "tag": "new",
      "kind": "article",
+     "title": "Presser Points: Postgame quotes and takeaways from Coach John Harbaugh",
+     "body": "Everything you need to know from coach John Harbaugh’s postgame press conference.",
+     "sources": [
+      {
+       "name": "New York Giants official site",
+       "url": "https://www.giants.com/news/presser-points-postgame-quotes-and-takeaways-from-coach-john-harbaugh"
+      }
+     ],
+     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/giants/rcrwyl1qkoquqhclstkx.jpg",
+     "published": "2026-12-20T21:45:00Z"
+    },
+    {
+     "tag": "new",
+     "kind": "article",
      "title": "📸 Victory in Photos: Giants beat the Browns",
      "body": "View photos from the Week 15 matchup between the New York Giants and Cleveland Browns.",
      "sources": [
@@ -146,20 +160,6 @@
      ],
      "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/giants/r2ietrncikk8u9bmqx5a.jpg",
      "published": "2026-12-20T21:40:00Z"
-    },
-    {
-     "tag": "new",
-     "kind": "article",
-     "title": "🎥 Highlights: New York Giants 21, Cleveland Browns 13",
-     "body": "Watch the top plays from the New York Giants' Week 15 matchup against the Cleveland Browns.",
-     "sources": [
-      {
-       "name": "New York Giants official site",
-       "url": "https://www.giants.com/video/highlights-new-york-giants-21-cleveland-browns-13"
-      }
-     ],
-     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/giants/q3u2b6tcorit78tltslf.jpg",
-     "published": "2026-12-20T21:35:00Z"
     },
     {
      "tag": "new",
@@ -313,7 +313,7 @@
    "team": "Dallas Cowboys",
    "abbr": "DAL",
    "w": 5,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
@@ -406,17 +406,17 @@
     "w": 8,
     "l": 6,
     "divisionLeader": false,
-    "tied": false,
+    "tied": true,
     "me": false
    },
    {
     "seed": 9,
     "team": "Los Angeles Rams",
     "abbr": "LAR",
-    "w": 7,
+    "w": 8,
     "l": 6,
     "divisionLeader": false,
-    "tied": false,
+    "tied": true,
     "me": false
    },
    {
@@ -435,9 +435,9 @@
     "team": "Dallas Cowboys",
     "abbr": "DAL",
     "w": 5,
-    "l": 8,
+    "l": 9,
     "divisionLeader": false,
-    "tied": false,
+    "tied": true,
     "me": false
    },
    {
@@ -447,7 +447,7 @@
     "w": 5,
     "l": 9,
     "divisionLeader": false,
-    "tied": false,
+    "tied": true,
     "me": false
    },
    {
@@ -455,9 +455,9 @@
     "team": "Arizona Cardinals",
     "abbr": "ARI",
     "w": 4,
-    "l": 9,
+    "l": 10,
     "divisionLeader": false,
-    "tied": false,
+    "tied": true,
     "me": false
    },
    {
@@ -927,6 +927,10 @@
    [
     "Record",
     "10-3 · T-2nd in NFC North (0.5 games back)"
+   ],
+   [
+    "Line",
+    "DET -6.5 · O/U 49.5 · NYG +238 · DET -292"
    ],
    [
     "Last game",

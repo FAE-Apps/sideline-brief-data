@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T00:02:00Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 7:02 PM ET",
+ "updated": "2026-12-21T00:32:00Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 7:32 PM ET",
  "team": {
   "abbr": "JAX",
   "name": "Jacksonville Jaguars",
@@ -16,14 +16,14 @@
  "nextGame": {
   "week": "Week 16",
   "opponent": "Cowboys",
-  "opponentRecord": "5-8",
+  "opponentRecord": "5-9",
   "home": false,
   "kickoffISO": "2026-12-28T01:20:00Z",
   "dateLabel": "Sun, Dec 27",
   "timeLabel": "8:20 PM ET",
   "venue": "AT&T Stadium",
-  "line": null,
-  "moneyline": null
+  "line": "JAX -3.5 · O/U 53.5",
+  "moneyline": "JAX -189 · DAL +159"
  },
  "briefing": [
   {
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: at Cowboys",
-     "body": "Week 16: at the Dallas Cowboys (5-8), Sun, Dec 27 at 8:20 PM ET, AT&T Stadium.",
+     "body": "Week 16: at the Dallas Cowboys (5-9), Sun, Dec 27 at 8:20 PM ET, AT&T Stadium. Line: JAX -3.5 · O/U 53.5.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -424,11 +424,21 @@
     "w": 5,
     "l": 9,
     "divisionLeader": false,
-    "tied": false,
+    "tied": true,
     "me": false
    },
    {
     "seed": 11,
+    "team": "New York Jets",
+    "abbr": "NYJ",
+    "w": 5,
+    "l": 9,
+    "divisionLeader": false,
+    "tied": true,
+    "me": false
+   },
+   {
+    "seed": 12,
     "team": "Baltimore Ravens",
     "abbr": "BAL",
     "w": 4,
@@ -437,16 +447,6 @@
     "tied": false,
     "me": false,
     "t": 1
-   },
-   {
-    "seed": 12,
-    "team": "New York Jets",
-    "abbr": "NYJ",
-    "w": 4,
-    "l": 9,
-    "divisionLeader": false,
-    "tied": false,
-    "me": false
    },
    {
     "seed": 13,
@@ -914,19 +914,23 @@
    ],
    [
     "Record",
-    "5-8 · 3rd in NFC East (3 games back)"
+    "5-9 · 3rd in NFC East (3.5 games back)"
+   ],
+   [
+    "Line",
+    "JAX -3.5 · O/U 53.5 · JAX -189 · DAL +159"
    ],
    [
     "Last game",
-    "L 10-36 at Seahawks"
+    "L 23-30 at Rams"
    ],
    [
     "Streak",
-    "L2"
+    "L3"
    ],
    [
     "Offense",
-    "29.6 points per game (3rd of 32)"
+    "29.1 points per game (3rd of 32)"
    ],
    [
     "Defense",

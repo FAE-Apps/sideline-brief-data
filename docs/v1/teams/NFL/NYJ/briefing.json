@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T22:32:01Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 5:32 PM ET",
+ "updated": "2026-12-21T00:32:00Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 7:32 PM ET",
  "team": {
   "abbr": "NYJ",
   "name": "New York Jets",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "4-9",
- "divisionPlace": "3rd in AFC East (7.5 games back)",
- "streak": "L1",
+ "record": "5-9",
+ "divisionPlace": "3rd in AFC East (7 games back)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Week 15",
-  "opponent": "Cardinals",
-  "opponentRecord": "4-9",
-  "home": false,
-  "kickoffISO": "2026-12-20T21:05:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "4:05 PM ET",
-  "venue": "State Farm Stadium",
-  "line": "NYJ -4.5 · O/U 43.5",
-  "moneyline": "NYJ -220 · ARI +183"
+  "week": "Week 16",
+  "opponent": "Patriots",
+  "opponentRecord": "7-6",
+  "home": true,
+  "kickoffISO": "2026-12-27T18:00:00Z",
+  "dateLabel": "Sun, Dec 27",
+  "timeLabel": "1:00 PM ET",
+  "venue": "MetLife Stadium",
+  "line": "NYJ -3 · O/U 40.5",
+  "moneyline": "NE +129 · NYJ -152"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 24-22 vs. Broncos",
-     "body": "The Jets lost to the Broncos 24-22 at home in Week 14 (Sun, Dec 13). That puts them at 4-9, 3rd in AFC East (7.5 games back). Passing: Geno Smith 20/39, 171 yds, 1 TD. Rushing: Braelon Allen 16 car, 62 yds. Receiving: Mason Taylor 4 rec, 54 yds.",
+     "tag": "new",
+     "title": "Won 35-14 at Cardinals",
+     "body": "The Jets beat the Cardinals 35-14 on the road in Week 15 (Sun, Dec 20). That puts them at 5-9, 3rd in AFC East (7 games back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202612130nyj.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612200crd.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Cardinals",
-     "body": "Week 15: at the Arizona Cardinals (4-9), Sun, Dec 20 at 4:05 PM ET, State Farm Stadium. Line: NYJ -4.5 · O/U 43.5.",
+     "title": "Up next: vs. Patriots",
+     "body": "Week 16: vs. the New England Patriots (7-6), Sun, Dec 27 at 1:00 PM ET, MetLife Stadium. Line: NYJ -3 · O/U 40.5.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -283,7 +283,7 @@
    "note": "Week 15 report · practice: Full Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 15 injury report (via nflverse).",
+ "injuryNote": "From the official Week 15 injury report (via nflverse). The Week 16 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "Buffalo Bills",
@@ -302,7 +302,7 @@
   {
    "team": "New York Jets",
    "abbr": "NYJ",
-   "w": 4,
+   "w": 5,
    "l": 9,
    "me": true
   },
@@ -416,11 +416,21 @@
     "w": 5,
     "l": 9,
     "divisionLeader": false,
-    "tied": false,
+    "tied": true,
     "me": false
    },
    {
     "seed": 11,
+    "team": "New York Jets",
+    "abbr": "NYJ",
+    "w": 5,
+    "l": 9,
+    "divisionLeader": false,
+    "tied": true,
+    "me": true
+   },
+   {
+    "seed": 12,
     "team": "Baltimore Ravens",
     "abbr": "BAL",
     "w": 4,
@@ -429,16 +439,6 @@
     "tied": false,
     "me": false,
     "t": 1
-   },
-   {
-    "seed": 12,
-    "team": "New York Jets",
-    "abbr": "NYJ",
-    "w": 4,
-    "l": 9,
-    "divisionLeader": false,
-    "tied": false,
-    "me": true
    },
    {
     "seed": 13,
@@ -871,15 +871,16 @@
    "opp": "Arizona Cardinals",
    "home": false,
    "date": "Sun, Dec 20",
-   "time": "4:05 PM ET",
-   "next": true
+   "result": "W",
+   "score": "35-14"
   },
   {
    "wk": "16",
    "opp": "New England Patriots",
    "home": true,
    "date": "Sun, Dec 27",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -897,39 +898,39 @@
   }
  ],
  "scouting": {
-  "title": "Arizona Cardinals",
+  "title": "New England Patriots",
   "facts": [
    [
     "Game",
-    "Sun, Dec 20 · 4:05 PM ET · State Farm Stadium"
+    "Sun, Dec 27 · 1:00 PM ET · MetLife Stadium"
    ],
    [
     "Record",
-    "4-9 · 4th in NFC West (8.5 games back)"
+    "7-6 · 2nd in AFC East (4.5 games back)"
    ],
    [
     "Line",
-    "NYJ -4.5 · O/U 43.5 · NYJ -220 · ARI +183"
+    "NYJ -3 · O/U 40.5 · NE +129 · NYJ -152"
    ],
    [
     "Last game",
-    "W 39-38 vs. Eagles"
+    "L 9-10 vs. Vikings"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "19.0 points per game (28th of 32)"
+    "22.4 points per game (18th of 32)"
    ],
    [
     "Defense",
-    "29.8 points allowed per game (32nd of 32)"
+    "22.0 points allowed per game (12th of 32)"
    ],
    [
     "Injuries",
-    "Week 15: 0 ruled out"
+    "Week 15: 2 ruled out (Drake Maye, Caleb Lomu)"
    ]
   ],
   "keys": [],
@@ -939,32 +940,32 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Arizona Cardinals official site",
-    "url": "https://www.azcardinals.com"
+    "name": "New England Patriots official site",
+    "url": "https://www.patriots.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "20.5",
+   "v": "21.5",
    "k": "Points per game",
-   "rank": 23,
+   "rank": 22,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "266 points in 13 games"
+   "d": "301 points in 14 games"
   },
   {
-   "v": "24.2",
+   "v": "23.4",
    "k": "Points allowed per game",
-   "rank": 20,
+   "rank": 18,
    "of": 32,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "314 allowed"
+   "d": "328 allowed"
   },
   {
-   "v": "-48",
+   "v": "-27",
    "k": "Point differential",
    "rank": 22,
    "of": 32,
