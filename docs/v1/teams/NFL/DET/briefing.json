@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T03:47:50Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 10:47 PM ET",
+ "updated": "2026-12-21T04:32:01Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 11:32 PM ET",
  "team": {
   "abbr": "DET",
   "name": "Detroit Lions",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "10-3",
- "divisionPlace": "T-2nd in NFC North (0.5 games back)",
- "streak": "W2",
+ "record": "11-3",
+ "divisionPlace": "T-1st in NFC North",
+ "streak": "W3",
  "nextGame": {
-  "week": "Week 15",
-  "opponent": "Vikings",
-  "opponentRecord": "10-3",
-  "home": false,
-  "kickoffISO": "2026-12-21T01:20:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "8:20 PM ET",
-  "venue": "U.S. Bank Stadium",
-  "line": "MIN -3.5 · O/U 47.5",
-  "moneyline": "DET +163 · MIN -195"
+  "week": "Week 16",
+  "opponent": "Giants",
+  "opponentRecord": "8-5-1",
+  "home": true,
+  "kickoffISO": "2026-12-29T01:15:00Z",
+  "dateLabel": "Mon, Dec 28",
+  "timeLabel": "8:15 PM ET",
+  "venue": "Ford Field",
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 31-24 vs. Titans",
-     "body": "The Lions beat the Titans 31-24 at home in Week 14 (Sun, Dec 13). That puts them at 10-3, T-2nd in NFC North (0.5 games back). Passing: Jared Goff 24/33, 286 yds, 2 TD. Rushing: Isiah Pacheco 15 car, 57 yds. Receiving: Jameson Williams 6 rec, 132 yds, 1 TD.",
+     "tag": "new",
+     "title": "Won 27-24 at Vikings",
+     "body": "The Lions beat the Vikings 27-24 on the road in Week 15 (Sun, Dec 20). That puts them at 11-3, T-1st in NFC North.",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202612130det.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612200min.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Vikings",
-     "body": "Week 15: at the Minnesota Vikings (10-3), Sun, Dec 20 at 8:20 PM ET, U.S. Bank Stadium. Line: MIN -3.5 · O/U 47.5.",
+     "title": "Up next: vs. Giants",
+     "body": "Week 16: vs. the New York Giants (8-5-1), Mon, Dec 28 at 8:15 PM ET, Ford Field.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -197,6 +197,19 @@
     {
      "tag": "new",
      "kind": "link",
+     "title": "Lions, Vikings recap: Detroit’s defense comes up huge to make NFC North statement",
+     "body": "From Pride of Detroit, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Pride of Detroit",
+       "url": "https://www.prideofdetroit.com/detroit-lions-game-recaps/186002/detroit-lions-minnesota-vikings-live-score-updates-highlights-injury-news"
+      }
+     ],
+     "published": "2026-12-21T04:20:09Z"
+    },
+    {
+     "tag": "new",
+     "kind": "link",
      "title": "Amon-Ra St. Brown injury news: Lions WR ruled OUT with rib injury",
      "body": "From Pride of Detroit, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
      "sources": [
@@ -219,19 +232,6 @@
       }
      ],
      "published": "2026-12-21T02:31:59Z"
-    },
-    {
-     "tag": "new",
-     "kind": "link",
-     "title": "Detroit Lions vs. Minnesota Vikings live score updates, highlights, injury news",
-     "body": "From Pride of Detroit, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Pride of Detroit",
-       "url": "https://www.prideofdetroit.com/detroit-lions-game-recaps/186002/detroit-lions-minnesota-vikings-live-score-updates-highlights-injury-news"
-      }
-     ],
-     "published": "2026-12-21T01:05:00Z"
     },
     {
      "tag": "new",
@@ -331,7 +331,7 @@
    "note": "Week 15 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 15 injury report (via nflverse).",
+ "injuryNote": "From the official Week 15 injury report (via nflverse). The Week 16 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "Chicago Bears",
@@ -343,7 +343,7 @@
   {
    "team": "Detroit Lions",
    "abbr": "DET",
-   "w": 10,
+   "w": 11,
    "l": 3,
    "me": true
   },
@@ -351,7 +351,7 @@
    "team": "Minnesota Vikings",
    "abbr": "MIN",
    "w": 10,
-   "l": 3,
+   "l": 4,
    "me": false
   },
   {
@@ -383,7 +383,7 @@
     "w": 11,
     "l": 3,
     "divisionLeader": true,
-    "tied": false,
+    "tied": true,
     "me": false
    },
    {
@@ -411,7 +411,7 @@
     "seed": 5,
     "team": "Detroit Lions",
     "abbr": "DET",
-    "w": 10,
+    "w": 11,
     "l": 3,
     "divisionLeader": false,
     "tied": true,
@@ -422,9 +422,9 @@
     "team": "Minnesota Vikings",
     "abbr": "MIN",
     "w": 10,
-    "l": 3,
+    "l": 4,
     "divisionLeader": false,
-    "tied": true,
+    "tied": false,
     "me": false
    },
    {
@@ -919,15 +919,16 @@
    "opp": "Minnesota Vikings",
    "home": false,
    "date": "Sun, Dec 20",
-   "time": "8:20 PM ET",
-   "next": true
+   "result": "W",
+   "score": "27-24"
   },
   {
    "wk": "16",
    "opp": "New York Giants",
    "home": true,
    "date": "Mon, Dec 28",
-   "time": "8:15 PM ET"
+   "time": "8:15 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -945,39 +946,35 @@
   }
  ],
  "scouting": {
-  "title": "Minnesota Vikings",
+  "title": "New York Giants",
   "facts": [
    [
     "Game",
-    "Sun, Dec 20 · 8:20 PM ET · U.S. Bank Stadium"
+    "Mon, Dec 28 · 8:15 PM ET · Ford Field"
    ],
    [
     "Record",
-    "10-3 · T-2nd in NFC North (0.5 games back)"
-   ],
-   [
-    "Line",
-    "MIN -3.5 · O/U 47.5 · DET +163 · MIN -195"
+    "8-5-1 · 1st in NFC East (leads by 2 games)"
    ],
    [
     "Last game",
-    "W 10-9 at Patriots"
+    "W 21-13 vs. Browns"
    ],
    [
     "Streak",
-    "W3"
+    "W1"
    ],
    [
     "Offense",
-    "19.5 points per game (26th of 32)"
+    "22.4 points per game (17th of 32)"
    ],
    [
     "Defense",
-    "15.5 points allowed per game (1st of 32)"
+    "23.4 points allowed per game (18th of 32)"
    ],
    [
     "Injuries",
-    "Week 15: 0 ruled out"
+    "Week 15: 2 ruled out (Darnell Mooney, Francis Mauigoa)"
    ]
   ],
   "keys": [],
@@ -987,32 +984,32 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Minnesota Vikings official site",
-    "url": "https://www.vikings.com"
+    "name": "New York Giants official site",
+    "url": "https://www.giants.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "28.8",
+   "v": "28.6",
    "k": "Points per game",
    "rank": 5,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "374 points in 13 games"
+   "d": "401 points in 14 games"
   },
   {
-   "v": "22.7",
+   "v": "22.8",
    "k": "Points allowed per game",
    "rank": 16,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "295 allowed"
+   "d": "319 allowed"
   },
   {
-   "v": "+79",
+   "v": "+82",
    "k": "Point differential",
    "rank": 7,
    "of": 32,
