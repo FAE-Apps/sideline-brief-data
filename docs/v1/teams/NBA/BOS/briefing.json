@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T01:58:21Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
+ "updated": "2026-12-21T07:57:31Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 2:57 AM ET",
  "team": {
   "abbr": "BOS",
   "name": "Boston Celtics",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "21-8",
+ "record": "22-8",
  "divisionPlace": "1st in the Eastern Conference",
- "streak": "W9",
+ "streak": "W10",
  "nextGame": {
-  "week": "Game 30",
-  "opponent": "Pistons",
-  "opponentRecord": "16-11",
+  "week": "Game 31",
+  "opponent": "Trail Blazers",
+  "opponentRecord": "17-11",
   "home": true,
-  "kickoffISO": "2026-12-21T01:00:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2026-12-24T00:30:00Z",
+  "dateLabel": "Wed, Dec 23",
+  "timeLabel": "7:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 144-129 vs. Jazz",
-     "body": "The Celtics beat the Jazz 144-129 at home (Fri, Dec 18). They are 21-8, 1st in the Eastern Conference.",
+     "tag": "new",
+     "title": "Won 118-115 vs. Pistons",
+     "body": "The Celtics beat the Pistons 118-115 at home (Sun, Dec 20). They are 22-8, 1st in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Pistons",
-     "body": "Game 30: vs. the Pistons (16-11), Sun, Dec 20 at 8:00 PM ET.",
+     "title": "Up next: vs. Trail Blazers",
+     "body": "Game 31: vs. the Trail Blazers (17-11), Wed, Dec 23 at 7:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "new",
+     "kind": "link",
+     "title": "Jayson Tatum’s heroics takes down scrappy Pistons, Celtics win 118-115",
+     "body": "From CelticsBlog, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "CelticsBlog",
+       "url": "https://www.celticsblog.com/celtics-scores-results/152925/jayson-tatums-heroics-takes-down-scrappy-pistons-celtics-win-118-115"
+      }
+     ],
+     "published": "2026-12-21T03:41:18Z"
+    },
     {
      "tag": "new",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-20T20:19:09Z"
-    },
-    {
-     "tag": "new",
-     "kind": "link",
-     "title": "Celtics get good injury report news before Pistons game",
-     "body": "From CelticsBlog, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "CelticsBlog",
-       "url": "https://www.celticsblog.com/boston-celtics-news/152857/celtics-pistons-neemias-queta-injury-report-news"
-      }
-     ],
-     "published": "2026-12-20T18:49:06Z"
     }
    ]
   }
@@ -116,7 +116,7 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 21,
+   "w": 22,
    "l": 8,
    "me": true
   },
@@ -138,14 +138,14 @@
    "team": "Atlanta Hawks",
    "abbr": "ATL",
    "w": 17,
-   "l": 10,
+   "l": 11,
    "me": false
   },
   {
    "team": "Detroit Pistons",
    "abbr": "DET",
    "w": 16,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
@@ -170,6 +170,13 @@
    "me": false
   },
   {
+   "team": "Indiana Pacers",
+   "abbr": "IND",
+   "w": 12,
+   "l": 16,
+   "me": false
+  },
+  {
    "team": "Toronto Raptors",
    "abbr": "TOR",
    "w": 12,
@@ -181,13 +188,6 @@
    "abbr": "CLE",
    "w": 12,
    "l": 17,
-   "me": false
-  },
-  {
-   "team": "Indiana Pacers",
-   "abbr": "IND",
-   "w": 11,
-   "l": 16,
    "me": false
   },
   {
@@ -215,7 +215,7 @@
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 24,
+   "l": 25,
    "me": false
   }
  ],
@@ -517,8 +517,8 @@
    "label": "Gm 30",
    "labelSpoken": "Game 30",
    "date": "Sun, Dec 20",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "118-115"
   },
   {
    "wk": "31",
@@ -527,7 +527,8 @@
    "label": "Gm 31",
    "labelSpoken": "Game 31",
    "date": "Wed, Dec 23",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "32",
@@ -999,31 +1000,31 @@
   }
  ],
  "scouting": {
-  "title": "Detroit Pistons",
+  "title": "Portland Trail Blazers",
   "facts": [
    [
     "Game",
-    "Sun, Dec 20 · 8:00 PM ET"
+    "Wed, Dec 23 · 7:30 PM ET"
    ],
    [
     "Record",
-    "16-11 · 5th in the Eastern Conference"
+    "17-11 · 6th in the Western Conference"
    ],
    [
     "Last game",
-    "W 118-109 vs. Cavaliers"
+    "W 119-108 at Hornets"
    ],
    [
     "Streak",
-    "W1"
+    "W2"
    ],
    [
     "Offense",
-    "110.9 points per game (21st of 30)"
+    "113.8 points per game (11th of 30)"
    ],
    [
     "Defense",
-    "106.9 points allowed per game (4th of 30)"
+    "110.4 points allowed per game (10th of 30)"
    ]
   ],
   "keys": [],
@@ -1036,27 +1037,27 @@
  },
  "teamStats": [
   {
-   "v": "113.0",
+   "v": "113.2",
    "k": "Points per game",
    "rank": 17,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3277 points in 29 games"
+   "d": "3395 points in 30 games"
   },
   {
-   "v": "103.4",
+   "v": "103.8",
    "k": "Points allowed per game",
    "rank": 1,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3000 allowed"
+   "d": "3115 allowed"
   },
   {
-   "v": "+277",
+   "v": "+280",
    "k": "Point differential",
-   "rank": 1,
+   "rank": 2,
    "of": 30,
    "tie": false,
    "lowIsGood": false

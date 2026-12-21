@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T01:58:21Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
+ "updated": "2026-12-21T07:57:31Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 2:57 AM ET",
  "team": {
   "abbr": "ASU",
   "name": "Arizona State Sun Devils",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-3",
- "divisionPlace": "T-11th in Big 12 by overall record",
- "streak": "L1",
+ "record": "9-3",
+ "divisionPlace": "T-10th in Big 12 by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "San Diego",
-  "opponentRecord": "9-3",
+  "week": "Game 13",
+  "opponent": "Idaho",
+  "opponentRecord": "6-7",
   "home": true,
-  "kickoffISO": "2026-12-21T00:00:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-24T01:00:00Z",
+  "dateLabel": "Wed, Dec 23",
+  "timeLabel": "8:00 PM ET",
   "venue": "Desert Financial Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 83-81 at Oregon State",
-     "body": "Arizona State lost to Oregon State 83-81 on the road (Mon, Dec 14). That puts them at 8-3, T-11th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Won 78-59 vs. San Diego",
+     "body": "Arizona State beat San Diego 78-59 at home (Sun, Dec 20). That puts them at 9-3, T-10th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. San Diego",
-     "body": "Game 12: vs. San Diego (9-3), Sun, Dec 20 at 7:00 PM ET, Desert Financial Arena.",
+     "title": "Up next: vs. Idaho",
+     "body": "Game 13: vs. Idaho (6-7), Wed, Dec 23 at 8:00 PM ET, Desert Financial Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -129,7 +129,7 @@
   {
    "team": "Arizona State Sun Devils",
    "abbr": "ASU",
-   "w": 8,
+   "w": 9,
    "l": 3,
    "me": true
   },
@@ -287,8 +287,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 20",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "78-59"
   },
   {
    "wk": "13",
@@ -297,7 +297,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 23",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -471,19 +472,19 @@
   }
  ],
  "scouting": {
-  "title": "San Diego Toreros",
+  "title": "Idaho Vandals",
   "facts": [
    [
     "Game",
-    "Sun, Dec 20 · 7:00 PM ET · Desert Financial Arena"
+    "Wed, Dec 23 · 8:00 PM ET · Desert Financial Arena"
    ],
    [
     "Record",
-    "9-3 · 2nd in WCC by overall record"
+    "6-7 · T-8th in Big Sky (0-2 conference)"
    ],
    [
     "Last game",
-    "W 87-66 vs. Prairie View A&M"
+    "W 104-52 vs. Northwest Indian"
    ],
    [
     "Streak",
@@ -491,11 +492,11 @@
    ],
    [
     "Offense",
-    "75.8 points per game (205th of 365)"
+    "83.2 points per game (68th of 365)"
    ],
    [
     "Defense",
-    "68.1 points allowed per game (78th of 365)"
+    "72.5 points allowed per game (193rd of 365)"
    ]
   ],
   "keys": [],
@@ -508,27 +509,27 @@
  },
  "teamStats": [
   {
-   "v": "79.5",
+   "v": "79.4",
    "k": "Points per game",
-   "rank": 143,
+   "rank": 146,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "875 points in 11 games"
+   "d": "953 points in 12 games"
   },
   {
-   "v": "68.1",
+   "v": "67.3",
    "k": "Points allowed per game",
-   "rank": 79,
+   "rank": 72,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "749 allowed"
+   "d": "808 allowed"
   },
   {
-   "v": "+126",
+   "v": "+145",
    "k": "Point differential",
-   "rank": 114,
+   "rank": 97,
    "of": 365,
    "tie": false,
    "lowIsGood": false

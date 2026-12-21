@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T01:58:21Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
+ "updated": "2026-12-21T07:57:31Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 2:57 AM ET",
  "team": {
   "abbr": "HOW",
   "name": "Howard Bison",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
+ "record": "7-7",
  "divisionPlace": "1st in MEAC by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "UTEP",
-  "opponentRecord": "7-3",
-  "home": false,
-  "kickoffISO": "2026-12-21T02:00:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "9:00 PM ET",
+  "week": "Game 15",
+  "opponent": "Omaha",
+  "opponentRecord": "6-8",
+  "home": true,
+  "kickoffISO": "2026-12-22T00:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "7:00 PM ET",
   "venue": "Don Haskins Center",
-  "note": null
+  "note": "Neutral site"
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 82-56 vs. North Carolina A&T",
-     "body": "Howard beat North Carolina A&T 82-56 at home (Thu, Dec 17). That puts them at 7-6, 1st in MEAC by overall record.",
+     "tag": "new",
+     "title": "Lost 80-67 at UTEP",
+     "body": "Howard lost to UTEP 80-67 on the road (Sun, Dec 20). That puts them at 7-7, 1st in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at UTEP",
-     "body": "Game 14: at UTEP (7-3), Sun, Dec 20 at 9:00 PM ET, Don Haskins Center.",
+     "title": "Up next: vs. Omaha",
+     "body": "Game 15: vs. Omaha (6-8), Mon, Dec 21 at 7:00 PM ET, Don Haskins Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "UTEP Defeats Men’s Basketball in the Sun Bowl Invitational",
+     "body": "EL PASO, Texas (December 21, 2026) – Howard University men's basketball team fell to UTEP in the Sun Bowl Invitational, 80-67.",
+     "sources": [
+      {
+       "name": "Howard athletics",
+       "url": "https://hubison.com/news/2026/12/21/mens-basketball-utep-defeats-mens-basketball-in-the-sun-bowl-invitational.aspx"
+      }
+     ],
+     "image": "https://hubison.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/3M8A9863_9erL0.jpg",
+     "published": "2026-12-21T07:25:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -135,7 +149,7 @@
    "team": "Howard Bison",
    "abbr": "HOW",
    "w": 7,
-   "l": 6,
+   "l": 7,
    "me": true
   },
   {
@@ -326,162 +340,172 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 20",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "67-80"
   },
   {
    "wk": "15",
-   "opp": "Bowie State",
+   "opp": "Omaha",
    "home": true,
    "label": "Gm 15",
    "labelSpoken": "Game 15",
-   "date": "Thu, Dec 31"
+   "date": "Mon, Dec 21",
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
-   "opp": "South Carolina State",
+   "opp": "Bowie State",
    "home": true,
    "label": "Gm 16",
    "labelSpoken": "Game 16",
-   "date": "Sat, Jan 2"
+   "date": "Thu, Dec 31"
   },
   {
    "wk": "17",
-   "opp": "Maryland Eastern Shore",
+   "opp": "South Carolina State",
    "home": true,
    "label": "Gm 17",
    "labelSpoken": "Game 17",
-   "date": "Sat, Jan 9"
+   "date": "Sat, Jan 2"
   },
   {
    "wk": "18",
-   "opp": "Delaware State",
-   "home": false,
+   "opp": "Maryland Eastern Shore",
+   "home": true,
    "label": "Gm 18",
    "labelSpoken": "Game 18",
-   "date": "Mon, Jan 11"
+   "date": "Sat, Jan 9"
   },
   {
    "wk": "19",
-   "opp": "North Carolina Central",
-   "home": true,
+   "opp": "Delaware State",
+   "home": false,
    "label": "Gm 19",
    "labelSpoken": "Game 19",
-   "date": "Sat, Jan 16"
+   "date": "Mon, Jan 11"
   },
   {
    "wk": "20",
-   "opp": "Morgan State",
-   "home": false,
+   "opp": "North Carolina Central",
+   "home": true,
    "label": "Gm 20",
    "labelSpoken": "Game 20",
-   "date": "Sat, Jan 23"
+   "date": "Sat, Jan 16"
   },
   {
    "wk": "21",
-   "opp": "Coppin State",
-   "home": true,
+   "opp": "Morgan State",
+   "home": false,
    "label": "Gm 21",
    "labelSpoken": "Game 21",
+   "date": "Sat, Jan 23"
+  },
+  {
+   "wk": "22",
+   "opp": "Coppin State",
+   "home": true,
+   "label": "Gm 22",
+   "labelSpoken": "Game 22",
    "date": "Mon, Jan 25",
    "time": "7:00 PM ET"
   },
   {
-   "wk": "22",
+   "wk": "23",
    "opp": "Norfolk State",
    "home": false,
-   "label": "Gm 22",
-   "labelSpoken": "Game 22",
+   "label": "Gm 23",
+   "labelSpoken": "Game 23",
    "date": "Sat, Jan 30",
    "time": "4:30 PM ET"
   },
   {
-   "wk": "23",
-   "opp": "South Carolina State",
-   "home": false,
-   "label": "Gm 23",
-   "labelSpoken": "Game 23",
-   "date": "Sat, Feb 6"
-  },
-  {
    "wk": "24",
-   "opp": "Maryland Eastern Shore",
+   "opp": "South Carolina State",
    "home": false,
    "label": "Gm 24",
    "labelSpoken": "Game 24",
+   "date": "Sat, Feb 6"
+  },
+  {
+   "wk": "25",
+   "opp": "Maryland Eastern Shore",
+   "home": false,
+   "label": "Gm 25",
+   "labelSpoken": "Game 25",
    "date": "Sat, Feb 13",
    "time": "3:30 PM ET"
   },
   {
-   "wk": "25",
+   "wk": "26",
    "opp": "Delaware State",
    "home": true,
-   "label": "Gm 25",
-   "labelSpoken": "Game 25",
+   "label": "Gm 26",
+   "labelSpoken": "Game 26",
    "date": "Mon, Feb 15"
   },
   {
-   "wk": "26",
+   "wk": "27",
    "opp": "North Carolina Central",
    "home": false,
-   "label": "Gm 26",
-   "labelSpoken": "Game 26",
+   "label": "Gm 27",
+   "labelSpoken": "Game 27",
    "date": "Sat, Feb 20",
    "time": "5:00 PM ET"
   },
   {
-   "wk": "27",
+   "wk": "28",
    "opp": "Morgan State",
    "home": true,
-   "label": "Gm 27",
-   "labelSpoken": "Game 27",
+   "label": "Gm 28",
+   "labelSpoken": "Game 28",
    "date": "Sat, Feb 27"
   },
   {
-   "wk": "28",
+   "wk": "29",
    "opp": "Coppin State",
    "home": false,
-   "label": "Gm 28",
-   "labelSpoken": "Game 28",
+   "label": "Gm 29",
+   "labelSpoken": "Game 29",
    "date": "Mon, Mar 1",
    "time": "7:00 PM ET"
   },
   {
-   "wk": "29",
+   "wk": "30",
    "opp": "Norfolk State",
    "home": true,
-   "label": "Gm 29",
-   "labelSpoken": "Game 29",
+   "label": "Gm 30",
+   "labelSpoken": "Game 30",
    "date": "Thu, Mar 4",
    "time": "8:00 PM ET"
   }
  ],
  "scouting": {
-  "title": "UTEP Miners",
+  "title": "Omaha Mavericks",
   "facts": [
    [
     "Game",
-    "Sun, Dec 20 · 9:00 PM ET · Don Haskins Center"
+    "Mon, Dec 21 · 7:00 PM ET · Don Haskins Center"
    ],
    [
     "Record",
-    "7-3 · T-5th in Mountain West by overall record"
+    "6-8 · 7th in Summit by overall record"
    ],
    [
     "Last game",
-    "W 87-63 vs. UT Permian Basin"
+    "L 56-63 vs. Kent State"
    ],
    [
     "Streak",
-    "W1"
+    "L3"
    ],
    [
     "Offense",
-    "74.8 points per game (231st of 365)"
+    "68.9 points per game (317th of 365)"
    ],
    [
     "Defense",
-    "67.0 points allowed per game (65th of 365)"
+    "74.5 points allowed per game (234th of 365)"
    ]
   ],
   "keys": [],
@@ -494,29 +518,29 @@
  },
  "teamStats": [
   {
-   "v": "72.6",
+   "v": "72.2",
    "k": "Points per game",
-   "rank": 273,
+   "rank": 280,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "944 points in 13 games"
+   "d": "1011 points in 14 games"
   },
   {
-   "v": "70.9",
+   "v": "71.6",
    "k": "Points allowed per game",
-   "rank": 152,
+   "rank": 171,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "922 allowed"
+   "d": "1002 allowed"
   },
   {
-   "v": "+22",
+   "v": "+9",
    "k": "Point differential",
-   "rank": 229,
+   "rank": 239,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T01:58:21Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
+ "updated": "2026-12-21T07:57:31Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 2:57 AM ET",
  "team": {
   "abbr": "MIZ",
   "name": "Missouri Tigers",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-5",
+ "record": "7-6",
  "divisionPlace": "16th in SEC by overall record",
- "streak": "L4",
+ "streak": "L5",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "No. 1 Illinois",
-  "opponentRecord": "10-1",
+  "week": "Game 14",
+  "opponent": "Chicago State",
+  "opponentRecord": "4-10",
   "home": true,
-  "kickoffISO": "2026-12-21T00:30:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "7:30 PM ET",
-  "venue": "Enterprise Center",
-  "note": "Neutral site"
+  "kickoffISO": "2026-12-23T01:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Mizzou Arena",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 92-57 at Indiana",
-     "body": "Missouri lost to No. 13 Indiana 92-57 on the road (Fri, Dec 18). That puts them at 7-5, 16th in SEC by overall record.",
+     "tag": "new",
+     "title": "Lost 103-91 vs. Illinois",
+     "body": "Missouri lost to No. 1 Illinois 103-91 on a neutral site (Sun, Dec 20). That puts them at 7-6, 16th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Illinois",
-     "body": "Game 13: vs. No. 1 Illinois (10-1), Sun, Dec 20 at 7:30 PM ET, Enterprise Center.",
+     "title": "Up next: vs. Chicago State",
+     "body": "Game 14: vs. Chicago State (4-10), Tue, Dec 22 at 8:00 PM ET, Mizzou Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -165,7 +165,7 @@
    "team": "Missouri Tigers",
    "abbr": "MIZ",
    "w": 7,
-   "l": 5,
+   "l": 6,
    "me": true
   }
  ],
@@ -297,8 +297,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "91-103"
   },
   {
    "wk": "14",
@@ -307,7 +307,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -473,35 +474,31 @@
   }
  ],
  "scouting": {
-  "title": "Illinois Fighting Illini",
+  "title": "Chicago State Cougars",
   "facts": [
    [
     "Game",
-    "Sun, Dec 20 · 7:30 PM ET · Enterprise Center"
+    "Tue, Dec 22 · 8:00 PM ET · Mizzou Arena"
    ],
    [
     "Record",
-    "10-1 · T-1st in Big Ten (2-0 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 1 in the AP Top 25"
+    "4-10 · 7th in NEC by overall record"
    ],
    [
     "Last game",
-    "W 115-63 vs. Penn State"
+    "L 53-71 at South Dakota"
    ],
    [
     "Streak",
-    "W8"
+    "L2"
    ],
    [
     "Offense",
-    "106.9 points per game (1st of 365)"
+    "61.9 points per game (357th of 365)"
    ],
    [
     "Defense",
-    "71.1 points allowed per game (160th of 365)"
+    "77.2 points allowed per game (284th of 365)"
    ]
   ],
   "keys": [],
@@ -514,29 +511,29 @@
  },
  "teamStats": [
   {
-   "v": "82.1",
+   "v": "82.8",
    "k": "Points per game",
-   "rank": 96,
+   "rank": 80,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "985 points in 12 games"
+   "d": "1076 points in 13 games"
   },
   {
-   "v": "70.1",
+   "v": "72.6",
    "k": "Points allowed per game",
-   "rank": 134,
+   "rank": 196,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "841 allowed"
+   "d": "944 allowed"
   },
   {
-   "v": "+144",
+   "v": "+132",
    "k": "Point differential",
-   "rank": 97,
+   "rank": 107,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

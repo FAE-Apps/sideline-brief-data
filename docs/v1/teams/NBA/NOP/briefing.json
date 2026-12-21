@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T01:58:21Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
+ "updated": "2026-12-21T07:57:31Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 2:57 AM ET",
  "team": {
   "abbr": "NOP",
   "name": "New Orleans Pelicans",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "8-21",
+ "record": "8-22",
  "divisionPlace": "12th in the Western Conference",
- "streak": "L3",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 30",
-  "opponent": "Spurs",
-  "opponentRecord": "23-7",
+  "week": "Game 31",
+  "opponent": "Grizzlies",
+  "opponentRecord": "19-11",
   "home": true,
-  "kickoffISO": "2026-12-21T00:00:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-22T01:00:00Z",
+  "dateLabel": "Mon, Dec 21",
+  "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 123-112 vs. Kings",
-     "body": "The Pelicans lost to the Kings 123-112 at home (Fri, Dec 18). They are 8-21, 12th in the Western Conference.",
+     "tag": "new",
+     "title": "Lost 109-96 vs. Spurs",
+     "body": "The Pelicans lost to the Spurs 109-96 at home (Sun, Dec 20). They are 8-22, 12th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Spurs",
-     "body": "Game 30: vs. the Spurs (23-7), Sun, Dec 20 at 7:00 PM ET.",
+     "title": "Up next: vs. Grizzlies",
+     "body": "Game 31: vs. the Grizzlies (19-11), Mon, Dec 21 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -66,7 +66,7 @@
   {
    "team": "San Antonio Spurs",
    "abbr": "SAS",
-   "w": 23,
+   "w": 24,
    "l": 7,
    "me": false
   },
@@ -115,14 +115,14 @@
   {
    "team": "Golden State Warriors",
    "abbr": "GSW",
-   "w": 14,
+   "w": 15,
    "l": 13,
    "me": false
   },
   {
    "team": "Oklahoma City Thunder",
    "abbr": "OKC",
-   "w": 14,
+   "w": 15,
    "l": 13,
    "me": false
   },
@@ -137,7 +137,7 @@
    "team": "New Orleans Pelicans",
    "abbr": "NOP",
    "w": 8,
-   "l": 21,
+   "l": 22,
    "me": true
   },
   {
@@ -151,7 +151,7 @@
    "team": "LA Clippers",
    "abbr": "LAC",
    "w": 5,
-   "l": 21,
+   "l": 22,
    "me": false
   },
   {
@@ -460,8 +460,8 @@
    "label": "Gm 30",
    "labelSpoken": "Game 30",
    "date": "Sun, Dec 20",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "96-109"
   },
   {
    "wk": "31",
@@ -470,7 +470,8 @@
    "label": "Gm 31",
    "labelSpoken": "Game 31",
    "date": "Mon, Dec 21",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "32",
@@ -933,31 +934,31 @@
   }
  ],
  "scouting": {
-  "title": "San Antonio Spurs",
+  "title": "Memphis Grizzlies",
   "facts": [
    [
     "Game",
-    "Sun, Dec 20 · 7:00 PM ET"
+    "Mon, Dec 21 · 8:00 PM ET"
    ],
    [
     "Record",
-    "23-7 · 2nd in the Western Conference"
+    "19-11 · 5th in the Western Conference"
    ],
    [
     "Last game",
-    "L 107-111 vs. Bulls"
+    "L 96-105 vs. Suns"
    ],
    [
     "Streak",
-    "L1"
+    "L2"
    ],
    [
     "Offense",
-    "115.4 points per game (5th of 30)"
+    "115.1 points per game (8th of 30)"
    ],
    [
     "Defense",
-    "106.2 points allowed per game (2nd of 30)"
+    "109.5 points allowed per game (9th of 30)"
    ]
   ],
   "keys": [],
@@ -970,25 +971,25 @@
  },
  "teamStats": [
   {
-   "v": "114.2",
+   "v": "113.6",
    "k": "Points per game",
-   "rank": 10,
+   "rank": 14,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3311 points in 29 games"
+   "d": "3407 points in 30 games"
   },
   {
-   "v": "119.9",
+   "v": "119.5",
    "k": "Points allowed per game",
    "rank": 29,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3477 allowed"
+   "d": "3586 allowed"
   },
   {
-   "v": "-166",
+   "v": "-179",
    "k": "Point differential",
    "rank": 25,
    "of": 30,

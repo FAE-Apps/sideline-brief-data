@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T01:58:21Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
+ "updated": "2026-12-21T07:57:31Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 2:57 AM ET",
  "team": {
   "abbr": "ILL",
   "name": "Illinois Fighting Illini",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-1",
+ "record": "11-1",
  "divisionPlace": "T-1st in Big Ten (2-0 conference)",
- "streak": "W8",
+ "streak": "W9",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Missouri",
-  "opponentRecord": "7-5",
-  "home": false,
-  "kickoffISO": "2026-12-21T00:30:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "7:30 PM ET",
-  "venue": "Enterprise Center",
-  "note": "Neutral site"
+  "week": "Game 13",
+  "opponent": "Seattle U",
+  "opponentRecord": "10-3",
+  "home": true,
+  "kickoffISO": "2026-12-30T00:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "7:00 PM ET",
+  "venue": "State Farm Center",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 115-63 vs. Penn State",
-     "body": "Illinois beat Penn State 115-63 at home (Sat, Dec 12). That puts them at 10-1, T-1st in Big Ten (2-0 conference).",
+     "tag": "new",
+     "title": "Won 103-91 vs. Missouri",
+     "body": "Illinois beat Missouri 103-91 on a neutral site (Sun, Dec 20). That puts them at 11-1, T-1st in Big Ten (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Missouri",
-     "body": "Game 12: vs. Missouri (7-5), Sun, Dec 20 at 7:30 PM ET, Enterprise Center.",
+     "title": "Up next: vs. Seattle U",
+     "body": "Game 13: vs. Seattle U (10-3), Tue, Dec 29 at 7:00 PM ET, State Farm Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 1 in the AP Top 25",
-     "body": "Illinois is ranked No. 1 in the latest AP Top 25, at 10-1.",
+     "body": "Illinois is ranked No. 1 in the latest AP Top 25, at 11-1.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -71,6 +71,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "No. 1 Illinois Earns 103-91 Braggin' Rights Win over Missouri",
+     "body": "Fighting Illini earn fourth straight win over Missouri.",
+     "sources": [
+      {
+       "name": "Illinois athletics",
+       "url": "https://fightingillini.com/news/2026/12/20/mens-basketball-no-1-illinois-earns-103-91-braggin-rights-win-over-missouri"
+      }
+     ],
+     "image": "https://fightingillini.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/20/MBN00510_16x9.jpg",
+     "published": "2026-12-21T04:03:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -364,8 +378,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 20",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "103-91"
   },
   {
    "wk": "13",
@@ -374,7 +388,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -547,31 +562,31 @@
   }
  ],
  "scouting": {
-  "title": "Missouri Tigers",
+  "title": "Seattle U Redhawks",
   "facts": [
    [
     "Game",
-    "Sun, Dec 20 · 7:30 PM ET · Enterprise Center"
+    "Tue, Dec 29 · 7:00 PM ET · State Farm Center"
    ],
    [
     "Record",
-    "7-5 · 16th in SEC by overall record"
+    "10-3 · 1st in WCC by overall record"
    ],
    [
     "Last game",
-    "L 57-92 at Indiana"
+    "W 78-48 vs. Washington State"
    ],
    [
     "Streak",
-    "L4"
+    "W5"
    ],
    [
     "Offense",
-    "82.1 points per game (96th of 365)"
+    "78.7 points per game (157th of 365)"
    ],
    [
     "Defense",
-    "70.1 points allowed per game (134th of 365)"
+    "62.4 points allowed per game (14th of 365)"
    ]
   ],
   "keys": [],
@@ -584,25 +599,25 @@
  },
  "teamStats": [
   {
-   "v": "106.9",
+   "v": "106.6",
    "k": "Points per game",
    "rank": 1,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1176 points in 11 games"
+   "d": "1279 points in 12 games"
   },
   {
-   "v": "71.1",
+   "v": "72.8",
    "k": "Points allowed per game",
-   "rank": 160,
+   "rank": 201,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "782 allowed"
+   "d": "873 allowed"
   },
   {
-   "v": "+394",
+   "v": "+406",
    "k": "Point differential",
    "rank": 1,
    "of": 365,

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T01:58:21Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
+ "updated": "2026-12-21T07:57:31Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 2:57 AM ET",
  "team": {
   "abbr": "USD",
   "name": "San Diego Toreros",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-3",
- "divisionPlace": "2nd in WCC by overall record",
- "streak": "W1",
+ "record": "9-4",
+ "divisionPlace": "4th in WCC by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Arizona State",
-  "opponentRecord": "8-3",
-  "home": false,
-  "kickoffISO": "2026-12-21T00:00:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Desert Financial Arena",
+  "week": "Game 14",
+  "opponent": "Cal State Bakersfield",
+  "opponentRecord": "7-4",
+  "home": true,
+  "kickoffISO": "2026-12-22T21:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Jenny Craig Pavilion",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 87-66 vs. Prairie View A&M",
-     "body": "San Diego beat Prairie View A&M 87-66 at home (Fri, Dec 11). That puts them at 9-3, 2nd in WCC by overall record.",
+     "tag": "new",
+     "title": "Lost 78-59 at Arizona State",
+     "body": "San Diego lost to Arizona State 78-59 on the road (Sun, Dec 20). That puts them at 9-4, 4th in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Arizona State",
-     "body": "Game 13: at Arizona State (8-3), Sun, Dec 20 at 7:00 PM ET, Desert Financial Arena.",
+     "title": "Up next: vs. Cal State Bakersfield",
+     "body": "Game 14: vs. Cal State Bakersfield (7-4), Tue, Dec 22 at 4:00 PM ET, Jenny Craig Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Toreros Trade Leads Early, Fall 78-59 at Arizona State",
+     "body": "San Diego men's basketball went back and forth with Arizona State for most of the first half Sunday evening and was within seven midway through the second, but the Sun Devils pulled away for a 78-59 win at Desert Financial Arena. Davion Hill scored all 17 of his points before halftime to lead the Toreros.",
+     "sources": [
+      {
+       "name": "San Diego athletics",
+       "url": "https://usdtoreros.com/news/2026/12/20/mens-basketball-toreros-trade-leads-early-fall-78-59-at-arizona-state"
+      }
+     ],
+     "image": "https://usdtoreros.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/20/marqui_worthy_at_arizona_state_12_20_26_-_credit_cara_brown_usd_athletics.png",
+     "published": "2026-12-21T03:24:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://usdtoreros.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/marqui_worthy_pregame_vs._hawaii_-_12_1_26_-_credit_thomas_christensen.png",
      "published": "2026-12-04T20:55:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Toreros Rally Past Hawai'i, 69-68, for First 8-1 Start Since 1977-78",
-     "body": "Down five with 1:53 to play, San Diego men's basketball found one more answer for Hawai'i on Tuesday night. The Toreros scored seven of the game's last eight points, and Marqui Worthy Jr.'s three-point play with 11 seconds left put them ahead for good in a 69-68 win at the Jenny Craig Pavilion.",
-     "sources": [
-      {
-       "name": "San Diego athletics",
-       "url": "https://usdtoreros.com/news/2026/12/1/mens-basketball-toreros-rally-past-hawai-i-69-68-for-first-8-1-start-since-1977-78"
-      }
-     ],
-     "image": "https://usdtoreros.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/vs-hawaii_featured-image_12.1.26.png",
-     "published": "2026-12-02T05:54:00Z"
     }
    ]
   }
@@ -181,13 +181,6 @@
    "me": false
   },
   {
-   "team": "San Diego Toreros",
-   "abbr": "USD",
-   "w": 9,
-   "l": 3,
-   "me": true
-  },
-  {
    "team": "Saint Mary's Gaels",
    "abbr": "SMC",
    "w": 10,
@@ -200,6 +193,13 @@
    "w": 10,
    "l": 4,
    "me": false
+  },
+  {
+   "team": "San Diego Toreros",
+   "abbr": "USD",
+   "w": 9,
+   "l": 4,
+   "me": true
   },
   {
    "team": "Pacific Tigers",
@@ -372,8 +372,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "59-78"
   },
   {
    "wk": "14",
@@ -382,7 +382,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -517,31 +518,31 @@
   }
  ],
  "scouting": {
-  "title": "Arizona State Sun Devils",
+  "title": "Cal State Bakersfield Roadrunners",
   "facts": [
    [
     "Game",
-    "Sun, Dec 20 · 7:00 PM ET · Desert Financial Arena"
+    "Tue, Dec 22 · 4:00 PM ET · Jenny Craig Pavilion"
    ],
    [
     "Record",
-    "8-3 · T-11th in Big 12 by overall record"
+    "7-4 · T-5th in Big West (1-1 conference)"
    ],
    [
     "Last game",
-    "L 81-83 at Oregon State"
+    "W 73-59 at Loyola Marymount"
    ],
    [
     "Streak",
-    "L1"
+    "W2"
    ],
    [
     "Offense",
-    "79.5 points per game (143rd of 365)"
+    "80.7 points per game (125th of 365)"
    ],
    [
     "Defense",
-    "68.1 points allowed per game (79th of 365)"
+    "72.1 points allowed per game (183rd of 365)"
    ]
   ],
   "keys": [],
@@ -554,27 +555,27 @@
  },
  "teamStats": [
   {
-   "v": "75.8",
+   "v": "74.5",
    "k": "Points per game",
-   "rank": 205,
+   "rank": 237,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "910 points in 12 games"
+   "d": "969 points in 13 games"
   },
   {
-   "v": "68.1",
+   "v": "68.8",
    "k": "Points allowed per game",
-   "rank": 78,
+   "rank": 96,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "817 allowed"
+   "d": "895 allowed"
   },
   {
-   "v": "+93",
+   "v": "+74",
    "k": "Point differential",
-   "rank": 144,
+   "rank": 175,
    "of": 365,
    "tie": true,
    "lowIsGood": false
