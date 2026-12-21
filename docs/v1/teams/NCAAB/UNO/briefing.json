@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T01:58:21Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
+ "updated": "2026-12-21T19:24:34Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 2:24 PM ET",
  "team": {
   "abbr": "UNO",
   "name": "New Orleans Privateers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-9",
- "divisionPlace": "T-10th in Southland (0-3 conference)",
- "streak": "L7",
+ "record": "3-10",
+ "divisionPlace": "T-11th in Southland (0-4 conference)",
+ "streak": "L8",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Incarnate Word",
-  "opponentRecord": "1-12",
+  "week": "Game 14",
+  "opponent": "No. 12 Kansas",
+  "opponentRecord": "10-2",
   "home": false,
-  "kickoffISO": "2026-12-21T17:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "12:00 PM ET",
-  "venue": "McDermott Center",
+  "kickoffISO": "2026-12-30T01:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Allen Fieldhouse",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 91-67 at Houston Christian",
-     "body": "New Orleans lost to Houston Christian 91-67 on the road (Sat, Dec 19). That puts them at 3-9, T-10th in Southland (0-3 conference).",
+     "title": "Lost 68-62 at Incarnate Word",
+     "body": "New Orleans lost to Incarnate Word 68-62 on the road (Mon, Dec 21). That puts them at 3-10, T-11th in Southland (0-4 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Incarnate Word",
-     "body": "Game 13: at Incarnate Word (1-12), Mon, Dec 21 at 12:00 PM ET, McDermott Center.",
+     "title": "Up next: at Kansas",
+     "body": "Game 14: at No. 12 Kansas (10-2), Tue, Dec 29 at 8:00 PM ET, Allen Fieldhouse.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -120,6 +120,13 @@
    "me": false
   },
   {
+   "team": "Incarnate Word Cardinals",
+   "abbr": "UIW",
+   "w": 1,
+   "l": 3,
+   "me": false
+  },
+  {
    "team": "East Texas A&M Lions",
    "abbr": "ETAM",
    "w": 0,
@@ -130,15 +137,8 @@
    "team": "New Orleans Privateers",
    "abbr": "UNO",
    "w": 0,
-   "l": 3,
+   "l": 4,
    "me": true
-  },
-  {
-   "team": "Incarnate Word Cardinals",
-   "abbr": "UIW",
-   "w": 0,
-   "l": 3,
-   "me": false
   }
  ],
  "schedule": [
@@ -269,8 +269,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 21",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "62-68"
   },
   {
    "wk": "14",
@@ -279,7 +279,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -433,31 +434,35 @@
   }
  ],
  "scouting": {
-  "title": "Incarnate Word Cardinals",
+  "title": "Kansas Jayhawks",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 12:00 PM ET · McDermott Center"
+    "Tue, Dec 29 · 8:00 PM ET · Allen Fieldhouse"
    ],
    [
     "Record",
-    "1-12 · T-10th in Southland (0-3 conference)"
+    "10-2 · T-4th in Big 12 by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 12 in the AP Top 25"
    ],
    [
     "Last game",
-    "L 62-64 vs. Nicholls"
+    "W 90-82 vs. Ohio State"
    ],
    [
     "Streak",
-    "L7"
+    "W1"
    ],
    [
     "Offense",
-    "65.0 points per game (342nd of 365)"
+    "86.4 points per game (36th of 365)"
    ],
    [
     "Defense",
-    "78.1 points allowed per game (296th of 365)"
+    "69.5 points allowed per game (111th of 365)"
    ]
   ],
   "keys": [],
@@ -470,27 +475,27 @@
  },
  "teamStats": [
   {
-   "v": "73.9",
+   "v": "73.0",
    "k": "Points per game",
-   "rank": 246,
+   "rank": 271,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "887 points in 12 games"
+   "d": "949 points in 13 games"
   },
   {
-   "v": "84.3",
+   "v": "83.1",
    "k": "Points allowed per game",
-   "rank": 353,
+   "rank": 348,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1012 allowed"
+   "d": "1080 allowed"
   },
   {
-   "v": "-125",
+   "v": "-131",
    "k": "Point differential",
-   "rank": 341,
+   "rank": 342,
    "of": 365,
    "tie": false,
    "lowIsGood": false

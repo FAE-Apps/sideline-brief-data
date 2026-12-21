@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T07:57:31Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 2:57 AM ET",
+ "updated": "2026-12-21T19:24:34Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 2:24 PM ET",
  "team": {
   "abbr": "UNCG",
   "name": "UNC Greensboro Spartans",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-9",
+ "record": "5-9",
  "divisionPlace": "T-8th in SoCon (0-3 conference)",
- "streak": "L7",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Carolina University",
-  "opponentRecord": null,
+  "week": "Game 15",
+  "opponent": "The Citadel",
+  "opponentRecord": "6-7",
   "home": true,
-  "kickoffISO": "2026-12-21T17:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "12:00 PM ET",
+  "kickoffISO": "2026-12-31T00:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "7:00 PM ET",
   "venue": "Fleming Gymnasium",
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 73-67 at East Tennessee State",
-     "body": "UNC Greensboro lost to East Tennessee State 73-67 on the road (Sat, Dec 19). That puts them at 4-9, T-8th in SoCon (0-3 conference).",
+     "title": "Won 97-61 vs. Carolina University",
+     "body": "UNC Greensboro beat Carolina University 97-61 at home (Mon, Dec 21). That puts them at 5-9, T-8th in SoCon (0-3 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Carolina University",
-     "body": "Game 14: vs. Carolina University, Mon, Dec 21 at 12:00 PM ET, Fleming Gymnasium.",
+     "title": "Up next: vs. The Citadel",
+     "body": "Game 15: vs. The Citadel (6-7), Wed, Dec 30 at 7:00 PM ET, Fleming Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -96,20 +96,6 @@
      ],
      "image": "https://uncgspartans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/Zay.jpg",
      "published": "2026-12-16T03:39:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men’s Basketball & Seton Hall Clash in Historic Walsh Gymnasium on Tuesday Night",
-     "body": "GREENSBORO, N.C. – The UNC Greensboro (UNCG) men's basketball team continues a three-game stretch on the road as it faces Seton Hall in a non-conference battle on Tuesday night at 7:00 p.m. inside Historic Walsh Gymnasium.",
-     "sources": [
-      {
-       "name": "UNC Greensboro athletics",
-       "url": "https://uncgspartans.com/news/2026/12/14/mens-basketball-mens-basketball-seton-hall-clash-in-historic-walsh-gymnasium-on-tuesday-night.aspx"
-      }
-     ],
-     "image": "https://uncgspartans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/CamGrant.jpg",
-     "published": "2026-12-14T18:53:00Z"
     }
    ]
   }
@@ -333,8 +319,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "97-61"
   },
   {
    "wk": "15",
@@ -343,7 +329,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -478,30 +465,65 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "The Citadel Bulldogs",
+  "facts": [
+   [
+    "Game",
+    "Wed, Dec 30 · 7:00 PM ET · Fleming Gymnasium"
+   ],
+   [
+    "Record",
+    "6-7 · T-8th in SoCon (0-2 conference)"
+   ],
+   [
+    "Last game",
+    "L 57-109 vs. Tennessee Tech"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "76.1 points per game (201st of 365)"
+   ],
+   [
+    "Defense",
+    "72.8 points allowed per game (203rd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "72.6",
+   "v": "74.4",
    "k": "Points per game",
-   "rank": 273,
+   "rank": 239,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "944 points in 13 games"
+   "d": "1041 points in 14 games"
   },
   {
-   "v": "75.8",
+   "v": "74.7",
    "k": "Points allowed per game",
-   "rank": 257,
+   "rank": 240,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "985 allowed"
+   "d": "1046 allowed"
   },
   {
-   "v": "-41",
+   "v": "-5",
    "k": "Point differential",
-   "rank": 288,
+   "rank": 252,
    "of": 365,
    "tie": true,
    "lowIsGood": false

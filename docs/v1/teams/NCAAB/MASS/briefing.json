@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T07:57:31Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 2:57 AM ET",
+ "updated": "2026-12-21T19:24:34Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 2:24 PM ET",
  "team": {
   "abbr": "MASS",
   "name": "Massachusetts Minutemen",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-5",
+ "record": "7-5",
  "divisionPlace": "8th in MAC (1-2 conference)",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Massachusetts-Boston",
-  "opponentRecord": null,
+  "week": "Game 13",
+  "opponent": "Akron",
+  "opponentRecord": "9-3",
   "home": true,
-  "kickoffISO": "2026-12-21T16:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "11:00 AM ET",
+  "kickoffISO": "2026-12-30T00:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "7:00 PM ET",
   "venue": "Mullins Center",
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 69-57 vs. Stonehill",
-     "body": "Massachusetts beat Stonehill 69-57 at home (Sat, Dec 19). That puts them at 6-5, 8th in MAC (1-2 conference).",
+     "title": "Won 105-51 vs. Massachusetts-Boston",
+     "body": "Massachusetts beat Massachusetts-Boston 105-51 at home (Mon, Dec 21). That puts them at 7-5, 8th in MAC (1-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Massachusetts-Boston",
-     "body": "Game 12: vs. Massachusetts-Boston, Mon, Dec 21 at 11:00 AM ET, Mullins Center.",
+     "title": "Up next: vs. Akron",
+     "body": "Game 13: vs. Akron (9-3), Tue, Dec 29 at 7:00 PM ET, Mullins Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Minutemen Wrap Up Nonconference Play With 105-51 Over UMass Boston",
+     "body": "The Massachusetts men's basketball team cruised to a 105-51 win over UMass Boston on Monday to round out nonconference play in convincing fashion.",
+     "sources": [
+      {
+       "name": "Massachusetts athletics",
+       "url": "https://umassathletics.com/news/2026/12/21/mens-basketball-minutemen-wrap-up-nonconference-play-with-105-51-over-umass-boston"
+      }
+     ],
+     "image": "https://umassathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/Men_s_Basketball_Team_Celebration_CAM_0072_2_.png",
+     "published": "2026-12-21T19:13:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "Minutemen Wrap Up Pre-Holiday Schedule on Monday Morning, Hosting UMass Boston",
      "body": "The UMass men's basketball team has a quick turnaround, returning to the court on Monday to host UMass Boston. Opening tipoff is set for 11 a.m. as the first game of a doubleheader with the UMass women, who host UAlbany at 1:30 p.m.",
@@ -320,8 +334,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Mon, Dec 21",
-   "time": "11:00 AM ET",
-   "next": true
+   "result": "W",
+   "score": "105-51"
   },
   {
    "wk": "13",
@@ -330,7 +344,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -482,30 +497,65 @@
    "date": "Fri, Mar 5"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Akron Zips",
+  "facts": [
+   [
+    "Game",
+    "Tue, Dec 29 · 7:00 PM ET · Mullins Center"
+   ],
+   [
+    "Record",
+    "9-3 · T-1st in MAC (3-0 conference)"
+   ],
+   [
+    "Last game",
+    "W 91-77 vs. Bowling Green"
+   ],
+   [
+    "Streak",
+    "W4"
+   ],
+   [
+    "Offense",
+    "83.8 points per game (60th of 365)"
+   ],
+   [
+    "Defense",
+    "64.6 points allowed per game (35th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "69.0",
+   "v": "72.0",
    "k": "Points per game",
-   "rank": 316,
+   "rank": 285,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "759 points in 11 games"
+   "d": "864 points in 12 games"
   },
   {
-   "v": "67.6",
+   "v": "66.2",
    "k": "Points allowed per game",
-   "rank": 76,
+   "rank": 54,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "744 allowed"
+   "d": "795 allowed"
   },
   {
-   "v": "+15",
+   "v": "+69",
    "k": "Point differential",
-   "rank": 235,
+   "rank": 181,
    "of": 365,
    "tie": false,
    "lowIsGood": false
