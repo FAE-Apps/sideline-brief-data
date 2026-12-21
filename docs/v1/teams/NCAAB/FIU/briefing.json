@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T19:20:01Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 2:20 PM ET",
+ "updated": "2026-12-21T01:58:21Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
  "team": {
   "abbr": "FIU",
   "name": "Florida International Panthers",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
- "divisionPlace": "5th in CUSA by overall record",
- "streak": "W1",
+ "record": "8-4",
+ "divisionPlace": "T-3rd in CUSA by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Lehigh",
-  "opponentRecord": "6-5",
+  "week": "Game 13",
+  "opponent": "Trinity Baptist",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-20T19:00:00Z",
-  "dateLabel": "Sun, Dec 20",
+  "kickoffISO": "2026-12-21T19:00:00Z",
+  "dateLabel": "Mon, Dec 21",
   "timeLabel": "2:00 PM ET",
   "venue": "Ocean Bank Convocation Center",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 85-76 at UCF",
-     "body": "Florida International beat UCF 85-76 on the road (Wed, Dec 16). That puts them at 7-4, 5th in CUSA by overall record.",
+     "tag": "new",
+     "title": "Won 93-71 vs. Lehigh",
+     "body": "Florida International beat Lehigh 93-71 at home (Sun, Dec 20). That puts them at 8-4, T-3rd in CUSA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Lehigh",
-     "body": "Game 12: vs. Lehigh (6-5), Sun, Dec 20 at 2:00 PM ET, Ocean Bank Convocation Center.",
+     "title": "Up next: vs. Trinity Baptist",
+     "body": "Game 13: vs. Trinity Baptist, Mon, Dec 21 at 2:00 PM ET, Ocean Bank Convocation Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men's Basketball Earns Wire-to-Wire Triumph Over Lehigh",
+     "body": "MIAMI– Using a pair of 20-point games from its backcourt duo of Trey Beamer and Tijan Saine Jr. and an over 50-percent mark from the field, FIU basketball (8-4) ran ahead early and never looked back against Lehigh (6-6), taking the Mountain Hawks down 93-71 on Sunday afternoon.",
+     "sources": [
+      {
+       "name": "Florida International athletics",
+       "url": "https://fiusports.com/news/2026/12/20/mens-basketball-earns-wire-to-wire-triumph-over-lehigh.aspx"
+      }
+     ],
+     "image": "https://fiusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/20/lehigh_win.png",
+     "published": "2026-12-20T22:11:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -125,22 +139,22 @@
    "me": false
   },
   {
-   "team": "Delaware Blue Hens",
-   "abbr": "DEL",
-   "w": 8,
-   "l": 4,
-   "me": false
-  },
-  {
    "team": "Florida International Panthers",
    "abbr": "FIU",
-   "w": 7,
+   "w": 8,
    "l": 4,
    "me": true
   },
   {
    "team": "Middle Tennessee Blue Raiders",
    "abbr": "MTSU",
+   "w": 9,
+   "l": 5,
+   "me": false
+  },
+  {
+   "team": "Delaware Blue Hens",
+   "abbr": "DEL",
    "w": 8,
    "l": 5,
    "me": false
@@ -292,8 +306,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 20",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "93-71"
   },
   {
    "wk": "13",
@@ -302,7 +316,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 21",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -456,65 +471,30 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": {
-  "title": "Lehigh Mountain Hawks",
-  "facts": [
-   [
-    "Game",
-    "Sun, Dec 20 · 2:00 PM ET · Ocean Bank Convocation Center"
-   ],
-   [
-    "Record",
-    "6-5 · 2nd in Patriot by overall record"
-   ],
-   [
-    "Last game",
-    "W 74-71 vs. Monmouth"
-   ],
-   [
-    "Streak",
-    "W2"
-   ],
-   [
-    "Offense",
-    "76.9 points per game (188th of 365)"
-   ],
-   [
-    "Defense",
-    "69.0 points allowed per game (98th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "84.1",
+   "v": "84.8",
    "k": "Points per game",
-   "rank": 56,
+   "rank": 48,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "925 points in 11 games"
+   "d": "1018 points in 12 games"
   },
   {
-   "v": "80.2",
+   "v": "79.4",
    "k": "Points allowed per game",
-   "rank": 328,
+   "rank": 320,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "882 allowed"
+   "d": "953 allowed"
   },
   {
-   "v": "+43",
+   "v": "+65",
    "k": "Point differential",
-   "rank": 207,
+   "rank": 183,
    "of": 365,
    "tie": true,
    "lowIsGood": false

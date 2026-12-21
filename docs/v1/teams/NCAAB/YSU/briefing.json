@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T19:20:01Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 2:20 PM ET",
+ "updated": "2026-12-21T01:58:21Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
  "team": {
   "abbr": "YSU",
   "name": "Youngstown State Penguins",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
+ "record": "8-6",
  "divisionPlace": "T-1st in Horizon (2-0 conference)",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Bethany (WV)",
-  "opponentRecord": null,
+  "week": "Game 15",
+  "opponent": "Northern Illinois",
+  "opponentRecord": "9-4",
   "home": true,
-  "kickoffISO": "2026-12-20T19:00:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "2:00 PM ET",
+  "kickoffISO": "2026-12-30T23:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "6:00 PM ET",
   "venue": "Beeghly Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 127-56 vs. Penn State-Shenango",
-     "body": "Youngstown State beat Penn State-Shenango 127-56 at home (Fri, Dec 18). That puts them at 7-6, T-1st in Horizon (2-0 conference).",
+     "tag": "new",
+     "title": "Won 104-71 vs. Bethany (WV)",
+     "body": "Youngstown State beat Bethany (WV) 104-71 at home (Sun, Dec 20). That puts them at 8-6, T-1st in Horizon (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bethany (WV)",
-     "body": "Game 14: vs. Bethany (WV), Sun, Dec 20 at 2:00 PM ET, Beeghly Center.",
+     "title": "Up next: vs. Northern Illinois",
+     "body": "Game 15: vs. Northern Illinois (9-4), Wed, Dec 30 at 6:00 PM ET, Beeghly Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Penguins Make 11 3s in 104-71 Win Over Bethany",
+     "body": "The Youngstown State men's basketball team shot 53.4 percent from the floor and made 11 3-pointer en route to a 104-71 win over Bethany (W.Va.) on Sunday afternoon at Zidian Family Arena at Beeghly Center.",
+     "sources": [
+      {
+       "name": "Youngstown State athletics",
+       "url": "https://ysusports.com/news/2026/12/20/mens-basketball-penguins-make-11-3s-in-104-71-win-over-bethany"
+      }
+     ],
+     "image": "https://ysusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/20/tyler-bethany-recap.jpg",
+     "published": "2026-12-20T22:24:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -382,8 +396,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 20",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "104-71"
   },
   {
    "wk": "15",
@@ -392,7 +406,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -547,32 +562,67 @@
    "time": "2:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Northern Illinois Huskies",
+  "facts": [
+   [
+    "Game",
+    "Wed, Dec 30 · 6:00 PM ET · Beeghly Center"
+   ],
+   [
+    "Record",
+    "9-4 · T-1st in Horizon (2-0 conference)"
+   ],
+   [
+    "Last game",
+    "W 73-54 vs. Eastern Illinois"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "75.4 points per game (213th of 365)"
+   ],
+   [
+    "Defense",
+    "69.5 points allowed per game (114th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "76.3",
+   "v": "78.3",
    "k": "Points per game",
-   "rank": 197,
+   "rank": 163,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "992 points in 13 games"
+   "d": "1096 points in 14 games"
   },
   {
-   "v": "75.5",
+   "v": "75.1",
    "k": "Points allowed per game",
-   "rank": 251,
+   "rank": 247,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "981 allowed"
+   "d": "1052 allowed"
   },
   {
-   "v": "+11",
+   "v": "+44",
    "k": "Point differential",
-   "rank": 240,
+   "rank": 210,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

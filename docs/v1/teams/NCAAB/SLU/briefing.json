@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T07:30:45Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
+ "updated": "2026-12-21T01:58:21Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
  "team": {
   "abbr": "SLU",
   "name": "Saint Louis Billikens",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-4",
- "divisionPlace": "T-9th in A-10 by overall record",
- "streak": "W4",
+ "record": "9-4",
+ "divisionPlace": "T-8th in A-10 by overall record",
+ "streak": "W5",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Jackson State",
-  "opponentRecord": "2-9",
+  "week": "Game 14",
+  "opponent": "Missouri Baptist",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-20T20:00:00Z",
-  "dateLabel": "Sun, Dec 20",
+  "kickoffISO": "2026-12-27T20:00:00Z",
+  "dateLabel": "Sun, Dec 27",
   "timeLabel": "3:00 PM ET",
   "venue": "Chaifetz Arena",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 93-51 vs. Florida A&M",
-     "body": "Saint Louis beat Florida A&M 93-51 at home (Tue, Dec 15). That puts them at 8-4, T-9th in A-10 by overall record.",
+     "tag": "new",
+     "title": "Won 79-63 vs. Jackson State",
+     "body": "Saint Louis beat Jackson State 79-63 at home (Sun, Dec 20). That puts them at 9-4, T-8th in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Jackson State",
-     "body": "Game 13: vs. Jackson State (2-9), Sun, Dec 20 at 3:00 PM ET, Chaifetz Arena.",
+     "title": "Up next: vs. Missouri Baptist",
+     "body": "Game 14: vs. Missouri Baptist, Sun, Dec 27 at 3:00 PM ET, Chaifetz Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Bills Top Jackson State for Fifth Straight Win",
+     "body": "Trey Green had a season-high 23 points to lead the Billikens",
+     "sources": [
+      {
+       "name": "Saint Louis athletics",
+       "url": "https://slubillikens.com/news/2026/12/20/mens-basketball-bills-top-jackson-state-for-fifth-straight-win.aspx"
+      }
+     ],
+     "image": "https://slubillikens.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/20/tg.jpg",
+     "published": "2026-12-20T22:32:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -120,7 +134,7 @@
   {
    "team": "Fordham Rams",
    "abbr": "FOR",
-   "w": 11,
+   "w": 12,
    "l": 2,
    "me": false
   },
@@ -167,6 +181,13 @@
    "me": false
   },
   {
+   "team": "Saint Louis Billikens",
+   "abbr": "SLU",
+   "w": 9,
+   "l": 4,
+   "me": true
+  },
+  {
    "team": "St. Bonaventure Bonnies",
    "abbr": "SBU",
    "w": 9,
@@ -181,17 +202,10 @@
    "me": false
   },
   {
-   "team": "Saint Louis Billikens",
-   "abbr": "SLU",
-   "w": 8,
-   "l": 4,
-   "me": true
-  },
-  {
    "team": "Duquesne Dukes",
    "abbr": "DUQ",
    "w": 8,
-   "l": 4,
+   "l": 5,
    "me": false
   },
   {
@@ -344,8 +358,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "79-63"
   },
   {
    "wk": "14",
@@ -354,7 +368,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 27",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -505,67 +520,32 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": {
-  "title": "Jackson State Tigers",
-  "facts": [
-   [
-    "Game",
-    "Sun, Dec 20 · 3:00 PM ET · Chaifetz Arena"
-   ],
-   [
-    "Record",
-    "2-9 · 5th in SWAC by overall record"
-   ],
-   [
-    "Last game",
-    "L 58-100 at Oklahoma"
-   ],
-   [
-    "Streak",
-    "L6"
-   ],
-   [
-    "Offense",
-    "61.5 points per game (359th of 365)"
-   ],
-   [
-    "Defense",
-    "87.6 points allowed per game (359th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "89.0",
+   "v": "88.2",
    "k": "Points per game",
-   "rank": 17,
+   "rank": 22,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1068 points in 12 games"
+   "d": "1147 points in 13 games"
   },
   {
-   "v": "74.3",
+   "v": "73.5",
    "k": "Points allowed per game",
-   "rank": 224,
+   "rank": 213,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "892 allowed"
+   "d": "955 allowed"
   },
   {
-   "v": "+176",
+   "v": "+192",
    "k": "Point differential",
-   "rank": 59,
+   "rank": 50,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

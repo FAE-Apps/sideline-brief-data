@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T19:20:01Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 2:20 PM ET",
+ "updated": "2026-12-21T01:58:21Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
  "team": {
   "abbr": "WAS",
   "name": "Washington Wizards",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "10-18",
- "divisionPlace": "12th in the Eastern Conference",
- "streak": "W1",
+ "record": "10-19",
+ "divisionPlace": "13th in the Eastern Conference",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 29",
-  "opponent": "Nets",
-  "opponentRecord": "9-18",
-  "home": false,
-  "kickoffISO": "2026-12-20T20:00:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "3:00 PM ET",
+  "week": "Game 30",
+  "opponent": "Raptors",
+  "opponentRecord": "12-16",
+  "home": true,
+  "kickoffISO": "2026-12-23T00:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 108-105 vs. Knicks",
-     "body": "The Wizards beat the Knicks 108-105 at home (Fri, Dec 18). They are 10-18, 12th in the Eastern Conference.",
+     "title": "Lost 105-102 at Nets",
+     "body": "The Wizards lost to the Nets 105-102 on the road (Sun, Dec 20). They are 10-19, 13th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Nets",
-     "body": "Game 29: at the Nets (9-18), Sun, Dec 20 at 3:00 PM ET.",
+     "title": "Up next: vs. Raptors",
+     "body": "Game 30: vs. the Raptors (12-16), Tue, Dec 22 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -58,6 +58,19 @@
     {
      "tag": "new",
      "kind": "link",
+     "title": "Wizards at Nets final score: Washington loses 105-102",
+     "body": "From Bullets Forever, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Bullets Forever",
+       "url": "https://www.bulletsforever.com/washington-wizards-recaps/74911/washington-wizards-brooklyn-nets-nba-game-recap"
+      }
+     ],
+     "published": "2026-12-20T22:55:14Z"
+    },
+    {
+     "tag": "new",
+     "kind": "link",
      "title": "Wizards at Nets discussion",
      "body": "From Bullets Forever, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
      "sources": [
@@ -69,7 +82,7 @@
      "published": "2026-12-20T19:00:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "link",
      "title": "Wizards at Nets preview: Washington heads to Brooklyn on Sunday",
      "body": "From Bullets Forever, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-19T15:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "What do the Wizards need in an Anthony Davis trade?",
-     "body": "From Bullets Forever, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Bullets Forever",
-       "url": "https://www.bulletsforever.com/washington-wizards-analysis-players/74883/washington-wizards-anthony-davis-trade-analysis"
-      }
-     ],
-     "published": "2026-12-19T11:42:09Z"
     }
    ]
   }
@@ -121,16 +121,16 @@
    "me": false
   },
   {
-   "team": "Philadelphia 76ers",
-   "abbr": "PHI",
+   "team": "Miami Heat",
+   "abbr": "MIA",
    "w": 19,
    "l": 9,
    "me": false
   },
   {
-   "team": "Miami Heat",
-   "abbr": "MIA",
-   "w": 18,
+   "team": "Philadelphia 76ers",
+   "abbr": "PHI",
+   "w": 19,
    "l": 9,
    "me": false
   },
@@ -170,6 +170,20 @@
    "me": false
   },
   {
+   "team": "Toronto Raptors",
+   "abbr": "TOR",
+   "w": 12,
+   "l": 16,
+   "me": false
+  },
+  {
+   "team": "Cleveland Cavaliers",
+   "abbr": "CLE",
+   "w": 12,
+   "l": 17,
+   "me": false
+  },
+  {
    "team": "Indiana Pacers",
    "abbr": "IND",
    "w": 11,
@@ -177,32 +191,18 @@
    "me": false
   },
   {
-   "team": "Toronto Raptors",
-   "abbr": "TOR",
-   "w": 11,
-   "l": 16,
-   "me": false
-  },
-  {
-   "team": "Cleveland Cavaliers",
-   "abbr": "CLE",
-   "w": 11,
-   "l": 17,
+   "team": "Brooklyn Nets",
+   "abbr": "BKN",
+   "w": 10,
+   "l": 18,
    "me": false
   },
   {
    "team": "Washington Wizards",
    "abbr": "WAS",
    "w": 10,
-   "l": 18,
+   "l": 19,
    "me": true
-  },
-  {
-   "team": "Brooklyn Nets",
-   "abbr": "BKN",
-   "w": 9,
-   "l": 18,
-   "me": false
   },
   {
    "team": "Charlotte Hornets",
@@ -507,8 +507,8 @@
    "label": "Gm 29",
    "labelSpoken": "Game 29",
    "date": "Sun, Dec 20",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "102-105"
   },
   {
    "wk": "30",
@@ -517,7 +517,8 @@
    "label": "Gm 30",
    "labelSpoken": "Game 30",
    "date": "Tue, Dec 22",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "31",
@@ -989,31 +990,31 @@
   }
  ],
  "scouting": {
-  "title": "Brooklyn Nets",
+  "title": "Toronto Raptors",
   "facts": [
    [
     "Game",
-    "Sun, Dec 20 · 3:00 PM ET"
+    "Tue, Dec 22 · 7:00 PM ET"
    ],
    [
     "Record",
-    "9-18 · T-13th in the Eastern Conference"
+    "12-16 · T-8th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 97-101 vs. Magic"
+    "W 108-106 vs. Rockets"
    ],
    [
     "Streak",
-    "L2"
+    "W2"
    ],
    [
     "Offense",
-    "110.7 points per game (23rd of 30)"
+    "111.9 points per game (19th of 30)"
    ],
    [
     "Defense",
-    "116.1 points allowed per game (23rd of 30)"
+    "111.5 points allowed per game (13th of 30)"
    ]
   ],
   "keys": [],
@@ -1026,25 +1027,25 @@
  },
  "teamStats": [
   {
-   "v": "109.0",
+   "v": "108.8",
    "k": "Points per game",
    "rank": 26,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3053 points in 28 games"
+   "d": "3155 points in 29 games"
   },
   {
-   "v": "115.5",
+   "v": "115.2",
    "k": "Points allowed per game",
    "rank": 21,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3235 allowed"
+   "d": "3340 allowed"
   },
   {
-   "v": "-182",
+   "v": "-185",
    "k": "Point differential",
    "rank": 27,
    "of": 30,

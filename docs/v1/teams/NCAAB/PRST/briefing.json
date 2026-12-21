@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T19:20:01Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 2:20 PM ET",
+ "updated": "2026-12-21T01:58:21Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
  "team": {
   "abbr": "PRST",
   "name": "Portland State Vikings",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-4",
+ "record": "9-5",
  "divisionPlace": "T-1st in Big Sky (2-0 conference)",
- "streak": "W6",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Oregon",
-  "opponentRecord": "7-5",
+  "week": "Game 15",
+  "opponent": "Montana State",
+  "opponentRecord": "6-6",
   "home": false,
-  "kickoffISO": "2026-12-20T21:30:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "4:30 PM ET",
-  "venue": "Matthew Knight Arena",
+  "kickoffISO": "2027-01-01T02:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "9:00 PM ET",
+  "venue": "Worthington Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 104-53 vs. George Fox",
-     "body": "Portland State beat George Fox 104-53 at home (Sat, Dec 12). That puts them at 9-4, T-1st in Big Sky (2-0 conference).",
+     "tag": "new",
+     "title": "Lost 86-76 at Oregon",
+     "body": "Portland State lost to Oregon 86-76 on the road (Sun, Dec 20). That puts them at 9-5, T-1st in Big Sky (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Oregon",
-     "body": "Game 14: at Oregon (7-5), Sun, Dec 20 at 4:30 PM ET, Matthew Knight Arena.",
+     "title": "Up next: at Montana State",
+     "body": "Game 15: at Montana State (6-6), Thu, Dec 31 at 9:00 PM ET, Worthington Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Vikings Push In-State Power Oregon But Fall 86-76",
+     "body": "Through 25 minutes, the Portland State men's basketball team looked like the better team Sunday at Matthew Knight Arena. The Vikings led by five as late as the 13:17 mark of the second half while outhustling their Power 4 opponent in Oregon.",
+     "sources": [
+      {
+       "name": "Portland State athletics",
+       "url": "https://goviks.com/news/2026/12/20/MBB_20261220.aspx"
+      }
+     ],
+     "image": "https://goviks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/20/_R1_1714-2.jpg",
+     "published": "2026-12-21T01:25:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://goviks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/MBBBigSkyPotWDec8Web.png",
      "published": "2026-12-08T21:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Vikings Step Out of Conference to Host Evergreen for Tuesday Night Tip",
-     "body": "As finals week opens at Portland State University, the Vikings' men's basketball team knows it nailed one final at least.",
-     "sources": [
-      {
-       "name": "Portland State athletics",
-       "url": "https://goviks.com/news/2026/12/7/MBB_20261207.aspx"
-      }
-     ],
-     "image": "https://goviks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/CharlesChukwu7ofthePortlandState_Vikings_AlexandrosSkliros12ofthePortlandState_Vikings__R1_4315_LEAD.png",
-     "published": "2026-12-08T00:43:00Z"
     }
    ]
   }
@@ -181,15 +181,15 @@
    "me": true
   },
   {
-   "team": "Utah Tech Trailblazers",
-   "abbr": "UTU",
+   "team": "Northern Colorado Bears",
+   "abbr": "UNCO",
    "w": 2,
    "l": 0,
    "me": false
   },
   {
-   "team": "Northern Colorado Bears",
-   "abbr": "UNCO",
+   "team": "Utah Tech Trailblazers",
+   "abbr": "UTU",
    "w": 2,
    "l": 0,
    "me": false
@@ -223,17 +223,17 @@
    "me": false
   },
   {
-   "team": "Idaho Vandals",
-   "abbr": "IDHO",
-   "w": 0,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "Montana State Bobcats",
    "abbr": "MTST",
    "w": 0,
    "l": 1,
+   "me": false
+  },
+  {
+   "team": "Idaho Vandals",
+   "abbr": "IDHO",
+   "w": 0,
+   "l": 2,
    "me": false
   },
   {
@@ -389,8 +389,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 20",
-   "time": "4:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "76-86"
   },
   {
    "wk": "15",
@@ -399,7 +399,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -545,31 +546,31 @@
   }
  ],
  "scouting": {
-  "title": "Oregon Ducks",
+  "title": "Montana State Bobcats",
   "facts": [
    [
     "Game",
-    "Sun, Dec 20 · 4:30 PM ET · Matthew Knight Arena"
+    "Thu, Dec 31 · 9:00 PM ET · Worthington Arena"
    ],
    [
     "Record",
-    "7-5 · T-14th in Big Ten (0-2 conference)"
+    "6-6 · T-8th in Big Sky (0-1 conference)"
    ],
    [
     "Last game",
-    "W 100-85 vs. Southern"
+    "W 82-55 vs. North Dakota"
    ],
    [
     "Streak",
-    "W3"
+    "W1"
    ],
    [
     "Offense",
-    "83.4 points per game (66th of 365)"
+    "79.9 points per game (136th of 365)"
    ],
    [
     "Defense",
-    "74.2 points allowed per game (222nd of 365)"
+    "69.2 points allowed per game (104th of 365)"
    ]
   ],
   "keys": [],
@@ -582,27 +583,27 @@
  },
  "teamStats": [
   {
-   "v": "87.5",
+   "v": "86.7",
    "k": "Points per game",
-   "rank": 25,
+   "rank": 32,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1138 points in 13 games"
+   "d": "1214 points in 14 games"
   },
   {
-   "v": "69.8",
+   "v": "71.0",
    "k": "Points allowed per game",
-   "rank": 125,
+   "rank": 154,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "908 allowed"
+   "d": "994 allowed"
   },
   {
-   "v": "+230",
+   "v": "+220",
    "k": "Point differential",
-   "rank": 30,
+   "rank": 37,
    "of": 365,
    "tie": true,
    "lowIsGood": false

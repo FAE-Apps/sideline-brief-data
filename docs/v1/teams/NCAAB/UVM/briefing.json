@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T19:20:01Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 2:20 PM ET",
+ "updated": "2026-12-21T01:58:21Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
  "team": {
   "abbr": "UVM",
   "name": "Vermont Catamounts",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-10",
+ "record": "5-10",
  "divisionPlace": "7th in Am. East by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Robert Morris",
-  "opponentRecord": "3-9",
-  "home": false,
-  "kickoffISO": "2026-12-20T19:00:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "2:00 PM ET",
-  "venue": "UPMC Events Center",
+  "week": "Game 16",
+  "opponent": "Western New England",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-30T00:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Patrick Gymnasium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 76-69 vs. Northeastern",
-     "body": "Vermont lost to Northeastern 76-69 at home (Sun, Dec 13). That puts them at 4-10, 7th in Am. East by overall record.",
+     "tag": "new",
+     "title": "Won 74-43 at Robert Morris",
+     "body": "Vermont beat Robert Morris 74-43 on the road (Sun, Dec 20). That puts them at 5-10, 7th in Am. East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Robert Morris",
-     "body": "Game 15: at Robert Morris (3-9), Sun, Dec 20 at 2:00 PM ET, UPMC Events Center.",
+     "title": "Up next: vs. Western New England",
+     "body": "Game 16: vs. Western New England, Tue, Dec 29 at 7:00 PM ET, Patrick Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men's Basketball Defeats Robert Morris 74-43 on the Road Sunday Afternoon",
+     "body": "FINAL SCORE: Vermont 74, Robert Morris 43",
+     "sources": [
+      {
+       "name": "Vermont athletics",
+       "url": "https://uvmathletics.com/news/2026/12/20/mens-basketball-defeats-robert-morris-74-43-on-the-road-sunday-afternoon.aspx"
+      }
+     ],
+     "image": "https://uvmathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/20/_DSC8874.jpg",
+     "published": "2026-12-20T23:46:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://uvmathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/_DSC9571-2.jpg",
      "published": "2026-12-05T14:28:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men's Basketball Falls to Princeton at Home Thursday Evening",
-     "body": "FINAL SCORE: Vermont 73, Princeton 78",
-     "sources": [
-      {
-       "name": "Vermont athletics",
-       "url": "https://uvmathletics.com/news/2026/12/3/mens-basketball-falls-to-princeton-at-home-thursday-evening.aspx"
-      }
-     ],
-     "image": "https://uvmathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/3/_DSC0323.jpg",
-     "published": "2026-12-04T01:36:00Z"
     }
    ]
   }
@@ -184,19 +184,12 @@
    "team": "UMass Lowell River Hawks",
    "abbr": "UML",
    "w": 8,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
    "team": "New Hampshire Wildcats",
    "abbr": "UNH",
-   "w": 6,
-   "l": 7,
-   "me": false
-  },
-  {
-   "team": "UMBC Retrievers",
-   "abbr": "UMBC",
    "w": 6,
    "l": 8,
    "me": false
@@ -204,7 +197,14 @@
   {
    "team": "Bryant Bulldogs",
    "abbr": "BRY",
-   "w": 5,
+   "w": 6,
+   "l": 8,
+   "me": false
+  },
+  {
+   "team": "UMBC Retrievers",
+   "abbr": "UMBC",
+   "w": 6,
    "l": 8,
    "me": false
   },
@@ -218,7 +218,7 @@
   {
    "team": "Vermont Catamounts",
    "abbr": "UVM",
-   "w": 4,
+   "w": 5,
    "l": 10,
    "me": true
   },
@@ -385,8 +385,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Sun, Dec 20",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "74-43"
   },
   {
    "wk": "16",
@@ -395,7 +395,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -536,67 +537,32 @@
    "time": "7:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Robert Morris Colonials",
-  "facts": [
-   [
-    "Game",
-    "Sun, Dec 20 · 2:00 PM ET · UPMC Events Center"
-   ],
-   [
-    "Record",
-    "3-9 · T-9th in Horizon (0-2 conference)"
-   ],
-   [
-    "Last game",
-    "W 76-57 vs. Monmouth"
-   ],
-   [
-    "Streak",
-    "W1"
-   ],
-   [
-    "Offense",
-    "64.9 points per game (344th of 365)"
-   ],
-   [
-    "Defense",
-    "72.3 points allowed per game (189th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "72.3",
+   "v": "72.4",
    "k": "Points per game",
-   "rank": 280,
+   "rank": 278,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1012 points in 14 games"
+   "d": "1086 points in 15 games"
   },
   {
-   "v": "74.4",
+   "v": "72.3",
    "k": "Points allowed per game",
-   "rank": 228,
+   "rank": 188,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1041 allowed"
+   "d": "1084 allowed"
   },
   {
-   "v": "-29",
+   "v": "+2",
    "k": "Point differential",
-   "rank": 278,
+   "rank": 249,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

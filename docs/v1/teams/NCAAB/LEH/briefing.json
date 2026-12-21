@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T19:20:01Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 2:20 PM ET",
+ "updated": "2026-12-21T01:58:21Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
  "team": {
   "abbr": "LEH",
   "name": "Lehigh Mountain Hawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-5",
- "divisionPlace": "2nd in Patriot by overall record",
- "streak": "W2",
+ "record": "6-6",
+ "divisionPlace": "T-4th in Patriot by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Florida International",
-  "opponentRecord": "7-4",
+  "week": "Game 13",
+  "opponent": "Auburn",
+  "opponentRecord": "8-4",
   "home": false,
-  "kickoffISO": "2026-12-20T19:00:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Ocean Bank Convocation Center",
+  "kickoffISO": "2026-12-23T01:30:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "8:30 PM ET",
+  "venue": "Neville Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 74-71 vs. Monmouth",
-     "body": "Lehigh beat Monmouth 74-71 at home (Sat, Dec 5). That puts them at 6-5, 2nd in Patriot by overall record.",
+     "tag": "new",
+     "title": "Lost 93-71 at Florida International",
+     "body": "Lehigh lost to Florida International 93-71 on the road (Sun, Dec 20). That puts them at 6-6, T-4th in Patriot by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Florida International",
-     "body": "Game 12: at Florida International (7-4), Sun, Dec 20 at 2:00 PM ET, Ocean Bank Convocation Center.",
+     "title": "Up next: at Auburn",
+     "body": "Game 13: at Auburn (8-4), Tue, Dec 22 at 8:30 PM ET, Neville Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Lehigh Drops Road Contest at FIU",
+     "body": "Lehigh men's basketball kicked off its final road trip of 2026 on Sunday afternoon in Miami, Florida against the Florida International University Panthers. The Mountain Hawks fell by a score of 93-71.",
+     "sources": [
+      {
+       "name": "Lehigh athletics",
+       "url": "https://lehighsports.com/news/2026/12/20/mens-basketball-lehigh-drops-road-contest-at-fiu"
+      }
+     ],
+     "image": "https://lehighsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/20/9Q4A5222.JPG",
+     "published": "2026-12-20T21:38:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://lehighsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/9Q4A4784.JPG",
      "published": "2026-11-28T21:02:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Lehigh Falls to UC Santa Barbara in Gratitude Thanksgiving Classic Opener",
-     "body": "Lehigh men's basketball opened the Gratitude Thanksgiving Classic from the campus of California Lutheran University on Friday afternoon against the UC Santa Barbara Gauchos. The Mountain Hawks were bested by a score of 75-43 in their first game of this weekend's event.",
-     "sources": [
-      {
-       "name": "Lehigh athletics",
-       "url": "https://lehighsports.com/news/2026/11/27/mens-basketball-lehigh-falls-to-uc-santa-barbara-in-gratitude-thanksgiving-classic-opener"
-      }
-     ],
-     "image": "https://lehighsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/9Q4A4660.JPG",
-     "published": "2026-11-28T02:33:00Z"
     }
    ]
   }
@@ -176,16 +176,9 @@
   {
    "team": "Boston University Terriers",
    "abbr": "BU",
-   "w": 8,
+   "w": 9,
    "l": 4,
    "me": false
-  },
-  {
-   "team": "Lehigh Mountain Hawks",
-   "abbr": "LEH",
-   "w": 6,
-   "l": 5,
-   "me": true
   },
   {
    "team": "American University Eagles",
@@ -207,6 +200,13 @@
    "w": 7,
    "l": 7,
    "me": false
+  },
+  {
+   "team": "Lehigh Mountain Hawks",
+   "abbr": "LEH",
+   "w": 6,
+   "l": 6,
+   "me": true
   },
   {
    "team": "Army Black Knights",
@@ -362,8 +362,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Sun, Dec 20",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "71-93"
   },
   {
    "wk": "13",
@@ -372,7 +372,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "8:30 PM ET"
+   "time": "8:30 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -534,31 +535,31 @@
   }
  ],
  "scouting": {
-  "title": "Florida International Panthers",
+  "title": "Auburn Tigers",
   "facts": [
    [
     "Game",
-    "Sun, Dec 20 · 2:00 PM ET · Ocean Bank Convocation Center"
+    "Tue, Dec 22 · 8:30 PM ET · Neville Arena"
    ],
    [
     "Record",
-    "7-4 · 5th in CUSA by overall record"
+    "8-4 · T-12th in SEC by overall record"
    ],
    [
     "Last game",
-    "W 85-76 at UCF"
+    "L 60-74 vs. Wisconsin"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "84.1 points per game (56th of 365)"
+    "81.0 points per game (120th of 365)"
    ],
    [
     "Defense",
-    "80.2 points allowed per game (328th of 365)"
+    "64.7 points allowed per game (36th of 365)"
    ]
   ],
   "keys": [],
@@ -571,27 +572,27 @@
  },
  "teamStats": [
   {
-   "v": "76.9",
+   "v": "76.4",
    "k": "Points per game",
-   "rank": 188,
+   "rank": 196,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "846 points in 11 games"
+   "d": "917 points in 12 games"
   },
   {
-   "v": "69.0",
+   "v": "71.0",
    "k": "Points allowed per game",
-   "rank": 98,
+   "rank": 154,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "759 allowed"
+   "d": "852 allowed"
   },
   {
-   "v": "+87",
+   "v": "+65",
    "k": "Point differential",
-   "rank": 155,
+   "rank": 183,
    "of": 365,
    "tie": true,
    "lowIsGood": false

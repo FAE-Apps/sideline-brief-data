@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T19:20:01Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 2:20 PM ET",
+ "updated": "2026-12-21T01:58:21Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
  "team": {
   "abbr": "DEL",
   "name": "Delaware Blue Hens",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-4",
- "divisionPlace": "T-3rd in CUSA by overall record",
- "streak": "W4",
+ "record": "8-5",
+ "divisionPlace": "6th in CUSA by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Bryant",
-  "opponentRecord": "5-8",
-  "home": false,
-  "kickoffISO": "2026-12-20T18:00:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Chace Athletic Center",
+  "week": "Game 14",
+  "opponent": "Georgian Court",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-29T19:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Bob Carpenter Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 71-68 at Duquesne",
-     "body": "Delaware beat Duquesne 71-68 on the road (Tue, Dec 15). That puts them at 8-4, T-3rd in CUSA by overall record.",
+     "tag": "new",
+     "title": "Lost 99-94 at Bryant",
+     "body": "Delaware lost to Bryant 99-94 on the road (Sun, Dec 20). That puts them at 8-5, 6th in CUSA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Bryant",
-     "body": "Game 13: at Bryant (5-8), Sun, Dec 20 at 1:00 PM ET, Chace Athletic Center.",
+     "title": "Up next: vs. Georgian Court",
+     "body": "Game 14: vs. Georgian Court, Tue, Dec 29 at 2:00 PM ET, Bob Carpenter Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men's Basketball Falls to Bryant in Double Overtime",
+     "body": "SMITHFIELD, R.I. — DeShawn Harris-Smith scores a career-high 32 points as Delaware men's basketball falls, 99-94, in double overtime at Bryant on Sunday afternoon. The Fightin' Blue Hens move to 9-5 on the season, as the Bulldogs improve to 6-8.",
+     "sources": [
+      {
+       "name": "Delaware athletics",
+       "url": "https://bluehens.com/news/2026/12/20/mens-basketball-falls-to-bryant-in-double-overtime"
+      }
+     ],
+     "image": "https://bluehens.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/20/6J0A7773.jpg",
+     "published": "2026-12-20T21:11:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -153,25 +167,25 @@
    "me": false
   },
   {
-   "team": "Delaware Blue Hens",
-   "abbr": "DEL",
-   "w": 8,
-   "l": 4,
-   "me": true
-  },
-  {
    "team": "Florida International Panthers",
    "abbr": "FIU",
-   "w": 7,
+   "w": 8,
    "l": 4,
    "me": false
   },
   {
    "team": "Middle Tennessee Blue Raiders",
    "abbr": "MTSU",
-   "w": 8,
+   "w": 9,
    "l": 5,
    "me": false
+  },
+  {
+   "team": "Delaware Blue Hens",
+   "abbr": "DEL",
+   "w": 8,
+   "l": 5,
+   "me": true
   },
   {
    "team": "Jacksonville State Gamecocks",
@@ -330,8 +344,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "94-99"
   },
   {
    "wk": "14",
@@ -340,7 +354,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -492,67 +507,32 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": {
-  "title": "Bryant Bulldogs",
-  "facts": [
-   [
-    "Game",
-    "Sun, Dec 20 · 1:00 PM ET · Chace Athletic Center"
-   ],
-   [
-    "Record",
-    "5-8 · 5th in Am. East by overall record"
-   ],
-   [
-    "Last game",
-    "L 60-77 at Fordham"
-   ],
-   [
-    "Streak",
-    "L3"
-   ],
-   [
-    "Offense",
-    "65.6 points per game (340th of 365)"
-   ],
-   [
-    "Defense",
-    "69.5 points allowed per game (111th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "75.9",
+   "v": "77.3",
    "k": "Points per game",
-   "rank": 204,
+   "rank": 183,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "911 points in 12 games"
+   "d": "1005 points in 13 games"
   },
   {
-   "v": "66.1",
+   "v": "68.6",
    "k": "Points allowed per game",
-   "rank": 54,
+   "rank": 93,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "793 allowed"
+   "d": "892 allowed"
   },
   {
-   "v": "+118",
+   "v": "+113",
    "k": "Point differential",
-   "rank": 119,
+   "rank": 123,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

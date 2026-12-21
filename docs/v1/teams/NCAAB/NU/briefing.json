@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T19:20:01Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 2:20 PM ET",
+ "updated": "2026-12-21T01:58:21Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
  "team": {
   "abbr": "NU",
   "name": "Northwestern Wildcats",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
+ "record": "6-7",
  "divisionPlace": "T-14th in Big Ten (0-2 conference)",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Oklahoma State",
-  "opponentRecord": "9-3",
-  "home": false,
-  "kickoffISO": "2026-12-20T18:00:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "1:00 PM ET",
-  "venue": "BOK Center",
-  "note": "Neutral site"
+  "week": "Game 14",
+  "opponent": "Chicago State",
+  "opponentRecord": "4-10",
+  "home": true,
+  "kickoffISO": "2026-12-30T01:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Welsh-Ryan Arena",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 75-67 vs. Mercyhurst",
-     "body": "Northwestern beat Mercyhurst 75-67 at home (Wed, Dec 16). That puts them at 6-6, T-14th in Big Ten (0-2 conference).",
+     "tag": "new",
+     "title": "Lost 96-71 vs. Oklahoma State",
+     "body": "Northwestern lost to Oklahoma State 96-71 on a neutral site (Sun, Dec 20). That puts them at 6-7, T-14th in Big Ten (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Oklahoma State",
-     "body": "Game 13: vs. Oklahoma State (9-3), Sun, Dec 20 at 1:00 PM ET, BOK Center.",
+     "title": "Up next: vs. Chicago State",
+     "body": "Game 14: vs. Chicago State (4-10), Tue, Dec 29 at 8:00 PM ET, Welsh-Ryan Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -311,8 +311,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "71-96"
   },
   {
    "wk": "14",
@@ -321,7 +321,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -487,31 +488,31 @@
   }
  ],
  "scouting": {
-  "title": "Oklahoma State Cowboys",
+  "title": "Chicago State Cougars",
   "facts": [
    [
     "Game",
-    "Sun, Dec 20 · 1:00 PM ET · BOK Center"
+    "Tue, Dec 29 · 8:00 PM ET · Welsh-Ryan Arena"
    ],
    [
     "Record",
-    "9-3 · T-9th in Big 12 by overall record"
+    "4-10 · 7th in NEC by overall record"
    ],
    [
     "Last game",
-    "W 79-64 vs. Oral Roberts"
+    "L 53-71 at South Dakota"
    ],
    [
     "Streak",
-    "W1"
+    "L2"
    ],
    [
     "Offense",
-    "87.4 points per game (27th of 365)"
+    "61.9 points per game (357th of 365)"
    ],
    [
     "Defense",
-    "70.2 points allowed per game (136th of 365)"
+    "77.2 points allowed per game (284th of 365)"
    ]
   ],
   "keys": [],
@@ -524,29 +525,29 @@
  },
  "teamStats": [
   {
-   "v": "69.1",
+   "v": "69.2",
    "k": "Points per game",
-   "rank": 315,
+   "rank": 313,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "829 points in 12 games"
+   "d": "900 points in 13 games"
   },
   {
-   "v": "71.2",
+   "v": "73.2",
    "k": "Points allowed per game",
-   "rank": 164,
+   "rank": 207,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "855 allowed"
+   "d": "951 allowed"
   },
   {
-   "v": "-26",
+   "v": "-51",
    "k": "Point differential",
-   "rank": 275,
+   "rank": 301,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

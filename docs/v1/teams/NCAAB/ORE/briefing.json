@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T19:20:01Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 2:20 PM ET",
+ "updated": "2026-12-21T01:58:21Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
  "team": {
   "abbr": "ORE",
   "name": "Oregon Ducks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-5",
+ "record": "8-5",
  "divisionPlace": "T-14th in Big Ten (0-2 conference)",
- "streak": "W3",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Portland State",
-  "opponentRecord": "9-4",
-  "home": true,
-  "kickoffISO": "2026-12-20T21:30:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "4:30 PM ET",
-  "venue": "Matthew Knight Arena",
+  "week": "Game 14",
+  "opponent": "Ohio State",
+  "opponentRecord": "7-6",
+  "home": false,
+  "kickoffISO": "2026-12-30T21:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Schottenstein Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 100-85 vs. Southern",
-     "body": "Oregon beat Southern 100-85 at home (Wed, Dec 16). That puts them at 7-5, T-14th in Big Ten (0-2 conference).",
+     "tag": "new",
+     "title": "Won 86-76 vs. Portland State",
+     "body": "Oregon beat Portland State 86-76 at home (Sun, Dec 20). That puts them at 8-5, T-14th in Big Ten (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Portland State",
-     "body": "Game 13: vs. Portland State (9-4), Sun, Dec 20 at 4:30 PM ET, Matthew Knight Arena.",
+     "title": "Up next: at Ohio State",
+     "body": "Game 14: at Ohio State (7-6), Wed, Dec 30 at 4:00 PM ET, Schottenstein Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Ducks Flush Slow Start, Beat Viks",
+     "body": "The Oregon men's basketball trailed early but finished strong defensively to beat Portland State on Sunday.",
+     "sources": [
+      {
+       "name": "Oregon athletics",
+       "url": "https://goducks.com/news/2026/12/20/mens-basketball-ducks-flush-slow-start-beat-viks"
+      }
+     ],
+     "image": "https://goducks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/20/ROB_3464.jpg",
+     "published": "2026-12-21T00:44:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -358,8 +372,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
-   "time": "4:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "86-76"
   },
   {
    "wk": "14",
@@ -368,7 +382,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 30",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -533,31 +548,31 @@
   }
  ],
  "scouting": {
-  "title": "Portland State Vikings",
+  "title": "Ohio State Buckeyes",
   "facts": [
    [
     "Game",
-    "Sun, Dec 20 · 4:30 PM ET · Matthew Knight Arena"
+    "Wed, Dec 30 · 4:00 PM ET · Schottenstein Center"
    ],
    [
     "Record",
-    "9-4 · T-1st in Big Sky (2-0 conference)"
+    "7-6 · T-6th in Big Ten (1-1 conference)"
    ],
    [
     "Last game",
-    "W 104-53 vs. George Fox"
+    "L 82-90 vs. Kansas"
    ],
    [
     "Streak",
-    "W6"
+    "L1"
    ],
    [
     "Offense",
-    "87.5 points per game (25th of 365)"
+    "83.5 points per game (62nd of 365)"
    ],
    [
     "Defense",
-    "69.8 points allowed per game (125th of 365)"
+    "75.1 points allowed per game (246th of 365)"
    ]
   ],
   "keys": [],
@@ -570,29 +585,29 @@
  },
  "teamStats": [
   {
-   "v": "83.4",
+   "v": "83.6",
    "k": "Points per game",
-   "rank": 66,
+   "rank": 61,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1001 points in 12 games"
+   "d": "1087 points in 13 games"
   },
   {
-   "v": "74.2",
+   "v": "74.4",
    "k": "Points allowed per game",
-   "rank": 222,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "891 allowed"
-  },
-  {
-   "v": "+110",
-   "k": "Point differential",
-   "rank": 128,
+   "rank": 230,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "967 allowed"
+  },
+  {
+   "v": "+120",
+   "k": "Point differential",
+   "rank": 120,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T07:30:45Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
+ "updated": "2026-12-21T01:58:21Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
  "team": {
   "abbr": "NDSU",
   "name": "North Dakota State Bison",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-11",
+ "record": "5-11",
  "divisionPlace": "8th in Summit by overall record",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Idaho State",
-  "opponentRecord": "4-8",
-  "home": true,
-  "kickoffISO": "2026-12-20T19:00:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Scheels Center",
+  "week": "Game 17",
+  "opponent": "Cal State Northridge",
+  "opponentRecord": "6-5",
+  "home": false,
+  "kickoffISO": "2026-12-23T03:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "10:00 PM ET",
+  "venue": "Premier America Credit Union Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 94-73 at Illinois State",
-     "body": "North Dakota State lost to Illinois State 94-73 on the road (Sun, Dec 13). That puts them at 4-11, 8th in Summit by overall record.",
+     "tag": "new",
+     "title": "Won 89-68 vs. Idaho State",
+     "body": "North Dakota State beat Idaho State 89-68 at home (Sun, Dec 20). That puts them at 5-11, 8th in Summit by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Idaho State",
-     "body": "Game 16: vs. Idaho State (4-8), Sun, Dec 20 at 2:00 PM ET, Scheels Center.",
+     "title": "Up next: at Cal State Northridge",
+     "body": "Game 17: at Cal State Northridge (6-5), Tue, Dec 22 at 10:00 PM ET, Premier America Credit Union Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Bison Put Away Idaho State for 89-68 Victory",
+     "body": "The North Dakota State men's basketball team used a 15-4 run in the second half to seal an 89-68 win over Idaho State on Sunday afternoon inside the Scheels Center.",
+     "sources": [
+      {
+       "name": "North Dakota State athletics",
+       "url": "https://gobison.com/news/2026/12/20/mens-basketball-bison-put-away-idaho-state-for-89-68-victory"
+      }
+     ],
+     "image": "https://gobison.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/20/IMG_2896_crop.jpg",
+     "published": "2026-12-20T22:14:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://gobison.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/Rob_Diaz_III_2026-11-15_MBB_CSUB_ZL_052.jpg",
      "published": "2026-12-01T22:48:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Boise State Deals Bison Defeat in Idaho Falls",
-     "body": "The Boise State Broncos posted a 97-73 victory over the North Dakota State men's basketball team on Sunday afternoon at the Snake River Invitational. It was NDSU's third and final game at the event.",
-     "sources": [
-      {
-       "name": "North Dakota State athletics",
-       "url": "https://gobison.com/news/2026/11/29/mens-basketball-boise-state-deals-bison-defeat-in-idaho-falls"
-      }
-     ],
-     "image": "https://gobison.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/NDSU-MBB-112326-2481-ZL_crop.jpg",
-     "published": "2026-11-29T23:25:00Z"
     }
    ]
   }
@@ -181,16 +181,16 @@
    "me": false
   },
   {
-   "team": "North Dakota Fighting Hawks",
-   "abbr": "UND",
-   "w": 8,
-   "l": 6,
-   "me": false
-  },
-  {
    "team": "St. Thomas-Minnesota Tommies",
    "abbr": "STMN",
    "w": 9,
+   "l": 7,
+   "me": false
+  },
+  {
+   "team": "North Dakota Fighting Hawks",
+   "abbr": "UND",
+   "w": 8,
    "l": 7,
    "me": false
   },
@@ -225,7 +225,7 @@
   {
    "team": "North Dakota State Bison",
    "abbr": "NDSU",
-   "w": 4,
+   "w": 5,
    "l": 11,
    "me": true
   }
@@ -388,8 +388,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Sun, Dec 20",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "89-68"
   },
   {
    "wk": "17",
@@ -398,7 +398,8 @@
    "label": "Gm 17",
    "labelSpoken": "Game 17",
    "date": "Tue, Dec 22",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "18",
@@ -535,31 +536,31 @@
   }
  ],
  "scouting": {
-  "title": "Idaho State Bengals",
+  "title": "Cal State Northridge Matadors",
   "facts": [
    [
     "Game",
-    "Sun, Dec 20 · 2:00 PM ET · Scheels Center"
+    "Tue, Dec 22 · 10:00 PM ET · Premier America Credit Union Arena"
    ],
    [
     "Record",
-    "4-8 · T-5th in Big Sky (1-1 conference)"
+    "6-5 · T-1st in Big West (2-0 conference)"
    ],
    [
     "Last game",
-    "L 58-83 at UC Davis"
+    "W 123-65 vs. La Sierra"
    ],
    [
     "Streak",
-    "L1"
+    "W2"
    ],
    [
     "Offense",
-    "74.8 points per game (238th of 365)"
+    "88.5 points per game (20th of 365)"
    ],
    [
     "Defense",
-    "80.8 points allowed per game (336th of 365)"
+    "81.2 points allowed per game (337th of 365)"
    ]
   ],
   "keys": [],
@@ -572,27 +573,27 @@
  },
  "teamStats": [
   {
-   "v": "76.7",
+   "v": "77.4",
    "k": "Points per game",
-   "rank": 191,
+   "rank": 177,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1150 points in 15 games"
+   "d": "1239 points in 16 games"
   },
   {
-   "v": "82.2",
+   "v": "81.3",
    "k": "Points allowed per game",
-   "rank": 343,
+   "rank": 339,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1233 allowed"
+   "d": "1301 allowed"
   },
   {
-   "v": "-83",
+   "v": "-62",
    "k": "Point differential",
-   "rank": 320,
+   "rank": 309,
    "of": 365,
    "tie": false,
    "lowIsGood": false

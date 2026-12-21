@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T19:20:01Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 2:20 PM ET",
+ "updated": "2026-12-21T01:58:21Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
  "team": {
   "abbr": "UND",
   "name": "North Dakota Fighting Hawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-6",
- "divisionPlace": "2nd in Summit by overall record",
- "streak": "W1",
+ "record": "8-7",
+ "divisionPlace": "T-3rd in Summit by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Montana State",
-  "opponentRecord": "5-6",
+  "week": "Game 16",
+  "opponent": "Colorado",
+  "opponentRecord": "6-6",
   "home": false,
-  "kickoffISO": "2026-12-20T23:00:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Worthington Arena",
+  "kickoffISO": "2026-12-22T20:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "3:00 PM ET",
+  "venue": "CU Events Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 87-80 vs. Green Bay",
-     "body": "North Dakota beat Green Bay 87-80 at home (Thu, Dec 17). That puts them at 8-6, 2nd in Summit by overall record.",
+     "tag": "new",
+     "title": "Lost 82-55 at Montana State",
+     "body": "North Dakota lost to Montana State 82-55 on the road (Sun, Dec 20). That puts them at 8-7, T-3rd in Summit by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Montana State",
-     "body": "Game 15: at Montana State (5-6), Sun, Dec 20 at 6:00 PM ET, Worthington Arena.",
+     "title": "Up next: at Colorado",
+     "body": "Game 16: at Colorado (6-6), Tue, Dec 22 at 3:00 PM ET, CU Events Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -111,18 +111,18 @@
    "me": false
   },
   {
-   "team": "North Dakota Fighting Hawks",
-   "abbr": "UND",
-   "w": 8,
-   "l": 6,
-   "me": true
-  },
-  {
    "team": "St. Thomas-Minnesota Tommies",
    "abbr": "STMN",
    "w": 9,
    "l": 7,
    "me": false
+  },
+  {
+   "team": "North Dakota Fighting Hawks",
+   "abbr": "UND",
+   "w": 8,
+   "l": 7,
+   "me": true
   },
   {
    "team": "Kansas City Roos",
@@ -155,7 +155,7 @@
   {
    "team": "North Dakota State Bison",
    "abbr": "NDSU",
-   "w": 4,
+   "w": 5,
    "l": 11,
    "me": false
   }
@@ -308,8 +308,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Sun, Dec 20",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "55-82"
   },
   {
    "wk": "16",
@@ -318,7 +318,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 22",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -463,19 +464,19 @@
   }
  ],
  "scouting": {
-  "title": "Montana State Bobcats",
+  "title": "Colorado Buffaloes",
   "facts": [
    [
     "Game",
-    "Sun, Dec 20 · 6:00 PM ET · Worthington Arena"
+    "Tue, Dec 22 · 3:00 PM ET · CU Events Center"
    ],
    [
     "Record",
-    "5-6 · T-8th in Big Sky (0-1 conference)"
+    "6-6 · T-14th in Big 12 by overall record"
    ],
    [
     "Last game",
-    "L 60-81 at San Diego State"
+    "L 70-77 vs. Purdue"
    ],
    [
     "Streak",
@@ -483,11 +484,11 @@
    ],
    [
     "Offense",
-    "79.7 points per game (137th of 365)"
+    "76.2 points per game (200th of 365)"
    ],
    [
     "Defense",
-    "70.5 points allowed per game (148th of 365)"
+    "70.2 points allowed per game (139th of 365)"
    ]
   ],
   "keys": [],
@@ -500,27 +501,27 @@
  },
  "teamStats": [
   {
-   "v": "78.2",
+   "v": "76.7",
    "k": "Points per game",
-   "rank": 164,
+   "rank": 192,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1095 points in 14 games"
+   "d": "1150 points in 15 games"
   },
   {
-   "v": "77.1",
+   "v": "77.5",
    "k": "Points allowed per game",
-   "rank": 284,
+   "rank": 291,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1080 allowed"
+   "d": "1162 allowed"
   },
   {
-   "v": "+15",
+   "v": "-12",
    "k": "Point differential",
-   "rank": 235,
+   "rank": 259,
    "of": 365,
    "tie": true,
    "lowIsGood": false

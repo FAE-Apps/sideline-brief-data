@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T19:20:01Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 2:20 PM ET",
+ "updated": "2026-12-21T01:58:21Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
  "team": {
   "abbr": "MTSU",
   "name": "Middle Tennessee Blue Raiders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-5",
- "divisionPlace": "6th in CUSA by overall record",
- "streak": "W1",
+ "record": "9-5",
+ "divisionPlace": "5th in CUSA by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Tennessee Southern",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-20T20:00:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "3:00 PM ET",
-  "venue": "Murphy Center",
+  "week": "Game 15",
+  "opponent": "Jacksonville State",
+  "opponentRecord": "7-6",
+  "home": false,
+  "kickoffISO": "2026-12-31T22:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Pete Mathews Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 83-70 at UAB",
-     "body": "Middle Tennessee beat UAB 83-70 on the road (Thu, Dec 17). That puts them at 8-5, 6th in CUSA by overall record.",
+     "tag": "new",
+     "title": "Won 97-49 vs. Tennessee Southern",
+     "body": "Middle Tennessee beat Tennessee Southern 97-49 at home (Sun, Dec 20). That puts them at 9-5, 5th in CUSA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Tennessee Southern",
-     "body": "Game 14: vs. Tennessee Southern, Sun, Dec 20 at 3:00 PM ET, Murphy Center.",
+     "title": "Up next: at Jacksonville State",
+     "body": "Game 15: at Jacksonville State (7-6), Thu, Dec 31 at 5:00 PM ET, Pete Mathews Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Middle Tennessee defeats UT Southern 97-49 in final non-conference tilt of the season",
+     "body": "MURFREESBORO, Tenn. – Middle Tennessee gave itself and its fans a feeling of accomplishment in a 97-49 win over UT Southern to end non-conference play, concluding a largely successful part of the 2026-27 season.",
+     "sources": [
+      {
+       "name": "Middle Tennessee athletics",
+       "url": "https://goblueraiders.com/news/2026/12/20/mens-basketball-middle-tennessee-defeats-ut-southern-97-49-in-final-non-conference-tilt-of-the-season"
+      }
+     ],
+     "image": "https://goblueraiders.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/20/Website_Cover_Art_Template.png",
+     "published": "2026-12-20T22:46:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -153,25 +167,25 @@
    "me": false
   },
   {
-   "team": "Delaware Blue Hens",
-   "abbr": "DEL",
-   "w": 8,
-   "l": 4,
-   "me": false
-  },
-  {
    "team": "Florida International Panthers",
    "abbr": "FIU",
-   "w": 7,
+   "w": 8,
    "l": 4,
    "me": false
   },
   {
    "team": "Middle Tennessee Blue Raiders",
    "abbr": "MTSU",
-   "w": 8,
+   "w": 9,
    "l": 5,
    "me": true
+  },
+  {
+   "team": "Delaware Blue Hens",
+   "abbr": "DEL",
+   "w": 8,
+   "l": 5,
+   "me": false
   },
   {
    "team": "Jacksonville State Gamecocks",
@@ -340,8 +354,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 20",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "97-49"
   },
   {
    "wk": "15",
@@ -350,7 +364,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -493,32 +508,67 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Jacksonville State Gamecocks",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 5:00 PM ET · Pete Mathews Coliseum"
+   ],
+   [
+    "Record",
+    "7-6 · T-7th in CUSA by overall record"
+   ],
+   [
+    "Last game",
+    "W 93-50 vs. Reinhardt"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "75.1 points per game (221st of 365)"
+   ],
+   [
+    "Defense",
+    "71.1 points allowed per game (158th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "77.4",
+   "v": "78.8",
    "k": "Points per game",
-   "rank": 178,
+   "rank": 152,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "1006 points in 13 games"
+   "d": "1103 points in 14 games"
   },
   {
-   "v": "74.5",
+   "v": "72.6",
    "k": "Points allowed per game",
-   "rank": 232,
+   "rank": 199,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "968 allowed"
+   "d": "1017 allowed"
   },
   {
-   "v": "+38",
+   "v": "+86",
    "k": "Point differential",
-   "rank": 215,
+   "rank": 156,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

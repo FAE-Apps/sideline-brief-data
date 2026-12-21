@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T07:30:45Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 2:30 AM ET",
+ "updated": "2026-12-21T01:58:21Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
  "team": {
   "abbr": "CSUF",
   "name": "Cal State Fullerton Titans",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-4",
+ "record": "7-4",
  "divisionPlace": "T-5th in Big West (1-1 conference)",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Utah Tech",
-  "opponentRecord": "7-6",
+  "week": "Game 12",
+  "opponent": "Grace University",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-20T22:00:00Z",
-  "dateLabel": "Sun, Dec 20",
-  "timeLabel": "5:00 PM ET",
+  "kickoffISO": "2026-12-22T20:00:00Z",
+  "dateLabel": "Tue, Dec 22",
+  "timeLabel": "3:00 PM ET",
   "venue": "Titan Gym",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 98-57 at BYU",
-     "body": "Cal State Fullerton lost to No. 24 BYU 98-57 on the road (Sat, Dec 12). That puts them at 6-4, T-5th in Big West (1-1 conference).",
+     "tag": "new",
+     "title": "Won 96-74 vs. Utah Tech",
+     "body": "Cal State Fullerton beat Utah Tech 96-74 at home (Sun, Dec 20). That puts them at 7-4, T-5th in Big West (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Utah Tech",
-     "body": "Game 11: vs. Utah Tech (7-6), Sun, Dec 20 at 5:00 PM ET, Titan Gym.",
+     "title": "Up next: vs. Grace University",
+     "body": "Game 12: vs. Grace University, Tue, Dec 22 at 3:00 PM ET, Titan Gym.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Titans Homestand Starts with Victory Over Utah Tech",
+     "body": "The Fullerton Titans took down Utah Tech 96-74 to begin a four-game homestand over the holiday break.",
+     "sources": [
+      {
+       "name": "Cal State Fullerton athletics",
+       "url": "https://fullertontitans.com/news/2026/12/20/mens-basketball-titans-homestand-starts-with-victory-over-utah-tech.aspx"
+      }
+     ],
+     "image": "https://fullertontitans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/20/11.28_v_Weber_State__Nate_Cordero_-2__1_.jpg",
+     "published": "2026-12-21T00:54:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -195,18 +209,18 @@
    "me": false
   },
   {
-   "team": "Cal State Bakersfield Roadrunners",
-   "abbr": "CSUB",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Cal State Fullerton Titans",
    "abbr": "CSUF",
    "w": 1,
    "l": 1,
    "me": true
+  },
+  {
+   "team": "Cal State Bakersfield Roadrunners",
+   "abbr": "CSUB",
+   "w": 1,
+   "l": 1,
+   "me": false
   },
   {
    "team": "Utah Valley Wolverines",
@@ -352,8 +366,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Sun, Dec 20",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "96-74"
   },
   {
    "wk": "12",
@@ -362,7 +376,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 22",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -544,65 +559,30 @@
    "time": "7:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Utah Tech Trailblazers",
-  "facts": [
-   [
-    "Game",
-    "Sun, Dec 20 · 5:00 PM ET · Titan Gym"
-   ],
-   [
-    "Record",
-    "7-6 · T-1st in Big Sky (2-0 conference)"
-   ],
-   [
-    "Last game",
-    "W 97-93 at UC Riverside"
-   ],
-   [
-    "Streak",
-    "W5"
-   ],
-   [
-    "Offense",
-    "84.8 points per game (48th of 365)"
-   ],
-   [
-    "Defense",
-    "79.9 points allowed per game (324th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "84.7",
+   "v": "85.7",
    "k": "Points per game",
-   "rank": 50,
+   "rank": 40,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "847 points in 10 games"
+   "d": "943 points in 11 games"
   },
   {
-   "v": "82.4",
+   "v": "81.6",
    "k": "Points allowed per game",
-   "rank": 346,
+   "rank": 343,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "824 allowed"
+   "d": "898 allowed"
   },
   {
-   "v": "+23",
+   "v": "+45",
    "k": "Point differential",
-   "rank": 225,
+   "rank": 208,
    "of": 365,
    "tie": true,
    "lowIsGood": false

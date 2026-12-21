@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-20T19:20:01Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 2:20 PM ET",
+ "updated": "2026-12-21T01:58:21Z",
+ "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
  "team": {
   "abbr": "SOU",
   "name": "Southern Jaguars",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-10",
- "divisionPlace": "6th in SWAC by overall record",
- "streak": "L3",
+ "record": "2-11",
+ "divisionPlace": "7th in SWAC by overall record",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "California",
-  "opponentRecord": "9-3",
-  "home": false,
-  "kickoffISO": "2026-12-20T20:00:00Z",
-  "dateLabel": "Sun, Dec 20",
+  "week": "Game 14",
+  "opponent": "Southern-New Orleans",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-28T20:00:00Z",
+  "dateLabel": "Mon, Dec 28",
   "timeLabel": "3:00 PM ET",
-  "venue": "Haas Pavilion",
+  "venue": "F.G. Clark Activity Center",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 88-83 at Pacific",
-     "body": "Southern lost to Pacific 88-83 on the road (Fri, Dec 18). That puts them at 2-10, 6th in SWAC by overall record.",
+     "title": "Lost 101-57 at California",
+     "body": "Southern lost to California 101-57 on the road (Sun, Dec 20). That puts them at 2-11, 7th in SWAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at California",
-     "body": "Game 13: at California (9-3), Sun, Dec 20 at 3:00 PM ET, Haas Pavilion.",
+     "title": "Up next: vs. Southern-New Orleans",
+     "body": "Game 14: vs. Southern-New Orleans, Mon, Dec 28 at 3:00 PM ET, F.G. Clark Activity Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Porter, Lawson Lead Southern to Commanding 116-45 Victory Over Mobile Ahead of Christmas Break",
+     "body": "BATON ROUGE, LA — DeMya Porter and Taniya Lawson scored 23 points apiece as Southern University delivered a dominant performance on both ends of the floor, overwhelming the University of Mobile 116-45 Sunday afternoon at the F.G. Clark Activity Center in its final game before the Christmas break.",
+     "sources": [
+      {
+       "name": "Southern athletics",
+       "url": "https://gojagsports.com/news/2026/12/20/womens-basketball-porter-lawson-lead-southern-to-commanding-116-45-victory-over-mobile-ahead-of-christmas-break.aspx"
+      }
+     ],
+     "image": "https://gojagsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/3/13/SU_WBB_in_Semifinal.JPEG",
+     "published": "2026-12-20T22:01:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://gojagsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/IMG_5501.JPG",
      "published": "2026-12-01T19:11:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Three Jaguars Earn All-SWAC Football Honors",
-     "body": "BATON ROUGE, LA — Following a season highlighted by historic individual performances and the resurgence of Southern University football, three Jaguars earned 2026 Southwestern Athletic Conference postseason honors, the league announced Monday.",
-     "sources": [
-      {
-       "name": "Southern athletics",
-       "url": "https://gojagsports.com/news/2026/12/1/three-jaguars-earn-all-swac-football-honors.aspx"
-      }
-     ],
-     "image": "https://gojagsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/7/Trey_Holly.png",
-     "published": "2026-12-01T17:55:00Z"
     }
    ]
   }
@@ -205,14 +205,21 @@
    "team": "Jackson State Tigers",
    "abbr": "JKST",
    "w": 2,
-   "l": 9,
+   "l": 10,
+   "me": false
+  },
+  {
+   "team": "Bethune-Cookman Wildcats",
+   "abbr": "BCU",
+   "w": 2,
+   "l": 10,
    "me": false
   },
   {
    "team": "Southern Jaguars",
    "abbr": "SOU",
    "w": 2,
-   "l": 10,
+   "l": 11,
    "me": true
   },
   {
@@ -220,13 +227,6 @@
    "abbr": "UAPB",
    "w": 2,
    "l": 12,
-   "me": false
-  },
-  {
-   "team": "Bethune-Cookman Wildcats",
-   "abbr": "BCU",
-   "w": 1,
-   "l": 10,
    "me": false
   },
   {
@@ -247,7 +247,7 @@
    "team": "Alcorn State Braves",
    "abbr": "ALCN",
    "w": 0,
-   "l": 12,
+   "l": 13,
    "me": false
   },
   {
@@ -386,8 +386,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Sun, Dec 20",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "57-101"
   },
   {
    "wk": "14",
@@ -396,7 +396,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 28",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -547,65 +548,30 @@
    "date": "Thu, Mar 4"
   }
  ],
- "scouting": {
-  "title": "California Golden Bears",
-  "facts": [
-   [
-    "Game",
-    "Sun, Dec 20 · 3:00 PM ET · Haas Pavilion"
-   ],
-   [
-    "Record",
-    "9-3 · T-2nd in ACC (0-0 conference)"
-   ],
-   [
-    "Last game",
-    "W 90-72 vs. UC Riverside"
-   ],
-   [
-    "Streak",
-    "W2"
-   ],
-   [
-    "Offense",
-    "81.2 points per game (117th of 365)"
-   ],
-   [
-    "Defense",
-    "70.8 points allowed per game (151st of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "73.0",
+   "v": "71.8",
    "k": "Points per game",
-   "rank": 271,
+   "rank": 288,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "876 points in 12 games"
+   "d": "933 points in 13 games"
   },
   {
-   "v": "86.9",
+   "v": "88.0",
    "k": "Points allowed per game",
-   "rank": 357,
+   "rank": 359,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1043 allowed"
+   "d": "1144 allowed"
   },
   {
-   "v": "-167",
+   "v": "-211",
    "k": "Point differential",
-   "rank": 348,
+   "rank": 355,
    "of": 365,
    "tie": false,
    "lowIsGood": false
