@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T02:02:01Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 9:02 PM ET",
+ "updated": "2026-12-22T04:32:00Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 11:32 PM ET",
  "team": {
   "abbr": "KC",
   "name": "Kansas City Chiefs",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "9-4",
- "divisionPlace": "2nd in AFC West (1.5 games back)",
- "streak": "L1",
+ "record": "9-5",
+ "divisionPlace": "2nd in AFC West (2 games back)",
+ "streak": "L2",
  "nextGame": {
-  "week": "Week 15",
-  "opponent": "Patriots",
-  "opponentRecord": "7-6",
+  "week": "Week 16",
+  "opponent": "49ers",
+  "opponentRecord": "13-1",
   "home": true,
-  "kickoffISO": "2026-12-22T01:15:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "8:15 PM ET",
+  "kickoffISO": "2026-12-27T21:25:00Z",
+  "dateLabel": "Sun, Dec 27",
+  "timeLabel": "4:25 PM ET",
   "venue": "GEHA Field at Arrowhead Stadium",
-  "line": "KC -10.5 · O/U 36.5",
-  "moneyline": "NE +468 · KC -640"
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 30-20 at Bengals",
-     "body": "The Chiefs lost to the Bengals 30-20 on the road in Week 14 (Sun, Dec 13). That puts them at 9-4, 2nd in AFC West (1.5 games back). Passing: Patrick Mahomes 19/34, 243 yds, 2 TD, 2 INT. Rushing: Kenneth Walker III 19 car, 59 yds. Receiving: Travis Kelce 7 rec, 100 yds, 1 TD.",
+     "tag": "new",
+     "title": "Lost 23-20 vs. Patriots",
+     "body": "The Chiefs lost to the Patriots 23-20 at home in Week 15 (Mon, Dec 21). That puts them at 9-5, 2nd in AFC West (2 games back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202612130cin.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612210kan.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Patriots",
-     "body": "Week 15: vs. the New England Patriots (7-6), Mon, Dec 21 at 8:15 PM ET, GEHA Field at Arrowhead Stadium. Line: KC -10.5 · O/U 36.5.",
+     "title": "Up next: vs. 49ers",
+     "body": "Week 16: vs. the San Francisco 49ers (13-1), Sun, Dec 27 at 4:25 PM ET, GEHA Field at Arrowhead Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -291,7 +291,7 @@
    "note": "Week 15 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 15 injury report (via nflverse).",
+ "injuryNote": "From the official Week 15 injury report (via nflverse). The Week 16 report starts with Wednesday's practice.",
  "standings": [
   {
    "team": "Denver Broncos",
@@ -304,7 +304,7 @@
    "team": "Kansas City Chiefs",
    "abbr": "KC",
    "w": 9,
-   "l": 4,
+   "l": 5,
    "me": true
   },
   {
@@ -371,7 +371,7 @@
     "team": "Kansas City Chiefs",
     "abbr": "KC",
     "w": 9,
-    "l": 4,
+    "l": 5,
     "divisionLeader": false,
     "tied": false,
     "me": true
@@ -394,17 +394,17 @@
     "w": 8,
     "l": 6,
     "divisionLeader": false,
-    "tied": false,
+    "tied": true,
     "me": false
    },
    {
     "seed": 8,
     "team": "New England Patriots",
     "abbr": "NE",
-    "w": 7,
+    "w": 8,
     "l": 6,
     "divisionLeader": false,
-    "tied": false,
+    "tied": true,
     "me": false
    },
    {
@@ -887,15 +887,16 @@
    "opp": "New England Patriots",
    "home": true,
    "date": "Mon, Dec 21",
-   "time": "8:15 PM ET",
-   "next": true
+   "result": "L",
+   "score": "20-23"
   },
   {
    "wk": "16",
    "opp": "San Francisco 49ers",
    "home": true,
    "date": "Sun, Dec 27",
-   "time": "4:25 PM ET"
+   "time": "4:25 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -913,39 +914,35 @@
   }
  ],
  "scouting": {
-  "title": "New England Patriots",
+  "title": "San Francisco 49ers",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 8:15 PM ET · GEHA Field at Arrowhead Stadium"
+    "Sun, Dec 27 · 4:25 PM ET · GEHA Field at Arrowhead Stadium"
    ],
    [
     "Record",
-    "7-6 · 2nd in AFC East (4.5 games back)"
-   ],
-   [
-    "Line",
-    "KC -10.5 · O/U 36.5 · NE +468 · KC -640"
+    "13-1 · 1st in NFC West (leads by 4 games)"
    ],
    [
     "Last game",
-    "L 9-10 vs. Vikings"
+    "W 31-21 at Chargers"
    ],
    [
     "Streak",
-    "L1"
+    "W7"
    ],
    [
     "Offense",
-    "22.4 points per game (18th of 32)"
+    "30.5 points per game (1st of 32)"
    ],
    [
     "Defense",
-    "22.0 points allowed per game (12th of 32)"
+    "19.9 points allowed per game (7th of 32)"
    ],
    [
     "Injuries",
-    "Week 15: 2 ruled out (Drake Maye, Caleb Lomu)"
+    "Week 15: 1 ruled out (Deommodore Lenoir)"
    ]
   ],
   "keys": [],
@@ -955,32 +952,32 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "New England Patriots official site",
-    "url": "https://www.patriots.com"
+    "name": "San Francisco 49ers official site",
+    "url": "https://www.49ers.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "24.5",
+   "v": "24.1",
    "k": "Points per game",
-   "rank": 9,
+   "rank": 11,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "318 points in 13 games"
+   "d": "338 points in 14 games"
   },
   {
-   "v": "16.6",
+   "v": "17.1",
    "k": "Points allowed per game",
-   "rank": 3,
+   "rank": 4,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "216 allowed"
+   "d": "239 allowed"
   },
   {
-   "v": "+102",
+   "v": "+99",
    "k": "Point differential",
    "rank": 5,
    "of": 32,
