@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T01:43:08Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
+ "updated": "2026-12-22T07:45:26Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "TEX",
   "name": "Texas Longhorns",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "12-0",
+ "record": "13-0",
  "divisionPlace": "T-1st in SEC by overall record",
- "streak": "W12",
+ "streak": "W13",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Prairie View A&M",
-  "opponentRecord": "4-8",
+  "week": "Game 14",
+  "opponent": "East Texas A&M",
+  "opponentRecord": "4-9",
   "home": true,
-  "kickoffISO": "2026-12-22T01:00:00Z",
-  "dateLabel": "Mon, Dec 21",
+  "kickoffISO": "2026-12-30T01:00:00Z",
+  "dateLabel": "Tue, Dec 29",
   "timeLabel": "8:00 PM ET",
   "venue": "Moody Center",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 88-76 vs. Memphis",
-     "body": "Texas beat Memphis 88-76 at home (Wed, Dec 16). That puts them at 12-0, T-1st in SEC by overall record.",
+     "tag": "new",
+     "title": "Won 117-55 vs. Prairie View A&M",
+     "body": "Texas beat Prairie View A&M 117-55 at home (Mon, Dec 21). That puts them at 13-0, T-1st in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Prairie View A&M",
-     "body": "Game 13: vs. Prairie View A&M (4-8), Mon, Dec 21 at 8:00 PM ET, Moody Center.",
+     "title": "Up next: vs. East Texas A&M",
+     "body": "Game 14: vs. East Texas A&M (4-9), Tue, Dec 29 at 8:00 PM ET, Moody Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 2 in the AP Top 25",
-     "body": "Texas is ranked No. 2 in the latest AP Top 25, at 12-0.",
+     "body": "Texas is ranked No. 2 in the latest AP Top 25, at 13-0.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -80,18 +80,18 @@
    "me": false
   },
   {
+   "team": "Texas Longhorns",
+   "abbr": "TEX",
+   "w": 13,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "LSU Tigers",
    "abbr": "LSU",
    "w": 12,
    "l": 0,
    "me": false
-  },
-  {
-   "team": "Texas Longhorns",
-   "abbr": "TEX",
-   "w": 12,
-   "l": 0,
-   "me": true
   },
   {
    "team": "Texas A&M Aggies",
@@ -110,7 +110,7 @@
   {
    "team": "Florida Gators",
    "abbr": "FLA",
-   "w": 10,
+   "w": 11,
    "l": 2,
    "me": false
   },
@@ -150,13 +150,6 @@
    "me": false
   },
   {
-   "team": "Alabama Crimson Tide",
-   "abbr": "ALA",
-   "w": 8,
-   "l": 4,
-   "me": false
-  },
-  {
    "team": "Auburn Tigers",
    "abbr": "AUB",
    "w": 8,
@@ -175,6 +168,13 @@
    "abbr": "ARK",
    "w": 8,
    "l": 4,
+   "me": false
+  },
+  {
+   "team": "Alabama Crimson Tide",
+   "abbr": "ALA",
+   "w": 8,
+   "l": 5,
    "me": false
   },
   {
@@ -313,8 +313,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 21",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "117-55"
   },
   {
    "wk": "14",
@@ -323,7 +323,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -488,31 +489,31 @@
   }
  ],
  "scouting": {
-  "title": "Prairie View A&M Panthers",
+  "title": "East Texas A&M Lions",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 8:00 PM ET · Moody Center"
+    "Tue, Dec 29 · 8:00 PM ET · Moody Center"
    ],
    [
     "Record",
-    "4-8 · 3rd in SWAC by overall record"
+    "4-9 · T-11th in Southland (0-4 conference)"
    ],
    [
     "Last game",
-    "W 103-51 vs. Texas College"
+    "L 69-78 vs. McNeese"
    ],
    [
     "Streak",
-    "W1"
+    "L6"
    ],
    [
     "Offense",
-    "72.1 points per game (281st of 365)"
+    "72.9 points per game (270th of 365)"
    ],
    [
     "Defense",
-    "74.9 points allowed per game (242nd of 365)"
+    "82.1 points allowed per game (344th of 365)"
    ]
   ],
   "keys": [],
@@ -525,27 +526,27 @@
  },
  "teamStats": [
   {
-   "v": "88.8",
+   "v": "90.9",
    "k": "Points per game",
-   "rank": 18,
+   "rank": 11,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1065 points in 12 games"
+   "d": "1182 points in 13 games"
   },
   {
-   "v": "65.8",
+   "v": "64.9",
    "k": "Points allowed per game",
-   "rank": 47,
+   "rank": 42,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "789 allowed"
+   "d": "844 allowed"
   },
   {
-   "v": "+276",
+   "v": "+338",
    "k": "Point differential",
-   "rank": 11,
+   "rank": 4,
    "of": 365,
    "tie": false,
    "lowIsGood": false

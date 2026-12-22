@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T01:43:08Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
+ "updated": "2026-12-22T07:45:26Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "UNM",
   "name": "New Mexico Lobos",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-3",
- "divisionPlace": "T-4th in Mountain West by overall record",
- "streak": "L1",
+ "record": "9-3",
+ "divisionPlace": "4th in Mountain West by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Oregon State",
-  "opponentRecord": "13-0",
+  "week": "Game 13",
+  "opponent": "Boise State",
+  "opponentRecord": "9-4",
   "home": false,
-  "kickoffISO": "2026-12-22T01:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2026-12-23T20:30:00Z",
+  "dateLabel": "Wed, Dec 23",
+  "timeLabel": "3:30 PM ET",
   "venue": "Pavilion",
   "note": "Neutral site"
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 88-79 at UC Irvine",
-     "body": "New Mexico lost to UC Irvine 88-79 on the road (Fri, Dec 18). That puts them at 8-3, T-4th in Mountain West by overall record.",
+     "tag": "new",
+     "title": "Won 83-79 vs. Oregon State",
+     "body": "New Mexico beat Oregon State 83-79 on a neutral site (Mon, Dec 21). That puts them at 9-3, 4th in Mountain West by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Oregon State",
-     "body": "Game 12: vs. Oregon State (13-0), Mon, Dec 21 at 8:00 PM ET, Pavilion.",
+     "title": "Up next: vs. Boise State",
+     "body": "Game 13: vs. Boise State (9-4), Wed, Dec 23 at 3:30 PM ET, Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -80,7 +80,7 @@
   {
    "team": "New Mexico Lobos",
    "abbr": "UNM",
-   "w": 8,
+   "w": 9,
    "l": 3,
    "me": true
   },
@@ -88,7 +88,7 @@
    "team": "UTEP Miners",
    "abbr": "UTEP",
    "w": 8,
-   "l": 3,
+   "l": 4,
    "me": false
   },
   {
@@ -245,8 +245,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Mon, Dec 21",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "83-79"
   },
   {
    "wk": "13",
@@ -255,7 +255,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 23",
-   "time": "3:30 PM ET"
+   "time": "3:30 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -422,31 +423,31 @@
   }
  ],
  "scouting": {
-  "title": "Oregon State Beavers",
+  "title": "Boise State Broncos",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 8:00 PM ET · Pavilion"
+    "Wed, Dec 23 · 3:30 PM ET · Pavilion"
    ],
    [
     "Record",
-    "13-0 · 1st in Pac-12 by overall record"
+    "9-4 · 5th in Pac-12 by overall record"
    ],
    [
     "Last game",
-    "W 107-76 vs. Cleveland State"
+    "L 75-83 vs. Santa Clara"
    ],
    [
     "Streak",
-    "W13"
+    "L1"
    ],
    [
     "Offense",
-    "93.2 points per game (5th of 365)"
+    "90.4 points per game (12th of 365)"
    ],
    [
     "Defense",
-    "74.4 points allowed per game (228th of 365)"
+    "75.0 points allowed per game (244th of 365)"
    ]
   ],
   "keys": [],
@@ -459,29 +460,29 @@
  },
  "teamStats": [
   {
-   "v": "85.9",
+   "v": "85.7",
    "k": "Points per game",
-   "rank": 42,
+   "rank": 44,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "945 points in 11 games"
+   "d": "1028 points in 12 games"
   },
   {
-   "v": "76.1",
+   "v": "76.3",
    "k": "Points allowed per game",
-   "rank": 266,
+   "rank": 273,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "837 allowed"
+   "d": "916 allowed"
   },
   {
-   "v": "+108",
+   "v": "+112",
    "k": "Point differential",
-   "rank": 134,
+   "rank": 127,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

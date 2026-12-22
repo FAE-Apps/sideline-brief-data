@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T01:43:08Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
+ "updated": "2026-12-22T07:45:26Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "BEL",
   "name": "Belmont Bruins",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-4",
- "divisionPlace": "T-1st in MVC (1-0 conference)",
- "streak": "W4",
+ "record": "9-5",
+ "divisionPlace": "T-5th in MVC (1-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Illinois State",
-  "opponentRecord": "7-6",
-  "home": false,
-  "kickoffISO": "2026-12-22T02:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "9:00 PM ET",
-  "venue": "CEFCU Arena",
+  "week": "Game 15",
+  "opponent": "Northern Iowa",
+  "opponentRecord": "6-8",
+  "home": true,
+  "kickoffISO": "2026-12-30T00:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Curb Event Center Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 75-68 at Bradley",
-     "body": "Belmont beat Bradley 75-68 on the road (Fri, Dec 18). That puts them at 9-4, T-1st in MVC (1-0 conference).",
+     "tag": "new",
+     "title": "Lost 75-67 at Illinois State",
+     "body": "Belmont lost to Illinois State 75-67 on the road (Mon, Dec 21). That puts them at 9-5, T-5th in MVC (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Illinois State",
-     "body": "Game 14: at Illinois State (7-6), Mon, Dec 21 at 9:00 PM ET, CEFCU Arena.",
+     "title": "Up next: vs. Northern Iowa",
+     "body": "Game 15: vs. Northern Iowa (6-8), Tue, Dec 29 at 7:00 PM ET, Curb Event Center Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men's Basketbll Falls at Illinois State",
+     "body": "Hard-Fought Game Goes to Final Minute",
+     "sources": [
+      {
+       "name": "Belmont athletics",
+       "url": "https://belmontbruins.com/news/2026/12/21/mens-basketball-mens-basketbll-falls-at-illinois-state.aspx"
+      }
+     ],
+     "image": "https://belmontbruins.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/Photo_Dec_21_2026__9_58_28_PM.jpg",
+     "published": "2026-12-22T05:53:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -124,20 +138,6 @@
      ],
      "image": "https://belmontbruins.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/6U7A0893.jpg",
      "published": "2026-12-15T17:19:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Jenkins Leads Men's Basketball Past College of Charleston",
-     "body": "Bench Provides Huge Production in Victory",
-     "sources": [
-      {
-       "name": "Belmont athletics",
-       "url": "https://belmontbruins.com/news/2026/12/14/jenkins-leads-mens-basketball-past-college-of-charleston.aspx"
-      }
-     ],
-     "image": "https://belmontbruins.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/6U7A3768.jpeg",
-     "published": "2026-12-15T04:27:00Z"
     }
    ]
   }
@@ -160,13 +160,6 @@
    "me": false
   },
   {
-   "team": "Belmont Bruins",
-   "abbr": "BEL",
-   "w": 1,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "Southern Illinois Salukis",
    "abbr": "SIU",
    "w": 1,
@@ -178,6 +171,27 @@
    "abbr": "DRKE",
    "w": 1,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Belmont Bruins",
+   "abbr": "BEL",
+   "w": 1,
+   "l": 1,
+   "me": true
+  },
+  {
+   "team": "Illinois State Redbirds",
+   "abbr": "ILST",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Northern Iowa Panthers",
+   "abbr": "UNI",
+   "w": 1,
+   "l": 1,
    "me": false
   },
   {
@@ -195,20 +209,6 @@
    "me": false
   },
   {
-   "team": "Illinois State Redbirds",
-   "abbr": "ILST",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Northern Iowa Panthers",
-   "abbr": "UNI",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Indiana State Sycamores",
    "abbr": "INST",
    "w": 0,
@@ -219,7 +219,7 @@
    "team": "Bradley Braves",
    "abbr": "BRAD",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -361,8 +361,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "67-75"
   },
   {
    "wk": "15",
@@ -371,7 +371,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -514,31 +515,31 @@
   }
  ],
  "scouting": {
-  "title": "Illinois State Redbirds",
+  "title": "Northern Iowa Panthers",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 9:00 PM ET · CEFCU Arena"
+    "Tue, Dec 29 · 7:00 PM ET · Curb Event Center Arena"
    ],
    [
     "Record",
-    "7-6 · T-6th in MVC (0-1 conference)"
+    "6-8 · T-5th in MVC (1-1 conference)"
    ],
    [
     "Last game",
-    "L 69-95 at Murray State"
+    "W 69-66 vs. Bradley"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "82.4 points per game (88th of 365)"
+    "74.9 points per game (227th of 365)"
    ],
    [
     "Defense",
-    "70.8 points allowed per game (150th of 365)"
+    "77.9 points allowed per game (295th of 365)"
    ]
   ],
   "keys": [],
@@ -551,29 +552,29 @@
  },
  "teamStats": [
   {
-   "v": "72.1",
+   "v": "71.7",
    "k": "Points per game",
-   "rank": 283,
+   "rank": 289,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "937 points in 13 games"
+   "d": "1004 points in 14 games"
   },
   {
-   "v": "65.7",
+   "v": "66.4",
    "k": "Points allowed per game",
-   "rank": 46,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "854 allowed"
-  },
-  {
-   "v": "+83",
-   "k": "Point differential",
-   "rank": 163,
+   "rank": 56,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "929 allowed"
+  },
+  {
+   "v": "+75",
+   "k": "Point differential",
+   "rank": 174,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

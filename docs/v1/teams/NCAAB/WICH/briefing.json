@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T01:43:08Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
+ "updated": "2026-12-22T07:45:26Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "WICH",
   "name": "Wichita State Shockers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "11-2",
- "divisionPlace": "T-1st in American by overall record",
- "streak": "W2",
+ "record": "11-3",
+ "divisionPlace": "2nd in American by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Jacksonville State",
-  "opponentRecord": "7-6",
+  "week": "Game 15",
+  "opponent": "North Texas",
+  "opponentRecord": "8-5",
   "home": true,
-  "kickoffISO": "2026-12-22T00:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2027-01-01T01:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "8:00 PM ET",
   "venue": "Charles Koch Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 91-65 vs. South Carolina State",
-     "body": "Wichita State beat South Carolina State 91-65 at home (Fri, Dec 18). That puts them at 11-2, T-1st in American by overall record.",
+     "tag": "new",
+     "title": "Lost 80-79 vs. Jacksonville State",
+     "body": "Wichita State lost to Jacksonville State 80-79 at home (Mon, Dec 21). That puts them at 11-3, 2nd in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Jacksonville State",
-     "body": "Game 14: vs. Jacksonville State (7-6), Mon, Dec 21 at 7:00 PM ET, Charles Koch Arena.",
+     "title": "Up next: vs. North Texas",
+     "body": "Game 15: vs. North Texas (8-5), Thu, Dec 31 at 8:00 PM ET, Charles Koch Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Jax State Snaps Wichita State's Home Win Streak",
+     "body": "In a game that featured 21 lead changes and nine ties, it was the visiting team Jacksonville State that came out on the right side, edging Wichita State, 80-79, Monday night in Charles Koch Arena.",
+     "sources": [
+      {
+       "name": "Wichita State athletics",
+       "url": "https://goshockers.com/news/2026/12/21/mens-basketball-jax-state-snaps-wichita-states-home-win-streak.aspx"
+      }
+     ],
+     "image": "https://goshockers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/WSU_MBB_JaxState_LA-46.jpg",
+     "published": "2026-12-22T02:34:00Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://goshockers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/17/WSU_MBB_Cameron_LA-45.jpg",
      "published": "2026-12-17T17:45:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "RH: Podcast with Milton, Leyva on Shocker Basketball",
-     "body": "Wichita State women's basketball freshmen Mari Milton and Alexis Leyva join us after Tuesday's 75-71 win over Jacksonville State. We discuss Tuesday's comeback, turnovers and improved defense.",
-     "sources": [
-      {
-       "name": "Wichita State athletics",
-       "url": "https://goshockers.com/news/2026/12/17/womens-basketball-rh-podcast-with-milton-leyva-on-shocker-basketball.aspx"
-      }
-     ],
-     "image": "https://goshockers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2023/7/13/Podcast_logo_story.jpg",
-     "published": "2026-12-17T12:30:00Z"
     }
    ]
   }
@@ -174,18 +174,18 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Wichita State Shockers",
-   "abbr": "WICH",
-   "w": 11,
-   "l": 2,
-   "me": true
-  },
-  {
    "team": "Charlotte 49ers",
    "abbr": "CLT",
    "w": 11,
    "l": 2,
    "me": false
+  },
+  {
+   "team": "Wichita State Shockers",
+   "abbr": "WICH",
+   "w": 11,
+   "l": 3,
+   "me": true
   },
   {
    "team": "Tulsa Golden Hurricane",
@@ -403,8 +403,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "79-80"
   },
   {
    "wk": "15",
@@ -413,7 +413,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -555,31 +556,31 @@
   }
  ],
  "scouting": {
-  "title": "Jacksonville State Gamecocks",
+  "title": "North Texas Mean Green",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 7:00 PM ET · Charles Koch Arena"
+    "Thu, Dec 31 · 8:00 PM ET · Charles Koch Arena"
    ],
    [
     "Record",
-    "7-6 · T-7th in CUSA by overall record"
+    "8-5 · T-5th in American by overall record"
    ],
    [
     "Last game",
-    "W 93-50 vs. Reinhardt"
+    "L 62-66 vs. Bethune-Cookman"
    ],
    [
     "Streak",
-    "W2"
+    "L1"
    ],
    [
     "Offense",
-    "75.1 points per game (223rd of 365)"
+    "74.7 points per game (232nd of 365)"
    ],
    [
     "Defense",
-    "71.1 points allowed per game (158th of 365)"
+    "66.8 points allowed per game (64th of 365)"
    ]
   ],
   "keys": [],
@@ -592,27 +593,27 @@
  },
  "teamStats": [
   {
-   "v": "87.2",
+   "v": "86.6",
    "k": "Points per game",
-   "rank": 29,
+   "rank": 35,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1134 points in 13 games"
+   "d": "1213 points in 14 games"
   },
   {
-   "v": "69.9",
+   "v": "70.6",
    "k": "Points allowed per game",
-   "rank": 125,
+   "rank": 149,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "909 allowed"
+   "d": "989 allowed"
   },
   {
-   "v": "+225",
+   "v": "+224",
    "k": "Point differential",
-   "rank": 36,
+   "rank": 35,
    "of": 365,
    "tie": false,
    "lowIsGood": false

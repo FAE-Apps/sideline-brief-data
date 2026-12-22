@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T01:43:08Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
+ "updated": "2026-12-22T07:45:26Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "LAF",
   "name": "Lafayette Leopards",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-8",
- "divisionPlace": "7th in Patriot by overall record",
- "streak": "L3",
+ "record": "5-9",
+ "divisionPlace": "T-7th in Patriot by overall record",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Richmond",
-  "opponentRecord": "8-5",
+  "week": "Game 15",
+  "opponent": "Navy",
+  "opponentRecord": "7-7",
   "home": false,
-  "kickoffISO": "2026-12-22T00:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Robins Center",
+  "kickoffISO": "2026-12-30T21:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Alumni Hall (Navy)",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 68-45 at Penn State",
-     "body": "Lafayette lost to Penn State 68-45 on the road (Sat, Dec 19). That puts them at 5-8, 7th in Patriot by overall record.",
+     "tag": "new",
+     "title": "Lost 100-76 at Richmond",
+     "body": "Lafayette lost to Richmond 100-76 on the road (Mon, Dec 21). That puts them at 5-9, T-7th in Patriot by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Richmond",
-     "body": "Game 14: at Richmond (8-5), Mon, Dec 21 at 7:00 PM ET, Robins Center.",
+     "title": "Up next: at Navy",
+     "body": "Game 15: at Navy (7-7), Wed, Dec 30 at 4:00 PM ET, Alumni Hall (Navy).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Lafayette Takes on Richmond in Road Matchup",
+     "body": "Lafayette Men's Basketball closed out its non-conference slate on Monday evening, dropping a 100-76 decision to Richmond at Robins Center.",
+     "sources": [
+      {
+       "name": "Lafayette athletics",
+       "url": "https://goleopards.com/news/2026/12/21/mens-basketball-lafayette-takes-on-richmond-in-road-matchup.aspx"
+      }
+     ],
+     "image": "https://goleopards.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/PANA7650.jpg",
+     "published": "2026-12-22T02:44:00Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -177,19 +191,19 @@
    "team": "Lafayette Leopards",
    "abbr": "LAF",
    "w": 5,
-   "l": 8,
+   "l": 9,
    "me": true
-  },
-  {
-   "team": "Loyola Maryland Greyhounds",
-   "abbr": "LMD",
-   "w": 4,
-   "l": 8,
-   "me": false
   },
   {
    "team": "Bucknell Bison",
    "abbr": "BUCK",
+   "w": 5,
+   "l": 9,
+   "me": false
+  },
+  {
+   "team": "Loyola Maryland Greyhounds",
+   "abbr": "LMD",
    "w": 4,
    "l": 9,
    "me": false
@@ -340,8 +354,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "76-100"
   },
   {
    "wk": "15",
@@ -350,7 +364,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -493,19 +508,19 @@
   }
  ],
  "scouting": {
-  "title": "Richmond Spiders",
+  "title": "Navy Midshipmen",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 7:00 PM ET · Robins Center"
+    "Wed, Dec 30 · 4:00 PM ET · Alumni Hall (Navy)"
    ],
    [
     "Record",
-    "8-5 · T-10th in A-10 by overall record"
+    "7-7 · T-4th in Patriot by overall record"
    ],
    [
     "Last game",
-    "L 87-96 vs. William & Mary"
+    "L 60-71 vs. Presbyterian"
    ],
    [
     "Streak",
@@ -513,11 +528,11 @@
    ],
    [
     "Offense",
-    "83.0 points per game (73rd of 365)"
+    "67.1 points per game (330th of 365)"
    ],
    [
     "Defense",
-    "75.8 points allowed per game (261st of 365)"
+    "68.4 points allowed per game (88th of 365)"
    ]
   ],
   "keys": [],
@@ -530,29 +545,29 @@
  },
  "teamStats": [
   {
-   "v": "73.3",
+   "v": "73.5",
    "k": "Points per game",
-   "rank": 264,
+   "rank": 262,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "953 points in 13 games"
+   "d": "1029 points in 14 games"
   },
   {
-   "v": "71.8",
+   "v": "73.9",
    "k": "Points allowed per game",
-   "rank": 180,
+   "rank": 222,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "934 allowed"
+   "d": "1034 allowed"
   },
   {
-   "v": "+19",
+   "v": "-5",
    "k": "Point differential",
-   "rank": 234,
+   "rank": 258,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

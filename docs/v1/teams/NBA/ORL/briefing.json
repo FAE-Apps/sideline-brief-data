@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T01:43:08Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
+ "updated": "2026-12-22T07:45:26Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "ORL",
   "name": "Orlando Magic",
@@ -10,16 +10,16 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "14-13",
- "divisionPlace": "7th in the Eastern Conference",
- "streak": "L1",
+ "record": "15-13",
+ "divisionPlace": "6th in the Eastern Conference",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 28",
-  "opponent": "Kings",
-  "opponentRecord": "4-23",
+  "week": "Game 29",
+  "opponent": "Hornets",
+  "opponentRecord": "10-18",
   "home": true,
-  "kickoffISO": "2026-12-22T00:00:00Z",
-  "dateLabel": "Mon, Dec 21",
+  "kickoffISO": "2026-12-24T00:00:00Z",
+  "dateLabel": "Wed, Dec 23",
   "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 99-91 at Hawks",
-     "body": "The Magic lost to the Hawks 99-91 on the road (Sat, Dec 19). They are 14-13, 7th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Won 136-103 vs. Kings",
+     "body": "The Magic beat the Kings 136-103 at home (Mon, Dec 21). They are 15-13, 6th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Kings",
-     "body": "Game 28: vs. the Kings (4-23), Mon, Dec 21 at 7:00 PM ET.",
+     "title": "Up next: vs. Hornets",
+     "body": "Game 29: vs. the Hornets (10-18), Wed, Dec 23 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -66,7 +66,7 @@
   {
    "team": "Miami Heat",
    "abbr": "MIA",
-   "w": 19,
+   "w": 20,
    "l": 9,
    "me": false
   },
@@ -74,7 +74,7 @@
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
    "w": 19,
-   "l": 9,
+   "l": 10,
    "me": false
   },
   {
@@ -92,31 +92,24 @@
    "me": false
   },
   {
-   "team": "New York Knicks",
-   "abbr": "NYK",
-   "w": 15,
-   "l": 13,
-   "me": false
-  },
-  {
    "team": "Orlando Magic",
    "abbr": "ORL",
-   "w": 14,
+   "w": 15,
    "l": 13,
    "me": true
   },
   {
-   "team": "Chicago Bulls",
-   "abbr": "CHI",
-   "w": 12,
-   "l": 16,
+   "team": "New York Knicks",
+   "abbr": "NYK",
+   "w": 15,
+   "l": 14,
    "me": false
   },
   {
-   "team": "Indiana Pacers",
-   "abbr": "IND",
-   "w": 12,
-   "l": 16,
+   "team": "Cleveland Cavaliers",
+   "abbr": "CLE",
+   "w": 13,
+   "l": 17,
    "me": false
   },
   {
@@ -127,8 +120,15 @@
    "me": false
   },
   {
-   "team": "Cleveland Cavaliers",
-   "abbr": "CLE",
+   "team": "Chicago Bulls",
+   "abbr": "CHI",
+   "w": 12,
+   "l": 17,
+   "me": false
+  },
+  {
+   "team": "Indiana Pacers",
+   "abbr": "IND",
    "w": 12,
    "l": 17,
    "me": false
@@ -136,6 +136,13 @@
   {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
+   "w": 11,
+   "l": 18,
+   "me": false
+  },
+  {
+   "team": "Charlotte Hornets",
+   "abbr": "CHA",
    "w": 10,
    "l": 18,
    "me": false
@@ -148,17 +155,10 @@
    "me": false
   },
   {
-   "team": "Charlotte Hornets",
-   "abbr": "CHA",
-   "w": 9,
-   "l": 18,
-   "me": false
-  },
-  {
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 25,
+   "l": 26,
    "me": false
   }
  ],
@@ -440,8 +440,8 @@
    "label": "Gm 28",
    "labelSpoken": "Game 28",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "136-103"
   },
   {
    "wk": "29",
@@ -450,7 +450,8 @@
    "label": "Gm 29",
    "labelSpoken": "Game 29",
    "date": "Wed, Dec 23",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "30",
@@ -931,31 +932,31 @@
   }
  ],
  "scouting": {
-  "title": "Sacramento Kings",
+  "title": "Charlotte Hornets",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 7:00 PM ET"
+    "Wed, Dec 23 · 7:00 PM ET"
    ],
    [
     "Record",
-    "4-23 · 15th in the Western Conference"
+    "10-18 · 13th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 107-119 at Heat"
+    "W 107-96 vs. 76ers"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "106.8 points per game (29th of 30)"
+    "103.9 points per game (30th of 30)"
    ],
    [
     "Defense",
-    "118.1 points allowed per game (27th of 30)"
+    "108.5 points allowed per game (5th of 30)"
    ]
   ],
   "keys": [],
@@ -968,27 +969,27 @@
  },
  "teamStats": [
   {
-   "v": "108.4",
+   "v": "109.4",
    "k": "Points per game",
-   "rank": 28,
+   "rank": 25,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2928 points in 27 games"
+   "d": "3064 points in 28 games"
   },
   {
-   "v": "108.7",
+   "v": "108.5",
    "k": "Points allowed per game",
    "rank": 6,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "2936 allowed"
+   "d": "3039 allowed"
   },
   {
-   "v": "-8",
+   "v": "+25",
    "k": "Point differential",
-   "rank": 17,
+   "rank": 14,
    "of": 30,
    "tie": false,
    "lowIsGood": false

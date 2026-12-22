@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T01:43:08Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
+ "updated": "2026-12-22T07:45:26Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "SFA",
   "name": "Stephen F. Austin Lumberjacks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-4",
- "divisionPlace": "T-5th in Southland (1-1 conference)",
- "streak": "L2",
+ "record": "8-5",
+ "divisionPlace": "8th in Southland (1-2 conference)",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Texas A&M-Corpus Christi",
-  "opponentRecord": "6-6",
-  "home": false,
-  "kickoffISO": "2026-12-22T01:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "8:00 PM ET",
-  "venue": "American Bank Center",
+  "week": "Game 14",
+  "opponent": "Northwestern State",
+  "opponentRecord": "6-7",
+  "home": true,
+  "kickoffISO": "2026-12-30T00:30:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "7:30 PM ET",
+  "venue": "William R. Johnson Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 74-70 at UT Rio Grande Valley",
-     "body": "Stephen F. Austin lost to UT Rio Grande Valley 74-70 on the road (Sat, Dec 19). That puts them at 8-4, T-5th in Southland (1-1 conference).",
+     "tag": "new",
+     "title": "Lost 81-78 at Texas A&M-Corpus Christi",
+     "body": "Stephen F. Austin lost to Texas A&M-Corpus Christi 81-78 on the road (Mon, Dec 21). That puts them at 8-5, 8th in Southland (1-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Texas A&M-Corpus Christi",
-     "body": "Game 13: at Texas A&M-Corpus Christi (6-6), Mon, Dec 21 at 8:00 PM ET, American Bank Center.",
+     "title": "Up next: vs. Northwestern State",
+     "body": "Game 14: vs. Northwestern State (6-7), Tue, Dec 29 at 7:30 PM ET, William R. Johnson Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Lumberjacks Rally From 12 Down, Fall Short at Texas A&M-Corpus Christi, 81-78",
+     "body": "CORPUS CHRISTI, Texas – Stephen F. Austin erased all but one point of a 12-point second-half deficit and had a look at a game-tying three-pointer in the closing seconds, but Texas A&M-Corpus Christi held off the Lumberjacks for an 81-78 win Monday night in Southland Conference action inside the Hilliard Center.",
+     "sources": [
+      {
+       "name": "Stephen F. Austin athletics",
+       "url": "https://sfajacks.com/news/2026/12/21/mens-basketball-lumberjacks-rally-from-12-down-fall-short-at-texas-am-corpus-christi-81-78"
+      }
+     ],
+     "image": "https://sfajacks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/SFAvsTAMU-CC1h_bj_-58.jpg",
+     "published": "2026-12-22T04:09:00Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -106,7 +120,14 @@
   {
    "team": "McNeese Cowboys",
    "abbr": "MCN",
-   "w": 3,
+   "w": 4,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Texas A&M-Corpus Christi Islanders",
+   "abbr": "AMCC",
+   "w": 4,
    "l": 0,
    "me": false
   },
@@ -114,21 +135,21 @@
    "team": "UT Rio Grande Valley Vaqueros",
    "abbr": "RGV",
    "w": 3,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Texas A&M-Corpus Christi Islanders",
-   "abbr": "AMCC",
-   "w": 3,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "SE Louisiana Lions",
    "abbr": "SELA",
    "w": 3,
-   "l": 0,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Northwestern State Demons",
+   "abbr": "NWST",
+   "w": 2,
+   "l": 1,
    "me": false
   },
   {
@@ -139,25 +160,18 @@
    "me": false
   },
   {
+   "team": "Lamar Cardinals",
+   "abbr": "LAM",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Stephen F. Austin Lumberjacks",
    "abbr": "SFA",
    "w": 1,
-   "l": 1,
-   "me": true
-  },
-  {
-   "team": "Northwestern State Demons",
-   "abbr": "NWST",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Lamar Cardinals",
-   "abbr": "LAM",
-   "w": 1,
    "l": 2,
-   "me": false
+   "me": true
   },
   {
    "team": "Nicholls Colonels",
@@ -177,7 +191,7 @@
    "team": "East Texas A&M Lions",
    "abbr": "ETAM",
    "w": 0,
-   "l": 3,
+   "l": 4,
    "me": false
   },
   {
@@ -316,8 +330,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 21",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "78-81"
   },
   {
    "wk": "14",
@@ -326,7 +340,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -485,19 +500,19 @@
   }
  ],
  "scouting": {
-  "title": "Texas A&M-Corpus Christi Islanders",
+  "title": "Northwestern State Demons",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 8:00 PM ET · American Bank Center"
+    "Tue, Dec 29 · 7:30 PM ET · William R. Johnson Coliseum"
    ],
    [
     "Record",
-    "6-6 · T-1st in Southland (3-0 conference)"
+    "6-7 · 5th in Southland (2-1 conference)"
    ],
    [
     "Last game",
-    "W 82-74 vs. Lamar"
+    "W 81-55 vs. SE Louisiana"
    ],
    [
     "Streak",
@@ -505,11 +520,11 @@
    ],
    [
     "Offense",
-    "75.0 points per game (225th of 365)"
+    "72.8 points per game (272nd of 365)"
    ],
    [
     "Defense",
-    "72.2 points allowed per game (186th of 365)"
+    "69.8 points allowed per game (121st of 365)"
    ]
   ],
   "keys": [],
@@ -522,29 +537,29 @@
  },
  "teamStats": [
   {
-   "v": "82.0",
+   "v": "81.7",
    "k": "Points per game",
-   "rank": 98,
+   "rank": 108,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "984 points in 12 games"
+   "d": "1062 points in 13 games"
   },
   {
-   "v": "70.3",
+   "v": "71.2",
    "k": "Points allowed per game",
-   "rank": 138,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "844 allowed"
-  },
-  {
-   "v": "+140",
-   "k": "Point differential",
-   "rank": 101,
+   "rank": 159,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "925 allowed"
+  },
+  {
+   "v": "+137",
+   "k": "Point differential",
+   "rank": 104,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

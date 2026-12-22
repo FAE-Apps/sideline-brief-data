@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T01:43:08Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
+ "updated": "2026-12-22T07:45:26Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "PHI",
   "name": "Philadelphia 76ers",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "19-9",
- "divisionPlace": "T-2nd in the Eastern Conference",
- "streak": "W1",
+ "record": "19-10",
+ "divisionPlace": "3rd in the Eastern Conference",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 29",
-  "opponent": "Hornets",
-  "opponentRecord": "9-18",
-  "home": false,
-  "kickoffISO": "2026-12-22T00:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "7:00 PM ET",
+  "week": "Game 30",
+  "opponent": "Rockets",
+  "opponentRecord": "21-8",
+  "home": true,
+  "kickoffISO": "2026-12-24T00:30:00Z",
+  "dateLabel": "Wed, Dec 23",
+  "timeLabel": "7:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 111-108 vs. Mavericks",
-     "body": "The 76ers beat the Mavericks 111-108 at home (Thu, Dec 17). They are 19-9, T-2nd in the Eastern Conference.",
+     "tag": "new",
+     "title": "Lost 107-96 at Hornets",
+     "body": "The 76ers lost to the Hornets 107-96 on the road (Mon, Dec 21). They are 19-10, 3rd in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Hornets",
-     "body": "Game 29: at the Hornets (9-18), Mon, Dec 21 at 7:00 PM ET.",
+     "title": "Up next: vs. Rockets",
+     "body": "Game 30: vs. the Rockets (21-8), Wed, Dec 23 at 7:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,32 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "new",
+     "kind": "link",
+     "title": "Sixers Bell Ringer: Another uneven Sixers effort punished with another loss",
+     "body": "From Liberty Ballers, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Liberty Ballers",
+       "url": "https://www.libertyballers.com/76ers-scores-results/104135/sixers-bell-ringer-hornets-lebron-james-jaylen-brown-vj-edgecombe-tyrese-maxey"
+      }
+     ],
+     "published": "2026-12-22T03:30:00Z"
+    },
+    {
+     "tag": "new",
+     "kind": "link",
+     "title": "Rebounding woes continue as Sixers suffer another ugly loss vs. Hornets",
+     "body": "From Liberty Ballers, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Liberty Ballers",
+       "url": "https://www.libertyballers.com/76ers-scores-results/104131/sixers-hornets-recap-lebron-james-jaylen-brown-tyrese-maxey-vj-edgecombe"
+      }
+     ],
+     "published": "2026-12-22T02:31:43Z"
+    },
     {
      "tag": "new",
      "kind": "link",
@@ -80,32 +106,6 @@
       }
      ],
      "published": "2026-12-21T18:16:25Z"
-    },
-    {
-     "tag": "new",
-     "kind": "link",
-     "title": "Should Sixers pursue Gary Trent Jr. after Bucks&#8217; circumvention scandal?",
-     "body": "From Liberty Ballers, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Liberty Ballers",
-       "url": "https://www.libertyballers.com/76ers-analysis/104095/gary-trent-jr-bucks-signing-cap-circumvention-penalty-sixers"
-      }
-     ],
-     "published": "2026-12-21T16:41:06Z"
-    },
-    {
-     "tag": "new",
-     "kind": "link",
-     "title": "Sixers should be able to keep building momentum vs. Hornets",
-     "body": "From Liberty Ballers, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Liberty Ballers",
-       "url": "https://www.libertyballers.com/76ers-game-previews/104102/sixers-hornets-joel-embiid-tyrese-maxey-jaylen-brown-dean-wade"
-      }
-     ],
-     "published": "2026-12-21T13:16:51Z"
     }
    ]
   }
@@ -123,7 +123,7 @@
   {
    "team": "Miami Heat",
    "abbr": "MIA",
-   "w": 19,
+   "w": 20,
    "l": 9,
    "me": false
   },
@@ -131,7 +131,7 @@
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
    "w": 19,
-   "l": 9,
+   "l": 10,
    "me": true
   },
   {
@@ -149,31 +149,24 @@
    "me": false
   },
   {
-   "team": "New York Knicks",
-   "abbr": "NYK",
+   "team": "Orlando Magic",
+   "abbr": "ORL",
    "w": 15,
    "l": 13,
    "me": false
   },
   {
-   "team": "Orlando Magic",
-   "abbr": "ORL",
-   "w": 14,
-   "l": 13,
+   "team": "New York Knicks",
+   "abbr": "NYK",
+   "w": 15,
+   "l": 14,
    "me": false
   },
   {
-   "team": "Chicago Bulls",
-   "abbr": "CHI",
-   "w": 12,
-   "l": 16,
-   "me": false
-  },
-  {
-   "team": "Indiana Pacers",
-   "abbr": "IND",
-   "w": 12,
-   "l": 16,
+   "team": "Cleveland Cavaliers",
+   "abbr": "CLE",
+   "w": 13,
+   "l": 17,
    "me": false
   },
   {
@@ -184,8 +177,15 @@
    "me": false
   },
   {
-   "team": "Cleveland Cavaliers",
-   "abbr": "CLE",
+   "team": "Chicago Bulls",
+   "abbr": "CHI",
+   "w": 12,
+   "l": 17,
+   "me": false
+  },
+  {
+   "team": "Indiana Pacers",
+   "abbr": "IND",
    "w": 12,
    "l": 17,
    "me": false
@@ -193,6 +193,13 @@
   {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
+   "w": 11,
+   "l": 18,
+   "me": false
+  },
+  {
+   "team": "Charlotte Hornets",
+   "abbr": "CHA",
    "w": 10,
    "l": 18,
    "me": false
@@ -205,17 +212,10 @@
    "me": false
   },
   {
-   "team": "Charlotte Hornets",
-   "abbr": "CHA",
-   "w": 9,
-   "l": 18,
-   "me": false
-  },
-  {
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 25,
+   "l": 26,
    "me": false
   }
  ],
@@ -507,8 +507,8 @@
    "label": "Gm 29",
    "labelSpoken": "Game 29",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "96-107"
   },
   {
    "wk": "30",
@@ -517,7 +517,8 @@
    "label": "Gm 30",
    "labelSpoken": "Game 30",
    "date": "Wed, Dec 23",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "31",
@@ -989,19 +990,19 @@
   }
  ],
  "scouting": {
-  "title": "Charlotte Hornets",
+  "title": "Houston Rockets",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 7:00 PM ET"
+    "Wed, Dec 23 · 7:30 PM ET"
    ],
    [
     "Record",
-    "9-18 · 14th in the Eastern Conference"
+    "21-8 · 3rd in the Western Conference"
    ],
    [
     "Last game",
-    "L 108-119 vs. Trail Blazers"
+    "L 106-108 at Raptors"
    ],
    [
     "Streak",
@@ -1009,11 +1010,11 @@
    ],
    [
     "Offense",
-    "103.8 points per game (30th of 30)"
+    "118.0 points per game (2nd of 30)"
    ],
    [
     "Defense",
-    "108.9 points allowed per game (7th of 30)"
+    "109.4 points allowed per game (9th of 30)"
    ]
   ],
   "keys": [],
@@ -1026,29 +1027,29 @@
  },
  "teamStats": [
   {
-   "v": "111.2",
+   "v": "110.7",
    "k": "Points per game",
-   "rank": 20,
+   "rank": 22,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3115 points in 28 games"
+   "d": "3211 points in 29 games"
   },
   {
-   "v": "112.1",
+   "v": "112.0",
    "k": "Points allowed per game",
    "rank": 16,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3140 allowed"
+   "d": "3247 allowed"
   },
   {
-   "v": "-25",
+   "v": "-36",
    "k": "Point differential",
-   "rank": 19,
+   "rank": 20,
    "of": 30,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T01:43:08Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
+ "updated": "2026-12-22T07:45:26Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "STET",
   "name": "Stetson Hatters",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-9",
- "divisionPlace": "6th in ASUN by overall record",
- "streak": "W1",
+ "record": "4-10",
+ "divisionPlace": "T-6th in ASUN by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Tarleton State",
-  "opponentRecord": "8-5",
-  "home": true,
-  "kickoffISO": "2026-12-22T00:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Edmunds Center",
+  "week": "Game 15",
+  "opponent": "Central Arkansas",
+  "opponentRecord": "10-4",
+  "home": false,
+  "kickoffISO": "2026-12-29T00:30:00Z",
+  "dateLabel": "Mon, Dec 28",
+  "timeLabel": "7:30 PM ET",
+  "venue": "Farris Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 87-84 vs. Abilene Christian",
-     "body": "Stetson beat Abilene Christian 87-84 at home (Sat, Dec 19). That puts them at 4-9, 6th in ASUN by overall record.",
+     "tag": "new",
+     "title": "Lost 83-76 vs. Tarleton State",
+     "body": "Stetson lost to Tarleton State 83-76 at home (Mon, Dec 21). That puts them at 4-10, T-6th in ASUN by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Tarleton State",
-     "body": "Game 14: vs. Tarleton State (8-5), Mon, Dec 21 at 7:00 PM ET, Edmunds Center.",
+     "title": "Up next: at Central Arkansas",
+     "body": "Game 15: at Central Arkansas (10-4), Mon, Dec 28 at 7:30 PM ET, Farris Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Hot Shooting from Deep Not Enough as Hatters Fall to Texans",
+     "body": "DELAND, Fla. – Despite a strong shooting performance from beyond the arc and a pair of second-half rallies, Stetson men's basketball came up short against Tarleton State, falling 83-76 Monday night at Insight Credit Union Arena at Edmunds Center.",
+     "sources": [
+      {
+       "name": "Stetson athletics",
+       "url": "https://gohatters.com/news/2026/12/21/mens-basketball-morgan-scores-20-as-hatters-late-rally-falls-short-against-tarleton-state.aspx"
+      }
+     ],
+     "image": "https://gohatters.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/55672324745_0bd6830803_o.jpg",
+     "published": "2026-12-22T03:31:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -110,20 +124,6 @@
      ],
      "image": "https://gohatters.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/55684946898_2552dbe35a_o.jpg",
      "published": "2026-12-15T14:31:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Entenmann Scores 18 as Hatters Fall at Cincinnati, 89-64",
-     "body": "CINCINNATI, Ohio – Magnus Entenmann led Stetson with 18 points and eight rebounds, while Roman Miller provided a spark off the bench with 14 points, but the Hatters were unable to overcome an early Cincinnati surge in an 89-64 setback Monday evening at Fifth Third Arena.",
-     "sources": [
-      {
-       "name": "Stetson athletics",
-       "url": "https://gohatters.com/news/2026/12/14/mens-basketball-entenmann-scores-18-as-hatters-fall-at-cincinnati-89-64.aspx"
-      }
-     ],
-     "image": "https://gohatters.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/55643180375_98bbe61636_o.jpg",
-     "published": "2026-12-15T03:00:00Z"
     }
    ]
   }
@@ -149,29 +149,22 @@
    "team": "Queens University Royals",
    "abbr": "QUC",
    "w": 8,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
    "team": "Florida Gulf Coast Eagles",
    "abbr": "FGCU",
    "w": 6,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
    "team": "Lipscomb Bisons",
    "abbr": "LIP",
    "w": 5,
-   "l": 10,
+   "l": 11,
    "me": false
-  },
-  {
-   "team": "Stetson Hatters",
-   "abbr": "STET",
-   "w": 4,
-   "l": 9,
-   "me": true
   },
   {
    "team": "Jacksonville Dolphins",
@@ -181,10 +174,17 @@
    "me": false
   },
   {
+   "team": "Stetson Hatters",
+   "abbr": "STET",
+   "w": 4,
+   "l": 10,
+   "me": true
+  },
+  {
    "team": "West Florida Argonauts",
    "abbr": "WEST",
    "w": 4,
-   "l": 10,
+   "l": 11,
    "me": false
   }
  ],
@@ -326,8 +326,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "76-83"
   },
   {
    "wk": "15",
@@ -336,7 +336,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Mon, Dec 28",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -480,31 +481,31 @@
   }
  ],
  "scouting": {
-  "title": "Tarleton State Texans",
+  "title": "Central Arkansas Bears",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 7:00 PM ET · Edmunds Center"
+    "Mon, Dec 28 · 7:30 PM ET · Farris Center"
    ],
    [
     "Record",
-    "8-5 · 2nd in UAC by overall record"
+    "10-4 · 1st in UAC by overall record"
    ],
    [
     "Last game",
-    "L 68-99 at Florida Gulf Coast"
+    "W 96-93 at Oral Roberts"
    ],
    [
     "Streak",
-    "L1"
+    "W5"
    ],
    [
     "Offense",
-    "75.4 points per game (214th of 365)"
+    "87.5 points per game (27th of 365)"
    ],
    [
     "Defense",
-    "72.4 points allowed per game (191st of 365)"
+    "72.4 points allowed per game (187th of 365)"
    ]
   ],
   "keys": [],
@@ -517,27 +518,27 @@
  },
  "teamStats": [
   {
-   "v": "73.8",
+   "v": "73.9",
    "k": "Points per game",
-   "rank": 248,
+   "rank": 249,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "959 points in 13 games"
+   "d": "1035 points in 14 games"
   },
   {
-   "v": "80.1",
+   "v": "80.3",
    "k": "Points allowed per game",
-   "rank": 328,
+   "rank": 330,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1041 allowed"
+   "d": "1124 allowed"
   },
   {
-   "v": "-82",
+   "v": "-89",
    "k": "Point differential",
-   "rank": 317,
+   "rank": 319,
    "of": 365,
    "tie": false,
    "lowIsGood": false

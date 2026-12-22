@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T01:43:08Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
+ "updated": "2026-12-22T07:45:26Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "CIT",
   "name": "The Citadel Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-7",
+ "record": "6-8",
  "divisionPlace": "T-8th in SoCon (0-2 conference)",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "North Carolina",
-  "opponentRecord": "8-4",
+  "week": "Game 15",
+  "opponent": "UNC Greensboro",
+  "opponentRecord": "5-9",
   "home": false,
-  "kickoffISO": "2026-12-22T01:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Dean E. Smith Center",
+  "kickoffISO": "2026-12-31T00:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Fleming Gymnasium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 109-57 vs. Tennessee Tech",
-     "body": "The Citadel lost to Tennessee Tech 109-57 at home (Sat, Dec 19). That puts them at 6-7, T-8th in SoCon (0-2 conference).",
+     "tag": "new",
+     "title": "Lost 85-54 at North Carolina",
+     "body": "The Citadel lost to North Carolina 85-54 on the road (Mon, Dec 21). That puts them at 6-8, T-8th in SoCon (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at North Carolina",
-     "body": "Game 14: at North Carolina (8-4), Mon, Dec 21 at 8:00 PM ET, Dean E. Smith Center.",
+     "title": "Up next: at UNC Greensboro",
+     "body": "Game 15: at UNC Greensboro (5-9), Wed, Dec 30 at 7:00 PM ET, Fleming Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Hurlburt Records Fourth Double-Double as Bulldogs Fall at North Carolina",
+     "body": "CHAPEL HILL, N.C. -- The Citadel (6-8, 0-2 SoCon) dropped an 85-54 decision to North Carolina (9-4, 0-0 ACC) on Monday night at the Dean E. Smith Center in its final nonconference contest of the season.",
+     "sources": [
+      {
+       "name": "The Citadel athletics",
+       "url": "https://citadelsports.com/news/2026/12/21/basketball-hurlburt-records-fourth-double-double-as-bulldogs-fall-at-north-carolina"
+      }
+     ],
+     "image": "https://citadelsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/20261221_mbb_citadel_unc_039.jpg",
+     "published": "2026-12-22T03:35:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -347,8 +361,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "54-85"
   },
   {
    "wk": "15",
@@ -357,7 +371,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -502,31 +517,31 @@
   }
  ],
  "scouting": {
-  "title": "North Carolina Tar Heels",
+  "title": "UNC Greensboro Spartans",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 8:00 PM ET · Dean E. Smith Center"
+    "Wed, Dec 30 · 7:00 PM ET · Fleming Gymnasium"
    ],
    [
     "Record",
-    "8-4 · 1st in ACC (1-0 conference)"
+    "5-9 · T-8th in SoCon (0-3 conference)"
    ],
    [
     "Last game",
-    "L 74-105 vs. Kentucky"
+    "W 97-61 vs. Carolina University"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "81.0 points per game (120th of 365)"
+    "74.4 points per game (240th of 365)"
    ],
    [
     "Defense",
-    "74.6 points allowed per game (235th of 365)"
+    "74.7 points allowed per game (241st of 365)"
    ]
   ],
   "keys": [],
@@ -539,27 +554,27 @@
  },
  "teamStats": [
   {
-   "v": "76.1",
+   "v": "74.5",
    "k": "Points per game",
-   "rank": 201,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "989 points in 13 games"
-  },
-  {
-   "v": "72.8",
-   "k": "Points allowed per game",
-   "rank": 203,
+   "rank": 237,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "946 allowed"
+   "lowIsGood": false,
+   "d": "1043 points in 14 games"
   },
   {
-   "v": "+43",
+   "v": "73.6",
+   "k": "Points allowed per game",
+   "rank": 215,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "1031 allowed"
+  },
+  {
+   "v": "+12",
    "k": "Point differential",
-   "rank": 213,
+   "rank": 243,
    "of": 365,
    "tie": false,
    "lowIsGood": false

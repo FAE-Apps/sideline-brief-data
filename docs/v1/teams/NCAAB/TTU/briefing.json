@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T01:43:08Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
+ "updated": "2026-12-22T07:45:26Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "TTU",
   "name": "Texas Tech Red Raiders",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-2",
- "divisionPlace": "7th in Big 12 by overall record",
- "streak": "W1",
+ "record": "9-3",
+ "divisionPlace": "T-10th in Big 12 by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "No. 6 Duke",
-  "opponentRecord": "10-2",
-  "home": false,
-  "kickoffISO": "2026-12-22T00:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Madison Square Garden",
-  "note": "Neutral site"
+  "week": "Game 13",
+  "opponent": "Mississippi Valley State",
+  "opponentRecord": "0-11",
+  "home": true,
+  "kickoffISO": "2026-12-29T00:30:00Z",
+  "dateLabel": "Mon, Dec 28",
+  "timeLabel": "7:30 PM ET",
+  "venue": "United Supermarkets Arena",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 79-35 vs. Incarnate Word",
-     "body": "Texas Tech beat Incarnate Word 79-35 at home (Tue, Dec 15). That puts them at 9-2, 7th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Lost 68-48 vs. Duke",
+     "body": "Texas Tech lost to No. 6 Duke 68-48 on a neutral site (Mon, Dec 21). That puts them at 9-3, T-10th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Duke",
-     "body": "Game 12: vs. No. 6 Duke (10-2), Mon, Dec 21 at 7:00 PM ET, Madison Square Garden.",
+     "title": "Up next: vs. Mississippi Valley State",
+     "body": "Game 13: vs. Mississippi Valley State (0-11), Mon, Dec 28 at 7:30 PM ET, United Supermarkets Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 17 in the AP Top 25",
-     "body": "Texas Tech is ranked No. 17 in the latest AP Top 25, at 9-2.",
+     "body": "Texas Tech is ranked No. 17 in the latest AP Top 25, at 9-3.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -71,6 +71,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "No. 16 Tech falls to No. 6 Duke at MSG",
+     "body": "No. 6 Duke expanded a three-point halftime lead into a 68-48 win over No. 16 Texas Tech on Monday at Madison Square Garden.",
+     "sources": [
+      {
+       "name": "Texas Tech athletics",
+       "url": "https://texastech.com/news/2026/12/21/mens-basketball-no-16-tech-falls-to-no-6-duke-at-msg"
+      }
+     ],
+     "image": "https://texastech.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/GH_MBBvsDuke_261221-1-32.jpg",
+     "published": "2026-12-22T03:48:00Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -150,14 +164,14 @@
   {
    "team": "West Virginia Mountaineers",
    "abbr": "WVU",
-   "w": 11,
+   "w": 12,
    "l": 2,
    "me": false
   },
   {
    "team": "Arizona Wildcats",
    "abbr": "ARIZ",
-   "w": 10,
+   "w": 11,
    "l": 2,
    "me": false
   },
@@ -174,13 +188,6 @@
    "w": 10,
    "l": 2,
    "me": false
-  },
-  {
-   "team": "Texas Tech Red Raiders",
-   "abbr": "TTU",
-   "w": 9,
-   "l": 2,
-   "me": true
   },
   {
    "team": "Iowa State Cyclones",
@@ -211,6 +218,13 @@
    "me": false
   },
   {
+   "team": "Texas Tech Red Raiders",
+   "abbr": "TTU",
+   "w": 9,
+   "l": 3,
+   "me": true
+  },
+  {
    "team": "Baylor Bears",
    "abbr": "BAY",
    "w": 8,
@@ -218,16 +232,16 @@
    "me": false
   },
   {
-   "team": "UCF Knights",
-   "abbr": "UCF",
+   "team": "Kansas State Wildcats",
+   "abbr": "KSU",
    "w": 7,
    "l": 6,
    "me": false
   },
   {
-   "team": "Kansas State Wildcats",
-   "abbr": "KSU",
-   "w": 6,
+   "team": "UCF Knights",
+   "abbr": "UCF",
+   "w": 7,
    "l": 6,
    "me": false
   },
@@ -364,8 +378,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "48-68"
   },
   {
    "wk": "13",
@@ -374,7 +388,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 28",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -538,35 +553,31 @@
   }
  ],
  "scouting": {
-  "title": "Duke Blue Devils",
+  "title": "Mississippi Valley State Delta Devils",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 7:00 PM ET · Madison Square Garden"
+    "Mon, Dec 28 · 7:30 PM ET · United Supermarkets Arena"
    ],
    [
     "Record",
-    "10-2 · T-2nd in ACC (0-0 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 6 in the AP Top 25"
+    "0-11 · T-10th in SWAC by overall record"
    ],
    [
     "Last game",
-    "W 99-64 vs. Grambling"
+    "L 60-69 at Tulane"
    ],
    [
     "Streak",
-    "W7"
+    "L11"
    ],
    [
     "Offense",
-    "83.2 points per game (71st of 365)"
+    "60.1 points per game (362nd of 365)"
    ],
    [
     "Defense",
-    "64.1 points allowed per game (33rd of 365)"
+    "84.6 points allowed per game (353rd of 365)"
    ]
   ],
   "keys": [],
@@ -579,27 +590,27 @@
  },
  "teamStats": [
   {
-   "v": "75.9",
+   "v": "73.6",
    "k": "Points per game",
-   "rank": 205,
+   "rank": 257,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "835 points in 11 games"
+   "d": "883 points in 12 games"
   },
   {
-   "v": "54.9",
+   "v": "56.0",
    "k": "Points allowed per game",
    "rank": 1,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "604 allowed"
+   "d": "672 allowed"
   },
   {
-   "v": "+231",
+   "v": "+211",
    "k": "Point differential",
-   "rank": 31,
+   "rank": 40,
    "of": 365,
    "tie": false,
    "lowIsGood": false

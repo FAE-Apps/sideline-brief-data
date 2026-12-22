@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T01:43:08Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
+ "updated": "2026-12-22T07:45:26Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "UNI",
   "name": "Northern Iowa Panthers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-8",
- "divisionPlace": "T-6th in MVC (0-1 conference)",
- "streak": "L2",
+ "record": "6-8",
+ "divisionPlace": "T-5th in MVC (1-1 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Bradley",
-  "opponentRecord": "4-8",
-  "home": true,
-  "kickoffISO": "2026-12-22T00:00:00Z",
-  "dateLabel": "Mon, Dec 21",
+  "week": "Game 15",
+  "opponent": "Belmont",
+  "opponentRecord": "9-5",
+  "home": false,
+  "kickoffISO": "2026-12-30T00:00:00Z",
+  "dateLabel": "Tue, Dec 29",
   "timeLabel": "7:00 PM ET",
-  "venue": "McLeod Center",
+  "venue": "Curb Event Center Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 66-63 at Southern Illinois",
-     "body": "Northern Iowa lost to Southern Illinois 66-63 on the road (Fri, Dec 18). That puts them at 5-8, T-6th in MVC (0-1 conference).",
+     "tag": "new",
+     "title": "Won 69-66 vs. Bradley",
+     "body": "Northern Iowa beat Bradley 69-66 at home (Mon, Dec 21). That puts them at 6-8, T-5th in MVC (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bradley",
-     "body": "Game 14: vs. Bradley (4-8), Mon, Dec 21 at 7:00 PM ET, McLeod Center.",
+     "title": "Up next: at Belmont",
+     "body": "Game 15: at Belmont (9-5), Tue, Dec 29 at 7:00 PM ET, Curb Event Center Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "UNI men’s basketball storms back in Valley thriller over Bradley",
+     "body": "CEDAR FALLS, Iowa --- The UNI men's basketball overcame an 18-point first half deficit on Monday night, storming back to topple the Bradley Braves by a score of 69-66 in its Missouri Valley Conference (MVC) home opener inside the McLeod Center.",
+     "sources": [
+      {
+       "name": "Northern Iowa athletics",
+       "url": "https://unipanthers.com/news/2026/12/21/mens-basketball-uni-mens-basketball-storms-back-in-valley-thriller-over-bradley"
+      }
+     ],
+     "image": "https://unipanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/IMG_6095.jpg",
+     "published": "2026-12-22T03:16:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -132,13 +146,6 @@
    "me": false
   },
   {
-   "team": "Belmont Bruins",
-   "abbr": "BEL",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Southern Illinois Salukis",
    "abbr": "SIU",
    "w": 1,
@@ -151,6 +158,27 @@
    "w": 1,
    "l": 0,
    "me": false
+  },
+  {
+   "team": "Belmont Bruins",
+   "abbr": "BEL",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Illinois State Redbirds",
+   "abbr": "ILST",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Northern Iowa Panthers",
+   "abbr": "UNI",
+   "w": 1,
+   "l": 1,
+   "me": true
   },
   {
    "team": "Valparaiso Beacons",
@@ -167,20 +195,6 @@
    "me": false
   },
   {
-   "team": "Illinois State Redbirds",
-   "abbr": "ILST",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Northern Iowa Panthers",
-   "abbr": "UNI",
-   "w": 0,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Indiana State Sycamores",
    "abbr": "INST",
    "w": 0,
@@ -191,7 +205,7 @@
    "team": "Bradley Braves",
    "abbr": "BRAD",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -333,8 +347,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "69-66"
   },
   {
    "wk": "15",
@@ -343,7 +357,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -486,31 +501,31 @@
   }
  ],
  "scouting": {
-  "title": "Bradley Braves",
+  "title": "Belmont Bruins",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 7:00 PM ET · McLeod Center"
+    "Tue, Dec 29 · 7:00 PM ET · Curb Event Center Arena"
    ],
    [
     "Record",
-    "4-8 · T-6th in MVC (0-1 conference)"
+    "9-5 · T-5th in MVC (1-1 conference)"
    ],
    [
     "Last game",
-    "L 68-75 vs. Belmont"
+    "L 67-75 at Illinois State"
    ],
    [
     "Streak",
-    "L3"
+    "L1"
    ],
    [
     "Offense",
-    "62.6 points per game (356th of 365)"
+    "71.7 points per game (289th of 365)"
    ],
    [
     "Defense",
-    "61.7 points allowed per game (10th of 365)"
+    "66.4 points allowed per game (56th of 365)"
    ]
   ],
   "keys": [],
@@ -523,29 +538,29 @@
  },
  "teamStats": [
   {
-   "v": "75.3",
+   "v": "74.9",
    "k": "Points per game",
-   "rank": 217,
+   "rank": 227,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "979 points in 13 games"
+   "d": "1048 points in 14 games"
   },
   {
-   "v": "78.8",
+   "v": "77.9",
    "k": "Points allowed per game",
-   "rank": 310,
+   "rank": 295,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1025 allowed"
+   "d": "1091 allowed"
   },
   {
-   "v": "-46",
+   "v": "-43",
    "k": "Point differential",
-   "rank": 297,
+   "rank": 292,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

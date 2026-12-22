@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T01:43:08Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
+ "updated": "2026-12-22T07:45:26Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "HOF",
   "name": "Hofstra Pride",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-8",
- "divisionPlace": "11th in CAA by overall record",
- "streak": "L1",
+ "record": "4-9",
+ "divisionPlace": "T-11th in CAA by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Bucknell",
-  "opponentRecord": "4-9",
+  "week": "Game 14",
+  "opponent": "Molloy",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-22T00:00:00Z",
-  "dateLabel": "Mon, Dec 21",
+  "kickoffISO": "2026-12-30T00:00:00Z",
+  "dateLabel": "Tue, Dec 29",
   "timeLabel": "7:00 PM ET",
   "venue": "David S. Mack Sports and Exhibition Complex",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 66-63 at Quinnipiac",
-     "body": "Hofstra lost to Quinnipiac 66-63 on the road (Sat, Dec 12). That puts them at 4-8, 11th in CAA by overall record.",
+     "tag": "new",
+     "title": "Lost 72-68 vs. Bucknell",
+     "body": "Hofstra lost to Bucknell 72-68 at home (Mon, Dec 21). That puts them at 4-9, T-11th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bucknell",
-     "body": "Game 13: vs. Bucknell (4-9), Mon, Dec 21 at 7:00 PM ET, David S. Mack Sports and Exhibition Complex.",
+     "title": "Up next: vs. Molloy",
+     "body": "Game 14: vs. Molloy, Tue, Dec 29 at 7:00 PM ET, David S. Mack Sports and Exhibition Complex.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Lopez Ties Career High as Pride’s Second Half Comeback Falls Just Short",
+     "body": "From the Hofstra athletics site · Mon, Dec 21.",
+     "sources": [
+      {
+       "name": "Hofstra athletics",
+       "url": "https://gohofstra.com/news/2026/12/21/mens-basketball-lopez-ties-career-high-as-prides-second-half-comeback-falls-just-short.aspx"
+      }
+     ],
+     "image": "https://gohofstra.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/122126_MBB-vs-Bucknell_0688.jpg",
+     "published": "2026-12-22T02:41:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://gohofstra.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/3/Gameday__97_.jpg",
      "published": "2026-12-03T14:36:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Moore Scores 31 As Hofstra Falls At Saint Mary’s",
-     "body": "Moraga, CA - Justin Moore scored a season-high 31 points, but Hofstra fell to Saint Mary's, 81-71, Tuesday night at University Credit Union Pavilion. The Pride dropped to 3-6 on the season, while the Gaels improved to 8-2.",
-     "sources": [
-      {
-       "name": "Hofstra athletics",
-       "url": "https://gohofstra.com/news/2026/12/2/mens-basketball-moore-scores-31-as-hofstra-falls-at-saint-mary-s.aspx"
-      }
-     ],
-     "image": "https://gohofstra.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/MBB_Saint_Mary_s_vs_Hofstra____2026___0007.jpg",
-     "published": "2026-12-02T05:16:00Z"
     }
    ]
   }
@@ -244,13 +244,6 @@
    "me": false
   },
   {
-   "team": "Hofstra Pride",
-   "abbr": "HOF",
-   "w": 4,
-   "l": 8,
-   "me": true
-  },
-  {
    "team": "Hampton Pirates",
    "abbr": "HAMP",
    "w": 4,
@@ -258,9 +251,16 @@
    "me": false
   },
   {
+   "team": "Hofstra Pride",
+   "abbr": "HOF",
+   "w": 4,
+   "l": 9,
+   "me": true
+  },
+  {
    "team": "Monmouth Hawks",
    "abbr": "MONM",
-   "w": 1,
+   "w": 2,
    "l": 12,
    "me": false
   }
@@ -393,8 +393,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "68-72"
   },
   {
    "wk": "14",
@@ -403,7 +403,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -553,65 +554,30 @@
    "date": "Tue, Mar 2"
   }
  ],
- "scouting": {
-  "title": "Bucknell Bison",
-  "facts": [
-   [
-    "Game",
-    "Mon, Dec 21 · 7:00 PM ET · David S. Mack Sports and Exhibition Complex"
-   ],
-   [
-    "Record",
-    "4-9 · 9th in Patriot by overall record"
-   ],
-   [
-    "Last game",
-    "W 101-45 vs. Immaculata"
-   ],
-   [
-    "Streak",
-    "W3"
-   ],
-   [
-    "Offense",
-    "69.2 points per game (316th of 365)"
-   ],
-   [
-    "Defense",
-    "76.8 points allowed per game (278th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "66.4",
+   "v": "66.5",
    "k": "Points per game",
    "rank": 334,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "797 points in 12 games"
+   "d": "865 points in 13 games"
   },
   {
-   "v": "69.4",
+   "v": "69.6",
    "k": "Points allowed per game",
-   "rank": 108,
+   "rank": 113,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "833 allowed"
+   "d": "905 allowed"
   },
   {
-   "v": "-36",
+   "v": "-40",
    "k": "Point differential",
-   "rank": 285,
+   "rank": 289,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T01:43:08Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
+ "updated": "2026-12-22T07:45:26Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "ORST",
   "name": "Oregon State Beavers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "13-0",
+ "record": "13-1",
  "divisionPlace": "1st in Pac-12 by overall record",
- "streak": "W13",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "New Mexico",
-  "opponentRecord": "8-3",
+  "week": "Game 15",
+  "opponent": "Santa Clara",
+  "opponentRecord": "9-5",
   "home": true,
-  "kickoffISO": "2026-12-22T01:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2026-12-23T23:00:00Z",
+  "dateLabel": "Wed, Dec 23",
+  "timeLabel": "6:00 PM ET",
   "venue": "Pavilion",
   "note": "Neutral site"
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 107-76 vs. Cleveland State",
-     "body": "Oregon State beat Cleveland State 107-76 at home (Thu, Dec 17). That puts them at 13-0, 1st in Pac-12 by overall record.",
+     "tag": "new",
+     "title": "Lost 83-79 vs. New Mexico",
+     "body": "Oregon State lost to New Mexico 83-79 on a neutral site (Mon, Dec 21). That puts them at 13-1, 1st in Pac-12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. New Mexico",
-     "body": "Game 14: vs. New Mexico (8-3), Mon, Dec 21 at 8:00 PM ET, Pavilion.",
+     "title": "Up next: vs. Santa Clara",
+     "body": "Game 15: vs. Santa Clara (9-5), Wed, Dec 23 at 6:00 PM ET, Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Beaver Comeback Falls Just Short",
+     "body": "SAN JUAN CAPISTRANO, Calif. – The Oregon State men's basketball team suffered its first defeat of the season, falling to New Mexico 83-79 Monday evening at the Capistrano Invitation in in San Juan Capistrano, Calif.",
+     "sources": [
+      {
+       "name": "Oregon State athletics",
+       "url": "https://osubeavers.com/news/2026/12/21/mens-basketball-beaver-comeback-falls-just-short"
+      }
+     ],
+     "image": "https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/6M4A6243.JPG",
+     "published": "2026-12-22T03:17:00Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -110,20 +124,6 @@
      ],
      "image": "https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/27MBB_vsSouthern_Miss_SmileyLegend_03104.jpg",
      "published": "2026-12-16T20:48:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Lake's Late Layup Lifts Beavers Past Arizona State, 83-81",
-     "body": "CORVALLIS, Ore. – Josiah Lake II scored on a layup with two seconds remaining to lift Oregon State to an 83-81 win over Arizona State on Monday at Gill Coliseum.",
-     "sources": [
-      {
-       "name": "Oregon State athletics",
-       "url": "https://osubeavers.com/news/2026/12/14/mens-basketball-lakes-late-layup-lifts-beavers-past-arizona-state-83-81"
-      }
-     ],
-     "image": "https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/2nd-7.jpg",
-     "published": "2026-12-15T05:28:00Z"
     }
    ]
   }
@@ -135,7 +135,7 @@
    "team": "Oregon State Beavers",
    "abbr": "ORST",
    "w": 13,
-   "l": 0,
+   "l": 1,
    "me": true
   },
   {
@@ -333,8 +333,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "79-83"
   },
   {
    "wk": "15",
@@ -343,7 +343,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 23",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -486,31 +487,31 @@
   }
  ],
  "scouting": {
-  "title": "New Mexico Lobos",
+  "title": "Santa Clara Broncos",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 8:00 PM ET · Pavilion"
+    "Wed, Dec 23 · 6:00 PM ET · Pavilion"
    ],
    [
     "Record",
-    "8-3 · T-4th in Mountain West by overall record"
+    "9-5 · T-5th in WCC by overall record"
    ],
    [
     "Last game",
-    "L 79-88 at UC Irvine"
+    "W 83-75 vs. Boise State"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "85.9 points per game (42nd of 365)"
+    "83.4 points per game (68th of 365)"
    ],
    [
     "Defense",
-    "76.1 points allowed per game (266th of 365)"
+    "78.4 points allowed per game (304th of 365)"
    ]
   ],
   "keys": [],
@@ -523,27 +524,27 @@
  },
  "teamStats": [
   {
-   "v": "93.2",
+   "v": "92.1",
    "k": "Points per game",
    "rank": 5,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1211 points in 13 games"
+   "d": "1290 points in 14 games"
   },
   {
-   "v": "74.4",
+   "v": "75.0",
    "k": "Points allowed per game",
-   "rank": 228,
+   "rank": 244,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "967 allowed"
+   "d": "1050 allowed"
   },
   {
-   "v": "+244",
+   "v": "+240",
    "k": "Point differential",
-   "rank": 24,
+   "rank": 27,
    "of": 365,
    "tie": false,
    "lowIsGood": false

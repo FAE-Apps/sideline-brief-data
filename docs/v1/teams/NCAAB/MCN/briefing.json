@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T01:43:08Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
+ "updated": "2026-12-22T07:45:26Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "MCN",
   "name": "McNeese Cowboys",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-2",
- "divisionPlace": "T-1st in Southland (3-0 conference)",
- "streak": "W8",
+ "record": "11-2",
+ "divisionPlace": "T-1st in Southland (4-0 conference)",
+ "streak": "W9",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "East Texas A&M",
-  "opponentRecord": "4-8",
-  "home": false,
-  "kickoffISO": "2026-12-22T00:30:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "7:30 PM ET",
-  "venue": "The Field House",
+  "week": "Game 14",
+  "opponent": "Lamar",
+  "opponentRecord": "7-6",
+  "home": true,
+  "kickoffISO": "2027-01-03T01:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Legacy Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 73-70 at Northwestern State",
-     "body": "McNeese beat Northwestern State 73-70 on the road (Sat, Dec 19). That puts them at 10-2, T-1st in Southland (3-0 conference).",
+     "tag": "new",
+     "title": "Won 78-69 at East Texas A&M",
+     "body": "McNeese beat East Texas A&M 78-69 on the road (Mon, Dec 21). That puts them at 11-2, T-1st in Southland (4-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at East Texas A&M",
-     "body": "Game 13: at East Texas A&M (4-8), Mon, Dec 21 at 7:30 PM ET, The Field House.",
+     "title": "Up next: vs. Lamar",
+     "body": "Game 14: vs. Lamar (7-6), Sat, Jan 2 at 8:00 PM ET, Legacy Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "MBB Recap: McNeese 78, East Texas A&M 69",
+     "body": "COMMERCE, Texas - Larry Johnson scored 31 points and Alier Maluk recorded his fourth double-double on the year with 14 points and a career-high 12 rebounds to lead McNeese to a 78-69 Southland Conference win over East Texas A&M and ending the road trip still undefeated in league play.",
+     "sources": [
+      {
+       "name": "McNeese athletics",
+       "url": "https://mcneesesports.com/news/2026/12/21/mens-basketball-mbb-recap-mcneese-78-east-texas-am-69.aspx"
+      }
+     ],
+     "image": "https://mcneesesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/HC0A1742.jpg",
+     "published": "2026-12-22T03:41:00Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -124,20 +138,6 @@
      ],
      "image": "https://mcneesesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/MBB_mediaday_johnson_6_6283.jpg",
      "published": "2026-12-15T20:31:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "MBB Recap: McNeese 86, Santa Clara 84",
-     "body": "HENDERSON, Nevada - McNeese built a 16-point lead with 8:31 to play then didn't hit another field goal the rest of the way and a Santa Clara layup at the final buzzer to tie the game rolled off the rim as the Cowboys held off the Broncos, 86-84, in the final game of the Jack Jones Classic here Monday night.",
-     "sources": [
-      {
-       "name": "McNeese athletics",
-       "url": "https://mcneesesports.com/news/2026/12/14/mens-basketball-mbb-recap-mcneese-86-santa-clara-84.aspx"
-      }
-     ],
-     "image": "https://mcneesesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/121426-BKC-SantaClara-McNeese-x-03.JPG",
-     "published": "2026-12-15T05:03:00Z"
     }
    ]
   }
@@ -148,29 +148,36 @@
   {
    "team": "McNeese Cowboys",
    "abbr": "MCN",
-   "w": 3,
+   "w": 4,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "Texas A&M-Corpus Christi Islanders",
+   "abbr": "AMCC",
+   "w": 4,
+   "l": 0,
+   "me": false
   },
   {
    "team": "UT Rio Grande Valley Vaqueros",
    "abbr": "RGV",
    "w": 3,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Texas A&M-Corpus Christi Islanders",
-   "abbr": "AMCC",
-   "w": 3,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "SE Louisiana Lions",
    "abbr": "SELA",
    "w": 3,
-   "l": 0,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Northwestern State Demons",
+   "abbr": "NWST",
+   "w": 2,
+   "l": 1,
    "me": false
   },
   {
@@ -181,22 +188,15 @@
    "me": false
   },
   {
-   "team": "Stephen F. Austin Lumberjacks",
-   "abbr": "SFA",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Northwestern State Demons",
-   "abbr": "NWST",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Lamar Cardinals",
    "abbr": "LAM",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Stephen F. Austin Lumberjacks",
+   "abbr": "SFA",
    "w": 1,
    "l": 2,
    "me": false
@@ -219,7 +219,7 @@
    "team": "East Texas A&M Lions",
    "abbr": "ETAM",
    "w": 0,
-   "l": 3,
+   "l": 4,
    "me": false
   },
   {
@@ -358,8 +358,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 21",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "78-69"
   },
   {
    "wk": "14",
@@ -368,7 +368,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Jan 2",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -517,31 +518,31 @@
   }
  ],
  "scouting": {
-  "title": "East Texas A&M Lions",
+  "title": "Lamar Cardinals",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 7:30 PM ET · The Field House"
+    "Sat, Jan 2 · 8:00 PM ET · Legacy Center"
    ],
    [
     "Record",
-    "4-8 · T-11th in Southland (0-3 conference)"
+    "7-6 · T-6th in Southland (2-2 conference)"
    ],
    [
     "Last game",
-    "L 79-96 vs. SE Louisiana"
+    "W 72-70 at UT Rio Grande Valley"
    ],
    [
     "Streak",
-    "L5"
+    "W1"
    ],
    [
     "Offense",
-    "73.2 points per game (265th of 365)"
+    "89.8 points per game (13th of 365)"
    ],
    [
     "Defense",
-    "82.4 points allowed per game (346th of 365)"
+    "77.1 points allowed per game (285th of 365)"
    ]
   ],
   "keys": [],
@@ -554,29 +555,29 @@
  },
  "teamStats": [
   {
-   "v": "82.4",
+   "v": "82.1",
    "k": "Points per game",
-   "rank": 86,
+   "rank": 94,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "989 points in 12 games"
+   "d": "1067 points in 13 games"
   },
   {
-   "v": "72.0",
+   "v": "71.8",
    "k": "Points allowed per game",
-   "rank": 184,
+   "rank": 178,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "864 allowed"
+   "d": "933 allowed"
   },
   {
-   "v": "+125",
+   "v": "+134",
    "k": "Point differential",
-   "rank": 116,
+   "rank": 107,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

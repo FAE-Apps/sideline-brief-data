@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T01:43:08Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
+ "updated": "2026-12-22T07:45:26Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "NWST",
   "name": "Northwestern State Demons",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-7",
- "divisionPlace": "T-5th in Southland (1-1 conference)",
- "streak": "L1",
+ "record": "6-7",
+ "divisionPlace": "5th in Southland (2-1 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "SE Louisiana",
-  "opponentRecord": "6-7",
-  "home": true,
-  "kickoffISO": "2026-12-22T00:30:00Z",
-  "dateLabel": "Mon, Dec 21",
+  "week": "Game 14",
+  "opponent": "Stephen F. Austin",
+  "opponentRecord": "8-5",
+  "home": false,
+  "kickoffISO": "2026-12-30T00:30:00Z",
+  "dateLabel": "Tue, Dec 29",
   "timeLabel": "7:30 PM ET",
-  "venue": "Prather Coliseum",
+  "venue": "William R. Johnson Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 73-70 vs. McNeese",
-     "body": "Northwestern State lost to McNeese 73-70 at home (Sat, Dec 19). That puts them at 5-7, T-5th in Southland (1-1 conference).",
+     "tag": "new",
+     "title": "Won 81-55 vs. SE Louisiana",
+     "body": "Northwestern State beat SE Louisiana 81-55 at home (Mon, Dec 21). That puts them at 6-7, 5th in Southland (2-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. SE Louisiana",
-     "body": "Game 13: vs. SE Louisiana (6-7), Mon, Dec 21 at 7:30 PM ET, Prather Coliseum.",
+     "title": "Up next: at Stephen F. Austin",
+     "body": "Game 14: at Stephen F. Austin (8-5), Tue, Dec 29 at 7:30 PM ET, William R. Johnson Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Demons stifle Southeastern Louisiana",
+     "body": "NATCHITOCHES – After two down-to-the-wire game to start Southland Conference play, the Northwestern State men's basketball team left little to chance Monday night.",
+     "sources": [
+      {
+       "name": "Northwestern State athletics",
+       "url": "https://nsudemons.com/news/2026/12/21/demon-basketball-demons-stifle-southeastern-louisiana.aspx"
+      }
+     ],
+     "image": "https://nsudemons.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/Izzy_Miles_Dunk.jpg",
+     "published": "2026-12-22T04:03:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -96,20 +110,6 @@
      ],
      "image": "https://nsudemons.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/13/11-10___028_NSU_22_Armon_Almuttar_RmItq.jpg",
      "published": "2026-12-18T18:40:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Demons' signature defense, Simpson's surge lift NSU over UT Martin",
-     "body": "MARTIN, Tennessee – Generally speaking, the Northwestern State's men's basketball team has packed its defense for road trips.",
-     "sources": [
-      {
-       "name": "Northwestern State athletics",
-       "url": "https://nsudemons.com/news/2026/12/14/demon-basketball-demons-signature-defense-simpsons-surge-lift-nsu-over-ut-martin.aspx"
-      }
-     ],
-     "image": "https://nsudemons.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/11-25___035_NSU_4_Kai_Simpson_NHmtP.jpg",
-     "published": "2026-12-15T02:48:00Z"
     }
    ]
   }
@@ -120,7 +120,14 @@
   {
    "team": "McNeese Cowboys",
    "abbr": "MCN",
-   "w": 3,
+   "w": 4,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Texas A&M-Corpus Christi Islanders",
+   "abbr": "AMCC",
+   "w": 4,
    "l": 0,
    "me": false
   },
@@ -128,22 +135,22 @@
    "team": "UT Rio Grande Valley Vaqueros",
    "abbr": "RGV",
    "w": 3,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Texas A&M-Corpus Christi Islanders",
-   "abbr": "AMCC",
-   "w": 3,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "SE Louisiana Lions",
    "abbr": "SELA",
    "w": 3,
-   "l": 0,
+   "l": 1,
    "me": false
+  },
+  {
+   "team": "Northwestern State Demons",
+   "abbr": "NWST",
+   "w": 2,
+   "l": 1,
+   "me": true
   },
   {
    "team": "Houston Christian Huskies",
@@ -153,22 +160,15 @@
    "me": false
   },
   {
-   "team": "Stephen F. Austin Lumberjacks",
-   "abbr": "SFA",
-   "w": 1,
-   "l": 1,
+   "team": "Lamar Cardinals",
+   "abbr": "LAM",
+   "w": 2,
+   "l": 2,
    "me": false
   },
   {
-   "team": "Northwestern State Demons",
-   "abbr": "NWST",
-   "w": 1,
-   "l": 1,
-   "me": true
-  },
-  {
-   "team": "Lamar Cardinals",
-   "abbr": "LAM",
+   "team": "Stephen F. Austin Lumberjacks",
+   "abbr": "SFA",
    "w": 1,
    "l": 2,
    "me": false
@@ -191,7 +191,7 @@
    "team": "East Texas A&M Lions",
    "abbr": "ETAM",
    "w": 0,
-   "l": 3,
+   "l": 4,
    "me": false
   },
   {
@@ -330,8 +330,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 21",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "81-55"
   },
   {
    "wk": "14",
@@ -340,7 +340,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -500,31 +501,31 @@
   }
  ],
  "scouting": {
-  "title": "SE Louisiana Lions",
+  "title": "Stephen F. Austin Lumberjacks",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 7:30 PM ET · Prather Coliseum"
+    "Tue, Dec 29 · 7:30 PM ET · William R. Johnson Coliseum"
    ],
    [
     "Record",
-    "6-7 · T-1st in Southland (3-0 conference)"
+    "8-5 · 8th in Southland (1-2 conference)"
    ],
    [
     "Last game",
-    "W 96-79 at East Texas A&M"
+    "L 78-81 at Texas A&M-Corpus Christi"
    ],
    [
     "Streak",
-    "W1"
+    "L3"
    ],
    [
     "Offense",
-    "68.5 points per game (320th of 365)"
+    "81.7 points per game (108th of 365)"
    ],
    [
     "Defense",
-    "80.5 points allowed per game (332nd of 365)"
+    "71.2 points allowed per game (159th of 365)"
    ]
   ],
   "keys": [],
@@ -537,27 +538,27 @@
  },
  "teamStats": [
   {
-   "v": "72.1",
+   "v": "72.8",
    "k": "Points per game",
-   "rank": 281,
+   "rank": 272,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "865 points in 12 games"
+   "d": "946 points in 13 games"
   },
   {
-   "v": "71.0",
+   "v": "69.8",
    "k": "Points allowed per game",
-   "rank": 153,
+   "rank": 121,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "852 allowed"
+   "d": "907 allowed"
   },
   {
-   "v": "+13",
+   "v": "+39",
    "k": "Point differential",
-   "rank": 238,
+   "rank": 220,
    "of": 365,
    "tie": true,
    "lowIsGood": false

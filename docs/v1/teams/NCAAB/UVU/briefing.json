@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T01:43:08Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
+ "updated": "2026-12-22T07:45:26Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "UVU",
   "name": "Utah Valley Wolverines",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-5",
+ "record": "7-5",
  "divisionPlace": "T-5th in Big West (1-1 conference)",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Justice College",
-  "opponentRecord": null,
+  "week": "Game 13",
+  "opponent": "Cal State Bakersfield",
+  "opponentRecord": "7-4",
   "home": true,
-  "kickoffISO": "2026-12-22T01:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2026-12-31T21:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "4:00 PM ET",
   "venue": "UCCU Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 87-53 at Boise State",
-     "body": "Utah Valley lost to Boise State 87-53 on the road (Wed, Dec 16). That puts them at 6-5, T-5th in Big West (1-1 conference).",
+     "tag": "new",
+     "title": "Won 101-52 vs. Justice College",
+     "body": "Utah Valley beat Justice College 101-52 at home (Mon, Dec 21). That puts them at 7-5, T-5th in Big West (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Justice College",
-     "body": "Game 12: vs. Justice College, Mon, Dec 21 at 8:00 PM ET, UCCU Center.",
+     "title": "Up next: vs. Cal State Bakersfield",
+     "body": "Game 13: vs. Cal State Bakersfield (7-4), Thu, Dec 31 at 4:00 PM ET, UCCU Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Nelson leads Utah Valley to 101-52 win over Justice",
+     "body": "Dominick Nelson scored a game-high 22 points and Isaac Davis finished just shy of a double-double with 14 points and nine rebounds to lead Utah Valley to a 101-52 win over Justice on Monday night at the UCCU Center.",
+     "sources": [
+      {
+       "name": "Utah Valley athletics",
+       "url": "https://gouvu.com/news/2026/12/21/mens-basketball-nelson-leads-utah-valley-to-101-52-win-over-justice.aspx"
+      }
+     ],
+     "image": "https://gouvu.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/ELM_8336.jpg",
+     "published": "2026-12-22T03:09:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "Utah Valley wraps up non-conference play Monday against Justice",
      "body": "Utah Valley returns home to wrap up its non-conference schedule on Monday night against Justice University at the UCCU Center. Tipoff is set for 6 p.m. MT, with the game broadcast live on ESPN+ and the Wolverine Sports Network/ESPN The Fan.",
@@ -82,20 +96,6 @@
      ],
      "image": "https://gouvu.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/at_BSU_2nd_Half-12.jpg",
      "published": "2026-12-17T04:17:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Utah Valley wraps up road swing Wednesday night at Boise State",
-     "body": "Utah Valley wraps up a two-game non-conference road swing on Wednesday night as the Wolverines travel to Boise, Idaho, to take on Boise State at ExtraMile Arena. Tipoff is set for 7 p.m. MT, with the game streaming live on the Pac-12 YouTube channel and over the airwaves on the Wolverine Sports Network/ESPN The Fan.",
-     "sources": [
-      {
-       "name": "Utah Valley athletics",
-       "url": "https://gouvu.com/news/2026/12/14/mens-basketball-utah-valley-wraps-up-road-swing-wednesday-night-at-boise-state.aspx"
-      }
-     ],
-     "image": "https://gouvu.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/Pacific_2nd_Half-9.jpg",
-     "published": "2026-12-15T03:58:00Z"
     }
    ]
   }
@@ -306,8 +306,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Mon, Dec 21",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "101-52"
   },
   {
    "wk": "13",
@@ -316,7 +316,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Thu, Dec 31",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -484,30 +485,65 @@
    "time": "9:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Cal State Bakersfield Roadrunners",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 4:00 PM ET · UCCU Center"
+   ],
+   [
+    "Record",
+    "7-4 · T-5th in Big West (1-1 conference)"
+   ],
+   [
+    "Last game",
+    "W 73-59 at Loyola Marymount"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "80.7 points per game (125th of 365)"
+   ],
+   [
+    "Defense",
+    "72.1 points allowed per game (183rd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "75.3",
+   "v": "77.4",
    "k": "Points per game",
-   "rank": 218,
+   "rank": 175,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "828 points in 11 games"
+   "d": "929 points in 12 games"
   },
   {
-   "v": "76.6",
+   "v": "74.6",
    "k": "Points allowed per game",
-   "rank": 276,
+   "rank": 239,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "843 allowed"
+   "d": "895 allowed"
   },
   {
-   "v": "-15",
+   "v": "+34",
    "k": "Point differential",
-   "rank": 266,
+   "rank": 224,
    "of": 365,
    "tie": false,
    "lowIsGood": false

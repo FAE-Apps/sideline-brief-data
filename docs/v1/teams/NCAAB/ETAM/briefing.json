@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T01:43:08Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
+ "updated": "2026-12-22T07:45:26Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "ETAM",
   "name": "East Texas A&M Lions",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-8",
- "divisionPlace": "T-11th in Southland (0-3 conference)",
- "streak": "L5",
+ "record": "4-9",
+ "divisionPlace": "T-11th in Southland (0-4 conference)",
+ "streak": "L6",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "McNeese",
-  "opponentRecord": "10-2",
-  "home": true,
-  "kickoffISO": "2026-12-22T00:30:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "7:30 PM ET",
-  "venue": "The Field House",
+  "week": "Game 14",
+  "opponent": "No. 2 Texas",
+  "opponentRecord": "13-0",
+  "home": false,
+  "kickoffISO": "2026-12-30T01:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Moody Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 96-79 vs. SE Louisiana",
-     "body": "East Texas A&M lost to SE Louisiana 96-79 at home (Sat, Dec 19). That puts them at 4-8, T-11th in Southland (0-3 conference).",
+     "tag": "new",
+     "title": "Lost 78-69 vs. McNeese",
+     "body": "East Texas A&M lost to McNeese 78-69 at home (Mon, Dec 21). That puts them at 4-9, T-11th in Southland (0-4 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. McNeese",
-     "body": "Game 13: vs. McNeese (10-2), Mon, Dec 21 at 7:30 PM ET, The Field House.",
+     "title": "Up next: at Texas",
+     "body": "Game 14: at No. 2 Texas (13-0), Tue, Dec 29 at 8:00 PM ET, Moody Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Lions Rally Within One, Come Up Short Against McNeese",
+     "body": "COMMERCE – The East Texas A&M University men's basketball fell to three-time defending conference tournament champion, McNeese 78-69 on Monday night on the Hunt Regional Healthcare Court in the Field House.",
+     "sources": [
+      {
+       "name": "East Texas A&M athletics",
+       "url": "https://lionathletics.com/news/2026/12/21/mens-basketball-lions-rally-within-one-come-up-short-against-mcneese.aspx"
+      }
+     ],
+     "image": "https://lionathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/X2BZ7109.jpg",
+     "published": "2026-12-22T05:25:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "Lion Men's Basketball Game Preview - vs. McNeese",
      "body": "COMMERCE – The East Texas A&M University men's basketball team continues its home stand on Monday night against McNeese, the three-time defending conference tournament champions.",
@@ -124,20 +138,6 @@
      ],
      "image": "https://lionathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/DSC01445.jpg",
      "published": "2026-12-16T03:51:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Lion Men's Basketball Game Preview - at Central Arkansas",
-     "body": "COMMERCE – The East Texas A&M University men's basketball team faces Central Arkansas on Tuesday night to close out the four-game road swing.",
-     "sources": [
-      {
-       "name": "East Texas A&M athletics",
-       "url": "https://lionathletics.com/news/2026/12/14/lion-mens-basketball-game-preview-at-central-arkansas.aspx"
-      }
-     ],
-     "image": "https://lionathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/FelderElayna_MBB_vs_SFA_120526_-54.jpg",
-     "published": "2026-12-15T04:56:00Z"
     }
    ]
   }
@@ -148,7 +148,14 @@
   {
    "team": "McNeese Cowboys",
    "abbr": "MCN",
-   "w": 3,
+   "w": 4,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Texas A&M-Corpus Christi Islanders",
+   "abbr": "AMCC",
+   "w": 4,
    "l": 0,
    "me": false
   },
@@ -156,21 +163,21 @@
    "team": "UT Rio Grande Valley Vaqueros",
    "abbr": "RGV",
    "w": 3,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Texas A&M-Corpus Christi Islanders",
-   "abbr": "AMCC",
-   "w": 3,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "SE Louisiana Lions",
    "abbr": "SELA",
    "w": 3,
-   "l": 0,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Northwestern State Demons",
+   "abbr": "NWST",
+   "w": 2,
+   "l": 1,
    "me": false
   },
   {
@@ -181,22 +188,15 @@
    "me": false
   },
   {
-   "team": "Stephen F. Austin Lumberjacks",
-   "abbr": "SFA",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Northwestern State Demons",
-   "abbr": "NWST",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Lamar Cardinals",
    "abbr": "LAM",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Stephen F. Austin Lumberjacks",
+   "abbr": "SFA",
    "w": 1,
    "l": 2,
    "me": false
@@ -219,7 +219,7 @@
    "team": "East Texas A&M Lions",
    "abbr": "ETAM",
    "w": 0,
-   "l": 3,
+   "l": 4,
    "me": true
   },
   {
@@ -358,8 +358,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 21",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "69-78"
   },
   {
    "wk": "14",
@@ -368,7 +368,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -520,31 +521,35 @@
   }
  ],
  "scouting": {
-  "title": "McNeese Cowboys",
+  "title": "Texas Longhorns",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 7:30 PM ET · The Field House"
+    "Tue, Dec 29 · 8:00 PM ET · Moody Center"
    ],
    [
     "Record",
-    "10-2 · T-1st in Southland (3-0 conference)"
+    "13-0 · T-1st in SEC by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 2 in the AP Top 25"
    ],
    [
     "Last game",
-    "W 73-70 at Northwestern State"
+    "W 117-55 vs. Prairie View A&M"
    ],
    [
     "Streak",
-    "W8"
+    "W13"
    ],
    [
     "Offense",
-    "82.4 points per game (86th of 365)"
+    "90.9 points per game (11th of 365)"
    ],
    [
     "Defense",
-    "72.0 points allowed per game (184th of 365)"
+    "64.9 points allowed per game (42nd of 365)"
    ]
   ],
   "keys": [],
@@ -557,27 +562,27 @@
  },
  "teamStats": [
   {
-   "v": "73.2",
+   "v": "72.9",
    "k": "Points per game",
-   "rank": 265,
+   "rank": 270,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "879 points in 12 games"
+   "d": "948 points in 13 games"
   },
   {
-   "v": "82.4",
+   "v": "82.1",
    "k": "Points allowed per game",
-   "rank": 346,
+   "rank": 344,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "989 allowed"
+   "d": "1067 allowed"
   },
   {
-   "v": "-110",
+   "v": "-119",
    "k": "Point differential",
-   "rank": 334,
+   "rank": 335,
    "of": 365,
    "tie": false,
    "lowIsGood": false

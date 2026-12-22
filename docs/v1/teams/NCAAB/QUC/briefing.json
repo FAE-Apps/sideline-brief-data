@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T01:43:08Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
+ "updated": "2026-12-22T07:45:26Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "QUC",
   "name": "Queens University Royals",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-7",
+ "record": "8-8",
  "divisionPlace": "3rd in ASUN by overall record",
- "streak": "W3",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "West Georgia",
+  "week": "Game 17",
+  "opponent": "Austin Peay",
   "opponentRecord": "5-8",
-  "home": false,
-  "kickoffISO": "2026-12-22T00:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "7:00 PM ET",
-  "venue": "The Coliseum",
+  "home": true,
+  "kickoffISO": "2026-12-31T19:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Curry Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 84-68 at North Alabama",
-     "body": "Queens University beat North Alabama 84-68 on the road (Sat, Dec 19). That puts them at 8-7, 3rd in ASUN by overall record.",
+     "tag": "new",
+     "title": "Lost 98-92 at West Georgia",
+     "body": "Queens University lost to West Georgia 98-92 on the road (Mon, Dec 21). That puts them at 8-8, 3rd in ASUN by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at West Georgia",
-     "body": "Game 16: at West Georgia (5-8), Mon, Dec 21 at 7:00 PM ET, The Coliseum.",
+     "title": "Up next: vs. Austin Peay",
+     "body": "Game 17: vs. Austin Peay (5-8), Thu, Dec 31 at 2:00 PM ET, Curry Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Second Half Surge Leads West Georgia Over Queens",
+     "body": "CARROLLTON, Ga. – In the second game of the ASUN/UAC Crossover Series Presented by Unisun Sports, West Georgia erased a 17-point deficit in the second half to complete the comeback against Queens University of Charlotte Men's Basketball by a score of 98-92.",
+     "sources": [
+      {
+       "name": "Queens University athletics",
+       "url": "https://queensathletics.com/news/2026/12/21/mens-basketball-second-half-surge-leads-west-georgia-over-queens"
+      }
+     ],
+     "image": "https://queensathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/DSC02751_copy.jpg",
+     "published": "2026-12-22T03:35:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -135,28 +149,21 @@
    "team": "Queens University Royals",
    "abbr": "QUC",
    "w": 8,
-   "l": 7,
+   "l": 8,
    "me": true
   },
   {
    "team": "Florida Gulf Coast Eagles",
    "abbr": "FGCU",
    "w": 6,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
    "team": "Lipscomb Bisons",
    "abbr": "LIP",
    "w": 5,
-   "l": 10,
-   "me": false
-  },
-  {
-   "team": "Stetson Hatters",
-   "abbr": "STET",
-   "w": 4,
-   "l": 9,
+   "l": 11,
    "me": false
   },
   {
@@ -167,10 +174,17 @@
    "me": false
   },
   {
+   "team": "Stetson Hatters",
+   "abbr": "STET",
+   "w": 4,
+   "l": 10,
+   "me": false
+  },
+  {
    "team": "West Florida Argonauts",
    "abbr": "WEST",
    "w": 4,
-   "l": 10,
+   "l": 11,
    "me": false
   }
  ],
@@ -332,8 +346,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Mon, Dec 21",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "92-98"
   },
   {
    "wk": "17",
@@ -342,7 +356,8 @@
    "label": "Gm 17",
    "labelSpoken": "Game 17",
    "date": "Thu, Dec 31",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "18",
@@ -468,19 +483,19 @@
   }
  ],
  "scouting": {
-  "title": "West Georgia Wolves",
+  "title": "Austin Peay Governors",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 7:00 PM ET · The Coliseum"
+    "Thu, Dec 31 · 2:00 PM ET · Curry Arena"
    ],
    [
     "Record",
-    "5-8 · T-7th in UAC by overall record"
+    "5-8 · T-8th in UAC by overall record"
    ],
    [
     "Last game",
-    "W 74-66 vs. West Florida"
+    "W 86-78 vs. Lipscomb"
    ],
    [
     "Streak",
@@ -488,11 +503,11 @@
    ],
    [
     "Offense",
-    "75.1 points per game (223rd of 365)"
+    "74.6 points per game (233rd of 365)"
    ],
    [
     "Defense",
-    "78.2 points allowed per game (299th of 365)"
+    "75.0 points allowed per game (244th of 365)"
    ]
   ],
   "keys": [],
@@ -505,29 +520,29 @@
  },
  "teamStats": [
   {
-   "v": "81.6",
+   "v": "82.2",
    "k": "Points per game",
-   "rank": 111,
+   "rank": 90,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1224 points in 15 games"
+   "d": "1316 points in 16 games"
   },
   {
-   "v": "87.3",
+   "v": "87.9",
    "k": "Points allowed per game",
    "rank": 358,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1309 allowed"
+   "d": "1407 allowed"
   },
   {
-   "v": "-85",
+   "v": "-91",
    "k": "Point differential",
-   "rank": 319,
+   "rank": 320,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],
