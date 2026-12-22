@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T19:24:34Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 2:24 PM ET",
+ "updated": "2026-12-22T01:43:08Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "APP",
   "name": "App State Mountaineers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-4",
+ "record": "9-5",
  "divisionPlace": "T-9th in Sun Belt (0-0 conference)",
- "streak": "W2",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Grambling",
-  "opponentRecord": "6-6",
-  "home": false,
-  "kickoffISO": "2026-12-21T19:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Fredrick C. Hobdy Assembly Center",
+  "week": "Game 15",
+  "opponent": "Troy",
+  "opponentRecord": "6-8",
+  "home": true,
+  "kickoffISO": "2026-12-31T18:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Holmes Convocation Center",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 51-47 at Louisiana Tech",
-     "body": "App State beat Louisiana Tech 51-47 on the road (Sat, Dec 19). That puts them at 9-4, T-9th in Sun Belt (0-0 conference).",
+     "title": "Lost 68-62 at Grambling",
+     "body": "App State lost to Grambling 68-62 on the road (Mon, Dec 21). That puts them at 9-5, T-9th in Sun Belt (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Grambling",
-     "body": "Game 14: at Grambling (6-6), Mon, Dec 21 at 2:00 PM ET, Fredrick C. Hobdy Assembly Center.",
+     "title": "Up next: vs. Troy",
+     "body": "Game 15: vs. Troy (6-8), Thu, Dec 31 at 1:00 PM ET, Holmes Convocation Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Men's Basketball Drops Nonconference Finale",
+     "body": "GRAMBLING, La. — Two days after opening Sun Belt Conference play with a hard-fought win at Louisiana Tech, App State Men's Basketball closed its nonleague schedule 5 miles away from Ruston with a 68-62 loss at Grambling State on Monday.",
+     "sources": [
+      {
+       "name": "App State athletics",
+       "url": "https://appstatesports.com/news/2026/12/21/mens-basketball-drops-nonconference-finale.aspx"
+      }
+     ],
+     "image": "https://appstatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/DSC09684.JPG",
+     "published": "2026-12-21T22:44:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "Men's Basketball Closes Nonleague Schedule Monday at Grambling State",
      "body": "RUSTON, La. — App State Men's Basketball opened its Sun Belt Conference schedule Saturday at Louisiana Tech. It will close the nonconference portion of its schedule a mere 5 miles to the west.",
@@ -354,8 +368,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "62-68"
   },
   {
    "wk": "15",
@@ -364,7 +378,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -510,31 +525,31 @@
   }
  ],
  "scouting": {
-  "title": "Grambling Tigers",
+  "title": "Troy Trojans",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 2:00 PM ET · Fredrick C. Hobdy Assembly Center"
+    "Thu, Dec 31 · 1:00 PM ET · Holmes Convocation Center"
    ],
    [
     "Record",
-    "6-6 · T-1st in SWAC by overall record"
+    "6-8 · T-9th in Sun Belt (0-1 conference)"
    ],
    [
     "Last game",
-    "L 64-99 at Duke"
+    "W 81-67 vs. William Carey"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "78.1 points per game (168th of 365)"
+    "72.6 points per game (272nd of 365)"
    ],
    [
     "Defense",
-    "77.5 points allowed per game (293rd of 365)"
+    "76.7 points allowed per game (277th of 365)"
    ]
   ],
   "keys": [],
@@ -547,29 +562,29 @@
  },
  "teamStats": [
   {
-   "v": "73.1",
+   "v": "72.3",
    "k": "Points per game",
-   "rank": 270,
+   "rank": 277,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "950 points in 13 games"
+   "d": "1012 points in 14 games"
   },
   {
-   "v": "62.5",
+   "v": "62.9",
    "k": "Points allowed per game",
-   "rank": 17,
+   "rank": 19,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "812 allowed"
+   "d": "880 allowed"
   },
   {
-   "v": "+138",
+   "v": "+132",
    "k": "Point differential",
-   "rank": 104,
+   "rank": 108,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

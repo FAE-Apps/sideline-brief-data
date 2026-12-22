@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T19:24:34Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 2:24 PM ET",
+ "updated": "2026-12-22T01:43:08Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "VT",
   "name": "Virginia Tech Hokies",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-3",
+ "record": "11-3",
  "divisionPlace": "T-2nd in ACC (0-0 conference)",
- "streak": "W3",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "VMI",
-  "opponentRecord": "8-5",
+  "week": "Game 15",
+  "opponent": "Louisville",
+  "opponentRecord": "9-4",
   "home": true,
-  "kickoffISO": "2026-12-21T23:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "6:00 PM ET",
+  "kickoffISO": "2026-12-31T01:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "8:00 PM ET",
   "venue": "Cassell Coliseum",
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 69-68 vs. UCF",
-     "body": "Virginia Tech beat UCF 69-68 on a neutral site (Sat, Dec 19). That puts them at 10-3, T-2nd in ACC (0-0 conference).",
+     "title": "Won 77-54 vs. VMI",
+     "body": "Virginia Tech beat VMI 77-54 at home (Mon, Dec 21). That puts them at 11-3, T-2nd in ACC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. VMI",
-     "body": "Game 14: vs. VMI (8-5), Mon, Dec 21 at 6:00 PM ET, Cassell Coliseum.",
+     "title": "Up next: vs. Louisville",
+     "body": "Game 15: vs. Louisville (9-4), Wed, Dec 30 at 8:00 PM ET, Cassell Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -99,13 +99,6 @@
    "me": false
   },
   {
-   "team": "California Golden Bears",
-   "abbr": "CAL",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Miami Hurricanes",
    "abbr": "MIA",
    "w": 0,
@@ -120,15 +113,22 @@
    "me": true
   },
   {
-   "team": "Boston College Eagles",
-   "abbr": "BC",
+   "team": "Notre Dame Fighting Irish",
+   "abbr": "ND",
    "w": 0,
    "l": 0,
    "me": false
   },
   {
-   "team": "Notre Dame Fighting Irish",
-   "abbr": "ND",
+   "team": "California Golden Bears",
+   "abbr": "CAL",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Boston College Eagles",
+   "abbr": "BC",
    "w": 0,
    "l": 0,
    "me": false
@@ -321,8 +321,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "77-54"
   },
   {
    "wk": "15",
@@ -331,7 +331,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -488,19 +489,19 @@
   }
  ],
  "scouting": {
-  "title": "VMI Keydets",
+  "title": "Louisville Cardinals",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 6:00 PM ET · Cassell Coliseum"
+    "Wed, Dec 30 · 8:00 PM ET · Cassell Coliseum"
    ],
    [
     "Record",
-    "8-5 · T-5th in SoCon (1-1 conference)"
+    "9-4 · T-2nd in ACC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 89-46 vs. Bluefield University"
+    "W 61-55 vs. Eastern Michigan"
    ],
    [
     "Streak",
@@ -508,11 +509,11 @@
    ],
    [
     "Offense",
-    "80.0 points per game (134th of 365)"
+    "79.6 points per game (140th of 365)"
    ],
    [
     "Defense",
-    "70.1 points allowed per game (130th of 365)"
+    "71.5 points allowed per game (166th of 365)"
    ]
   ],
   "keys": [],
@@ -525,29 +526,29 @@
  },
  "teamStats": [
   {
-   "v": "80.3",
+   "v": "80.1",
    "k": "Points per game",
-   "rank": 129,
+   "rank": 133,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1044 points in 13 games"
+   "d": "1121 points in 14 games"
   },
   {
-   "v": "67.6",
+   "v": "66.6",
    "k": "Points allowed per game",
-   "rank": 76,
+   "rank": 61,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "879 allowed"
+   "d": "933 allowed"
   },
   {
-   "v": "+165",
+   "v": "+188",
    "k": "Point differential",
-   "rank": 69,
+   "rank": 53,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

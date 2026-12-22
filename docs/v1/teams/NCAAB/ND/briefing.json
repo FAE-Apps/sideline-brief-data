@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T19:24:34Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 2:24 PM ET",
+ "updated": "2026-12-22T01:43:08Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "ND",
   "name": "Notre Dame Fighting Irish",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-3",
+ "record": "11-3",
  "divisionPlace": "T-2nd in ACC (0-0 conference)",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Le Moyne",
-  "opponentRecord": "5-9",
+  "week": "Game 15",
+  "opponent": "Stanford",
+  "opponentRecord": "9-4",
   "home": true,
-  "kickoffISO": "2026-12-21T19:00:00Z",
-  "dateLabel": "Mon, Dec 21",
+  "kickoffISO": "2026-12-30T19:00:00Z",
+  "dateLabel": "Wed, Dec 30",
   "timeLabel": "2:00 PM ET",
   "venue": "Purcell Pavilion",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 88-85 vs. Ohio State",
-     "body": "Notre Dame beat Ohio State 88-85 at home (Sat, Dec 12). That puts them at 10-3, T-2nd in ACC (0-0 conference).",
+     "tag": "new",
+     "title": "Won 81-66 vs. Le Moyne",
+     "body": "Notre Dame beat Le Moyne 81-66 at home (Mon, Dec 21). That puts them at 11-3, T-2nd in ACC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Le Moyne",
-     "body": "Game 14: vs. Le Moyne (5-9), Mon, Dec 21 at 2:00 PM ET, Purcell Pavilion.",
+     "title": "Up next: vs. Stanford",
+     "body": "Game 15: vs. Stanford (9-4), Wed, Dec 30 at 2:00 PM ET, Purcell Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -99,13 +99,6 @@
    "me": false
   },
   {
-   "team": "California Golden Bears",
-   "abbr": "CAL",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Miami Hurricanes",
    "abbr": "MIA",
    "w": 0,
@@ -120,18 +113,25 @@
    "me": false
   },
   {
-   "team": "Boston College Eagles",
-   "abbr": "BC",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Notre Dame Fighting Irish",
    "abbr": "ND",
    "w": 0,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "California Golden Bears",
+   "abbr": "CAL",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Boston College Eagles",
+   "abbr": "BC",
+   "w": 0,
+   "l": 0,
+   "me": false
   },
   {
    "team": "Stanford Cardinal",
@@ -321,8 +321,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "81-66"
   },
   {
    "wk": "15",
@@ -331,7 +331,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -488,31 +489,31 @@
   }
  ],
  "scouting": {
-  "title": "Le Moyne Dolphins",
+  "title": "Stanford Cardinal",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 2:00 PM ET · Purcell Pavilion"
+    "Wed, Dec 30 · 2:00 PM ET · Purcell Pavilion"
    ],
    [
     "Record",
-    "5-9 · 6th in NEC by overall record"
+    "9-4 · T-2nd in ACC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 77-67 at Saint Peter's"
+    "W 61-55 vs. San José State"
    ],
    [
     "Streak",
-    "W1"
+    "W3"
    ],
    [
     "Offense",
-    "69.5 points per game (308th of 365)"
+    "73.4 points per game (262nd of 365)"
    ],
    [
     "Defense",
-    "73.1 points allowed per game (206th of 365)"
+    "66.0 points allowed per game (52nd of 365)"
    ]
   ],
   "keys": [],
@@ -525,27 +526,27 @@
  },
  "teamStats": [
   {
-   "v": "83.2",
+   "v": "83.1",
    "k": "Points per game",
-   "rank": 68,
+   "rank": 72,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1082 points in 13 games"
+   "d": "1163 points in 14 games"
   },
   {
-   "v": "71.2",
+   "v": "70.9",
    "k": "Points allowed per game",
-   "rank": 161,
+   "rank": 151,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "926 allowed"
+   "d": "992 allowed"
   },
   {
-   "v": "+156",
+   "v": "+171",
    "k": "Point differential",
-   "rank": 85,
+   "rank": 66,
    "of": 365,
    "tie": true,
    "lowIsGood": false

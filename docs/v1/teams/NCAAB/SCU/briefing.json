@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T19:24:34Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 2:24 PM ET",
+ "updated": "2026-12-22T01:43:08Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "SCU",
   "name": "Santa Clara Broncos",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-5",
- "divisionPlace": "7th in WCC by overall record",
- "streak": "L3",
+ "record": "9-5",
+ "divisionPlace": "T-5th in WCC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Boise State",
-  "opponentRecord": "9-3",
+  "week": "Game 15",
+  "opponent": "Oregon State",
+  "opponentRecord": "13-0",
   "home": false,
-  "kickoffISO": "2026-12-21T22:30:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "5:30 PM ET",
+  "kickoffISO": "2026-12-23T23:00:00Z",
+  "dateLabel": "Wed, Dec 23",
+  "timeLabel": "6:00 PM ET",
   "venue": "Pavilion",
   "note": "Neutral site"
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 86-84 vs. McNeese",
-     "body": "Santa Clara lost to McNeese 86-84 on a neutral site (Mon, Dec 14). That puts them at 8-5, 7th in WCC by overall record.",
+     "tag": "new",
+     "title": "Won 83-75 vs. Boise State",
+     "body": "Santa Clara beat Boise State 83-75 on a neutral site (Mon, Dec 21). That puts them at 9-5, T-5th in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Boise State",
-     "body": "Game 14: vs. Boise State (9-3), Mon, Dec 21 at 5:30 PM ET, Pavilion.",
+     "title": "Up next: vs. Oregon State",
+     "body": "Game 15: vs. Oregon State (13-0), Wed, Dec 23 at 6:00 PM ET, Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -209,18 +209,18 @@
    "me": false
   },
   {
+   "team": "Santa Clara Broncos",
+   "abbr": "SCU",
+   "w": 9,
+   "l": 5,
+   "me": true
+  },
+  {
    "team": "San Francisco Dons",
    "abbr": "SF",
    "w": 9,
-   "l": 5,
+   "l": 6,
    "me": false
-  },
-  {
-   "team": "Santa Clara Broncos",
-   "abbr": "SCU",
-   "w": 8,
-   "l": 5,
-   "me": true
   },
   {
    "team": "Portland Pilots",
@@ -382,8 +382,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "5:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "83-75"
   },
   {
    "wk": "15",
@@ -392,7 +392,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 23",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -535,31 +536,31 @@
   }
  ],
  "scouting": {
-  "title": "Boise State Broncos",
+  "title": "Oregon State Beavers",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 5:30 PM ET · Pavilion"
+    "Wed, Dec 23 · 6:00 PM ET · Pavilion"
    ],
    [
     "Record",
-    "9-3 · 5th in Pac-12 by overall record"
+    "13-0 · 1st in Pac-12 by overall record"
    ],
    [
     "Last game",
-    "W 87-53 vs. Utah Valley"
+    "W 107-76 vs. Cleveland State"
    ],
    [
     "Streak",
-    "W2"
+    "W13"
    ],
    [
     "Offense",
-    "91.7 points per game (6th of 365)"
+    "93.2 points per game (5th of 365)"
    ],
    [
     "Defense",
-    "74.3 points allowed per game (226th of 365)"
+    "74.4 points allowed per game (228th of 365)"
    ]
   ],
   "keys": [],
@@ -572,29 +573,29 @@
  },
  "teamStats": [
   {
-   "v": "83.5",
+   "v": "83.4",
    "k": "Points per game",
-   "rank": 64,
+   "rank": 67,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1085 points in 13 games"
+   "d": "1168 points in 14 games"
   },
   {
-   "v": "78.6",
+   "v": "78.4",
    "k": "Points allowed per game",
-   "rank": 306,
+   "rank": 305,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1022 allowed"
+   "d": "1097 allowed"
   },
   {
-   "v": "+63",
+   "v": "+71",
    "k": "Point differential",
-   "rank": 189,
+   "rank": 180,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

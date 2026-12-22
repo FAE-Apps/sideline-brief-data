@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T19:24:34Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 2:24 PM ET",
+ "updated": "2026-12-22T01:43:08Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "TROY",
   "name": "Troy Trojans",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-8",
+ "record": "6-8",
  "divisionPlace": "T-9th in Sun Belt (0-1 conference)",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "William Carey",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-21T18:00:00Z",
-  "dateLabel": "Mon, Dec 21",
+  "week": "Game 15",
+  "opponent": "App State",
+  "opponentRecord": "9-5",
+  "home": false,
+  "kickoffISO": "2026-12-31T18:00:00Z",
+  "dateLabel": "Thu, Dec 31",
   "timeLabel": "1:00 PM ET",
-  "venue": "Trojan Arena",
+  "venue": "Holmes Convocation Center",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 86-71 vs. Coastal Carolina",
-     "body": "Troy lost to Coastal Carolina 86-71 at home (Sat, Dec 19). That puts them at 5-8, T-9th in Sun Belt (0-1 conference).",
+     "title": "Won 81-67 vs. William Carey",
+     "body": "Troy beat William Carey 81-67 at home (Mon, Dec 21). That puts them at 6-8, T-9th in Sun Belt (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. William Carey",
-     "body": "Game 14: vs. William Carey, Mon, Dec 21 at 1:00 PM ET, Trojan Arena.",
+     "title": "Up next: at App State",
+     "body": "Game 15: at App State (9-5), Thu, Dec 31 at 1:00 PM ET, Holmes Convocation Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Troy Defeats William Carey, 81-67",
+     "body": "TROY, Ala. – Troy men's basketball concluded its longest homestand since the 1976-77 season on Monday afternoon, defeating William Carey, 81-67.",
+     "sources": [
+      {
+       "name": "Troy athletics",
+       "url": "https://troytrojans.com/news/2026/12/21/basketball-m-troy-defeats-william-carey-81-67"
+      }
+     ],
+     "image": "https://troytrojans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/20261221-MBB_vs_William_Carey-Brady_Fitch-57.jpg",
+     "published": "2026-12-21T22:43:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -124,20 +138,6 @@
      ],
      "image": "https://troytrojans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/2026_12_12_Troy_MBB_vs._MUW_Chris_Davis-105.jpg",
      "published": "2026-12-15T16:21:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Santa, Red Panda, Free Kids’ Admission & More on Tap for Troy Hoops Doubleheader Wednesday",
-     "body": "TROY, Ala. – Trojan Arena will be buzzing Wednesday night as the Troy men's and women's basketball teams open Sun Belt Conference play with a home doubleheader. The Trojan women host ULM at 5:15 p.m., and the Trojan men take on Louisiana Tech at approximately 7:45 p.m.",
-     "sources": [
-      {
-       "name": "Troy athletics",
-       "url": "https://troytrojans.com/news/2026/12/14/basketball-m-santa-red-panda-free-kids-admission-more-on-tap-for-troy-hoops-doubleheader-wednesday"
-      }
-     ],
-     "image": "https://troytrojans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/Troy_26_MBB_Advertising_DH_Santa.jpg",
-     "published": "2026-12-14T20:12:00Z"
     }
    ]
   }
@@ -382,8 +382,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "81-67"
   },
   {
    "wk": "15",
@@ -392,7 +392,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -516,30 +517,65 @@
    "time": "9:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "App State Mountaineers",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 1:00 PM ET · Holmes Convocation Center"
+   ],
+   [
+    "Record",
+    "9-5 · T-9th in Sun Belt (0-0 conference)"
+   ],
+   [
+    "Last game",
+    "L 62-68 at Grambling"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "72.3 points per game (277th of 365)"
+   ],
+   [
+    "Defense",
+    "62.9 points allowed per game (19th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "72.0",
+   "v": "72.6",
    "k": "Points per game",
-   "rank": 285,
+   "rank": 272,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "936 points in 13 games"
+   "d": "1017 points in 14 games"
   },
   {
-   "v": "77.5",
+   "v": "76.7",
    "k": "Points allowed per game",
-   "rank": 291,
+   "rank": 277,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1007 allowed"
+   "d": "1074 allowed"
   },
   {
-   "v": "-71",
+   "v": "-57",
    "k": "Point differential",
-   "rank": 313,
+   "rank": 308,
    "of": 365,
    "tie": false,
    "lowIsGood": false

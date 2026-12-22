@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T19:24:34Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 2:24 PM ET",
+ "updated": "2026-12-22T01:43:08Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "CBU",
   "name": "California Baptist Lancers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-6",
+ "record": "5-7",
  "divisionPlace": "T-1st in Big West (2-0 conference)",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Purdue",
-  "opponentRecord": "7-6",
-  "home": false,
-  "kickoffISO": "2026-12-21T23:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Mackey Arena",
+  "week": "Game 13",
+  "opponent": "UC Santa Barbara",
+  "opponentRecord": "10-1",
+  "home": true,
+  "kickoffISO": "2027-01-01T02:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "9:00 PM ET",
+  "venue": "Dale E. and Sarah Ann Fowler Events Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 71-53 at UC Davis",
-     "body": "California Baptist lost to UC Davis 71-53 on the road (Mon, Dec 14). That puts them at 5-6, T-1st in Big West (2-0 conference).",
+     "tag": "new",
+     "title": "Lost 108-70 at Purdue",
+     "body": "California Baptist lost to Purdue 108-70 on the road (Mon, Dec 21). That puts them at 5-7, T-1st in Big West (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Purdue",
-     "body": "Game 12: at Purdue (7-6), Mon, Dec 21 at 6:00 PM ET, Mackey Arena.",
+     "title": "Up next: vs. UC Santa Barbara",
+     "body": "Game 13: vs. UC Santa Barbara (10-1), Thu, Dec 31 at 9:00 PM ET, Dale E. and Sarah Ann Fowler Events Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men’s Basketball Wraps Up Road Trip in Loss to Purdue",
+     "body": "WEST LAFAYETTE, IN --- California Baptist men's basketball closed out its Division I era-long seven-game road trip on Monday inside historic Mackey Arena. Battling a power conference opponent for the second time in three games, CBU's non-conference schedule ends with a 108-70 loss to the Purdue Boilermakers.",
+     "sources": [
+      {
+       "name": "California Baptist athletics",
+       "url": "https://cbulancers.com/news/2026/12/21/mens-basketball-mens-basketball-wraps-up-road-trip-in-loss-to-purdue"
+      }
+     ],
+     "image": "https://cbulancers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/MBB-Purdue-32.jpg",
+     "published": "2026-12-22T01:08:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://cbulancers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/MBB-DAVIS-15.jpg",
      "published": "2026-12-15T04:01:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Duncan Named Program’s First Big West Player of the Week",
-     "body": "RIVERSIDE --- Senior guard Ethan Duncan has been named the Big West Men's Basketball Player of the Week, the conference office announced. Duncan led the Lancers in scoring last week during CBU's 80-77 win vs. the University of Utah.",
-     "sources": [
-      {
-       "name": "California Baptist athletics",
-       "url": "https://cbulancers.com/news/2026/12/14/mens-basketball-duncan-named-programs-first-big-west-player-of-the-week"
-      }
-     ],
-     "image": "https://cbulancers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/BFP_CBU.atUtah_-172.jpg",
-     "published": "2026-12-14T23:00:00Z"
     }
    ]
   }
@@ -306,8 +306,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Mon, Dec 21",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "70-108"
   },
   {
    "wk": "13",
@@ -316,7 +316,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Thu, Dec 31",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -491,19 +492,19 @@
   }
  ],
  "scouting": {
-  "title": "Purdue Boilermakers",
+  "title": "UC Santa Barbara Gauchos",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 6:00 PM ET · Mackey Arena"
+    "Thu, Dec 31 · 9:00 PM ET · Dale E. and Sarah Ann Fowler Events Center"
    ],
    [
     "Record",
-    "7-6 · T-6th in Big Ten (1-1 conference)"
+    "10-1 · T-5th in Big West (1-1 conference)"
    ],
    [
     "Last game",
-    "W 77-70 vs. Colorado"
+    "W 103-79 vs. Weber State"
    ],
    [
     "Streak",
@@ -511,11 +512,11 @@
    ],
    [
     "Offense",
-    "73.7 points per game (250th of 365)"
+    "81.6 points per game (110th of 365)"
    ],
    [
     "Defense",
-    "67.3 points allowed per game (72nd of 365)"
+    "61.6 points allowed per game (9th of 365)"
    ]
   ],
   "keys": [],
@@ -530,25 +531,25 @@
   {
    "v": "69.3",
    "k": "Points per game",
-   "rank": 311,
+   "rank": 310,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "762 points in 11 games"
+   "d": "832 points in 12 games"
   },
   {
-   "v": "75.4",
+   "v": "78.1",
    "k": "Points allowed per game",
-   "rank": 253,
+   "rank": 298,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "829 allowed"
+   "d": "937 allowed"
   },
   {
-   "v": "-67",
+   "v": "-105",
    "k": "Point differential",
-   "rank": 312,
+   "rank": 330,
    "of": 365,
    "tie": false,
    "lowIsGood": false

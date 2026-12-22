@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T19:24:34Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 2:24 PM ET",
+ "updated": "2026-12-22T01:43:08Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "UNCA",
   "name": "UNC Asheville Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-9",
+ "record": "5-10",
  "divisionPlace": "T-6th in Big South by overall record",
- "streak": "L3",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "UAB",
-  "opponentRecord": "6-7",
-  "home": false,
-  "kickoffISO": "2026-12-21T20:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "3:00 PM ET",
-  "venue": "Bartow Arena",
+  "week": "Game 16",
+  "opponent": "Spartanburg Methodist",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-29T19:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Kimmel Arena",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 93-63 vs. Morehead State",
-     "body": "UNC Asheville lost to Morehead State 93-63 at home (Sat, Dec 19). That puts them at 5-9, T-6th in Big South by overall record.",
+     "title": "Lost 65-55 at UAB",
+     "body": "UNC Asheville lost to UAB 65-55 on the road (Mon, Dec 21). That puts them at 5-10, T-6th in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at UAB",
-     "body": "Game 15: at UAB (6-7), Mon, Dec 21 at 3:00 PM ET, Bartow Arena.",
+     "title": "Up next: vs. Spartanburg Methodist",
+     "body": "Game 16: vs. Spartanburg Methodist, Tue, Dec 29 at 2:00 PM ET, Kimmel Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Bulldogs Fall to UAB in Final Nonconference Road Contest",
+     "body": "BIRMINGHAM, Ala. – The UNC Asheville men's basketball team fell to UAB, 65-55, in its final nonconference road contest of the season on Monday (Dec. 21) inside Bartow Arena.",
+     "sources": [
+      {
+       "name": "UNC Asheville athletics",
+       "url": "https://uncabulldogs.com/news/2026/12/21/mens-basketball-bulldogs-fall-to-uab-in-final-nonconference-road-contest"
+      }
+     ],
+     "image": "https://uncabulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/mbb-moreheadst-12.jpg",
+     "published": "2026-12-21T22:20:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -170,14 +184,14 @@
    "team": "South Carolina Upstate Spartans",
    "abbr": "UPST",
    "w": 5,
-   "l": 9,
+   "l": 10,
    "me": false
   },
   {
    "team": "UNC Asheville Bulldogs",
    "abbr": "UNCA",
    "w": 5,
-   "l": 9,
+   "l": 10,
    "me": true
   },
   {
@@ -343,8 +357,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Mon, Dec 21",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "55-65"
   },
   {
    "wk": "16",
@@ -353,7 +367,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 29",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -498,65 +513,30 @@
    "time": "2:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "UAB Blazers",
-  "facts": [
-   [
-    "Game",
-    "Mon, Dec 21 · 3:00 PM ET · Bartow Arena"
-   ],
-   [
-    "Record",
-    "6-7 · 11th in American by overall record"
-   ],
-   [
-    "Last game",
-    "L 70-83 vs. Middle Tennessee"
-   ],
-   [
-    "Streak",
-    "L3"
-   ],
-   [
-    "Offense",
-    "78.2 points per game (167th of 365)"
-   ],
-   [
-    "Defense",
-    "76.6 points allowed per game (275th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "77.6",
+   "v": "76.1",
    "k": "Points per game",
-   "rank": 173,
+   "rank": 203,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1086 points in 14 games"
+   "d": "1141 points in 15 games"
   },
   {
-   "v": "80.8",
+   "v": "79.7",
    "k": "Points allowed per game",
-   "rank": 334,
+   "rank": 323,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1131 allowed"
+   "d": "1196 allowed"
   },
   {
-   "v": "-45",
+   "v": "-55",
    "k": "Point differential",
-   "rank": 293,
+   "rank": 305,
    "of": 365,
    "tie": true,
    "lowIsGood": false

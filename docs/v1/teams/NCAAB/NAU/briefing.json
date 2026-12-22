@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T19:24:34Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 2:24 PM ET",
+ "updated": "2026-12-22T01:43:08Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "NAU",
   "name": "Northern Arizona Lumberjacks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-7",
+ "record": "5-8",
  "divisionPlace": "T-5th in Big Sky (1-1 conference)",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Iowa State",
-  "opponentRecord": "9-3",
-  "home": false,
-  "kickoffISO": "2026-12-21T23:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Hilton Coliseum",
+  "week": "Game 14",
+  "opponent": "Benedictine (AZ)",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-29T01:00:00Z",
+  "dateLabel": "Mon, Dec 28",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Rolle Activity Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 82-65 at West Virginia",
-     "body": "Northern Arizona lost to No. 22 West Virginia 82-65 on the road (Wed, Dec 16). That puts them at 5-7, T-5th in Big Sky (1-1 conference).",
+     "tag": "new",
+     "title": "Lost 75-52 at Iowa State",
+     "body": "Northern Arizona lost to Iowa State 75-52 on the road (Mon, Dec 21). That puts them at 5-8, T-5th in Big Sky (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Iowa State",
-     "body": "Game 13: at Iowa State (9-3), Mon, Dec 21 at 6:00 PM ET, Hilton Coliseum.",
+     "title": "Up next: vs. Benedictine (AZ)",
+     "body": "Game 14: vs. Benedictine (AZ), Mon, Dec 28 at 8:00 PM ET, Rolle Activity Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -96,20 +96,6 @@
      ],
      "image": "https://nauathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/Noah_George.png",
      "published": "2026-12-15T20:25:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Toukam Nets 31 Points, Records Double-Double in NAU’s 93-65 Win Over Justice University",
-     "body": "FLAGSTAFF, Ariz. (December 14, 2026) – Lucas Toukam notched his first 30-point game of his career as Northern Arizona men's basketball dominated Justice University, 93-65, Monday morning at Findlay Toyota Court inside the Rolle Activity Center.",
-     "sources": [
-      {
-       "name": "Northern Arizona athletics",
-       "url": "https://nauathletics.com/news/2026/12/14/mens-basketball-toukam-nets-31-points-records-double-double-in-naus-93-65-win-over-justice-university.aspx"
-      }
-     ],
-     "image": "https://nauathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/Lucas_Toukam.png",
-     "published": "2026-12-14T20:47:00Z"
     }
    ]
   }
@@ -323,8 +309,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 21",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "52-75"
   },
   {
    "wk": "14",
@@ -333,7 +319,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 28",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -489,67 +476,32 @@
    "date": "Mon, Mar 1"
   }
  ],
- "scouting": {
-  "title": "Iowa State Cyclones",
-  "facts": [
-   [
-    "Game",
-    "Mon, Dec 21 · 6:00 PM ET · Hilton Coliseum"
-   ],
-   [
-    "Record",
-    "9-3 · T-10th in Big 12 by overall record"
-   ],
-   [
-    "Last game",
-    "W 69-55 vs. Missouri State"
-   ],
-   [
-    "Streak",
-    "W5"
-   ],
-   [
-    "Offense",
-    "77.4 points per game (176th of 365)"
-   ],
-   [
-    "Defense",
-    "58.6 points allowed per game (3rd of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "73.9",
+   "v": "72.2",
    "k": "Points per game",
-   "rank": 247,
+   "rank": 278,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "887 points in 12 games"
+   "d": "939 points in 13 games"
   },
   {
-   "v": "76.3",
+   "v": "76.2",
    "k": "Points allowed per game",
-   "rank": 270,
+   "rank": 267,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "916 allowed"
+   "d": "991 allowed"
   },
   {
-   "v": "-29",
+   "v": "-52",
    "k": "Point differential",
-   "rank": 277,
+   "rank": 303,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

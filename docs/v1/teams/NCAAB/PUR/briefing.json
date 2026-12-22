@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T19:24:34Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 2:24 PM ET",
+ "updated": "2026-12-22T01:43:08Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "PUR",
   "name": "Purdue Boilermakers",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
+ "record": "8-6",
  "divisionPlace": "T-6th in Big Ten (1-1 conference)",
- "streak": "W3",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "California Baptist",
-  "opponentRecord": "5-6",
+  "week": "Game 15",
+  "opponent": "No. 15 USC",
+  "opponentRecord": "12-1",
   "home": true,
-  "kickoffISO": "2026-12-21T23:00:00Z",
-  "dateLabel": "Mon, Dec 21",
+  "kickoffISO": "2026-12-30T23:00:00Z",
+  "dateLabel": "Wed, Dec 30",
   "timeLabel": "6:00 PM ET",
   "venue": "Mackey Arena",
   "note": null
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 77-70 vs. Colorado",
-     "body": "Purdue beat Colorado 77-70 on a neutral site (Sat, Dec 19). That puts them at 7-6, T-6th in Big Ten (1-1 conference).",
+     "title": "Won 108-70 vs. California Baptist",
+     "body": "Purdue beat California Baptist 108-70 at home (Mon, Dec 21). That puts them at 8-6, T-6th in Big Ten (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. California Baptist",
-     "body": "Game 14: vs. California Baptist (5-6), Mon, Dec 21 at 6:00 PM ET, Mackey Arena.",
+     "title": "Up next: vs. USC",
+     "body": "Game 15: vs. No. 15 USC (12-1), Wed, Dec 30 at 6:00 PM ET, Mackey Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -113,15 +113,15 @@
    "me": false
   },
   {
-   "team": "Wisconsin Badgers",
-   "abbr": "WIS",
+   "team": "Michigan Wolverines",
+   "abbr": "MICH",
    "w": 1,
    "l": 1,
    "me": false
   },
   {
-   "team": "Michigan Wolverines",
-   "abbr": "MICH",
+   "team": "Wisconsin Badgers",
+   "abbr": "WIS",
    "w": 1,
    "l": 1,
    "me": false
@@ -321,8 +321,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "108-70"
   },
   {
    "wk": "15",
@@ -331,7 +331,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -487,31 +488,35 @@
   }
  ],
  "scouting": {
-  "title": "California Baptist Lancers",
+  "title": "USC Trojans",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 6:00 PM ET · Mackey Arena"
+    "Wed, Dec 30 · 6:00 PM ET · Mackey Arena"
    ],
    [
     "Record",
-    "5-6 · T-1st in Big West (2-0 conference)"
+    "12-1 · T-1st in Big Ten (2-0 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 15 in the AP Top 25"
    ],
    [
     "Last game",
-    "L 53-71 at UC Davis"
+    "W 97-52 vs. Jacksonville"
    ],
    [
     "Streak",
-    "L1"
+    "W5"
    ],
    [
     "Offense",
-    "69.3 points per game (311th of 365)"
+    "84.6 points per game (50th of 365)"
    ],
    [
     "Defense",
-    "75.4 points allowed per game (253rd of 365)"
+    "64.2 points allowed per game (35th of 365)"
    ]
   ],
   "keys": [],
@@ -524,29 +529,29 @@
  },
  "teamStats": [
   {
-   "v": "73.7",
+   "v": "76.1",
    "k": "Points per game",
-   "rank": 250,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "958 points in 13 games"
-  },
-  {
-   "v": "67.3",
-   "k": "Points allowed per game",
-   "rank": 72,
+   "rank": 200,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "875 allowed"
+   "lowIsGood": false,
+   "d": "1066 points in 14 games"
   },
   {
-   "v": "+83",
-   "k": "Point differential",
-   "rank": 160,
+   "v": "67.5",
+   "k": "Points allowed per game",
+   "rank": 75,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "945 allowed"
+  },
+  {
+   "v": "+121",
+   "k": "Point differential",
+   "rank": 121,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

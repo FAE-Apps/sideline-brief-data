@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T19:24:34Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 2:24 PM ET",
+ "updated": "2026-12-22T01:43:08Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "DETM",
   "name": "Detroit Mercy Titans",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-8",
+ "record": "2-9",
  "divisionPlace": "T-5th in Horizon (1-1 conference)",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Michigan",
-  "opponentRecord": "7-5",
-  "home": false,
-  "kickoffISO": "2026-12-21T21:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Crisler Center",
+  "week": "Game 12",
+  "opponent": "Milwaukee",
+  "opponentRecord": "2-12",
+  "home": true,
+  "kickoffISO": "2026-12-31T00:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Calihan Hall",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 90-66 vs. Cleary University",
-     "body": "Detroit Mercy beat Cleary University 90-66 at home (Sun, Dec 13). That puts them at 2-8, T-5th in Horizon (1-1 conference).",
+     "tag": "new",
+     "title": "Lost 106-74 at Michigan",
+     "body": "Detroit Mercy lost to Michigan 106-74 on the road (Mon, Dec 21). That puts them at 2-9, T-5th in Horizon (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Michigan",
-     "body": "Game 11: at Michigan (7-5), Mon, Dec 21 at 4:00 PM ET, Crisler Center.",
+     "title": "Up next: vs. Milwaukee",
+     "body": "Game 12: vs. Milwaukee (2-12), Wed, Dec 30 at 7:00 PM ET, Calihan Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Titans Upended By Michigan",
+     "body": "ANN ARBOR, Mich. (12/21/2026) -- The University of Detroit Mercy men's basketball was looking for an early holiday gift, but Michigan did not cooperate as the Titans fell, 106-74, to the Wolverines at Crisler Arena on Monday afternoon.",
+     "sources": [
+      {
+       "name": "Detroit Mercy athletics",
+       "url": "https://detroittitans.com/news/2026/12/21/mens-basketball-titans-upended-by-michigan.aspx"
+      }
+     ],
+     "image": "https://detroittitans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/DSC07925.JPG",
+     "published": "2026-12-21T23:02:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -296,8 +310,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Mon, Dec 21",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "74-106"
   },
   {
    "wk": "12",
@@ -306,7 +320,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 30",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -461,31 +476,31 @@
   }
  ],
  "scouting": {
-  "title": "Michigan Wolverines",
+  "title": "Milwaukee Panthers",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 4:00 PM ET · Crisler Center"
+    "Wed, Dec 30 · 7:00 PM ET · Calihan Hall"
    ],
    [
     "Record",
-    "7-5 · T-6th in Big Ten (1-1 conference)"
+    "2-12 · T-9th in Horizon (0-2 conference)"
    ],
    [
     "Last game",
-    "W 90-74 vs. Northwestern"
+    "L 62-93 at Vanderbilt"
    ],
    [
     "Streak",
-    "W1"
+    "L10"
    ],
    [
     "Offense",
-    "85.5 points per game (44th of 365)"
+    "71.5 points per game (291st of 365)"
    ],
    [
     "Defense",
-    "78.7 points allowed per game (307th of 365)"
+    "82.2 points allowed per game (344th of 365)"
    ]
   ],
   "keys": [],
@@ -498,27 +513,27 @@
  },
  "teamStats": [
   {
-   "v": "65.9",
+   "v": "66.6",
    "k": "Points per game",
-   "rank": 338,
+   "rank": 333,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "659 points in 10 games"
+   "d": "733 points in 11 games"
   },
   {
-   "v": "83.1",
+   "v": "85.2",
    "k": "Points allowed per game",
-   "rank": 349,
+   "rank": 355,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "831 allowed"
+   "d": "937 allowed"
   },
   {
-   "v": "-172",
+   "v": "-204",
    "k": "Point differential",
-   "rank": 349,
+   "rank": 352,
    "of": 365,
    "tie": false,
    "lowIsGood": false

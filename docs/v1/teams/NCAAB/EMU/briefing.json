@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T19:24:34Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 2:24 PM ET",
+ "updated": "2026-12-22T01:43:08Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "EMU",
   "name": "Eastern Michigan Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-5",
+ "record": "8-5",
  "divisionPlace": "T-5th in MAC (2-2 conference)",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Grace Christian",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-21T23:30:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "6:30 PM ET",
-  "venue": "Gervin GameAbove Center",
+  "week": "Game 14",
+  "opponent": "Miami (OH)",
+  "opponentRecord": "9-2",
+  "home": false,
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Millett Hall",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 61-55 at Louisville",
-     "body": "Eastern Michigan lost to Louisville 61-55 on the road (Sat, Dec 19). That puts them at 7-5, T-5th in MAC (2-2 conference).",
+     "tag": "new",
+     "title": "Won 101-34 vs. Grace Christian",
+     "body": "Eastern Michigan beat Grace Christian 101-34 at home (Mon, Dec 21). That puts them at 8-5, T-5th in MAC (2-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Grace Christian",
-     "body": "Game 13: vs. Grace Christian, Mon, Dec 21 at 6:30 PM ET, Gervin GameAbove Center.",
+     "title": "Up next: at Miami (OH)",
+     "body": "Game 14: at Miami (OH) (9-2), Sat, Jan 2 at 2:00 PM ET, Millett Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Men's Basketball Hosting Grace Christian Monday to Close 2026 Calendar Year",
      "body": "The Eastern Michigan University men's basketball team hosts Grace Christian University Monday, Dec. 21, at 6:30 p.m. inside the George Gervin GameAbove Center. The Eagles carry a perfect 5-0 home record into the contest, their final non-conference home game before MAC play resumes in January.",
@@ -316,8 +316,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 21",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "101-34"
   },
   {
    "wk": "14",
@@ -326,7 +326,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Jan 2",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -468,30 +469,65 @@
    "date": "Fri, Mar 5"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Miami (OH) RedHawks",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 2:00 PM ET · Millett Hall"
+   ],
+   [
+    "Record",
+    "9-2 · T-3rd in MAC (3-1 conference)"
+   ],
+   [
+    "Last game",
+    "W 85-54 vs. Ball State"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "82.2 points per game (93rd of 365)"
+   ],
+   [
+    "Defense",
+    "74.2 points allowed per game (224th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "71.2",
+   "v": "73.5",
    "k": "Points per game",
-   "rank": 293,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "855 points in 12 games"
-  },
-  {
-   "v": "65.3",
-   "k": "Points allowed per game",
-   "rank": 42,
+   "rank": 259,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "784 allowed"
+   "lowIsGood": false,
+   "d": "956 points in 13 games"
   },
   {
-   "v": "+71",
+   "v": "62.9",
+   "k": "Points allowed per game",
+   "rank": 20,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "818 allowed"
+  },
+  {
+   "v": "+138",
    "k": "Point differential",
-   "rank": 179,
+   "rank": 105,
    "of": 365,
    "tie": false,
    "lowIsGood": false

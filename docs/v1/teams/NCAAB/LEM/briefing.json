@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T19:24:34Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 2:24 PM ET",
+ "updated": "2026-12-22T01:43:08Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "LEM",
   "name": "Le Moyne Dolphins",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-9",
+ "record": "5-10",
  "divisionPlace": "6th in NEC by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Notre Dame",
-  "opponentRecord": "10-3",
-  "home": false,
-  "kickoffISO": "2026-12-21T19:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Purcell Pavilion",
+  "week": "Game 16",
+  "opponent": "Suny Esf",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-30T00:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Ted Grant Court",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 77-67 at Saint Peter's",
-     "body": "Le Moyne beat Saint Peter's 77-67 on the road (Fri, Dec 18). That puts them at 5-9, 6th in NEC by overall record.",
+     "tag": "new",
+     "title": "Lost 81-66 at Notre Dame",
+     "body": "Le Moyne lost to Notre Dame 81-66 on the road (Mon, Dec 21). That puts them at 5-10, 6th in NEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Notre Dame",
-     "body": "Game 15: at Notre Dame (10-3), Mon, Dec 21 at 2:00 PM ET, Purcell Pavilion.",
+     "title": "Up next: vs. Suny Esf",
+     "body": "Game 16: vs. Suny Esf, Tue, Dec 29 at 7:00 PM ET, Ted Grant Court.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -170,7 +170,7 @@
    "team": "Le Moyne Dolphins",
    "abbr": "LEM",
    "w": 5,
-   "l": 9,
+   "l": 10,
    "me": true
   },
   {
@@ -343,8 +343,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Mon, Dec 21",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "66-81"
   },
   {
    "wk": "16",
@@ -353,7 +353,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -495,67 +496,32 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "Notre Dame Fighting Irish",
-  "facts": [
-   [
-    "Game",
-    "Mon, Dec 21 · 2:00 PM ET · Purcell Pavilion"
-   ],
-   [
-    "Record",
-    "10-3 · T-2nd in ACC (0-0 conference)"
-   ],
-   [
-    "Last game",
-    "W 88-85 vs. Ohio State"
-   ],
-   [
-    "Streak",
-    "W2"
-   ],
-   [
-    "Offense",
-    "83.2 points per game (68th of 365)"
-   ],
-   [
-    "Defense",
-    "71.2 points allowed per game (161st of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "69.5",
+   "v": "69.3",
    "k": "Points per game",
-   "rank": 308,
+   "rank": 312,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "973 points in 14 games"
+   "d": "1039 points in 15 games"
   },
   {
-   "v": "73.1",
+   "v": "73.7",
    "k": "Points allowed per game",
-   "rank": 206,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "1024 allowed"
-  },
-  {
-   "v": "-51",
-   "k": "Point differential",
-   "rank": 302,
+   "rank": 217,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "1105 allowed"
+  },
+  {
+   "v": "-66",
+   "k": "Point differential",
+   "rank": 312,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T19:24:34Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 2:24 PM ET",
+ "updated": "2026-12-22T01:43:08Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "BELL",
   "name": "Bellarmine Knights",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-7",
- "divisionPlace": "T-2nd in ASUN by overall record",
- "streak": "W1",
+ "record": "9-7",
+ "divisionPlace": "2nd in ASUN by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "IU Columbus",
-  "opponentRecord": null,
+  "week": "Game 17",
+  "opponent": "North Alabama",
+  "opponentRecord": "6-7",
   "home": true,
-  "kickoffISO": "2026-12-21T19:00:00Z",
-  "dateLabel": "Mon, Dec 21",
+  "kickoffISO": "2026-12-31T19:00:00Z",
+  "dateLabel": "Thu, Dec 31",
   "timeLabel": "2:00 PM ET",
   "venue": "Knights Hall",
   "note": null
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 72-65 at Austin Peay",
-     "body": "Bellarmine beat Austin Peay 72-65 on the road (Sat, Dec 19). That puts them at 8-7, T-2nd in ASUN by overall record.",
+     "title": "Won 100-49 vs. IU Columbus",
+     "body": "Bellarmine beat IU Columbus 100-49 at home (Mon, Dec 21). That puts them at 9-7, 2nd in ASUN by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. IU Columbus",
-     "body": "Game 16: vs. IU Columbus, Mon, Dec 21 at 2:00 PM ET, Knights Hall.",
+     "title": "Up next: vs. North Alabama",
+     "body": "Game 17: vs. North Alabama (6-7), Thu, Dec 31 at 2:00 PM ET, Knights Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Four Knights earn career-high scoring efforts in win over IU Columbus",
+     "body": "LOUISVILLE, Ky. — The Bellarmine University men's basketball team produced a strong showing in its win over Indiana University Columbus, defeating the Crimson Pride 100-49 Monday afternoon at Knights Hall.",
+     "sources": [
+      {
+       "name": "Bellarmine athletics",
+       "url": "https://athletics.bellarmine.edu/news/2026/12/21/mens-basketball-four-knights-earn-career-high-scoring-efforts-in-win-over-iu-columbus.aspx"
+      }
+     ],
+     "image": "https://athletics.bellarmine.edu/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/a39-0G3A6048.jpg",
+     "published": "2026-12-21T21:49:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -121,13 +135,13 @@
    "team": "North Florida Ospreys",
    "abbr": "UNF",
    "w": 9,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
    "team": "Bellarmine Knights",
    "abbr": "BELL",
-   "w": 8,
+   "w": 9,
    "l": 7,
    "me": true
   },
@@ -332,8 +346,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Mon, Dec 21",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "100-49"
   },
   {
    "wk": "17",
@@ -342,7 +356,8 @@
    "label": "Gm 17",
    "labelSpoken": "Game 17",
    "date": "Thu, Dec 31",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "18",
@@ -468,32 +483,67 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "North Alabama Lions",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 2:00 PM ET · Knights Hall"
+   ],
+   [
+    "Record",
+    "6-7 · 5th in UAC by overall record"
+   ],
+   [
+    "Last game",
+    "L 68-84 vs. Queens University"
+   ],
+   [
+    "Streak",
+    "L2"
+   ],
+   [
+    "Offense",
+    "76.3 points per game (197th of 365)"
+   ],
+   [
+    "Defense",
+    "78.1 points allowed per game (297th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "70.0",
+   "v": "71.9",
    "k": "Points per game",
-   "rank": 305,
+   "rank": 287,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1050 points in 15 games"
+   "d": "1150 points in 16 games"
   },
   {
-   "v": "72.5",
+   "v": "71.0",
    "k": "Points allowed per game",
-   "rank": 195,
+   "rank": 153,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "1087 allowed"
+   "d": "1136 allowed"
   },
   {
-   "v": "-37",
+   "v": "+14",
    "k": "Point differential",
-   "rank": 286,
+   "rank": 236,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

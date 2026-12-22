@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T19:24:34Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 2:24 PM ET",
+ "updated": "2026-12-22T01:43:08Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "GW",
   "name": "George Washington Revolutionaries",
@@ -10,19 +10,19 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "11-2",
- "divisionPlace": "T-2nd in A-10 by overall record",
- "streak": "W6",
+ "record": "12-2",
+ "divisionPlace": "T-1st in A-10 by overall record",
+ "streak": "W7",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "No. 18 Utah State",
-  "opponentRecord": "11-1",
-  "home": true,
-  "kickoffISO": "2026-12-21T23:30:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "6:30 PM ET",
-  "venue": "Comerica Center",
-  "note": "Neutral site"
+  "week": "Game 15",
+  "opponent": "Loyola Chicago",
+  "opponentRecord": "8-5",
+  "home": false,
+  "kickoffISO": "2026-12-31T01:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Gentile Arena",
+  "note": null
  },
  "briefing": [
   {
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 79-75 vs. San Francisco",
-     "body": "George Washington beat San Francisco 79-75 on a neutral site (Sat, Dec 19). That puts them at 11-2, T-2nd in A-10 by overall record.",
+     "title": "Won 78-66 vs. Utah State",
+     "body": "George Washington beat No. 18 Utah State 78-66 on a neutral site (Mon, Dec 21). That puts them at 12-2, T-1st in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Utah State",
-     "body": "Game 14: vs. No. 18 Utah State (11-1), Mon, Dec 21 at 6:30 PM ET, Comerica Center.",
+     "title": "Up next: at Loyola Chicago",
+     "body": "Game 15: at Loyola Chicago (8-5), Wed, Dec 30 at 8:00 PM ET, Gentile Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -141,7 +141,7 @@
   {
    "team": "George Washington Revolutionaries",
    "abbr": "GW",
-   "w": 11,
+   "w": 12,
    "l": 2,
    "me": true
   },
@@ -368,8 +368,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "78-66"
   },
   {
    "wk": "15",
@@ -378,7 +378,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -521,35 +522,31 @@
   }
  ],
  "scouting": {
-  "title": "Utah State Aggies",
+  "title": "Loyola Chicago Ramblers",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 6:30 PM ET · Comerica Center"
+    "Wed, Dec 30 · 8:00 PM ET · Gentile Arena"
    ],
    [
     "Record",
-    "11-1 · 2nd in Pac-12 by overall record"
-   ],
-   [
-    "Ranking",
-    "No. 18 in the AP Top 25"
+    "8-5 · T-10th in A-10 by overall record"
    ],
    [
     "Last game",
-    "W 80-69 vs. Tulsa"
+    "L 86-89 vs. Nevada"
    ],
    [
     "Streak",
-    "W4"
+    "L1"
    ],
    [
     "Offense",
-    "97.0 points per game (3rd of 365)"
+    "75.0 points per game (225th of 365)"
    ],
    [
     "Defense",
-    "69.4 points allowed per game (108th of 365)"
+    "66.6 points allowed per game (59th of 365)"
    ]
   ],
   "keys": [],
@@ -562,29 +559,29 @@
  },
  "teamStats": [
   {
-   "v": "82.2",
+   "v": "81.9",
    "k": "Points per game",
-   "rank": 93,
+   "rank": 101,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1069 points in 13 games"
+   "d": "1147 points in 14 games"
   },
   {
-   "v": "62.8",
+   "v": "63.0",
    "k": "Points allowed per game",
-   "rank": 19,
+   "rank": 22,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "816 allowed"
+   "d": "882 allowed"
   },
   {
-   "v": "+253",
+   "v": "+265",
    "k": "Point differential",
-   "rank": 20,
+   "rank": 14,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

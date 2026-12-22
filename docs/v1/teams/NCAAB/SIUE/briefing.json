@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T19:24:34Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 2:24 PM ET",
+ "updated": "2026-12-22T01:43:08Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "SIUE",
   "name": "SIU Edwardsville Cougars",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-7",
+ "record": "7-8",
  "divisionPlace": "T-2nd in OVC (0-0 conference)",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Kansas City",
-  "opponentRecord": "8-7",
-  "home": false,
-  "kickoffISO": "2026-12-21T20:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "3:00 PM ET",
-  "venue": "Swinney Center",
+  "week": "Game 16",
+  "opponent": "Lindenwood",
+  "opponentRecord": "6-8",
+  "home": true,
+  "kickoffISO": "2026-12-31T02:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "9:00 PM ET",
+  "venue": "First Community Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 74-70 at Valparaiso",
-     "body": "SIU Edwardsville lost to Valparaiso 74-70 on the road (Fri, Dec 18). That puts them at 7-7, T-2nd in OVC (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 64-60 at Kansas City",
+     "body": "SIU Edwardsville lost to Kansas City 64-60 on the road (Mon, Dec 21). That puts them at 7-8, T-2nd in OVC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Kansas City",
-     "body": "Game 15: at Kansas City (8-7), Mon, Dec 21 at 3:00 PM ET, Swinney Center.",
+     "title": "Up next: vs. Lindenwood",
+     "body": "Game 16: vs. Lindenwood (6-8), Wed, Dec 30 at 9:00 PM ET, First Community Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Kansas City Scores Comeback-Win Over SIUE",
+     "body": "KANSAS CITY, Mo. – Kansas City denied SIUE a winning nonconference season, using a 15-4 run over the final 5:13 to escape with a 64-60 win over the Cougars Monday at Municipal Auditorium.",
+     "sources": [
+      {
+       "name": "SIU Edwardsville athletics",
+       "url": "https://siuecougars.com/news/2026/12/21/mens-basketball-kansas-city-scores-comeback-win-over-siue.aspx"
+      }
+     ],
+     "image": "https://siuecougars.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/Baker_3P_at_KC_Lauren.jpg",
+     "published": "2026-12-21T23:23:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -153,15 +167,15 @@
    "me": true
   },
   {
-   "team": "Southeast Missouri State Redhawks",
-   "abbr": "SEMO",
+   "team": "Morehead State Eagles",
+   "abbr": "MORE",
    "w": 0,
    "l": 0,
    "me": false
   },
   {
-   "team": "Morehead State Eagles",
-   "abbr": "MORE",
+   "team": "Southeast Missouri State Redhawks",
+   "abbr": "SEMO",
    "w": 0,
    "l": 0,
    "me": false
@@ -181,17 +195,17 @@
    "me": false
   },
   {
-   "team": "Eastern Illinois Panthers",
-   "abbr": "EIU",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Western Illinois Leathernecks",
    "abbr": "WIU",
    "w": 0,
    "l": 1,
+   "me": false
+  },
+  {
+   "team": "Eastern Illinois Panthers",
+   "abbr": "EIU",
+   "w": 0,
+   "l": 0,
    "me": false
   }
  ],
@@ -343,8 +357,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Mon, Dec 21",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "60-64"
   },
   {
    "wk": "16",
@@ -353,7 +367,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Wed, Dec 30",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -485,31 +500,31 @@
   }
  ],
  "scouting": {
-  "title": "Kansas City Roos",
+  "title": "Lindenwood Lions",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 3:00 PM ET · Swinney Center"
+    "Wed, Dec 30 · 9:00 PM ET · First Community Arena"
    ],
    [
     "Record",
-    "8-7 · T-3rd in Summit by overall record"
+    "6-8 · T-2nd in OVC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 80-75 vs. Lindenwood"
+    "L 75-80 at Kansas City"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "76.6 points per game (194th of 365)"
+    "79.8 points per game (136th of 365)"
    ],
    [
     "Defense",
-    "72.7 points allowed per game (199th of 365)"
+    "68.3 points allowed per game (84th of 365)"
    ]
   ],
   "keys": [],
@@ -522,29 +537,29 @@
  },
  "teamStats": [
   {
-   "v": "72.1",
+   "v": "71.3",
    "k": "Points per game",
-   "rank": 281,
+   "rank": 294,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1010 points in 14 games"
+   "d": "1070 points in 15 games"
   },
   {
-   "v": "66.0",
+   "v": "65.9",
    "k": "Points allowed per game",
-   "rank": 51,
+   "rank": 49,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "924 allowed"
+   "d": "988 allowed"
   },
   {
-   "v": "+86",
+   "v": "+82",
    "k": "Point differential",
-   "rank": 156,
+   "rank": 165,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

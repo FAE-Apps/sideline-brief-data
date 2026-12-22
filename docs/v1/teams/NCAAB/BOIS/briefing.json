@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T19:24:34Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 2:24 PM ET",
+ "updated": "2026-12-22T01:43:08Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "BOIS",
   "name": "Boise State Broncos",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-3",
+ "record": "9-4",
  "divisionPlace": "5th in Pac-12 by overall record",
- "streak": "W2",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Santa Clara",
-  "opponentRecord": "8-5",
+  "week": "Game 14",
+  "opponent": "New Mexico",
+  "opponentRecord": "8-3",
   "home": true,
-  "kickoffISO": "2026-12-21T22:30:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "5:30 PM ET",
+  "kickoffISO": "2026-12-23T20:30:00Z",
+  "dateLabel": "Wed, Dec 23",
+  "timeLabel": "3:30 PM ET",
   "venue": "Pavilion",
   "note": "Neutral site"
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 87-53 vs. Utah Valley",
-     "body": "Boise State beat Utah Valley 87-53 at home (Wed, Dec 16). That puts them at 9-3, 5th in Pac-12 by overall record.",
+     "tag": "new",
+     "title": "Lost 83-75 vs. Santa Clara",
+     "body": "Boise State lost to Santa Clara 83-75 on a neutral site (Mon, Dec 21). That puts them at 9-4, 5th in Pac-12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Santa Clara",
-     "body": "Game 13: vs. Santa Clara (8-5), Mon, Dec 21 at 5:30 PM ET, Pavilion.",
+     "title": "Up next: vs. New Mexico",
+     "body": "Game 14: vs. New Mexico (8-3), Wed, Dec 23 at 3:30 PM ET, Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -111,16 +111,16 @@
    "me": false
   },
   {
-   "team": "Utah State Aggies",
-   "abbr": "USU",
-   "w": 11,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Texas State Bobcats",
    "abbr": "TXST",
    "w": 14,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Utah State Aggies",
+   "abbr": "USU",
+   "w": 11,
    "l": 2,
    "me": false
   },
@@ -135,7 +135,7 @@
    "team": "Boise State Broncos",
    "abbr": "BOIS",
    "w": 9,
-   "l": 3,
+   "l": 4,
    "me": true
   },
   {
@@ -295,8 +295,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Mon, Dec 21",
-   "time": "5:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "75-83"
   },
   {
    "wk": "14",
@@ -305,7 +305,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 23",
-   "time": "3:30 PM ET"
+   "time": "3:30 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -448,31 +449,31 @@
   }
  ],
  "scouting": {
-  "title": "Santa Clara Broncos",
+  "title": "New Mexico Lobos",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 5:30 PM ET · Pavilion"
+    "Wed, Dec 23 · 3:30 PM ET · Pavilion"
    ],
    [
     "Record",
-    "8-5 · 7th in WCC by overall record"
+    "8-3 · T-4th in Mountain West by overall record"
    ],
    [
     "Last game",
-    "L 84-86 vs. McNeese"
+    "L 79-88 at UC Irvine"
    ],
    [
     "Streak",
-    "L3"
+    "L1"
    ],
    [
     "Offense",
-    "83.5 points per game (64th of 365)"
+    "85.9 points per game (42nd of 365)"
    ],
    [
     "Defense",
-    "78.6 points allowed per game (306th of 365)"
+    "76.1 points allowed per game (266th of 365)"
    ]
   ],
   "keys": [],
@@ -485,27 +486,27 @@
  },
  "teamStats": [
   {
-   "v": "91.7",
+   "v": "90.4",
    "k": "Points per game",
-   "rank": 6,
+   "rank": 12,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1100 points in 12 games"
+   "d": "1175 points in 13 games"
   },
   {
-   "v": "74.3",
+   "v": "75.0",
    "k": "Points allowed per game",
-   "rank": 226,
+   "rank": 244,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "892 allowed"
+   "d": "975 allowed"
   },
   {
-   "v": "+208",
+   "v": "+200",
    "k": "Point differential",
-   "rank": 42,
+   "rank": 44,
    "of": 365,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T01:58:21Z",
- "updatedLabel": "Sun, Dec 20, 2026 · 8:58 PM ET",
+ "updated": "2026-12-22T01:43:08Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "ME",
   "name": "Maine Black Bears",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-9",
- "divisionPlace": "6th in Am. East by overall record",
- "streak": "L3",
+ "record": "5-10",
+ "divisionPlace": "T-6th in Am. East by overall record",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Merrimack",
-  "opponentRecord": "4-8",
-  "home": true,
-  "kickoffISO": "2026-12-21T19:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "2:00 PM ET",
-  "venue": "The Pit in Memorial Gymnasium",
+  "week": "Game 16",
+  "opponent": "Brown",
+  "opponentRecord": "5-8",
+  "home": false,
+  "kickoffISO": "2026-12-29T23:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Pizzitola Sports Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 75-49 vs. Boston University",
-     "body": "Maine lost to Boston University 75-49 at home (Sat, Dec 12). That puts them at 5-9, 6th in Am. East by overall record.",
+     "tag": "new",
+     "title": "Lost 72-56 vs. Merrimack",
+     "body": "Maine lost to Merrimack 72-56 at home (Mon, Dec 21). That puts them at 5-10, T-6th in Am. East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Merrimack",
-     "body": "Game 15: vs. Merrimack (4-8), Mon, Dec 21 at 2:00 PM ET, The Pit in Memorial Gymnasium.",
+     "title": "Up next: at Brown",
+     "body": "Game 16: at Brown (5-8), Tue, Dec 29 at 6:00 PM ET, Pizzitola Sports Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Men's basketball falls against Merrimack on Monday afternoon",
+     "body": "The University of Maine men's basketball program was defeated by Merrimack on Monday afternoon.",
+     "sources": [
+      {
+       "name": "Maine athletics",
+       "url": "https://goblackbears.com/news/2026/12/21/mens-basketball-mens-basketball-falls-against-merrimack-on-monday-afternoon"
+      }
+     ],
+     "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/DSC00107__1_.jpg",
+     "published": "2026-12-21T21:01:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "PREVIEW: Men's basketball hosts Merrimack in final home game of 2026",
      "body": "The University of Maine men's basketball program will host Merrimack on Monday, Dec. 21.",
@@ -152,20 +166,6 @@
      ],
      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/562A5070.jpg",
      "published": "2026-12-04T19:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "PREVIEW: Men's basketball hosts UMA on Tuesday Night",
-     "body": "The University of Maine men's basketball program is set to host UMA on Tuesday night.",
-     "sources": [
-      {
-       "name": "Maine athletics",
-       "url": "https://goblackbears.com/news/2026/11/30/mens-basketball-mens-basketball-hosts-uma-on-tuesday-night"
-      }
-     ],
-     "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/DSC00427__1_.jpg",
-     "published": "2026-11-30T19:00:00Z"
     }
    ]
   }
@@ -209,18 +209,18 @@
    "me": false
   },
   {
-   "team": "Maine Black Bears",
-   "abbr": "ME",
-   "w": 5,
-   "l": 9,
-   "me": true
-  },
-  {
    "team": "Vermont Catamounts",
    "abbr": "UVM",
    "w": 5,
    "l": 10,
    "me": false
+  },
+  {
+   "team": "Maine Black Bears",
+   "abbr": "ME",
+   "w": 5,
+   "l": 10,
+   "me": true
   },
   {
    "team": "UAlbany Great Danes",
@@ -385,8 +385,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Mon, Dec 21",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "56-72"
   },
   {
    "wk": "16",
@@ -395,7 +395,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 29",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -534,31 +535,31 @@
   }
  ],
  "scouting": {
-  "title": "Merrimack Warriors",
+  "title": "Brown Bears",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 2:00 PM ET · The Pit in Memorial Gymnasium"
+    "Tue, Dec 29 · 6:00 PM ET · Pizzitola Sports Center"
    ],
    [
     "Record",
-    "4-8 · T-5th in Metro (1-1 conference)"
+    "5-8 · 7th in Ivy by overall record"
    ],
    [
     "Last game",
-    "L 55-83 at Michigan State"
+    "W 91-59 vs. Wheaton (MA)"
    ],
    [
     "Streak",
-    "L2"
+    "W1"
    ],
    [
     "Offense",
-    "63.5 points per game (351st of 365)"
+    "72.5 points per game (273rd of 365)"
    ],
    [
     "Defense",
-    "68.2 points allowed per game (82nd of 365)"
+    "70.0 points allowed per game (127th of 365)"
    ]
   ],
   "keys": [],
@@ -571,27 +572,27 @@
  },
  "teamStats": [
   {
-   "v": "66.7",
+   "v": "66.0",
    "k": "Points per game",
-   "rank": 332,
+   "rank": 337,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "934 points in 14 games"
+   "d": "990 points in 15 games"
   },
   {
-   "v": "73.2",
+   "v": "73.1",
    "k": "Points allowed per game",
-   "rank": 209,
+   "rank": 206,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1025 allowed"
+   "d": "1097 allowed"
   },
   {
-   "v": "-91",
+   "v": "-107",
    "k": "Point differential",
-   "rank": 326,
+   "rank": 331,
    "of": 365,
    "tie": false,
    "lowIsGood": false

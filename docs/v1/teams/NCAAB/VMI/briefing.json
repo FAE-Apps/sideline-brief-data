@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T19:24:34Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 2:24 PM ET",
+ "updated": "2026-12-22T01:43:08Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "VMI",
   "name": "VMI Keydets",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-5",
+ "record": "8-6",
  "divisionPlace": "T-5th in SoCon (1-1 conference)",
- "streak": "W2",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Virginia Tech",
-  "opponentRecord": "10-3",
-  "home": false,
-  "kickoffISO": "2026-12-21T23:00:00Z",
-  "dateLabel": "Mon, Dec 21",
+  "week": "Game 15",
+  "opponent": "Furman",
+  "opponentRecord": "12-2",
+  "home": true,
+  "kickoffISO": "2026-12-30T23:00:00Z",
+  "dateLabel": "Wed, Dec 30",
   "timeLabel": "6:00 PM ET",
-  "venue": "Cassell Coliseum",
+  "venue": "Cameron Hall",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 89-46 vs. Bluefield University",
-     "body": "VMI beat Bluefield University 89-46 at home (Thu, Dec 10). That puts them at 8-5, T-5th in SoCon (1-1 conference).",
+     "tag": "new",
+     "title": "Lost 77-54 at Virginia Tech",
+     "body": "VMI lost to Virginia Tech 77-54 on the road (Mon, Dec 21). That puts them at 8-6, T-5th in SoCon (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Virginia Tech",
-     "body": "Game 14: at Virginia Tech (10-3), Mon, Dec 21 at 6:00 PM ET, Cassell Coliseum.",
+     "title": "Up next: vs. Furman",
+     "body": "Game 15: vs. Furman (12-2), Wed, Dec 30 at 6:00 PM ET, Cameron Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Johnson’s Hot Shooting Leads VMI Effort at Virginia Tech",
+     "body": "Trap Johnson poured in 15 first-half points, connecting on all five of his 3-point attempts, but Virginia Tech pulled away for a 77-54 victory over VMI on Monday evening at Cassell Coliseum.",
+     "sources": [
+      {
+       "name": "VMI athletics",
+       "url": "https://vmikeydets.com/news/2026/12/21/mens-basketball-johnsons-hot-shooting-leads-vmi-effort-at-virginia-tech.aspx"
+      }
+     ],
+     "image": "https://vmikeydets.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/trap_at_vt.JPG",
+     "published": "2026-12-22T01:30:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -319,8 +333,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "54-77"
   },
   {
    "wk": "15",
@@ -329,7 +343,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -475,31 +490,31 @@
   }
  ],
  "scouting": {
-  "title": "Virginia Tech Hokies",
+  "title": "Furman Paladins",
   "facts": [
    [
     "Game",
-    "Mon, Dec 21 · 6:00 PM ET · Cassell Coliseum"
+    "Wed, Dec 30 · 6:00 PM ET · Cameron Hall"
    ],
    [
     "Record",
-    "10-3 · T-2nd in ACC (0-0 conference)"
+    "12-2 · T-1st in SoCon (2-0 conference)"
    ],
    [
     "Last game",
-    "W 69-68 vs. UCF"
+    "W 78-60 vs. Western Carolina"
    ],
    [
     "Streak",
-    "W3"
+    "W4"
    ],
    [
     "Offense",
-    "80.3 points per game (129th of 365)"
+    "87.2 points per game (30th of 365)"
    ],
    [
     "Defense",
-    "67.6 points allowed per game (76th of 365)"
+    "70.1 points allowed per game (133rd of 365)"
    ]
   ],
   "keys": [],
@@ -512,29 +527,29 @@
  },
  "teamStats": [
   {
-   "v": "80.0",
+   "v": "78.1",
    "k": "Points per game",
-   "rank": 134,
+   "rank": 166,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1040 points in 13 games"
+   "d": "1094 points in 14 games"
   },
   {
-   "v": "70.1",
+   "v": "70.6",
    "k": "Points allowed per game",
-   "rank": 130,
+   "rank": 147,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "911 allowed"
+   "d": "988 allowed"
   },
   {
-   "v": "+129",
+   "v": "+106",
    "k": "Point differential",
-   "rank": 112,
+   "rank": 135,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

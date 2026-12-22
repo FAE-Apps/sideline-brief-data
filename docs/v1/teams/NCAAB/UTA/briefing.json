@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T19:24:34Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 2:24 PM ET",
+ "updated": "2026-12-22T01:43:08Z",
+ "updatedLabel": "Mon, Dec 21, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "UTA",
   "name": "UT Arlington Mavericks",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
- "divisionPlace": "T-3rd in UAC by overall record",
- "streak": "L1",
+ "record": "8-6",
+ "divisionPlace": "3rd in UAC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Arlington Baptist",
-  "opponentRecord": null,
+  "week": "Game 15",
+  "opponent": "Jacksonville",
+  "opponentRecord": "4-10",
   "home": true,
-  "kickoffISO": "2026-12-21T18:00:00Z",
-  "dateLabel": "Mon, Dec 21",
-  "timeLabel": "1:00 PM ET",
+  "kickoffISO": "2026-12-31T20:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "3:00 PM ET",
   "venue": "College Park Center",
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 100-79 vs. North Florida",
-     "body": "UT Arlington lost to North Florida 100-79 at home (Sat, Dec 19). That puts them at 7-6, T-3rd in UAC by overall record.",
+     "title": "Won 91-63 vs. Arlington Baptist",
+     "body": "UT Arlington beat Arlington Baptist 91-63 at home (Mon, Dec 21). That puts them at 8-6, 3rd in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Arlington Baptist",
-     "body": "Game 14: vs. Arlington Baptist, Mon, Dec 21 at 1:00 PM ET, College Park Center.",
+     "title": "Up next: vs. Jacksonville",
+     "body": "Game 15: vs. Jacksonville (4-10), Thu, Dec 31 at 3:00 PM ET, College Park Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "MBB: UT Arlington Downs Arlington Baptist, 91-63",
+     "body": "ARLINGTON, Texas – UT Arlington (8-6) never trailed and pulled away in the second half in a 91-63 victory over Arlington Baptist Monday afternoon at College Park Center.",
+     "sources": [
+      {
+       "name": "UT Arlington athletics",
+       "url": "https://utamavs.com/news/2026/12/21/mens-basketball-mbb-ut-arlington-downs-arlington-baptist-91-63"
+      }
+     ],
+     "image": "https://utamavs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/DSC05323.jpg",
+     "published": "2026-12-21T20:31:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -110,20 +124,6 @@
      ],
      "image": "https://utamavs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/DSC01532.jpg",
      "published": "2026-12-15T19:23:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "UT Arlington Welcomes LeTourneau for Education Day on Tuesday",
-     "body": "ARLINGTON, Texas – UT Arlington returns to College Park Center on Tuesday, Dec. 15, welcoming LeTourneau for an 11 a.m. matchup as part of the Mavericks' annual Education Day game. More than 2,000 students are expected to fill the stands, creating a special atmosphere for the morning contest.",
-     "sources": [
-      {
-       "name": "UT Arlington athletics",
-       "url": "https://utamavs.com/news/2026/12/14/mens-basketball-ut-arlington-welcomes-letourneau-for-education-day-tuesday"
-      }
-     ],
-     "image": "https://utamavs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/DSC02440.jpg",
-     "published": "2026-12-14T19:40:00Z"
     }
    ]
   }
@@ -148,7 +148,7 @@
   {
    "team": "UT Arlington Mavericks",
    "abbr": "UTA",
-   "w": 7,
+   "w": 8,
    "l": 6,
    "me": true
   },
@@ -160,17 +160,17 @@
    "me": false
   },
   {
-   "team": "Eastern Kentucky Colonels",
-   "abbr": "EKU",
+   "team": "North Alabama Lions",
+   "abbr": "UNA",
    "w": 6,
    "l": 7,
    "me": false
   },
   {
-   "team": "North Alabama Lions",
-   "abbr": "UNA",
+   "team": "Eastern Kentucky Colonels",
+   "abbr": "EKU",
    "w": 6,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
@@ -333,8 +333,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 21",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "91-63"
   },
   {
    "wk": "15",
@@ -343,7 +343,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -508,32 +509,67 @@
    "time": "8:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Jacksonville Dolphins",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 3:00 PM ET · College Park Center"
+   ],
+   [
+    "Record",
+    "4-10 · T-7th in ASUN by overall record"
+   ],
+   [
+    "Last game",
+    "L 52-97 at USC"
+   ],
+   [
+    "Streak",
+    "L2"
+   ],
+   [
+    "Offense",
+    "75.7 points per game (209th of 365)"
+   ],
+   [
+    "Defense",
+    "78.9 points allowed per game (311th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "82.9",
+   "v": "83.5",
    "k": "Points per game",
-   "rank": 73,
+   "rank": 64,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "1078 points in 13 games"
+   "d": "1169 points in 14 games"
   },
   {
-   "v": "78.3",
+   "v": "77.2",
    "k": "Points allowed per game",
-   "rank": 302,
+   "rank": 286,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "1018 allowed"
+   "d": "1081 allowed"
   },
   {
-   "v": "+60",
+   "v": "+88",
    "k": "Point differential",
-   "rank": 192,
+   "rank": 157,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],
