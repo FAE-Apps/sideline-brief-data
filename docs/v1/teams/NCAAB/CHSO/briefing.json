@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T07:45:26Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
+ "updated": "2026-12-22T19:28:45Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
  "team": {
   "abbr": "CHSO",
   "name": "Charleston Southern Buccaneers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-7",
+ "record": "7-8",
  "divisionPlace": "3rd in Big South by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "IU Indianapolis",
-  "opponentRecord": "7-6",
+  "week": "Game 16",
+  "opponent": "Old Dominion",
+  "opponentRecord": "9-4",
   "home": false,
-  "kickoffISO": "2026-12-22T17:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "12:00 PM ET",
-  "venue": "The Jungle",
+  "kickoffISO": "2026-12-28T22:00:00Z",
+  "dateLabel": "Mon, Dec 28",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Chartway Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 102-65 vs. Piedmont",
-     "body": "Charleston Southern beat Piedmont 102-65 at home (Fri, Dec 18). That puts them at 7-7, 3rd in Big South by overall record.",
+     "tag": "new",
+     "title": "Lost 98-78 at IU Indianapolis",
+     "body": "Charleston Southern lost to IU Indianapolis 98-78 on the road (Tue, Dec 22). That puts them at 7-8, 3rd in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at IU Indianapolis",
-     "body": "Game 15: at IU Indianapolis (7-6), Tue, Dec 22 at 12:00 PM ET, The Jungle.",
+     "title": "Up next: at Old Dominion",
+     "body": "Game 16: at Old Dominion (9-4), Mon, Dec 28 at 5:00 PM ET, Chartway Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -191,7 +191,7 @@
    "team": "Charleston Southern Buccaneers",
    "abbr": "CHSO",
    "w": 7,
-   "l": 7,
+   "l": 8,
    "me": true
   },
   {
@@ -385,8 +385,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "78-98"
   },
   {
    "wk": "16",
@@ -395,7 +395,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Mon, Dec 28",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -541,19 +542,19 @@
   }
  ],
  "scouting": {
-  "title": "IU Indianapolis Jaguars",
+  "title": "Old Dominion Monarchs",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 12:00 PM ET · The Jungle"
+    "Mon, Dec 28 · 5:00 PM ET · Chartway Arena"
    ],
    [
     "Record",
-    "7-6 · T-1st in Horizon (2-0 conference)"
+    "9-4 · T-4th in Sun Belt (1-1 conference)"
    ],
    [
     "Last game",
-    "W 122-61 vs. Judson University"
+    "W 84-56 at South Alabama"
    ],
    [
     "Streak",
@@ -561,11 +562,11 @@
    ],
    [
     "Offense",
-    "81.8 points per game (103rd of 365)"
+    "72.5 points per game (276th of 365)"
    ],
    [
     "Defense",
-    "76.9 points allowed per game (280th of 365)"
+    "64.8 points allowed per game (41st of 365)"
    ]
   ],
   "keys": [],
@@ -578,27 +579,27 @@
  },
  "teamStats": [
   {
-   "v": "79.5",
+   "v": "79.4",
    "k": "Points per game",
-   "rank": 142,
+   "rank": 144,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1113 points in 14 games"
+   "d": "1191 points in 15 games"
   },
   {
-   "v": "74.7",
+   "v": "76.3",
    "k": "Points allowed per game",
-   "rank": 241,
+   "rank": 268,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "1046 allowed"
+   "d": "1144 allowed"
   },
   {
-   "v": "+67",
+   "v": "+47",
    "k": "Point differential",
-   "rank": 182,
+   "rank": 206,
    "of": 365,
    "tie": true,
    "lowIsGood": false

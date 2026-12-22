@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T07:45:26Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
+ "updated": "2026-12-22T19:28:45Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
  "team": {
   "abbr": "CCU",
   "name": "Coastal Carolina Chanticleers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-6",
+ "record": "8-7",
  "divisionPlace": "T-1st in Sun Belt (2-0 conference)",
- "streak": "W5",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "William & Mary",
+  "week": "Game 16",
+  "opponent": "Louisiana Tech",
   "opponentRecord": "8-5",
-  "home": false,
-  "kickoffISO": "2026-12-22T17:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Kaplan Arena",
+  "home": true,
+  "kickoffISO": "2026-12-31T20:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "3:00 PM ET",
+  "venue": "The HTC Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 86-71 at Troy",
-     "body": "Coastal Carolina beat Troy 86-71 on the road (Sat, Dec 19). That puts them at 8-6, T-1st in Sun Belt (2-0 conference).",
+     "tag": "new",
+     "title": "Lost 88-80 at William & Mary",
+     "body": "Coastal Carolina lost to William & Mary 88-80 on the road (Tue, Dec 22). That puts them at 8-7, T-1st in Sun Belt (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at William & Mary",
-     "body": "Game 15: at William & Mary (8-5), Tue, Dec 22 at 12:00 PM ET, Kaplan Arena.",
+     "title": "Up next: vs. Louisiana Tech",
+     "body": "Game 16: vs. Louisiana Tech (8-5), Thu, Dec 31 at 3:00 PM ET, The HTC Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Coastal Takes Five-Game Win Streak To William & Mary",
      "body": "WILLIAMSBURG, Va. — Coastal Carolina has won three straight on the road after dropping its first four away from home. The Chanticleers will look to make it four in a row Tuesday when they visit William & Mary, which hasn't lost at Kaplan Arena this season.",
@@ -392,8 +392,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "80-88"
   },
   {
    "wk": "16",
@@ -402,7 +402,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Thu, Dec 31",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -540,31 +541,31 @@
   }
  ],
  "scouting": {
-  "title": "William & Mary Tribe",
+  "title": "Louisiana Tech Bulldogs",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 12:00 PM ET · Kaplan Arena"
+    "Thu, Dec 31 · 3:00 PM ET · The HTC Center"
    ],
    [
     "Record",
-    "8-5 · T-3rd in CAA by overall record"
+    "8-5 · T-9th in Sun Belt (0-0 conference)"
    ],
    [
     "Last game",
-    "W 96-87 at Richmond"
+    "L 47-51 vs. App State"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "83.9 points per game (60th of 365)"
+    "68.2 points per game (322nd of 365)"
    ],
    [
     "Defense",
-    "79.8 points allowed per game (324th of 365)"
+    "63.2 points allowed per game (26th of 365)"
    ]
   ],
   "keys": [],
@@ -577,29 +578,29 @@
  },
  "teamStats": [
   {
-   "v": "73.1",
+   "v": "73.6",
    "k": "Points per game",
-   "rank": 267,
+   "rank": 257,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1024 points in 14 games"
+   "d": "1104 points in 15 games"
   },
   {
-   "v": "71.7",
+   "v": "72.8",
    "k": "Points allowed per game",
-   "rank": 175,
+   "rank": 199,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1004 allowed"
+   "d": "1092 allowed"
   },
   {
-   "v": "+20",
+   "v": "+12",
    "k": "Point differential",
-   "rank": 236,
+   "rank": 243,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

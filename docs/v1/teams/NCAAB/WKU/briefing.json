@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T07:45:26Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
+ "updated": "2026-12-22T19:28:45Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
  "team": {
   "abbr": "WKU",
   "name": "Western Kentucky Hilltoppers",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-4",
- "divisionPlace": "4th in CUSA by overall record",
- "streak": "W2",
+ "record": "9-4",
+ "divisionPlace": "T-2nd in CUSA by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Tulane",
-  "opponentRecord": "7-6",
-  "home": false,
-  "kickoffISO": "2026-12-22T17:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Amerant Bank Arena",
-  "note": "Neutral site"
+  "week": "Game 14",
+  "opponent": "Bethel (TN)",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-29T00:30:00Z",
+  "dateLabel": "Mon, Dec 28",
+  "timeLabel": "7:30 PM ET",
+  "venue": "E.A. Diddle Arena",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 97-81 vs. Lipscomb",
-     "body": "Western Kentucky beat Lipscomb 97-81 at home (Wed, Dec 16). That puts them at 8-4, 4th in CUSA by overall record.",
+     "tag": "new",
+     "title": "Won 93-88 vs. Tulane",
+     "body": "Western Kentucky beat Tulane 93-88 on a neutral site (Tue, Dec 22). That puts them at 9-4, T-2nd in CUSA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Tulane",
-     "body": "Game 13: vs. Tulane (7-6), Tue, Dec 22 at 12:00 PM ET, Amerant Bank Arena.",
+     "title": "Up next: vs. Bethel (TN)",
+     "body": "Game 14: vs. Bethel (TN), Mon, Dec 28 at 7:30 PM ET, E.A. Diddle Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -125,6 +125,13 @@
    "me": false
   },
   {
+   "team": "Western Kentucky Hilltoppers",
+   "abbr": "WKU",
+   "w": 9,
+   "l": 4,
+   "me": true
+  },
+  {
    "team": "Florida International Panthers",
    "abbr": "FIU",
    "w": 9,
@@ -137,13 +144,6 @@
    "w": 9,
    "l": 4,
    "me": false
-  },
-  {
-   "team": "Western Kentucky Hilltoppers",
-   "abbr": "WKU",
-   "w": 8,
-   "l": 4,
-   "me": true
   },
   {
    "team": "Middle Tennessee Blue Raiders",
@@ -316,8 +316,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "93-88"
   },
   {
    "wk": "14",
@@ -326,7 +326,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 28",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -478,67 +479,32 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": {
-  "title": "Tulane Green Wave",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 22 · 12:00 PM ET · Amerant Bank Arena"
-   ],
-   [
-    "Record",
-    "7-6 · T-8th in American by overall record"
-   ],
-   [
-    "Last game",
-    "W 69-60 vs. Mississippi Valley State"
-   ],
-   [
-    "Streak",
-    "W3"
-   ],
-   [
-    "Offense",
-    "75.6 points per game (213th of 365)"
-   ],
-   [
-    "Defense",
-    "71.9 points allowed per game (181st of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "80.8",
+   "v": "81.8",
    "k": "Points per game",
-   "rank": 123,
+   "rank": 107,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "970 points in 12 games"
+   "d": "1063 points in 13 games"
   },
   {
-   "v": "72.8",
+   "v": "73.9",
    "k": "Points allowed per game",
-   "rank": 199,
+   "rank": 222,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "873 allowed"
+   "d": "961 allowed"
   },
   {
-   "v": "+97",
+   "v": "+102",
    "k": "Point differential",
-   "rank": 145,
+   "rank": 143,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

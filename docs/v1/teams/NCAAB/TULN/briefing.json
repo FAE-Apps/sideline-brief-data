@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T07:45:26Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
+ "updated": "2026-12-22T19:28:45Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
  "team": {
   "abbr": "TULN",
   "name": "Tulane Green Wave",
@@ -10,28 +10,28 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
- "divisionPlace": "T-8th in American by overall record",
- "streak": "W3",
+ "record": "7-7",
+ "divisionPlace": "T-10th in American by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Western Kentucky",
-  "opponentRecord": "8-4",
-  "home": true,
-  "kickoffISO": "2026-12-22T17:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Amerant Bank Arena",
-  "note": "Neutral site"
+  "week": "Game 15",
+  "opponent": "UAB",
+  "opponentRecord": "7-7",
+  "home": false,
+  "kickoffISO": "2026-12-31T00:30:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "7:30 PM ET",
+  "venue": "Bartow Arena",
+  "note": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 69-60 vs. Mississippi Valley State",
-     "body": "Tulane beat Mississippi Valley State 69-60 at home (Fri, Dec 18). That puts them at 7-6, T-8th in American by overall record.",
+     "tag": "new",
+     "title": "Lost 93-88 vs. Western Kentucky",
+     "body": "Tulane lost to Western Kentucky 93-88 on a neutral site (Tue, Dec 22). That puts them at 7-7, T-10th in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Western Kentucky",
-     "body": "Game 14: vs. Western Kentucky (8-4), Tue, Dec 22 at 12:00 PM ET, Amerant Bank Arena.",
+     "title": "Up next: at UAB",
+     "body": "Game 15: at UAB (7-7), Wed, Dec 30 at 7:30 PM ET, Bartow Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -174,18 +174,18 @@
    "me": false
   },
   {
-   "team": "Tulane Green Wave",
-   "abbr": "TULN",
-   "w": 7,
-   "l": 6,
-   "me": true
-  },
-  {
    "team": "Florida Atlantic Owls",
    "abbr": "FAU",
    "w": 7,
    "l": 6,
    "me": false
+  },
+  {
+   "team": "Tulane Green Wave",
+   "abbr": "TULN",
+   "w": 7,
+   "l": 7,
+   "me": true
   },
   {
    "team": "UAB Blazers",
@@ -347,8 +347,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "88-93"
   },
   {
    "wk": "15",
@@ -357,7 +357,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -500,31 +501,31 @@
   }
  ],
  "scouting": {
-  "title": "Western Kentucky Hilltoppers",
+  "title": "UAB Blazers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 12:00 PM ET · Amerant Bank Arena"
+    "Wed, Dec 30 · 7:30 PM ET · Bartow Arena"
    ],
    [
     "Record",
-    "8-4 · 4th in CUSA by overall record"
+    "7-7 · T-10th in American by overall record"
    ],
    [
     "Last game",
-    "W 97-81 vs. Lipscomb"
+    "W 65-55 vs. UNC Asheville"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "80.8 points per game (123rd of 365)"
+    "77.2 points per game (182nd of 365)"
    ],
    [
     "Defense",
-    "72.8 points allowed per game (199th of 365)"
+    "75.1 points allowed per game (248th of 365)"
    ]
   ],
   "keys": [],
@@ -537,29 +538,29 @@
  },
  "teamStats": [
   {
-   "v": "75.6",
+   "v": "76.5",
    "k": "Points per game",
-   "rank": 213,
+   "rank": 197,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "983 points in 13 games"
+   "d": "1071 points in 14 games"
   },
   {
-   "v": "71.9",
+   "v": "73.4",
    "k": "Points allowed per game",
-   "rank": 181,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "935 allowed"
-  },
-  {
-   "v": "+48",
-   "k": "Point differential",
-   "rank": 206,
+   "rank": 207,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "1028 allowed"
+  },
+  {
+   "v": "+43",
+   "k": "Point differential",
+   "rank": 214,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

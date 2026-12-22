@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T07:45:26Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
+ "updated": "2026-12-22T19:28:45Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
  "team": {
   "abbr": "SEMO",
   "name": "Southeast Missouri State Redhawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-8",
+ "record": "7-8",
  "divisionPlace": "T-2nd in OVC (0-0 conference)",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Saint Mary of the Woods College",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-22T17:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Show Me Center",
+  "week": "Game 16",
+  "opponent": "Eastern Illinois",
+  "opponentRecord": "3-11",
+  "home": false,
+  "kickoffISO": "2026-12-31T21:30:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "4:30 PM ET",
+  "venue": "Groniger Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 84-81 at Lipscomb",
-     "body": "Southeast Missouri State beat Lipscomb 84-81 on the road (Sat, Dec 19). That puts them at 6-8, T-2nd in OVC (0-0 conference).",
+     "tag": "new",
+     "title": "Won 87-65 vs. Saint Mary of the Woods College",
+     "body": "Southeast Missouri State beat Saint Mary of the Woods College 87-65 at home (Tue, Dec 22). That puts them at 7-8, T-2nd in OVC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Saint Mary of the Woods College",
-     "body": "Game 15: vs. Saint Mary of the Woods College, Tue, Dec 22 at 12:00 PM ET, Show Me Center.",
+     "title": "Up next: at Eastern Illinois",
+     "body": "Game 16: at Eastern Illinois (3-11), Thu, Dec 31 at 4:30 PM ET, Groniger Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,6 +58,20 @@
     {
      "tag": "new",
      "kind": "article",
+     "title": "Redhawks Get Third-Straight Win with 87-65 Victory Over Saint Mary of the Woods",
+     "body": "CAPE GIRARDEAU, Mo. – Alonzo Clawson-Smith had 12 points, seven rebounds, five assists and three steals to lead Southeast Missouri (7-8) to an 87-65 win over Saint Mary of the Woods Tuesday morning at the Show Me Center.",
+     "sources": [
+      {
+       "name": "Southeast Missouri State athletics",
+       "url": "https://semoredhawks.com/news/2026/12/22/mens-basketball-redhawks-get-third-straight-win-with-87-65-victory-over-saint-mary-of-the-woods"
+      }
+     ],
+     "image": "https://semoredhawks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/BLOCKERSMWC.jpg",
+     "published": "2026-12-22T19:09:00Z"
+    },
+    {
+     "tag": "new",
+     "kind": "article",
      "title": "Redhawks Conclude Non-Conference Play Against Saint Mary of the Woods Tuesday",
      "body": "Saint Mary of the Woods (8-6) vs. Southeast Missouri (6-8)",
      "sources": [
@@ -70,7 +84,7 @@
      "published": "2026-12-21T19:37:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Bell and Williams, Jr. Nab OVC Weekly Honors",
      "body": "CAPE GIRARDEAU, Mo. – Southeast Missouri guards Marqueas Bell and Fontaine Williams, Jr. earned Ohio Valley Conference weekly honors Monday.",
@@ -84,7 +98,7 @@
      "published": "2026-12-21T18:00:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Men's Basketball Game at UT Martin on Jan. 7 will be Televised on ESPNU",
      "body": "The Ohio Valley Conference announced the January 7 matchup of its 2026-27 ESPN basketball schedule. The men's basketball contest will feature Southeast Missouri at UT Martin on Thursday, January 7 at 8 p.m. CT and will air live on ESPNU.",
@@ -146,6 +160,13 @@
    "me": false
   },
   {
+   "team": "Southeast Missouri State Redhawks",
+   "abbr": "SEMO",
+   "w": 0,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "SIU Edwardsville Cougars",
    "abbr": "SIUE",
    "w": 0,
@@ -158,13 +179,6 @@
    "w": 0,
    "l": 0,
    "me": false
-  },
-  {
-   "team": "Southeast Missouri State Redhawks",
-   "abbr": "SEMO",
-   "w": 0,
-   "l": 0,
-   "me": true
   },
   {
    "team": "Lindenwood Lions",
@@ -343,8 +357,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "87-65"
   },
   {
    "wk": "16",
@@ -353,7 +367,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Thu, Dec 31",
-   "time": "4:30 PM ET"
+   "time": "4:30 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -485,32 +500,67 @@
    "time": "4:30 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Eastern Illinois Panthers",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 4:30 PM ET · Groniger Arena"
+   ],
+   [
+    "Record",
+    "3-11 · T-2nd in OVC (0-0 conference)"
+   ],
+   [
+    "Last game",
+    "L 54-73 at Northern Illinois"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "65.9 points per game (339th of 365)"
+   ],
+   [
+    "Defense",
+    "79.2 points allowed per game (314th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "78.5",
+   "v": "79.1",
    "k": "Points per game",
-   "rank": 161,
+   "rank": 148,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1099 points in 14 games"
+   "d": "1186 points in 15 games"
   },
   {
-   "v": "79.1",
+   "v": "78.2",
    "k": "Points allowed per game",
-   "rank": 312,
+   "rank": 300,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1108 allowed"
+   "d": "1173 allowed"
   },
   {
-   "v": "-9",
+   "v": "+13",
    "k": "Point differential",
-   "rank": 265,
+   "rank": 241,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T07:45:26Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
+ "updated": "2026-12-22T19:28:45Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
  "team": {
   "abbr": "WM",
   "name": "William & Mary Tribe",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-5",
- "divisionPlace": "T-3rd in CAA by overall record",
- "streak": "W1",
+ "record": "9-5",
+ "divisionPlace": "3rd in CAA by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Coastal Carolina",
-  "opponentRecord": "8-6",
+  "week": "Game 15",
+  "opponent": "Drexel",
+  "opponentRecord": "6-6",
   "home": true,
-  "kickoffISO": "2026-12-22T17:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "12:00 PM ET",
+  "kickoffISO": "2026-12-31T19:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "2:00 PM ET",
   "venue": "Kaplan Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 96-87 at Richmond",
-     "body": "William & Mary beat Richmond 96-87 on the road (Fri, Dec 18). That puts them at 8-5, T-3rd in CAA by overall record.",
+     "tag": "new",
+     "title": "Won 88-80 vs. Coastal Carolina",
+     "body": "William & Mary beat Coastal Carolina 88-80 at home (Tue, Dec 22). That puts them at 9-5, 3rd in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Coastal Carolina",
-     "body": "Game 14: vs. Coastal Carolina (8-6), Tue, Dec 22 at 12:00 PM ET, Kaplan Arena.",
+     "title": "Up next: vs. Drexel",
+     "body": "Game 15: vs. Drexel (6-6), Thu, Dec 31 at 2:00 PM ET, Kaplan Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Tribe to Close Non-Conference Play against Coastal Carolina on Tuesday",
      "body": "WILLIAMSBURG, Va. (Nov. 30, 2026)- William & Mary (6-3, 0-0 CAA) will return home after a three-game road swing to host Division II opponent Winston-Salem State (2-4, 0-2 CIAA) on Tuesday night at 7 p.m.",
@@ -70,7 +70,7 @@
      "published": "2026-12-21T16:24:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Josh Baldwin Named CAA Player of the Week",
      "body": "From the William & Mary athletics site · Mon, Dec 21.",
@@ -132,18 +132,18 @@
    "me": false
   },
   {
+   "team": "William & Mary Tribe",
+   "abbr": "WM",
+   "w": 9,
+   "l": 5,
+   "me": true
+  },
+  {
    "team": "Charleston Cougars",
    "abbr": "COFC",
    "w": 8,
    "l": 5,
    "me": false
-  },
-  {
-   "team": "William & Mary Tribe",
-   "abbr": "WM",
-   "w": 8,
-   "l": 5,
-   "me": true
   },
   {
    "team": "North Carolina A&T Aggies",
@@ -347,8 +347,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "12:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "88-80"
   },
   {
    "wk": "15",
@@ -357,7 +357,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -500,31 +501,31 @@
   }
  ],
  "scouting": {
-  "title": "Coastal Carolina Chanticleers",
+  "title": "Drexel Dragons",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 12:00 PM ET · Kaplan Arena"
+    "Thu, Dec 31 · 2:00 PM ET · Kaplan Arena"
    ],
    [
     "Record",
-    "8-6 · T-1st in Sun Belt (2-0 conference)"
+    "6-6 · 8th in CAA by overall record"
    ],
    [
     "Last game",
-    "W 86-71 at Troy"
+    "W 74-69 vs. UAlbany"
    ],
    [
     "Streak",
-    "W5"
+    "W1"
    ],
    [
     "Offense",
-    "73.1 points per game (267th of 365)"
+    "67.3 points per game (329th of 365)"
    ],
    [
     "Defense",
-    "71.7 points allowed per game (175th of 365)"
+    "71.4 points allowed per game (164th of 365)"
    ]
   ],
   "keys": [],
@@ -537,13 +538,13 @@
  },
  "teamStats": [
   {
-   "v": "83.9",
+   "v": "84.2",
    "k": "Points per game",
-   "rank": 60,
+   "rank": 56,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1091 points in 13 games"
+   "d": "1179 points in 14 games"
   },
   {
    "v": "79.8",
@@ -552,12 +553,12 @@
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1037 allowed"
+   "d": "1117 allowed"
   },
   {
-   "v": "+54",
+   "v": "+62",
    "k": "Point differential",
-   "rank": 202,
+   "rank": 190,
    "of": 365,
    "tie": true,
    "lowIsGood": false
