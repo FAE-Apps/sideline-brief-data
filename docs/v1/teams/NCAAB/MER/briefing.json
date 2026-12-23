@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "MER",
   "name": "Mercer Bears",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-7",
- "divisionPlace": "T-1st in SoCon (2-0 conference)",
- "streak": "W1",
+ "record": "7-8",
+ "divisionPlace": "T-3rd in SoCon (2-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Tennessee Tech",
-  "opponentRecord": "11-3",
-  "home": false,
-  "kickoffISO": "2026-12-23T00:30:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "7:30 PM ET",
-  "venue": "Hooper Eblen Center",
+  "week": "Game 16",
+  "opponent": "East Tennessee State",
+  "opponentRecord": "10-5",
+  "home": true,
+  "kickoffISO": "2026-12-30T23:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Hawkins Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 79-73 at Chattanooga",
-     "body": "Mercer beat Chattanooga 79-73 on the road (Sat, Dec 19). That puts them at 7-7, T-1st in SoCon (2-0 conference).",
+     "tag": "new",
+     "title": "Lost 95-86 at Tennessee Tech",
+     "body": "Mercer lost to Tennessee Tech 95-86 on the road (Tue, Dec 22). That puts them at 7-8, T-3rd in SoCon (2-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Tennessee Tech",
-     "body": "Game 15: at Tennessee Tech (11-3), Tue, Dec 22 at 7:30 PM ET, Hooper Eblen Center.",
+     "title": "Up next: vs. East Tennessee State",
+     "body": "Game 16: vs. East Tennessee State (10-5), Wed, Dec 30 at 6:00 PM ET, Hawkins Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Bears Outlasted On Road By Tennessee Tech, 95-86",
+     "body": "COOKEVILLE, Tenn. – KJ LaMonte and Shane Cherry combined to score 45 points, but the Mercer men's basketball dropped its first conference game of the season at Tennessee Tech, 95-86 Tuesday night from the Hooper Eblen Center in Cookeville, Tennessee.",
+     "sources": [
+      {
+       "name": "Mercer athletics",
+       "url": "https://mercerbears.com/news/2026/12/22/mens-basketball-bears-edged-on-road-by-tennessee-tech-95-86"
+      }
+     ],
+     "image": "https://mercerbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/shane-ttu.jpg",
+     "published": "2026-12-23T03:57:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -110,20 +124,6 @@
      ],
      "image": "https://mercerbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/Holtman_Perkins_AOTW.png",
      "published": "2026-12-16T19:07:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Mercer Upended On Road, 92-77 At New Mexico",
-     "body": "ALBUQUERQUE, N.M. – Five Bears scored in double figures as Mercer battled New Mexico at The Pit Tuesday night in Albuquerque, trialing by just two at halftime, but the Lobos pulled away in the second half to secure a 92-77 victory in Mercer's final non-conference game of the season.",
-     "sources": [
-      {
-       "name": "Mercer athletics",
-       "url": "https://mercerbears.com/news/2026/12/16/mens-basketball-mercer-upended-on-road-92-77-at-new-mexico"
-      }
-     ],
-     "image": "https://mercerbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/kb-nm.jpg",
-     "published": "2026-12-16T05:12:00Z"
     }
    ]
   }
@@ -132,32 +132,25 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Furman Paladins",
-   "abbr": "FUR",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Tennessee Tech Golden Eagles",
    "abbr": "TNTC",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
   {
    "team": "East Tennessee State Buccaneers",
    "abbr": "ETSU",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
   {
-   "team": "Mercer Bears",
-   "abbr": "MER",
+   "team": "Furman Paladins",
+   "abbr": "FUR",
    "w": 2,
-   "l": 0,
-   "me": true
+   "l": 1,
+   "me": false
   },
   {
    "team": "Western Carolina Catamounts",
@@ -167,10 +160,24 @@
    "me": false
   },
   {
+   "team": "Mercer Bears",
+   "abbr": "MER",
+   "w": 2,
+   "l": 1,
+   "me": true
+  },
+  {
    "team": "VMI Keydets",
    "abbr": "VMI",
    "w": 1,
    "l": 1,
+   "me": false
+  },
+  {
+   "team": "Samford Bulldogs",
+   "abbr": "SAM",
+   "w": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -183,13 +190,6 @@
   {
    "team": "Chattanooga Mocs",
    "abbr": "UTC",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Samford Bulldogs",
-   "abbr": "SAM",
    "w": 0,
    "l": 2,
    "me": false
@@ -357,8 +357,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "86-95"
   },
   {
    "wk": "16",
@@ -367,7 +367,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Wed, Dec 30",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -508,31 +509,31 @@
   }
  ],
  "scouting": {
-  "title": "Tennessee Tech Golden Eagles",
+  "title": "East Tennessee State Buccaneers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 7:30 PM ET · Hooper Eblen Center"
+    "Wed, Dec 30 · 6:00 PM ET · Hawkins Arena"
    ],
    [
     "Record",
-    "11-3 · T-1st in SoCon (2-0 conference)"
+    "10-5 · T-1st in SoCon (3-0 conference)"
    ],
    [
     "Last game",
-    "W 109-57 at The Citadel"
+    "W 86-84 vs. Furman"
    ],
    [
     "Streak",
-    "W1"
+    "W3"
    ],
    [
     "Offense",
-    "100.1 points per game (2nd of 365)"
+    "77.5 points per game (173rd of 365)"
    ],
    [
     "Defense",
-    "80.2 points allowed per game (329th of 365)"
+    "70.5 points allowed per game (139th of 365)"
    ]
   ],
   "keys": [],
@@ -545,27 +546,27 @@
  },
  "teamStats": [
   {
-   "v": "78.8",
+   "v": "79.3",
    "k": "Points per game",
-   "rank": 152,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "1103 points in 14 games"
-  },
-  {
-   "v": "79.6",
-   "k": "Points allowed per game",
-   "rank": 323,
+   "rank": 143,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "1115 allowed"
+   "lowIsGood": false,
+   "d": "1189 points in 15 games"
   },
   {
-   "v": "-12",
+   "v": "80.7",
+   "k": "Points allowed per game",
+   "rank": 333,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "1210 allowed"
+  },
+  {
+   "v": "-21",
    "k": "Point differential",
-   "rank": 266,
+   "rank": 270,
    "of": 365,
    "tie": false,
    "lowIsGood": false

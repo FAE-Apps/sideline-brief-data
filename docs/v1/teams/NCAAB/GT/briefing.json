@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "GT",
   "name": "Georgia Tech Yellow Jackets",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
+ "record": "8-6",
  "divisionPlace": "T-2nd in ACC (0-0 conference)",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Longwood",
-  "opponentRecord": "8-6",
+  "week": "Game 15",
+  "opponent": "No. 6 Duke",
+  "opponentRecord": "11-2",
   "home": true,
-  "kickoffISO": "2026-12-23T00:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-31T00:30:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "7:30 PM ET",
   "venue": "McCamish Pavilion",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 76-68 vs. Butler",
-     "body": "Georgia Tech lost to Butler 76-68 on a neutral site (Sat, Dec 19). That puts them at 7-6, T-2nd in ACC (0-0 conference).",
+     "tag": "new",
+     "title": "Won 84-74 vs. Longwood",
+     "body": "Georgia Tech beat Longwood 84-74 at home (Tue, Dec 22). That puts them at 8-6, T-2nd in ACC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Longwood",
-     "body": "Game 14: vs. Longwood (8-6), Tue, Dec 22 at 7:00 PM ET, McCamish Pavilion.",
+     "title": "Up next: vs. Duke",
+     "body": "Game 15: vs. No. 6 Duke (11-2), Wed, Dec 30 at 7:30 PM ET, McCamish Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -78,15 +78,15 @@
    "me": false
   },
   {
-   "team": "Duke Blue Devils",
-   "abbr": "DUKE",
+   "team": "SMU Mustangs",
+   "abbr": "SMU",
    "w": 0,
    "l": 0,
    "me": false
   },
   {
-   "team": "SMU Mustangs",
-   "abbr": "SMU",
+   "team": "Duke Blue Devils",
+   "abbr": "DUKE",
    "w": 0,
    "l": 0,
    "me": false
@@ -120,6 +120,13 @@
    "me": false
   },
   {
+   "team": "Boston College Eagles",
+   "abbr": "BC",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Notre Dame Fighting Irish",
    "abbr": "ND",
    "w": 0,
@@ -127,8 +134,8 @@
    "me": false
   },
   {
-   "team": "Boston College Eagles",
-   "abbr": "BC",
+   "team": "Stanford Cardinal",
+   "abbr": "STAN",
    "w": 0,
    "l": 0,
    "me": false
@@ -150,13 +157,6 @@
   {
    "team": "Wake Forest Demon Deacons",
    "abbr": "WAKE",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Stanford Cardinal",
-   "abbr": "STAN",
    "w": 0,
    "l": 0,
    "me": false
@@ -321,8 +321,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "84-74"
   },
   {
    "wk": "15",
@@ -331,7 +331,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -487,31 +488,35 @@
   }
  ],
  "scouting": {
-  "title": "Longwood Lancers",
+  "title": "Duke Blue Devils",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 7:00 PM ET · McCamish Pavilion"
+    "Wed, Dec 30 · 7:30 PM ET · McCamish Pavilion"
    ],
    [
     "Record",
-    "8-6 · 2nd in Big South by overall record"
+    "11-2 · T-2nd in ACC (0-0 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 6 in the AP Top 25"
    ],
    [
     "Last game",
-    "W 90-68 vs. Morgan State"
+    "W 68-48 vs. Texas Tech"
    ],
    [
     "Streak",
-    "W1"
+    "W8"
    ],
    [
     "Offense",
-    "82.9 points per game (78th of 365)"
+    "82.0 points per game (94th of 365)"
    ],
    [
     "Defense",
-    "76.0 points allowed per game (260th of 365)"
+    "62.8 points allowed per game (17th of 365)"
    ]
   ],
   "keys": [],
@@ -524,27 +529,27 @@
  },
  "teamStats": [
   {
-   "v": "81.2",
+   "v": "81.4",
    "k": "Points per game",
-   "rank": 119,
+   "rank": 114,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1056 points in 13 games"
+   "d": "1140 points in 14 games"
   },
   {
-   "v": "79.0",
+   "v": "78.6",
    "k": "Points allowed per game",
-   "rank": 315,
+   "rank": 310,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1027 allowed"
+   "d": "1101 allowed"
   },
   {
-   "v": "+29",
+   "v": "+39",
    "k": "Point differential",
-   "rank": 227,
+   "rank": 217,
    "of": 365,
    "tie": true,
    "lowIsGood": false

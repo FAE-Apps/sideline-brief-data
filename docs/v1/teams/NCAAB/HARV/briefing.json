@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "HARV",
   "name": "Harvard Crimson",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-9",
+ "record": "3-10",
  "divisionPlace": "8th in Ivy by overall record",
- "streak": "L5",
+ "streak": "L6",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Saint Mary's",
-  "opponentRecord": "10-4",
+  "week": "Game 14",
+  "opponent": "Bryant",
+  "opponentRecord": "6-9",
   "home": false,
-  "kickoffISO": "2026-12-23T02:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "9:00 PM ET",
-  "venue": "University Credit Union Pavilion",
+  "kickoffISO": "2026-12-29T19:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Chace Athletic Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 66-58 vs. Northern Kentucky",
-     "body": "Harvard lost to Northern Kentucky 66-58 at home (Sun, Dec 20). That puts them at 3-9, 8th in Ivy by overall record.",
+     "tag": "new",
+     "title": "Lost 87-72 at Saint Mary's",
+     "body": "Harvard lost to Saint Mary's 87-72 on the road (Tue, Dec 22). That puts them at 3-10, 8th in Ivy by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Saint Mary's",
-     "body": "Game 13: at Saint Mary's (10-4), Tue, Dec 22 at 9:00 PM ET, University Credit Union Pavilion.",
+     "title": "Up next: at Bryant",
+     "body": "Game 14: at Bryant (6-9), Tue, Dec 29 at 2:00 PM ET, Chace Athletic Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men's Basketball Drops West Coast Game at Saint Mary's",
+     "body": "Jason Singleton and Robert Hinton each put up season highs, combining for 43 points in the game.",
+     "sources": [
+      {
+       "name": "Harvard athletics",
+       "url": "https://gocrimson.com/news/2026/12/22/mens-basketball-drops-west-coast-game-at-saint-mary-s.aspx"
+      }
+     ],
+     "image": "https://gocrimson.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/1E3A9326.jpg",
+     "published": "2026-12-23T04:12:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -146,17 +160,17 @@
    "me": false
   },
   {
-   "team": "Princeton Tigers",
-   "abbr": "PRIN",
+   "team": "Cornell Big Red",
+   "abbr": "COR",
    "w": 8,
    "l": 5,
    "me": false
   },
   {
-   "team": "Cornell Big Red",
-   "abbr": "COR",
+   "team": "Princeton Tigers",
+   "abbr": "PRIN",
    "w": 8,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
@@ -184,7 +198,7 @@
    "team": "Harvard Crimson",
    "abbr": "HARV",
    "w": 3,
-   "l": 9,
+   "l": 10,
    "me": true
   }
  ],
@@ -316,8 +330,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "72-87"
   },
   {
    "wk": "14",
@@ -326,7 +340,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -456,31 +471,31 @@
   }
  ],
  "scouting": {
-  "title": "Saint Mary's Gaels",
+  "title": "Bryant Bulldogs",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 9:00 PM ET · University Credit Union Pavilion"
+    "Tue, Dec 29 · 2:00 PM ET · Chace Athletic Center"
    ],
    [
     "Record",
-    "10-4 · T-3rd in WCC by overall record"
+    "6-9 · T-3rd in Am. East by overall record"
    ],
    [
     "Last game",
-    "W 83-75 vs. Iona"
+    "L 63-77 at George Mason"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "86.6 points per game (38th of 365)"
+    "67.7 points per game (327th of 365)"
    ],
    [
     "Defense",
-    "77.4 points allowed per game (294th of 365)"
+    "71.6 points allowed per game (169th of 365)"
    ]
   ],
   "keys": [],
@@ -493,29 +508,29 @@
  },
  "teamStats": [
   {
-   "v": "63.1",
+   "v": "63.8",
    "k": "Points per game",
-   "rank": 354,
+   "rank": 351,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "757 points in 12 games"
+   "d": "829 points in 13 games"
   },
   {
-   "v": "66.9",
+   "v": "68.5",
    "k": "Points allowed per game",
-   "rank": 69,
+   "rank": 93,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "803 allowed"
+   "d": "890 allowed"
   },
   {
-   "v": "-46",
+   "v": "-61",
    "k": "Point differential",
-   "rank": 296,
+   "rank": 302,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

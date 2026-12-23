@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "SJSU",
   "name": "San José State Spartans",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-5",
- "divisionPlace": "9th in Mountain West by overall record",
- "streak": "L1",
+ "record": "8-5",
+ "divisionPlace": "T-7th in Mountain West by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "UC San Diego",
-  "opponentRecord": "5-6",
+  "week": "Game 14",
+  "opponent": "Lincoln University (CA)",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-23T00:30:00Z",
-  "dateLabel": "Tue, Dec 22",
+  "kickoffISO": "2026-12-30T00:30:00Z",
+  "dateLabel": "Tue, Dec 29",
   "timeLabel": "7:30 PM ET",
   "venue": "Provident Credit Union Event Center",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 61-55 at Stanford",
-     "body": "San José State lost to Stanford 61-55 on the road (Fri, Dec 18). That puts them at 7-5, 9th in Mountain West by overall record.",
+     "tag": "new",
+     "title": "Won 83-67 vs. UC San Diego",
+     "body": "San José State beat UC San Diego 83-67 at home (Tue, Dec 22). That puts them at 8-5, T-7th in Mountain West by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. UC San Diego",
-     "body": "Game 13: vs. UC San Diego (5-6), Tue, Dec 22 at 7:30 PM ET, Provident Credit Union Event Center.",
+     "title": "Up next: vs. Lincoln University (CA)",
+     "body": "Game 14: vs. Lincoln University (CA), Tue, Dec 29 at 7:30 PM ET, Provident Credit Union Event Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -66,7 +66,7 @@
   {
    "team": "Grand Canyon Lopes",
    "abbr": "GCU",
-   "w": 10,
+   "w": 11,
    "l": 2,
    "me": false
   },
@@ -85,23 +85,16 @@
    "me": false
   },
   {
+   "team": "Hawai'i Rainbow Warriors",
+   "abbr": "HAW",
+   "w": 8,
+   "l": 4,
+   "me": false
+  },
+  {
    "team": "UTEP Miners",
    "abbr": "UTEP",
    "w": 8,
-   "l": 4,
-   "me": false
-  },
-  {
-   "team": "UC Davis Aggies",
-   "abbr": "UCD",
-   "w": 8,
-   "l": 4,
-   "me": false
-  },
-  {
-   "team": "Hawai'i Rainbow Warriors",
-   "abbr": "HAW",
-   "w": 7,
    "l": 4,
    "me": false
   },
@@ -113,16 +106,23 @@
    "me": false
   },
   {
+   "team": "UC Davis Aggies",
+   "abbr": "UCD",
+   "w": 8,
+   "l": 5,
+   "me": false
+  },
+  {
    "team": "San José State Spartans",
    "abbr": "SJSU",
-   "w": 7,
+   "w": 8,
    "l": 5,
    "me": true
   },
   {
    "team": "UNLV Rebels",
    "abbr": "UNLV",
-   "w": 6,
+   "w": 7,
    "l": 6,
    "me": false
   }
@@ -255,8 +255,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "83-67"
   },
   {
    "wk": "14",
@@ -265,7 +265,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "7:30 PM ET"
+   "time": "7:30 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -418,65 +419,30 @@
    "time": "11:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "UC San Diego Tritons",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 22 · 7:30 PM ET · Provident Credit Union Event Center"
-   ],
-   [
-    "Record",
-    "5-6 · T-9th in Big West (0-2 conference)"
-   ],
-   [
-    "Last game",
-    "L 63-81 at St. Thomas-Minnesota"
-   ],
-   [
-    "Streak",
-    "L1"
-   ],
-   [
-    "Offense",
-    "79.5 points per game (142nd of 365)"
-   ],
-   [
-    "Defense",
-    "82.3 points allowed per game (346th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "77.7",
+   "v": "78.1",
    "k": "Points per game",
-   "rank": 171,
+   "rank": 168,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "932 points in 12 games"
+   "d": "1015 points in 13 games"
   },
   {
-   "v": "74.3",
+   "v": "73.8",
    "k": "Points allowed per game",
-   "rank": 230,
+   "rank": 220,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "892 allowed"
+   "d": "959 allowed"
   },
   {
-   "v": "+40",
+   "v": "+56",
    "k": "Point differential",
-   "rank": 216,
+   "rank": 197,
    "of": 365,
    "tie": true,
    "lowIsGood": false

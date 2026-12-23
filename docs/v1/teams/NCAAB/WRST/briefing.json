@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "WRST",
   "name": "Wright State Raiders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-4",
+ "record": "9-5",
  "divisionPlace": "T-5th in Horizon (1-1 conference)",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Miami (OH)",
-  "opponentRecord": "9-2",
+  "week": "Game 15",
+  "opponent": "Cleveland State",
+  "opponentRecord": "6-7",
   "home": false,
-  "kickoffISO": "2026-12-23T00:00:00Z",
-  "dateLabel": "Tue, Dec 22",
+  "kickoffISO": "2026-12-31T00:00:00Z",
+  "dateLabel": "Wed, Dec 30",
   "timeLabel": "7:00 PM ET",
-  "venue": "Millett Hall",
+  "venue": "Wolstein Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 85-78 at Temple",
-     "body": "Wright State lost to Temple 85-78 on the road (Sat, Dec 19). That puts them at 9-4, T-5th in Horizon (1-1 conference).",
+     "tag": "new",
+     "title": "Lost 70-61 at Miami (OH)",
+     "body": "Wright State lost to Miami (OH) 70-61 on the road (Tue, Dec 22). That puts them at 9-5, T-5th in Horizon (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Miami (OH)",
-     "body": "Game 14: at Miami (OH) (9-2), Tue, Dec 22 at 7:00 PM ET, Millett Hall.",
+     "title": "Up next: at Cleveland State",
+     "body": "Game 15: at Cleveland State (6-7), Wed, Dec 30 at 7:00 PM ET, Wolstein Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Wright State MBB Falls in Battle at Miami",
+     "body": "OXFORD, OH. — The Wright State men's basketball team held a four-point halftime lead but was unable to maintain its momentum in the second half, falling 70-61 to Miami (OH) on Monday night at Millett Hall.",
+     "sources": [
+      {
+       "name": "Wright State athletics",
+       "url": "https://wsuraiders.com/news/2026/12/22/mens-basketball-wright-state-mbb-falls-in-battle-at-miami"
+      }
+     ],
+     "image": "https://wsuraiders.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/48-DSC_1588.jpg",
+     "published": "2026-12-23T02:30:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -340,8 +354,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "61-70"
   },
   {
    "wk": "15",
@@ -350,7 +364,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -499,31 +514,31 @@
   }
  ],
  "scouting": {
-  "title": "Miami (OH) RedHawks",
+  "title": "Cleveland State Vikings",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 7:00 PM ET · Millett Hall"
+    "Wed, Dec 30 · 7:00 PM ET · Wolstein Center"
    ],
    [
     "Record",
-    "9-2 · T-3rd in MAC (3-1 conference)"
+    "6-7 · T-5th in Horizon (1-1 conference)"
    ],
    [
     "Last game",
-    "W 85-54 vs. Ball State"
+    "L 49-92 at Pittsburgh"
    ],
    [
     "Streak",
-    "W2"
+    "L2"
    ],
    [
     "Offense",
-    "82.2 points per game (95th of 365)"
+    "72.2 points per game (280th of 365)"
    ],
    [
     "Defense",
-    "74.2 points allowed per game (229th of 365)"
+    "78.8 points allowed per game (313th of 365)"
    ]
   ],
   "keys": [],
@@ -536,29 +551,29 @@
  },
  "teamStats": [
   {
-   "v": "84.8",
+   "v": "83.1",
    "k": "Points per game",
-   "rank": 50,
+   "rank": 75,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1102 points in 13 games"
+   "d": "1163 points in 14 games"
   },
   {
    "v": "70.1",
    "k": "Points allowed per game",
-   "rank": 127,
+   "rank": 125,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "911 allowed"
+   "d": "981 allowed"
   },
   {
-   "v": "+191",
+   "v": "+182",
    "k": "Point differential",
-   "rank": 59,
+   "rank": 67,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

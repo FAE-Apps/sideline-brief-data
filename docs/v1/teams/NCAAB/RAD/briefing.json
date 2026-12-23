@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "RAD",
   "name": "Radford Highlanders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-8",
- "divisionPlace": "T-4th in Big South by overall record",
- "streak": "L1",
+ "record": "7-8",
+ "divisionPlace": "T-3rd in Big South by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Elon",
-  "opponentRecord": "7-6",
-  "home": true,
-  "kickoffISO": "2026-12-23T00:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "7:00 PM ET",
-  "venue": "The Dedmon Center",
+  "week": "Game 16",
+  "opponent": "Maryland",
+  "opponentRecord": "6-7",
+  "home": false,
+  "kickoffISO": "2026-12-29T23:30:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "6:30 PM ET",
+  "venue": "XFINITY Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 92-64 at UNC Wilmington",
-     "body": "Radford lost to UNC Wilmington 92-64 on the road (Sat, Dec 19). That puts them at 6-8, T-4th in Big South by overall record.",
+     "tag": "new",
+     "title": "Won 77-73 vs. Elon",
+     "body": "Radford beat Elon 77-73 at home (Tue, Dec 22). That puts them at 7-8, T-3rd in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Elon",
-     "body": "Game 15: vs. Elon (7-6), Tue, Dec 22 at 7:00 PM ET, The Dedmon Center.",
+     "title": "Up next: at Maryland",
+     "body": "Game 16: at Maryland (6-7), Tue, Dec 29 at 6:30 PM ET, XFINITY Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men’s Basketball Explodes Late, Downs Elon 77-73",
+     "body": "RADFORD, Va. – After trailing by as much as 13 late in the second half against Elon, Radford rallied down the stretch with a huge run to upend the Phoenix 77-73.",
+     "sources": [
+      {
+       "name": "Radford athletics",
+       "url": "https://radfordathletics.com/news/2026/12/22/mens-basketball-mens-basketball-explodes-late-downs-elon-77-73"
+      }
+     ],
+     "image": "https://radfordathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/RADFORD_VS_ELON_MBB151035.jpg",
+     "published": "2026-12-23T03:26:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -110,20 +124,6 @@
      ],
      "image": "https://radfordathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/Fall26GPARelease.jpg",
      "published": "2026-12-18T15:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Defense Smothers Bluefield in 93-43 Victory",
-     "body": "RADFORD, Va. – The Radford men's basketball program used a strong defensive effort Tuesday night to earn a dominant 93-43 victory over Bluefield.",
-     "sources": [
-      {
-       "name": "Radford athletics",
-       "url": "https://radfordathletics.com/news/2026/12/15/mens-basketball-defense-smothers-bluefield-in-93-43-victory"
-      }
-     ],
-     "image": "https://radfordathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/Radford_MBB_vs_Bluefield_124686.jpg",
-     "published": "2026-12-16T02:30:00Z"
     }
    ]
   }
@@ -142,8 +142,15 @@
    "team": "Longwood Lancers",
    "abbr": "LONG",
    "w": 8,
-   "l": 6,
+   "l": 7,
    "me": false
+  },
+  {
+   "team": "Radford Highlanders",
+   "abbr": "RAD",
+   "w": 7,
+   "l": 8,
+   "me": true
   },
   {
    "team": "Charleston Southern Buccaneers",
@@ -151,13 +158,6 @@
    "w": 7,
    "l": 8,
    "me": false
-  },
-  {
-   "team": "Radford Highlanders",
-   "abbr": "RAD",
-   "w": 6,
-   "l": 8,
-   "me": true
   },
   {
    "team": "Presbyterian Blue Hose",
@@ -343,8 +343,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "77-73"
   },
   {
    "wk": "16",
@@ -353,7 +353,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 29",
-   "time": "6:30 PM ET"
+   "time": "6:30 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -494,31 +495,31 @@
   }
  ],
  "scouting": {
-  "title": "Elon Phoenix",
+  "title": "Maryland Terrapins",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 7:00 PM ET · The Dedmon Center"
+    "Tue, Dec 29 · 6:30 PM ET · XFINITY Center"
    ],
    [
     "Record",
-    "7-6 · T-5th in CAA by overall record"
+    "6-7 · T-6th in Big Ten (1-1 conference)"
    ],
    [
     "Last game",
-    "W 94-56 vs. Montreat"
+    "L 66-75 vs. South Carolina"
    ],
    [
     "Streak",
-    "W2"
+    "L1"
    ],
    [
     "Offense",
-    "76.8 points per game (192nd of 365)"
+    "78.6 points per game (153rd of 365)"
    ],
    [
     "Defense",
-    "74.4 points allowed per game (233rd of 365)"
+    "71.2 points allowed per game (159th of 365)"
    ]
   ],
   "keys": [],
@@ -533,27 +534,27 @@
   {
    "v": "76.3",
    "k": "Points per game",
-   "rank": 199,
+   "rank": 197,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1068 points in 14 games"
+   "d": "1145 points in 15 games"
   },
   {
-   "v": "70.6",
+   "v": "70.7",
    "k": "Points allowed per game",
-   "rank": 142,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "988 allowed"
-  },
-  {
-   "v": "+80",
-   "k": "Point differential",
-   "rank": 171,
+   "rank": 145,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "1061 allowed"
+  },
+  {
+   "v": "+84",
+   "k": "Point differential",
+   "rank": 170,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

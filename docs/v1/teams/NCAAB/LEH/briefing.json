@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "LEH",
   "name": "Lehigh Mountain Hawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
- "divisionPlace": "T-2nd in Patriot by overall record",
- "streak": "L1",
+ "record": "6-7",
+ "divisionPlace": "5th in Patriot by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Auburn",
-  "opponentRecord": "8-4",
-  "home": false,
-  "kickoffISO": "2026-12-23T01:30:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "8:30 PM ET",
-  "venue": "Neville Arena",
+  "week": "Game 14",
+  "opponent": "American University",
+  "opponentRecord": "7-7",
+  "home": true,
+  "kickoffISO": "2026-12-30T21:30:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "4:30 PM ET",
+  "venue": "Stabler Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 93-71 at Florida International",
-     "body": "Lehigh lost to Florida International 93-71 on the road (Sun, Dec 20). That puts them at 6-6, T-2nd in Patriot by overall record.",
+     "tag": "new",
+     "title": "Lost 90-59 at Auburn",
+     "body": "Lehigh lost to Auburn 90-59 on the road (Tue, Dec 22). That puts them at 6-7, 5th in Patriot by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Auburn",
-     "body": "Game 13: at Auburn (8-4), Tue, Dec 22 at 8:30 PM ET, Neville Arena.",
+     "title": "Up next: vs. American University",
+     "body": "Game 14: vs. American University (7-7), Wed, Dec 30 at 4:30 PM ET, Stabler Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Lehigh Falls in Non-League Finale at Auburn",
+     "body": "Lehigh men's basketball played its final non-league game of 2026 on Tuesday evening from Neville Arena against the Auburn University Tigers. The Mountain Hawks competed with the Tigers but ultimately fell by a score of 90-59.",
+     "sources": [
+      {
+       "name": "Lehigh athletics",
+       "url": "https://lehighsports.com/news/2026/12/22/mens-basketball-lehigh-falls-in-non-league-finale-at-auburn"
+      }
+     ],
+     "image": "https://lehighsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/9Q4A5492.JPG",
+     "published": "2026-12-23T04:33:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -135,7 +149,7 @@
    "team": "Lehigh Mountain Hawks",
    "abbr": "LEH",
    "w": 6,
-   "l": 6,
+   "l": 7,
    "me": true
   },
   {
@@ -302,8 +316,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "8:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "59-90"
   },
   {
    "wk": "14",
@@ -312,7 +326,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 30",
-   "time": "4:30 PM ET"
+   "time": "4:30 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -465,19 +480,19 @@
   }
  ],
  "scouting": {
-  "title": "Auburn Tigers",
+  "title": "American University Eagles",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 8:30 PM ET · Neville Arena"
+    "Wed, Dec 30 · 4:30 PM ET · Stabler Arena"
    ],
    [
     "Record",
-    "8-4 · T-12th in SEC by overall record"
+    "7-7 · T-2nd in Patriot by overall record"
    ],
    [
     "Last game",
-    "L 60-74 vs. Wisconsin"
+    "L 57-73 at Pennsylvania"
    ],
    [
     "Streak",
@@ -485,11 +500,11 @@
    ],
    [
     "Offense",
-    "81.0 points per game (123rd of 365)"
+    "69.3 points per game (310th of 365)"
    ],
    [
     "Defense",
-    "64.7 points allowed per game (38th of 365)"
+    "69.9 points allowed per game (122nd of 365)"
    ]
   ],
   "keys": [],
@@ -502,27 +517,27 @@
  },
  "teamStats": [
   {
-   "v": "76.4",
+   "v": "75.1",
    "k": "Points per game",
-   "rank": 196,
+   "rank": 220,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "917 points in 12 games"
+   "d": "976 points in 13 games"
   },
   {
-   "v": "71.0",
+   "v": "72.5",
    "k": "Points allowed per game",
-   "rank": 150,
+   "rank": 187,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "852 allowed"
+   "d": "942 allowed"
   },
   {
-   "v": "+65",
+   "v": "+34",
    "k": "Point differential",
-   "rank": 187,
+   "rank": 221,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "ARST",
   "name": "Arkansas State Red Wolves",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "11-3",
+ "record": "12-3",
  "divisionPlace": "T-1st in Sun Belt (2-0 conference)",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Crowley's Ridge",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-23T01:30:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "8:30 PM ET",
-  "venue": "First National Bank Arena",
+  "week": "Game 16",
+  "opponent": "James Madison",
+  "opponentRecord": "10-4",
+  "home": false,
+  "kickoffISO": "2026-12-31T19:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Atlantic Union Bank Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 93-69 vs. Georgia Southern",
-     "body": "Arkansas State beat Georgia Southern 93-69 at home (Sat, Dec 19). That puts them at 11-3, T-1st in Sun Belt (2-0 conference).",
+     "tag": "new",
+     "title": "Won 101-50 vs. Crowley's Ridge",
+     "body": "Arkansas State beat Crowley's Ridge 101-50 at home (Tue, Dec 22). That puts them at 12-3, T-1st in Sun Belt (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Crowley's Ridge",
-     "body": "Game 15: vs. Crowley's Ridge, Tue, Dec 22 at 8:30 PM ET, First National Bank Arena.",
+     "title": "Up next: at James Madison",
+     "body": "Game 16: at James Madison (10-4), Thu, Dec 31 at 2:00 PM ET, Atlantic Union Bank Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "A-State Caps Historic 15-Game Start With a 101-50 Victory Over Crowley’s Ridge",
+     "body": "JONESBORO, Ark. (12/22/26) – Arkansas State men's basketball (12-3, 2-0 SBC) secured its best 15-game start since 1988-89 with a 101-50 victory over Crowley's Ridge (2-11, 0-1 AMC) Tuesday night inside First National Bank Arena.",
+     "sources": [
+      {
+       "name": "Arkansas State athletics",
+       "url": "https://astateredwolves.com/news/2026/12/22/mens-basketball-a-state-caps-historic-15-game-start-with-a-101-50-victory-over-crowleys-ridge.aspx"
+      }
+     ],
+     "image": "https://astateredwolves.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/IMG_6020.jpeg",
+     "published": "2026-12-23T05:17:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -364,8 +378,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "8:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "101-50"
   },
   {
    "wk": "16",
@@ -374,7 +388,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Thu, Dec 31",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -506,32 +521,67 @@
    "date": "Fri, Feb 26"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "James Madison Dukes",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 2:00 PM ET · Atlantic Union Bank Center"
+   ],
+   [
+    "Record",
+    "10-4 · T-1st in Sun Belt (2-0 conference)"
+   ],
+   [
+    "Last game",
+    "W 70-57 vs. Coppin State"
+   ],
+   [
+    "Streak",
+    "W4"
+   ],
+   [
+    "Offense",
+    "81.2 points per game (118th of 365)"
+   ],
+   [
+    "Defense",
+    "67.9 points allowed per game (86th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "91.3",
+   "v": "91.9",
    "k": "Points per game",
    "rank": 7,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1278 points in 14 games"
+   "d": "1379 points in 15 games"
   },
   {
-   "v": "81.2",
+   "v": "79.1",
    "k": "Points allowed per game",
-   "rank": 338,
+   "rank": 318,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1137 allowed"
+   "d": "1187 allowed"
   },
   {
-   "v": "+141",
+   "v": "+192",
    "k": "Point differential",
-   "rank": 104,
+   "rank": 59,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

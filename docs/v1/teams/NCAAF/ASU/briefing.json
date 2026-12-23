@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "ASU",
   "name": "Arizona State Sun Devils",
@@ -10,39 +10,18 @@
   "league": "NCAAF"
  },
  "season": "2026",
- "record": "6-6",
+ "record": "6-7",
  "divisionPlace": "T-7th in Big 12 (4-5 conference)",
- "streak": "L2",
- "nextGame": {
-  "week": "Radiance Technologies Independence Bowl",
-  "opponent": "No. 22 Washington",
-  "opponentRecord": "8-4",
-  "home": false,
-  "kickoffISO": "2026-12-23T01:30:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "8:30 PM ET",
-  "venue": "Independence Stadium",
-  "note": "Neutral site"
- },
+ "streak": "L3",
+ "nextGame": null,
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 42-21 at Arizona",
-     "body": "Arizona State lost to No. 16 Arizona 42-21 on the road (Sat, Nov 28). That puts them at 6-6, T-7th in Big 12 (4-5 conference).",
-     "sources": [
-      {
-       "name": "CollegeFootballData.com",
-       "url": "https://collegefootballdata.com"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "Up next: vs. Washington",
-     "body": "Radiance Technologies Independence Bowl: vs. No. 22 Washington (8-4), Tue, Dec 22 at 8:30 PM ET, Independence Stadium.",
+     "tag": "new",
+     "title": "Lost 41-23 vs. Washington",
+     "body": "Arizona State lost to No. 22 Washington 41-23 on a neutral site (Tue, Dec 22). That puts them at 6-7, T-7th in Big 12 (4-5 conference).",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -99,13 +78,6 @@
    "me": false
   },
   {
-   "team": "Arizona State Sun Devils",
-   "abbr": "ASU",
-   "w": 4,
-   "l": 5,
-   "me": true
-  },
-  {
    "team": "Baylor Bears",
    "abbr": "BAY",
    "w": 4,
@@ -125,6 +97,13 @@
    "w": 4,
    "l": 5,
    "me": false
+  },
+  {
+   "team": "Arizona State Sun Devils",
+   "abbr": "ASU",
+   "w": 4,
+   "l": 5,
+   "me": true
   },
   {
    "team": "Cincinnati Bearcats",
@@ -297,75 +276,36 @@
    "label": "Bowl",
    "labelSpoken": "Radiance Technologies Independence Bowl",
    "date": "Tue, Dec 22",
-   "time": "8:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "23-41"
   }
  ],
- "scouting": {
-  "title": "Washington Huskies",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 22 · 8:30 PM ET · Independence Stadium"
-   ],
-   [
-    "Record",
-    "8-4 · 8th in Big Ten (5-4 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 22 in the Playoff Committee Rankings"
-   ],
-   [
-    "Last game",
-    "W 33-27 at Oregon"
-   ],
-   [
-    "Streak",
-    "W3"
-   ],
-   [
-    "Offense",
-    "26.5 points per game (80th of 138)"
-   ],
-   [
-    "Defense",
-    "21.8 points allowed per game (42nd of 138)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeFootballData.com",
-    "url": "https://collegefootballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "27.5",
+   "v": "27.2",
    "k": "Points per game",
-   "rank": 69,
+   "rank": 73,
    "of": 138,
    "tie": true,
    "lowIsGood": false,
-   "d": "330 points in 12 games"
+   "d": "353 points in 13 games"
   },
   {
-   "v": "27.6",
+   "v": "28.6",
    "k": "Points allowed per game",
-   "rank": 93,
+   "rank": 102,
    "of": 138,
    "tie": false,
    "lowIsGood": true,
-   "d": "331 allowed"
+   "d": "372 allowed"
   },
   {
-   "v": "-1",
+   "v": "-19",
    "k": "Point differential",
-   "rank": 81,
+   "rank": 90,
    "of": 138,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

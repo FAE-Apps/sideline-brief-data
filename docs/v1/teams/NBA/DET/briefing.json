@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "DET",
   "name": "Detroit Pistons",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "16-12",
+ "record": "17-12",
  "divisionPlace": "5th in the Eastern Conference",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 29",
-  "opponent": "Thunder",
-  "opponentRecord": "15-13",
+  "week": "Game 30",
+  "opponent": "Hawks",
+  "opponentRecord": "17-11",
   "home": false,
-  "kickoffISO": "2026-12-23T01:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2026-12-24T00:00:00Z",
+  "dateLabel": "Wed, Dec 23",
+  "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 118-115 at Celtics",
-     "body": "The Pistons lost to the Celtics 118-115 on the road (Sun, Dec 20). They are 16-12, 5th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Won 127-117 at Thunder",
+     "body": "The Pistons beat the Thunder 127-117 on the road (Tue, Dec 22). They are 17-12, 5th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Thunder",
-     "body": "Game 29: at the Thunder (15-13), Tue, Dec 22 at 8:00 PM ET.",
+     "title": "Up next: at Hawks",
+     "body": "Game 30: at the Hawks (17-11), Wed, Dec 23 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "new",
+     "kind": "link",
+     "title": "Pistons at Thunder final score: No Cade, No Duren, No Problem",
+     "body": "From Detroit Bad Boys, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Detroit Bad Boys",
+       "url": "https://www.detroitbadboys.com/detroit-pistons-game-day/51813/pistons-at-thunder-final-score-no-cade-no-duren-no-problem"
+      }
+     ],
+     "published": "2026-12-23T03:59:24Z"
+    },
     {
      "tag": "new",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-21T04:35:56Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Pistons vs. Celtics Discussion: Game Time, TV, Odds, and More",
-     "body": "From Detroit Bad Boys, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Detroit Bad Boys",
-       "url": "https://www.detroitbadboys.com/detroit-pistons-game-day/51797/pistons-vs-celtics-discussion-game-time-tv-odds-and-more"
-      }
-     ],
-     "published": "2026-12-21T00:00:00Z"
     }
    ]
   }
@@ -144,7 +144,7 @@
   {
    "team": "Detroit Pistons",
    "abbr": "DET",
-   "w": 16,
+   "w": 17,
    "l": 12,
    "me": true
   },
@@ -170,13 +170,6 @@
    "me": false
   },
   {
-   "team": "Toronto Raptors",
-   "abbr": "TOR",
-   "w": 12,
-   "l": 16,
-   "me": false
-  },
-  {
    "team": "Chicago Bulls",
    "abbr": "CHI",
    "w": 12,
@@ -191,6 +184,13 @@
    "me": false
   },
   {
+   "team": "Toronto Raptors",
+   "abbr": "TOR",
+   "w": 12,
+   "l": 17,
+   "me": false
+  },
+  {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
    "w": 11,
@@ -198,17 +198,17 @@
    "me": false
   },
   {
+   "team": "Washington Wizards",
+   "abbr": "WAS",
+   "w": 11,
+   "l": 19,
+   "me": false
+  },
+  {
    "team": "Charlotte Hornets",
    "abbr": "CHA",
    "w": 10,
    "l": 18,
-   "me": false
-  },
-  {
-   "team": "Washington Wizards",
-   "abbr": "WAS",
-   "w": 10,
-   "l": 19,
    "me": false
   },
   {
@@ -507,8 +507,8 @@
    "label": "Gm 29",
    "labelSpoken": "Game 29",
    "date": "Tue, Dec 22",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "127-117"
   },
   {
    "wk": "30",
@@ -517,7 +517,8 @@
    "label": "Gm 30",
    "labelSpoken": "Game 30",
    "date": "Wed, Dec 23",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "31",
@@ -989,31 +990,31 @@
   }
  ],
  "scouting": {
-  "title": "Oklahoma City Thunder",
+  "title": "Atlanta Hawks",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 8:00 PM ET"
+    "Wed, Dec 23 · 7:00 PM ET"
    ],
    [
     "Record",
-    "15-13 · T-9th in the Western Conference"
+    "17-11 · 4th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 120-110 at Hawks"
+    "L 110-120 vs. Thunder"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "113.3 points per game (13th of 30)"
+    "113.7 points per game (12th of 30)"
    ],
    [
     "Defense",
-    "110.7 points allowed per game (11th of 30)"
+    "111.8 points allowed per game (14th of 30)"
    ]
   ],
   "keys": [],
@@ -1026,25 +1027,25 @@
  },
  "teamStats": [
   {
-   "v": "111.0",
+   "v": "111.6",
    "k": "Points per game",
-   "rank": 20,
+   "rank": 19,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3109 points in 28 games"
+   "d": "3236 points in 29 games"
   },
   {
-   "v": "107.3",
+   "v": "107.6",
    "k": "Points allowed per game",
    "rank": 4,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3004 allowed"
+   "d": "3121 allowed"
   },
   {
-   "v": "+105",
+   "v": "+115",
    "k": "Point differential",
    "rank": 7,
    "of": 30,

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "USC",
   "name": "USC Trojans",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "12-1",
+ "record": "13-1",
  "divisionPlace": "T-1st in Big Ten (2-0 conference)",
- "streak": "W5",
+ "streak": "W6",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Western Michigan",
-  "opponentRecord": "9-3",
-  "home": true,
-  "kickoffISO": "2026-12-23T03:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "10:00 PM ET",
-  "venue": "Galen Center",
+  "week": "Game 15",
+  "opponent": "Purdue",
+  "opponentRecord": "8-6",
+  "home": false,
+  "kickoffISO": "2026-12-30T23:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Mackey Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 97-52 vs. Jacksonville",
-     "body": "USC beat Jacksonville 97-52 at home (Sat, Dec 19). That puts them at 12-1, T-1st in Big Ten (2-0 conference).",
+     "tag": "new",
+     "title": "Won 82-62 vs. Western Michigan",
+     "body": "USC beat Western Michigan 82-62 at home (Tue, Dec 22). That puts them at 13-1, T-1st in Big Ten (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Western Michigan",
-     "body": "Game 14: vs. Western Michigan (9-3), Tue, Dec 22 at 10:00 PM ET, Galen Center.",
+     "title": "Up next: at Purdue",
+     "body": "Game 15: at Purdue (8-6), Wed, Dec 30 at 6:00 PM ET, Mackey Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 15 in the AP Top 25",
-     "body": "USC is ranked No. 15 in the latest AP Top 25, at 12-1.",
+     "body": "USC is ranked No. 15 in the latest AP Top 25, at 13-1.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -71,6 +71,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "No. 15 USC Men's Basketball Beats Western Michigan 82-62 in the Non-Conference Finale",
+     "body": "LOS ANGELES — In the final game before the holiday break, the No. 15 USC Men's Basketball team gifted Head Coach Eric Musselman the best start to a season in his three-year USC tenure with an 82-62 win over the Western Michigan Broncos Tuesday night at the Galen Center.",
+     "sources": [
+      {
+       "name": "USC athletics",
+       "url": "https://usctrojans.com/news/2026/12/22/no-15-usc-mens-basketball-beats-western-michigan-82-62-in-the-non-conference-finale"
+      }
+     ],
+     "image": "https://usctrojans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/usc-trojans-mens-basketball-kj-lewis-western-michigan-broncos.jpg",
+     "published": "2026-12-23T06:56:00Z"
+    },
     {
      "tag": "new",
      "kind": "article",
@@ -169,18 +183,18 @@
    "me": false
   },
   {
-   "team": "UCLA Bruins",
-   "abbr": "UCLA",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "USC Trojans",
    "abbr": "USC",
    "w": 2,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "UCLA Bruins",
+   "abbr": "UCLA",
+   "w": 2,
+   "l": 0,
+   "me": false
   },
   {
    "team": "Michigan State Spartans",
@@ -218,15 +232,15 @@
    "me": false
   },
   {
-   "team": "Michigan Wolverines",
-   "abbr": "MICH",
+   "team": "Wisconsin Badgers",
+   "abbr": "WIS",
    "w": 1,
    "l": 1,
    "me": false
   },
   {
-   "team": "Wisconsin Badgers",
-   "abbr": "WIS",
+   "team": "Michigan Wolverines",
+   "abbr": "MICH",
    "w": 1,
    "l": 1,
    "me": false
@@ -253,15 +267,15 @@
    "me": false
   },
   {
-   "team": "Penn State Nittany Lions",
-   "abbr": "PSU",
+   "team": "Minnesota Golden Gophers",
+   "abbr": "MINN",
    "w": 0,
    "l": 2,
    "me": false
   },
   {
-   "team": "Minnesota Golden Gophers",
-   "abbr": "MINN",
+   "team": "Penn State Nittany Lions",
+   "abbr": "PSU",
    "w": 0,
    "l": 2,
    "me": false
@@ -426,8 +440,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "82-62"
   },
   {
    "wk": "15",
@@ -436,7 +450,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -593,31 +608,31 @@
   }
  ],
  "scouting": {
-  "title": "Western Michigan Broncos",
+  "title": "Purdue Boilermakers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 10:00 PM ET · Galen Center"
+    "Wed, Dec 30 · 6:00 PM ET · Mackey Arena"
    ],
    [
     "Record",
-    "9-3 · T-5th in MAC (2-2 conference)"
+    "8-6 · T-6th in Big Ten (1-1 conference)"
    ],
    [
     "Last game",
-    "W 94-50 vs. Great Lakes Christian"
+    "W 108-70 vs. California Baptist"
    ],
    [
     "Streak",
-    "W2"
+    "W4"
    ],
    [
     "Offense",
-    "79.6 points per game (141st of 365)"
+    "76.1 points per game (199th of 365)"
    ],
    [
     "Defense",
-    "63.5 points allowed per game (27th of 365)"
+    "67.5 points allowed per game (75th of 365)"
    ]
   ],
   "keys": [],
@@ -630,29 +645,29 @@
  },
  "teamStats": [
   {
-   "v": "84.6",
+   "v": "84.4",
    "k": "Points per game",
    "rank": 51,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1100 points in 13 games"
+   "d": "1182 points in 14 games"
   },
   {
-   "v": "64.2",
+   "v": "64.1",
    "k": "Points allowed per game",
    "rank": 33,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "835 allowed"
+   "d": "897 allowed"
   },
   {
-   "v": "+265",
+   "v": "+285",
    "k": "Point differential",
-   "rank": 18,
+   "rank": 14,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

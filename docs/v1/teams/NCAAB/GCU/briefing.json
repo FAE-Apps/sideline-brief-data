@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "GCU",
   "name": "Grand Canyon Lopes",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-2",
- "divisionPlace": "2nd in Mountain West by overall record",
- "streak": "L1",
+ "record": "11-2",
+ "divisionPlace": "T-1st in Mountain West by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "UMBC",
-  "opponentRecord": "6-8",
+  "week": "Game 14",
+  "opponent": "Justice College",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-23T01:00:00Z",
-  "dateLabel": "Tue, Dec 22",
+  "kickoffISO": "2026-12-30T01:00:00Z",
+  "dateLabel": "Tue, Dec 29",
   "timeLabel": "8:00 PM ET",
   "venue": "Global Credit Union Arena",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 92-88 vs. Florida",
-     "body": "Grand Canyon lost to No. 8 Florida 92-88 on a neutral site (Fri, Dec 18). That puts them at 10-2, 2nd in Mountain West by overall record.",
+     "tag": "new",
+     "title": "Won 94-54 vs. UMBC",
+     "body": "Grand Canyon beat UMBC 94-54 at home (Tue, Dec 22). That puts them at 11-2, T-1st in Mountain West by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. UMBC",
-     "body": "Game 13: vs. UMBC (6-8), Tue, Dec 22 at 8:00 PM ET, Global Credit Union Arena.",
+     "title": "Up next: vs. Justice College",
+     "body": "Game 14: vs. Justice College, Tue, Dec 29 at 8:00 PM ET, Global Credit Union Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,34 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "40-point rout affirms rise in Lopes play",
+     "body": "With Grand Canyon on the come-up, there was no let down.",
+     "sources": [
+      {
+       "name": "Grand Canyon athletics",
+       "url": "https://gculopes.com/news/2026/12/22/mens-basketball-grand-canyon-40-point-rout-of-umbc-affirms-rise-in-lopes-play"
+      }
+     ],
+     "image": "https://gculopes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/_Z9A1750.jpg",
+     "published": "2026-12-23T05:31:00Z"
+    },
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Rapid recap: GCU 94, UMBC 54",
+     "body": "Grand Canyon recorded its largest blowout victory in five years Tuesday night with a 94-54 victory against UMBC at Global Credit Union Arena.",
+     "sources": [
+      {
+       "name": "Grand Canyon athletics",
+       "url": "https://gculopes.com/news/2026/12/22/mens-basketball-rapid-recap-gcu-umbc"
+      }
+     ],
+     "image": "https://gculopes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/Henley.jpg",
+     "published": "2026-12-23T03:44:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -127,7 +155,7 @@
   {
    "team": "Grand Canyon Lopes",
    "abbr": "GCU",
-   "w": 10,
+   "w": 11,
    "l": 2,
    "me": true
   },
@@ -146,23 +174,16 @@
    "me": false
   },
   {
+   "team": "Hawai'i Rainbow Warriors",
+   "abbr": "HAW",
+   "w": 8,
+   "l": 4,
+   "me": false
+  },
+  {
    "team": "UTEP Miners",
    "abbr": "UTEP",
    "w": 8,
-   "l": 4,
-   "me": false
-  },
-  {
-   "team": "UC Davis Aggies",
-   "abbr": "UCD",
-   "w": 8,
-   "l": 4,
-   "me": false
-  },
-  {
-   "team": "Hawai'i Rainbow Warriors",
-   "abbr": "HAW",
-   "w": 7,
    "l": 4,
    "me": false
   },
@@ -174,16 +195,23 @@
    "me": false
   },
   {
+   "team": "UC Davis Aggies",
+   "abbr": "UCD",
+   "w": 8,
+   "l": 5,
+   "me": false
+  },
+  {
    "team": "San José State Spartans",
    "abbr": "SJSU",
-   "w": 7,
+   "w": 8,
    "l": 5,
    "me": false
   },
   {
    "team": "UNLV Rebels",
    "abbr": "UNLV",
-   "w": 6,
+   "w": 7,
    "l": 6,
    "me": false
   }
@@ -316,8 +344,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "94-54"
   },
   {
    "wk": "14",
@@ -326,7 +354,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -480,67 +509,32 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": {
-  "title": "UMBC Retrievers",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 22 · 8:00 PM ET · Global Credit Union Arena"
-   ],
-   [
-    "Record",
-    "6-8 · T-3rd in Am. East by overall record"
-   ],
-   [
-    "Last game",
-    "L 51-62 at Wagner"
-   ],
-   [
-    "Streak",
-    "L2"
-   ],
-   [
-    "Offense",
-    "65.2 points per game (340th of 365)"
-   ],
-   [
-    "Defense",
-    "71.5 points allowed per game (165th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "86.1",
+   "v": "86.7",
    "k": "Points per game",
-   "rank": 42,
+   "rank": 36,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1033 points in 12 games"
+   "d": "1127 points in 13 games"
   },
   {
-   "v": "74.5",
+   "v": "72.9",
    "k": "Points allowed per game",
-   "rank": 237,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "894 allowed"
-  },
-  {
-   "v": "+139",
-   "k": "Point differential",
-   "rank": 108,
+   "rank": 199,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "948 allowed"
+  },
+  {
+   "v": "+179",
+   "k": "Point differential",
+   "rank": 69,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

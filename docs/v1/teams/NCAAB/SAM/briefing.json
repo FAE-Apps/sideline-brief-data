@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "SAM",
   "name": "Samford Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-5",
- "divisionPlace": "T-8th in SoCon (0-2 conference)",
- "streak": "L1",
+ "record": "8-5",
+ "divisionPlace": "T-7th in SoCon (1-2 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Chattanooga",
+  "week": "Game 14",
+  "opponent": "Alabama",
   "opponentRecord": "8-5",
   "home": false,
-  "kickoffISO": "2026-12-23T00:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "7:00 PM ET",
-  "venue": "McKenzie Arena",
+  "kickoffISO": "2026-12-30T03:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "10:00 PM ET",
+  "venue": "Coleman Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 74-72 vs. Wofford",
-     "body": "Samford lost to Wofford 74-72 at home (Sat, Dec 19). That puts them at 7-5, T-8th in SoCon (0-2 conference).",
+     "tag": "new",
+     "title": "Won 78-74 at Chattanooga",
+     "body": "Samford beat Chattanooga 78-74 on the road (Tue, Dec 22). That puts them at 8-5, T-7th in SoCon (1-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Chattanooga",
-     "body": "Game 13: at Chattanooga (8-5), Tue, Dec 22 at 7:00 PM ET, McKenzie Arena.",
+     "title": "Up next: at Alabama",
+     "body": "Game 14: at Alabama (8-5), Tue, Dec 29 at 10:00 PM ET, Coleman Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Bulldogs Secure First SoCon Victory with 78-74 win at Chattanooga",
+     "body": "CHATTANOOGA, Tenn. – The Samford men's basketball team earned its first Southern Conference victory of the season, defeating Chattanooga 78-74 inside of McKenzie Arena on Tuesday evening.",
+     "sources": [
+      {
+       "name": "Samford athletics",
+       "url": "https://samfordsports.com/news/2026/12/22/mens-basketball-bulldogs-secure-first-socon-victory-with-78-74-win-at-chattanooga"
+      }
+     ],
+     "image": "https://samfordsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/PRE_CHATT-12.jpg",
+     "published": "2026-12-23T03:27:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -104,36 +118,36 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Furman Paladins",
-   "abbr": "FUR",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Tennessee Tech Golden Eagles",
    "abbr": "TNTC",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
   {
    "team": "East Tennessee State Buccaneers",
    "abbr": "ETSU",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
   {
-   "team": "Mercer Bears",
-   "abbr": "MER",
+   "team": "Furman Paladins",
+   "abbr": "FUR",
    "w": 2,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Western Carolina Catamounts",
    "abbr": "WCU",
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Mercer Bears",
+   "abbr": "MER",
    "w": 2,
    "l": 1,
    "me": false
@@ -146,6 +160,13 @@
    "me": false
   },
   {
+   "team": "Samford Bulldogs",
+   "abbr": "SAM",
+   "w": 1,
+   "l": 2,
+   "me": true
+  },
+  {
    "team": "Wofford Terriers",
    "abbr": "WOF",
    "w": 1,
@@ -156,15 +177,8 @@
    "team": "Chattanooga Mocs",
    "abbr": "UTC",
    "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Samford Bulldogs",
-   "abbr": "SAM",
-   "w": 0,
    "l": 2,
-   "me": true
+   "me": false
   },
   {
    "team": "The Citadel Bulldogs",
@@ -309,8 +323,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "78-74"
   },
   {
    "wk": "14",
@@ -319,7 +333,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -473,19 +488,19 @@
   }
  ],
  "scouting": {
-  "title": "Chattanooga Mocs",
+  "title": "Alabama Crimson Tide",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 7:00 PM ET · McKenzie Arena"
+    "Tue, Dec 29 · 10:00 PM ET · Coleman Coliseum"
    ],
    [
     "Record",
-    "8-5 · T-8th in SoCon (0-1 conference)"
+    "8-5 · T-14th in SEC by overall record"
    ],
    [
     "Last game",
-    "L 73-79 vs. Mercer"
+    "L 69-76 vs. Iowa"
    ],
    [
     "Streak",
@@ -493,11 +508,11 @@
    ],
    [
     "Offense",
-    "82.9 points per game (76th of 365)"
+    "88.6 points per game (20th of 365)"
    ],
    [
     "Defense",
-    "70.5 points allowed per game (141st of 365)"
+    "82.8 points allowed per game (347th of 365)"
    ]
   ],
   "keys": [],
@@ -510,27 +525,27 @@
  },
  "teamStats": [
   {
-   "v": "82.2",
+   "v": "81.9",
    "k": "Points per game",
-   "rank": 92,
+   "rank": 98,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "987 points in 12 games"
+   "d": "1065 points in 13 games"
   },
   {
-   "v": "75.8",
+   "v": "75.7",
    "k": "Points allowed per game",
-   "rank": 258,
+   "rank": 255,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "910 allowed"
+   "d": "984 allowed"
   },
   {
-   "v": "+77",
+   "v": "+81",
    "k": "Point differential",
-   "rank": 175,
+   "rank": 173,
    "of": 365,
    "tie": false,
    "lowIsGood": false

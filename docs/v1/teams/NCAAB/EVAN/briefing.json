@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "EVAN",
   "name": "Evansville Purple Aces",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-5",
- "divisionPlace": "T-8th in MVC (0-1 conference)",
- "streak": "L1",
+ "record": "7-6",
+ "divisionPlace": "T-9th in MVC (0-2 conference)",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Valparaiso",
-  "opponentRecord": "8-4",
-  "home": false,
-  "kickoffISO": "2026-12-23T02:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "9:00 PM ET",
-  "venue": "Athletics-Recreation Center",
+  "week": "Game 14",
+  "opponent": "Illinois State",
+  "opponentRecord": "8-6",
+  "home": true,
+  "kickoffISO": "2026-12-30T01:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Ford Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 79-74 vs. Drake",
-     "body": "Evansville lost to Drake 79-74 at home (Tue, Dec 15). That puts them at 7-5, T-8th in MVC (0-1 conference).",
+     "tag": "new",
+     "title": "Lost 82-75 at Valparaiso",
+     "body": "Evansville lost to Valparaiso 82-75 on the road (Tue, Dec 22). That puts them at 7-6, T-9th in MVC (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Valparaiso",
-     "body": "Game 13: at Valparaiso (8-4), Tue, Dec 22 at 9:00 PM ET, Athletics-Recreation Center.",
+     "title": "Up next: vs. Illinois State",
+     "body": "Game 14: vs. Illinois State (8-6), Tue, Dec 29 at 8:00 PM ET, Ford Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Second-half rally lifts Beacons past Aces",
+     "body": "Bryce Quinet led the University of Evansville men's basketball team with 22 points, but it was a 28-point effort by JT Pettigrew that helped Valparaiso take an 82-75 win over the Purple Aces on Tuesday at the ARC.",
+     "sources": [
+      {
+       "name": "Evansville athletics",
+       "url": "https://gopurpleaces.com/news/2026/12/22/mens-basketball-second-half-rally-lifts-beacons-past-aces.aspx"
+      }
+     ],
+     "image": "https://gopurpleaces.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/Bryce.png",
+     "published": "2026-12-23T04:40:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://gopurpleaces.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/UE_MVC_Player_of_the_Week_Web.png",
      "published": "2026-12-07T22:04:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men’s basketball takes 79-65 win over Western Kentucky",
-     "body": "Bryce Quinet led four double digit scores with 20 points to pace the University of Evansville men's basketball team to a 79-65 win over Western Kentucky on Saturday afternoon inside the Ford Center.",
-     "sources": [
-      {
-       "name": "Evansville athletics",
-       "url": "https://gopurpleaces.com/news/2026/12/5/mens-basketball-mens-basketball-takes-79-65-win-over-western-kentucky.aspx"
-      }
-     ],
-     "image": "https://gopurpleaces.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/0.jpg",
-     "published": "2026-12-05T21:57:00Z"
     }
    ]
   }
@@ -188,17 +188,17 @@
    "me": false
   },
   {
-   "team": "Southern Illinois Salukis",
-   "abbr": "SIU",
-   "w": 1,
+   "team": "Drake Bulldogs",
+   "abbr": "DRKE",
+   "w": 2,
    "l": 0,
    "me": false
   },
   {
-   "team": "Drake Bulldogs",
-   "abbr": "DRKE",
+   "team": "Valparaiso Beacons",
+   "abbr": "VAL",
    "w": 1,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -216,6 +216,13 @@
    "me": false
   },
   {
+   "team": "Southern Illinois Salukis",
+   "abbr": "SIU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Northern Iowa Panthers",
    "abbr": "UNI",
    "w": 1,
@@ -223,17 +230,10 @@
    "me": false
   },
   {
-   "team": "Valparaiso Beacons",
-   "abbr": "VAL",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Evansville Purple Aces",
    "abbr": "EVAN",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": true
   },
   {
@@ -379,8 +379,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "75-82"
   },
   {
    "wk": "14",
@@ -389,7 +389,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -532,31 +533,31 @@
   }
  ],
  "scouting": {
-  "title": "Valparaiso Beacons",
+  "title": "Illinois State Redbirds",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 9:00 PM ET · Athletics-Recreation Center"
+    "Tue, Dec 29 · 8:00 PM ET · Ford Center"
    ],
    [
     "Record",
-    "8-4 · T-8th in MVC (0-1 conference)"
+    "8-6 · T-4th in MVC (1-1 conference)"
    ],
    [
     "Last game",
-    "W 74-70 vs. SIU Edwardsville"
+    "W 75-67 vs. Belmont"
    ],
    [
     "Streak",
-    "W3"
+    "W1"
    ],
    [
     "Offense",
-    "81.8 points per game (107th of 365)"
+    "81.9 points per game (99th of 365)"
    ],
    [
     "Defense",
-    "69.6 points allowed per game (112th of 365)"
+    "70.6 points allowed per game (141st of 365)"
    ]
   ],
   "keys": [],
@@ -569,27 +570,27 @@
  },
  "teamStats": [
   {
-   "v": "77.6",
+   "v": "77.4",
    "k": "Points per game",
-   "rank": 173,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "931 points in 12 games"
-  },
-  {
-   "v": "73.7",
-   "k": "Points allowed per game",
-   "rank": 216,
+   "rank": 177,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "884 allowed"
+   "lowIsGood": false,
+   "d": "1006 points in 13 games"
   },
   {
-   "v": "+47",
+   "v": "74.3",
+   "k": "Points allowed per game",
+   "rank": 231,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "966 allowed"
+  },
+  {
+   "v": "+40",
    "k": "Point differential",
-   "rank": 203,
+   "rank": 214,
    "of": 365,
    "tie": true,
    "lowIsGood": false

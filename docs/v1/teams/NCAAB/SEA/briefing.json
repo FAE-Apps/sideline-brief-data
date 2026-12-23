@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "SEA",
   "name": "Seattle U Redhawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-3",
+ "record": "11-3",
  "divisionPlace": "1st in WCC by overall record",
- "streak": "W5",
+ "streak": "W6",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "UC Davis",
-  "opponentRecord": "8-4",
-  "home": true,
-  "kickoffISO": "2026-12-23T03:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "10:00 PM ET",
-  "venue": "Redhawk Center",
+  "week": "Game 15",
+  "opponent": "No. 1 Illinois",
+  "opponentRecord": "11-1",
+  "home": false,
+  "kickoffISO": "2026-12-30T00:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "7:00 PM ET",
+  "venue": "State Farm Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 78-48 vs. Washington State",
-     "body": "Seattle U beat Washington State 78-48 on a neutral site (Sat, Dec 19). That puts them at 10-3, 1st in WCC by overall record.",
+     "tag": "new",
+     "title": "Won 85-71 vs. UC Davis",
+     "body": "Seattle U beat UC Davis 85-71 at home (Tue, Dec 22). That puts them at 11-3, 1st in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. UC Davis",
-     "body": "Game 14: vs. UC Davis (8-4), Tue, Dec 22 at 10:00 PM ET, Redhawk Center.",
+     "title": "Up next: at Illinois",
+     "body": "Game 15: at No. 1 Illinois (11-1), Tue, Dec 29 at 7:00 PM ET, State Farm Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -59,21 +59,21 @@
   {
    "team": "Seattle U Redhawks",
    "abbr": "SEA",
-   "w": 10,
+   "w": 11,
    "l": 3,
    "me": true
   },
   {
-   "team": "Pepperdine Waves",
-   "abbr": "PEPP",
+   "team": "Saint Mary's Gaels",
+   "abbr": "SMC",
    "w": 11,
    "l": 4,
    "me": false
   },
   {
-   "team": "Saint Mary's Gaels",
-   "abbr": "SMC",
-   "w": 10,
+   "team": "Pepperdine Waves",
+   "abbr": "PEPP",
+   "w": 11,
    "l": 4,
    "me": false
   },
@@ -87,7 +87,7 @@
   {
    "team": "Pacific Tigers",
    "abbr": "PAC",
-   "w": 9,
+   "w": 10,
    "l": 5,
    "me": false
   },
@@ -265,8 +265,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "85-71"
   },
   {
    "wk": "15",
@@ -275,7 +275,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -410,31 +411,35 @@
   }
  ],
  "scouting": {
-  "title": "UC Davis Aggies",
+  "title": "Illinois Fighting Illini",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 10:00 PM ET · Redhawk Center"
+    "Tue, Dec 29 · 7:00 PM ET · State Farm Center"
    ],
    [
     "Record",
-    "8-4 · T-5th in Mountain West by overall record"
+    "11-1 · T-1st in Big Ten (2-0 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 1 in the AP Top 25"
    ],
    [
     "Last game",
-    "W 83-58 vs. Idaho State"
+    "W 103-91 vs. Missouri"
    ],
    [
     "Streak",
-    "W3"
+    "W9"
    ],
    [
     "Offense",
-    "73.8 points per game (250th of 365)"
+    "106.6 points per game (1st of 365)"
    ],
    [
     "Defense",
-    "68.5 points allowed per game (94th of 365)"
+    "72.8 points allowed per game (196th of 365)"
    ]
   ],
   "keys": [],
@@ -447,29 +452,29 @@
  },
  "teamStats": [
   {
-   "v": "78.7",
+   "v": "79.1",
    "k": "Points per game",
-   "rank": 155,
+   "rank": 144,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "1023 points in 13 games"
+   "d": "1108 points in 14 games"
   },
   {
-   "v": "62.4",
+   "v": "63.0",
    "k": "Points allowed per game",
-   "rank": 15,
+   "rank": 23,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "811 allowed"
+   "d": "882 allowed"
   },
   {
-   "v": "+212",
+   "v": "+226",
    "k": "Point differential",
-   "rank": 41,
+   "rank": 38,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

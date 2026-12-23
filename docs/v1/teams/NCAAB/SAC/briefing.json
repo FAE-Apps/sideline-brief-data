@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "SAC",
   "name": "Sacramento State Hornets",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-7",
+ "record": "3-8",
  "divisionPlace": "T-9th in Big West (0-2 conference)",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 11",
-  "opponent": "Pacific",
-  "opponentRecord": "9-5",
+  "week": "Game 12",
+  "opponent": "Cal State Northridge",
+  "opponentRecord": "7-5",
   "home": true,
-  "kickoffISO": "2026-12-23T03:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "10:00 PM ET",
+  "kickoffISO": "2026-12-31T21:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "4:00 PM ET",
   "venue": "The Well",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 88-68 at Fresno State",
-     "body": "Sacramento State beat Fresno State 88-68 on the road (Sat, Dec 19). That puts them at 3-7, T-9th in Big West (0-2 conference).",
+     "tag": "new",
+     "title": "Lost 83-75 vs. Pacific",
+     "body": "Sacramento State lost to Pacific 83-75 at home (Tue, Dec 22). That puts them at 3-8, T-9th in Big West (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Pacific",
-     "body": "Game 11: vs. Pacific (9-5), Tue, Dec 22 at 10:00 PM ET, The Well.",
+     "title": "Up next: vs. Cal State Northridge",
+     "body": "Game 12: vs. Cal State Northridge (7-5), Thu, Dec 31 at 4:00 PM ET, The Well.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "MEN’S BASKETBALL DROPS FINAL NON-CONFERENCE GAME TO PACIFIC",
+     "body": "Pacific owned the glass, outrebounding the Hornets, 53-31, on the way to an 83-75 victory over Sacramento State on Tuesday evening at Hornet Pavilion.",
+     "sources": [
+      {
+       "name": "Sacramento State athletics",
+       "url": "https://hornetsports.com/news/2026/12/22/mens-basketball-mens-basketball-drops-final-non-conference-game-to-pacific.aspx"
+      }
+     ],
+     "image": "https://hornetsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/26_Ciana_vs_PAC.jpg",
+     "published": "2026-12-23T06:21:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -310,8 +324,8 @@
    "label": "Gm 11",
    "labelSpoken": "Game 11",
    "date": "Tue, Dec 22",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "75-83"
   },
   {
    "wk": "12",
@@ -320,7 +334,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Thu, Dec 31",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "13",
@@ -494,31 +509,31 @@
   }
  ],
  "scouting": {
-  "title": "Pacific Tigers",
+  "title": "Cal State Northridge Matadors",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 10:00 PM ET · The Well"
+    "Thu, Dec 31 · 4:00 PM ET · The Well"
    ],
    [
     "Record",
-    "9-5 · T-5th in WCC by overall record"
+    "7-5 · T-1st in Big West (2-0 conference)"
    ],
    [
     "Last game",
-    "W 88-83 vs. Southern"
+    "W 90-74 vs. North Dakota State"
    ],
    [
     "Streak",
-    "W1"
+    "W3"
    ],
    [
     "Offense",
-    "73.6 points per game (253rd of 365)"
+    "88.7 points per game (19th of 365)"
    ],
    [
     "Defense",
-    "62.5 points allowed per game (18th of 365)"
+    "80.6 points allowed per game (331st of 365)"
    ]
   ],
   "keys": [],
@@ -531,29 +546,29 @@
  },
  "teamStats": [
   {
-   "v": "77.0",
+   "v": "76.8",
    "k": "Points per game",
-   "rank": 187,
+   "rank": 191,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "770 points in 10 games"
+   "d": "845 points in 11 games"
   },
   {
-   "v": "76.3",
+   "v": "76.9",
    "k": "Points allowed per game",
-   "rank": 271,
+   "rank": 280,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "763 allowed"
+   "d": "846 allowed"
   },
   {
-   "v": "+7",
+   "v": "-1",
    "k": "Point differential",
-   "rank": 247,
+   "rank": 251,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

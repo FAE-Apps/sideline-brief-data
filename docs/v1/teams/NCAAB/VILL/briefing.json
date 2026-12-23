@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "VILL",
   "name": "Villanova Wildcats",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-4",
- "divisionPlace": "T-6th in Big East (0-1 conference)",
- "streak": "L1",
+ "record": "9-4",
+ "divisionPlace": "T-4th in Big East (1-1 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Providence",
-  "opponentRecord": "8-5",
+  "week": "Game 14",
+  "opponent": "Fairleigh Dickinson",
+  "opponentRecord": "8-6",
   "home": true,
-  "kickoffISO": "2026-12-22T23:30:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "6:30 PM ET",
+  "kickoffISO": "2026-12-30T00:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "7:00 PM ET",
   "venue": "Finneran Pavilion",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 86-77 at Creighton",
-     "body": "Villanova lost to Creighton 86-77 on the road (Sat, Dec 19). That puts them at 8-4, T-6th in Big East (0-1 conference).",
+     "tag": "new",
+     "title": "Won 73-64 vs. Providence",
+     "body": "Villanova beat Providence 73-64 at home (Tue, Dec 22). That puts them at 9-4, T-4th in Big East (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Providence",
-     "body": "Game 13: vs. Providence (8-5), Tue, Dec 22 at 6:30 PM ET, Finneran Pavilion.",
+     "title": "Up next: vs. Fairleigh Dickinson",
+     "body": "Game 14: vs. Fairleigh Dickinson (8-6), Tue, Dec 29 at 7:00 PM ET, Finneran Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Wildcats Clamp Down on Providence in 73-64 Win",
+     "body": "Villanova used a burst early in the second half to cement its lead",
+     "sources": [
+      {
+       "name": "Villanova athletics",
+       "url": "https://villanova.com/news/2026/12/22/mens-basketball-wildcats-clamp-down-on-providence-in-73-64-win.aspx"
+      }
+     ],
+     "image": "https://villanova.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/Z92_6105.JPG",
+     "published": "2026-12-23T03:03:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -132,13 +146,6 @@
    "me": false
   },
   {
-   "team": "Creighton Bluejays",
-   "abbr": "CREI",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Marquette Golden Eagles",
    "abbr": "MARQ",
    "w": 1,
@@ -146,10 +153,31 @@
    "me": false
   },
   {
+   "team": "Xavier Musketeers",
+   "abbr": "XAV",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Creighton Bluejays",
+   "abbr": "CREI",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Villanova Wildcats",
+   "abbr": "VILL",
+   "w": 1,
+   "l": 1,
+   "me": true
+  },
+  {
    "team": "Providence Friars",
    "abbr": "PROV",
    "w": 1,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -160,8 +188,8 @@
    "me": false
   },
   {
-   "team": "Xavier Musketeers",
-   "abbr": "XAV",
+   "team": "DePaul Blue Demons",
+   "abbr": "DEP",
    "w": 0,
    "l": 1,
    "me": false
@@ -171,20 +199,6 @@
    "abbr": "CONN",
    "w": 0,
    "l": 0,
-   "me": false
-  },
-  {
-   "team": "Villanova Wildcats",
-   "abbr": "VILL",
-   "w": 0,
-   "l": 1,
-   "me": true
-  },
-  {
-   "team": "DePaul Blue Demons",
-   "abbr": "DEP",
-   "w": 0,
-   "l": 1,
    "me": false
   },
   {
@@ -323,8 +337,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "73-64"
   },
   {
    "wk": "14",
@@ -333,7 +347,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -497,31 +512,31 @@
   }
  ],
  "scouting": {
-  "title": "Providence Friars",
+  "title": "Fairleigh Dickinson Knights",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 6:30 PM ET · Finneran Pavilion"
+    "Tue, Dec 29 · 7:00 PM ET · Finneran Pavilion"
    ],
    [
     "Record",
-    "8-5 · T-1st in Big East (1-0 conference)"
+    "8-6 · 1st in NEC by overall record"
    ],
    [
     "Last game",
-    "L 60-80 vs. Syracuse"
+    "L 61-92 at Indiana"
    ],
    [
     "Streak",
-    "L1"
+    "L2"
    ],
    [
     "Offense",
-    "74.9 points per game (226th of 365)"
+    "72.8 points per game (268th of 365)"
    ],
    [
     "Defense",
-    "66.4 points allowed per game (59th of 365)"
+    "76.4 points allowed per game (270th of 365)"
    ]
   ],
   "keys": [],
@@ -534,27 +549,27 @@
  },
  "teamStats": [
   {
-   "v": "74.9",
+   "v": "74.8",
    "k": "Points per game",
-   "rank": 227,
+   "rank": 225,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "899 points in 12 games"
+   "d": "972 points in 13 games"
   },
   {
-   "v": "67.8",
+   "v": "67.5",
    "k": "Points allowed per game",
-   "rank": 85,
+   "rank": 78,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "814 allowed"
+   "d": "878 allowed"
   },
   {
-   "v": "+85",
+   "v": "+94",
    "k": "Point differential",
-   "rank": 166,
+   "rank": 155,
    "of": 365,
    "tie": true,
    "lowIsGood": false

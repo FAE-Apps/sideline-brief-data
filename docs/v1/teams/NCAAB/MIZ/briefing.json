@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "MIZ",
   "name": "Missouri Tigers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
+ "record": "8-6",
  "divisionPlace": "16th in SEC by overall record",
- "streak": "L5",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Chicago State",
-  "opponentRecord": "4-10",
-  "home": true,
-  "kickoffISO": "2026-12-23T01:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Mizzou Arena",
+  "week": "Game 15",
+  "opponent": "Arkansas",
+  "opponentRecord": "9-4",
+  "home": false,
+  "kickoffISO": "2027-01-02T21:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Bud Walton Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 103-91 vs. Illinois",
-     "body": "Missouri lost to No. 1 Illinois 103-91 on a neutral site (Sun, Dec 20). That puts them at 7-6, 16th in SEC by overall record.",
+     "tag": "new",
+     "title": "Won 71-48 vs. Chicago State",
+     "body": "Missouri beat Chicago State 71-48 at home (Tue, Dec 22). That puts them at 8-6, 16th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Chicago State",
-     "body": "Game 14: vs. Chicago State (4-10), Tue, Dec 22 at 8:00 PM ET, Mizzou Arena.",
+     "title": "Up next: at Arkansas",
+     "body": "Game 15: at Arkansas (9-4), Sat, Jan 2 at 4:00 PM ET, Bud Walton Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -127,6 +127,13 @@
    "me": false
   },
   {
+   "team": "Auburn Tigers",
+   "abbr": "AUB",
+   "w": 9,
+   "l": 4,
+   "me": false
+  },
+  {
    "team": "Mississippi State Bulldogs",
    "abbr": "MSST",
    "w": 9,
@@ -134,23 +141,9 @@
    "me": false
   },
   {
-   "team": "Auburn Tigers",
-   "abbr": "AUB",
-   "w": 8,
-   "l": 4,
-   "me": false
-  },
-  {
-   "team": "Oklahoma Sooners",
-   "abbr": "OU",
-   "w": 8,
-   "l": 4,
-   "me": false
-  },
-  {
    "team": "Arkansas Razorbacks",
    "abbr": "ARK",
-   "w": 8,
+   "w": 9,
    "l": 4,
    "me": false
   },
@@ -162,9 +155,16 @@
    "me": false
   },
   {
+   "team": "Oklahoma Sooners",
+   "abbr": "OU",
+   "w": 8,
+   "l": 5,
+   "me": false
+  },
+  {
    "team": "Missouri Tigers",
    "abbr": "MIZ",
-   "w": 7,
+   "w": 8,
    "l": 6,
    "me": true
   }
@@ -307,8 +307,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "71-48"
   },
   {
    "wk": "15",
@@ -317,7 +317,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -474,31 +475,31 @@
   }
  ],
  "scouting": {
-  "title": "Chicago State Cougars",
+  "title": "Arkansas Razorbacks",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 8:00 PM ET · Mizzou Arena"
+    "Sat, Jan 2 · 4:00 PM ET · Bud Walton Arena"
    ],
    [
     "Record",
-    "4-10 · 7th in NEC by overall record"
+    "9-4 · T-11th in SEC by overall record"
    ],
    [
     "Last game",
-    "L 53-71 at South Dakota"
+    "W 88-57 vs. Central Michigan"
    ],
    [
     "Streak",
-    "L2"
+    "W1"
    ],
    [
     "Offense",
-    "61.9 points per game (357th of 365)"
+    "83.3 points per game (71st of 365)"
    ],
    [
     "Defense",
-    "77.2 points allowed per game (290th of 365)"
+    "68.8 points allowed per game (97th of 365)"
    ]
   ],
   "keys": [],
@@ -511,27 +512,27 @@
  },
  "teamStats": [
   {
-   "v": "82.8",
+   "v": "81.9",
    "k": "Points per game",
-   "rank": 80,
+   "rank": 96,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "1076 points in 13 games"
+   "d": "1147 points in 14 games"
   },
   {
-   "v": "72.6",
+   "v": "70.9",
    "k": "Points allowed per game",
-   "rank": 191,
+   "rank": 148,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "944 allowed"
+   "d": "992 allowed"
   },
   {
-   "v": "+132",
+   "v": "+155",
    "k": "Point differential",
-   "rank": 114,
+   "rank": 96,
    "of": 365,
    "tie": true,
    "lowIsGood": false

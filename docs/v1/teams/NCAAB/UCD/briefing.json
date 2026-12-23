@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "UCD",
   "name": "UC Davis Aggies",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-4",
- "divisionPlace": "T-5th in Mountain West by overall record",
- "streak": "W3",
+ "record": "8-5",
+ "divisionPlace": "T-7th in Mountain West by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Seattle U",
-  "opponentRecord": "10-3",
-  "home": false,
-  "kickoffISO": "2026-12-23T03:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "10:00 PM ET",
-  "venue": "Redhawk Center",
+  "week": "Game 14",
+  "opponent": "Pacific Union",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-29T02:00:00Z",
+  "dateLabel": "Mon, Dec 28",
+  "timeLabel": "9:00 PM ET",
+  "venue": "University Credit Union Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 83-58 vs. Idaho State",
-     "body": "UC Davis beat Idaho State 83-58 at home (Thu, Dec 17). That puts them at 8-4, T-5th in Mountain West by overall record.",
+     "tag": "new",
+     "title": "Lost 85-71 at Seattle U",
+     "body": "UC Davis lost to Seattle U 85-71 on the road (Tue, Dec 22). That puts them at 8-5, T-7th in Mountain West by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Seattle U",
-     "body": "Game 13: at Seattle U (10-3), Tue, Dec 22 at 10:00 PM ET, Redhawk Center.",
+     "title": "Up next: vs. Pacific Union",
+     "body": "Game 14: vs. Pacific Union, Mon, Dec 28 at 9:00 PM ET, University Credit Union Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Aggies Fall at Seattle U, 85-71",
+     "body": "SEATTLE — Brayden Fagbemi scored 20 points and Jalen Stokes added 17, but UC Davis fell to Seattle U 85-71 on Tuesday night at the Redhawk Center in its final game before the holiday break.",
+     "sources": [
+      {
+       "name": "UC Davis athletics",
+       "url": "https://ucdavisaggies.com/news/2026/12/22/mens-basketball-aggies-fall-at-seattle-u-85-71.aspx"
+      }
+     ],
+     "image": "https://ucdavisaggies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/DSC00256.jpg",
+     "published": "2026-12-23T05:56:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -113,7 +127,7 @@
   {
    "team": "Grand Canyon Lopes",
    "abbr": "GCU",
-   "w": 10,
+   "w": 11,
    "l": 2,
    "me": false
   },
@@ -132,23 +146,16 @@
    "me": false
   },
   {
-   "team": "UTEP Miners",
-   "abbr": "UTEP",
+   "team": "Hawai'i Rainbow Warriors",
+   "abbr": "HAW",
    "w": 8,
    "l": 4,
    "me": false
   },
   {
-   "team": "UC Davis Aggies",
-   "abbr": "UCD",
+   "team": "UTEP Miners",
+   "abbr": "UTEP",
    "w": 8,
-   "l": 4,
-   "me": true
-  },
-  {
-   "team": "Hawai'i Rainbow Warriors",
-   "abbr": "HAW",
-   "w": 7,
    "l": 4,
    "me": false
   },
@@ -160,16 +167,23 @@
    "me": false
   },
   {
+   "team": "UC Davis Aggies",
+   "abbr": "UCD",
+   "w": 8,
+   "l": 5,
+   "me": true
+  },
+  {
    "team": "San José State Spartans",
    "abbr": "SJSU",
-   "w": 7,
+   "w": 8,
    "l": 5,
    "me": false
   },
   {
    "team": "UNLV Rebels",
    "abbr": "UNLV",
-   "w": 6,
+   "w": 7,
    "l": 6,
    "me": false
   }
@@ -302,8 +316,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "71-85"
   },
   {
    "wk": "14",
@@ -312,7 +326,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 28",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -465,67 +480,32 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": {
-  "title": "Seattle U Redhawks",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 22 · 10:00 PM ET · Redhawk Center"
-   ],
-   [
-    "Record",
-    "10-3 · 1st in WCC by overall record"
-   ],
-   [
-    "Last game",
-    "W 78-48 vs. Washington State"
-   ],
-   [
-    "Streak",
-    "W5"
-   ],
-   [
-    "Offense",
-    "78.7 points per game (155th of 365)"
-   ],
-   [
-    "Defense",
-    "62.4 points allowed per game (15th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "73.8",
+   "v": "73.5",
    "k": "Points per game",
-   "rank": 250,
+   "rank": 256,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "885 points in 12 games"
+   "d": "956 points in 13 games"
   },
   {
-   "v": "68.5",
+   "v": "69.8",
    "k": "Points allowed per game",
-   "rank": 94,
+   "rank": 118,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "822 allowed"
+   "d": "907 allowed"
   },
   {
-   "v": "+63",
+   "v": "+49",
    "k": "Point differential",
-   "rank": 190,
+   "rank": 202,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

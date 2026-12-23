@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "CMU",
   "name": "Central Michigan Chippewas",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-7",
+ "record": "4-8",
  "divisionPlace": "12th in MAC (0-4 conference)",
- "streak": "L7",
+ "streak": "L8",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Arkansas",
-  "opponentRecord": "8-4",
-  "home": false,
-  "kickoffISO": "2026-12-23T00:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Bud Walton Arena",
+  "week": "Game 13",
+  "opponent": "Michigan-Dearborn",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-29T20:30:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "3:30 PM ET",
+  "venue": "McGuirk Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 67-44 at Eastern Michigan",
-     "body": "Central Michigan lost to Eastern Michigan 67-44 on the road (Sat, Dec 12). That puts them at 4-7, 12th in MAC (0-4 conference).",
+     "tag": "new",
+     "title": "Lost 88-57 at Arkansas",
+     "body": "Central Michigan lost to Arkansas 88-57 on the road (Tue, Dec 22). That puts them at 4-8, 12th in MAC (0-4 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Arkansas",
-     "body": "Game 12: at Arkansas (8-4), Tue, Dec 22 at 7:00 PM ET, Bud Walton Arena.",
+     "title": "Up next: vs. Michigan-Dearborn",
+     "body": "Game 13: vs. Michigan-Dearborn, Tue, Dec 29 at 3:30 PM ET, McGuirk Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men's Basketball Falls at Arkansas",
+     "body": "FAYETTEVILLE, Ark. – Arkansas flexed its size and athleticism on Tuesday in handing Central Michigan an 88-57 men's basketball loss at the Razorbacks' Bud Walton Arena.",
+     "sources": [
+      {
+       "name": "Central Michigan athletics",
+       "url": "https://cmuchippewas.com/news/2026/12/22/mens-basketball-falls-at-arkansas"
+      }
+     ],
+     "image": "https://cmuchippewas.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/7/hackett_jayden_fb09_BPG__2_.jpg",
+     "published": "2026-12-23T02:34:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://cmuchippewas.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/brooks_phat_mbb09_JNR06455.jpg",
      "published": "2026-12-07T20:54:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Ohio Outshoots Chippewas 91-77",
-     "body": "MOUNT PLEASANT, Mich.—Ohio built a nine-point halftime lead and held off Central Michigan the rest of the way for a 91-77 men's basketball win Saturday afternoon at McGuirk Arena. With the loss, Central Michigan drops to 4-5 overall and 0-2 in the MAC, while Ohio improves to 5-3 overall and 1-1 in the MAC.",
-     "sources": [
-      {
-       "name": "Central Michigan athletics",
-       "url": "https://cmuchippewas.com/news/2026/12/5/mens-basketball-ohio-outshoots-chippewas-91-77"
-      }
-     ],
-     "image": "https://cmuchippewas.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/brooks_phatphat_mbb09_6638.jpg",
-     "published": "2026-12-05T23:22:00Z"
     }
    ]
   }
@@ -376,8 +376,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 22",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "57-88"
   },
   {
    "wk": "13",
@@ -386,7 +386,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 29",
-   "time": "3:30 PM ET"
+   "time": "3:30 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -540,67 +541,32 @@
    "date": "Fri, Mar 5"
   }
  ],
- "scouting": {
-  "title": "Arkansas Razorbacks",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 22 · 7:00 PM ET · Bud Walton Arena"
-   ],
-   [
-    "Record",
-    "8-4 · T-12th in SEC by overall record"
-   ],
-   [
-    "Last game",
-    "L 72-81 vs. Arizona"
-   ],
-   [
-    "Streak",
-    "L1"
-   ],
-   [
-    "Offense",
-    "82.9 points per game (77th of 365)"
-   ],
-   [
-    "Defense",
-    "69.8 points allowed per game (119th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "75.0",
+   "v": "73.5",
    "k": "Points per game",
-   "rank": 223,
+   "rank": 258,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "825 points in 11 games"
+   "d": "882 points in 12 games"
   },
   {
-   "v": "80.0",
+   "v": "80.7",
    "k": "Points allowed per game",
-   "rank": 326,
+   "rank": 333,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "880 allowed"
+   "d": "968 allowed"
   },
   {
-   "v": "-55",
+   "v": "-86",
    "k": "Point differential",
-   "rank": 300,
+   "rank": 314,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

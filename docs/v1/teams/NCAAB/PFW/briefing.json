@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "PFW",
   "name": "Purdue Fort Wayne Mastodons",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
+ "record": "7-7",
  "divisionPlace": "T-9th in Horizon (0-2 conference)",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Wisconsin",
-  "opponentRecord": "7-5",
-  "home": false,
-  "kickoffISO": "2026-12-23T01:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Kohl Center",
+  "week": "Game 15",
+  "opponent": "Robert Morris",
+  "opponentRecord": "3-10",
+  "home": true,
+  "kickoffISO": "2026-12-31T00:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Memorial Coliseum (IN)",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 96-44 vs. Kuyper",
-     "body": "Purdue Fort Wayne beat Kuyper 96-44 at home (Sat, Dec 19). That puts them at 7-6, T-9th in Horizon (0-2 conference).",
+     "tag": "new",
+     "title": "Lost 71-40 at Wisconsin",
+     "body": "Purdue Fort Wayne lost to Wisconsin 71-40 on the road (Tue, Dec 22). That puts them at 7-7, T-9th in Horizon (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Wisconsin",
-     "body": "Game 14: at Wisconsin (7-5), Tue, Dec 22 at 8:00 PM ET, Kohl Center.",
+     "title": "Up next: vs. Robert Morris",
+     "body": "Game 15: vs. Robert Morris (3-10), Wed, Dec 30 at 7:00 PM ET, Memorial Coliseum (IN).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "'Dons Fall at Wisconsin in Men's Basketball Tilt",
+     "body": "MADISON, Wis. - The Purdue Fort Wayne men's basketball team fell to the Wisconsin Badgers 71-40 on Tuesday night (Dec. 22).",
+     "sources": [
+      {
+       "name": "Purdue Fort Wayne athletics",
+       "url": "https://gomastodons.com/news/2026/12/22/-dons-fall-at-wisconsin-in-mens-basketball-tilt"
+      }
+     ],
+     "image": "https://gomastodons.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/MBB261222-WISCONSIN-SANGER-045-Ashton_Williamson.jpg",
+     "published": "2026-12-23T02:14:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -340,8 +354,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "40-71"
   },
   {
    "wk": "15",
@@ -350,7 +364,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -506,31 +521,31 @@
   }
  ],
  "scouting": {
-  "title": "Wisconsin Badgers",
+  "title": "Robert Morris Colonials",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 8:00 PM ET · Kohl Center"
+    "Wed, Dec 30 · 7:00 PM ET · Memorial Coliseum (IN)"
    ],
    [
     "Record",
-    "7-5 · T-6th in Big Ten (1-1 conference)"
+    "3-10 · T-9th in Horizon (0-2 conference)"
    ],
    [
     "Last game",
-    "W 74-60 vs. Auburn"
+    "L 43-74 vs. Vermont"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "71.8 points per game (288th of 365)"
+    "63.2 points per game (354th of 365)"
    ],
    [
     "Defense",
-    "66.3 points allowed per game (56th of 365)"
+    "72.5 points allowed per game (187th of 365)"
    ]
   ],
   "keys": [],
@@ -543,27 +558,27 @@
  },
  "teamStats": [
   {
-   "v": "76.1",
+   "v": "73.5",
    "k": "Points per game",
-   "rank": 202,
+   "rank": 258,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "989 points in 13 games"
+   "d": "1029 points in 14 games"
   },
   {
    "v": "71.6",
    "k": "Points allowed per game",
-   "rank": 169,
+   "rank": 168,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "931 allowed"
+   "d": "1002 allowed"
   },
   {
-   "v": "+58",
+   "v": "+27",
    "k": "Point differential",
-   "rank": 194,
+   "rank": 230,
    "of": 365,
    "tie": true,
    "lowIsGood": false

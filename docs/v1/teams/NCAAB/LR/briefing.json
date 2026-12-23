@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "LR",
   "name": "Little Rock Trojans",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-8",
- "divisionPlace": "T-8th in UAC by overall record",
- "streak": "L1",
+ "record": "5-9",
+ "divisionPlace": "9th in UAC by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Memphis",
-  "opponentRecord": "7-5",
-  "home": false,
-  "kickoffISO": "2026-12-23T01:00:00Z",
-  "dateLabel": "Tue, Dec 22",
+  "week": "Game 15",
+  "opponent": "Stetson",
+  "opponentRecord": "4-10",
+  "home": true,
+  "kickoffISO": "2026-12-31T01:00:00Z",
+  "dateLabel": "Wed, Dec 30",
   "timeLabel": "8:00 PM ET",
-  "venue": "FedExForum",
+  "venue": "Jack Stephens Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 88-76 at Kansas State",
-     "body": "Little Rock lost to Kansas State 88-76 on the road (Fri, Dec 18). That puts them at 5-8, T-8th in UAC by overall record.",
+     "tag": "new",
+     "title": "Lost 102-67 at Memphis",
+     "body": "Little Rock lost to Memphis 102-67 on the road (Tue, Dec 22). That puts them at 5-9, 9th in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Memphis",
-     "body": "Game 14: at Memphis (7-5), Tue, Dec 22 at 8:00 PM ET, FedExForum.",
+     "title": "Up next: vs. Stetson",
+     "body": "Game 15: vs. Stetson (4-10), Wed, Dec 30 at 8:00 PM ET, Jack Stephens Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -106,18 +106,18 @@
    "me": false
   },
   {
-   "team": "Little Rock Trojans",
-   "abbr": "LR",
-   "w": 5,
-   "l": 8,
-   "me": true
-  },
-  {
    "team": "Austin Peay Governors",
    "abbr": "APSU",
    "w": 5,
    "l": 8,
    "me": false
+  },
+  {
+   "team": "Little Rock Trojans",
+   "abbr": "LR",
+   "w": 5,
+   "l": 9,
+   "me": true
   }
  ],
  "schedule": [
@@ -258,8 +258,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "67-102"
   },
   {
    "wk": "15",
@@ -268,7 +268,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -425,31 +426,31 @@
   }
  ],
  "scouting": {
-  "title": "Memphis Tigers",
+  "title": "Stetson Hatters",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 8:00 PM ET · FedExForum"
+    "Wed, Dec 30 · 8:00 PM ET · Jack Stephens Center"
    ],
    [
     "Record",
-    "7-5 · 7th in American by overall record"
+    "4-10 · T-6th in ASUN by overall record"
    ],
    [
     "Last game",
-    "L 76-88 at Texas"
+    "L 76-83 vs. Tarleton State"
    ],
    [
     "Streak",
-    "L3"
+    "L1"
    ],
    [
     "Offense",
-    "82.0 points per game (98th of 365)"
+    "73.9 points per game (246th of 365)"
    ],
    [
     "Defense",
-    "80.1 points allowed per game (328th of 365)"
+    "80.3 points allowed per game (328th of 365)"
    ]
   ],
   "keys": [],
@@ -462,27 +463,27 @@
  },
  "teamStats": [
   {
-   "v": "79.1",
+   "v": "78.2",
    "k": "Points per game",
-   "rank": 148,
+   "rank": 166,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1028 points in 13 games"
+   "d": "1095 points in 14 games"
   },
   {
-   "v": "79.6",
+   "v": "81.2",
    "k": "Points allowed per game",
-   "rank": 322,
+   "rank": 338,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1035 allowed"
+   "d": "1137 allowed"
   },
   {
-   "v": "-7",
+   "v": "-42",
    "k": "Point differential",
-   "rank": 262,
+   "rank": 285,
    "of": 365,
    "tie": true,
    "lowIsGood": false

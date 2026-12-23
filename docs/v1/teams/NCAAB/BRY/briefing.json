@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "BRY",
   "name": "Bryant Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-8",
+ "record": "6-9",
  "divisionPlace": "T-3rd in Am. East by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "George Mason",
-  "opponentRecord": "10-2",
-  "home": false,
-  "kickoffISO": "2026-12-23T00:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "7:00 PM ET",
-  "venue": "EagleBank Arena",
+  "week": "Game 16",
+  "opponent": "Harvard",
+  "opponentRecord": "3-10",
+  "home": true,
+  "kickoffISO": "2026-12-29T19:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Chace Athletic Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 99-94 vs. Delaware",
-     "body": "Bryant beat Delaware 99-94 at home (Sun, Dec 20). That puts them at 6-8, T-3rd in Am. East by overall record.",
+     "tag": "new",
+     "title": "Lost 77-63 at George Mason",
+     "body": "Bryant lost to George Mason 77-63 on the road (Tue, Dec 22). That puts them at 6-9, T-3rd in Am. East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at George Mason",
-     "body": "Game 15: at George Mason (10-2), Tue, Dec 22 at 7:00 PM ET, EagleBank Arena.",
+     "title": "Up next: vs. Harvard",
+     "body": "Game 16: vs. Harvard (3-10), Tue, Dec 29 at 2:00 PM ET, Chace Athletic Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "THOMPSON SETS CAREER HIGH IN TUESDAY SETBACK",
+     "body": "FAIRFAX, Va. – Duane Thompson scored a career-high 20 points but the Bryant men's basketball team fell to George Mason, 77-63, on Tuesday night at EagleBank Arena.",
+     "sources": [
+      {
+       "name": "Bryant athletics",
+       "url": "https://bryantbulldogs.com/news/2026/12/22/mens-basketball-thompson-sets-career-high-in-tuesday-setback.aspx"
+      }
+     ],
+     "image": "https://bryantbulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/DSC06184.jpeg",
+     "published": "2026-12-23T02:51:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -118,22 +132,22 @@
    "me": false
   },
   {
+   "team": "New Hampshire Wildcats",
+   "abbr": "UNH",
+   "w": 6,
+   "l": 9,
+   "me": false
+  },
+  {
    "team": "Bryant Bulldogs",
    "abbr": "BRY",
    "w": 6,
-   "l": 8,
+   "l": 9,
    "me": true
   },
   {
    "team": "UMBC Retrievers",
    "abbr": "UMBC",
-   "w": 6,
-   "l": 8,
-   "me": false
-  },
-  {
-   "team": "New Hampshire Wildcats",
-   "abbr": "UNH",
    "w": 6,
    "l": 9,
    "me": false
@@ -315,8 +329,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "63-77"
   },
   {
    "wk": "16",
@@ -325,7 +339,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 29",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -463,31 +478,31 @@
   }
  ],
  "scouting": {
-  "title": "George Mason Patriots",
+  "title": "Harvard Crimson",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 7:00 PM ET · EagleBank Arena"
+    "Tue, Dec 29 · 2:00 PM ET · Chace Athletic Center"
    ],
    [
     "Record",
-    "10-2 · T-5th in A-10 by overall record"
+    "3-10 · 8th in Ivy by overall record"
    ],
    [
     "Last game",
-    "W 66-56 vs. Towson"
+    "L 72-87 at Saint Mary's"
    ],
    [
     "Streak",
-    "W3"
+    "L6"
    ],
    [
     "Offense",
-    "74.8 points per game (229th of 365)"
+    "63.8 points per game (351st of 365)"
    ],
    [
     "Defense",
-    "59.9 points allowed per game (4th of 365)"
+    "68.5 points allowed per game (93rd of 365)"
    ]
   ],
   "keys": [],
@@ -500,29 +515,29 @@
  },
  "teamStats": [
   {
-   "v": "68.0",
+   "v": "67.7",
    "k": "Points per game",
-   "rank": 324,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "952 points in 14 games"
-  },
-  {
-   "v": "71.2",
-   "k": "Points allowed per game",
-   "rank": 161,
+   "rank": 327,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "997 allowed"
+   "lowIsGood": false,
+   "d": "1015 points in 15 games"
   },
   {
-   "v": "-45",
-   "k": "Point differential",
-   "rank": 292,
+   "v": "71.6",
+   "k": "Points allowed per game",
+   "rank": 169,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "1074 allowed"
+  },
+  {
+   "v": "-59",
+   "k": "Point differential",
+   "rank": 300,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

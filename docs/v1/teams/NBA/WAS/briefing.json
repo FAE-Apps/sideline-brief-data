@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "WAS",
   "name": "Washington Wizards",
@@ -10,16 +10,16 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "10-19",
- "divisionPlace": "14th in the Eastern Conference",
- "streak": "L1",
+ "record": "11-19",
+ "divisionPlace": "13th in the Eastern Conference",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 30",
-  "opponent": "Raptors",
-  "opponentRecord": "12-16",
+  "week": "Game 31",
+  "opponent": "Cavaliers",
+  "opponentRecord": "13-17",
   "home": true,
-  "kickoffISO": "2026-12-23T00:00:00Z",
-  "dateLabel": "Tue, Dec 22",
+  "kickoffISO": "2026-12-24T00:00:00Z",
+  "dateLabel": "Wed, Dec 23",
   "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 105-102 at Nets",
-     "body": "The Wizards lost to the Nets 105-102 on the road (Sun, Dec 20). They are 10-19, 14th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Won 109-102 vs. Raptors",
+     "body": "The Wizards beat the Raptors 109-102 at home (Tue, Dec 22). They are 11-19, 13th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Raptors",
-     "body": "Game 30: vs. the Raptors (12-16), Tue, Dec 22 at 7:00 PM ET.",
+     "title": "Up next: vs. Cavaliers",
+     "body": "Game 31: vs. the Cavaliers (13-17), Wed, Dec 23 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -144,7 +144,7 @@
   {
    "team": "Detroit Pistons",
    "abbr": "DET",
-   "w": 16,
+   "w": 17,
    "l": 12,
    "me": false
   },
@@ -170,13 +170,6 @@
    "me": false
   },
   {
-   "team": "Toronto Raptors",
-   "abbr": "TOR",
-   "w": 12,
-   "l": 16,
-   "me": false
-  },
-  {
    "team": "Chicago Bulls",
    "abbr": "CHI",
    "w": 12,
@@ -191,6 +184,13 @@
    "me": false
   },
   {
+   "team": "Toronto Raptors",
+   "abbr": "TOR",
+   "w": 12,
+   "l": 17,
+   "me": false
+  },
+  {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
    "w": 11,
@@ -198,18 +198,18 @@
    "me": false
   },
   {
+   "team": "Washington Wizards",
+   "abbr": "WAS",
+   "w": 11,
+   "l": 19,
+   "me": true
+  },
+  {
    "team": "Charlotte Hornets",
    "abbr": "CHA",
    "w": 10,
    "l": 18,
    "me": false
-  },
-  {
-   "team": "Washington Wizards",
-   "abbr": "WAS",
-   "w": 10,
-   "l": 19,
-   "me": true
   },
   {
    "team": "Milwaukee Bucks",
@@ -517,8 +517,8 @@
    "label": "Gm 30",
    "labelSpoken": "Game 30",
    "date": "Tue, Dec 22",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "109-102"
   },
   {
    "wk": "31",
@@ -527,7 +527,8 @@
    "label": "Gm 31",
    "labelSpoken": "Game 31",
    "date": "Wed, Dec 23",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "32",
@@ -990,19 +991,19 @@
   }
  ],
  "scouting": {
-  "title": "Toronto Raptors",
+  "title": "Cleveland Cavaliers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 7:00 PM ET"
+    "Wed, Dec 23 · 7:00 PM ET"
    ],
    [
     "Record",
-    "12-16 · 9th in the Eastern Conference"
+    "13-17 · 8th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 108-106 vs. Rockets"
+    "W 107-100 vs. Knicks"
    ],
    [
     "Streak",
@@ -1010,11 +1011,11 @@
    ],
    [
     "Offense",
-    "111.9 points per game (19th of 30)"
+    "115.0 points per game (7th of 30)"
    ],
    [
     "Defense",
-    "111.5 points allowed per game (12th of 30)"
+    "117.0 points allowed per game (25th of 30)"
    ]
   ],
   "keys": [],
@@ -1033,19 +1034,19 @@
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3155 points in 29 games"
+   "d": "3264 points in 30 games"
   },
   {
-   "v": "115.2",
+   "v": "114.7",
    "k": "Points allowed per game",
-   "rank": 22,
+   "rank": 20,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3340 allowed"
+   "d": "3442 allowed"
   },
   {
-   "v": "-185",
+   "v": "-178",
    "k": "Point differential",
    "rank": 25,
    "of": 30,

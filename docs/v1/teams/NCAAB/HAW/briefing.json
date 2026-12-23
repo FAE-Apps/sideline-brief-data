@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "HAW",
   "name": "Hawai'i Rainbow Warriors",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
- "divisionPlace": "7th in Mountain West by overall record",
- "streak": "L1",
+ "record": "8-4",
+ "divisionPlace": "T-5th in Mountain West by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Alabama State",
-  "opponentRecord": "4-9",
-  "home": true,
-  "kickoffISO": "2026-12-23T04:59:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "11:59 PM ET",
-  "venue": "Stan Sheriff Center",
+  "week": "Game 13",
+  "opponent": "San José State",
+  "opponentRecord": "8-5",
+  "home": false,
+  "kickoffISO": "2027-01-02T05:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "TBD",
+  "venue": "Provident Credit Union Event Center",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 72-70 vs. UC Irvine",
-     "body": "Hawai'i lost to UC Irvine 72-70 at home (Sun, Dec 20). That puts them at 7-4, 7th in Mountain West by overall record.",
+     "title": "Won 79-67 vs. Alabama State",
+     "body": "Hawai'i beat Alabama State 79-67 at home (Tue, Dec 22). That puts them at 8-4, T-5th in Mountain West by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Alabama State",
-     "body": "Game 12: vs. Alabama State (4-9), Tue, Dec 22 at 11:59 PM ET, Stan Sheriff Center.",
+     "title": "Up next: at San José State",
+     "body": "Game 13: at San José State (8-5), Sat, Jan 2, Provident Credit Union Event Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -113,7 +113,7 @@
   {
    "team": "Grand Canyon Lopes",
    "abbr": "GCU",
-   "w": 10,
+   "w": 11,
    "l": 2,
    "me": false
   },
@@ -132,25 +132,18 @@
    "me": false
   },
   {
+   "team": "Hawai'i Rainbow Warriors",
+   "abbr": "HAW",
+   "w": 8,
+   "l": 4,
+   "me": true
+  },
+  {
    "team": "UTEP Miners",
    "abbr": "UTEP",
    "w": 8,
    "l": 4,
    "me": false
-  },
-  {
-   "team": "UC Davis Aggies",
-   "abbr": "UCD",
-   "w": 8,
-   "l": 4,
-   "me": false
-  },
-  {
-   "team": "Hawai'i Rainbow Warriors",
-   "abbr": "HAW",
-   "w": 7,
-   "l": 4,
-   "me": true
   },
   {
    "team": "Air Force Falcons",
@@ -160,16 +153,23 @@
    "me": false
   },
   {
+   "team": "UC Davis Aggies",
+   "abbr": "UCD",
+   "w": 8,
+   "l": 5,
+   "me": false
+  },
+  {
    "team": "San José State Spartans",
    "abbr": "SJSU",
-   "w": 7,
+   "w": 8,
    "l": 5,
    "me": false
   },
   {
    "team": "UNLV Rebels",
    "abbr": "UNLV",
-   "w": 6,
+   "w": 7,
    "l": 6,
    "me": false
   }
@@ -292,8 +292,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 22",
-   "time": "11:59 PM ET",
-   "next": true
+   "result": "W",
+   "score": "79-67"
   },
   {
    "wk": "13",
@@ -301,7 +301,8 @@
    "home": false,
    "label": "Gm 13",
    "labelSpoken": "Game 13",
-   "date": "Sat, Jan 2"
+   "date": "Sat, Jan 2",
+   "next": true
   },
   {
    "wk": "14",
@@ -445,31 +446,31 @@
   }
  ],
  "scouting": {
-  "title": "Alabama State Hornets",
+  "title": "San José State Spartans",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 11:59 PM ET · Stan Sheriff Center"
+    "Sat, Jan 2 · TBD · Provident Credit Union Event Center"
    ],
    [
     "Record",
-    "4-9 · T-3rd in SWAC by overall record"
+    "8-5 · T-7th in Mountain West by overall record"
    ],
    [
     "Last game",
-    "L 81-114 at Air Force"
+    "W 83-67 vs. UC San Diego"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "63.5 points per game (352nd of 365)"
+    "78.1 points per game (168th of 365)"
    ],
    [
     "Defense",
-    "81.0 points allowed per game (335th of 365)"
+    "73.8 points allowed per game (220th of 365)"
    ]
   ],
   "keys": [],
@@ -482,27 +483,27 @@
  },
  "teamStats": [
   {
-   "v": "76.8",
+   "v": "77.0",
    "k": "Points per game",
-   "rank": 191,
+   "rank": 189,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "845 points in 11 games"
+   "d": "924 points in 12 games"
   },
   {
-   "v": "66.7",
+   "v": "66.8",
    "k": "Points allowed per game",
    "rank": 64,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "734 allowed"
+   "d": "801 allowed"
   },
   {
-   "v": "+111",
+   "v": "+123",
    "k": "Point differential",
-   "rank": 133,
+   "rank": 120,
    "of": 365,
    "tie": true,
    "lowIsGood": false

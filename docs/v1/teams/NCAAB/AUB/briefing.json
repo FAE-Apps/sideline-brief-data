@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "AUB",
   "name": "Auburn Tigers",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-4",
- "divisionPlace": "T-12th in SEC by overall record",
- "streak": "L1",
+ "record": "9-4",
+ "divisionPlace": "T-11th in SEC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Lehigh",
-  "opponentRecord": "6-6",
+  "week": "Game 14",
+  "opponent": "Morgan State",
+  "opponentRecord": "4-10",
   "home": true,
-  "kickoffISO": "2026-12-23T01:30:00Z",
-  "dateLabel": "Tue, Dec 22",
+  "kickoffISO": "2026-12-30T01:30:00Z",
+  "dateLabel": "Tue, Dec 29",
   "timeLabel": "8:30 PM ET",
   "venue": "Neville Arena",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 74-60 vs. Wisconsin",
-     "body": "Auburn lost to Wisconsin 74-60 on a neutral site (Sat, Dec 19). That puts them at 8-4, T-12th in SEC by overall record.",
+     "tag": "new",
+     "title": "Won 90-59 vs. Lehigh",
+     "body": "Auburn beat Lehigh 90-59 at home (Tue, Dec 22). That puts them at 9-4, T-11th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Lehigh",
-     "body": "Game 13: vs. Lehigh (6-6), Tue, Dec 22 at 8:30 PM ET, Neville Arena.",
+     "title": "Up next: vs. Morgan State",
+     "body": "Game 14: vs. Morgan State (4-10), Tue, Dec 29 at 8:30 PM ET, Neville Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -127,6 +127,13 @@
    "me": false
   },
   {
+   "team": "Auburn Tigers",
+   "abbr": "AUB",
+   "w": 9,
+   "l": 4,
+   "me": true
+  },
+  {
    "team": "Mississippi State Bulldogs",
    "abbr": "MSST",
    "w": 9,
@@ -134,23 +141,9 @@
    "me": false
   },
   {
-   "team": "Auburn Tigers",
-   "abbr": "AUB",
-   "w": 8,
-   "l": 4,
-   "me": true
-  },
-  {
-   "team": "Oklahoma Sooners",
-   "abbr": "OU",
-   "w": 8,
-   "l": 4,
-   "me": false
-  },
-  {
    "team": "Arkansas Razorbacks",
    "abbr": "ARK",
-   "w": 8,
+   "w": 9,
    "l": 4,
    "me": false
   },
@@ -162,9 +155,16 @@
    "me": false
   },
   {
+   "team": "Oklahoma Sooners",
+   "abbr": "OU",
+   "w": 8,
+   "l": 5,
+   "me": false
+  },
+  {
    "team": "Missouri Tigers",
    "abbr": "MIZ",
-   "w": 7,
+   "w": 8,
    "l": 6,
    "me": false
   }
@@ -297,8 +297,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "8:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "90-59"
   },
   {
    "wk": "14",
@@ -307,7 +307,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "8:30 PM ET"
+   "time": "8:30 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -471,31 +472,31 @@
   }
  ],
  "scouting": {
-  "title": "Lehigh Mountain Hawks",
+  "title": "Morgan State Bears",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 8:30 PM ET · Neville Arena"
+    "Tue, Dec 29 · 8:30 PM ET · Neville Arena"
    ],
    [
     "Record",
-    "6-6 · T-2nd in Patriot by overall record"
+    "4-10 · T-4th in MEAC by overall record"
    ],
    [
     "Last game",
-    "L 71-93 at Florida International"
+    "L 71-100 at VCU"
    ],
    [
     "Streak",
-    "L1"
+    "L9"
    ],
    [
     "Offense",
-    "76.4 points per game (196th of 365)"
+    "71.0 points per game (297th of 365)"
    ],
    [
     "Defense",
-    "71.0 points allowed per game (150th of 365)"
+    "78.5 points allowed per game (307th of 365)"
    ]
   ],
   "keys": [],
@@ -508,29 +509,29 @@
  },
  "teamStats": [
   {
-   "v": "81.0",
+   "v": "81.7",
    "k": "Points per game",
-   "rank": 123,
+   "rank": 107,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "972 points in 12 games"
+   "d": "1062 points in 13 games"
   },
   {
-   "v": "64.7",
+   "v": "64.2",
    "k": "Points allowed per game",
-   "rank": 38,
+   "rank": 34,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "776 allowed"
+   "d": "835 allowed"
   },
   {
-   "v": "+196",
+   "v": "+227",
    "k": "Point differential",
-   "rank": 53,
+   "rank": 37,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

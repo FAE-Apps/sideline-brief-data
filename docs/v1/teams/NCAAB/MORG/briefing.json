@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "MORG",
   "name": "Morgan State Bears",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-9",
- "divisionPlace": "3rd in MEAC by overall record",
- "streak": "L8",
+ "record": "4-10",
+ "divisionPlace": "T-4th in MEAC by overall record",
+ "streak": "L9",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "VCU",
-  "opponentRecord": "9-3",
+  "week": "Game 15",
+  "opponent": "Auburn",
+  "opponentRecord": "9-4",
   "home": false,
-  "kickoffISO": "2026-12-23T00:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Siegel Center",
+  "kickoffISO": "2026-12-30T01:30:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "8:30 PM ET",
+  "venue": "Neville Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 90-68 at Longwood",
-     "body": "Morgan State lost to Longwood 90-68 on the road (Sat, Dec 19). That puts them at 4-9, 3rd in MEAC by overall record.",
+     "tag": "new",
+     "title": "Lost 100-71 at VCU",
+     "body": "Morgan State lost to VCU 100-71 on the road (Tue, Dec 22). That puts them at 4-10, T-4th in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at VCU",
-     "body": "Game 14: at VCU (9-3), Tue, Dec 22 at 7:00 PM ET, Siegel Center.",
+     "title": "Up next: at Auburn",
+     "body": "Game 15: at Auburn (9-4), Tue, Dec 29 at 8:30 PM ET, Neville Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Alfred Worrell Jr. Pours In 27, but Morgan State Falls 100-71 at VCU",
+     "body": "RICHMOND, Va. (Dec. 22, 2026) -- Alfred Worrell Jr. bounced back with a game-high 27 points, but Morgan State struggled to contain VCU's offensive attack as the Bears suffered a 100-71 setback to the Rams on Monday night at the Siegel Center.",
+     "sources": [
+      {
+       "name": "Morgan State athletics",
+       "url": "https://morganstatebears.com/news/2026/12/22/mens-basketball-alfred-worrell-jr-pours-in-27-but-morgan-state-falls-100-71-at-vcu.aspx"
+      }
+     ],
+     "image": "https://morganstatebears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/aw.jpg",
+     "published": "2026-12-23T03:00:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -96,20 +110,6 @@
      ],
      "image": "https://morganstatebears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/EB.jpg",
      "published": "2026-12-17T15:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Maryland Uses Second-Half Surge to Pull Away From Morgan State, 95-51",
-     "body": "COLLEGE PARK, Md. (Dec. 15, 2026) – Morgan State men's basketball showed plenty of fight in the opening half against Big Ten opponent Maryland, carrying a three-point lead into the locker room before the Terrapins' depth, athleticism and offensive firepower took over in the second half, as the Bears suffered a 95-51…",
-     "sources": [
-      {
-       "name": "Morgan State athletics",
-       "url": "https://morganstatebears.com/news/2026/12/15/mens-basketball-maryland-uses-second-half-surge-to-pull-away-from-morgan-state-95-51.aspx"
-      }
-     ],
-     "image": "https://morganstatebears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/trentE.jpg",
-     "published": "2026-12-16T04:00:00Z"
     }
    ]
   }
@@ -132,18 +132,18 @@
    "me": false
   },
   {
-   "team": "Morgan State Bears",
-   "abbr": "MORG",
-   "w": 4,
-   "l": 9,
-   "me": true
-  },
-  {
    "team": "Norfolk State Spartans",
    "abbr": "NORF",
    "w": 5,
    "l": 12,
    "me": false
+  },
+  {
+   "team": "Morgan State Bears",
+   "abbr": "MORG",
+   "w": 4,
+   "l": 10,
+   "me": true
   },
   {
    "team": "South Carolina State Bulldogs",
@@ -312,8 +312,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "71-100"
   },
   {
    "wk": "15",
@@ -322,7 +322,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "8:30 PM ET"
+   "time": "8:30 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -445,31 +446,31 @@
   }
  ],
  "scouting": {
-  "title": "VCU Rams",
+  "title": "Auburn Tigers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 7:00 PM ET · Siegel Center"
+    "Tue, Dec 29 · 8:30 PM ET · Neville Arena"
    ],
    [
     "Record",
-    "9-3 · 7th in A-10 by overall record"
+    "9-4 · T-11th in SEC by overall record"
    ],
    [
     "Last game",
-    "L 86-90 vs. Mississippi State"
+    "W 90-59 vs. Lehigh"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "82.6 points per game (85th of 365)"
+    "81.7 points per game (107th of 365)"
    ],
    [
     "Defense",
-    "69.6 points allowed per game (112th of 365)"
+    "64.2 points allowed per game (34th of 365)"
    ]
   ],
   "keys": [],
@@ -488,23 +489,23 @@
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "923 points in 13 games"
+   "d": "994 points in 14 games"
   },
   {
-   "v": "76.8",
+   "v": "78.5",
    "k": "Points allowed per game",
-   "rank": 280,
+   "rank": 307,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "999 allowed"
+   "d": "1099 allowed"
   },
   {
-   "v": "-76",
+   "v": "-105",
    "k": "Point differential",
-   "rank": 309,
+   "rank": 326,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

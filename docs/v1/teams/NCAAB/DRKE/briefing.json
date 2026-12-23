@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "DRKE",
   "name": "Drake Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
- "divisionPlace": "T-1st in MVC (1-0 conference)",
- "streak": "L1",
+ "record": "8-6",
+ "divisionPlace": "T-1st in MVC (2-0 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Southern Illinois",
-  "opponentRecord": "7-5",
-  "home": true,
-  "kickoffISO": "2026-12-23T00:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Knapp Center",
+  "week": "Game 15",
+  "opponent": "Indiana State",
+  "opponentRecord": "5-9",
+  "home": false,
+  "kickoffISO": "2026-12-29T05:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "TBD",
+  "venue": "Hulman Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 56-45 vs. Davidson",
-     "body": "Drake lost to Davidson 56-45 on a neutral site (Fri, Dec 18). That puts them at 7-6, T-1st in MVC (1-0 conference).",
+     "tag": "new",
+     "title": "Won 79-70 vs. Southern Illinois",
+     "body": "Drake beat Southern Illinois 79-70 at home (Tue, Dec 22). That puts them at 8-6, T-1st in MVC (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Southern Illinois",
-     "body": "Game 14: vs. Southern Illinois (7-5), Tue, Dec 22 at 7:00 PM ET, Knapp Center.",
+     "title": "Up next: at Indiana State",
+     "body": "Game 15: at Indiana State (5-9), Tue, Dec 29, Hulman Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Bulldogs Capture First Home MVC Win, Defeat Salukis, 79-70",
+     "body": "Drake pulls away late to head into holiday break 2-0 in league play",
+     "sources": [
+      {
+       "name": "Drake athletics",
+       "url": "https://godrakebulldogs.com/news/2026/12/22/mens-basketball-bulldogs-capture-first-home-mvc-win-defeat-salukis-79-70.aspx"
+      }
+     ],
+     "image": "https://godrakebulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/DSC05409.jpeg",
+     "published": "2026-12-23T02:55:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://godrakebulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/DSC08827.jpg",
      "published": "2026-12-19T02:58:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Bulldogs Come Alive in Second Half to Take Down Evansville in MVC Opener",
-     "body": "Carroll and Kindell shine with career outings to give Drake first conference win of the season",
-     "sources": [
-      {
-       "name": "Drake athletics",
-       "url": "https://godrakebulldogs.com/news/2026/12/15/mens-basketball-bulldogs-come-alive-in-second-half-to-take-down-evansville-in-mvc-opener.aspx"
-      }
-     ],
-     "image": "https://godrakebulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/DSC07852.jpg",
-     "published": "2026-12-16T03:46:00Z"
     }
    ]
   }
@@ -118,18 +118,18 @@
    "me": false
   },
   {
-   "team": "Southern Illinois Salukis",
-   "abbr": "SIU",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Drake Bulldogs",
    "abbr": "DRKE",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "Valparaiso Beacons",
+   "abbr": "VAL",
+   "w": 1,
+   "l": 1,
+   "me": false
   },
   {
    "team": "Belmont Bruins",
@@ -146,6 +146,13 @@
    "me": false
   },
   {
+   "team": "Southern Illinois Salukis",
+   "abbr": "SIU",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Northern Iowa Panthers",
    "abbr": "UNI",
    "w": 1,
@@ -153,17 +160,10 @@
    "me": false
   },
   {
-   "team": "Valparaiso Beacons",
-   "abbr": "VAL",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Evansville Purple Aces",
    "abbr": "EVAN",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -319,8 +319,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "79-70"
   },
   {
    "wk": "15",
@@ -328,7 +328,8 @@
    "home": false,
    "label": "Gm 15",
    "labelSpoken": "Game 15",
-   "date": "Tue, Dec 29"
+   "date": "Tue, Dec 29",
+   "next": true
   },
   {
    "wk": "16",
@@ -470,31 +471,31 @@
   }
  ],
  "scouting": {
-  "title": "Southern Illinois Salukis",
+  "title": "Indiana State Sycamores",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 7:00 PM ET · Knapp Center"
+    "Tue, Dec 29 · TBD · Hulman Center"
    ],
    [
     "Record",
-    "7-5 · T-1st in MVC (1-0 conference)"
+    "5-9 · T-9th in MVC (0-2 conference)"
    ],
    [
     "Last game",
-    "W 66-63 vs. Northern Iowa"
+    "L 61-91 at Kansas"
    ],
    [
     "Streak",
-    "W4"
+    "L5"
    ],
    [
     "Offense",
-    "81.1 points per game (121st of 365)"
+    "72.8 points per game (268th of 365)"
    ],
    [
     "Defense",
-    "73.7 points allowed per game (216th of 365)"
+    "71.6 points allowed per game (172nd of 365)"
    ]
   ],
   "keys": [],
@@ -507,29 +508,29 @@
  },
  "teamStats": [
   {
-   "v": "74.1",
+   "v": "74.4",
    "k": "Points per game",
-   "rank": 246,
+   "rank": 234,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "963 points in 13 games"
+   "d": "1042 points in 14 games"
   },
   {
    "v": "69.4",
    "k": "Points allowed per game",
-   "rank": 107,
+   "rank": 108,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "902 allowed"
+   "d": "972 allowed"
   },
   {
-   "v": "+61",
+   "v": "+70",
    "k": "Point differential",
-   "rank": 193,
+   "rank": 182,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

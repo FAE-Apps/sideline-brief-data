@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "OU",
   "name": "Oklahoma Sooners",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-4",
- "divisionPlace": "T-12th in SEC by overall record",
- "streak": "W3",
+ "record": "8-5",
+ "divisionPlace": "T-14th in SEC by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "SMU",
-  "opponentRecord": "11-2",
-  "home": false,
-  "kickoffISO": "2026-12-23T01:30:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "8:30 PM ET",
-  "venue": "Moody Coliseum",
+  "week": "Game 14",
+  "opponent": "UL Monroe",
+  "opponentRecord": "3-11",
+  "home": true,
+  "kickoffISO": "2026-12-29T01:00:00Z",
+  "dateLabel": "Mon, Dec 28",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Lloyd Noble Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 100-58 vs. Jackson State",
-     "body": "Oklahoma beat Jackson State 100-58 at home (Thu, Dec 17). That puts them at 8-4, T-12th in SEC by overall record.",
+     "tag": "new",
+     "title": "Lost 73-51 at SMU",
+     "body": "Oklahoma lost to SMU 73-51 on the road (Tue, Dec 22). That puts them at 8-5, T-14th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at SMU",
-     "body": "Game 13: at SMU (11-2), Tue, Dec 22 at 8:30 PM ET, Moody Coliseum.",
+     "title": "Up next: vs. UL Monroe",
+     "body": "Game 14: vs. UL Monroe (3-11), Mon, Dec 28 at 8:00 PM ET, Lloyd Noble Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Oklahoma Drops Road Tilt at SMU",
+     "body": "DALLAS— Oklahoma (8-5) struggled in the second half in a 73-51 loss to SMU (12-2) Tuesday evening at Moody Coliseum.",
+     "sources": [
+      {
+       "name": "Oklahoma athletics",
+       "url": "https://soonersports.com/news/2026/12/22/mens-basketball-oklahoma-drops-road-tilt-at-smu"
+      }
+     ],
+     "image": "https://soonersports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/X_2.jpg",
+     "published": "2026-12-23T05:11:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -188,6 +202,13 @@
    "me": false
   },
   {
+   "team": "Auburn Tigers",
+   "abbr": "AUB",
+   "w": 9,
+   "l": 4,
+   "me": false
+  },
+  {
    "team": "Mississippi State Bulldogs",
    "abbr": "MSST",
    "w": 9,
@@ -195,23 +216,9 @@
    "me": false
   },
   {
-   "team": "Auburn Tigers",
-   "abbr": "AUB",
-   "w": 8,
-   "l": 4,
-   "me": false
-  },
-  {
-   "team": "Oklahoma Sooners",
-   "abbr": "OU",
-   "w": 8,
-   "l": 4,
-   "me": true
-  },
-  {
    "team": "Arkansas Razorbacks",
    "abbr": "ARK",
-   "w": 8,
+   "w": 9,
    "l": 4,
    "me": false
   },
@@ -223,9 +230,16 @@
    "me": false
   },
   {
+   "team": "Oklahoma Sooners",
+   "abbr": "OU",
+   "w": 8,
+   "l": 5,
+   "me": true
+  },
+  {
    "team": "Missouri Tigers",
    "abbr": "MIZ",
-   "w": 7,
+   "w": 8,
    "l": 6,
    "me": false
   }
@@ -358,8 +372,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "8:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "51-73"
   },
   {
    "wk": "14",
@@ -368,7 +382,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 28",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -534,31 +549,31 @@
   }
  ],
  "scouting": {
-  "title": "SMU Mustangs",
+  "title": "UL Monroe Warhawks",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 8:30 PM ET · Moody Coliseum"
+    "Mon, Dec 28 · 8:00 PM ET · Lloyd Noble Center"
    ],
    [
     "Record",
-    "11-2 · T-2nd in ACC (0-0 conference)"
+    "3-11 · T-4th in Sun Belt (1-1 conference)"
    ],
    [
     "Last game",
-    "W 73-68 vs. UNLV"
+    "W 58-56 at Louisiana"
    ],
    [
     "Streak",
-    "W5"
+    "W1"
    ],
    [
     "Offense",
-    "85.4 points per game (46th of 365)"
+    "73.6 points per game (254th of 365)"
    ],
    [
     "Defense",
-    "71.7 points allowed per game (173rd of 365)"
+    "83.9 points allowed per game (352nd of 365)"
    ]
   ],
   "keys": [],
@@ -571,29 +586,29 @@
  },
  "teamStats": [
   {
-   "v": "75.8",
+   "v": "73.8",
    "k": "Points per game",
-   "rank": 210,
+   "rank": 247,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "909 points in 12 games"
+   "d": "960 points in 13 games"
   },
   {
-   "v": "64.8",
+   "v": "65.5",
    "k": "Points allowed per game",
-   "rank": 40,
+   "rank": 46,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "778 allowed"
+   "d": "851 allowed"
   },
   {
-   "v": "+131",
+   "v": "+109",
    "k": "Point differential",
-   "rank": 116,
+   "rank": 136,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "WMU",
   "name": "Western Michigan Broncos",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-3",
+ "record": "9-4",
  "divisionPlace": "T-5th in MAC (2-2 conference)",
- "streak": "W2",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "No. 15 USC",
-  "opponentRecord": "12-1",
+  "week": "Game 14",
+  "opponent": "Akron",
+  "opponentRecord": "9-3",
   "home": false,
-  "kickoffISO": "2026-12-23T03:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "10:00 PM ET",
-  "venue": "Galen Center",
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "2:00 PM ET",
+  "venue": "James A. Rhodes Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 94-50 vs. Great Lakes Christian",
-     "body": "Western Michigan beat Great Lakes Christian 94-50 at home (Fri, Dec 18). That puts them at 9-3, T-5th in MAC (2-2 conference).",
+     "tag": "new",
+     "title": "Lost 82-62 at USC",
+     "body": "Western Michigan lost to No. 15 USC 82-62 on the road (Tue, Dec 22). That puts them at 9-4, T-5th in MAC (2-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at USC",
-     "body": "Game 13: at No. 15 USC (12-1), Tue, Dec 22 at 10:00 PM ET, Galen Center.",
+     "title": "Up next: at Akron",
+     "body": "Game 14: at Akron (9-3), Sat, Jan 2 at 2:00 PM ET, James A. Rhodes Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Broncos Fall at #15 USC",
+     "body": "LOS ANGELES – The Western Michigan men's basketball team dropped an 82-62 decision at #15 USC on Tuesday night.",
+     "sources": [
+      {
+       "name": "Western Michigan athletics",
+       "url": "https://wmubroncos.com/news/2026/12/23/mens-basketball-broncos-fall-at-15-usc.aspx"
+      }
+     ],
+     "image": "https://wmubroncos.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/23/DSC03999.jpg",
+     "published": "2026-12-23T06:50:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -316,8 +330,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "62-82"
   },
   {
    "wk": "14",
@@ -326,7 +340,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sat, Jan 2",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -470,35 +485,31 @@
   }
  ],
  "scouting": {
-  "title": "USC Trojans",
+  "title": "Akron Zips",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 10:00 PM ET · Galen Center"
+    "Sat, Jan 2 · 2:00 PM ET · James A. Rhodes Arena"
    ],
    [
     "Record",
-    "12-1 · T-1st in Big Ten (2-0 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 15 in the AP Top 25"
+    "9-3 · T-1st in MAC (3-0 conference)"
    ],
    [
     "Last game",
-    "W 97-52 vs. Jacksonville"
+    "W 91-77 vs. Bowling Green"
    ],
    [
     "Streak",
-    "W5"
+    "W4"
    ],
    [
     "Offense",
-    "84.6 points per game (51st of 365)"
+    "83.8 points per game (61st of 365)"
    ],
    [
     "Defense",
-    "64.2 points allowed per game (33rd of 365)"
+    "64.6 points allowed per game (38th of 365)"
    ]
   ],
   "keys": [],
@@ -511,29 +522,29 @@
  },
  "teamStats": [
   {
-   "v": "79.6",
+   "v": "78.2",
    "k": "Points per game",
-   "rank": 141,
+   "rank": 163,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "955 points in 12 games"
+   "d": "1017 points in 13 games"
   },
   {
-   "v": "63.5",
+   "v": "64.9",
    "k": "Points allowed per game",
-   "rank": 27,
+   "rank": 39,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "762 allowed"
+   "d": "844 allowed"
   },
   {
-   "v": "+193",
+   "v": "+173",
    "k": "Point differential",
-   "rank": 55,
+   "rank": 76,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

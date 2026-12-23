@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "GMU",
   "name": "George Mason Patriots",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-2",
- "divisionPlace": "T-5th in A-10 by overall record",
- "streak": "W3",
+ "record": "11-2",
+ "divisionPlace": "T-4th in A-10 by overall record",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Bryant",
-  "opponentRecord": "6-8",
+  "week": "Game 14",
+  "opponent": "McDaniel",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-23T00:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-27T21:00:00Z",
+  "dateLabel": "Sun, Dec 27",
+  "timeLabel": "4:00 PM ET",
   "venue": "EagleBank Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 66-56 vs. Towson",
-     "body": "George Mason beat Towson 66-56 on a neutral site (Sat, Dec 19). That puts them at 10-2, T-5th in A-10 by overall record.",
+     "tag": "new",
+     "title": "Won 77-63 vs. Bryant",
+     "body": "George Mason beat Bryant 77-63 at home (Tue, Dec 22). That puts them at 11-2, T-4th in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bryant",
-     "body": "Game 13: vs. Bryant (6-8), Tue, Dec 22 at 7:00 PM ET, EagleBank Arena.",
+     "title": "Up next: vs. McDaniel",
+     "body": "Game 14: vs. McDaniel, Sun, Dec 27 at 4:00 PM ET, EagleBank Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Patriots Muscle Past Bryant, 77-63",
+     "body": "The George Mason University men's basketball team (11-2) used its signature winning method of tenacious defense and drawing fouls to pick up a 77-63 victory over Bryant (6-9) Tuesday night inside EagleBank Arena.",
+     "sources": [
+      {
+       "name": "George Mason athletics",
+       "url": "https://gomason.com/news/2026/12/22/mens-basketball-patriots-muscle-past-bryant-77-63.aspx"
+      }
+     ],
+     "image": "https://gomason.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/AP4_4410-DxO_DeepPRIME_3.jpg",
+     "published": "2026-12-23T03:38:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -139,6 +153,20 @@
    "me": false
   },
   {
+   "team": "Saint Joseph's Hawks",
+   "abbr": "JOES",
+   "w": 11,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "George Mason Patriots",
+   "abbr": "GMU",
+   "w": 11,
+   "l": 2,
+   "me": true
+  },
+  {
    "team": "Rhode Island Rams",
    "abbr": "URI",
    "w": 11,
@@ -146,23 +174,9 @@
    "me": false
   },
   {
-   "team": "Saint Joseph's Hawks",
-   "abbr": "JOES",
-   "w": 10,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "George Mason Patriots",
-   "abbr": "GMU",
-   "w": 10,
-   "l": 2,
-   "me": true
-  },
-  {
    "team": "VCU Rams",
    "abbr": "VCU",
-   "w": 9,
+   "w": 10,
    "l": 3,
    "me": false
   },
@@ -205,7 +219,7 @@
    "team": "La Salle Explorers",
    "abbr": "LAS",
    "w": 8,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
@@ -344,8 +358,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "77-63"
   },
   {
    "wk": "14",
@@ -354,7 +368,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 27",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -505,65 +520,30 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": {
-  "title": "Bryant Bulldogs",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 22 · 7:00 PM ET · EagleBank Arena"
-   ],
-   [
-    "Record",
-    "6-8 · T-3rd in Am. East by overall record"
-   ],
-   [
-    "Last game",
-    "W 99-94 vs. Delaware"
-   ],
-   [
-    "Streak",
-    "W1"
-   ],
-   [
-    "Offense",
-    "68.0 points per game (324th of 365)"
-   ],
-   [
-    "Defense",
-    "71.2 points allowed per game (161st of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "74.8",
+   "v": "75.0",
    "k": "Points per game",
-   "rank": 229,
+   "rank": 221,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "898 points in 12 games"
+   "d": "975 points in 13 games"
   },
   {
-   "v": "59.9",
+   "v": "60.2",
    "k": "Points allowed per game",
    "rank": 4,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "719 allowed"
+   "d": "782 allowed"
   },
   {
-   "v": "+179",
+   "v": "+193",
    "k": "Point differential",
-   "rank": 64,
+   "rank": 56,
    "of": 365,
    "tie": true,
    "lowIsGood": false

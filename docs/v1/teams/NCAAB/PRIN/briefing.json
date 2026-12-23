@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "PRIN",
   "name": "Princeton Tigers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-5",
- "divisionPlace": "T-3rd in Ivy by overall record",
- "streak": "L1",
+ "record": "8-6",
+ "divisionPlace": "T-4th in Ivy by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Temple",
-  "opponentRecord": "7-6",
-  "home": true,
-  "kickoffISO": "2026-12-23T00:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Jadwin Gymnasium",
+  "week": "Game 15",
+  "opponent": "Saint Mary's",
+  "opponentRecord": "11-4",
+  "home": false,
+  "kickoffISO": "2026-12-30T03:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "10:00 PM ET",
+  "venue": "University Credit Union Pavilion",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 84-83 at Long Island University",
-     "body": "Princeton lost to Long Island University 84-83 on the road (Sat, Dec 12). That puts them at 8-5, T-3rd in Ivy by overall record.",
+     "tag": "new",
+     "title": "Lost 78-67 vs. Temple",
+     "body": "Princeton lost to Temple 78-67 at home (Tue, Dec 22). That puts them at 8-6, T-4th in Ivy by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Temple",
-     "body": "Game 14: vs. Temple (7-6), Tue, Dec 22 at 7:00 PM ET, Jadwin Gymnasium.",
+     "title": "Up next: at Saint Mary's",
+     "body": "Game 15: at Saint Mary's (11-4), Tue, Dec 29 at 10:00 PM ET, University Credit Union Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Tigers Fall to Temple, 78-67",
+     "body": "PRINCETON, N.J. – Led by Jackson Hicke with 20 points, the Princeton men's basketball team fell to Temple, 78-67, on Tuesday night in Jadwin Gym.",
+     "sources": [
+      {
+       "name": "Princeton athletics",
+       "url": "https://goprincetontigers.com/news/2026/12/22/mens-basketball-tigers-fall-to-temple"
+      }
+     ],
+     "image": "https://goprincetontigers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/RZ2_4841.JPG",
+     "published": "2026-12-23T03:54:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://goprincetontigers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/CREDIT_BRIAN_FOLEY_MIH_Princeton_and_Northeastern_20261206_0386.jpg",
      "published": "2026-12-07T17:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Tigers Come Up Short Against Northeastern, 77-72",
-     "body": "BOSTON – Coming up just short after a late rally, the Princeton men's basketball team fell to Northeastern, 77-72, in Boston on Sunday.",
-     "sources": [
-      {
-       "name": "Princeton athletics",
-       "url": "https://goprincetontigers.com/news/2026/12/6/mens-basketball-tigers-come-up-short-against-northeastern-77-72"
-      }
-     ],
-     "image": "https://goprincetontigers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/0B3A1146.JPG",
-     "published": "2026-12-06T20:04:00Z"
     }
    ]
   }
@@ -188,18 +188,18 @@
    "me": false
   },
   {
-   "team": "Princeton Tigers",
-   "abbr": "PRIN",
-   "w": 8,
-   "l": 5,
-   "me": true
-  },
-  {
    "team": "Cornell Big Red",
    "abbr": "COR",
    "w": 8,
    "l": 5,
    "me": false
+  },
+  {
+   "team": "Princeton Tigers",
+   "abbr": "PRIN",
+   "w": 8,
+   "l": 6,
+   "me": true
   },
   {
    "team": "Yale Bulldogs",
@@ -226,7 +226,7 @@
    "team": "Harvard Crimson",
    "abbr": "HARV",
    "w": 3,
-   "l": 9,
+   "l": 10,
    "me": false
   }
  ],
@@ -368,8 +368,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "67-78"
   },
   {
    "wk": "15",
@@ -378,7 +378,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -506,31 +507,31 @@
   }
  ],
  "scouting": {
-  "title": "Temple Owls",
+  "title": "Saint Mary's Gaels",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 7:00 PM ET · Jadwin Gymnasium"
+    "Tue, Dec 29 · 10:00 PM ET · University Credit Union Pavilion"
    ],
    [
     "Record",
-    "7-6 · T-8th in American by overall record"
+    "11-4 · T-2nd in WCC by overall record"
    ],
    [
     "Last game",
-    "W 85-78 vs. Wright State"
+    "W 87-72 vs. Harvard"
    ],
    [
     "Streak",
-    "W4"
+    "W2"
    ],
    [
     "Offense",
-    "82.0 points per game (98th of 365)"
+    "86.6 points per game (39th of 365)"
    ],
    [
     "Defense",
-    "75.2 points allowed per game (251st of 365)"
+    "77.1 points allowed per game (287th of 365)"
    ]
   ],
   "keys": [],
@@ -543,27 +544,27 @@
  },
  "teamStats": [
   {
-   "v": "75.4",
+   "v": "74.8",
    "k": "Points per game",
-   "rank": 219,
+   "rank": 224,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "980 points in 13 games"
+   "d": "1047 points in 14 games"
   },
   {
-   "v": "69.5",
+   "v": "70.1",
    "k": "Points allowed per game",
-   "rank": 110,
+   "rank": 132,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "904 allowed"
+   "d": "982 allowed"
   },
   {
-   "v": "+76",
+   "v": "+65",
    "k": "Point differential",
-   "rank": 176,
+   "rank": 189,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "LONG",
   "name": "Longwood Lancers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-6",
+ "record": "8-7",
  "divisionPlace": "2nd in Big South by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Georgia Tech",
-  "opponentRecord": "7-6",
-  "home": false,
-  "kickoffISO": "2026-12-23T00:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "7:00 PM ET",
-  "venue": "McCamish Pavilion",
+  "week": "Game 16",
+  "opponent": "Lynchburg",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-28T22:00:00Z",
+  "dateLabel": "Mon, Dec 28",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Joan Perry Brock Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 90-68 vs. Morgan State",
-     "body": "Longwood beat Morgan State 90-68 at home (Sat, Dec 19). That puts them at 8-6, 2nd in Big South by overall record.",
+     "tag": "new",
+     "title": "Lost 84-74 at Georgia Tech",
+     "body": "Longwood lost to Georgia Tech 84-74 on the road (Tue, Dec 22). That puts them at 8-7, 2nd in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Georgia Tech",
-     "body": "Game 15: at Georgia Tech (7-6), Tue, Dec 22 at 7:00 PM ET, McCamish Pavilion.",
+     "title": "Up next: vs. Lynchburg",
+     "body": "Game 16: vs. Lynchburg, Mon, Dec 28 at 5:00 PM ET, Joan Perry Brock Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Late Georgia Tech Rally Denies Longwood Historic ACC Win",
+     "body": "ATLANTA – A late Georgia Tech run spoiled Longwood's bid for the program's first win over an Atlantic Coast Conference opponent, as the Yellow Jackets rallied for an 84-74 victory Tuesday night at McCamish Pavilion.",
+     "sources": [
+      {
+       "name": "Longwood athletics",
+       "url": "https://longwoodlancers.com/news/2026/12/22/mens-basketball-late-georgia-tech-rally-denies-longwood-historic-acc-win.aspx"
+      }
+     ],
+     "image": "https://longwoodlancers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/BillupsFBdunkatGTBAN08524_njIbX.jpg",
+     "published": "2026-12-23T03:34:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://longwoodlancers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/USAmFourBallAveryMadison.jpg",
      "published": "2026-12-18T23:58:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Longwood Hosts Morgan State on Saturday for Teddy Bear Toss",
-     "body": "FARMVILLE, Va. - Longwood men's basketball welcomes Morgan State to the Joan Perry Brock Center on Saturday afternoon for the program's annual Teddy Bear Toss. Tip-off is set for 3 p.m., and the game will be broadcast on ESPN+ with Sam Hovan (play-by-play) and Dan McHale (analyst) on the call.",
-     "sources": [
-      {
-       "name": "Longwood athletics",
-       "url": "https://longwoodlancers.com/news/2026/12/18/mens-basketball-longwood-hosts-morgan-state-on-saturday-for-teddy-bear-toss.aspx"
-      }
-     ],
-     "image": "https://longwoodlancers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/Jorke3atJMUBAN08837.jpg",
-     "published": "2026-12-18T16:10:00Z"
     }
    ]
   }
@@ -184,20 +184,20 @@
    "team": "Longwood Lancers",
    "abbr": "LONG",
    "w": 8,
-   "l": 6,
+   "l": 7,
    "me": true
   },
   {
-   "team": "Charleston Southern Buccaneers",
-   "abbr": "CHSO",
+   "team": "Radford Highlanders",
+   "abbr": "RAD",
    "w": 7,
    "l": 8,
    "me": false
   },
   {
-   "team": "Radford Highlanders",
-   "abbr": "RAD",
-   "w": 6,
+   "team": "Charleston Southern Buccaneers",
+   "abbr": "CHSO",
+   "w": 7,
    "l": 8,
    "me": false
   },
@@ -385,8 +385,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "74-84"
   },
   {
    "wk": "16",
@@ -395,7 +395,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Mon, Dec 28",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -539,65 +540,30 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "Georgia Tech Yellow Jackets",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 22 · 7:00 PM ET · McCamish Pavilion"
-   ],
-   [
-    "Record",
-    "7-6 · T-2nd in ACC (0-0 conference)"
-   ],
-   [
-    "Last game",
-    "L 68-76 vs. Butler"
-   ],
-   [
-    "Streak",
-    "L2"
-   ],
-   [
-    "Offense",
-    "81.2 points per game (119th of 365)"
-   ],
-   [
-    "Defense",
-    "79.0 points allowed per game (315th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "82.9",
+   "v": "82.3",
    "k": "Points per game",
-   "rank": 78,
+   "rank": 88,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1160 points in 14 games"
+   "d": "1234 points in 15 games"
   },
   {
-   "v": "76.0",
+   "v": "76.5",
    "k": "Points allowed per game",
-   "rank": 260,
+   "rank": 273,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "1064 allowed"
+   "d": "1148 allowed"
   },
   {
-   "v": "+96",
+   "v": "+86",
    "k": "Point differential",
-   "rank": 150,
+   "rank": 166,
    "of": 365,
    "tie": true,
    "lowIsGood": false

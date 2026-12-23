@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "CIN",
   "name": "Cincinnati Bearcats",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "11-1",
- "divisionPlace": "2nd in Big 12 by overall record",
- "streak": "W9",
+ "record": "12-1",
+ "divisionPlace": "T-1st in Big 12 by overall record",
+ "streak": "W10",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Marist",
-  "opponentRecord": "4-7",
+  "week": "Game 14",
+  "opponent": "Bethune-Cookman",
+  "opponentRecord": "2-11",
   "home": true,
-  "kickoffISO": "2026-12-23T00:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-29T22:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "5:00 PM ET",
   "venue": "Fifth Third Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 63-50 vs. Clemson",
-     "body": "Cincinnati beat Clemson 63-50 on a neutral site (Sat, Dec 19). That puts them at 11-1, 2nd in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Won 73-55 vs. Marist",
+     "body": "Cincinnati beat Marist 73-55 at home (Tue, Dec 22). That puts them at 12-1, T-1st in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Marist",
-     "body": "Game 13: vs. Marist (4-7), Tue, Dec 22 at 7:00 PM ET, Fifth Third Arena.",
+     "title": "Up next: vs. Bethune-Cookman",
+     "body": "Game 14: vs. Bethune-Cookman (2-11), Tue, Dec 29 at 5:00 PM ET, Fifth Third Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -66,7 +66,7 @@
   {
    "team": "Cincinnati Bearcats",
    "abbr": "CIN",
-   "w": 11,
+   "w": 12,
    "l": 1,
    "me": true
   },
@@ -94,8 +94,15 @@
   {
    "team": "TCU Horned Frogs",
    "abbr": "TCU",
-   "w": 10,
+   "w": 11,
    "l": 2,
+   "me": false
+  },
+  {
+   "team": "BYU Cougars",
+   "abbr": "BYU",
+   "w": 11,
+   "l": 3,
    "me": false
   },
   {
@@ -108,13 +115,6 @@
   {
    "team": "Oklahoma State Cowboys",
    "abbr": "OKST",
-   "w": 10,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "BYU Cougars",
-   "abbr": "BYU",
    "w": 10,
    "l": 3,
    "me": false
@@ -155,16 +155,16 @@
    "me": false
   },
   {
-   "team": "Colorado Buffaloes",
-   "abbr": "COLO",
+   "team": "Utah Utes",
+   "abbr": "UTAH",
    "w": 7,
    "l": 6,
    "me": false
   },
   {
-   "team": "Utah Utes",
-   "abbr": "UTAH",
-   "w": 6,
+   "team": "Colorado Buffaloes",
+   "abbr": "COLO",
+   "w": 7,
    "l": 6,
    "me": false
   }
@@ -297,8 +297,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "73-55"
   },
   {
    "wk": "14",
@@ -307,7 +307,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -469,19 +470,19 @@
   }
  ],
  "scouting": {
-  "title": "Marist Red Foxes",
+  "title": "Bethune-Cookman Wildcats",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 7:00 PM ET · Fifth Third Arena"
+    "Tue, Dec 29 · 5:00 PM ET · Fifth Third Arena"
    ],
    [
     "Record",
-    "4-7 · T-10th in Metro (0-2 conference)"
+    "2-11 · T-5th in SWAC by overall record"
    ],
    [
     "Last game",
-    "L 33-62 at Tennessee"
+    "L 73-76 at Florida State"
    ],
    [
     "Streak",
@@ -489,11 +490,11 @@
    ],
    [
     "Offense",
-    "60.3 points per game (361st of 365)"
+    "69.5 points per game (306th of 365)"
    ],
    [
     "Defense",
-    "64.4 points allowed per game (35th of 365)"
+    "78.1 points allowed per game (299th of 365)"
    ]
   ],
   "keys": [],
@@ -506,27 +507,27 @@
  },
  "teamStats": [
   {
-   "v": "80.0",
+   "v": "79.5",
    "k": "Points per game",
-   "rank": 135,
+   "rank": 139,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "960 points in 12 games"
+   "d": "1033 points in 13 games"
   },
   {
-   "v": "63.5",
+   "v": "62.8",
    "k": "Points allowed per game",
-   "rank": 27,
+   "rank": 17,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "762 allowed"
+   "d": "817 allowed"
   },
   {
-   "v": "+198",
+   "v": "+216",
    "k": "Point differential",
-   "rank": 51,
+   "rank": 43,
    "of": 365,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "PROV",
   "name": "Providence Friars",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-5",
- "divisionPlace": "T-1st in Big East (1-0 conference)",
- "streak": "L1",
+ "record": "8-6",
+ "divisionPlace": "T-4th in Big East (1-1 conference)",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Villanova",
-  "opponentRecord": "8-4",
-  "home": false,
-  "kickoffISO": "2026-12-22T23:30:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "6:30 PM ET",
-  "venue": "Finneran Pavilion",
+  "week": "Game 15",
+  "opponent": "No. 14 St. John's",
+  "opponentRecord": "11-2",
+  "home": true,
+  "kickoffISO": "2026-12-30T23:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Amica Mutual Pavilion",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 80-60 vs. Syracuse",
-     "body": "Providence lost to Syracuse 80-60 on a neutral site (Sat, Dec 19). That puts them at 8-5, T-1st in Big East (1-0 conference).",
+     "tag": "new",
+     "title": "Lost 73-64 at Villanova",
+     "body": "Providence lost to Villanova 73-64 on the road (Tue, Dec 22). That puts them at 8-6, T-4th in Big East (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Villanova",
-     "body": "Game 14: at Villanova (8-4), Tue, Dec 22 at 6:30 PM ET, Finneran Pavilion.",
+     "title": "Up next: vs. St. John's",
+     "body": "Game 15: vs. No. 14 St. John's (11-2), Wed, Dec 30 at 6:00 PM ET, Amica Mutual Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Men’s Basketball Defeated At Villanova, 73-64",
+     "body": "VILLANOVA, Pa. - The Providence College men's basketball team fell to Villanova, 73-64, in BIG EAST play on Tuesday, Dec. 22, at Finneran Pavilion in Villanova, Pa. The Friars fell to 1-1 in conference play. Arrinten Page (Atlanta, Ga.) led the Friars with 18 points, six rebounds, three assists and a block.",
+     "sources": [
+      {
+       "name": "Providence athletics",
+       "url": "https://friars.com/news/2026/12/22/mens-basketball-mens-basketball-defeated-at-villanova-73-64"
+      }
+     ],
+     "image": "https://friars.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/MLP09736.jpg",
+     "published": "2026-12-23T02:16:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -118,13 +132,6 @@
    "me": false
   },
   {
-   "team": "Creighton Bluejays",
-   "abbr": "CREI",
-   "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Marquette Golden Eagles",
    "abbr": "MARQ",
    "w": 1,
@@ -132,10 +139,31 @@
    "me": false
   },
   {
+   "team": "Xavier Musketeers",
+   "abbr": "XAV",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Creighton Bluejays",
+   "abbr": "CREI",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Villanova Wildcats",
+   "abbr": "VILL",
+   "w": 1,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Providence Friars",
    "abbr": "PROV",
    "w": 1,
-   "l": 0,
+   "l": 1,
    "me": true
   },
   {
@@ -146,8 +174,8 @@
    "me": false
   },
   {
-   "team": "Xavier Musketeers",
-   "abbr": "XAV",
+   "team": "DePaul Blue Demons",
+   "abbr": "DEP",
    "w": 0,
    "l": 1,
    "me": false
@@ -157,20 +185,6 @@
    "abbr": "CONN",
    "w": 0,
    "l": 0,
-   "me": false
-  },
-  {
-   "team": "Villanova Wildcats",
-   "abbr": "VILL",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "DePaul Blue Demons",
-   "abbr": "DEP",
-   "w": 0,
-   "l": 1,
    "me": false
   },
   {
@@ -319,8 +333,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "6:30 PM ET",
-   "next": true
+   "result": "L",
+   "score": "64-73"
   },
   {
    "wk": "15",
@@ -329,7 +343,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -485,31 +500,35 @@
   }
  ],
  "scouting": {
-  "title": "Villanova Wildcats",
+  "title": "St. John's Red Storm",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 6:30 PM ET · Finneran Pavilion"
+    "Wed, Dec 30 · 6:00 PM ET · Amica Mutual Pavilion"
    ],
    [
     "Record",
-    "8-4 · T-6th in Big East (0-1 conference)"
+    "11-2 · T-1st in Big East (1-0 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 14 in the AP Top 25"
    ],
    [
     "Last game",
-    "L 77-86 at Creighton"
+    "W 72-61 vs. DePaul"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "74.9 points per game (227th of 365)"
+    "86.6 points per game (38th of 365)"
    ],
    [
     "Defense",
-    "67.8 points allowed per game (85th of 365)"
+    "68.7 points allowed per game (96th of 365)"
    ]
   ],
   "keys": [],
@@ -522,27 +541,27 @@
  },
  "teamStats": [
   {
-   "v": "74.9",
+   "v": "74.1",
    "k": "Points per game",
-   "rank": 226,
+   "rank": 243,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "974 points in 13 games"
+   "d": "1038 points in 14 games"
   },
   {
-   "v": "66.4",
+   "v": "66.9",
    "k": "Points allowed per game",
-   "rank": 59,
+   "rank": 69,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "863 allowed"
+   "d": "936 allowed"
   },
   {
-   "v": "+111",
+   "v": "+102",
    "k": "Point differential",
-   "rank": 133,
+   "rank": 147,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "PAC",
   "name": "Pacific Tigers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-5",
- "divisionPlace": "T-5th in WCC by overall record",
- "streak": "W1",
+ "record": "10-5",
+ "divisionPlace": "5th in WCC by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Sacramento State",
-  "opponentRecord": "3-7",
+  "week": "Game 16",
+  "opponent": "No. 17 Utah State",
+  "opponentRecord": "11-2",
   "home": false,
-  "kickoffISO": "2026-12-23T03:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "10:00 PM ET",
-  "venue": "The Well",
+  "kickoffISO": "2026-12-30T02:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "9:00 PM ET",
+  "venue": "Dee Glen Smith Spectrum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 88-83 vs. Southern",
-     "body": "Pacific beat Southern 88-83 at home (Fri, Dec 18). That puts them at 9-5, T-5th in WCC by overall record.",
+     "tag": "new",
+     "title": "Won 83-75 at Sacramento State",
+     "body": "Pacific beat Sacramento State 83-75 on the road (Tue, Dec 22). That puts them at 10-5, 5th in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Sacramento State",
-     "body": "Game 15: at Sacramento State (3-7), Tue, Dec 22 at 10:00 PM ET, The Well.",
+     "title": "Up next: at Utah State",
+     "body": "Game 16: at No. 17 Utah State (11-2), Tue, Dec 29 at 9:00 PM ET, Dee Glen Smith Spectrum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Double-Doubles from Pitt and Nyorha Power Pacific Past Sacramento State",
+     "body": "SACRAMENTO, Calif. – Behind a pair of double-doubles and five double-digit scorers, University of the Pacific men's basketball team (10-5) defeated Sacramento State (3-8) 83-75 Tuesday evening at Hornet Pavilion.",
+     "sources": [
+      {
+       "name": "Pacific athletics",
+       "url": "https://pacifictigers.com/news/2026/12/22/mens-basketball-double-doubles-from-pitt-and-nyorha-power-pacific-past-sacramento-state.aspx"
+      }
+     ],
+     "image": "https://pacifictigers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/_DSC2923_2_Fqe2V.JPG",
+     "published": "2026-12-23T06:17:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -96,20 +110,6 @@
      ],
      "image": "https://pacifictigers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/17/JLG_0306.jpg",
      "published": "2026-12-18T02:48:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men's Basketball Drops Narrow Decision at New Mexico State",
-     "body": "LAS CRUCES, N.M. – University of the Pacific men's basketball team (8-5) dropped a hard-fought 55-52 nonconference decision at New Mexico State (3-8) Tuesday evening at the Pan American Center.",
-     "sources": [
-      {
-       "name": "Pacific athletics",
-       "url": "https://pacifictigers.com/news/2026/12/15/mens-basketball-drops-narrow-decision-at-new-mexico-state.aspx"
-      }
-     ],
-     "image": "https://pacifictigers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/_05A1726_pGpY8.jpeg",
-     "published": "2026-12-16T07:03:00Z"
     }
    ]
   }
@@ -120,21 +120,21 @@
   {
    "team": "Seattle U Redhawks",
    "abbr": "SEA",
-   "w": 10,
+   "w": 11,
    "l": 3,
+   "me": false
+  },
+  {
+   "team": "Saint Mary's Gaels",
+   "abbr": "SMC",
+   "w": 11,
+   "l": 4,
    "me": false
   },
   {
    "team": "Pepperdine Waves",
    "abbr": "PEPP",
    "w": 11,
-   "l": 4,
-   "me": false
-  },
-  {
-   "team": "Saint Mary's Gaels",
-   "abbr": "SMC",
-   "w": 10,
    "l": 4,
    "me": false
   },
@@ -148,7 +148,7 @@
   {
    "team": "Pacific Tigers",
    "abbr": "PAC",
-   "w": 9,
+   "w": 10,
    "l": 5,
    "me": true
   },
@@ -336,8 +336,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "10:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "83-75"
   },
   {
    "wk": "16",
@@ -346,7 +346,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 29",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -480,31 +481,35 @@
   }
  ],
  "scouting": {
-  "title": "Sacramento State Hornets",
+  "title": "Utah State Aggies",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 10:00 PM ET · The Well"
+    "Tue, Dec 29 · 9:00 PM ET · Dee Glen Smith Spectrum"
    ],
    [
     "Record",
-    "3-7 · T-9th in Big West (0-2 conference)"
+    "11-2 · 3rd in Pac-12 by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 17 in the AP Top 25"
    ],
    [
     "Last game",
-    "W 88-68 at Fresno State"
+    "L 66-78 vs. George Washington"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "77.0 points per game (187th of 365)"
+    "94.6 points per game (3rd of 365)"
    ],
    [
     "Defense",
-    "76.3 points allowed per game (271st of 365)"
+    "70.1 points allowed per game (127th of 365)"
    ]
   ],
   "keys": [],
@@ -517,27 +522,27 @@
  },
  "teamStats": [
   {
-   "v": "73.6",
+   "v": "74.3",
    "k": "Points per game",
-   "rank": 253,
+   "rank": 240,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1031 points in 14 games"
+   "d": "1114 points in 15 games"
   },
   {
-   "v": "62.5",
+   "v": "63.3",
    "k": "Points allowed per game",
-   "rank": 18,
+   "rank": 27,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "875 allowed"
+   "d": "950 allowed"
   },
   {
-   "v": "+156",
+   "v": "+164",
    "k": "Point differential",
-   "rank": 92,
+   "rank": 85,
    "of": 365,
    "tie": true,
    "lowIsGood": false

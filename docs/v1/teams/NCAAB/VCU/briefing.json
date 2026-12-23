@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "VCU",
   "name": "VCU Rams",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-3",
+ "record": "10-3",
  "divisionPlace": "7th in A-10 by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Morgan State",
-  "opponentRecord": "4-9",
-  "home": true,
-  "kickoffISO": "2026-12-23T00:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Siegel Center",
+  "week": "Game 14",
+  "opponent": "St. Bonaventure",
+  "opponentRecord": "9-4",
+  "home": false,
+  "kickoffISO": "2026-12-31T01:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Reilly Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 90-86 vs. Mississippi State",
-     "body": "VCU lost to Mississippi State 90-86 on a neutral site (Sat, Dec 19). That puts them at 9-3, 7th in A-10 by overall record.",
+     "tag": "new",
+     "title": "Won 100-71 vs. Morgan State",
+     "body": "VCU beat Morgan State 100-71 at home (Tue, Dec 22). That puts them at 10-3, 7th in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Morgan State",
-     "body": "Game 13: vs. Morgan State (4-9), Tue, Dec 22 at 7:00 PM ET, Siegel Center.",
+     "title": "Up next: at St. Bonaventure",
+     "body": "Game 14: at St. Bonaventure (9-4), Wed, Dec 30 at 8:00 PM ET, Reilly Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "DJOKOVIC LEADS FIVE RAMS IN DOUBLE FIGURES AS VCU ROLLS 100-71",
+     "body": "Black and Gold close out non-conference play at 10-3",
+     "sources": [
+      {
+       "name": "VCU athletics",
+       "url": "https://vcuathletics.com/news/2026/12/22/mens-basketball-djokovic-leads-five-rams-in-double-figures-as-vcu-rolls-100-71"
+      }
+     ],
+     "image": "https://vcuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/djokovic-dunk-main-1222.jpg",
+     "published": "2026-12-23T03:42:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://vcuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/mbb-recruits2627-main.jpg",
      "published": "2026-12-02T17:20:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "LEWIS’ HEROICS LIFT VCU PAST WASHINGTON IN ANOTHER MAUI THRILLER",
-     "body": "Rams win on final possession for second straight night",
-     "sources": [
-      {
-       "name": "VCU athletics",
-       "url": "https://vcuathletics.com/news/2026/11/26/mens-basketball-lewis-heroics-lift-vcu-past-washington-in-another-maui-thriller"
-      }
-     ],
-     "image": "https://vcuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/25/lewis-MAui-main-1125.jpg",
-     "published": "2026-11-26T06:46:00Z"
     }
    ]
   }
@@ -195,6 +195,20 @@
    "me": false
   },
   {
+   "team": "Saint Joseph's Hawks",
+   "abbr": "JOES",
+   "w": 11,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "George Mason Patriots",
+   "abbr": "GMU",
+   "w": 11,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Rhode Island Rams",
    "abbr": "URI",
    "w": 11,
@@ -202,23 +216,9 @@
    "me": false
   },
   {
-   "team": "Saint Joseph's Hawks",
-   "abbr": "JOES",
-   "w": 10,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "George Mason Patriots",
-   "abbr": "GMU",
-   "w": 10,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "VCU Rams",
    "abbr": "VCU",
-   "w": 9,
+   "w": 10,
    "l": 3,
    "me": true
   },
@@ -261,7 +261,7 @@
    "team": "La Salle Explorers",
    "abbr": "LAS",
    "w": 8,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
@@ -400,8 +400,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "100-71"
   },
   {
    "wk": "14",
@@ -410,7 +410,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 30",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -553,31 +554,31 @@
   }
  ],
  "scouting": {
-  "title": "Morgan State Bears",
+  "title": "St. Bonaventure Bonnies",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 7:00 PM ET · Siegel Center"
+    "Wed, Dec 30 · 8:00 PM ET · Reilly Center"
    ],
    [
     "Record",
-    "4-9 · 3rd in MEAC by overall record"
+    "9-4 · T-8th in A-10 by overall record"
    ],
    [
     "Last game",
-    "L 68-90 at Longwood"
+    "L 64-67 vs. Mercyhurst"
    ],
    [
     "Streak",
-    "L8"
+    "L1"
    ],
    [
     "Offense",
-    "71.0 points per game (297th of 365)"
+    "76.6 points per game (193rd of 365)"
    ],
    [
     "Defense",
-    "76.8 points allowed per game (280th of 365)"
+    "68.1 points allowed per game (89th of 365)"
    ]
   ],
   "keys": [],
@@ -590,27 +591,27 @@
  },
  "teamStats": [
   {
-   "v": "82.6",
+   "v": "83.9",
    "k": "Points per game",
-   "rank": 85,
+   "rank": 59,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "991 points in 12 games"
+   "d": "1091 points in 13 games"
   },
   {
-   "v": "69.6",
+   "v": "69.7",
    "k": "Points allowed per game",
-   "rank": 112,
+   "rank": 116,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "835 allowed"
+   "d": "906 allowed"
   },
   {
-   "v": "+156",
+   "v": "+185",
    "k": "Point differential",
-   "rank": 92,
+   "rank": 65,
    "of": 365,
    "tie": true,
    "lowIsGood": false

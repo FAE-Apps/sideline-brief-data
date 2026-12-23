@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "BYU",
   "name": "BYU Cougars",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-3",
- "divisionPlace": "T-7th in Big 12 by overall record",
- "streak": "L1",
+ "record": "11-3",
+ "divisionPlace": "7th in Big 12 by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "La Salle",
-  "opponentRecord": "8-5",
-  "home": true,
-  "kickoffISO": "2026-12-23T02:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "9:00 PM ET",
-  "venue": "Marriott Center",
+  "week": "Game 15",
+  "opponent": "Arizona State",
+  "opponentRecord": "9-3",
+  "home": false,
+  "kickoffISO": "2027-01-03T03:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "10:00 PM ET",
+  "venue": "Desert Financial Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 70-69 vs. San Diego State",
-     "body": "BYU lost to San Diego State 70-69 on a neutral site (Sat, Dec 19). That puts them at 10-3, T-7th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Won 78-49 vs. La Salle",
+     "body": "BYU beat La Salle 78-49 at home (Tue, Dec 22). That puts them at 11-3, 7th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. La Salle",
-     "body": "Game 14: vs. La Salle (8-5), Tue, Dec 22 at 9:00 PM ET, Marriott Center.",
+     "title": "Up next: at Arizona State",
+     "body": "Game 15: at Arizona State (9-3), Sat, Jan 2 at 10:00 PM ET, Desert Financial Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -66,7 +66,7 @@
   {
    "team": "Cincinnati Bearcats",
    "abbr": "CIN",
-   "w": 11,
+   "w": 12,
    "l": 1,
    "me": false
   },
@@ -94,9 +94,16 @@
   {
    "team": "TCU Horned Frogs",
    "abbr": "TCU",
-   "w": 10,
+   "w": 11,
    "l": 2,
    "me": false
+  },
+  {
+   "team": "BYU Cougars",
+   "abbr": "BYU",
+   "w": 11,
+   "l": 3,
+   "me": true
   },
   {
    "team": "Iowa State Cyclones",
@@ -111,13 +118,6 @@
    "w": 10,
    "l": 3,
    "me": false
-  },
-  {
-   "team": "BYU Cougars",
-   "abbr": "BYU",
-   "w": 10,
-   "l": 3,
-   "me": true
   },
   {
    "team": "Arizona State Sun Devils",
@@ -155,16 +155,16 @@
    "me": false
   },
   {
-   "team": "Colorado Buffaloes",
-   "abbr": "COLO",
+   "team": "Utah Utes",
+   "abbr": "UTAH",
    "w": 7,
    "l": 6,
    "me": false
   },
   {
-   "team": "Utah Utes",
-   "abbr": "UTAH",
-   "w": 6,
+   "team": "Colorado Buffaloes",
+   "abbr": "COLO",
+   "w": 7,
    "l": 6,
    "me": false
   }
@@ -307,8 +307,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "9:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "78-49"
   },
   {
    "wk": "15",
@@ -317,7 +317,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -474,19 +475,19 @@
   }
  ],
  "scouting": {
-  "title": "La Salle Explorers",
+  "title": "Arizona State Sun Devils",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 9:00 PM ET · Marriott Center"
+    "Sat, Jan 2 · 10:00 PM ET · Desert Financial Arena"
    ],
    [
     "Record",
-    "8-5 · T-11th in A-10 by overall record"
+    "9-3 · T-10th in Big 12 by overall record"
    ],
    [
     "Last game",
-    "W 89-64 vs. Delaware Valley"
+    "W 78-59 vs. San Diego"
    ],
    [
     "Streak",
@@ -494,11 +495,11 @@
    ],
    [
     "Offense",
-    "76.4 points per game (197th of 365)"
+    "79.4 points per game (140th of 365)"
    ],
    [
     "Defense",
-    "74.5 points allowed per game (239th of 365)"
+    "67.3 points allowed per game (74th of 365)"
    ]
   ],
   "keys": [],
@@ -511,29 +512,29 @@
  },
  "teamStats": [
   {
-   "v": "89.3",
+   "v": "88.5",
    "k": "Points per game",
-   "rank": 14,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "1161 points in 13 games"
-  },
-  {
-   "v": "71.2",
-   "k": "Points allowed per game",
-   "rank": 157,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "925 allowed"
-  },
-  {
-   "v": "+236",
-   "k": "Point differential",
-   "rank": 31,
+   "rank": 21,
    "of": 365,
    "tie": false,
+   "lowIsGood": false,
+   "d": "1239 points in 14 games"
+  },
+  {
+   "v": "69.6",
+   "k": "Points allowed per game",
+   "rank": 111,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "974 allowed"
+  },
+  {
+   "v": "+265",
+   "k": "Point differential",
+   "rank": 20,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

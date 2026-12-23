@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "ORU",
   "name": "Oral Roberts Golden Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
- "divisionPlace": "T-4th in Summit by overall record",
- "streak": "L2",
+ "record": "7-6",
+ "divisionPlace": "3rd in Summit by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Central Baptist College",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-23T01:00:00Z",
-  "dateLabel": "Tue, Dec 22",
+  "week": "Game 14",
+  "opponent": "TCU",
+  "opponentRecord": "11-2",
+  "home": false,
+  "kickoffISO": "2026-12-30T01:00:00Z",
+  "dateLabel": "Tue, Dec 29",
   "timeLabel": "8:00 PM ET",
-  "venue": "Mabee Center",
+  "venue": "Schollmaier Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 96-93 vs. Central Arkansas",
-     "body": "Oral Roberts lost to Central Arkansas 96-93 at home (Sat, Dec 19). That puts them at 6-6, T-4th in Summit by overall record.",
+     "tag": "new",
+     "title": "Won 105-57 vs. Central Baptist College",
+     "body": "Oral Roberts beat Central Baptist College 105-57 at home (Tue, Dec 22). That puts them at 7-6, 3rd in Summit by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Central Baptist College",
-     "body": "Game 13: vs. Central Baptist College, Tue, Dec 22 at 8:00 PM ET, Mabee Center.",
+     "title": "Up next: at TCU",
+     "body": "Game 14: at TCU (11-2), Tue, Dec 29 at 8:00 PM ET, Schollmaier Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "#ORUMBB Routs Central Baptist 105-57 as Couto Sets Career High",
+     "body": "TULSA, Okla. – Alex Couto scored a career-high 21 points off the bench, and the Oral Roberts men's basketball team scored over 100 points for the first time this season to beat Central Baptist 105-57 on Tuesday night in the annual Christmas Slam at the Mabee Center.",
+     "sources": [
+      {
+       "name": "Oral Roberts athletics",
+       "url": "https://oruathletics.com/news/2026/12/22/mens-basketball-orumbb-routs-central-baptist-105-57-as-couto-sets-career-high.aspx"
+      }
+     ],
+     "image": "https://oruathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/MBB_CBC_Reacp.png",
+     "published": "2026-12-23T03:27:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -132,10 +146,17 @@
    "me": false
   },
   {
+   "team": "Oral Roberts Golden Eagles",
+   "abbr": "ORU",
+   "w": 7,
+   "l": 6,
+   "me": true
+  },
+  {
    "team": "St. Thomas-Minnesota Tommies",
    "abbr": "STMN",
    "w": 9,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
@@ -153,13 +174,6 @@
    "me": false
   },
   {
-   "team": "Oral Roberts Golden Eagles",
-   "abbr": "ORU",
-   "w": 6,
-   "l": 6,
-   "me": true
-  },
-  {
    "team": "Omaha Mavericks",
    "abbr": "OMA",
    "w": 6,
@@ -170,7 +184,7 @@
    "team": "North Dakota State Bison",
    "abbr": "NDSU",
    "w": 5,
-   "l": 11,
+   "l": 12,
    "me": false
   }
  ],
@@ -302,8 +316,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "105-57"
   },
   {
    "wk": "14",
@@ -312,7 +326,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -448,32 +463,67 @@
    "time": "8:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "TCU Horned Frogs",
+  "facts": [
+   [
+    "Game",
+    "Tue, Dec 29 · 8:00 PM ET · Schollmaier Arena"
+   ],
+   [
+    "Record",
+    "11-2 · T-4th in Big 12 by overall record"
+   ],
+   [
+    "Last game",
+    "W 99-79 vs. Houston Christian"
+   ],
+   [
+    "Streak",
+    "W6"
+   ],
+   [
+    "Offense",
+    "88.7 points per game (17th of 365)"
+   ],
+   [
+    "Defense",
+    "71.1 points allowed per game (157th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "75.2",
+   "v": "77.5",
    "k": "Points per game",
-   "rank": 221,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "902 points in 12 games"
-  },
-  {
-   "v": "71.8",
-   "k": "Points allowed per game",
    "rank": 174,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "861 allowed"
+   "lowIsGood": false,
+   "d": "1007 points in 13 games"
   },
   {
-   "v": "+41",
-   "k": "Point differential",
-   "rank": 214,
+   "v": "70.6",
+   "k": "Points allowed per game",
+   "rank": 143,
    "of": 365,
-   "tie": true,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "918 allowed"
+  },
+  {
+   "v": "+89",
+   "k": "Point differential",
+   "rank": 161,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

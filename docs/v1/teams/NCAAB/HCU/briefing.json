@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T01:43:21Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
+ "updated": "2026-12-23T07:45:02Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
  "team": {
   "abbr": "HCU",
   "name": "Houston Christian Huskies",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-3",
+ "record": "9-4",
  "divisionPlace": "T-6th in Southland (2-2 conference)",
- "streak": "W2",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "TCU",
-  "opponentRecord": "10-2",
+  "week": "Game 14",
+  "opponent": "Oklahoma State",
+  "opponentRecord": "10-3",
   "home": false,
-  "kickoffISO": "2026-12-23T01:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Schollmaier Arena",
+  "kickoffISO": "2026-12-29T19:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Gallagher-Iba Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 91-67 vs. New Orleans",
-     "body": "Houston Christian beat New Orleans 91-67 at home (Sat, Dec 19). That puts them at 9-3, T-6th in Southland (2-2 conference).",
+     "tag": "new",
+     "title": "Lost 99-79 at TCU",
+     "body": "Houston Christian lost to TCU 99-79 on the road (Tue, Dec 22). That puts them at 9-4, T-6th in Southland (2-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at TCU",
-     "body": "Game 13: at TCU (10-2), Tue, Dec 22 at 8:00 PM ET, Schollmaier Arena.",
+     "title": "Up next: at Oklahoma State",
+     "body": "Game 14: at Oklahoma State (10-3), Tue, Dec 29 at 2:00 PM ET, Gallagher-Iba Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "MBB: Huskies fall to Horned Frogs in Fort Worth",
+     "body": "FORT WORTH, Texas --- Houston Christian University gave Texas Christian University all it could handle before the Horned Frogs pulled away over the final six minutes, defeating the Huskies 99-79 at Schollmaier Arena on Tuesday night.",
+     "sources": [
+      {
+       "name": "Houston Christian athletics",
+       "url": "https://hcuhuskies.com/news/2026/12/22/mens-basketball-mbb-huskies-fall-to-frogs-in-fort-worth.aspx"
+      }
+     ],
+     "image": "https://hcuhuskies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/11_-_Mubiru__TCU_dribble_.jpg",
+     "published": "2026-12-23T03:36:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -344,8 +358,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "79-99"
   },
   {
    "wk": "14",
@@ -354,7 +368,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -514,31 +529,31 @@
   }
  ],
  "scouting": {
-  "title": "TCU Horned Frogs",
+  "title": "Oklahoma State Cowboys",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 8:00 PM ET · Schollmaier Arena"
+    "Tue, Dec 29 · 2:00 PM ET · Gallagher-Iba Arena"
    ],
    [
     "Record",
-    "10-2 · 6th in Big 12 by overall record"
+    "10-3 · T-8th in Big 12 by overall record"
    ],
    [
     "Last game",
-    "W 90-67 vs. Holy Cross"
+    "W 96-71 vs. Northwestern"
    ],
    [
     "Streak",
-    "W5"
+    "W2"
    ],
    [
     "Offense",
-    "87.8 points per game (24th of 365)"
+    "88.1 points per game (23rd of 365)"
    ],
    [
     "Defense",
-    "70.4 points allowed per game (138th of 365)"
+    "70.2 points allowed per game (134th of 365)"
    ]
   ],
   "keys": [],
@@ -551,29 +566,29 @@
  },
  "teamStats": [
   {
-   "v": "84.4",
+   "v": "84.0",
    "k": "Points per game",
-   "rank": 53,
+   "rank": 57,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": false,
+   "d": "1092 points in 13 games"
+  },
+  {
+   "v": "72.0",
+   "k": "Points allowed per game",
+   "rank": 178,
    "of": 365,
    "tie": false,
-   "lowIsGood": false,
-   "d": "1013 points in 12 games"
-  },
-  {
-   "v": "69.8",
-   "k": "Points allowed per game",
-   "rank": 119,
-   "of": 365,
-   "tie": true,
    "lowIsGood": true,
-   "d": "837 allowed"
+   "d": "936 allowed"
   },
   {
-   "v": "+176",
+   "v": "+156",
    "k": "Point differential",
-   "rank": 71,
+   "rank": 95,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],
