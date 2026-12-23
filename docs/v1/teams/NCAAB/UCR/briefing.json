@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "UCR",
   "name": "UC Riverside Highlanders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-7",
+ "record": "4-8",
  "divisionPlace": "T-9th in Big West (0-2 conference)",
- "streak": "L4",
+ "streak": "L5",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "No. 10 UCLA",
-  "opponentRecord": "11-1",
-  "home": false,
-  "kickoffISO": "2026-12-22T21:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Pauley Pavilion",
+  "week": "Game 13",
+  "opponent": "Cal Poly",
+  "opponentRecord": "3-7",
+  "home": true,
+  "kickoffISO": "2026-12-31T22:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "5:00 PM ET",
+  "venue": "SRC Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 97-93 vs. Utah Tech",
-     "body": "UC Riverside lost to Utah Tech 97-93 at home (Fri, Dec 18). That puts them at 4-7, T-9th in Big West (0-2 conference).",
+     "tag": "new",
+     "title": "Lost 82-50 at UCLA",
+     "body": "UC Riverside lost to No. 10 UCLA 82-50 on the road (Tue, Dec 22). That puts them at 4-8, T-9th in Big West (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at UCLA",
-     "body": "Game 12: at No. 10 UCLA (11-1), Tue, Dec 22 at 4:00 PM ET, Pauley Pavilion.",
+     "title": "Up next: vs. Cal Poly",
+     "body": "Game 13: vs. Cal Poly (3-7), Thu, Dec 31 at 5:00 PM ET, SRC Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -216,15 +216,15 @@
    "me": false
   },
   {
-   "team": "Cal State Bakersfield Roadrunners",
-   "abbr": "CSUB",
+   "team": "Utah Valley Wolverines",
+   "abbr": "UVU",
    "w": 1,
    "l": 1,
    "me": false
   },
   {
-   "team": "Utah Valley Wolverines",
-   "abbr": "UVU",
+   "team": "Cal State Bakersfield Roadrunners",
+   "abbr": "CSUB",
    "w": 1,
    "l": 1,
    "me": false
@@ -376,8 +376,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 22",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "50-82"
   },
   {
    "wk": "13",
@@ -386,7 +386,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Thu, Dec 31",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -561,35 +562,31 @@
   }
  ],
  "scouting": {
-  "title": "UCLA Bruins",
+  "title": "Cal Poly Mustangs",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 4:00 PM ET · Pauley Pavilion"
+    "Thu, Dec 31 · 5:00 PM ET · SRC Arena"
    ],
    [
     "Record",
-    "11-1 · T-1st in Big Ten (2-0 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 10 in the AP Top 25"
+    "3-7 · T-9th in Big West (0-2 conference)"
    ],
    [
     "Last game",
-    "W 114-46 vs. Quinnipiac"
+    "L 79-99 at Colorado"
    ],
    [
     "Streak",
-    "W5"
+    "L4"
    ],
    [
     "Offense",
-    "91.3 points per game (7th of 365)"
+    "74.4 points per game (240th of 365)"
    ],
    [
     "Defense",
-    "65.5 points allowed per game (45th of 365)"
+    "83.2 points allowed per game (349th of 365)"
    ]
   ],
   "keys": [],
@@ -602,27 +599,27 @@
  },
  "teamStats": [
   {
-   "v": "78.3",
+   "v": "75.9",
    "k": "Points per game",
-   "rank": 164,
+   "rank": 206,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "861 points in 11 games"
+   "d": "911 points in 12 games"
   },
   {
-   "v": "73.3",
+   "v": "74.0",
    "k": "Points allowed per game",
-   "rank": 205,
+   "rank": 224,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "806 allowed"
+   "d": "888 allowed"
   },
   {
-   "v": "+55",
+   "v": "+23",
    "k": "Point differential",
-   "rank": 199,
+   "rank": 232,
    "of": 365,
    "tie": true,
    "lowIsGood": false

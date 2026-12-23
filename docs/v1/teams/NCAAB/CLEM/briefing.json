@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "CLEM",
   "name": "Clemson Tigers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-7",
+ "record": "7-7",
  "divisionPlace": "T-2nd in ACC (0-0 conference)",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Colgate",
-  "opponentRecord": "7-6",
+  "week": "Game 15",
+  "opponent": "No. 7 Virginia",
+  "opponentRecord": "12-1",
   "home": true,
-  "kickoffISO": "2026-12-22T19:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "2:00 PM ET",
+  "kickoffISO": "2026-12-29T17:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "12:00 PM ET",
   "venue": "Littlejohn Coliseum",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 63-50 vs. Cincinnati",
-     "body": "Clemson lost to Cincinnati 63-50 on a neutral site (Sat, Dec 19). That puts them at 6-7, T-2nd in ACC (0-0 conference).",
+     "tag": "new",
+     "title": "Won 72-61 vs. Colgate",
+     "body": "Clemson beat Colgate 72-61 at home (Tue, Dec 22). That puts them at 7-7, T-2nd in ACC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Colgate",
-     "body": "Game 14: vs. Colgate (7-6), Tue, Dec 22 at 2:00 PM ET, Littlejohn Coliseum.",
+     "title": "Up next: vs. Virginia",
+     "body": "Game 15: vs. No. 7 Virginia (12-1), Tue, Dec 29 at 12:00 PM ET, Littlejohn Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -99,6 +99,13 @@
    "me": false
   },
   {
+   "team": "California Golden Bears",
+   "abbr": "CAL",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Miami Hurricanes",
    "abbr": "MIA",
    "w": 0,
@@ -120,22 +127,8 @@
    "me": false
   },
   {
-   "team": "California Golden Bears",
-   "abbr": "CAL",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Boston College Eagles",
    "abbr": "BC",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Stanford Cardinal",
-   "abbr": "STAN",
    "w": 0,
    "l": 0,
    "me": false
@@ -155,15 +148,22 @@
    "me": false
   },
   {
-   "team": "Louisville Cardinals",
-   "abbr": "LOU",
+   "team": "Wake Forest Demon Deacons",
+   "abbr": "WAKE",
    "w": 0,
    "l": 0,
    "me": false
   },
   {
-   "team": "Wake Forest Demon Deacons",
-   "abbr": "WAKE",
+   "team": "Stanford Cardinal",
+   "abbr": "STAN",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Louisville Cardinals",
+   "abbr": "LOU",
    "w": 0,
    "l": 0,
    "me": false
@@ -321,8 +321,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "72-61"
   },
   {
    "wk": "15",
@@ -331,7 +331,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "12:00 PM ET"
+   "time": "12:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -487,31 +488,35 @@
   }
  ],
  "scouting": {
-  "title": "Colgate Raiders",
+  "title": "Virginia Cavaliers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 2:00 PM ET · Littlejohn Coliseum"
+    "Tue, Dec 29 · 12:00 PM ET · Littlejohn Coliseum"
    ],
    [
     "Record",
-    "7-6 · T-2nd in Patriot by overall record"
+    "12-1 · T-2nd in ACC (0-0 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 7 in the AP Top 25"
    ],
    [
     "Last game",
-    "W 102-82 vs. Siena"
+    "W 70-59 vs. UConn"
    ],
    [
     "Streak",
-    "W1"
+    "W3"
    ],
    [
     "Offense",
-    "73.2 points per game (267th of 365)"
+    "84.2 points per game (54th of 365)"
    ],
    [
     "Defense",
-    "68.7 points allowed per game (94th of 365)"
+    "63.8 points allowed per game (31st of 365)"
    ]
   ],
   "keys": [],
@@ -524,27 +529,27 @@
  },
  "teamStats": [
   {
-   "v": "69.8",
+   "v": "70.0",
    "k": "Points per game",
-   "rank": 306,
+   "rank": 304,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "908 points in 13 games"
+   "d": "980 points in 14 games"
   },
   {
-   "v": "68.2",
+   "v": "67.6",
    "k": "Points allowed per game",
-   "rank": 82,
+   "rank": 79,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "886 allowed"
+   "d": "947 allowed"
   },
   {
-   "v": "+22",
+   "v": "+33",
    "k": "Point differential",
-   "rank": 235,
+   "rank": 223,
    "of": 365,
    "tie": false,
    "lowIsGood": false

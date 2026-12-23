@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "UCF",
   "name": "UCF Knights",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
- "divisionPlace": "T-13th in Big 12 by overall record",
- "streak": "L3",
+ "record": "8-6",
+ "divisionPlace": "13th in Big 12 by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Towson",
-  "opponentRecord": "7-5",
+  "week": "Game 15",
+  "opponent": "Utah",
+  "opponentRecord": "6-6",
   "home": true,
-  "kickoffISO": "2026-12-22T18:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "1:00 PM ET",
+  "kickoffISO": "2027-01-02T21:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "4:00 PM ET",
   "venue": "Addition Financial Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 69-68 vs. Virginia Tech",
-     "body": "UCF lost to Virginia Tech 69-68 on a neutral site (Sat, Dec 19). That puts them at 7-6, T-13th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Won 83-48 vs. Towson",
+     "body": "UCF beat Towson 83-48 at home (Tue, Dec 22). That puts them at 8-6, 13th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Towson",
-     "body": "Game 14: vs. Towson (7-5), Tue, Dec 22 at 1:00 PM ET, Addition Financial Arena.",
+     "title": "Up next: vs. Utah",
+     "body": "Game 15: vs. Utah (6-6), Sat, Jan 2 at 4:00 PM ET, Addition Financial Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -87,7 +87,7 @@
   {
    "team": "Kansas Jayhawks",
    "abbr": "KU",
-   "w": 10,
+   "w": 11,
    "l": 2,
    "me": false
   },
@@ -141,6 +141,13 @@
    "me": false
   },
   {
+   "team": "UCF Knights",
+   "abbr": "UCF",
+   "w": 8,
+   "l": 6,
+   "me": true
+  },
+  {
    "team": "Kansas State Wildcats",
    "abbr": "KSU",
    "w": 7,
@@ -148,22 +155,15 @@
    "me": false
   },
   {
-   "team": "UCF Knights",
-   "abbr": "UCF",
+   "team": "Colorado Buffaloes",
+   "abbr": "COLO",
    "w": 7,
-   "l": 6,
-   "me": true
-  },
-  {
-   "team": "Utah Utes",
-   "abbr": "UTAH",
-   "w": 6,
    "l": 6,
    "me": false
   },
   {
-   "team": "Colorado Buffaloes",
-   "abbr": "COLO",
+   "team": "Utah Utes",
+   "abbr": "UTAH",
    "w": 6,
    "l": 6,
    "me": false
@@ -307,8 +307,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "83-48"
   },
   {
    "wk": "15",
@@ -317,7 +317,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -470,19 +471,19 @@
   }
  ],
  "scouting": {
-  "title": "Towson Tigers",
+  "title": "Utah Utes",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 1:00 PM ET · Addition Financial Arena"
+    "Sat, Jan 2 · 4:00 PM ET · Addition Financial Arena"
    ],
    [
     "Record",
-    "7-5 · T-5th in CAA by overall record"
+    "6-6 · 16th in Big 12 by overall record"
    ],
    [
     "Last game",
-    "L 56-66 vs. George Mason"
+    "L 68-79 vs. Sam Houston"
    ],
    [
     "Streak",
@@ -490,11 +491,11 @@
    ],
    [
     "Offense",
-    "70.8 points per game (297th of 365)"
+    "71.9 points per game (285th of 365)"
    ],
    [
     "Defense",
-    "64.2 points allowed per game (34th of 365)"
+    "71.9 points allowed per game (178th of 365)"
    ]
   ],
   "keys": [],
@@ -513,21 +514,21 @@
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1068 points in 13 games"
+   "d": "1151 points in 14 games"
   },
   {
-   "v": "76.5",
+   "v": "74.4",
    "k": "Points allowed per game",
-   "rank": 275,
+   "rank": 235,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "994 allowed"
+   "d": "1042 allowed"
   },
   {
-   "v": "+74",
+   "v": "+109",
    "k": "Point differential",
-   "rank": 176,
+   "rank": 138,
    "of": 365,
    "tie": true,
    "lowIsGood": false

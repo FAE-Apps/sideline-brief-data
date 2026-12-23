@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "UND",
   "name": "North Dakota Fighting Hawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-7",
- "divisionPlace": "4th in Summit by overall record",
- "streak": "L1",
+ "record": "8-8",
+ "divisionPlace": "T-4th in Summit by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Colorado",
-  "opponentRecord": "6-6",
-  "home": false,
-  "kickoffISO": "2026-12-22T20:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "3:00 PM ET",
-  "venue": "CU Events Center",
+  "week": "Game 17",
+  "opponent": "Minnesota Morris",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-31T02:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "9:00 PM ET",
+  "venue": "Betty Engelstad Sioux Center",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 82-55 at Montana State",
-     "body": "North Dakota lost to Montana State 82-55 on the road (Sun, Dec 20). That puts them at 8-7, 4th in Summit by overall record.",
+     "title": "Lost 106-58 at Colorado",
+     "body": "North Dakota lost to Colorado 106-58 on the road (Tue, Dec 22). That puts them at 8-8, T-4th in Summit by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Colorado",
-     "body": "Game 16: at Colorado (6-6), Tue, Dec 22 at 3:00 PM ET, CU Events Center.",
+     "title": "Up next: vs. Minnesota Morris",
+     "body": "Game 17: vs. Minnesota Morris, Wed, Dec 30 at 9:00 PM ET, Betty Engelstad Sioux Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "North Dakota Falls to Colorado in Final Game Before Holiday Break",
+     "body": "BOULDER, Colo. – The University of North Dakota men's basketball team fell, 106-58, at Colorado on Tuesday afternoon to close out the first half of the season. The Fighting Hawks enter the holiday break with an 8-8 record.",
+     "sources": [
+      {
+       "name": "North Dakota athletics",
+       "url": "https://fightinghawks.com/news/2026/12/22/mens-basketball-north-dakota-falls-to-colorado-in-final-game-before-holiday-break.aspx"
+      }
+     ],
+     "image": "https://fightinghawks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/ForUND-1.jpg",
+     "published": "2026-12-22T22:28:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -156,7 +170,7 @@
    "team": "North Dakota Fighting Hawks",
    "abbr": "UND",
    "w": 8,
-   "l": 7,
+   "l": 8,
    "me": true
   },
   {
@@ -346,8 +360,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 22",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "58-106"
   },
   {
    "wk": "17",
@@ -356,7 +370,8 @@
    "label": "Gm 17",
    "labelSpoken": "Game 17",
    "date": "Wed, Dec 30",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "18",
@@ -491,67 +506,32 @@
    "time": "8:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Colorado Buffaloes",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 22 · 3:00 PM ET · CU Events Center"
-   ],
-   [
-    "Record",
-    "6-6 · T-15th in Big 12 by overall record"
-   ],
-   [
-    "Last game",
-    "L 70-77 vs. Purdue"
-   ],
-   [
-    "Streak",
-    "L1"
-   ],
-   [
-    "Offense",
-    "76.2 points per game (201st of 365)"
-   ],
-   [
-    "Defense",
-    "70.2 points allowed per game (137th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "76.7",
+   "v": "75.5",
    "k": "Points per game",
-   "rank": 194,
+   "rank": 215,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1150 points in 15 games"
+   "d": "1208 points in 16 games"
   },
   {
-   "v": "77.5",
+   "v": "79.2",
    "k": "Points allowed per game",
-   "rank": 293,
+   "rank": 319,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1162 allowed"
+   "d": "1268 allowed"
   },
   {
-   "v": "-12",
+   "v": "-60",
    "k": "Point differential",
-   "rank": 266,
+   "rank": 304,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

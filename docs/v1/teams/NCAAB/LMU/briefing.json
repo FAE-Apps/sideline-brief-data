@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "LMU",
   "name": "Loyola Marymount Lions",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-8",
+ "record": "7-8",
  "divisionPlace": "T-8th in WCC by overall record",
- "streak": "L3",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Wyoming",
-  "opponentRecord": "10-3",
+  "week": "Game 16",
+  "opponent": "Pepperdine",
+  "opponentRecord": "11-4",
   "home": true,
-  "kickoffISO": "2026-12-22T23:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "6:00 PM ET",
+  "kickoffISO": "2026-12-30T03:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "10:00 PM ET",
   "venue": "Gersten Pavilion",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 73-59 vs. Cal State Bakersfield",
-     "body": "Loyola Marymount lost to Cal State Bakersfield 73-59 at home (Sat, Dec 19). That puts them at 6-8, T-8th in WCC by overall record.",
+     "tag": "new",
+     "title": "Won 71-67 vs. Wyoming",
+     "body": "Loyola Marymount beat Wyoming 71-67 at home (Tue, Dec 22). That puts them at 7-8, T-8th in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Wyoming",
-     "body": "Game 15: vs. Wyoming (10-3), Tue, Dec 22 at 6:00 PM ET, Gersten Pavilion.",
+     "title": "Up next: vs. Pepperdine",
+     "body": "Game 16: vs. Pepperdine (11-4), Tue, Dec 29 at 10:00 PM ET, Gersten Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -80,7 +80,7 @@
   {
    "team": "San Diego Toreros",
    "abbr": "USD",
-   "w": 9,
+   "w": 10,
    "l": 4,
    "me": false
   },
@@ -108,14 +108,14 @@
   {
    "team": "Portland Pilots",
    "abbr": "PORT",
-   "w": 6,
+   "w": 7,
    "l": 8,
    "me": false
   },
   {
    "team": "Loyola Marymount Lions",
    "abbr": "LMU",
-   "w": 6,
+   "w": 7,
    "l": 8,
    "me": true
   },
@@ -275,8 +275,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "71-67"
   },
   {
    "wk": "16",
@@ -285,7 +285,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 29",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -420,31 +421,31 @@
   }
  ],
  "scouting": {
-  "title": "Wyoming Cowboys",
+  "title": "Pepperdine Waves",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 6:00 PM ET · Gersten Pavilion"
+    "Tue, Dec 29 · 10:00 PM ET · Gersten Pavilion"
    ],
    [
     "Record",
-    "10-3 · 3rd in Mountain West by overall record"
+    "11-4 · 2nd in WCC by overall record"
    ],
    [
     "Last game",
-    "W 63-59 at Portland"
+    "W 88-63 vs. Quinnipiac"
    ],
    [
     "Streak",
-    "W2"
+    "W5"
    ],
    [
     "Offense",
-    "80.2 points per game (130th of 365)"
+    "86.5 points per game (40th of 365)"
    ],
    [
     "Defense",
-    "65.9 points allowed per game (49th of 365)"
+    "68.7 points allowed per game (96th of 365)"
    ]
   ],
   "keys": [],
@@ -457,29 +458,29 @@
  },
  "teamStats": [
   {
-   "v": "74.7",
+   "v": "74.5",
    "k": "Points per game",
-   "rank": 231,
+   "rank": 238,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1046 points in 14 games"
+   "d": "1117 points in 15 games"
   },
   {
-   "v": "71.5",
+   "v": "71.2",
    "k": "Points allowed per game",
-   "rank": 167,
+   "rank": 160,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "1001 allowed"
+   "d": "1068 allowed"
   },
   {
-   "v": "+45",
+   "v": "+49",
    "k": "Point differential",
-   "rank": 210,
+   "rank": 202,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "SHU",
   "name": "Sacred Heart Pioneers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-9",
+ "record": "4-10",
  "divisionPlace": "T-5th in Metro (1-1 conference)",
- "streak": "L5",
+ "streak": "L6",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "No. 25 Kentucky",
-  "opponentRecord": "9-3",
-  "home": false,
-  "kickoffISO": "2026-12-22T18:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Rupp Arena",
+  "week": "Game 15",
+  "opponent": "Niagara",
+  "opponentRecord": "6-7",
+  "home": true,
+  "kickoffISO": "2027-01-01T19:00:00Z",
+  "dateLabel": "Fri, Jan 1",
+  "timeLabel": "2:00 PM ET",
+  "venue": "William H. Pitt Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 89-63 at Dartmouth",
-     "body": "Sacred Heart lost to Dartmouth 89-63 on the road (Sun, Dec 20). That puts them at 4-9, T-5th in Metro (1-1 conference).",
+     "tag": "new",
+     "title": "Lost 91-66 at Kentucky",
+     "body": "Sacred Heart lost to No. 25 Kentucky 91-66 on the road (Tue, Dec 22). That puts them at 4-10, T-5th in Metro (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Kentucky",
-     "body": "Game 14: at No. 25 Kentucky (9-3), Tue, Dec 22 at 1:00 PM ET, Rupp Arena.",
+     "title": "Up next: vs. Niagara",
+     "body": "Game 15: vs. Niagara (6-7), Fri, Jan 1 at 2:00 PM ET, William H. Pitt Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Sacred Heart Battles No. 25 Kentucky at Rupp Arena",
+     "body": "LEXINGTON, Ky. – Sacred Heart men's basketball held the lead for more than 22 minutes against No. 25 Kentucky on Monday night at Rupp Arena, carrying a 42-34 advantage into halftime before falling 91-66.",
+     "sources": [
+      {
+       "name": "Sacred Heart athletics",
+       "url": "https://sacredheartpioneers.com/news/2026/12/22/mens-basketball-sacred-heart-battles-no-25-kentucky-at-rupp-arena"
+      }
+     ],
+     "image": "https://sacredheartpioneers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/DSC02519.jpg",
+     "published": "2026-12-22T21:29:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -110,20 +124,6 @@
      ],
      "image": "https://sacredheartpioneers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/DSC01098.jpg",
      "published": "2026-12-17T02:51:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Sacred Heart Set for Road Test at Georgetown",
-     "body": "FAIRFIELD, Conn. – Sacred Heart men's basketball travels to Georgetown on Wednesday, Dec. 16, at Capital One Arena for a 6:30 p.m. tipoff.",
-     "sources": [
-      {
-       "name": "Sacred Heart athletics",
-       "url": "https://sacredheartpioneers.com/news/2026/12/15/mens-basketball-sacred-heart-set-for-road-test-at-georgetown"
-      }
-     ],
-     "image": "https://sacredheartpioneers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/DSC02218.jpg",
-     "published": "2026-12-15T23:30:00Z"
     }
    ]
   }
@@ -174,18 +174,18 @@
    "me": false
   },
   {
-   "team": "Sacred Heart Pioneers",
-   "abbr": "SHU",
-   "w": 1,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Mount St. Mary's Mountaineers",
    "abbr": "MSM",
    "w": 1,
    "l": 1,
    "me": false
+  },
+  {
+   "team": "Sacred Heart Pioneers",
+   "abbr": "SHU",
+   "w": 1,
+   "l": 1,
+   "me": true
   },
   {
    "team": "Rider Broncs",
@@ -361,8 +361,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "66-91"
   },
   {
    "wk": "15",
@@ -371,7 +371,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Fri, Jan 1",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -528,35 +529,31 @@
   }
  ],
  "scouting": {
-  "title": "Kentucky Wildcats",
+  "title": "Niagara Purple Eagles",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 1:00 PM ET · Rupp Arena"
+    "Fri, Jan 1 · 2:00 PM ET · William H. Pitt Center"
    ],
    [
     "Record",
-    "9-3 · 10th in SEC by overall record"
-   ],
-   [
-    "Ranking",
-    "No. 25 in the AP Top 25"
+    "6-7 · T-1st in Metro (2-0 conference)"
    ],
    [
     "Last game",
-    "W 105-74 vs. North Carolina"
+    "W 79-76 at Duquesne"
    ],
    [
     "Streak",
-    "W5"
+    "W1"
    ],
    [
     "Offense",
-    "79.7 points per game (138th of 365)"
+    "74.1 points per game (246th of 365)"
    ],
    [
     "Defense",
-    "70.4 points allowed per game (140th of 365)"
+    "80.0 points allowed per game (326th of 365)"
    ]
   ],
   "keys": [],
@@ -569,27 +566,27 @@
  },
  "teamStats": [
   {
-   "v": "77.2",
+   "v": "76.4",
    "k": "Points per game",
-   "rank": 184,
+   "rank": 198,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1003 points in 13 games"
+   "d": "1069 points in 14 games"
   },
   {
-   "v": "79.9",
+   "v": "80.7",
    "k": "Points allowed per game",
-   "rank": 325,
+   "rank": 334,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1039 allowed"
+   "d": "1130 allowed"
   },
   {
-   "v": "-36",
+   "v": "-61",
    "k": "Point differential",
-   "rank": 286,
+   "rank": 305,
    "of": 365,
    "tie": false,
    "lowIsGood": false

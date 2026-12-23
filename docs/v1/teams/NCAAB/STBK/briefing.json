@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "STBK",
   "name": "Stony Brook Seawolves",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-3",
+ "record": "10-4",
  "divisionPlace": "2nd in CAA by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Brown",
-  "opponentRecord": "5-8",
-  "home": false,
-  "kickoffISO": "2026-12-22T21:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Pizzitola Sports Center",
+  "week": "Game 15",
+  "opponent": "Monmouth",
+  "opponentRecord": "2-12",
+  "home": true,
+  "kickoffISO": "2026-12-31T18:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Stony Brook Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 86-53 vs. New Haven",
-     "body": "Stony Brook beat New Haven 86-53 at home (Fri, Dec 18). That puts them at 10-3, 2nd in CAA by overall record.",
+     "tag": "new",
+     "title": "Lost 78-71 at Brown",
+     "body": "Stony Brook lost to Brown 78-71 on the road (Tue, Dec 22). That puts them at 10-4, 2nd in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Brown",
-     "body": "Game 14: at Brown (5-8), Tue, Dec 22 at 4:00 PM ET, Pizzitola Sports Center.",
+     "title": "Up next: vs. Monmouth",
+     "body": "Game 15: vs. Monmouth (2-12), Thu, Dec 31 at 1:00 PM ET, Stony Brook Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Stony Brook's Comeback Falls Short at Brown",
+     "body": "PROVIDENCE, R.I. - The Seawolves erased a 23-point deficit in the second half to force overtime at Brown, but ultimately came up just short as they fell 78-71 in the non-conference finale.",
+     "sources": [
+      {
+       "name": "Stony Brook athletics",
+       "url": "https://stonybrookathletics.com/news/2026/12/22/mens-basketball-stony-brooks-comeback-falls-short-at-brown"
+      }
+     ],
+     "image": "https://stonybrookathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/MBB_brown_in_game_2-53.jpg",
+     "published": "2026-12-22T22:22:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://stonybrookathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/MBB_vs_New_Haven-_celly-12.jpeg",
      "published": "2026-12-19T01:39:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men’s Basketball Downed by Ohio State",
-     "body": "COLUMBUS, Ohio- Facing their second Big Ten opponent of the season, the Seawolves were unable to pull off the upset on Tuesday as they nearly tied it in the second but were ultimately bested by Ohio State 99-76.",
-     "sources": [
-      {
-       "name": "Stony Brook athletics",
-       "url": "https://stonybrookathletics.com/news/2026/12/15/mens-basketball-downed-by-ohio-state"
-      }
-     ],
-     "image": "https://stonybrookathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/_MG_9362.JPG",
-     "published": "2026-12-16T01:10:00Z"
     }
    ]
   }
@@ -114,7 +114,7 @@
    "team": "Stony Brook Seawolves",
    "abbr": "STBK",
    "w": 10,
-   "l": 3,
+   "l": 4,
    "me": true
   },
   {
@@ -132,30 +132,30 @@
    "me": false
   },
   {
+   "team": "Drexel Dragons",
+   "abbr": "DREX",
+   "w": 7,
+   "l": 6,
+   "me": false
+  },
+  {
    "team": "North Carolina A&T Aggies",
    "abbr": "NCAT",
    "w": 7,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
    "team": "Towson Tigers",
    "abbr": "TOW",
    "w": 7,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
    "team": "Elon Phoenix",
    "abbr": "ELON",
    "w": 7,
-   "l": 6,
-   "me": false
-  },
-  {
-   "team": "Drexel Dragons",
-   "abbr": "DREX",
-   "w": 6,
    "l": 6,
    "me": false
   },
@@ -170,7 +170,7 @@
    "team": "Northeastern Huskies",
    "abbr": "NE",
    "w": 5,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
@@ -333,8 +333,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "71-78"
   },
   {
    "wk": "15",
@@ -343,7 +343,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -485,19 +486,19 @@
   }
  ],
  "scouting": {
-  "title": "Brown Bears",
+  "title": "Monmouth Hawks",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 4:00 PM ET · Pizzitola Sports Center"
+    "Thu, Dec 31 · 1:00 PM ET · Stony Brook Arena"
    ],
    [
     "Record",
-    "5-8 · 7th in Ivy by overall record"
+    "2-12 · 13th in CAA by overall record"
    ],
    [
     "Last game",
-    "W 91-59 vs. Wheaton (MA)"
+    "W 70-66 vs. Cornell"
    ],
    [
     "Streak",
@@ -505,11 +506,11 @@
    ],
    [
     "Offense",
-    "72.5 points per game (275th of 365)"
+    "65.1 points per game (343rd of 365)"
    ],
    [
     "Defense",
-    "70.0 points allowed per game (126th of 365)"
+    "76.2 points allowed per game (264th of 365)"
    ]
   ],
   "keys": [],
@@ -522,27 +523,27 @@
  },
  "teamStats": [
   {
-   "v": "76.6",
+   "v": "76.2",
    "k": "Points per game",
-   "rank": 195,
+   "rank": 200,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "996 points in 13 games"
+   "d": "1067 points in 14 games"
   },
   {
-   "v": "59.2",
+   "v": "60.6",
    "k": "Points allowed per game",
-   "rank": 4,
+   "rank": 5,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "770 allowed"
+   "d": "848 allowed"
   },
   {
-   "v": "+226",
+   "v": "+219",
    "k": "Point differential",
-   "rank": 34,
+   "rank": 40,
    "of": 365,
    "tie": false,
    "lowIsGood": false

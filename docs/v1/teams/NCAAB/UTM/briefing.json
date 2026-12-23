@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "UTM",
   "name": "UT Martin Skyhawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-6",
+ "record": "9-7",
  "divisionPlace": "T-2nd in OVC (0-0 conference)",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Davidson",
-  "opponentRecord": "11-2",
-  "home": false,
-  "kickoffISO": "2026-12-22T19:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "2:00 PM ET",
-  "venue": "John M. Belk Arena",
+  "week": "Game 17",
+  "opponent": "Morehead State",
+  "opponentRecord": "7-8",
+  "home": true,
+  "kickoffISO": "2026-12-31T02:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "9:00 PM ET",
+  "venue": "Kathleen and Tom Elam Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 125-35 vs. Champion Christian",
-     "body": "UT Martin beat Champion Christian 125-35 at home (Sat, Dec 19). That puts them at 9-6, T-2nd in OVC (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 98-79 at Davidson",
+     "body": "UT Martin lost to Davidson 98-79 on the road (Tue, Dec 22). That puts them at 9-7, T-2nd in OVC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Davidson",
-     "body": "Game 16: at Davidson (11-2), Tue, Dec 22 at 2:00 PM ET, John M. Belk Arena.",
+     "title": "Up next: vs. Morehead State",
+     "body": "Game 17: vs. Morehead State (7-8), Wed, Dec 30 at 9:00 PM ET, Kathleen and Tom Elam Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Late Run Sinks Skyhawks In Nonconference Finale At Atlantic 10 Power Davidson",
+     "body": "DAVIDSON, NC – All five University of Tennessee at Martin men's basketball starters scored in double figures today but a late surge from Davidson led to a 98-79 Skyhawk setback in the last nonconference game of the season.",
+     "sources": [
+      {
+       "name": "UT Martin athletics",
+       "url": "https://utmsports.com/news/2026/12/22/mens-basketball-late-run-sinks-skyhawks-in-nonconference-finale-at-atlantic-10-power-davidson"
+      }
+     ],
+     "image": "https://utmsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/davidson_recap.jpg",
+     "published": "2026-12-22T23:10:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -181,17 +195,17 @@
    "me": false
   },
   {
-   "team": "Western Illinois Leathernecks",
-   "abbr": "WIU",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Eastern Illinois Panthers",
    "abbr": "EIU",
    "w": 0,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Western Illinois Leathernecks",
+   "abbr": "WIU",
+   "w": 0,
+   "l": 1,
    "me": false
   }
  ],
@@ -353,8 +367,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 22",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "79-98"
   },
   {
    "wk": "17",
@@ -363,7 +377,8 @@
    "label": "Gm 17",
    "labelSpoken": "Game 17",
    "date": "Wed, Dec 30",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "18",
@@ -502,31 +517,31 @@
   }
  ],
  "scouting": {
-  "title": "Davidson Wildcats",
+  "title": "Morehead State Eagles",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 2:00 PM ET · John M. Belk Arena"
+    "Wed, Dec 30 · 9:00 PM ET · Kathleen and Tom Elam Center"
    ],
    [
     "Record",
-    "11-2 · 3rd in A-10 by overall record"
+    "7-8 · T-2nd in OVC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 56-45 vs. Drake"
+    "W 119-56 vs. Kentucky Christian"
    ],
    [
     "Streak",
-    "W8"
+    "W2"
    ],
    [
     "Offense",
-    "73.7 points per game (252nd of 365)"
+    "77.7 points per game (170th of 365)"
    ],
    [
     "Defense",
-    "61.6 points allowed per game (8th of 365)"
+    "75.1 points allowed per game (248th of 365)"
    ]
   ],
   "keys": [],
@@ -539,29 +554,29 @@
  },
  "teamStats": [
   {
-   "v": "85.8",
+   "v": "85.4",
    "k": "Points per game",
-   "rank": 42,
+   "rank": 47,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1287 points in 15 games"
+   "d": "1366 points in 16 games"
   },
   {
-   "v": "68.5",
+   "v": "70.4",
    "k": "Points allowed per game",
-   "rank": 91,
+   "rank": 137,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1028 allowed"
+   "d": "1126 allowed"
   },
   {
-   "v": "+259",
+   "v": "+240",
    "k": "Point differential",
-   "rank": 22,
+   "rank": 28,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

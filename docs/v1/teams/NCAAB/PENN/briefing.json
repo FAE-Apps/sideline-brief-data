@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "PENN",
   "name": "Pennsylvania Quakers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-4",
- "divisionPlace": "T-1st in Ivy by overall record",
- "streak": "W5",
+ "record": "10-4",
+ "divisionPlace": "1st in Ivy by overall record",
+ "streak": "W6",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "American University",
-  "opponentRecord": "7-6",
-  "home": true,
-  "kickoffISO": "2026-12-22T23:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "6:00 PM ET",
-  "venue": "The Palestra",
+  "week": "Game 15",
+  "opponent": "No. 5 Michigan State",
+  "opponentRecord": "12-1",
+  "home": false,
+  "kickoffISO": "2026-12-30T01:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Breslin Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 73-59 vs. Monmouth",
-     "body": "Pennsylvania beat Monmouth 73-59 at home (Sat, Dec 19). That puts them at 9-4, T-1st in Ivy by overall record.",
+     "tag": "new",
+     "title": "Won 73-57 vs. American University",
+     "body": "Pennsylvania beat American University 73-57 at home (Tue, Dec 22). That puts them at 10-4, 1st in Ivy by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. American University",
-     "body": "Game 14: vs. American University (7-6), Tue, Dec 22 at 6:00 PM ET, The Palestra.",
+     "title": "Up next: at Michigan State",
+     "body": "Game 15: at No. 5 Michigan State (12-1), Tue, Dec 29 at 8:00 PM ET, Breslin Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Penn Hosts American for Holiday Hoops",
      "body": "Penn is getting set to host American tomorrow night for Holiday Hoops",
@@ -106,7 +106,7 @@
   {
    "team": "Pennsylvania Quakers",
    "abbr": "PENN",
-   "w": 9,
+   "w": 10,
    "l": 4,
    "me": true
   },
@@ -148,7 +148,7 @@
   {
    "team": "Brown Bears",
    "abbr": "BRWN",
-   "w": 5,
+   "w": 6,
    "l": 8,
    "me": false
   },
@@ -298,8 +298,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "73-57"
   },
   {
    "wk": "15",
@@ -308,7 +308,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -437,31 +438,35 @@
   }
  ],
  "scouting": {
-  "title": "American University Eagles",
+  "title": "Michigan State Spartans",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 6:00 PM ET · The Palestra"
+    "Tue, Dec 29 · 8:00 PM ET · Breslin Center"
    ],
    [
     "Record",
-    "7-6 · T-2nd in Patriot by overall record"
+    "12-1 · T-1st in Big Ten (2-0 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 5 in the AP Top 25"
    ],
    [
     "Last game",
-    "W 75-42 at Maryland Eastern Shore"
+    "W 100-57 vs. Oakland"
    ],
    [
     "Streak",
-    "W1"
+    "W8"
    ],
    [
     "Offense",
-    "70.2 points per game (303rd of 365)"
+    "82.5 points per game (87th of 365)"
    ],
    [
     "Defense",
-    "69.7 points allowed per game (117th of 365)"
+    "65.3 points allowed per game (44th of 365)"
    ]
   ],
   "keys": [],
@@ -474,27 +479,27 @@
  },
  "teamStats": [
   {
-   "v": "80.6",
+   "v": "80.1",
    "k": "Points per game",
-   "rank": 128,
+   "rank": 133,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1048 points in 13 games"
+   "d": "1121 points in 14 games"
   },
   {
-   "v": "74.6",
+   "v": "73.4",
    "k": "Points allowed per game",
-   "rank": 240,
+   "rank": 205,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "970 allowed"
+   "d": "1027 allowed"
   },
   {
-   "v": "+78",
+   "v": "+94",
    "k": "Point differential",
-   "rank": 170,
+   "rank": 152,
    "of": 365,
    "tie": false,
    "lowIsGood": false

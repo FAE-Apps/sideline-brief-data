@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "COLG",
   "name": "Colgate Raiders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
+ "record": "7-7",
  "divisionPlace": "T-2nd in Patriot by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Clemson",
-  "opponentRecord": "6-7",
+  "week": "Game 15",
+  "opponent": "Bucknell",
+  "opponentRecord": "5-9",
   "home": false,
-  "kickoffISO": "2026-12-22T19:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Littlejohn Coliseum",
+  "kickoffISO": "2026-12-31T00:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Sojka Pavilion",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 102-82 vs. Siena",
-     "body": "Colgate beat Siena 102-82 at home (Sun, Dec 20). That puts them at 7-6, T-2nd in Patriot by overall record.",
+     "tag": "new",
+     "title": "Lost 72-61 at Clemson",
+     "body": "Colgate lost to Clemson 72-61 on the road (Tue, Dec 22). That puts them at 7-7, T-2nd in Patriot by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Clemson",
-     "body": "Game 14: at Clemson (6-7), Tue, Dec 22 at 2:00 PM ET, Littlejohn Coliseum.",
+     "title": "Up next: at Bucknell",
+     "body": "Game 15: at Bucknell (5-9), Wed, Dec 30 at 7:00 PM ET, Sojka Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -67,15 +67,8 @@
    "team": "American University Eagles",
    "abbr": "AMER",
    "w": 7,
-   "l": 6,
+   "l": 7,
    "me": false
-  },
-  {
-   "team": "Colgate Raiders",
-   "abbr": "COLG",
-   "w": 7,
-   "l": 6,
-   "me": true
   },
   {
    "team": "Navy Midshipmen",
@@ -83,6 +76,13 @@
    "w": 7,
    "l": 7,
    "me": false
+  },
+  {
+   "team": "Colgate Raiders",
+   "abbr": "COLG",
+   "w": 7,
+   "l": 7,
+   "me": true
   },
   {
    "team": "Lehigh Mountain Hawks",
@@ -265,8 +265,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "61-72"
   },
   {
    "wk": "15",
@@ -275,7 +275,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -420,31 +421,31 @@
   }
  ],
  "scouting": {
-  "title": "Clemson Tigers",
+  "title": "Bucknell Bison",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 2:00 PM ET · Littlejohn Coliseum"
+    "Wed, Dec 30 · 7:00 PM ET · Sojka Pavilion"
    ],
    [
     "Record",
-    "6-7 · T-2nd in ACC (0-0 conference)"
+    "5-9 · T-7th in Patriot by overall record"
    ],
    [
     "Last game",
-    "L 50-63 vs. Cincinnati"
+    "W 72-68 at Hofstra"
    ],
    [
     "Streak",
-    "L1"
+    "W4"
    ],
    [
     "Offense",
-    "69.8 points per game (306th of 365)"
+    "69.4 points per game (308th of 365)"
    ],
    [
     "Defense",
-    "68.2 points allowed per game (82nd of 365)"
+    "76.1 points allowed per game (263rd of 365)"
    ]
   ],
   "keys": [],
@@ -457,27 +458,27 @@
  },
  "teamStats": [
   {
-   "v": "73.2",
+   "v": "72.3",
    "k": "Points per game",
-   "rank": 267,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "951 points in 13 games"
-  },
-  {
-   "v": "68.7",
-   "k": "Points allowed per game",
-   "rank": 94,
+   "rank": 278,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "893 allowed"
+   "lowIsGood": false,
+   "d": "1012 points in 14 games"
   },
   {
-   "v": "+58",
+   "v": "68.9",
+   "k": "Points allowed per game",
+   "rank": 101,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "965 allowed"
+  },
+  {
+   "v": "+47",
    "k": "Point differential",
-   "rank": 193,
+   "rank": 203,
    "of": 365,
    "tie": true,
    "lowIsGood": false

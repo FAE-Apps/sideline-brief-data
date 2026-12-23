@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "GAST",
   "name": "Georgia State Panthers",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-9",
+ "record": "6-9",
  "divisionPlace": "T-4th in Sun Belt (1-1 conference)",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Coastal Georgia",
-  "opponentRecord": null,
+  "week": "Game 16",
+  "opponent": "Southern Miss",
+  "opponentRecord": "6-9",
   "home": true,
-  "kickoffISO": "2026-12-22T18:00:00Z",
-  "dateLabel": "Tue, Dec 22",
+  "kickoffISO": "2026-12-31T18:00:00Z",
+  "dateLabel": "Thu, Dec 31",
   "timeLabel": "1:00 PM ET",
   "venue": "GSU Convocation Center",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 77-70 at Pittsburgh",
-     "body": "Georgia State lost to Pittsburgh 77-70 on the road (Fri, Dec 18). That puts them at 5-9, T-4th in Sun Belt (1-1 conference).",
+     "tag": "new",
+     "title": "Won 94-62 vs. Coastal Georgia",
+     "body": "Georgia State beat Coastal Georgia 94-62 at home (Tue, Dec 22). That puts them at 6-9, T-4th in Sun Belt (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Coastal Georgia",
-     "body": "Game 15: vs. Coastal Georgia, Tue, Dec 22 at 1:00 PM ET, GSU Convocation Center.",
+     "title": "Up next: vs. Southern Miss",
+     "body": "Game 16: vs. Southern Miss (6-9), Thu, Dec 31 at 1:00 PM ET, GSU Convocation Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Thomas, Jackson Combine for 44 Points Against Coastal Georgia",
+     "body": "From the Georgia State athletics site · Tue, Dec 22.",
+     "sources": [
+      {
+       "name": "Georgia State athletics",
+       "url": "https://georgiastatesports.com/news/2026/12/22/mens-basketball-georgia-state-shoots-50-percent-from-deep-beats-94-62.aspx"
+      }
+     ],
+     "image": "https://georgiastatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/2S5A7863.jpeg",
+     "published": "2026-12-22T20:04:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -174,15 +188,15 @@
    "me": false
   },
   {
-   "team": "App State Mountaineers",
-   "abbr": "APP",
+   "team": "Louisiana Tech Bulldogs",
+   "abbr": "LT",
    "w": 0,
    "l": 0,
    "me": false
   },
   {
-   "team": "Louisiana Tech Bulldogs",
-   "abbr": "LT",
+   "team": "App State Mountaineers",
+   "abbr": "APP",
    "w": 0,
    "l": 0,
    "me": false
@@ -195,15 +209,15 @@
    "me": false
   },
   {
-   "team": "Southern Miss Golden Eagles",
-   "abbr": "USM",
+   "team": "Troy Trojans",
+   "abbr": "TROY",
    "w": 0,
    "l": 1,
    "me": false
   },
   {
-   "team": "Troy Trojans",
-   "abbr": "TROY",
+   "team": "Southern Miss Golden Eagles",
+   "abbr": "USM",
    "w": 0,
    "l": 1,
    "me": false
@@ -364,8 +378,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "94-62"
   },
   {
    "wk": "16",
@@ -374,7 +388,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Thu, Dec 31",
-   "time": "1:00 PM ET"
+   "time": "1:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -496,32 +511,67 @@
    "date": "Fri, Feb 26"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Southern Miss Golden Eagles",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 1:00 PM ET · GSU Convocation Center"
+   ],
+   [
+    "Record",
+    "6-9 · T-9th in Sun Belt (0-1 conference)"
+   ],
+   [
+    "Last game",
+    "L 56-85 vs. Ole Miss"
+   ],
+   [
+    "Streak",
+    "L2"
+   ],
+   [
+    "Offense",
+    "74.6 points per game (234th of 365)"
+   ],
+   [
+    "Defense",
+    "78.7 points allowed per game (310th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "78.8",
+   "v": "79.8",
    "k": "Points per game",
-   "rank": 151,
+   "rank": 137,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": false,
+   "d": "1197 points in 15 games"
+  },
+  {
+   "v": "74.1",
+   "k": "Points allowed per game",
+   "rank": 226,
    "of": 365,
    "tie": true,
-   "lowIsGood": false,
-   "d": "1103 points in 14 games"
-  },
-  {
-   "v": "74.9",
-   "k": "Points allowed per game",
-   "rank": 242,
-   "of": 365,
-   "tie": false,
    "lowIsGood": true,
-   "d": "1049 allowed"
+   "d": "1111 allowed"
   },
   {
-   "v": "+54",
+   "v": "+86",
    "k": "Point differential",
-   "rank": 202,
+   "rank": 164,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "COPP",
   "name": "Coppin State Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-12",
+ "record": "3-13",
  "divisionPlace": "7th in MEAC by overall record",
- "streak": "L3",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "James Madison",
-  "opponentRecord": "9-4",
+  "week": "Game 17",
+  "opponent": "UMBC",
+  "opponentRecord": "6-8",
   "home": false,
-  "kickoffISO": "2026-12-22T20:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "3:00 PM ET",
-  "venue": "Atlantic Union Bank Center",
+  "kickoffISO": "2026-12-29T23:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Chesapeake Employers Insurance Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 72-56 at Saint Joseph's",
-     "body": "Coppin State lost to Saint Joseph's 72-56 on the road (Sat, Dec 19). That puts them at 3-12, 7th in MEAC by overall record.",
+     "tag": "new",
+     "title": "Lost 70-57 at James Madison",
+     "body": "Coppin State lost to James Madison 70-57 on the road (Tue, Dec 22). That puts them at 3-13, 7th in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at James Madison",
-     "body": "Game 16: at James Madison (9-4), Tue, Dec 22 at 3:00 PM ET, Atlantic Union Bank Center.",
+     "title": "Up next: at UMBC",
+     "body": "Game 17: at UMBC (6-8), Tue, Dec 29 at 6:00 PM ET, Chesapeake Employers Insurance Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -118,17 +118,17 @@
    "me": false
   },
   {
-   "team": "Norfolk State Spartans",
-   "abbr": "NORF",
-   "w": 5,
-   "l": 11,
-   "me": false
-  },
-  {
    "team": "Morgan State Bears",
    "abbr": "MORG",
    "w": 4,
    "l": 9,
+   "me": false
+  },
+  {
+   "team": "Norfolk State Spartans",
+   "abbr": "NORF",
+   "w": 5,
+   "l": 12,
    "me": false
   },
   {
@@ -142,21 +142,21 @@
    "team": "North Carolina Central Eagles",
    "abbr": "NCCU",
    "w": 3,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
    "team": "Coppin State Eagles",
    "abbr": "COPP",
    "w": 3,
-   "l": 12,
+   "l": 13,
    "me": true
   },
   {
    "team": "Maryland Eastern Shore Hawks",
    "abbr": "UMES",
    "w": 2,
-   "l": 14,
+   "l": 15,
    "me": false
   }
  ],
@@ -318,8 +318,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 22",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "57-70"
   },
   {
    "wk": "17",
@@ -328,7 +328,8 @@
    "label": "Gm 17",
    "labelSpoken": "Game 17",
    "date": "Tue, Dec 29",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "18",
@@ -467,31 +468,31 @@
   }
  ],
  "scouting": {
-  "title": "James Madison Dukes",
+  "title": "UMBC Retrievers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 3:00 PM ET · Atlantic Union Bank Center"
+    "Tue, Dec 29 · 6:00 PM ET · Chesapeake Employers Insurance Arena"
    ],
    [
     "Record",
-    "9-4 · T-1st in Sun Belt (2-0 conference)"
+    "6-8 · T-3rd in Am. East by overall record"
    ],
    [
     "Last game",
-    "W 83-55 at Southern Miss"
+    "L 51-62 at Wagner"
    ],
    [
     "Streak",
-    "W3"
+    "L2"
    ],
    [
     "Offense",
-    "82.1 points per game (95th of 365)"
+    "65.2 points per game (340th of 365)"
    ],
    [
     "Defense",
-    "68.7 points allowed per game (94th of 365)"
+    "71.5 points allowed per game (165th of 365)"
    ]
   ],
   "keys": [],
@@ -504,27 +505,27 @@
  },
  "teamStats": [
   {
-   "v": "64.1",
+   "v": "63.6",
    "k": "Points per game",
-   "rank": 349,
+   "rank": 351,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "961 points in 15 games"
+   "d": "1018 points in 16 games"
   },
   {
-   "v": "72.7",
+   "v": "72.6",
    "k": "Points allowed per game",
-   "rank": 196,
+   "rank": 190,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1091 allowed"
+   "d": "1161 allowed"
   },
   {
-   "v": "-130",
+   "v": "-143",
    "k": "Point differential",
-   "rank": 340,
+   "rank": 342,
    "of": 365,
    "tie": false,
    "lowIsGood": false

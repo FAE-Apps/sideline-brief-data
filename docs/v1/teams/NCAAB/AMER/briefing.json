@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "AMER",
   "name": "American University Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
+ "record": "7-7",
  "divisionPlace": "T-2nd in Patriot by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Pennsylvania",
-  "opponentRecord": "9-4",
+  "week": "Game 15",
+  "opponent": "Lehigh",
+  "opponentRecord": "6-6",
   "home": false,
-  "kickoffISO": "2026-12-22T23:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "6:00 PM ET",
-  "venue": "The Palestra",
+  "kickoffISO": "2026-12-30T21:30:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "4:30 PM ET",
+  "venue": "Stabler Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 75-42 at Maryland Eastern Shore",
-     "body": "American University beat Maryland Eastern Shore 75-42 on the road (Sun, Dec 13). That puts them at 7-6, T-2nd in Patriot by overall record.",
+     "tag": "new",
+     "title": "Lost 73-57 at Pennsylvania",
+     "body": "American University lost to Pennsylvania 73-57 on the road (Tue, Dec 22). That puts them at 7-7, T-2nd in Patriot by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Pennsylvania",
-     "body": "Game 14: at Pennsylvania (9-4), Tue, Dec 22 at 6:00 PM ET, The Palestra.",
+     "title": "Up next: at Lehigh",
+     "body": "Game 15: at Lehigh (6-6), Wed, Dec 30 at 4:30 PM ET, Stabler Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -184,19 +184,19 @@
    "team": "American University Eagles",
    "abbr": "AMER",
    "w": 7,
-   "l": 6,
+   "l": 7,
    "me": true
-  },
-  {
-   "team": "Colgate Raiders",
-   "abbr": "COLG",
-   "w": 7,
-   "l": 6,
-   "me": false
   },
   {
    "team": "Navy Midshipmen",
    "abbr": "NAVY",
+   "w": 7,
+   "l": 7,
+   "me": false
+  },
+  {
+   "team": "Colgate Raiders",
+   "abbr": "COLG",
    "w": 7,
    "l": 7,
    "me": false
@@ -382,8 +382,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "57-73"
   },
   {
    "wk": "15",
@@ -392,7 +392,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "4:30 PM ET"
+   "time": "4:30 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -538,31 +539,31 @@
   }
  ],
  "scouting": {
-  "title": "Pennsylvania Quakers",
+  "title": "Lehigh Mountain Hawks",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 6:00 PM ET · The Palestra"
+    "Wed, Dec 30 · 4:30 PM ET · Stabler Arena"
    ],
    [
     "Record",
-    "9-4 · T-1st in Ivy by overall record"
+    "6-6 · T-2nd in Patriot by overall record"
    ],
    [
     "Last game",
-    "W 73-59 vs. Monmouth"
+    "L 71-93 at Florida International"
    ],
    [
     "Streak",
-    "W5"
+    "L1"
    ],
    [
     "Offense",
-    "80.6 points per game (128th of 365)"
+    "76.4 points per game (196th of 365)"
    ],
    [
     "Defense",
-    "74.6 points allowed per game (240th of 365)"
+    "71.0 points allowed per game (150th of 365)"
    ]
   ],
   "keys": [],
@@ -575,29 +576,29 @@
  },
  "teamStats": [
   {
-   "v": "70.2",
+   "v": "69.3",
    "k": "Points per game",
-   "rank": 303,
+   "rank": 310,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "913 points in 13 games"
+   "d": "970 points in 14 games"
   },
   {
-   "v": "69.7",
+   "v": "69.9",
    "k": "Points allowed per game",
-   "rank": 117,
+   "rank": 124,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "906 allowed"
+   "d": "979 allowed"
   },
   {
-   "v": "+7",
+   "v": "-9",
    "k": "Point differential",
-   "rank": 247,
+   "rank": 265,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

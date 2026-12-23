@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T07:45:26Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "SPU",
   "name": "Saint Peter's Peacocks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-9",
+ "record": "3-9",
  "divisionPlace": "T-1st in Metro (2-0 conference)",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Kean",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-22T18:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Yanitelli Center",
+  "week": "Game 13",
+  "opponent": "Quinnipiac",
+  "opponentRecord": "4-9",
+  "home": false,
+  "kickoffISO": "2027-01-01T19:00:00Z",
+  "dateLabel": "Fri, Jan 1",
+  "timeLabel": "2:00 PM ET",
+  "venue": "M&T Bank Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 77-67 vs. Le Moyne",
-     "body": "Saint Peter's lost to Le Moyne 77-67 at home (Fri, Dec 18). That puts them at 2-9, T-1st in Metro (2-0 conference).",
+     "tag": "new",
+     "title": "Won 94-59 vs. Kean",
+     "body": "Saint Peter's beat Kean 94-59 at home (Tue, Dec 22). That puts them at 3-9, T-1st in Metro (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Kean",
-     "body": "Game 12: vs. Kean, Tue, Dec 22 at 1:00 PM ET, Yanitelli Center.",
+     "title": "Up next: at Quinnipiac",
+     "body": "Game 13: at Quinnipiac (4-9), Fri, Jan 1 at 2:00 PM ET, M&T Bank Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -132,15 +132,15 @@
    "me": false
   },
   {
-   "team": "Sacred Heart Pioneers",
-   "abbr": "SHU",
+   "team": "Mount St. Mary's Mountaineers",
+   "abbr": "MSM",
    "w": 1,
    "l": 1,
    "me": false
   },
   {
-   "team": "Mount St. Mary's Mountaineers",
-   "abbr": "MSM",
+   "team": "Sacred Heart Pioneers",
+   "abbr": "SHU",
    "w": 1,
    "l": 1,
    "me": false
@@ -299,8 +299,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 22",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "94-59"
   },
   {
    "wk": "13",
@@ -309,7 +309,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Jan 1",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -464,30 +465,65 @@
    "time": "1:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Quinnipiac Bobcats",
+  "facts": [
+   [
+    "Game",
+    "Fri, Jan 1 · 2:00 PM ET · M&T Bank Arena"
+   ],
+   [
+    "Record",
+    "4-9 · T-10th in Metro (0-2 conference)"
+   ],
+   [
+    "Last game",
+    "L 63-88 at Pepperdine"
+   ],
+   [
+    "Streak",
+    "L2"
+   ],
+   [
+    "Offense",
+    "68.0 points per game (324th of 365)"
+   ],
+   [
+    "Defense",
+    "77.9 points allowed per game (295th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "57.2",
+   "v": "60.2",
    "k": "Points per game",
-   "rank": 364,
+   "rank": 362,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "629 points in 11 games"
+   "d": "723 points in 12 games"
   },
   {
-   "v": "68.3",
+   "v": "67.5",
    "k": "Points allowed per game",
-   "rank": 85,
+   "rank": 76,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "751 allowed"
+   "d": "810 allowed"
   },
   {
-   "v": "-122",
+   "v": "-87",
    "k": "Point differential",
-   "rank": 338,
+   "rank": 316,
    "of": 365,
    "tie": false,
    "lowIsGood": false

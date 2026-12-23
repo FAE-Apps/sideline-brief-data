@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "PORT",
   "name": "Portland Pilots",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-8",
+ "record": "7-8",
  "divisionPlace": "T-8th in WCC by overall record",
- "streak": "L3",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Long Beach State",
-  "opponentRecord": "4-7",
-  "home": false,
-  "kickoffISO": "2026-12-22T22:00:00Z",
-  "dateLabel": "Tue, Dec 22",
+  "week": "Game 16",
+  "opponent": "Evergreen State",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-28T22:00:00Z",
+  "dateLabel": "Mon, Dec 28",
   "timeLabel": "5:00 PM ET",
-  "venue": "Walter Pyramid",
+  "venue": "Chiles Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 63-59 vs. Wyoming",
-     "body": "Portland lost to Wyoming 63-59 at home (Sat, Dec 19). That puts them at 6-8, T-8th in WCC by overall record.",
+     "tag": "new",
+     "title": "Won 83-75 at Long Beach State",
+     "body": "Portland beat Long Beach State 83-75 on the road (Tue, Dec 22). That puts them at 7-8, T-8th in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Long Beach State",
-     "body": "Game 15: at Long Beach State (4-7), Tue, Dec 22 at 5:00 PM ET, Walter Pyramid.",
+     "title": "Up next: vs. Evergreen State",
+     "body": "Game 16: vs. Evergreen State, Mon, Dec 28 at 5:00 PM ET, Chiles Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Adam, Foxwell Propel Pilots Past Long Beach State",
+     "body": "LONG BEACH, Calif. – Hunter Adam and Austin Foxwell combined for 43 points, including going 9-of-10 from three-point range, as Portland picked up an 83-75 road win against Long Beach State Tuesday afternoon.",
+     "sources": [
+      {
+       "name": "Portland athletics",
+       "url": "https://portlandpilots.com/news/2026/12/22/mens-basketball-adam-foxwell-propel-pilots-past-long-beach-state.aspx"
+      }
+     ],
+     "image": "https://portlandpilots.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/Foxwell7633.jpg",
+     "published": "2026-12-23T00:39:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "Pilots Visit Long Beach State Tuesday Afternoon",
      "body": "The Pilots visit Long Beach State on Tuesday with a 2 p.m. tip-off before taking a break for the Holidays. The game will be aired on ESPN+ with Jason Schwartz and Devin Hudson on the call.",
@@ -110,20 +124,6 @@
      ],
      "image": "https://portlandpilots.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/NanceI1646.jpg",
      "published": "2026-12-17T05:58:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Portland Men’s Hoops Visits Utah Wednesday Night",
-     "body": "The Pilots visit the Utah Utes on Wednesday with a 6 p.m. (PT) tip-off at the Jon M. Huntsman Center in Salt Lake City, Utah. The game will be aired live on ESPN+. Portland then returns home for a doubleheader with the Pilot women on Saturday, Dec. 19 against Wyoming. The women tip-off at 2 p.m.",
-     "sources": [
-      {
-       "name": "Portland athletics",
-       "url": "https://portlandpilots.com/news/2026/12/15/mens-basketball-portland-mens-hoops-visits-utah-wednesday-night.aspx"
-      }
-     ],
-     "image": "https://portlandpilots.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/bench_08924.jpg",
-     "published": "2026-12-15T19:35:00Z"
     }
    ]
   }
@@ -155,7 +155,7 @@
   {
    "team": "San Diego Toreros",
    "abbr": "USD",
-   "w": 9,
+   "w": 10,
    "l": 4,
    "me": false
   },
@@ -183,14 +183,14 @@
   {
    "team": "Portland Pilots",
    "abbr": "PORT",
-   "w": 6,
+   "w": 7,
    "l": 8,
    "me": true
   },
   {
    "team": "Loyola Marymount Lions",
    "abbr": "LMU",
-   "w": 6,
+   "w": 7,
    "l": 8,
    "me": false
   },
@@ -350,8 +350,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "5:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "83-75"
   },
   {
    "wk": "16",
@@ -360,7 +360,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Mon, Dec 28",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -494,67 +495,32 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "Long Beach State Beach",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 22 · 5:00 PM ET · Walter Pyramid"
-   ],
-   [
-    "Record",
-    "4-7 · T-1st in Big West (2-0 conference)"
-   ],
-   [
-    "Last game",
-    "L 54-78 at Illinois State"
-   ],
-   [
-    "Streak",
-    "L2"
-   ],
-   [
-    "Offense",
-    "70.7 points per game (299th of 365)"
-   ],
-   [
-    "Defense",
-    "79.3 points allowed per game (318th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "81.4",
+   "v": "81.5",
    "k": "Points per game",
-   "rank": 114,
+   "rank": 115,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1139 points in 14 games"
+   "d": "1222 points in 15 games"
   },
   {
-   "v": "77.2",
+   "v": "77.1",
    "k": "Points allowed per game",
-   "rank": 286,
+   "rank": 287,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "1081 allowed"
+   "d": "1156 allowed"
   },
   {
-   "v": "+58",
+   "v": "+66",
    "k": "Point differential",
-   "rank": 193,
+   "rank": 186,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "NORF",
   "name": "Norfolk State Spartans",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-11",
- "divisionPlace": "3rd in MEAC by overall record",
- "streak": "W1",
+ "record": "5-12",
+ "divisionPlace": "4th in MEAC by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 17",
-  "opponent": "Drexel",
-  "opponentRecord": "6-6",
+  "week": "Game 18",
+  "opponent": "No. 24 Tennessee",
+  "opponentRecord": "10-3",
   "home": false,
-  "kickoffISO": "2026-12-22T23:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Daskalakis Athletic Center",
+  "kickoffISO": "2026-12-30T00:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Food City Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 124-72 vs. Virginia-Lynchburg",
-     "body": "Norfolk State beat Virginia-Lynchburg 124-72 at home (Fri, Dec 18). That puts them at 5-11, 3rd in MEAC by overall record.",
+     "tag": "new",
+     "title": "Lost 77-73 at Drexel",
+     "body": "Norfolk State lost to Drexel 77-73 on the road (Tue, Dec 22). That puts them at 5-12, 4th in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Drexel",
-     "body": "Game 17: at Drexel (6-6), Tue, Dec 22 at 6:00 PM ET, Daskalakis Athletic Center.",
+     "title": "Up next: at Tennessee",
+     "body": "Game 18: at No. 24 Tennessee (10-3), Tue, Dec 29 at 7:00 PM ET, Food City Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -70,7 +70,7 @@
      "published": "2026-12-22T16:00:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Norfolk State Men’s Basketball Faces Drexel in Philadelphia on Tuesday",
      "body": "PHILADELPHIA, Pa. – The Norfolk State men's basketball team (5-11) faces Drexel (6-6) on Tuesday at 6 p.m. at the Daskalakis Athletic Center.",
@@ -84,7 +84,7 @@
      "published": "2026-12-22T01:27:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Norfolk State Men’s Basketball’s Jones and Laster Earn MEAC Weekly Award Honors",
      "body": "NORFOLK, Va. – Norfolk State men's basketball junior guard Bahsil Laster earned MEAC Player of the Week honors, while freshman guard Justin Jones won the MEAC Rookie of the Week, the conference announced on Monday. Both players earned their first career MEAC weekly awards.",
@@ -188,18 +188,18 @@
    "me": false
   },
   {
-   "team": "Norfolk State Spartans",
-   "abbr": "NORF",
-   "w": 5,
-   "l": 11,
-   "me": true
-  },
-  {
    "team": "Morgan State Bears",
    "abbr": "MORG",
    "w": 4,
    "l": 9,
    "me": false
+  },
+  {
+   "team": "Norfolk State Spartans",
+   "abbr": "NORF",
+   "w": 5,
+   "l": 12,
+   "me": true
   },
   {
    "team": "South Carolina State Bulldogs",
@@ -212,21 +212,21 @@
    "team": "North Carolina Central Eagles",
    "abbr": "NCCU",
    "w": 3,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
    "team": "Coppin State Eagles",
    "abbr": "COPP",
    "w": 3,
-   "l": 12,
+   "l": 13,
    "me": false
   },
   {
    "team": "Maryland Eastern Shore Hawks",
    "abbr": "UMES",
    "w": 2,
-   "l": 14,
+   "l": 15,
    "me": false
   }
  ],
@@ -398,8 +398,8 @@
    "label": "Gm 17",
    "labelSpoken": "Game 17",
    "date": "Tue, Dec 22",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "73-77"
   },
   {
    "wk": "18",
@@ -408,7 +408,8 @@
    "label": "Gm 18",
    "labelSpoken": "Game 18",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "19",
@@ -538,31 +539,35 @@
   }
  ],
  "scouting": {
-  "title": "Drexel Dragons",
+  "title": "Tennessee Volunteers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 6:00 PM ET · Daskalakis Athletic Center"
+    "Tue, Dec 29 · 7:00 PM ET · Food City Center"
    ],
    [
     "Record",
-    "6-6 · 8th in CAA by overall record"
+    "10-3 · T-8th in SEC by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 24 in the AP Top 25"
    ],
    [
     "Last game",
-    "W 74-69 vs. UAlbany"
+    "W 62-33 vs. Marist"
    ],
    [
     "Streak",
-    "W1"
+    "W2"
    ],
    [
     "Offense",
-    "67.3 points per game (329th of 365)"
+    "74.2 points per game (243rd of 365)"
    ],
    [
     "Defense",
-    "71.4 points allowed per game (164th of 365)"
+    "62.4 points allowed per game (15th of 365)"
    ]
   ],
   "keys": [],
@@ -581,23 +586,23 @@
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1145 points in 16 games"
+   "d": "1218 points in 17 games"
   },
   {
    "v": "76.6",
    "k": "Points allowed per game",
-   "rank": 276,
+   "rank": 277,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1225 allowed"
+   "d": "1302 allowed"
   },
   {
-   "v": "-80",
+   "v": "-84",
    "k": "Point differential",
    "rank": 313,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

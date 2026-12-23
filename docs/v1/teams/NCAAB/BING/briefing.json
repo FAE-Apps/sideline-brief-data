@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "BING",
   "name": "Binghamton Bearcats",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-5",
+ "record": "8-6",
  "divisionPlace": "1st in Am. East by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Syracuse",
-  "opponentRecord": "10-2",
-  "home": false,
-  "kickoffISO": "2026-12-22T21:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "4:00 PM ET",
-  "venue": "JMA Wireless Dome",
+  "week": "Game 15",
+  "opponent": "Marywood",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-29T23:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Events Center (Binghamton)",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 91-82 at Niagara",
-     "body": "Binghamton beat Niagara 91-82 on the road (Fri, Dec 18). That puts them at 8-5, 1st in Am. East by overall record.",
+     "tag": "new",
+     "title": "Lost 92-44 at Syracuse",
+     "body": "Binghamton lost to Syracuse 92-44 on the road (Tue, Dec 22). That puts them at 8-6, 1st in Am. East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Syracuse",
-     "body": "Game 14: at Syracuse (10-2), Tue, Dec 22 at 4:00 PM ET, JMA Wireless Dome.",
+     "title": "Up next: vs. Marywood",
+     "body": "Game 15: vs. Marywood, Tue, Dec 29 at 6:00 PM ET, Events Center (Binghamton).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -60,7 +60,7 @@
    "team": "Binghamton Bearcats",
    "abbr": "BING",
    "w": 8,
-   "l": 5,
+   "l": 6,
    "me": true
   },
   {
@@ -68,13 +68,6 @@
    "abbr": "UML",
    "w": 8,
    "l": 7,
-   "me": false
-  },
-  {
-   "team": "New Hampshire Wildcats",
-   "abbr": "UNH",
-   "w": 6,
-   "l": 8,
    "me": false
   },
   {
@@ -89,6 +82,13 @@
    "abbr": "UMBC",
    "w": 6,
    "l": 8,
+   "me": false
+  },
+  {
+   "team": "New Hampshire Wildcats",
+   "abbr": "UNH",
+   "w": 6,
+   "l": 9,
    "me": false
   },
   {
@@ -258,8 +258,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "44-92"
   },
   {
    "wk": "15",
@@ -268,7 +268,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -411,65 +412,30 @@
    "time": "6:00 PM ET"
   }
  ],
- "scouting": {
-  "title": "Syracuse Orange",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 22 · 4:00 PM ET · JMA Wireless Dome"
-   ],
-   [
-    "Record",
-    "10-2 · T-2nd in ACC (0-0 conference)"
-   ],
-   [
-    "Last game",
-    "W 80-60 vs. Providence"
-   ],
-   [
-    "Streak",
-    "W8"
-   ],
-   [
-    "Offense",
-    "82.4 points per game (87th of 365)"
-   ],
-   [
-    "Defense",
-    "63.5 points allowed per game (27th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "70.7",
+   "v": "68.8",
    "k": "Points per game",
-   "rank": 301,
+   "rank": 319,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "919 points in 13 games"
+   "d": "963 points in 14 games"
   },
   {
-   "v": "70.2",
+   "v": "71.8",
    "k": "Points allowed per game",
-   "rank": 135,
+   "rank": 176,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "913 allowed"
+   "d": "1005 allowed"
   },
   {
-   "v": "+6",
+   "v": "-42",
    "k": "Point differential",
-   "rank": 250,
+   "rank": 289,
    "of": 365,
    "tie": false,
    "lowIsGood": false

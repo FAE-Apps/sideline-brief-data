@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "AAMU",
   "name": "Alabama A&M Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-6",
+ "record": "6-7",
  "divisionPlace": "2nd in SWAC by overall record",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "NC State",
-  "opponentRecord": "9-4",
-  "home": false,
-  "kickoffISO": "2026-12-22T18:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Lenovo Center",
+  "week": "Game 14",
+  "opponent": "William Carey",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-31T00:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Event Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 81-63 at Tennessee State",
-     "body": "Alabama A&M lost to Tennessee State 81-63 on the road (Sat, Dec 19). That puts them at 6-6, 2nd in SWAC by overall record.",
+     "tag": "new",
+     "title": "Lost 88-42 at NC State",
+     "body": "Alabama A&M lost to NC State 88-42 on the road (Tue, Dec 22). That puts them at 6-7, 2nd in SWAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at NC State",
-     "body": "Game 13: at NC State (9-4), Tue, Dec 22 at 1:00 PM ET, Lenovo Center.",
+     "title": "Up next: vs. William Carey",
+     "body": "Game 14: vs. William Carey, Wed, Dec 30 at 7:00 PM ET, Event Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Graham Leads Bulldogs in Road Loss to NC State",
+     "body": "RALEIGH, N.C. | James Graham III scored a team-high 13 points and Devin Brown grabbed a game-high 10 rebounds as the Alabama A&M University men's basketball team fell to NC State, 88-42, on Tuesday afternoon at the Lenovo Center.",
+     "sources": [
+      {
+       "name": "Alabama A&M athletics",
+       "url": "https://aamusports.com/news/2026/12/22/mens-basketball-graham-leads-bulldogs-in-road-loss-to-nc-state.aspx"
+      }
+     ],
+     "image": "https://aamusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/20261222-AA_M-v-NCSU_JMC-1.jpg",
+     "published": "2026-12-22T20:13:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -156,7 +170,7 @@
    "team": "Alabama A&M Bulldogs",
    "abbr": "AAMU",
    "w": 6,
-   "l": 6,
+   "l": 7,
    "me": true
   },
   {
@@ -177,14 +191,21 @@
    "team": "Jackson State Tigers",
    "abbr": "JKST",
    "w": 2,
-   "l": 10,
+   "l": 11,
    "me": false
   },
   {
    "team": "Bethune-Cookman Wildcats",
    "abbr": "BCU",
    "w": 2,
-   "l": 10,
+   "l": 11,
+   "me": false
+  },
+  {
+   "team": "Texas Southern Tigers",
+   "abbr": "TXSO",
+   "w": 2,
+   "l": 11,
    "me": false
   },
   {
@@ -202,17 +223,10 @@
    "me": false
   },
   {
-   "team": "Texas Southern Tigers",
-   "abbr": "TXSO",
-   "w": 1,
-   "l": 11,
-   "me": false
-  },
-  {
    "team": "Mississippi Valley State Delta Devils",
    "abbr": "MVSU",
    "w": 0,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
@@ -358,8 +372,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "42-88"
   },
   {
    "wk": "14",
@@ -368,7 +382,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 30",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -525,65 +540,30 @@
    "date": "Thu, Mar 4"
   }
  ],
- "scouting": {
-  "title": "NC State Wolfpack",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 22 · 1:00 PM ET · Lenovo Center"
-   ],
-   [
-    "Record",
-    "9-4 · T-2nd in ACC (0-1 conference)"
-   ],
-   [
-    "Last game",
-    "L 66-84 vs. Ole Miss"
-   ],
-   [
-    "Streak",
-    "L2"
-   ],
-   [
-    "Offense",
-    "81.7 points per game (109th of 365)"
-   ],
-   [
-    "Defense",
-    "69.9 points allowed per game (125th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "75.0",
+   "v": "72.5",
    "k": "Points per game",
-   "rank": 221,
+   "rank": 275,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "900 points in 12 games"
+   "d": "942 points in 13 games"
   },
   {
-   "v": "71.8",
+   "v": "73.0",
    "k": "Points allowed per game",
-   "rank": 175,
+   "rank": 199,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "861 allowed"
+   "d": "949 allowed"
   },
   {
-   "v": "+39",
+   "v": "-7",
    "k": "Point differential",
-   "rank": 220,
+   "rank": 262,
    "of": 365,
    "tie": true,
    "lowIsGood": false

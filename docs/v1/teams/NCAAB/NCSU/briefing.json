@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "NCSU",
   "name": "NC State Wolfpack",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-4",
+ "record": "10-4",
  "divisionPlace": "T-2nd in ACC (0-1 conference)",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Alabama A&M",
-  "opponentRecord": "6-6",
-  "home": true,
-  "kickoffISO": "2026-12-22T18:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Lenovo Center",
+  "week": "Game 15",
+  "opponent": "No. 18 Miami",
+  "opponentRecord": "11-3",
+  "home": false,
+  "kickoffISO": "2026-12-30T01:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Watsco Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 84-66 vs. Ole Miss",
-     "body": "NC State lost to No. 19 Ole Miss 84-66 on a neutral site (Sat, Dec 19). That puts them at 9-4, T-2nd in ACC (0-1 conference).",
+     "tag": "new",
+     "title": "Won 88-42 vs. Alabama A&M",
+     "body": "NC State beat Alabama A&M 88-42 at home (Tue, Dec 22). That puts them at 10-4, T-2nd in ACC (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Alabama A&M",
-     "body": "Game 14: vs. Alabama A&M (6-6), Tue, Dec 22 at 1:00 PM ET, Lenovo Center.",
+     "title": "Up next: at Miami",
+     "body": "Game 15: at No. 18 Miami (11-3), Tue, Dec 29 at 8:00 PM ET, Watsco Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Pack Stifles Alabama A&M in 88-42 Win",
+     "body": "RALEIGH, N.C. – The NC State men's basketball team (10-4) jumped on Alabama A&M early and never looked back in defeating the Bulldogs, 88-42, Tuesday afternoon in the Lenovo Center.",
+     "sources": [
+      {
+       "name": "NC State athletics",
+       "url": "https://gopack.com/news/2026/12/22/mens-basketball-pack-stifles-alabama-am-in-88-42-win"
+      }
+     ],
+     "image": "https://gopack.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/DSC01797.JPG",
+     "published": "2026-12-22T21:04:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -160,6 +174,13 @@
    "me": false
   },
   {
+   "team": "California Golden Bears",
+   "abbr": "CAL",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Miami Hurricanes",
    "abbr": "MIA",
    "w": 0,
@@ -181,22 +202,8 @@
    "me": false
   },
   {
-   "team": "California Golden Bears",
-   "abbr": "CAL",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Boston College Eagles",
    "abbr": "BC",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Stanford Cardinal",
-   "abbr": "STAN",
    "w": 0,
    "l": 0,
    "me": false
@@ -216,15 +223,22 @@
    "me": false
   },
   {
-   "team": "Louisville Cardinals",
-   "abbr": "LOU",
+   "team": "Wake Forest Demon Deacons",
+   "abbr": "WAKE",
    "w": 0,
    "l": 0,
    "me": false
   },
   {
-   "team": "Wake Forest Demon Deacons",
-   "abbr": "WAKE",
+   "team": "Stanford Cardinal",
+   "abbr": "STAN",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Louisville Cardinals",
+   "abbr": "LOU",
    "w": 0,
    "l": 0,
    "me": false
@@ -382,8 +396,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "88-42"
   },
   {
    "wk": "15",
@@ -392,7 +406,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -549,31 +564,35 @@
   }
  ],
  "scouting": {
-  "title": "Alabama A&M Bulldogs",
+  "title": "Miami Hurricanes",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 1:00 PM ET · Lenovo Center"
+    "Tue, Dec 29 · 8:00 PM ET · Watsco Center"
    ],
    [
     "Record",
-    "6-6 · 2nd in SWAC by overall record"
+    "11-3 · T-2nd in ACC (0-0 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 18 in the AP Top 25"
    ],
    [
     "Last game",
-    "L 63-81 at Tennessee State"
+    "W 97-69 vs. South Carolina Upstate"
    ],
    [
     "Streak",
-    "L1"
+    "W2"
    ],
    [
     "Offense",
-    "75.0 points per game (221st of 365)"
+    "92.0 points per game (6th of 365)"
    ],
    [
     "Defense",
-    "71.8 points allowed per game (175th of 365)"
+    "65.2 points allowed per game (43rd of 365)"
    ]
   ],
   "keys": [],
@@ -586,27 +605,27 @@
  },
  "teamStats": [
   {
-   "v": "81.7",
+   "v": "82.1",
    "k": "Points per game",
-   "rank": 109,
+   "rank": 96,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1062 points in 13 games"
+   "d": "1150 points in 14 games"
   },
   {
-   "v": "69.9",
+   "v": "67.9",
    "k": "Points allowed per game",
-   "rank": 125,
+   "rank": 88,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "909 allowed"
+   "d": "951 allowed"
   },
   {
-   "v": "+153",
+   "v": "+199",
    "k": "Point differential",
-   "rank": 93,
+   "rank": 50,
    "of": 365,
    "tie": false,
    "lowIsGood": false

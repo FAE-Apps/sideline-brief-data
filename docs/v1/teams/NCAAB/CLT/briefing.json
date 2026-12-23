@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "CLT",
   "name": "Charlotte 49ers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "11-2",
+ "record": "12-2",
  "divisionPlace": "1st in American by overall record",
- "streak": "W9",
+ "streak": "W10",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "North Carolina A&T",
-  "opponentRecord": "7-5",
-  "home": true,
-  "kickoffISO": "2026-12-22T23:00:00Z",
-  "dateLabel": "Tue, Dec 22",
+  "week": "Game 15",
+  "opponent": "Florida Atlantic",
+  "opponentRecord": "7-6",
+  "home": false,
+  "kickoffISO": "2026-12-31T23:00:00Z",
+  "dateLabel": "Thu, Dec 31",
   "timeLabel": "6:00 PM ET",
-  "venue": "Halton Arena",
+  "venue": "Eleanor R. Baldwin Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 67-63 at UIC",
-     "body": "Charlotte beat UIC 67-63 on the road (Fri, Dec 18). That puts them at 11-2, 1st in American by overall record.",
+     "tag": "new",
+     "title": "Won 89-70 vs. North Carolina A&T",
+     "body": "Charlotte beat North Carolina A&T 89-70 at home (Tue, Dec 22). That puts them at 12-2, 1st in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. North Carolina A&T",
-     "body": "Game 14: vs. North Carolina A&T (7-5), Tue, Dec 22 at 6:00 PM ET, Halton Arena.",
+     "title": "Up next: at Florida Atlantic",
+     "body": "Game 15: at Florida Atlantic (7-6), Thu, Dec 31 at 6:00 PM ET, Eleanor R. Baldwin Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -120,7 +120,7 @@
   {
    "team": "Charlotte 49ers",
    "abbr": "CLT",
-   "w": 11,
+   "w": 12,
    "l": 2,
    "me": true
   },
@@ -142,13 +142,13 @@
    "team": "Rice Owls",
    "abbr": "RICE",
    "w": 9,
-   "l": 4,
+   "l": 5,
    "me": false
   },
   {
    "team": "North Texas Mean Green",
    "abbr": "UNT",
-   "w": 8,
+   "w": 9,
    "l": 5,
    "me": false
   },
@@ -197,7 +197,7 @@
   {
    "team": "UTSA Roadrunners",
    "abbr": "UTSA",
-   "w": 5,
+   "w": 6,
    "l": 7,
    "me": false
   },
@@ -347,8 +347,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "89-70"
   },
   {
    "wk": "15",
@@ -357,7 +357,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -500,19 +501,19 @@
   }
  ],
  "scouting": {
-  "title": "North Carolina A&T Aggies",
+  "title": "Florida Atlantic Owls",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 6:00 PM ET · Halton Arena"
+    "Thu, Dec 31 · 6:00 PM ET · Eleanor R. Baldwin Arena"
    ],
    [
     "Record",
-    "7-5 · T-5th in CAA by overall record"
+    "7-6 · T-8th in American by overall record"
    ],
    [
     "Last game",
-    "L 56-82 at Howard"
+    "L 74-96 vs. Colorado State"
    ],
    [
     "Streak",
@@ -520,11 +521,11 @@
    ],
    [
     "Offense",
-    "75.7 points per game (213th of 365)"
+    "78.7 points per game (155th of 365)"
    ],
    [
     "Defense",
-    "69.2 points allowed per game (102nd of 365)"
+    "78.4 points allowed per game (306th of 365)"
    ]
   ],
   "keys": [],
@@ -537,27 +538,27 @@
  },
  "teamStats": [
   {
-   "v": "77.5",
+   "v": "78.3",
    "k": "Points per game",
-   "rank": 173,
+   "rank": 163,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1007 points in 13 games"
+   "d": "1096 points in 14 games"
   },
   {
-   "v": "67.1",
+   "v": "67.3",
    "k": "Points allowed per game",
-   "rank": 71,
+   "rank": 73,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "872 allowed"
+   "d": "942 allowed"
   },
   {
-   "v": "+135",
+   "v": "+154",
    "k": "Point differential",
-   "rank": 105,
+   "rank": 96,
    "of": 365,
    "tie": true,
    "lowIsGood": false

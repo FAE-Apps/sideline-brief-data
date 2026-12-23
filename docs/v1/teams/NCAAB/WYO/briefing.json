@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "WYO",
   "name": "Wyoming Cowboys",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-3",
- "divisionPlace": "3rd in Mountain West by overall record",
- "streak": "W2",
+ "record": "10-4",
+ "divisionPlace": "4th in Mountain West by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Loyola Marymount",
-  "opponentRecord": "6-8",
-  "home": false,
-  "kickoffISO": "2026-12-22T23:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Gersten Pavilion",
+  "week": "Game 15",
+  "opponent": "Nevada",
+  "opponentRecord": "11-2",
+  "home": true,
+  "kickoffISO": "2027-01-03T01:15:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "8:15 PM ET",
+  "venue": "Arena-Auditorium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 63-59 at Portland",
-     "body": "Wyoming beat Portland 63-59 on the road (Sat, Dec 19). That puts them at 10-3, 3rd in Mountain West by overall record.",
+     "tag": "new",
+     "title": "Lost 71-67 at Loyola Marymount",
+     "body": "Wyoming lost to Loyola Marymount 71-67 on the road (Tue, Dec 22). That puts them at 10-4, 4th in Mountain West by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Loyola Marymount",
-     "body": "Game 14: at Loyola Marymount (6-8), Tue, Dec 22 at 6:00 PM ET, Gersten Pavilion.",
+     "title": "Up next: vs. Nevada",
+     "body": "Game 15: vs. Nevada (11-2), Sat, Jan 2 at 8:15 PM ET, Arena-Auditorium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Cowboys’ Rally Falls Short at Loyola Marymount",
+     "body": "LOS ANGELES, California (12/22/26) – The University of Wyoming men's basketball team played its final game of 2026 on Tuesday. The Cowboys couldn't close out the comeback bid, falling at Loyola Marymount, 71-67, inside Albert Gersten Pavilion.",
+     "sources": [
+      {
+       "name": "Wyoming athletics",
+       "url": "https://gowyo.com/news/2026/12/22/mens-basketball-cowboys-rally-falls-short-at-loyola-marymount"
+      }
+     ],
+     "image": "https://gowyo.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/DSC07052.JPG",
+     "published": "2026-12-23T01:21:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -118,18 +132,18 @@
    "me": false
   },
   {
-   "team": "Wyoming Cowboys",
-   "abbr": "WYO",
-   "w": 10,
-   "l": 3,
-   "me": true
-  },
-  {
    "team": "New Mexico Lobos",
    "abbr": "UNM",
    "w": 9,
    "l": 3,
    "me": false
+  },
+  {
+   "team": "Wyoming Cowboys",
+   "abbr": "WYO",
+   "w": 10,
+   "l": 4,
+   "me": true
   },
   {
    "team": "UTEP Miners",
@@ -312,8 +326,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "67-71"
   },
   {
    "wk": "15",
@@ -322,7 +336,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
-   "time": "8:15 PM ET"
+   "time": "8:15 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -476,31 +491,31 @@
   }
  ],
  "scouting": {
-  "title": "Loyola Marymount Lions",
+  "title": "Nevada Wolf Pack",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 6:00 PM ET · Gersten Pavilion"
+    "Sat, Jan 2 · 8:15 PM ET · Arena-Auditorium"
    ],
    [
     "Record",
-    "6-8 · T-8th in WCC by overall record"
+    "11-2 · 1st in Mountain West by overall record"
    ],
    [
     "Last game",
-    "L 59-73 vs. Cal State Bakersfield"
+    "W 89-86 vs. Loyola Chicago"
    ],
    [
     "Streak",
-    "L3"
+    "W9"
    ],
    [
     "Offense",
-    "74.7 points per game (231st of 365)"
+    "82.4 points per game (89th of 365)"
    ],
    [
     "Defense",
-    "71.5 points allowed per game (167th of 365)"
+    "70.1 points allowed per game (127th of 365)"
    ]
   ],
   "keys": [],
@@ -513,27 +528,27 @@
  },
  "teamStats": [
   {
-   "v": "80.2",
+   "v": "79.3",
    "k": "Points per game",
-   "rank": 130,
+   "rank": 145,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1043 points in 13 games"
+   "d": "1110 points in 14 games"
   },
   {
-   "v": "65.9",
+   "v": "66.3",
    "k": "Points allowed per game",
-   "rank": 49,
+   "rank": 55,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "857 allowed"
+   "d": "928 allowed"
   },
   {
-   "v": "+186",
+   "v": "+182",
    "k": "Point differential",
-   "rank": 57,
+   "rank": 63,
    "of": 365,
    "tie": false,
    "lowIsGood": false

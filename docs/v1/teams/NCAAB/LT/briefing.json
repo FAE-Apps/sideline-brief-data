@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T07:45:26Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:45 AM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "LT",
   "name": "Louisiana Tech Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-5",
+ "record": "9-5",
  "divisionPlace": "T-9th in Sun Belt (0-0 conference)",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Jackson State",
-  "opponentRecord": "2-10",
-  "home": true,
-  "kickoffISO": "2026-12-22T20:00:00Z",
-  "dateLabel": "Tue, Dec 22",
+  "week": "Game 16",
+  "opponent": "Coastal Carolina",
+  "opponentRecord": "8-7",
+  "home": false,
+  "kickoffISO": "2026-12-31T20:00:00Z",
+  "dateLabel": "Thu, Dec 31",
   "timeLabel": "3:00 PM ET",
-  "venue": "Thomas Assembly Center",
+  "venue": "The HTC Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 51-47 vs. App State",
-     "body": "Louisiana Tech lost to App State 51-47 at home (Sat, Dec 19). That puts them at 8-5, T-9th in Sun Belt (0-0 conference).",
+     "tag": "new",
+     "title": "Won 65-52 vs. Jackson State",
+     "body": "Louisiana Tech beat Jackson State 65-52 at home (Tue, Dec 22). That puts them at 9-5, T-9th in Sun Belt (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Jackson State",
-     "body": "Game 15: vs. Jackson State (2-10), Tue, Dec 22 at 3:00 PM ET, Thomas Assembly Center.",
+     "title": "Up next: at Coastal Carolina",
+     "body": "Game 16: at Coastal Carolina (8-7), Thu, Dec 31 at 3:00 PM ET, The HTC Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Bulldogs Bounce Back Against Tigers",
+     "body": "RUSTON – The Louisiana Tech men's basketball team beat the Jackson State Tigers by a score of 65-52 inside the Thomas Assembly Center on Karl Malone Court Tuesday afternoon.",
+     "sources": [
+      {
+       "name": "Louisiana Tech athletics",
+       "url": "https://latechsports.com/news/2026/12/22/mens-basketball-bulldogs-bounce-back-against-tigers"
+      }
+     ],
+     "image": "https://latechsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/DSC01928.jpg",
+     "published": "2026-12-23T01:21:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "Preview: LA Tech vs. Jackson State",
      "body": "RUSTON – The Louisiana Tech men's basketball team plays their penultimate non-conference game of the season this Tuesday afternoon against the Jackson State Tigers. Tip off is scheduled for 2:00 p.m. CT inside the Thomas Assembly Center.",
@@ -110,20 +124,6 @@
      ],
      "image": "https://latechsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/17/DSC07979.JPG",
      "published": "2026-12-17T07:48:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Preview: LA Tech at Troy",
-     "body": "RUSTON – The Louisiana Tech men's basketball team travels to Alabama to open Sun Belt play against Troy on Wednesday evening inside Trojan Arena. Tip-off is set for 7:30 p.m. CT",
-     "sources": [
-      {
-       "name": "Louisiana Tech athletics",
-       "url": "https://latechsports.com/news/2026/12/15/mens-basketball-preview-la-tech-at-troy"
-      }
-     ],
-     "image": "https://latechsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/_DSC1010.jpg",
-     "published": "2026-12-15T19:48:00Z"
     }
    ]
   }
@@ -188,18 +188,18 @@
    "me": false
   },
   {
-   "team": "App State Mountaineers",
-   "abbr": "APP",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Louisiana Tech Bulldogs",
    "abbr": "LT",
    "w": 0,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "App State Mountaineers",
+   "abbr": "APP",
+   "w": 0,
+   "l": 0,
+   "me": false
   },
   {
    "team": "South Alabama Jaguars",
@@ -209,15 +209,15 @@
    "me": false
   },
   {
-   "team": "Southern Miss Golden Eagles",
-   "abbr": "USM",
+   "team": "Troy Trojans",
+   "abbr": "TROY",
    "w": 0,
    "l": 1,
    "me": false
   },
   {
-   "team": "Troy Trojans",
-   "abbr": "TROY",
+   "team": "Southern Miss Golden Eagles",
+   "abbr": "USM",
    "w": 0,
    "l": 1,
    "me": false
@@ -377,8 +377,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "65-52"
   },
   {
    "wk": "16",
@@ -387,7 +387,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Thu, Dec 31",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -524,31 +525,31 @@
   }
  ],
  "scouting": {
-  "title": "Jackson State Tigers",
+  "title": "Coastal Carolina Chanticleers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 3:00 PM ET · Thomas Assembly Center"
+    "Thu, Dec 31 · 3:00 PM ET · The HTC Center"
    ],
    [
     "Record",
-    "2-10 · T-5th in SWAC by overall record"
+    "8-7 · T-1st in Sun Belt (2-0 conference)"
    ],
    [
     "Last game",
-    "L 63-79 at Saint Louis"
+    "L 80-88 at William & Mary"
    ],
    [
     "Streak",
-    "L7"
+    "L1"
    ],
    [
     "Offense",
-    "61.7 points per game (358th of 365)"
+    "73.6 points per game (255th of 365)"
    ],
    [
     "Defense",
-    "86.9 points allowed per game (356th of 365)"
+    "72.8 points allowed per game (198th of 365)"
    ]
   ],
   "keys": [],
@@ -561,27 +562,27 @@
  },
  "teamStats": [
   {
-   "v": "68.2",
+   "v": "67.9",
    "k": "Points per game",
-   "rank": 322,
+   "rank": 326,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "886 points in 13 games"
+   "d": "951 points in 14 games"
   },
   {
-   "v": "63.2",
+   "v": "62.4",
    "k": "Points allowed per game",
-   "rank": 26,
+   "rank": 14,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "821 allowed"
+   "d": "873 allowed"
   },
   {
-   "v": "+65",
+   "v": "+78",
    "k": "Point differential",
-   "rank": 185,
+   "rank": 173,
    "of": 365,
    "tie": true,
    "lowIsGood": false

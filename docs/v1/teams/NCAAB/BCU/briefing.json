@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "BCU",
   "name": "Bethune-Cookman Wildcats",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-10",
+ "record": "2-11",
  "divisionPlace": "T-5th in SWAC by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Florida State",
-  "opponentRecord": "9-4",
+  "week": "Game 14",
+  "opponent": "Cincinnati",
+  "opponentRecord": "11-1",
   "home": false,
-  "kickoffISO": "2026-12-22T23:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Tucker Center",
+  "kickoffISO": "2026-12-29T22:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Fifth Third Arena",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 66-62 at North Texas",
-     "body": "Bethune-Cookman beat North Texas 66-62 on the road (Sun, Dec 20). That puts them at 2-10, T-5th in SWAC by overall record.",
+     "title": "Lost 76-73 at Florida State",
+     "body": "Bethune-Cookman lost to Florida State 76-73 on the road (Tue, Dec 22). That puts them at 2-11, T-5th in SWAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Florida State",
-     "body": "Game 13: at Florida State (9-4), Tue, Dec 22 at 6:00 PM ET, Tucker Center.",
+     "title": "Up next: at Cincinnati",
+     "body": "Game 14: at Cincinnati (11-1), Tue, Dec 29 at 5:00 PM ET, Fifth Third Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -128,7 +128,7 @@
    "team": "Alabama A&M Bulldogs",
    "abbr": "AAMU",
    "w": 6,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
@@ -149,15 +149,22 @@
    "team": "Jackson State Tigers",
    "abbr": "JKST",
    "w": 2,
-   "l": 10,
+   "l": 11,
    "me": false
   },
   {
    "team": "Bethune-Cookman Wildcats",
    "abbr": "BCU",
    "w": 2,
-   "l": 10,
+   "l": 11,
    "me": true
+  },
+  {
+   "team": "Texas Southern Tigers",
+   "abbr": "TXSO",
+   "w": 2,
+   "l": 11,
+   "me": false
   },
   {
    "team": "Southern Jaguars",
@@ -174,17 +181,10 @@
    "me": false
   },
   {
-   "team": "Texas Southern Tigers",
-   "abbr": "TXSO",
-   "w": 1,
-   "l": 11,
-   "me": false
-  },
-  {
    "team": "Mississippi Valley State Delta Devils",
    "abbr": "MVSU",
    "w": 0,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
@@ -330,8 +330,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "73-76"
   },
   {
    "wk": "14",
@@ -340,7 +340,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -494,31 +495,31 @@
   }
  ],
  "scouting": {
-  "title": "Florida State Seminoles",
+  "title": "Cincinnati Bearcats",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 6:00 PM ET · Tucker Center"
+    "Tue, Dec 29 · 5:00 PM ET · Fifth Third Arena"
    ],
    [
     "Record",
-    "9-4 · T-2nd in ACC (0-0 conference)"
+    "11-1 · 2nd in Big 12 by overall record"
    ],
    [
     "Last game",
-    "L 70-81 vs. Houston"
+    "W 63-50 vs. Clemson"
    ],
    [
     "Streak",
-    "L1"
+    "W9"
    ],
    [
     "Offense",
-    "87.4 points per game (28th of 365)"
+    "80.0 points per game (135th of 365)"
    ],
    [
     "Defense",
-    "73.8 points allowed per game (220th of 365)"
+    "63.5 points allowed per game (27th of 365)"
    ]
   ],
   "keys": [],
@@ -531,27 +532,27 @@
  },
  "teamStats": [
   {
-   "v": "69.2",
+   "v": "69.5",
    "k": "Points per game",
-   "rank": 317,
+   "rank": 306,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "830 points in 12 games"
+   "d": "903 points in 13 games"
   },
   {
-   "v": "78.2",
+   "v": "78.1",
    "k": "Points allowed per game",
-   "rank": 301,
+   "rank": 299,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "939 allowed"
+   "d": "1015 allowed"
   },
   {
-   "v": "-109",
+   "v": "-112",
    "k": "Point differential",
-   "rank": 330,
+   "rank": 333,
    "of": 365,
    "tie": true,
    "lowIsGood": false

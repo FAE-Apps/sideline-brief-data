@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "TOW",
   "name": "Towson Tigers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-5",
+ "record": "7-6",
  "divisionPlace": "T-5th in CAA by overall record",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "UCF",
-  "opponentRecord": "7-6",
-  "home": false,
-  "kickoffISO": "2026-12-22T18:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Addition Financial Arena",
+  "week": "Game 14",
+  "opponent": "Johns Hopkins University",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-28T23:00:00Z",
+  "dateLabel": "Mon, Dec 28",
+  "timeLabel": "6:00 PM ET",
+  "venue": "TU Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 66-56 vs. George Mason",
-     "body": "Towson lost to George Mason 66-56 on a neutral site (Sat, Dec 19). That puts them at 7-5, T-5th in CAA by overall record.",
+     "tag": "new",
+     "title": "Lost 83-48 at UCF",
+     "body": "Towson lost to UCF 83-48 on the road (Tue, Dec 22). That puts them at 7-6, T-5th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at UCF",
-     "body": "Game 13: at UCF (7-6), Tue, Dec 22 at 1:00 PM ET, Addition Financial Arena.",
+     "title": "Up next: vs. Johns Hopkins University",
+     "body": "Game 14: vs. Johns Hopkins University, Mon, Dec 28 at 6:00 PM ET, TU Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Towson Men's Basketball Falls at UCF",
+     "body": "ORLANDO, FL. – Zion Stanford scored a season-best 22 points but it was not enough as the Towson University men's basketball team lost to UCF 83-48 on Tuesday afternoon.",
+     "sources": [
+      {
+       "name": "Towson athletics",
+       "url": "https://towsontigers.com/news/2026/12/22/mens-basketball-towson-falls-at-ucf.aspx"
+      }
+     ],
+     "image": "https://towsontigers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/EG102628.JPG",
+     "published": "2026-12-22T20:33:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -128,7 +142,7 @@
    "team": "Stony Brook Seawolves",
    "abbr": "STBK",
    "w": 10,
-   "l": 3,
+   "l": 4,
    "me": false
   },
   {
@@ -146,30 +160,30 @@
    "me": false
   },
   {
+   "team": "Drexel Dragons",
+   "abbr": "DREX",
+   "w": 7,
+   "l": 6,
+   "me": false
+  },
+  {
    "team": "North Carolina A&T Aggies",
    "abbr": "NCAT",
    "w": 7,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
    "team": "Towson Tigers",
    "abbr": "TOW",
    "w": 7,
-   "l": 5,
+   "l": 6,
    "me": true
   },
   {
    "team": "Elon Phoenix",
    "abbr": "ELON",
    "w": 7,
-   "l": 6,
-   "me": false
-  },
-  {
-   "team": "Drexel Dragons",
-   "abbr": "DREX",
-   "w": 6,
    "l": 6,
    "me": false
   },
@@ -184,7 +198,7 @@
    "team": "Northeastern Huskies",
    "abbr": "NE",
    "w": 5,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
@@ -337,8 +351,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 22",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "48-83"
   },
   {
    "wk": "14",
@@ -347,7 +361,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 28",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -497,65 +512,30 @@
    "date": "Tue, Mar 2"
   }
  ],
- "scouting": {
-  "title": "UCF Knights",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 22 · 1:00 PM ET · Addition Financial Arena"
-   ],
-   [
-    "Record",
-    "7-6 · T-13th in Big 12 by overall record"
-   ],
-   [
-    "Last game",
-    "L 68-69 vs. Virginia Tech"
-   ],
-   [
-    "Streak",
-    "L3"
-   ],
-   [
-    "Offense",
-    "82.2 points per game (94th of 365)"
-   ],
-   [
-    "Defense",
-    "76.5 points allowed per game (275th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "70.8",
+   "v": "69.1",
    "k": "Points per game",
-   "rank": 297,
+   "rank": 314,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "850 points in 12 games"
+   "d": "898 points in 13 games"
   },
   {
-   "v": "64.2",
+   "v": "65.6",
    "k": "Points allowed per game",
-   "rank": 34,
+   "rank": 47,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "770 allowed"
+   "d": "853 allowed"
   },
   {
-   "v": "+80",
+   "v": "+45",
    "k": "Point differential",
-   "rank": 167,
+   "rank": 208,
    "of": 365,
    "tie": true,
    "lowIsGood": false

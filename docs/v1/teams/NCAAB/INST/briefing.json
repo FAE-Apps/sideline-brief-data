@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "INST",
   "name": "Indiana State Sycamores",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-8",
+ "record": "5-9",
  "divisionPlace": "T-8th in MVC (0-2 conference)",
- "streak": "L4",
+ "streak": "L5",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "No. 12 Kansas",
-  "opponentRecord": "10-2",
-  "home": false,
-  "kickoffISO": "2026-12-22T23:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Allen Fieldhouse",
+  "week": "Game 15",
+  "opponent": "Drake",
+  "opponentRecord": "7-6",
+  "home": true,
+  "kickoffISO": "2026-12-29T05:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "TBD",
+  "venue": "Hulman Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 99-72 vs. Murray State",
-     "body": "Indiana State lost to Murray State 99-72 at home (Sat, Dec 19). That puts them at 5-8, T-8th in MVC (0-2 conference).",
+     "tag": "new",
+     "title": "Lost 91-61 at Kansas",
+     "body": "Indiana State lost to No. 12 Kansas 91-61 on the road (Tue, Dec 22). That puts them at 5-9, T-8th in MVC (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Kansas",
-     "body": "Game 14: at No. 12 Kansas (10-2), Tue, Dec 22 at 6:00 PM ET, Allen Fieldhouse.",
+     "title": "Up next: vs. Drake",
+     "body": "Game 15: vs. Drake (7-6), Tue, Dec 29, Hulman Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -333,8 +333,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "61-91"
   },
   {
    "wk": "15",
@@ -342,7 +342,8 @@
    "home": true,
    "label": "Gm 15",
    "labelSpoken": "Game 15",
-   "date": "Tue, Dec 29"
+   "date": "Tue, Dec 29",
+   "next": true
   },
   {
    "wk": "16",
@@ -485,35 +486,31 @@
   }
  ],
  "scouting": {
-  "title": "Kansas Jayhawks",
+  "title": "Drake Bulldogs",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 6:00 PM ET · Allen Fieldhouse"
+    "Tue, Dec 29 · TBD · Hulman Center"
    ],
    [
     "Record",
-    "10-2 · T-5th in Big 12 by overall record"
-   ],
-   [
-    "Ranking",
-    "No. 12 in the AP Top 25"
+    "7-6 · T-1st in MVC (1-0 conference)"
    ],
    [
     "Last game",
-    "W 90-82 vs. Ohio State"
+    "L 45-56 vs. Davidson"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "86.4 points per game (39th of 365)"
+    "74.1 points per game (246th of 365)"
    ],
    [
     "Defense",
-    "69.5 points allowed per game (108th of 365)"
+    "69.4 points allowed per game (107th of 365)"
    ]
   ],
   "keys": [],
@@ -526,27 +523,27 @@
  },
  "teamStats": [
   {
-   "v": "73.7",
+   "v": "72.8",
    "k": "Points per game",
-   "rank": 252,
+   "rank": 270,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "958 points in 13 games"
+   "d": "1019 points in 14 games"
   },
   {
-   "v": "70.2",
+   "v": "71.6",
    "k": "Points allowed per game",
-   "rank": 134,
+   "rank": 171,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "912 allowed"
+   "d": "1003 allowed"
   },
   {
-   "v": "+46",
+   "v": "+16",
    "k": "Point differential",
-   "rank": 208,
+   "rank": 235,
    "of": 365,
    "tie": true,
    "lowIsGood": false

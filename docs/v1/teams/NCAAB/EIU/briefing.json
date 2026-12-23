@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "EIU",
   "name": "Eastern Illinois Panthers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-11",
+ "record": "4-11",
  "divisionPlace": "T-2nd in OVC (0-0 conference)",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "East-West University",
-  "opponentRecord": null,
+  "week": "Game 16",
+  "opponent": "Southeast Missouri State",
+  "opponentRecord": "7-8",
   "home": true,
-  "kickoffISO": "2026-12-22T20:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "3:00 PM ET",
+  "kickoffISO": "2026-12-31T21:30:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "4:30 PM ET",
   "venue": "Groniger Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 73-54 at Northern Illinois",
-     "body": "Eastern Illinois lost to Northern Illinois 73-54 on the road (Sat, Dec 19). That puts them at 3-11, T-2nd in OVC (0-0 conference).",
+     "tag": "new",
+     "title": "Won 112-42 vs. East-West University",
+     "body": "Eastern Illinois beat East-West University 112-42 at home (Tue, Dec 22). That puts them at 4-11, T-2nd in OVC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. East-West University",
-     "body": "Game 15: vs. East-West University, Tue, Dec 22 at 3:00 PM ET, Groniger Arena.",
+     "title": "Up next: vs. Southeast Missouri State",
+     "body": "Game 16: vs. Southeast Missouri State (7-8), Thu, Dec 31 at 4:30 PM ET, Groniger Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Panthers Set Two Single Game Records In Big Win",
+     "body": "Eastern Illinois set a pair of team single game records on Tuesday afternoon as the Panthers rolled into the Holiday Break with a 112-42 win over East-West University at Groniger Arena.",
+     "sources": [
+      {
+       "name": "Eastern Illinois athletics",
+       "url": "https://eiupanthers.com/news/2026/12/22/mens-basketball-panthers-set-two-single-game-records-in-big-win.aspx"
+      }
+     ],
+     "image": "https://eiupanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/_Team_Celebrate_Blackburn_5F2A5920.jpg",
+     "published": "2026-12-22T22:41:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -167,18 +181,18 @@
    "me": false
   },
   {
-   "team": "Western Illinois Leathernecks",
-   "abbr": "WIU",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Eastern Illinois Panthers",
    "abbr": "EIU",
    "w": 0,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "Western Illinois Leathernecks",
+   "abbr": "WIU",
+   "w": 0,
+   "l": 1,
+   "me": false
   }
  ],
  "schedule": [
@@ -329,8 +343,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 22",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "112-42"
   },
   {
    "wk": "16",
@@ -339,7 +353,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Thu, Dec 31",
-   "time": "4:30 PM ET"
+   "time": "4:30 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -482,30 +497,65 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Southeast Missouri State Redhawks",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 4:30 PM ET · Groniger Arena"
+   ],
+   [
+    "Record",
+    "7-8 · T-2nd in OVC (0-0 conference)"
+   ],
+   [
+    "Last game",
+    "W 87-65 vs. Saint Mary of the Woods College"
+   ],
+   [
+    "Streak",
+    "W3"
+   ],
+   [
+    "Offense",
+    "79.1 points per game (149th of 365)"
+   ],
+   [
+    "Defense",
+    "78.2 points allowed per game (302nd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "65.9",
+   "v": "68.9",
    "k": "Points per game",
-   "rank": 339,
+   "rank": 316,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "922 points in 14 games"
+   "d": "1034 points in 15 games"
   },
   {
-   "v": "79.2",
+   "v": "76.7",
    "k": "Points allowed per game",
-   "rank": 314,
+   "rank": 279,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "1109 allowed"
+   "d": "1151 allowed"
   },
   {
-   "v": "-187",
+   "v": "-117",
    "k": "Point differential",
-   "rank": 351,
+   "rank": 336,
    "of": 365,
    "tie": false,
    "lowIsGood": false

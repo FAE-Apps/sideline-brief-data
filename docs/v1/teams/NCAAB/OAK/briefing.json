@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "OAK",
   "name": "Oakland Golden Grizzlies",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "1-12",
+ "record": "1-13",
  "divisionPlace": "T-9th in Horizon (0-2 conference)",
- "streak": "L7",
+ "streak": "L8",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "No. 5 Michigan State",
-  "opponentRecord": "11-1",
-  "home": false,
-  "kickoffISO": "2026-12-22T23:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Breslin Center",
+  "week": "Game 15",
+  "opponent": "Green Bay",
+  "opponentRecord": "6-8",
+  "home": true,
+  "kickoffISO": "2026-12-31T00:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "7:00 PM ET",
+  "venue": "OU Credit Union O'rena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 84-83 at Toledo",
-     "body": "Oakland lost to Toledo 84-83 on the road (Wed, Dec 16). That puts them at 1-12, T-9th in Horizon (0-2 conference).",
+     "tag": "new",
+     "title": "Lost 100-57 at Michigan State",
+     "body": "Oakland lost to No. 5 Michigan State 100-57 on the road (Tue, Dec 22). That puts them at 1-13, T-9th in Horizon (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Michigan State",
-     "body": "Game 14: at No. 5 Michigan State (11-1), Tue, Dec 22 at 6:00 PM ET, Breslin Center.",
+     "title": "Up next: vs. Green Bay",
+     "body": "Game 15: vs. Green Bay (6-8), Wed, Dec 30 at 7:00 PM ET, OU Credit Union O'rena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,7 +56,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Golden Grizzlies Cap Non-Conference Slate with Annual Showdown at No. 5 Michigan State",
      "body": "ROCHESTER, Mich. – It's an annual tradition as Oakland and No. 5 Michigan State meet once again on the hardwood, with head coach Greg Kampe and the Golden Grizzlies making the trip to East Lansing, Michigan, on Tuesday, Dec. 22, to face Tom Izzo and the Spartans inside the Breslin Center.",
@@ -326,8 +326,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "57-100"
   },
   {
    "wk": "15",
@@ -336,7 +336,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -491,35 +492,31 @@
   }
  ],
  "scouting": {
-  "title": "Michigan State Spartans",
+  "title": "Green Bay Phoenix",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 6:00 PM ET · Breslin Center"
+    "Wed, Dec 30 · 7:00 PM ET · OU Credit Union O'rena"
    ],
    [
     "Record",
-    "11-1 · T-1st in Big Ten (2-0 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 5 in the AP Top 25"
+    "6-8 · T-5th in Horizon (1-1 conference)"
    ],
    [
     "Last game",
-    "W 76-74 vs. Gonzaga"
+    "L 76-77 at South Dakota State"
    ],
    [
     "Streak",
-    "W7"
+    "L2"
    ],
    [
     "Offense",
-    "81.0 points per game (121st of 365)"
+    "73.7 points per game (251st of 365)"
    ],
    [
     "Defense",
-    "66.0 points allowed per game (52nd of 365)"
+    "73.4 points allowed per game (206th of 365)"
    ]
   ],
   "keys": [],
@@ -532,29 +529,29 @@
  },
  "teamStats": [
   {
-   "v": "69.8",
+   "v": "68.9",
    "k": "Points per game",
-   "rank": 306,
+   "rank": 317,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "908 points in 13 games"
+   "d": "965 points in 14 games"
   },
   {
-   "v": "88.8",
+   "v": "89.6",
    "k": "Points allowed per game",
-   "rank": 361,
+   "rank": 362,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1154 allowed"
+   "d": "1254 allowed"
   },
   {
-   "v": "-246",
+   "v": "-289",
    "k": "Point differential",
    "rank": 359,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

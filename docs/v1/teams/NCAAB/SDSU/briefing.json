@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "SDSU",
   "name": "San Diego State Aztecs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-2",
+ "record": "10-2",
  "divisionPlace": "4th in Pac-12 by overall record",
- "streak": "W3",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Long Island University",
-  "opponentRecord": "2-11",
-  "home": true,
-  "kickoffISO": "2026-12-22T23:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Viejas Arena",
+  "week": "Game 13",
+  "opponent": "No. 10 UCLA",
+  "opponentRecord": "12-1",
+  "home": false,
+  "kickoffISO": "2026-12-30T03:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "10:00 PM ET",
+  "venue": "Pauley Pavilion",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 70-69 vs. BYU",
-     "body": "San Diego State beat BYU 70-69 on a neutral site (Sat, Dec 19). That puts them at 9-2, 4th in Pac-12 by overall record.",
+     "tag": "new",
+     "title": "Won 86-49 vs. Long Island University",
+     "body": "San Diego State beat Long Island University 86-49 at home (Tue, Dec 22). That puts them at 10-2, 4th in Pac-12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Long Island University",
-     "body": "Game 12: vs. Long Island University (2-11), Tue, Dec 22 at 6:00 PM ET, Viejas Arena.",
+     "title": "Up next: at UCLA",
+     "body": "Game 13: at No. 10 UCLA (12-1), Tue, Dec 29 at 10:00 PM ET, Pauley Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -80,7 +80,7 @@
   {
    "team": "San Diego State Aztecs",
    "abbr": "SDSU",
-   "w": 9,
+   "w": 10,
    "l": 2,
    "me": true
   },
@@ -238,8 +238,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Tue, Dec 22",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "86-49"
   },
   {
    "wk": "13",
@@ -248,7 +248,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 29",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -391,31 +392,35 @@
   }
  ],
  "scouting": {
-  "title": "Long Island University Sharks",
+  "title": "UCLA Bruins",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 6:00 PM ET · Viejas Arena"
+    "Tue, Dec 29 · 10:00 PM ET · Pauley Pavilion"
    ],
    [
     "Record",
-    "2-11 · 9th in NEC by overall record"
+    "12-1 · T-1st in Big Ten (2-0 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 10 in the AP Top 25"
    ],
    [
     "Last game",
-    "L 57-73 at Louisville"
+    "W 82-50 vs. UC Riverside"
    ],
    [
     "Streak",
-    "L1"
+    "W6"
    ],
    [
     "Offense",
-    "68.1 points per game (323rd of 365)"
+    "90.6 points per game (11th of 365)"
    ],
    [
     "Defense",
-    "81.4 points allowed per game (339th of 365)"
+    "64.3 points allowed per game (34th of 365)"
    ]
   ],
   "keys": [],
@@ -428,27 +433,27 @@
  },
  "teamStats": [
   {
-   "v": "81.2",
+   "v": "81.6",
    "k": "Points per game",
-   "rank": 118,
+   "rank": 113,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "893 points in 11 games"
+   "d": "979 points in 12 games"
   },
   {
-   "v": "68.4",
+   "v": "66.8",
    "k": "Points allowed per game",
-   "rank": 87,
+   "rank": 65,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "752 allowed"
+   "d": "801 allowed"
   },
   {
-   "v": "+141",
+   "v": "+178",
    "k": "Point differential",
-   "rank": 98,
+   "rank": 68,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "LIB",
   "name": "Liberty Flames",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-4",
- "divisionPlace": "T-2nd in CUSA by overall record",
- "streak": "W4",
+ "record": "10-4",
+ "divisionPlace": "2nd in CUSA by overall record",
+ "streak": "W5",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Maryland Eastern Shore",
-  "opponentRecord": "2-14",
+  "week": "Game 15",
+  "opponent": "Delaware",
+  "opponentRecord": "8-5",
   "home": true,
-  "kickoffISO": "2026-12-22T21:00:00Z",
-  "dateLabel": "Tue, Dec 22",
-  "timeLabel": "4:00 PM ET",
+  "kickoffISO": "2027-01-02T23:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "6:00 PM ET",
   "venue": "Liberty Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 85-81 vs. Dayton",
-     "body": "Liberty beat Dayton 85-81 at home (Sat, Dec 19). That puts them at 9-4, T-2nd in CUSA by overall record.",
+     "tag": "new",
+     "title": "Won 97-50 vs. Maryland Eastern Shore",
+     "body": "Liberty beat Maryland Eastern Shore 97-50 at home (Tue, Dec 22). That puts them at 10-4, 2nd in CUSA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Maryland Eastern Shore",
-     "body": "Game 14: vs. Maryland Eastern Shore (2-14), Tue, Dec 22 at 4:00 PM ET, Liberty Arena.",
+     "title": "Up next: vs. Delaware",
+     "body": "Game 15: vs. Delaware (8-5), Sat, Jan 2 at 6:00 PM ET, Liberty Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,20 @@
    "items": [
     {
      "tag": "new",
+     "kind": "article",
+     "title": "Liberty Dominates UMES 97-50 in Last Game Before Christmas",
+     "body": "LYNCHBURG, Va. – Liberty dominated visiting Maryland Eastern Shore 97-50 in its last game before Christmas, Tuesday at Liberty Arena.",
+     "sources": [
+      {
+       "name": "Liberty athletics",
+       "url": "https://libertyflames.com/news/2026/12/22/mens-basketball-liberty-dominates-umes-97-50-in-last-game-before-christmas"
+      }
+     ],
+     "image": "https://libertyflames.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/Men_s_Basketball_Recap_Photo_TJ_Drain_vs._Maryland_Eastern_Shore_Dec._22__2026.jpg",
+     "published": "2026-12-23T00:43:00Z"
+    },
+    {
+     "tag": "",
      "kind": "article",
      "title": "Men’s Basketball Sancomb Earns 2nd CUSA Freshman of Week Honor",
      "body": "LYNCHBURG, Va. – Following a pair of strong performances in home wins over Dayton and Coppin State, Flames men's basketball guard Eli Sancomb has earned his second Conference USA Freshman of the Week honor of the 2026-27 season.",
@@ -124,20 +138,6 @@
      ],
      "image": "https://libertyflames.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/17/Men_s_Basketball_Recap_Photo_Eli_Sancomb_vs._Coppin_State_Dec._17__2026_VEHx8.jpg",
      "published": "2026-12-18T03:19:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "MBB Game Day: Coppin State",
-     "body": "From the Liberty athletics site · Tue, Dec 15.",
-     "sources": [
-      {
-       "name": "Liberty athletics",
-       "url": "https://libertyflames.com/news/2026/12/15/mens-basketball-mbb-game-day-coppin-state"
-      }
-     ],
-     "image": "https://libertyflames.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/Men_s_Basketball_Team_Huddle_Preview_Photo_vs._Coppin_State_Dec._15__2026.jpg",
-     "published": "2026-12-15T20:43:00Z"
     }
    ]
   }
@@ -153,6 +153,13 @@
    "me": false
   },
   {
+   "team": "Liberty Flames",
+   "abbr": "LIB",
+   "w": 10,
+   "l": 4,
+   "me": true
+  },
+  {
    "team": "Western Kentucky Hilltoppers",
    "abbr": "WKU",
    "w": 9,
@@ -165,13 +172,6 @@
    "w": 9,
    "l": 4,
    "me": false
-  },
-  {
-   "team": "Liberty Flames",
-   "abbr": "LIB",
-   "w": 9,
-   "l": 4,
-   "me": true
   },
   {
    "team": "Middle Tennessee Blue Raiders",
@@ -354,8 +354,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "4:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "97-50"
   },
   {
    "wk": "15",
@@ -364,7 +364,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -507,31 +508,31 @@
   }
  ],
  "scouting": {
-  "title": "Maryland Eastern Shore Hawks",
+  "title": "Delaware Blue Hens",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 4:00 PM ET · Liberty Arena"
+    "Sat, Jan 2 · 6:00 PM ET · Liberty Arena"
    ],
    [
     "Record",
-    "2-14 · 8th in MEAC by overall record"
+    "8-5 · 6th in CUSA by overall record"
    ],
    [
     "Last game",
-    "L 49-58 at Hampton"
+    "L 94-99 at Bryant"
    ],
    [
     "Streak",
-    "L9"
+    "L1"
    ],
    [
     "Offense",
-    "55.2 points per game (365th of 365)"
+    "77.3 points per game (180th of 365)"
    ],
    [
     "Defense",
-    "73.3 points allowed per game (206th of 365)"
+    "68.6 points allowed per game (95th of 365)"
    ]
   ],
   "keys": [],
@@ -544,27 +545,27 @@
  },
  "teamStats": [
   {
-   "v": "84.1",
+   "v": "85.0",
    "k": "Points per game",
-   "rank": 59,
+   "rank": 49,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1093 points in 13 games"
+   "d": "1190 points in 14 games"
   },
   {
-   "v": "69.1",
+   "v": "67.7",
    "k": "Points allowed per game",
-   "rank": 99,
+   "rank": 82,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "898 allowed"
+   "d": "948 allowed"
   },
   {
-   "v": "+195",
+   "v": "+242",
    "k": "Point differential",
-   "rank": 51,
+   "rank": 27,
    "of": 365,
    "tie": false,
    "lowIsGood": false

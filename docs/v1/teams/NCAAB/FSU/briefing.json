@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-22T19:28:45Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 2:28 PM ET",
+ "updated": "2026-12-23T01:43:21Z",
+ "updatedLabel": "Tue, Dec 22, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "FSU",
   "name": "Florida State Seminoles",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-4",
+ "record": "10-4",
  "divisionPlace": "T-2nd in ACC (0-0 conference)",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Bethune-Cookman",
-  "opponentRecord": "2-10",
+  "week": "Game 15",
+  "opponent": "Syracuse",
+  "opponentRecord": "11-2",
   "home": true,
-  "kickoffISO": "2026-12-22T23:00:00Z",
-  "dateLabel": "Tue, Dec 22",
+  "kickoffISO": "2026-12-29T23:00:00Z",
+  "dateLabel": "Tue, Dec 29",
   "timeLabel": "6:00 PM ET",
   "venue": "Tucker Center",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 81-70 vs. Houston",
-     "body": "Florida State lost to No. 3 Houston 81-70 on a neutral site (Sun, Dec 20). That puts them at 9-4, T-2nd in ACC (0-0 conference).",
+     "tag": "new",
+     "title": "Won 76-73 vs. Bethune-Cookman",
+     "body": "Florida State beat Bethune-Cookman 76-73 at home (Tue, Dec 22). That puts them at 10-4, T-2nd in ACC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bethune-Cookman",
-     "body": "Game 14: vs. Bethune-Cookman (2-10), Tue, Dec 22 at 6:00 PM ET, Tucker Center.",
+     "title": "Up next: vs. Syracuse",
+     "body": "Game 15: vs. Syracuse (11-2), Tue, Dec 29 at 6:00 PM ET, Tucker Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -160,6 +160,13 @@
    "me": false
   },
   {
+   "team": "California Golden Bears",
+   "abbr": "CAL",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Miami Hurricanes",
    "abbr": "MIA",
    "w": 0,
@@ -181,22 +188,8 @@
    "me": false
   },
   {
-   "team": "California Golden Bears",
-   "abbr": "CAL",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Boston College Eagles",
    "abbr": "BC",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Stanford Cardinal",
-   "abbr": "STAN",
    "w": 0,
    "l": 0,
    "me": false
@@ -216,15 +209,22 @@
    "me": true
   },
   {
-   "team": "Louisville Cardinals",
-   "abbr": "LOU",
+   "team": "Wake Forest Demon Deacons",
+   "abbr": "WAKE",
    "w": 0,
    "l": 0,
    "me": false
   },
   {
-   "team": "Wake Forest Demon Deacons",
-   "abbr": "WAKE",
+   "team": "Stanford Cardinal",
+   "abbr": "STAN",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Louisville Cardinals",
+   "abbr": "LOU",
    "w": 0,
    "l": 0,
    "me": false
@@ -382,8 +382,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 22",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "76-73"
   },
   {
    "wk": "15",
@@ -392,7 +392,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "6:00 PM ET"
+   "time": "6:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -549,31 +550,31 @@
   }
  ],
  "scouting": {
-  "title": "Bethune-Cookman Wildcats",
+  "title": "Syracuse Orange",
   "facts": [
    [
     "Game",
-    "Tue, Dec 22 · 6:00 PM ET · Tucker Center"
+    "Tue, Dec 29 · 6:00 PM ET · Tucker Center"
    ],
    [
     "Record",
-    "2-10 · T-5th in SWAC by overall record"
+    "11-2 · T-2nd in ACC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 66-62 at North Texas"
+    "W 92-44 vs. Binghamton"
    ],
    [
     "Streak",
-    "W1"
+    "W9"
    ],
    [
     "Offense",
-    "69.2 points per game (317th of 365)"
+    "83.2 points per game (72nd of 365)"
    ],
    [
     "Defense",
-    "78.2 points allowed per game (301st of 365)"
+    "62.0 points allowed per game (10th of 365)"
    ]
   ],
   "keys": [],
@@ -586,27 +587,27 @@
  },
  "teamStats": [
   {
-   "v": "87.4",
+   "v": "86.6",
    "k": "Points per game",
-   "rank": 28,
+   "rank": 38,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1136 points in 13 games"
+   "d": "1212 points in 14 games"
   },
   {
    "v": "73.8",
    "k": "Points allowed per game",
-   "rank": 220,
+   "rank": 219,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "960 allowed"
+   "d": "1033 allowed"
   },
   {
-   "v": "+176",
+   "v": "+179",
    "k": "Point differential",
-   "rank": 65,
+   "rank": 64,
    "of": 365,
    "tie": true,
    "lowIsGood": false
