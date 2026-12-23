@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T03:59:50Z",
- "updatedLabel": "Tue, Dec 22, 2026 · 10:59 PM ET",
+ "updated": "2026-12-23T07:19:58Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 2:19 AM ET",
  "team": {
   "abbr": "LAR",
   "name": "Los Angeles Rams",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "2 OUT",
-     "title": "Week 15 injury report",
-     "body": "Out: Josh Wallace (CB), Omar Speights (LB). Questionable or limited: Myles Garrett (LB), Trent McDuffie (CB).",
+     "tag": "q",
+     "tagText": "5 Q",
+     "title": "Week 16 injury report",
+     "body": "Questionable or limited: Byron Young (LB), Davante Adams (WR), Josh Wallace (CB), Myles Garrett (LB), Omar Speights (LB).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -197,6 +197,19 @@
     {
      "tag": "new",
      "kind": "link",
+     "title": "NFL finalizes week 17 schedule, Rams-Bucs kickoff 1pm",
+     "body": "From Turf Show Times, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Turf Show Times",
+       "url": "https://www.turfshowtimes.com/los-angeles-rams-schedule/158090/nfl-week-17-schedule-changes-rams-buccaneers-sunday"
+      }
+     ],
+     "published": "2026-12-22T21:00:00Z"
+    },
+    {
+     "tag": "new",
+     "kind": "link",
      "title": "Rams can salvage their season with just one win",
      "body": "From Turf Show Times, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
      "sources": [
@@ -232,58 +245,53 @@
       }
      ],
      "published": "2026-12-22T14:25:00Z"
-    },
-    {
-     "tag": "new",
-     "kind": "link",
-     "title": "Myles Garrett helping to lead Rams",
-     "body": "From Turf Show Times, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Turf Show Times",
-       "url": "https://www.turfshowtimes.com/los-angeles-rams-news/158062/rams-news-garrett-mcvay-cowboys-seahawks"
-      }
-     ],
-     "published": "2026-12-22T14:03:28Z"
     }
    ]
   }
  ],
  "injuries": [
   {
+   "player": "Byron Young",
+   "pos": "LB",
+   "injury": "Thigh",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 16 report"
+  },
+  {
+   "player": "Davante Adams",
+   "pos": "WR",
+   "injury": "Hamstring",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
    "player": "Josh Wallace",
    "pos": "CB",
    "injury": "Hamstring",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 15 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Omar Speights",
-   "pos": "LB",
-   "injury": "Knee",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 15 report · practice: Did Not Participate In Practice"
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Myles Garrett",
    "pos": "LB",
    "injury": "Knee",
-   "status": "Questionable",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
+   "note": "Week 16 report"
   },
   {
-   "player": "Trent McDuffie",
-   "pos": "CB",
-   "injury": "Ankle",
-   "status": "Limited",
+   "player": "Omar Speights",
+   "pos": "LB",
+   "injury": "Knee",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
+   "note": "Week 16 report"
   }
  ],
- "injuryNote": "From the official Week 15 injury report (via nflverse). The Week 16 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 16 injury report (via nflverse).",
  "standings": [
   {
    "team": "San Francisco 49ers",
@@ -484,7 +492,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Tue, Dec 22",
+  "updatedLabel": "As of Wed, Dec 23",
   "rows": [
    {
     "group": "Offense",
@@ -936,7 +944,7 @@
    ],
    [
     "Injuries",
-    "Week 15: 3 ruled out (DeMarcus Lawrence, Ty Okada, Nehemiah Pritchett)"
+    "Week 16: 0 ruled out"
    ]
   ],
   "keys": [],
