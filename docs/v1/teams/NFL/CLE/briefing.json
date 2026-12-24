@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-24T03:59:50Z",
- "updatedLabel": "Wed, Dec 23, 2026 · 10:59 PM ET",
+ "updated": "2026-12-24T07:19:46Z",
+ "updatedLabel": "Thu, Dec 24, 2026 · 2:19 AM ET",
  "team": {
   "abbr": "CLE",
   "name": "Cleveland Browns",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "2 OUT",
-     "title": "Week 15 injury report",
-     "body": "Out: Mike Hall Jr. (DT), Quinshon Judkins (RB). Questionable or limited: Denzel Boston (WR).",
+     "tag": "q",
+     "tagText": "13 Q",
+     "title": "Week 16 injury report",
+     "body": "Questionable or limited: Elgton Jenkins (C), Emmanuel McNeil-Warren (S), Jared Verse (DE), KC Concepcion (WR), Malachi Corley (WR), Maliek Collins (DT)….",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -251,31 +251,111 @@
  ],
  "injuries": [
   {
+   "player": "Elgton Jenkins",
+   "pos": "C",
+   "injury": "Knee",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 16 report"
+  },
+  {
+   "player": "Emmanuel McNeil-Warren",
+   "pos": "S",
+   "injury": "Hip",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 16 report"
+  },
+  {
+   "player": "Jared Verse",
+   "pos": "DE",
+   "injury": "Knee",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "KC Concepcion",
+   "pos": "WR",
+   "injury": "Knee",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Malachi Corley",
+   "pos": "WR",
+   "injury": "Quadricep",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Maliek Collins",
+   "pos": "DT",
+   "injury": "Neck",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 16 report"
+  },
+  {
+   "player": "Mason Graham",
+   "pos": "DT",
+   "injury": "Shin",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
    "player": "Mike Hall Jr.",
    "pos": "DT",
    "injury": "Concussion",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 15 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Quinshon Judkins",
-   "pos": "RB",
-   "injury": "Concussion",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 15 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Denzel Boston",
-   "pos": "WR",
-   "injury": "Concussion",
-   "status": "Questionable",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
+   "note": "Week 16 report"
+  },
+  {
+   "player": "Myles Harden",
+   "pos": "CB",
+   "injury": "Hamstring",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Quincy Williams",
+   "pos": "LB",
+   "injury": "Concussion",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 16 report"
+  },
+  {
+   "player": "Sam Williams",
+   "pos": "DE",
+   "injury": "Knee",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Tyson Campbell",
+   "pos": "CB",
+   "injury": "Knee",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 16 report"
+  },
+  {
+   "player": "Tytus Howard",
+   "pos": "T",
+   "injury": "Knee",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 16 report"
   }
  ],
- "injuryNote": "From the official Week 15 injury report (via nflverse). The Week 16 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 16 injury report (via nflverse).",
  "standings": [
   {
    "team": "Cincinnati Bengals",
@@ -478,7 +558,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Wed, Dec 23",
+  "updatedLabel": "As of Thu, Dec 24",
   "rows": [
    {
     "group": "Offense",
@@ -932,7 +1012,7 @@
    ],
    [
     "Injuries",
-    "Week 15: 4 ruled out (Trey Hendrickson, Nate Wiggins, Devontez Walker…)"
+    "Week 16: 0 ruled out"
    ]
   ],
   "keys": [],

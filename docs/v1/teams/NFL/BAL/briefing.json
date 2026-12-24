@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-24T01:15:57Z",
- "updatedLabel": "Wed, Dec 23, 2026 · 8:15 PM ET",
+ "updated": "2026-12-24T07:19:46Z",
+ "updatedLabel": "Thu, Dec 24, 2026 · 2:19 AM ET",
  "team": {
   "abbr": "BAL",
   "name": "Baltimore Ravens",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "4 OUT",
-     "title": "Week 15 injury report",
-     "body": "Out: Devontez Walker (WR), Keyon Martin (CB), Nate Wiggins (CB), Trey Hendrickson (LB). Questionable or limited: Bilhal Kone (CB), Mike Green (LB), Nnamdi Madubuike (DT), Tyler Loop (K).",
+     "tag": "q",
+     "tagText": "9 Q",
+     "title": "Week 16 injury report",
+     "body": "Questionable or limited: Ethan Burke (LB), Josh Cuevas (TE), Keondre Jackson (S), Keyon Martin (CB), Kyle Hamilton (S), Marlon Humphrey (CB)….",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -251,71 +251,79 @@
  ],
  "injuries": [
   {
-   "player": "Devontez Walker",
-   "pos": "WR",
-   "injury": "Knee",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 15 report · practice: Did Not Participate In Practice"
+   "player": "Ethan Burke",
+   "pos": "LB",
+   "injury": "Wrist",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Josh Cuevas",
+   "pos": "TE",
+   "injury": "Concussion",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Keondre Jackson",
+   "pos": "S",
+   "injury": "Foot",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Keyon Martin",
    "pos": "CB",
    "injury": "Concussion",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 15 report · practice: Did Not Participate In Practice"
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
   },
   {
-   "player": "Nate Wiggins",
+   "player": "Kyle Hamilton",
+   "pos": "S",
+   "injury": "Groin",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 16 report"
+  },
+  {
+   "player": "Marlon Humphrey",
    "pos": "CB",
    "injury": "Concussion",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 15 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Trey Hendrickson",
-   "pos": "LB",
-   "injury": "Elbow",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 15 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Bilhal Kone",
-   "pos": "CB",
-   "injury": "Quadricep",
-   "status": "Questionable",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 15 report · practice: Full Participation in Practice"
+   "note": "Week 16 report"
   },
   {
    "player": "Mike Green",
    "pos": "LB",
    "injury": "Foot",
-   "status": "Questionable",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
+   "note": "Week 16 report"
   },
   {
-   "player": "Nnamdi Madubuike",
-   "pos": "DT",
-   "injury": "Hamstring",
+   "player": "Nate Wiggins",
+   "pos": "CB",
+   "injury": "Concussion",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 16 report"
+  },
+  {
+   "player": "Roger Rosengarten",
+   "pos": "T",
+   "injury": "Concussion",
    "status": "Limited",
    "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Tyler Loop",
-   "pos": "K",
-   "injury": "Groin",
-   "status": "Questionable",
-   "cls": "q",
-   "note": "Week 15 report · practice: Full Participation in Practice"
+   "note": "Week 16 report · practice: Limited Participation in Practice"
   }
  ],
- "injuryNote": "From the official Week 15 injury report (via nflverse). The Week 16 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 16 injury report (via nflverse).",
  "standings": [
   {
    "team": "Cincinnati Bengals",
@@ -518,7 +526,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Wed, Dec 23",
+  "updatedLabel": "As of Thu, Dec 24",
   "rows": [
    {
     "group": "Offense",
@@ -660,7 +668,7 @@
      "Mike Green"
     ],
     "backups": [
-     "Adisa Isaac"
+     "Kaimon Rucker"
     ]
    },
    {
@@ -964,7 +972,7 @@
    ],
    [
     "Injuries",
-    "Week 15: 2 ruled out (Mike Hall Jr., Quinshon Judkins)"
+    "Week 16: 0 ruled out"
    ]
   ],
   "keys": [],

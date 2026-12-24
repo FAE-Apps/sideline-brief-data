@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-24T03:59:50Z",
- "updatedLabel": "Wed, Dec 23, 2026 · 10:59 PM ET",
+ "updated": "2026-12-24T07:19:46Z",
+ "updatedLabel": "Thu, Dec 24, 2026 · 2:19 AM ET",
  "team": {
   "abbr": "TEN",
   "name": "Tennessee Titans",
@@ -23,7 +23,7 @@
   "timeLabel": "4:05 PM ET",
   "venue": "Allegiant Stadium",
   "line": "LV -3 · O/U 51.5",
-  "moneyline": "TEN +129 · LV -153"
+  "moneyline": "TEN +132 · LV -156"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "1 OUT",
-     "title": "Week 15 injury report",
-     "body": "Out: Truman Jones (DE). Questionable or limited: JC Latham (T), Jackson Slater (G), James Williams (LB), Peter Skoronski (G), Tommy Townsend (P).",
+     "tag": "q",
+     "tagText": "4 Q",
+     "title": "Week 16 injury report",
+     "body": "Questionable or limited: Carnell Tate (WR), John Franklin-Myers (DE), Tommy Townsend (P), Truman Jones (DE).",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -251,55 +251,39 @@
  ],
  "injuries": [
   {
-   "player": "Truman Jones",
+   "player": "Carnell Tate",
+   "pos": "WR",
+   "injury": "Ankle",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 16 report"
+  },
+  {
+   "player": "John Franklin-Myers",
    "pos": "DE",
-   "injury": "Hamstring",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 15 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "JC Latham",
-   "pos": "T",
-   "injury": "Shoulder",
-   "status": "Questionable",
+   "injury": "Concussion",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 15 report · practice: Full Participation in Practice"
-  },
-  {
-   "player": "Jackson Slater",
-   "pos": "G",
-   "injury": "Foot",
-   "status": "Questionable",
-   "cls": "q",
-   "note": "Week 15 report · practice: Full Participation in Practice"
-  },
-  {
-   "player": "James Williams",
-   "pos": "LB",
-   "injury": "Groin",
-   "status": "Questionable",
-   "cls": "q",
-   "note": "Week 15 report · practice: Full Participation in Practice"
-  },
-  {
-   "player": "Peter Skoronski",
-   "pos": "G",
-   "injury": "Hamstring",
-   "status": "Questionable",
-   "cls": "q",
-   "note": "Week 15 report · practice: Full Participation in Practice"
+   "note": "Week 16 report"
   },
   {
    "player": "Tommy Townsend",
    "pos": "P",
-   "injury": "Knee",
-   "status": "Questionable",
+   "injury": "Achilles",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Truman Jones",
+   "pos": "DE",
+   "injury": "Hamstring",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 16 report"
   }
  ],
- "injuryNote": "From the official Week 15 injury report (via nflverse). The Week 16 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 16 injury report (via nflverse).",
  "standings": [
   {
    "team": "Jacksonville Jaguars",
@@ -500,7 +484,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Wed, Dec 23",
+  "updatedLabel": "As of Thu, Dec 24",
   "rows": [
    {
     "group": "Offense",
@@ -930,7 +914,7 @@
    ],
    [
     "Line",
-    "LV -3 · O/U 51.5 · TEN +129 · LV -153"
+    "LV -3 · O/U 51.5 · TEN +132 · LV -156"
    ],
    [
     "Last game",
@@ -950,7 +934,7 @@
    ],
    [
     "Injuries",
-    "Week 15: 0 ruled out"
+    "Week 16: 0 ruled out"
    ]
   ],
   "keys": [],

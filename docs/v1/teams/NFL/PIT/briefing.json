@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-24T01:15:57Z",
- "updatedLabel": "Wed, Dec 23, 2026 · 8:15 PM ET",
+ "updated": "2026-12-24T07:19:46Z",
+ "updatedLabel": "Thu, Dec 24, 2026 · 2:19 AM ET",
  "team": {
   "abbr": "PIT",
   "name": "Pittsburgh Steelers",
@@ -23,7 +23,7 @@
   "timeLabel": "1:00 PM ET",
   "venue": "Acrisure Stadium",
   "line": "CAR -3 · O/U 42.5",
-  "moneyline": "CAR -157 · PIT +132"
+  "moneyline": "CAR -156 · PIT +132"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "3 OUT",
-     "title": "Week 15 injury report",
-     "body": "Out: Donte Kent (CB), Jack Sawyer (LB), Sean Murphy-Bunting (CB). Questionable or limited: Chris Boswell (K).",
+     "tag": "q",
+     "tagText": "7 Q",
+     "title": "Week 16 injury report",
+     "body": "Questionable or limited: Chris Boswell (K), Jack Sawyer (LB), Mason McCormick (G), Mason Rudolph (QB), Nick Herbig (LB), Pat Freiermuth (TE)….",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -251,39 +251,63 @@
  ],
  "injuries": [
   {
-   "player": "Donte Kent",
-   "pos": "CB",
-   "injury": "Knee",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 15 report · practice: Full Participation in Practice"
+   "player": "Chris Boswell",
+   "pos": "K",
+   "injury": "Back",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Jack Sawyer",
    "pos": "LB",
    "injury": "Knee",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Mason McCormick",
+   "pos": "G",
+   "injury": "Ankle",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Mason Rudolph",
+   "pos": "QB",
+   "injury": "Hamstring",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 16 report"
+  },
+  {
+   "player": "Nick Herbig",
+   "pos": "LB",
+   "injury": "Ribs",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 16 report"
+  },
+  {
+   "player": "Pat Freiermuth",
+   "pos": "TE",
+   "injury": "Knee",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 16 report"
   },
   {
    "player": "Sean Murphy-Bunting",
    "pos": "CB",
    "injury": "Quadricep",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 15 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Chris Boswell",
-   "pos": "K",
-   "injury": "Back",
-   "status": "Questionable",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
+   "note": "Week 16 report"
   }
  ],
- "injuryNote": "From the official Week 15 injury report (via nflverse). The Week 16 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 16 injury report (via nflverse).",
  "standings": [
   {
    "team": "Cincinnati Bengals",
@@ -486,7 +510,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Wed, Dec 23",
+  "updatedLabel": "As of Thu, Dec 24",
   "rows": [
    {
     "group": "Offense",
@@ -920,7 +944,7 @@
    ],
    [
     "Line",
-    "CAR -3 · O/U 42.5 · CAR -157 · PIT +132"
+    "CAR -3 · O/U 42.5 · CAR -156 · PIT +132"
    ],
    [
     "Last game",
@@ -940,7 +964,7 @@
    ],
    [
     "Injuries",
-    "Week 15: 3 ruled out (Feleipe Franks, Patrick Jones II, Devin Lloyd)"
+    "Week 16: 0 ruled out"
    ]
   ],
   "keys": [],

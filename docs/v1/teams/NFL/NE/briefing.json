@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-24T03:59:50Z",
- "updatedLabel": "Wed, Dec 23, 2026 · 10:59 PM ET",
+ "updated": "2026-12-24T07:19:46Z",
+ "updatedLabel": "Thu, Dec 24, 2026 · 2:19 AM ET",
  "team": {
   "abbr": "NE",
   "name": "New England Patriots",
@@ -22,8 +22,8 @@
   "dateLabel": "Sun, Dec 27",
   "timeLabel": "1:00 PM ET",
   "venue": "MetLife Stadium",
-  "line": "NYJ -2.5 · O/U 41.5",
-  "moneyline": "NE +119 · NYJ -141"
+  "line": "NYJ -3 · O/U 41.5",
+  "moneyline": "NE +124 · NYJ -146"
  },
  "briefing": [
   {
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: at Jets",
-     "body": "Week 16: at the New York Jets (5-9), Sun, Dec 27 at 1:00 PM ET, MetLife Stadium. Line: NYJ -2.5 · O/U 41.5.",
+     "body": "Week 16: at the New York Jets (5-9), Sun, Dec 27 at 1:00 PM ET, MetLife Stadium. Line: NYJ -3 · O/U 41.5.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "2 OUT",
-     "title": "Week 15 injury report",
-     "body": "Out: Caleb Lomu (T), Drake Maye (QB). Questionable or limited: DeMario Douglas (WR), Tommy DeVito (QB), TreVeyon Henderson (RB).",
+     "tag": "q",
+     "tagText": "7 Q",
+     "title": "Week 16 injury report",
+     "body": "Questionable or limited: DeMario Douglas (WR), Drake Maye (QB), Morgan Moses (T), Reggie Gilliam (FB), Rhamondre Stevenson (RB), Tommy DeVito (QB)….",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -209,47 +209,63 @@
  ],
  "injuries": [
   {
-   "player": "Caleb Lomu",
-   "pos": "T",
-   "injury": "Knee",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 15 report · practice: Did Not Participate In Practice"
+   "player": "DeMario Douglas",
+   "pos": "WR",
+   "injury": "Ankle",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Drake Maye",
    "pos": "QB",
    "injury": "Fibula",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 15 report · practice: Did Not Participate In Practice"
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 16 report"
   },
   {
-   "player": "DeMario Douglas",
-   "pos": "WR",
-   "injury": "Ankle",
-   "status": "Questionable",
+   "player": "Morgan Moses",
+   "pos": "T",
+   "injury": "Knee",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Reggie Gilliam",
+   "pos": "FB",
+   "injury": "Wrist",
+   "status": "Did Not Participate In Practice",
+   "cls": "q",
+   "note": "Week 16 report"
+  },
+  {
+   "player": "Rhamondre Stevenson",
+   "pos": "RB",
+   "injury": "Knee",
+   "status": "Limited",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
   },
   {
    "player": "Tommy DeVito",
    "pos": "QB",
    "injury": "Chest",
-   "status": "Questionable",
+   "status": "Limited",
    "cls": "q",
-   "note": "Week 15 report · practice: Limited Participation in Practice"
+   "note": "Week 16 report · practice: Limited Participation in Practice"
   },
   {
    "player": "TreVeyon Henderson",
    "pos": "RB",
    "injury": "Illness",
-   "status": "Questionable",
+   "status": "Did Not Participate In Practice",
    "cls": "q",
-   "note": "Week 15 report · practice: Full Participation in Practice"
+   "note": "Week 16 report"
   }
  ],
- "injuryNote": "From the official Week 15 injury report (via nflverse). The Week 16 report starts with Wednesday's practice.",
+ "injuryNote": "From the official Week 16 injury report (via nflverse).",
  "standings": [
   {
    "team": "Buffalo Bills",
@@ -450,7 +466,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Wed, Dec 23",
+  "updatedLabel": "As of Thu, Dec 24",
   "rows": [
    {
     "group": "Offense",
@@ -478,7 +494,9 @@
     "starters": [
      "Reggie Gilliam"
     ],
-    "backups": []
+    "backups": [
+     "Jack Westover"
+    ]
    },
    {
     "group": "Offense",
@@ -884,7 +902,7 @@
    ],
    [
     "Line",
-    "NYJ -2.5 · O/U 41.5 · NE +119 · NYJ -141"
+    "NYJ -3 · O/U 41.5 · NE +124 · NYJ -146"
    ],
    [
     "Last game",
@@ -904,7 +922,7 @@
    ],
    [
     "Injuries",
-    "Week 15: 2 ruled out (Tyler Baron, Anez Cooper)"
+    "Week 16: 0 ruled out"
    ]
   ],
   "keys": [],
