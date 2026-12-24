@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-24T17:11:24Z",
- "updatedLabel": "Thu, Dec 24, 2026 · 12:11 PM ET",
+ "updated": "2026-12-24T17:32:00Z",
+ "updatedLabel": "Thu, Dec 24, 2026 · 12:32 PM ET",
  "team": {
   "abbr": "ATL",
   "name": "Atlanta Falcons",
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: vs. Buccaneers",
-     "body": "Week 16: vs. the Tampa Bay Buccaneers (5-9), Sun, Dec 27 at 1:00 PM ET, Mercedes-Benz Stadium. Line: TB -3 · O/U 42.5.",
+     "body": "Week 16: vs. the Tampa Bay Buccaneers (5-9), Sun, Dec 27 at 1:00 PM ET, Mercedes-Benz Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "8 Q",
-     "title": "Week 16 injury report",
-     "body": "Questionable or limited: Bijan Robinson (RB), Chris Lindstrom (G), DeMarcco Hellams (S), Drake London (WR), Gervon Dexter Sr. (DT), Kendal Daniels (LB)….",
+     "tag": "",
+     "tagText": "Practice",
+     "title": "Week 16 practice report",
+     "body": "In practice, 2 didn't take part and 6 were limited. Game statuses aren't out yet. 8 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -78,7 +78,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "A Man Amongst Men: The Legend of Bill Fralic",
      "body": "Ask those who knew Fralic best, and they start with his size. Give them a minute, and they get to the man inside the mountain: the laugh, the loyalty, the generosity and an uncompromising honesty.",
@@ -92,7 +92,7 @@
      "published": "2026-12-23T22:01:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Where to watch Atlanta Falcons vs. Tampa Bay Buccaneers",
      "body": "All the information you need to watch, stream or listen to the Falcons' game against the Tampa Bay Buccaneers",
@@ -106,7 +106,7 @@
      "published": "2026-12-23T21:32:15Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Falcons injury report: Bijan Robinson a non-participant as Week 16 practices begin",
      "body": "Robinson left Sunday's win over the Commanders with a knee injury.",
@@ -195,7 +195,7 @@
    "category": "Around the team",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "link",
      "title": "Falcons’ receiving room may not need a complete overhaul",
      "body": "From The Falcoholic, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
@@ -236,86 +236,142 @@
     {
      "tag": "",
      "kind": "link",
-     "title": "Falcons vs. Buccaneers odds: Opening lines for Week 16 matchup",
+     "title": "The Falcons made their priorities clear with Daniel Jones decision",
      "body": "From The Falcoholic, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
      "sources": [
       {
        "name": "The Falcoholic",
-       "url": "https://www.thefalcoholic.com/atlanta-falcons-odds/99632/falcons-vs-buccaneers-odds-week-16-opening-lines-point-spread-total"
+       "url": "https://www.thefalcoholic.com/atlanta-falcons-analysis/99736/the-falcons-made-their-priorities-clear-with-daniel-jones-decision"
       }
      ],
-     "published": "2026-12-22T21:21:23Z"
+     "published": "2026-12-22T20:42:55Z"
     }
    ]
   }
  ],
  "injuries": [
   {
+   "player": "Da'Shawn Hand",
+   "pos": "DL",
+   "injury": "Knee",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Delarrin Turner-Yell",
+   "pos": "DB",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Divine Deablo",
+   "pos": "LB",
+   "injury": "Hamstring",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "JD Bertrand",
+   "pos": "LB",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Jalon Walker",
+   "pos": "LB",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Michael Jerrell",
+   "pos": "OL",
+   "injury": "Biceps",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Michael Penix Jr.",
+   "pos": "QB",
+   "injury": "Back",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Trey Sermon",
+   "pos": "RB",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  }
+ ],
+ "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse). Game statuses aren't out yet, so practice participation is listed separately.",
+ "practiceReport": [
+  {
    "player": "Bijan Robinson",
    "pos": "RB",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 16 report"
-  },
-  {
-   "player": "Chris Lindstrom",
-   "pos": "G",
-   "injury": "Knee",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 16 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "DeMarcco Hellams",
-   "pos": "S",
-   "injury": "Foot",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 16 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Drake London",
-   "pos": "WR",
-   "injury": "Concussion",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 16 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Gervon Dexter Sr.",
-   "pos": "DT",
-   "injury": "Knee",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 16 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Kendal Daniels",
-   "pos": "LB",
-   "injury": "Achilles",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 16 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Kyle Pitts",
-   "pos": "TE",
-   "injury": "Foot",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 16 report · practice: Limited Participation in Practice"
+   "status": "DNP"
   },
   {
    "player": "Olamide Zaccheaus",
    "pos": "WR",
    "injury": "Illness",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 16 report"
+   "status": "DNP"
+  },
+  {
+   "player": "Chris Lindstrom",
+   "pos": "G",
+   "injury": "Knee",
+   "status": "Limited"
+  },
+  {
+   "player": "DeMarcco Hellams",
+   "pos": "S",
+   "injury": "Foot",
+   "status": "Limited"
+  },
+  {
+   "player": "Drake London",
+   "pos": "WR",
+   "injury": "Concussion",
+   "status": "Limited"
+  },
+  {
+   "player": "Gervon Dexter Sr.",
+   "pos": "DT",
+   "injury": "Knee",
+   "status": "Limited"
+  },
+  {
+   "player": "Kendal Daniels",
+   "pos": "LB",
+   "injury": "Achilles",
+   "status": "Limited"
+  },
+  {
+   "player": "Kyle Pitts",
+   "pos": "TE",
+   "injury": "Foot",
+   "status": "Limited"
+  },
+  {
+   "player": "Billy Bowman Jr.",
+   "pos": "CB",
+   "injury": "Hamstring",
+   "status": "Full"
   }
  ],
- "injuryNote": "From the official Week 16 injury report (via nflverse).",
  "standings": [
   {
    "team": "Carolina Panthers",
@@ -960,7 +1016,7 @@
    ],
    [
     "Injuries",
-    "Week 16: 0 ruled out"
+    "Week 16: game statuses pending"
    ]
   ],
   "keys": [],
@@ -1056,10 +1112,6 @@
   {
    "name": "Atlanta Falcons official site",
    "url": "https://www.atlantafalcons.com"
-  },
-  {
-   "name": "Pro Football Reference",
-   "url": "https://www.pro-football-reference.com"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-24T17:11:24Z",
- "updatedLabel": "Thu, Dec 24, 2026 · 12:11 PM ET",
+ "updated": "2026-12-24T17:32:00Z",
+ "updatedLabel": "Thu, Dec 24, 2026 · 12:32 PM ET",
  "team": {
   "abbr": "LAC",
   "name": "Los Angeles Chargers",
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: at Dolphins",
-     "body": "Week 16: at the Miami Dolphins (1-13), Sun, Dec 27 at 1:00 PM ET, Hard Rock Stadium. Line: LAC -4.5 · O/U 42.5.",
+     "body": "Week 16: at the Miami Dolphins (1-13), Sun, Dec 27 at 1:00 PM ET, Hard Rock Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "6 Q",
-     "title": "Week 16 injury report",
-     "body": "Questionable or limited: Daiyan Henley (LB), David Njoku (TE), Isaiah World (T), Kimani Vidal (RB), R.J. Mickens (S), Tre Harris (WR).",
+     "tag": "",
+     "tagText": "Practice",
+     "title": "Week 16 practice report",
+     "body": "In practice, 3 didn't take part and 3 were limited. Game statuses aren't out yet. 11 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -78,7 +78,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "How Khalil Mack Continues to Ascend For Chargers Defense in Year 13",
      "body": "The future Hall of Famer has tallied 3.0 sacks, four tackles for loss and two forced fumbles in the past two games",
@@ -92,7 +92,7 @@
      "published": "2026-12-24T16:00:08Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "3 Chargers Players to Watch Against Dolphins in Week 16",
      "body": "Here are three Chargers players to keep an eye on in Week 16 of the regular season",
@@ -106,7 +106,7 @@
      "published": "2026-12-24T15:00:08Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Chargers vs. Dolphins Injury Report: Henley & Mack Among 4 Who Don't Practice Ahead of Week 16",
      "body": "Take a look at the Chargers Injury Report ahead of Week 16 against the Dolphins",
@@ -195,7 +195,7 @@
    "category": "Around the team",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "link",
      "title": "Chargers-Dolphins Injury Report: Tre’ Harris DNP to begin Week 16",
      "body": "From Bolts From The Blue, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
@@ -208,7 +208,7 @@
      "published": "2026-12-23T22:41:15Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "link",
      "title": "Chargers-Dolphins Game Preview: Malik Willis returns in time to face Bolts",
      "body": "From Bolts From The Blue, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
@@ -251,55 +251,133 @@
  ],
  "injuries": [
   {
+   "player": "Alec Ingold",
+   "pos": "RB",
+   "injury": "Shoulder",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Branson Taylor",
+   "pos": "OL",
+   "injury": "Ankle",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Brenen Thompson",
+   "pos": "WR",
+   "injury": "Hamstring",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Deane Leonard",
+   "pos": "DB",
+   "injury": "Groin",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Denzel Perryman",
+   "pos": "LB",
+   "injury": "Pectoral",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Rashawn Slater",
+   "pos": "OL",
+   "injury": "Ankle",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Rodney Shelley",
+   "pos": "DB",
+   "injury": "Ankle",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Sincere Brown",
+   "pos": "WR",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Trevor Penning",
+   "pos": "OL",
+   "injury": "Concussion",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Trey Lance",
+   "pos": "QB",
+   "injury": "Groin",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Tyler Biadasz",
+   "pos": "OL",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  }
+ ],
+ "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse). Game statuses aren't out yet, so practice participation is listed separately.",
+ "practiceReport": [
+  {
    "player": "Daiyan Henley",
    "pos": "LB",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 16 report"
-  },
-  {
-   "player": "David Njoku",
-   "pos": "TE",
-   "injury": "Foot",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 16 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Isaiah World",
-   "pos": "T",
-   "injury": "Knee",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 16 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Kimani Vidal",
-   "pos": "RB",
-   "injury": "Knee",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 16 report · practice: Limited Participation in Practice"
+   "status": "DNP"
   },
   {
    "player": "R.J. Mickens",
    "pos": "S",
    "injury": "Shin",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 16 report"
+   "status": "DNP"
   },
   {
    "player": "Tre Harris",
    "pos": "WR",
    "injury": "Back",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 16 report"
+   "status": "DNP"
+  },
+  {
+   "player": "David Njoku",
+   "pos": "TE",
+   "injury": "Foot",
+   "status": "Limited"
+  },
+  {
+   "player": "Isaiah World",
+   "pos": "T",
+   "injury": "Knee",
+   "status": "Limited"
+  },
+  {
+   "player": "Kimani Vidal",
+   "pos": "RB",
+   "injury": "Knee",
+   "status": "Limited"
   }
  ],
- "injuryNote": "From the official Week 16 injury report (via nflverse).",
  "standings": [
   {
    "team": "Denver Broncos",
@@ -954,7 +1032,7 @@
    ],
    [
     "Injuries",
-    "Week 16: 0 ruled out"
+    "Week 16: game statuses pending"
    ]
   ],
   "keys": [],
@@ -1048,10 +1126,6 @@
   {
    "name": "Los Angeles Chargers official site",
    "url": "https://www.chargers.com"
-  },
-  {
-   "name": "Pro Football Reference",
-   "url": "https://www.pro-football-reference.com"
   }
  ]
 }

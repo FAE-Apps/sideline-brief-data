@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-24T17:11:24Z",
- "updatedLabel": "Thu, Dec 24, 2026 · 12:11 PM ET",
+ "updated": "2026-12-24T17:32:00Z",
+ "updatedLabel": "Thu, Dec 24, 2026 · 12:32 PM ET",
  "team": {
   "abbr": "TB",
   "name": "Tampa Bay Buccaneers",
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: at Falcons",
-     "body": "Week 16: at the Atlanta Falcons (4-10), Sun, Dec 27 at 1:00 PM ET, Mercedes-Benz Stadium. Line: TB -3 · O/U 42.5.",
+     "body": "Week 16: at the Atlanta Falcons (4-10), Sun, Dec 27 at 1:00 PM ET, Mercedes-Benz Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "4 Q",
-     "title": "Week 16 injury report",
-     "body": "Questionable or limited: Alex Anzalone (LB), Antoine Winfield Jr. (S), Bucky Irving (RB), Justin Skule (T).",
+     "tag": "",
+     "tagText": "Practice",
+     "title": "Week 16 practice report",
+     "body": "In practice, 2 didn't take part and 2 were limited. Game statuses aren't out yet. 5 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -78,7 +78,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Long Runs and Two-Minute Drills | Bucs-Falcons Tale of the Tape",
      "body": "Atlanta and RB Bijan Robinson have produced runs of 20-plus yards at a high rate in 2026, a potential issue for the Bucs' defense, but the Buccaneers' two-minute offense could test the Falcons' defense",
@@ -92,7 +92,7 @@
      "published": "2026-12-24T16:51:07Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Josiah Trotter Keeping LB Standard in Tampa Bay",
      "body": "Rookie phenom Josiah Trotter discusses his attention to detail and comparisons to Lavonte David and Derrick Brooks in Tampa Bay linebacker fraternity",
@@ -106,7 +106,7 @@
      "published": "2026-12-24T15:20:47Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "2026 Game Preview: Buccaneers-Falcons, Week 16",
      "body": "The Buccaneers will seek a season sweep of the Falcons in Atlanta on Sunday, facing a new starting quarterback for Atlanta in Daniel Jones, who hopes to have key weapons Bijan Robinson and Drake London back from injuries",
@@ -120,7 +120,7 @@
      "published": "2026-12-24T13:00:19Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "5 Bucs to Watch Against the Falcons in Week 16",
      "body": "The Buccaneers will take on the Falcons in Week 16 at Mercedes-Benz Stadium. Here are five Buccaneers to keep an eye on",
@@ -134,7 +134,7 @@
      "published": "2026-12-24T13:00:19Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Baker Mayfield On Remaining Season: Your Tape is Your Résumé",
      "body": "After the Buccaneers' playoff elimination on Sunday, QB Baker Mayfield sees the season's final three weeks as an opportunity to show teammates and the league what type of competitors they are",
@@ -148,7 +148,7 @@
      "published": "2026-12-23T22:00:49Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Ted Hurst III's Ceiling, Facing Daniel Jones and More | Bucs Blitz",
      "body": "Head Coach Todd Bowles addressed the media on Wednesday and discussed a variety of topics, including the rise of Ted Hurst III, going up against quarterback Daniel Jones and how the gameplan will shift from Week Eight",
@@ -162,7 +162,7 @@
      "published": "2026-12-23T20:53:12Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Buccaneers-Falcons Injury Report Dec.23: Anzalone and Irving Did Not Participate",
      "body": "A look at Wednesday's injury report ahead of the Week 16 matchup",
@@ -251,39 +251,79 @@
  ],
  "injuries": [
   {
+   "player": "Benjamin Morrison",
+   "pos": "DB",
+   "injury": "Hamstring",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Kameron Johnson",
+   "pos": "WR",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Kenny Gainwell",
+   "pos": "RB",
+   "injury": "Hip",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Tristan Wirfs",
+   "pos": "OL",
+   "injury": "Toe",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Vita Vea",
+   "pos": "DL",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  }
+ ],
+ "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse). Game statuses aren't out yet, so practice participation is listed separately.",
+ "practiceReport": [
+  {
    "player": "Alex Anzalone",
    "pos": "LB",
    "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 16 report"
-  },
-  {
-   "player": "Antoine Winfield Jr.",
-   "pos": "S",
-   "injury": "Ankle",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 16 report · practice: Limited Participation in Practice"
+   "status": "DNP"
   },
   {
    "player": "Bucky Irving",
    "pos": "RB",
    "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 16 report"
+   "status": "DNP"
+  },
+  {
+   "player": "Antoine Winfield Jr.",
+   "pos": "S",
+   "injury": "Ankle",
+   "status": "Limited"
   },
   {
    "player": "Justin Skule",
    "pos": "T",
    "injury": "Calf",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 16 report · practice: Limited Participation in Practice"
+   "status": "Limited"
+  },
+  {
+   "player": "Evan Deckers",
+   "pos": "LS",
+   "injury": "Shoulder",
+   "status": "Full"
   }
  ],
- "injuryNote": "From the official Week 16 injury report (via nflverse).",
  "standings": [
   {
    "team": "Carolina Panthers",
@@ -928,7 +968,7 @@
    ],
    [
     "Injuries",
-    "Week 16: 0 ruled out"
+    "Week 16: game statuses pending"
    ]
   ],
   "keys": [],
@@ -1023,10 +1063,6 @@
   {
    "name": "Tampa Bay Buccaneers official site",
    "url": "https://www.buccaneers.com"
-  },
-  {
-   "name": "Pro Football Reference",
-   "url": "https://www.pro-football-reference.com"
   }
  ]
 }

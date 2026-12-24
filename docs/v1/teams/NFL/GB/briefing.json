@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-24T17:11:24Z",
- "updatedLabel": "Thu, Dec 24, 2026 · 12:11 PM ET",
+ "updated": "2026-12-24T17:32:00Z",
+ "updatedLabel": "Thu, Dec 24, 2026 · 12:32 PM ET",
  "team": {
   "abbr": "GB",
   "name": "Green Bay Packers",
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: at Bears",
-     "body": "Week 16: at the Chicago Bears (11-3), Fri, Dec 25 at 1:00 PM ET, Soldier Field. Line: CHI -3.5 · O/U 48.5.",
+     "body": "Week 16: at the Chicago Bears (11-3), Fri, Dec 25 at 1:00 PM ET, Soldier Field.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "6 Q",
-     "title": "Week 16 injury report",
-     "body": "Questionable or limited: Brandon Cisse (CB), Christian Watson (WR), Josh Jacobs (RB), Kamal Hadden (CB), Lukas Van Ness (LB), Warren Brinson (DT).",
+     "tag": "",
+     "tagText": "Practice",
+     "title": "Week 16 practice report",
+     "body": "In practice, 2 didn't take part and 3 were limited. Game statuses aren't out yet. 11 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -78,7 +78,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "For now, here's what to know about Packers' playoff chances",
      "body": "Plus a note about the franchise’s Christmas football history",
@@ -92,7 +92,7 @@
      "published": "2026-12-24T15:00:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Inbox: The climb is all there is",
      "body": "The Packers need another Christmas-sized helping of complementary football",
@@ -106,7 +106,7 @@
      "published": "2026-12-24T14:30:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Packers G Kevin Zeitler 'just gets the job done'",
      "body": "Key comments from Green Bay’s coordinators",
@@ -120,7 +120,7 @@
      "published": "2026-12-24T00:05:33Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Packers-Bears Injury Report | Dec. 23, 2026",
      "body": "From the Green Bay Packers official site · Wed, Dec 23.",
@@ -134,7 +134,7 @@
      "published": "2026-12-23T20:43:36Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Mike's Mid-Week Chat: Will the weather affect Packers-Bears on Christmas?",
      "body": "Editor Mike Spofford answered fan questions in his live chat",
@@ -195,7 +195,7 @@
    "category": "Around the team",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "link",
      "title": "Savion Williams is playing well in an expanded role",
      "body": "From Acme Packing Company, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
@@ -208,7 +208,7 @@
      "published": "2026-12-24T14:00:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "link",
      "title": "Packers preparing for Bears’ &#8220;game wrecker&#8221; Jeffery Simmons",
      "body": "From Acme Packing Company, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
@@ -221,7 +221,7 @@
      "published": "2026-12-23T22:48:30Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "link",
      "title": "Packers Injury Report: Green Bay remains unchanged; Chicago gets healthier",
      "body": "From Acme Packing Company, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
@@ -251,55 +251,145 @@
  ],
  "injuries": [
   {
+   "player": "Collin Oliver",
+   "pos": "LB",
+   "injury": "Calf",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Edgerrin Cooper",
+   "pos": "LB",
+   "injury": "Shoulder",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Javon Hargrave",
+   "pos": "DL",
+   "injury": "Achilles",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Jayden Reed",
+   "pos": "WR",
+   "injury": "Neck",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Johnathan Baldwin",
+   "pos": "DB",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Josh Whyle",
+   "pos": "TE",
+   "injury": "Concussion",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Karl Brooks",
+   "pos": "DL",
+   "injury": "Knee",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Thomas Yassmin",
+   "pos": "TE",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Tucker Kraft",
+   "pos": "TE",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Warren Brinson",
+   "pos": "DL",
+   "injury": "Groin",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Zach Bako-Bewele",
+   "pos": "OL",
+   "injury": "Knee",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  }
+ ],
+ "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse). Game statuses aren't out yet, so practice participation is listed separately.",
+ "practiceReport": [
+  {
    "player": "Brandon Cisse",
    "pos": "CB",
    "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 16 report"
-  },
-  {
-   "player": "Christian Watson",
-   "pos": "WR",
-   "injury": "Quadricep",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 16 report · practice: Limited Participation in Practice"
-  },
-  {
-   "player": "Josh Jacobs",
-   "pos": "RB",
-   "injury": "Finger",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 16 report · practice: Limited Participation in Practice"
+   "status": "DNP"
   },
   {
    "player": "Kamal Hadden",
    "pos": "CB",
    "injury": "Hamstring",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 16 report"
+   "status": "DNP"
+  },
+  {
+   "player": "Christian Watson",
+   "pos": "WR",
+   "injury": "Quadricep",
+   "status": "Limited"
+  },
+  {
+   "player": "Josh Jacobs",
+   "pos": "RB",
+   "injury": "Finger",
+   "status": "Limited"
   },
   {
    "player": "Lukas Van Ness",
    "pos": "LB",
    "injury": "Toe",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 16 report · practice: Limited Participation in Practice"
+   "status": "Limited"
   },
   {
-   "player": "Warren Brinson",
-   "pos": "DT",
-   "injury": "Groin",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 16 report · practice: Limited Participation in Practice"
+   "player": "Aaron Banks",
+   "pos": "G",
+   "injury": "Elbow",
+   "status": "Full"
+  },
+  {
+   "player": "Micah Parsons",
+   "pos": "LB",
+   "injury": "Knee",
+   "status": "Full"
+  },
+  {
+   "player": "Skyy Moore",
+   "pos": "WR",
+   "injury": "Rib",
+   "status": "Full"
   }
  ],
- "injuryNote": "From the official Week 16 injury report (via nflverse).",
  "standings": [
   {
    "team": "Chicago Bears",
@@ -946,7 +1036,7 @@
    ],
    [
     "Injuries",
-    "Week 16: 0 ruled out"
+    "Week 16: game statuses pending"
    ]
   ],
   "keys": [],
@@ -1042,10 +1132,6 @@
   {
    "name": "Green Bay Packers official site",
    "url": "https://www.packers.com"
-  },
-  {
-   "name": "Pro Football Reference",
-   "url": "https://www.pro-football-reference.com"
   }
  ]
 }

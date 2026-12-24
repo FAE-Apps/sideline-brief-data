@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-24T17:11:24Z",
- "updatedLabel": "Thu, Dec 24, 2026 · 12:11 PM ET",
+ "updated": "2026-12-24T17:32:00Z",
+ "updatedLabel": "Thu, Dec 24, 2026 · 12:32 PM ET",
  "team": {
   "abbr": "SF",
   "name": "San Francisco 49ers",
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: at Chiefs",
-     "body": "Week 16: at the Kansas City Chiefs (9-5), Sun, Dec 27 at 4:25 PM ET, GEHA Field at Arrowhead Stadium. Line: SF -3 · O/U 47.5.",
+     "body": "Week 16: at the Kansas City Chiefs (9-5), Sun, Dec 27 at 4:25 PM ET, GEHA Field at Arrowhead Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "9 Q",
-     "title": "Week 16 injury report",
-     "body": "Questionable or limited: Deebo Samuel Sr. (WR), Deommodore Lenoir (CB), Dominick Puni (G), Dre Greenlaw (LB), Fred Warner (LB), Isaac Guerendo (RB)….",
+     "tag": "",
+     "tagText": "Practice",
+     "title": "Week 16 practice report",
+     "body": "In practice, 7 didn't take part and 2 were limited. Game statuses aren't out yet. 17 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -78,7 +78,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Morning Report: Shanahan Previews Matchup Against Chiefs, Roster Moves 🗞️",
      "body": "Catch up on the latest San Francisco 49ers headlines, powered by Cisco.",
@@ -92,7 +92,7 @@
      "published": "2026-12-24T15:11:24Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Apply for the 2027–2028 San Francisco 49ers Internship Program",
      "body": "The San Francisco 49ers internship program offers hands-on experience and direct mentorship, helping interns learn about career paths and roles within the organization, and providing access to professional guidance.",
@@ -106,7 +106,7 @@
      "published": "2026-12-23T20:57:25Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "49ers Sign LB Milo Eifler to Practice Squad",
      "body": "The San Francisco 49ers announced they have signed LB Milo Eifler to the team’s practice squad.",
@@ -195,7 +195,7 @@
    "category": "Around the team",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "link",
      "title": "49ers podcast: Kyle Shanahan is playing with fire &#8211; again",
      "body": "From Niners Nation, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
@@ -208,7 +208,7 @@
      "published": "2026-12-24T13:27:03Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "link",
      "title": "49ers News: Santa better steer clear of the substation tonight",
      "body": "From Niners Nation, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
@@ -221,7 +221,7 @@
      "published": "2026-12-24T10:07:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "link",
      "title": "What does a possible win over the Chiefs do for the 49ers?",
      "body": "From Niners Nation, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
@@ -234,7 +234,7 @@
      "published": "2026-12-23T21:03:14Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "link",
      "title": "Kyle Shanahan makes a cross-sport comparison for kickers: ‘Lots of players go through slumps’",
      "body": "From Niners Nation, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
@@ -251,79 +251,199 @@
  ],
  "injuries": [
   {
+   "player": "Alfred Collins",
+   "pos": "DL",
+   "injury": "Knee",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Andrew Farmer II",
+   "pos": "LB",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Brett Toth",
+   "pos": "OL",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "C.J. West",
+   "pos": "DL",
+   "injury": "Knee",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Christian Kirk",
+   "pos": "WR",
+   "injury": "Knee",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Colton McKivitz",
+   "pos": "OL",
+   "injury": "Illness",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Darrick Forrest",
+   "pos": "DB",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "De'Zhaun Stribling",
+   "pos": "WR",
+   "injury": "Ankle",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Gracen Halton",
+   "pos": "DL",
+   "injury": "Quadricep",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Jake Tonges",
+   "pos": "TE",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Malik Mustapha",
+   "pos": "DB",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Mikail Kamara",
+   "pos": "DL",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Nick Martin",
+   "pos": "LB",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Nick Zakelj",
+   "pos": "OL",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Ricky Pearsall",
+   "pos": "WR",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Sam Okuayinonu",
+   "pos": "DL",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Victor Dimukeje",
+   "pos": "DL",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  }
+ ],
+ "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse). Game statuses aren't out yet, so practice participation is listed separately.",
+ "practiceReport": [
+  {
    "player": "Deebo Samuel Sr.",
    "pos": "WR",
    "injury": "Shoulder",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 16 report"
+   "status": "DNP"
   },
   {
    "player": "Deommodore Lenoir",
    "pos": "CB",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 16 report"
+   "status": "DNP"
   },
   {
    "player": "Dominick Puni",
    "pos": "G",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 16 report"
+   "status": "DNP"
   },
   {
    "player": "Dre Greenlaw",
    "pos": "LB",
    "injury": "Neck",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 16 report"
+   "status": "DNP"
   },
   {
    "player": "Fred Warner",
    "pos": "LB",
    "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 16 report"
-  },
-  {
-   "player": "Isaac Guerendo",
-   "pos": "RB",
-   "injury": "Pectoral",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 16 report · practice: Limited Participation in Practice"
+   "status": "DNP"
   },
   {
    "player": "Mike Evans",
    "pos": "WR",
    "injury": "Achilles",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 16 report"
+   "status": "DNP"
   },
   {
    "player": "Siran Neal",
    "pos": "S",
    "injury": "Knee",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 16 report"
+   "status": "DNP"
+  },
+  {
+   "player": "Isaac Guerendo",
+   "pos": "RB",
+   "injury": "Pectoral",
+   "status": "Limited"
   },
   {
    "player": "Upton Stout",
    "pos": "CB",
    "injury": "Shoulder",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 16 report · practice: Limited Participation in Practice"
+   "status": "Limited"
   }
  ],
- "injuryNote": "From the official Week 16 injury report (via nflverse).",
  "standings": [
   {
    "team": "San Francisco 49ers",
@@ -978,7 +1098,7 @@
    ],
    [
     "Injuries",
-    "Week 16: 0 ruled out"
+    "Week 16: game statuses pending"
    ]
   ],
   "keys": [],
@@ -1073,10 +1193,6 @@
   {
    "name": "San Francisco 49ers official site",
    "url": "https://www.49ers.com"
-  },
-  {
-   "name": "Pro Football Reference",
-   "url": "https://www.pro-football-reference.com"
   }
  ]
 }

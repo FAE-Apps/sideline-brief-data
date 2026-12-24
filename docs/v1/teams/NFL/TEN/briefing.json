@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-24T15:57:25Z",
- "updatedLabel": "Thu, Dec 24, 2026 · 10:57 AM ET",
+ "updated": "2026-12-24T17:32:00Z",
+ "updatedLabel": "Thu, Dec 24, 2026 · 12:32 PM ET",
  "team": {
   "abbr": "TEN",
   "name": "Tennessee Titans",
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: at Raiders",
-     "body": "Week 16: at the Las Vegas Raiders (5-9), Sun, Dec 27 at 4:05 PM ET, Allegiant Stadium. Line: LV -3 · O/U 51.5.",
+     "body": "Week 16: at the Las Vegas Raiders (5-9), Sun, Dec 27 at 4:05 PM ET, Allegiant Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "q",
-     "tagText": "4 Q",
-     "title": "Week 16 injury report",
-     "body": "Questionable or limited: Carnell Tate (WR), John Franklin-Myers (DE), Tommy Townsend (P), Truman Jones (DE).",
+     "tag": "",
+     "tagText": "Practice",
+     "title": "Week 16 practice report",
+     "body": "In practice, 3 didn't take part and 0 were limited. Game statuses aren't out yet. 9 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -78,7 +78,7 @@
    "category": "Team News",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Quick Hits on the Titans From Wednesday of Raiders Week",
      "body": "The Titans returned to the practice field on Wednesday at Vanderbilt Health Football Center to continue preparations for Sunday's game at the Las Vegas Raiders.",
@@ -92,7 +92,7 @@
      "published": "2026-12-23T21:20:00Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "article",
      "title": "Week 16 Injury Report | Titans at Raiders",
      "body": "Who's in, who's out for the Titans in Week 16 vs the Las Vegas Raiders",
@@ -195,7 +195,7 @@
    "category": "Around the team",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "kind": "link",
      "title": "The Titans should find their Amani Hooker replacement in the 2027 NFL Draft",
      "body": "From Music City Miracles, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
@@ -251,39 +251,99 @@
  ],
  "injuries": [
   {
-   "player": "Carnell Tate",
+   "player": "Chimere Dike",
    "pos": "WR",
-   "injury": "Ankle",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 16 report"
+   "injury": "Shoulder",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
   },
   {
-   "player": "John Franklin-Myers",
-   "pos": "DE",
-   "injury": "Concussion",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 16 report"
+   "player": "Jackson Slater",
+   "pos": "OL",
+   "injury": "Foot",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "James Williams",
+   "pos": "LB",
+   "injury": "Hamstring",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Jaren Kanak",
+   "pos": "TE",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Jaylen Harrell",
+   "pos": "LB",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Kendell Brooks",
+   "pos": "DB",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
   },
   {
    "player": "Tommy Townsend",
    "pos": "P",
    "injury": "Achilles",
-   "status": "Limited",
-   "cls": "q",
-   "note": "Week 16 report · practice: Limited Participation in Practice"
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Tyjae Spears",
+   "pos": "RB",
+   "injury": "Knee",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Wan'Dale Robinson",
+   "pos": "WR",
+   "injury": "Injury not listed",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  }
+ ],
+ "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse). Game statuses aren't out yet, so practice participation is listed separately.",
+ "practiceReport": [
+  {
+   "player": "Carnell Tate",
+   "pos": "WR",
+   "injury": "Ankle",
+   "status": "DNP"
+  },
+  {
+   "player": "John Franklin-Myers",
+   "pos": "DE",
+   "injury": "Concussion",
+   "status": "DNP"
   },
   {
    "player": "Truman Jones",
    "pos": "DE",
    "injury": "Hamstring",
-   "status": "Did Not Participate In Practice",
-   "cls": "q",
-   "note": "Week 16 report"
+   "status": "DNP"
   }
  ],
- "injuryNote": "From the official Week 16 injury report (via nflverse).",
  "standings": [
   {
    "team": "Jacksonville Jaguars",
@@ -934,7 +994,7 @@
    ],
    [
     "Injuries",
-    "Week 16: 0 ruled out"
+    "Week 16: game statuses pending"
    ]
   ],
   "keys": [],
@@ -1029,10 +1089,6 @@
   {
    "name": "Tennessee Titans official site",
    "url": "https://www.tennesseetitans.com"
-  },
-  {
-   "name": "Pro Football Reference",
-   "url": "https://www.pro-football-reference.com"
   }
  ]
 }
