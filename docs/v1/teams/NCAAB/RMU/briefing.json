@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T19:27:42Z",
- "updatedLabel": "Wed, Dec 23, 2026 · 2:27 PM ET",
+ "updated": "2026-12-24T01:43:29Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "RMU",
   "name": "Robert Morris Colonials",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-10",
+ "record": "3-11",
  "divisionPlace": "T-9th in Horizon (0-2 conference)",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Ohio",
-  "opponentRecord": "8-3",
-  "home": true,
-  "kickoffISO": "2026-12-23T19:00:00Z",
-  "dateLabel": "Wed, Dec 23",
-  "timeLabel": "2:00 PM ET",
-  "venue": "UPMC Events Center",
+  "week": "Game 15",
+  "opponent": "Purdue Fort Wayne",
+  "opponentRecord": "7-7",
+  "home": false,
+  "kickoffISO": "2026-12-31T00:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Memorial Coliseum (IN)",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 74-43 vs. Vermont",
-     "body": "Robert Morris lost to Vermont 74-43 at home (Sun, Dec 20). That puts them at 3-10, T-9th in Horizon (0-2 conference).",
+     "tag": "new",
+     "title": "Lost 92-74 vs. Ohio",
+     "body": "Robert Morris lost to Ohio 92-74 at home (Wed, Dec 23). That puts them at 3-11, T-9th in Horizon (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Ohio",
-     "body": "Game 14: vs. Ohio (8-3), Wed, Dec 23 at 2:00 PM ET, UPMC Events Center.",
+     "title": "Up next: at Purdue Fort Wayne",
+     "body": "Game 15: at Purdue Fort Wayne (7-7), Wed, Dec 30 at 7:00 PM ET, Memorial Coliseum (IN).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "RMU Comes Up Short Against Ohio in Nonconference Finale",
+     "body": "MOON TOWNSHIP, Pa. – Four Colonials scored in double figures as the RMU men's basketball team dropped a 92-74 decision to Ohio on Wednesday afternoon at the UPMC Events Center. With the setback, the Colonials conclude nonconference play with a 3-11 overall record (0-2 HL), while the Bobcats improve to 9-3 (3-1 MAC).",
+     "sources": [
+      {
+       "name": "Robert Morris athletics",
+       "url": "https://rmucolonials.com/news/2026/12/23/mens-basketball-rmu-comes-up-short-against-ohio-in-nonconference-finale.aspx"
+      }
+     ],
+     "image": "https://rmucolonials.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/23/RMU_Ohio_1920x1080.jpg",
+     "published": "2026-12-23T22:02:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -326,8 +340,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 23",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "74-92"
   },
   {
    "wk": "15",
@@ -336,7 +350,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -485,31 +500,31 @@
   }
  ],
  "scouting": {
-  "title": "Ohio Bobcats",
+  "title": "Purdue Fort Wayne Mastodons",
   "facts": [
    [
     "Game",
-    "Wed, Dec 23 · 2:00 PM ET · UPMC Events Center"
+    "Wed, Dec 30 · 7:00 PM ET · Memorial Coliseum (IN)"
    ],
    [
     "Record",
-    "8-3 · T-3rd in MAC (3-1 conference)"
+    "7-7 · T-9th in Horizon (0-2 conference)"
    ],
    [
     "Last game",
-    "W 79-73 vs. Buffalo"
+    "L 40-71 at Wisconsin"
    ],
    [
     "Streak",
-    "W4"
+    "L1"
    ],
    [
     "Offense",
-    "82.7 points per game (79th of 365)"
+    "73.5 points per game (258th of 365)"
    ],
    [
     "Defense",
-    "74.4 points allowed per game (233rd of 365)"
+    "71.6 points allowed per game (168th of 365)"
    ]
   ],
   "keys": [],
@@ -522,27 +537,27 @@
  },
  "teamStats": [
   {
-   "v": "63.2",
+   "v": "64.0",
    "k": "Points per game",
-   "rank": 354,
+   "rank": 350,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "822 points in 13 games"
+   "d": "896 points in 14 games"
   },
   {
-   "v": "72.5",
+   "v": "73.9",
    "k": "Points allowed per game",
-   "rank": 187,
+   "rank": 221,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "942 allowed"
+   "d": "1034 allowed"
   },
   {
-   "v": "-120",
+   "v": "-138",
    "k": "Point differential",
-   "rank": 337,
+   "rank": 341,
    "of": 365,
    "tie": false,
    "lowIsGood": false

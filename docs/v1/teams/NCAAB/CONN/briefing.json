@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T19:27:42Z",
- "updatedLabel": "Wed, Dec 23, 2026 · 2:27 PM ET",
+ "updated": "2026-12-24T01:43:29Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "CONN",
   "name": "UConn Huskies",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-4",
- "divisionPlace": "T-8th in Big East (0-0 conference)",
- "streak": "L1",
+ "record": "9-4",
+ "divisionPlace": "T-1st in Big East (1-0 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Georgetown",
-  "opponentRecord": "9-4",
-  "home": true,
-  "kickoffISO": "2026-12-23T20:00:00Z",
-  "dateLabel": "Wed, Dec 23",
-  "timeLabel": "3:00 PM ET",
-  "venue": "XL Center",
+  "week": "Game 14",
+  "opponent": "Butler",
+  "opponentRecord": "8-6",
+  "home": false,
+  "kickoffISO": "2027-01-01T00:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Hinkle Fieldhouse",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 70-59 vs. Virginia",
-     "body": "UConn lost to No. 7 Virginia 70-59 on a neutral site (Sun, Dec 20). That puts them at 8-4, T-8th in Big East (0-0 conference).",
+     "tag": "new",
+     "title": "Won 87-63 vs. Georgetown",
+     "body": "UConn beat Georgetown 87-63 at home (Wed, Dec 23). That puts them at 9-4, T-1st in Big East (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Georgetown",
-     "body": "Game 13: vs. Georgetown (9-4), Wed, Dec 23 at 3:00 PM ET, XL Center.",
+     "title": "Up next: at Butler",
+     "body": "Game 14: at Butler (8-6), Thu, Dec 31 at 7:00 PM ET, Hinkle Fieldhouse.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 21 in the AP Top 25",
-     "body": "UConn is ranked No. 21 in the latest AP Top 25, at 8-4.",
+     "body": "UConn is ranked No. 21 in the latest AP Top 25, at 9-4.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -71,6 +71,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "#21 UConn Rolls Past Georgetown in BIG EAST Opener",
+     "body": "HARTFORD – The No. 21 UConn men's basketball team (9-4, 1-0 BIG EAST) opened conference play with an 87-63 wire-to-wire victory over Georgetown (9-5, 0-2 BIG EAST) on Wednesday afternoon at a sold-out PeoplesBank Arena. Na'jai Hines led four in double-figures with 23 points on 9-of-10 shooting in the win.",
+     "sources": [
+      {
+       "name": "UConn athletics",
+       "url": "https://uconnhuskies.com/news/2026/12/23/mens-basketball-21-uconn-rolls-past-georgetown-in-big-east-opener"
+      }
+     ],
+     "image": "https://uconnhuskies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/23/BEN_6228.jpg",
+     "published": "2026-12-24T00:34:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -136,9 +150,16 @@
   {
    "team": "Marquette Golden Eagles",
    "abbr": "MARQ",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
+  },
+  {
+   "team": "UConn Huskies",
+   "abbr": "CONN",
+   "w": 1,
+   "l": 0,
+   "me": true
   },
   {
    "team": "Xavier Musketeers",
@@ -169,13 +190,6 @@
    "me": false
   },
   {
-   "team": "Georgetown Hoyas",
-   "abbr": "GTWN",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "DePaul Blue Demons",
    "abbr": "DEP",
    "w": 0,
@@ -183,17 +197,17 @@
    "me": false
   },
   {
-   "team": "UConn Huskies",
-   "abbr": "CONN",
+   "team": "Georgetown Hoyas",
+   "abbr": "GTWN",
    "w": 0,
-   "l": 0,
-   "me": true
+   "l": 2,
+   "me": false
   },
   {
    "team": "Butler Bulldogs",
    "abbr": "BUT",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -325,8 +339,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 23",
-   "time": "3:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "87-63"
   },
   {
    "wk": "14",
@@ -335,7 +349,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Thu, Dec 31",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -493,19 +508,19 @@
   }
  ],
  "scouting": {
-  "title": "Georgetown Hoyas",
+  "title": "Butler Bulldogs",
   "facts": [
    [
     "Game",
-    "Wed, Dec 23 · 3:00 PM ET · XL Center"
+    "Thu, Dec 31 · 7:00 PM ET · Hinkle Fieldhouse"
    ],
    [
     "Record",
-    "9-4 · T-8th in Big East (0-1 conference)"
+    "8-6 · T-9th in Big East (0-2 conference)"
    ],
    [
     "Last game",
-    "L 66-69 vs. Seton Hall"
+    "L 77-80 vs. Marquette"
    ],
    [
     "Streak",
@@ -513,11 +528,11 @@
    ],
    [
     "Offense",
-    "84.2 points per game (56th of 365)"
+    "81.5 points per game (111th of 365)"
    ],
    [
     "Defense",
-    "74.2 points allowed per game (230th of 365)"
+    "72.9 points allowed per game (198th of 365)"
    ]
   ],
   "keys": [],
@@ -530,29 +545,29 @@
  },
  "teamStats": [
   {
-   "v": "81.4",
+   "v": "81.8",
    "k": "Points per game",
-   "rank": 115,
+   "rank": 101,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "977 points in 12 games"
+   "d": "1064 points in 13 games"
   },
   {
-   "v": "65.3",
+   "v": "65.2",
    "k": "Points allowed per game",
-   "rank": 45,
+   "rank": 43,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "784 allowed"
+   "d": "847 allowed"
   },
   {
-   "v": "+193",
+   "v": "+217",
    "k": "Point differential",
-   "rank": 56,
+   "rank": 43,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

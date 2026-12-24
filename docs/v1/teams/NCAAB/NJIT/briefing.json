@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T19:27:42Z",
- "updatedLabel": "Wed, Dec 23, 2026 · 2:27 PM ET",
+ "updated": "2026-12-24T01:43:29Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "NJIT",
   "name": "NJIT Highlanders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-11",
+ "record": "3-12",
  "divisionPlace": "9th in Am. East by overall record",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Wagner",
-  "opponentRecord": "3-9",
-  "home": false,
-  "kickoffISO": "2026-12-23T18:00:00Z",
-  "dateLabel": "Wed, Dec 23",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Spiro Sports Center",
+  "week": "Game 16",
+  "opponent": "Saint Elizabeth",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-29T19:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Joel & Diane Bloom Wellness and Events Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 62-50 vs. Drexel",
-     "body": "NJIT lost to Drexel 62-50 at home (Sun, Dec 13). That puts them at 3-11, 9th in Am. East by overall record.",
+     "tag": "new",
+     "title": "Lost 71-69 at Wagner",
+     "body": "NJIT lost to Wagner 71-69 on the road (Wed, Dec 23). That puts them at 3-12, 9th in Am. East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Wagner",
-     "body": "Game 15: at Wagner (3-9), Wed, Dec 23 at 1:00 PM ET, Spiro Sports Center.",
+     "title": "Up next: vs. Saint Elizabeth",
+     "body": "Game 16: vs. Saint Elizabeth, Tue, Dec 29 at 2:00 PM ET, Joel & Diane Bloom Wellness and Events Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Highlanders Drop Final Non-Conference Road Match to Wagner Wednesday Afternoon",
+     "body": "STATEN ISLAND, NY – The NJIT men's basketball put together a strong second-half comeback, erasing a 12-point halftime deficit to pull within striking distance late, but came up just short in a 71-69 road loss to Wagner Wednesday afternoon at the Spiro Sports Center.",
+     "sources": [
+      {
+       "name": "NJIT athletics",
+       "url": "https://njithighlanders.com/news/2026/12/23/mens-basketball-highlanders-drop-final-non-conference-road-match-to-wagner-wednesday-afternoon.aspx"
+      }
+     ],
+     "image": "https://njithighlanders.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/23/KIP_0696.JPG",
+     "published": "2026-12-23T21:00:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://njithighlanders.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/NJT_6089.JPG",
      "published": "2026-12-08T02:30:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men’s Basketball Travel Across Town Face-Off Against Seton Hall Monday Night",
-     "body": "NEWARK, NJ – NJIT heads across town as the Highlanders take on Seton Hall at the Prudential Center on Monday, the 7th, with tip-off scheduled for 7:00 p.m. in Newark, New Jersey.",
-     "sources": [
-      {
-       "name": "NJIT athletics",
-       "url": "https://njithighlanders.com/news/2026/12/6/mens-basketball-mens-basketball-travel-across-town-face-off-against-seton-hall-monday-night.aspx"
-      }
-     ],
-     "image": "https://njithighlanders.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/3/KIP_9312.JPG",
-     "published": "2026-12-06T15:00:00Z"
     }
    ]
   }
@@ -233,7 +233,7 @@
    "team": "NJIT Highlanders",
    "abbr": "NJIT",
    "w": 3,
-   "l": 11,
+   "l": 12,
    "me": true
   }
  ],
@@ -385,8 +385,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 23",
-   "time": "1:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "69-71"
   },
   {
    "wk": "16",
@@ -395,7 +395,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 29",
-   "time": "2:00 PM ET"
+   "time": "2:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -531,67 +532,32 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "Wagner Seahawks",
-  "facts": [
-   [
-    "Game",
-    "Wed, Dec 23 · 1:00 PM ET · Spiro Sports Center"
-   ],
-   [
-    "Record",
-    "3-9 · 8th in NEC by overall record"
-   ],
-   [
-    "Last game",
-    "L 71-81 vs. Manhattan"
-   ],
-   [
-    "Streak",
-    "L1"
-   ],
-   [
-    "Offense",
-    "62.7 points per game (356th of 365)"
-   ],
-   [
-    "Defense",
-    "71.0 points allowed per game (151st of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "60.9",
+   "v": "61.4",
    "k": "Points per game",
-   "rank": 360,
+   "rank": 357,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "852 points in 14 games"
+   "d": "921 points in 15 games"
   },
   {
-   "v": "75.7",
+   "v": "75.4",
    "k": "Points allowed per game",
-   "rank": 256,
+   "rank": 255,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1060 allowed"
+   "d": "1131 allowed"
   },
   {
-   "v": "-208",
+   "v": "-210",
    "k": "Point differential",
    "rank": 352,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

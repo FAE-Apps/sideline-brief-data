@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T19:27:42Z",
- "updatedLabel": "Wed, Dec 23, 2026 · 2:27 PM ET",
+ "updated": "2026-12-24T01:43:29Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "ORST",
   "name": "Oregon State Beavers",
@@ -10,19 +10,19 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "13-1",
- "divisionPlace": "1st in Pac-12 by overall record",
- "streak": "L1",
+ "record": "13-2",
+ "divisionPlace": "2nd in Pac-12 by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Santa Clara",
-  "opponentRecord": "9-5",
+  "week": "Game 16",
+  "opponent": "Western Oregon",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-23T23:00:00Z",
-  "dateLabel": "Wed, Dec 23",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Pavilion",
-  "note": "Neutral site"
+  "kickoffISO": "2026-12-31T03:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "10:00 PM ET",
+  "venue": "Gill Coliseum",
+  "note": null
  },
  "briefing": [
   {
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 83-79 vs. New Mexico",
-     "body": "Oregon State lost to New Mexico 83-79 on a neutral site (Mon, Dec 21). That puts them at 13-1, 1st in Pac-12 by overall record.",
+     "title": "Lost 100-85 vs. Santa Clara",
+     "body": "Oregon State lost to Santa Clara 100-85 on a neutral site (Wed, Dec 23). That puts them at 13-2, 2nd in Pac-12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Santa Clara",
-     "body": "Game 15: vs. Santa Clara (9-5), Wed, Dec 23 at 6:00 PM ET, Pavilion.",
+     "title": "Up next: vs. Western Oregon",
+     "body": "Game 16: vs. Western Oregon, Wed, Dec 30 at 10:00 PM ET, Gill Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -124,20 +124,6 @@
      ],
      "image": "https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/17/ECS09655.jpg",
      "published": "2026-12-18T05:33:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Beavers to Host Cleveland State",
-     "body": "THE GAME: Oregon State will take on Cleveland State Thursday at Gill Coliseum",
-     "sources": [
-      {
-       "name": "Oregon State athletics",
-       "url": "https://osubeavers.com/news/2026/12/16/mens-basketball-beavers-to-host-cleveland-state"
-      }
-     ],
-     "image": "https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/27MBB_vsSouthern_Miss_SmileyLegend_03104.jpg",
-     "published": "2026-12-16T20:48:00Z"
     }
    ]
   }
@@ -146,18 +132,18 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Oregon State Beavers",
-   "abbr": "ORST",
-   "w": 13,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Texas State Bobcats",
    "abbr": "TXST",
    "w": 14,
    "l": 2,
    "me": false
+  },
+  {
+   "team": "Oregon State Beavers",
+   "abbr": "ORST",
+   "w": 13,
+   "l": 2,
+   "me": true
   },
   {
    "team": "Utah State Aggies",
@@ -174,13 +160,6 @@
    "me": false
   },
   {
-   "team": "Boise State Broncos",
-   "abbr": "BOIS",
-   "w": 9,
-   "l": 4,
-   "me": false
-  },
-  {
    "team": "Colorado State Rams",
    "abbr": "CSU",
    "w": 9,
@@ -190,6 +169,13 @@
   {
    "team": "Fresno State Bulldogs",
    "abbr": "FRES",
+   "w": 9,
+   "l": 5,
+   "me": false
+  },
+  {
+   "team": "Boise State Broncos",
+   "abbr": "BOIS",
    "w": 9,
    "l": 5,
    "me": false
@@ -357,8 +343,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 23",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "85-100"
   },
   {
    "wk": "16",
@@ -367,7 +353,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Wed, Dec 30",
-   "time": "10:00 PM ET"
+   "time": "10:00 PM ET",
+   "next": true
   },
   {
    "wk": "17",
@@ -500,67 +487,32 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": {
-  "title": "Santa Clara Broncos",
-  "facts": [
-   [
-    "Game",
-    "Wed, Dec 23 · 6:00 PM ET · Pavilion"
-   ],
-   [
-    "Record",
-    "9-5 · 6th in WCC by overall record"
-   ],
-   [
-    "Last game",
-    "W 83-75 vs. Boise State"
-   ],
-   [
-    "Streak",
-    "W1"
-   ],
-   [
-    "Offense",
-    "83.4 points per game (68th of 365)"
-   ],
-   [
-    "Defense",
-    "78.4 points allowed per game (305th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "92.1",
+   "v": "91.7",
    "k": "Points per game",
-   "rank": 5,
+   "rank": 7,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1290 points in 14 games"
+   "d": "1375 points in 15 games"
   },
   {
-   "v": "75.0",
+   "v": "76.7",
    "k": "Points allowed per game",
-   "rank": 245,
+   "rank": 275,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "1050 allowed"
+   "d": "1150 allowed"
   },
   {
-   "v": "+240",
+   "v": "+225",
    "k": "Point differential",
-   "rank": 29,
+   "rank": 38,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

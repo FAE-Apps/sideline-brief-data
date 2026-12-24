@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T07:45:02Z",
- "updatedLabel": "Wed, Dec 23, 2026 · 2:45 AM ET",
+ "updated": "2026-12-24T01:43:29Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "MARQ",
   "name": "Marquette Golden Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-4",
- "divisionPlace": "T-1st in Big East (1-0 conference)",
- "streak": "W5",
+ "record": "10-4",
+ "divisionPlace": "T-1st in Big East (2-0 conference)",
+ "streak": "W6",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Butler",
-  "opponentRecord": "8-5",
+  "week": "Game 15",
+  "opponent": "Creighton",
+  "opponentRecord": "10-4",
   "home": false,
-  "kickoffISO": "2026-12-23T23:00:00Z",
-  "dateLabel": "Wed, Dec 23",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Hinkle Fieldhouse",
+  "kickoffISO": "2026-12-31T22:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "5:00 PM ET",
+  "venue": "CHI Health Center Omaha",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 75-53 vs. Xavier",
-     "body": "Marquette beat Xavier 75-53 at home (Sat, Dec 19). That puts them at 9-4, T-1st in Big East (1-0 conference).",
+     "tag": "new",
+     "title": "Won 80-77 at Butler",
+     "body": "Marquette beat Butler 80-77 on the road (Wed, Dec 23). That puts them at 10-4, T-1st in Big East (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Butler",
-     "body": "Game 14: at Butler (8-5), Wed, Dec 23 at 6:00 PM ET, Hinkle Fieldhouse.",
+     "title": "Up next: at Creighton",
+     "body": "Game 15: at Creighton (10-4), Thu, Dec 31 at 5:00 PM ET, CHI Health Center Omaha.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -190,9 +190,16 @@
   {
    "team": "Marquette Golden Eagles",
    "abbr": "MARQ",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "UConn Huskies",
+   "abbr": "CONN",
+   "w": 1,
+   "l": 0,
+   "me": false
   },
   {
    "team": "Xavier Musketeers",
@@ -223,13 +230,6 @@
    "me": false
   },
   {
-   "team": "Georgetown Hoyas",
-   "abbr": "GTWN",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "DePaul Blue Demons",
    "abbr": "DEP",
    "w": 0,
@@ -237,17 +237,17 @@
    "me": false
   },
   {
-   "team": "UConn Huskies",
-   "abbr": "CONN",
+   "team": "Georgetown Hoyas",
+   "abbr": "GTWN",
    "w": 0,
-   "l": 0,
+   "l": 2,
    "me": false
   },
   {
    "team": "Butler Bulldogs",
    "abbr": "BUT",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   }
  ],
@@ -389,8 +389,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 23",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "80-77"
   },
   {
    "wk": "15",
@@ -399,7 +399,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
-   "time": "5:00 PM ET"
+   "time": "5:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -556,31 +557,31 @@
   }
  ],
  "scouting": {
-  "title": "Butler Bulldogs",
+  "title": "Creighton Bluejays",
   "facts": [
    [
     "Game",
-    "Wed, Dec 23 · 6:00 PM ET · Hinkle Fieldhouse"
+    "Thu, Dec 31 · 5:00 PM ET · CHI Health Center Omaha"
    ],
    [
     "Record",
-    "8-5 · T-8th in Big East (0-1 conference)"
+    "10-4 · T-5th in Big East (1-1 conference)"
    ],
    [
     "Last game",
-    "W 76-68 vs. Georgia Tech"
+    "L 65-71 at Xavier"
    ],
    [
     "Streak",
-    "W2"
+    "L1"
    ],
    [
     "Offense",
-    "81.8 points per game (101st of 365)"
+    "81.5 points per game (111th of 365)"
    ],
    [
     "Defense",
-    "72.4 points allowed per game (183rd of 365)"
+    "73.7 points allowed per game (218th of 365)"
    ]
   ],
   "keys": [],
@@ -593,27 +594,27 @@
  },
  "teamStats": [
   {
-   "v": "78.6",
+   "v": "78.7",
    "k": "Points per game",
-   "rank": 153,
+   "rank": 152,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1022 points in 13 games"
+   "d": "1102 points in 14 games"
   },
   {
-   "v": "57.6",
+   "v": "59.0",
    "k": "Points allowed per game",
-   "rank": 2,
+   "rank": 3,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "749 allowed"
+   "d": "826 allowed"
   },
   {
-   "v": "+273",
+   "v": "+276",
    "k": "Point differential",
-   "rank": 18,
+   "rank": 16,
    "of": 365,
    "tie": false,
    "lowIsGood": false

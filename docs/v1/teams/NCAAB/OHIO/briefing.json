@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T19:27:42Z",
- "updatedLabel": "Wed, Dec 23, 2026 · 2:27 PM ET",
+ "updated": "2026-12-24T01:43:29Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "OHIO",
   "name": "Ohio Bobcats",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-3",
+ "record": "9-3",
  "divisionPlace": "T-3rd in MAC (3-1 conference)",
- "streak": "W4",
+ "streak": "W5",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Robert Morris",
-  "opponentRecord": "3-10",
-  "home": false,
-  "kickoffISO": "2026-12-23T19:00:00Z",
-  "dateLabel": "Wed, Dec 23",
-  "timeLabel": "2:00 PM ET",
-  "venue": "UPMC Events Center",
+  "week": "Game 13",
+  "opponent": "Bryant & Stratton (Ohio)",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-29T20:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "3:00 PM ET",
+  "venue": "Convocation Center (OH)",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 79-73 vs. Buffalo",
-     "body": "Ohio beat Buffalo 79-73 at home (Sat, Dec 19). That puts them at 8-3, T-3rd in MAC (3-1 conference).",
+     "tag": "new",
+     "title": "Won 92-74 at Robert Morris",
+     "body": "Ohio beat Robert Morris 92-74 on the road (Wed, Dec 23). That puts them at 9-3, T-3rd in MAC (3-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Robert Morris",
-     "body": "Game 12: at Robert Morris (3-10), Wed, Dec 23 at 2:00 PM ET, UPMC Events Center.",
+     "title": "Up next: vs. Bryant & Stratton (Ohio)",
+     "body": "Game 13: vs. Bryant & Stratton (Ohio), Tue, Dec 29 at 3:00 PM ET, Convocation Center (OH).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Mitchell, Simmons Lead Ohio Men’s Basketball Past Robert Morris, 92-74",
+     "body": "MOON TOWNSHIP, Pa. – Led by 26 points from redshirt junior guard Kolton Mitchell and 22 points from redshirt senior forward Javan Simmons, the Ohio men's basketball team (9-3, 3-1 MAC) defeated Robert Morris (3-11, 0-2 Horizon), 92-74, Wednesday afternoon (Dec. 23) inside UPMC Events Center.",
+     "sources": [
+      {
+       "name": "Ohio athletics",
+       "url": "https://ohiobobcats.com/news/2026/12/23/mens-basketball-ohio-mens-basketball-defeats-robert-morris-92-74"
+      }
+     ],
+     "image": "https://ohiobobcats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/23/image00009.jpeg",
+     "published": "2026-12-23T21:24:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -348,8 +362,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Wed, Dec 23",
-   "time": "2:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "92-74"
   },
   {
    "wk": "13",
@@ -358,7 +372,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 29",
-   "time": "3:00 PM ET"
+   "time": "3:00 PM ET",
+   "next": true
   },
   {
    "wk": "14",
@@ -510,65 +525,30 @@
    "date": "Fri, Mar 5"
   }
  ],
- "scouting": {
-  "title": "Robert Morris Colonials",
-  "facts": [
-   [
-    "Game",
-    "Wed, Dec 23 · 2:00 PM ET · UPMC Events Center"
-   ],
-   [
-    "Record",
-    "3-10 · T-9th in Horizon (0-2 conference)"
-   ],
-   [
-    "Last game",
-    "L 43-74 vs. Vermont"
-   ],
-   [
-    "Streak",
-    "L1"
-   ],
-   [
-    "Offense",
-    "63.2 points per game (354th of 365)"
-   ],
-   [
-    "Defense",
-    "72.5 points allowed per game (187th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "82.7",
+   "v": "83.5",
    "k": "Points per game",
-   "rank": 79,
+   "rank": 66,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "910 points in 11 games"
+   "d": "1002 points in 12 games"
   },
   {
-   "v": "74.4",
+   "v": "74.3",
    "k": "Points allowed per game",
-   "rank": 233,
+   "rank": 231,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "818 allowed"
+   "d": "892 allowed"
   },
   {
-   "v": "+92",
+   "v": "+110",
    "k": "Point differential",
-   "rank": 158,
+   "rank": 135,
    "of": 365,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-23T19:27:42Z",
- "updatedLabel": "Wed, Dec 23, 2026 · 2:27 PM ET",
+ "updated": "2026-12-24T01:43:29Z",
+ "updatedLabel": "Wed, Dec 23, 2026 · 8:43 PM ET",
  "team": {
   "abbr": "BUT",
   "name": "Butler Bulldogs",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-5",
- "divisionPlace": "T-8th in Big East (0-1 conference)",
- "streak": "W2",
+ "record": "8-6",
+ "divisionPlace": "T-9th in Big East (0-2 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Marquette",
+  "week": "Game 15",
+  "opponent": "No. 21 UConn",
   "opponentRecord": "9-4",
   "home": true,
-  "kickoffISO": "2026-12-23T23:00:00Z",
-  "dateLabel": "Wed, Dec 23",
-  "timeLabel": "6:00 PM ET",
+  "kickoffISO": "2027-01-01T00:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "7:00 PM ET",
   "venue": "Hinkle Fieldhouse",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 76-68 vs. Georgia Tech",
-     "body": "Butler beat Georgia Tech 76-68 on a neutral site (Sat, Dec 19). That puts them at 8-5, T-8th in Big East (0-1 conference).",
+     "tag": "new",
+     "title": "Lost 80-77 vs. Marquette",
+     "body": "Butler lost to Marquette 80-77 at home (Wed, Dec 23). That puts them at 8-6, T-9th in Big East (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Marquette",
-     "body": "Game 14: vs. Marquette (9-4), Wed, Dec 23 at 6:00 PM ET, Hinkle Fieldhouse.",
+     "title": "Up next: vs. UConn",
+     "body": "Game 15: vs. No. 21 UConn (9-4), Thu, Dec 31 at 7:00 PM ET, Hinkle Fieldhouse.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -176,6 +176,13 @@
   {
    "team": "Marquette Golden Eagles",
    "abbr": "MARQ",
+   "w": 2,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "UConn Huskies",
+   "abbr": "CONN",
    "w": 1,
    "l": 0,
    "me": false
@@ -209,13 +216,6 @@
    "me": false
   },
   {
-   "team": "Georgetown Hoyas",
-   "abbr": "GTWN",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "DePaul Blue Demons",
    "abbr": "DEP",
    "w": 0,
@@ -223,17 +223,17 @@
    "me": false
   },
   {
-   "team": "UConn Huskies",
-   "abbr": "CONN",
+   "team": "Georgetown Hoyas",
+   "abbr": "GTWN",
    "w": 0,
-   "l": 0,
+   "l": 2,
    "me": false
   },
   {
    "team": "Butler Bulldogs",
    "abbr": "BUT",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": true
   }
  ],
@@ -375,8 +375,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 23",
-   "time": "6:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "77-80"
   },
   {
    "wk": "15",
@@ -385,7 +385,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
-   "time": "7:00 PM ET"
+   "time": "7:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -541,31 +542,35 @@
   }
  ],
  "scouting": {
-  "title": "Marquette Golden Eagles",
+  "title": "UConn Huskies",
   "facts": [
    [
     "Game",
-    "Wed, Dec 23 · 6:00 PM ET · Hinkle Fieldhouse"
+    "Thu, Dec 31 · 7:00 PM ET · Hinkle Fieldhouse"
    ],
    [
     "Record",
     "9-4 · T-1st in Big East (1-0 conference)"
    ],
    [
+    "Ranking",
+    "No. 21 in the AP Top 25"
+   ],
+   [
     "Last game",
-    "W 75-53 vs. Xavier"
+    "W 87-63 vs. Georgetown"
    ],
    [
     "Streak",
-    "W5"
+    "W1"
    ],
    [
     "Offense",
-    "78.6 points per game (153rd of 365)"
+    "81.8 points per game (101st of 365)"
    ],
    [
     "Defense",
-    "57.6 points allowed per game (2nd of 365)"
+    "65.2 points allowed per game (43rd of 365)"
    ]
   ],
   "keys": [],
@@ -578,27 +583,27 @@
  },
  "teamStats": [
   {
-   "v": "81.8",
+   "v": "81.5",
    "k": "Points per game",
-   "rank": 101,
+   "rank": 111,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "1064 points in 13 games"
+   "d": "1141 points in 14 games"
   },
   {
-   "v": "72.4",
+   "v": "72.9",
    "k": "Points allowed per game",
-   "rank": 183,
+   "rank": 198,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "941 allowed"
+   "d": "1021 allowed"
   },
   {
-   "v": "+123",
+   "v": "+120",
    "k": "Point differential",
-   "rank": 120,
+   "rank": 123,
    "of": 365,
    "tie": true,
    "lowIsGood": false
