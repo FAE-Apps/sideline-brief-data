@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-24T01:43:29Z",
- "updatedLabel": "Wed, Dec 23, 2026 · 8:43 PM ET",
+ "updated": "2026-12-24T07:44:55Z",
+ "updatedLabel": "Thu, Dec 24, 2026 · 2:44 AM ET",
  "team": {
   "abbr": "DET",
   "name": "Detroit Pistons",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "17-12",
+ "record": "17-13",
  "divisionPlace": "5th in the Eastern Conference",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 30",
-  "opponent": "Hawks",
-  "opponentRecord": "17-11",
+  "week": "Game 31",
+  "opponent": "Bulls",
+  "opponentRecord": "13-17",
   "home": false,
-  "kickoffISO": "2026-12-24T00:00:00Z",
-  "dateLabel": "Wed, Dec 23",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-27T01:00:00Z",
+  "dateLabel": "Sat, Dec 26",
+  "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 127-117 at Thunder",
-     "body": "The Pistons beat the Thunder 127-117 on the road (Tue, Dec 22). They are 17-12, 5th in the Eastern Conference.",
+     "title": "Lost 129-102 at Hawks",
+     "body": "The Pistons lost to the Hawks 129-102 on the road (Wed, Dec 23). They are 17-13, 5th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Hawks",
-     "body": "Game 30: at the Hawks (17-11), Wed, Dec 23 at 7:00 PM ET.",
+     "title": "Up next: at Bulls",
+     "body": "Game 31: at the Bulls (13-17), Sat, Dec 26 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -69,7 +69,7 @@
      "published": "2026-12-24T00:36:05Z"
     },
     {
-     "tag": "new",
+     "tag": "",
      "kind": "link",
      "title": "Pistons at Thunder final score: No Cade, No Duren, No Problem",
      "body": "From Detroit Bad Boys, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
@@ -116,7 +116,7 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 22,
+   "w": 23,
    "l": 8,
    "me": false
   },
@@ -124,20 +124,20 @@
    "team": "Miami Heat",
    "abbr": "MIA",
    "w": 20,
-   "l": 9,
+   "l": 10,
    "me": false
   },
   {
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
    "w": 19,
-   "l": 10,
+   "l": 11,
    "me": false
   },
   {
    "team": "Atlanta Hawks",
    "abbr": "ATL",
-   "w": 17,
+   "w": 18,
    "l": 11,
    "me": false
   },
@@ -145,41 +145,41 @@
    "team": "Detroit Pistons",
    "abbr": "DET",
    "w": 17,
-   "l": 12,
+   "l": 13,
    "me": true
   },
   {
    "team": "Orlando Magic",
    "abbr": "ORL",
    "w": 15,
-   "l": 13,
+   "l": 14,
    "me": false
   },
   {
    "team": "New York Knicks",
    "abbr": "NYK",
    "w": 15,
-   "l": 14,
+   "l": 15,
    "me": false
   },
   {
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
-   "w": 13,
+   "w": 14,
    "l": 17,
    "me": false
   },
   {
    "team": "Chicago Bulls",
    "abbr": "CHI",
-   "w": 12,
+   "w": 13,
    "l": 17,
    "me": false
   },
   {
    "team": "Indiana Pacers",
    "abbr": "IND",
-   "w": 12,
+   "w": 13,
    "l": 17,
    "me": false
   },
@@ -187,35 +187,35 @@
    "team": "Toronto Raptors",
    "abbr": "TOR",
    "w": 12,
-   "l": 17,
+   "l": 18,
+   "me": false
+  },
+  {
+   "team": "Charlotte Hornets",
+   "abbr": "CHA",
+   "w": 11,
+   "l": 18,
    "me": false
   },
   {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
    "w": 11,
-   "l": 18,
+   "l": 19,
    "me": false
   },
   {
    "team": "Washington Wizards",
    "abbr": "WAS",
    "w": 11,
-   "l": 19,
-   "me": false
-  },
-  {
-   "team": "Charlotte Hornets",
-   "abbr": "CHA",
-   "w": 10,
-   "l": 18,
+   "l": 20,
    "me": false
   },
   {
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 26,
+   "l": 27,
    "me": false
   }
  ],
@@ -517,8 +517,8 @@
    "label": "Gm 30",
    "labelSpoken": "Game 30",
    "date": "Wed, Dec 23",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "102-129"
   },
   {
    "wk": "31",
@@ -527,7 +527,8 @@
    "label": "Gm 31",
    "labelSpoken": "Game 31",
    "date": "Sat, Dec 26",
-   "time": "8:00 PM ET"
+   "time": "8:00 PM ET",
+   "next": true
   },
   {
    "wk": "32",
@@ -990,31 +991,31 @@
   }
  ],
  "scouting": {
-  "title": "Atlanta Hawks",
+  "title": "Chicago Bulls",
   "facts": [
    [
     "Game",
-    "Wed, Dec 23 · 7:00 PM ET"
+    "Sat, Dec 26 · 8:00 PM ET"
    ],
    [
     "Record",
-    "17-11 · 4th in the Eastern Conference"
+    "13-17 · T-9th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 110-120 vs. Thunder"
+    "W 143-110 at Heat"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "113.7 points per game (12th of 30)"
+    "115.9 points per game (5th of 30)"
    ],
    [
     "Defense",
-    "111.8 points allowed per game (14th of 30)"
+    "118.9 points allowed per game (29th of 30)"
    ]
   ],
   "keys": [],
@@ -1027,25 +1028,25 @@
  },
  "teamStats": [
   {
-   "v": "111.6",
+   "v": "111.3",
    "k": "Points per game",
-   "rank": 19,
+   "rank": 21,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3236 points in 29 games"
+   "d": "3338 points in 30 games"
   },
   {
-   "v": "107.6",
+   "v": "108.3",
    "k": "Points allowed per game",
    "rank": 4,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3121 allowed"
+   "d": "3250 allowed"
   },
   {
-   "v": "+115",
+   "v": "+88",
    "k": "Point differential",
    "rank": 7,
    "of": 30,

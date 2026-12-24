@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-24T01:43:29Z",
- "updatedLabel": "Wed, Dec 23, 2026 · 8:43 PM ET",
+ "updated": "2026-12-24T07:44:55Z",
+ "updatedLabel": "Thu, Dec 24, 2026 · 2:44 AM ET",
  "team": {
   "abbr": "ASU",
   "name": "Arizona State Sun Devils",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-3",
- "divisionPlace": "T-10th in Big 12 by overall record",
- "streak": "W1",
+ "record": "10-3",
+ "divisionPlace": "T-8th in Big 12 by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Idaho",
-  "opponentRecord": "6-7",
+  "week": "Game 14",
+  "opponent": "Southern Illinois",
+  "opponentRecord": "7-6",
   "home": true,
-  "kickoffISO": "2026-12-24T01:00:00Z",
-  "dateLabel": "Wed, Dec 23",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2026-12-30T02:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "9:00 PM ET",
   "venue": "Desert Financial Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 78-59 vs. San Diego",
-     "body": "Arizona State beat San Diego 78-59 at home (Sun, Dec 20). That puts them at 9-3, T-10th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Won 72-60 vs. Idaho",
+     "body": "Arizona State beat Idaho 72-60 at home (Wed, Dec 23). That puts them at 10-3, T-8th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Idaho",
-     "body": "Game 13: vs. Idaho (6-7), Wed, Dec 23 at 8:00 PM ET, Desert Financial Arena.",
+     "title": "Up next: vs. Southern Illinois",
+     "body": "Game 14: vs. Southern Illinois (7-6), Tue, Dec 29 at 9:00 PM ET, Desert Financial Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -113,18 +113,18 @@
    "me": false
   },
   {
+   "team": "Arizona State Sun Devils",
+   "abbr": "ASU",
+   "w": 10,
+   "l": 3,
+   "me": true
+  },
+  {
    "team": "Oklahoma State Cowboys",
    "abbr": "OKST",
    "w": 10,
    "l": 3,
    "me": false
-  },
-  {
-   "team": "Arizona State Sun Devils",
-   "abbr": "ASU",
-   "w": 9,
-   "l": 3,
-   "me": true
   },
   {
    "team": "Texas Tech Red Raiders",
@@ -297,8 +297,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Wed, Dec 23",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "72-60"
   },
   {
    "wk": "14",
@@ -307,7 +307,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "15",
@@ -472,31 +473,31 @@
   }
  ],
  "scouting": {
-  "title": "Idaho Vandals",
+  "title": "Southern Illinois Salukis",
   "facts": [
    [
     "Game",
-    "Wed, Dec 23 · 8:00 PM ET · Desert Financial Arena"
+    "Tue, Dec 29 · 9:00 PM ET · Desert Financial Arena"
    ],
    [
     "Record",
-    "6-7 · T-8th in Big Sky (0-2 conference)"
+    "7-6 · T-4th in MVC (1-1 conference)"
    ],
    [
     "Last game",
-    "W 104-52 vs. Northwest Indian"
+    "L 70-79 at Drake"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "83.2 points per game (72nd of 365)"
+    "80.2 points per game (129th of 365)"
    ],
    [
     "Defense",
-    "72.5 points allowed per game (186th of 365)"
+    "74.1 points allowed per game (229th of 365)"
    ]
   ],
   "keys": [],
@@ -509,29 +510,29 @@
  },
  "teamStats": [
   {
-   "v": "79.4",
+   "v": "78.8",
    "k": "Points per game",
-   "rank": 140,
+   "rank": 149,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "953 points in 12 games"
+   "d": "1025 points in 13 games"
   },
   {
-   "v": "67.3",
+   "v": "66.8",
    "k": "Points allowed per game",
-   "rank": 74,
+   "rank": 66,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "808 allowed"
+   "d": "868 allowed"
   },
   {
-   "v": "+145",
+   "v": "+157",
    "k": "Point differential",
-   "rank": 105,
+   "rank": 93,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

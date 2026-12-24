@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-24T01:43:29Z",
- "updatedLabel": "Wed, Dec 23, 2026 · 8:43 PM ET",
+ "updated": "2026-12-24T07:44:55Z",
+ "updatedLabel": "Thu, Dec 24, 2026 · 2:44 AM ET",
  "team": {
   "abbr": "MEM",
   "name": "Memphis Grizzlies",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "20-11",
+ "record": "21-11",
  "divisionPlace": "5th in the Western Conference",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 32",
-  "opponent": "Raptors",
-  "opponentRecord": "12-17",
-  "home": true,
-  "kickoffISO": "2026-12-24T01:00:00Z",
-  "dateLabel": "Wed, Dec 23",
-  "timeLabel": "8:00 PM ET",
+  "week": "Game 33",
+  "opponent": "Clippers",
+  "opponentRecord": "6-23",
+  "home": false,
+  "kickoffISO": "2026-12-27T03:30:00Z",
+  "dateLabel": "Sat, Dec 26",
+  "timeLabel": "10:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 102-90 at Pelicans",
-     "body": "The Grizzlies beat the Pelicans 102-90 on the road (Mon, Dec 21). They are 20-11, 5th in the Western Conference.",
+     "tag": "new",
+     "title": "Won 141-104 vs. Raptors",
+     "body": "The Grizzlies beat the Raptors 141-104 at home (Wed, Dec 23). They are 21-11, 5th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Raptors",
-     "body": "Game 32: vs. the Raptors (12-17), Wed, Dec 23 at 8:00 PM ET.",
+     "title": "Up next: at Clippers",
+     "body": "Game 33: at the Clippers (6-23), Sat, Dec 26 at 10:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -57,100 +57,100 @@
  "injuryNote": "Injury reports aren't available for NBA teams yet.",
  "standings": [
   {
-   "team": "Los Angeles Lakers",
-   "abbr": "LAL",
-   "w": 23,
-   "l": 6,
+   "team": "San Antonio Spurs",
+   "abbr": "SAS",
+   "w": 26,
+   "l": 7,
    "me": false
   },
   {
-   "team": "San Antonio Spurs",
-   "abbr": "SAS",
-   "w": 25,
+   "team": "Los Angeles Lakers",
+   "abbr": "LAL",
+   "w": 23,
    "l": 7,
    "me": false
   },
   {
    "team": "Houston Rockets",
    "abbr": "HOU",
-   "w": 21,
+   "w": 22,
    "l": 8,
    "me": false
   },
   {
    "team": "Minnesota Timberwolves",
    "abbr": "MIN",
-   "w": 20,
+   "w": 21,
    "l": 10,
    "me": false
   },
   {
    "team": "Memphis Grizzlies",
    "abbr": "MEM",
-   "w": 20,
+   "w": 21,
    "l": 11,
    "me": true
   },
   {
    "team": "Dallas Mavericks",
    "abbr": "DAL",
-   "w": 17,
+   "w": 18,
    "l": 11,
+   "me": false
+  },
+  {
+   "team": "Denver Nuggets",
+   "abbr": "DEN",
+   "w": 16,
+   "l": 12,
    "me": false
   },
   {
    "team": "Portland Trail Blazers",
    "abbr": "POR",
    "w": 17,
-   "l": 12,
+   "l": 13,
    "me": false
   },
   {
-   "team": "Denver Nuggets",
-   "abbr": "DEN",
-   "w": 15,
-   "l": 12,
+   "team": "Oklahoma City Thunder",
+   "abbr": "OKC",
+   "w": 16,
+   "l": 14,
    "me": false
   },
   {
    "team": "Golden State Warriors",
    "abbr": "GSW",
    "w": 15,
-   "l": 14,
-   "me": false
-  },
-  {
-   "team": "Oklahoma City Thunder",
-   "abbr": "OKC",
-   "w": 15,
-   "l": 14,
+   "l": 15,
    "me": false
   },
   {
    "team": "Phoenix Suns",
    "abbr": "PHX",
    "w": 15,
-   "l": 14,
+   "l": 15,
+   "me": false
+  },
+  {
+   "team": "Utah Jazz",
+   "abbr": "UTA",
+   "w": 8,
+   "l": 23,
    "me": false
   },
   {
    "team": "New Orleans Pelicans",
    "abbr": "NOP",
    "w": 8,
-   "l": 23,
-   "me": false
-  },
-  {
-   "team": "Utah Jazz",
-   "abbr": "UTA",
-   "w": 7,
-   "l": 23,
+   "l": 24,
    "me": false
   },
   {
    "team": "LA Clippers",
    "abbr": "LAC",
-   "w": 5,
+   "w": 6,
    "l": 23,
    "me": false
   },
@@ -158,7 +158,7 @@
    "team": "Sacramento Kings",
    "abbr": "SAC",
    "w": 4,
-   "l": 24,
+   "l": 25,
    "me": false
   }
  ],
@@ -480,8 +480,8 @@
    "label": "Gm 32",
    "labelSpoken": "Game 32",
    "date": "Wed, Dec 23",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "141-104"
   },
   {
    "wk": "33",
@@ -490,7 +490,8 @@
    "label": "Gm 33",
    "labelSpoken": "Game 33",
    "date": "Sat, Dec 26",
-   "time": "10:30 PM ET"
+   "time": "10:30 PM ET",
+   "next": true
   },
   {
    "wk": "34",
@@ -935,31 +936,31 @@
   }
  ],
  "scouting": {
-  "title": "Toronto Raptors",
+  "title": "LA Clippers",
   "facts": [
    [
     "Game",
-    "Wed, Dec 23 · 8:00 PM ET"
+    "Sat, Dec 26 · 10:30 PM ET"
    ],
    [
     "Record",
-    "12-17 · T-9th in the Eastern Conference"
+    "6-23 · 14th in the Western Conference"
    ],
    [
     "Last game",
-    "L 102-109 at Wizards"
+    "W 114-109 vs. Warriors"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "111.6 points per game (20th of 30)"
+    "108.3 points per game (28th of 30)"
    ],
    [
     "Defense",
-    "111.4 points allowed per game (12th of 30)"
+    "115.8 points allowed per game (23rd of 30)"
    ]
   ],
   "keys": [],
@@ -972,25 +973,25 @@
  },
  "teamStats": [
   {
-   "v": "114.7",
+   "v": "115.5",
    "k": "Points per game",
-   "rank": 9,
+   "rank": 7,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3555 points in 31 games"
+   "d": "3696 points in 32 games"
   },
   {
-   "v": "108.9",
+   "v": "108.8",
    "k": "Points allowed per game",
-   "rank": 8,
+   "rank": 7,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3376 allowed"
+   "d": "3480 allowed"
   },
   {
-   "v": "+179",
+   "v": "+216",
    "k": "Point differential",
    "rank": 5,
    "of": 30,

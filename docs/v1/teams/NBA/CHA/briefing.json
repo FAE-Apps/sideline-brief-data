@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-24T01:43:29Z",
- "updatedLabel": "Wed, Dec 23, 2026 · 8:43 PM ET",
+ "updated": "2026-12-24T07:44:55Z",
+ "updatedLabel": "Thu, Dec 24, 2026 · 2:44 AM ET",
  "team": {
   "abbr": "CHA",
   "name": "Charlotte Hornets",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "10-18",
- "divisionPlace": "14th in the Eastern Conference",
- "streak": "W1",
+ "record": "11-18",
+ "divisionPlace": "12th in the Eastern Conference",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 29",
-  "opponent": "Magic",
-  "opponentRecord": "15-13",
+  "week": "Game 30",
+  "opponent": "Hawks",
+  "opponentRecord": "18-11",
   "home": false,
-  "kickoffISO": "2026-12-24T00:00:00Z",
-  "dateLabel": "Wed, Dec 23",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-26T20:30:00Z",
+  "dateLabel": "Sat, Dec 26",
+  "timeLabel": "3:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 107-96 vs. 76ers",
-     "body": "The Hornets beat the 76ers 107-96 at home (Mon, Dec 21). They are 10-18, 14th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Won 129-114 at Magic",
+     "body": "The Hornets beat the Magic 129-114 on the road (Wed, Dec 23). They are 11-18, 12th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Magic",
-     "body": "Game 29: at the Magic (15-13), Wed, Dec 23 at 7:00 PM ET.",
+     "title": "Up next: at Hawks",
+     "body": "Game 30: at the Hawks (18-11), Sat, Dec 26 at 3:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -59,7 +59,7 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 22,
+   "w": 23,
    "l": 8,
    "me": false
   },
@@ -67,20 +67,20 @@
    "team": "Miami Heat",
    "abbr": "MIA",
    "w": 20,
-   "l": 9,
+   "l": 10,
    "me": false
   },
   {
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
    "w": 19,
-   "l": 10,
+   "l": 11,
    "me": false
   },
   {
    "team": "Atlanta Hawks",
    "abbr": "ATL",
-   "w": 17,
+   "w": 18,
    "l": 11,
    "me": false
   },
@@ -88,41 +88,41 @@
    "team": "Detroit Pistons",
    "abbr": "DET",
    "w": 17,
-   "l": 12,
+   "l": 13,
    "me": false
   },
   {
    "team": "Orlando Magic",
    "abbr": "ORL",
    "w": 15,
-   "l": 13,
+   "l": 14,
    "me": false
   },
   {
    "team": "New York Knicks",
    "abbr": "NYK",
    "w": 15,
-   "l": 14,
+   "l": 15,
    "me": false
   },
   {
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
-   "w": 13,
+   "w": 14,
    "l": 17,
    "me": false
   },
   {
    "team": "Chicago Bulls",
    "abbr": "CHI",
-   "w": 12,
+   "w": 13,
    "l": 17,
    "me": false
   },
   {
    "team": "Indiana Pacers",
    "abbr": "IND",
-   "w": 12,
+   "w": 13,
    "l": 17,
    "me": false
   },
@@ -130,35 +130,35 @@
    "team": "Toronto Raptors",
    "abbr": "TOR",
    "w": 12,
-   "l": 17,
+   "l": 18,
    "me": false
+  },
+  {
+   "team": "Charlotte Hornets",
+   "abbr": "CHA",
+   "w": 11,
+   "l": 18,
+   "me": true
   },
   {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
    "w": 11,
-   "l": 18,
+   "l": 19,
    "me": false
   },
   {
    "team": "Washington Wizards",
    "abbr": "WAS",
    "w": 11,
-   "l": 19,
+   "l": 20,
    "me": false
-  },
-  {
-   "team": "Charlotte Hornets",
-   "abbr": "CHA",
-   "w": 10,
-   "l": 18,
-   "me": true
   },
   {
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 26,
+   "l": 27,
    "me": false
   }
  ],
@@ -450,8 +450,8 @@
    "label": "Gm 29",
    "labelSpoken": "Game 29",
    "date": "Wed, Dec 23",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "129-114"
   },
   {
    "wk": "30",
@@ -460,7 +460,8 @@
    "label": "Gm 30",
    "labelSpoken": "Game 30",
    "date": "Sat, Dec 26",
-   "time": "3:30 PM ET"
+   "time": "3:30 PM ET",
+   "next": true
   },
   {
    "wk": "31",
@@ -932,19 +933,19 @@
   }
  ],
  "scouting": {
-  "title": "Orlando Magic",
+  "title": "Atlanta Hawks",
   "facts": [
    [
     "Game",
-    "Wed, Dec 23 · 7:00 PM ET"
+    "Sat, Dec 26 · 3:30 PM ET"
    ],
    [
     "Record",
-    "15-13 · 6th in the Eastern Conference"
+    "18-11 · 4th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 136-103 vs. Kings"
+    "W 129-102 vs. Pistons"
    ],
    [
     "Streak",
@@ -952,11 +953,11 @@
    ],
    [
     "Offense",
-    "109.4 points per game (25th of 30)"
+    "114.2 points per game (11th of 30)"
    ],
    [
     "Defense",
-    "108.5 points allowed per game (6th of 30)"
+    "111.4 points allowed per game (12th of 30)"
    ]
   ],
   "keys": [],
@@ -969,27 +970,27 @@
  },
  "teamStats": [
   {
-   "v": "103.9",
+   "v": "104.8",
    "k": "Points per game",
    "rank": 30,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "2910 points in 28 games"
+   "d": "3039 points in 29 games"
   },
   {
-   "v": "108.5",
+   "v": "108.7",
    "k": "Points allowed per game",
-   "rank": 5,
+   "rank": 6,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3037 allowed"
+   "d": "3151 allowed"
   },
   {
-   "v": "-127",
+   "v": "-112",
    "k": "Point differential",
-   "rank": 24,
+   "rank": 23,
    "of": 30,
    "tie": false,
    "lowIsGood": false

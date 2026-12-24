@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-24T01:43:29Z",
- "updatedLabel": "Wed, Dec 23, 2026 · 8:43 PM ET",
+ "updated": "2026-12-24T07:44:55Z",
+ "updatedLabel": "Thu, Dec 24, 2026 · 2:44 AM ET",
  "team": {
   "abbr": "IDHO",
   "name": "Idaho Vandals",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-7",
+ "record": "6-8",
  "divisionPlace": "T-8th in Big Sky (0-2 conference)",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Arizona State",
-  "opponentRecord": "9-3",
-  "home": false,
-  "kickoffISO": "2026-12-24T01:00:00Z",
-  "dateLabel": "Wed, Dec 23",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Desert Financial Arena",
+  "week": "Game 15",
+  "opponent": "Utah Tech",
+  "opponentRecord": "7-7",
+  "home": true,
+  "kickoffISO": "2027-01-01T02:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "9:00 PM ET",
+  "venue": "ICCU Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 104-52 vs. Northwest Indian",
-     "body": "Idaho beat Northwest Indian 104-52 at home (Fri, Dec 18). That puts them at 6-7, T-8th in Big Sky (0-2 conference).",
+     "tag": "new",
+     "title": "Lost 72-60 at Arizona State",
+     "body": "Idaho lost to Arizona State 72-60 on the road (Wed, Dec 23). That puts them at 6-8, T-8th in Big Sky (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Arizona State",
-     "body": "Game 14: at Arizona State (9-3), Wed, Dec 23 at 8:00 PM ET, Desert Financial Arena.",
+     "title": "Up next: vs. Utah Tech",
+     "body": "Game 15: vs. Utah Tech (7-7), Thu, Dec 31 at 9:00 PM ET, ICCU Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Vandals Fall to Hot Shooting Arizona State in Non-Conference Finale",
+     "body": "From the Idaho athletics site · Wed, Dec 23.",
+     "sources": [
+      {
+       "name": "Idaho athletics",
+       "url": "https://govandals.com/news/2026/12/23/mens-basketball-vandals-fall-to-hot-shooting-arizona-state-to-non-conference-finale.aspx"
+      }
+     ],
+     "image": "https://govandals.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/23/PATHOMSIRI_MBB_vs_NDSU_6983.jpg",
+     "published": "2026-12-24T04:07:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -319,8 +333,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 23",
-   "time": "8:00 PM ET",
-   "next": true
+   "result": "L",
+   "score": "60-72"
   },
   {
    "wk": "15",
@@ -329,7 +343,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
-   "time": "9:00 PM ET"
+   "time": "9:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -474,31 +489,31 @@
   }
  ],
  "scouting": {
-  "title": "Arizona State Sun Devils",
+  "title": "Utah Tech Trailblazers",
   "facts": [
    [
     "Game",
-    "Wed, Dec 23 · 8:00 PM ET · Desert Financial Arena"
+    "Thu, Dec 31 · 9:00 PM ET · ICCU Arena"
    ],
    [
     "Record",
-    "9-3 · T-10th in Big 12 by overall record"
+    "7-7 · T-1st in Big Sky (2-0 conference)"
    ],
    [
     "Last game",
-    "W 78-59 vs. San Diego"
+    "L 74-96 at Cal State Fullerton"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "79.4 points per game (140th of 365)"
+    "84.0 points per game (57th of 365)"
    ],
    [
     "Defense",
-    "67.3 points allowed per game (74th of 365)"
+    "81.1 points allowed per game (337th of 365)"
    ]
   ],
   "keys": [],
@@ -511,29 +526,29 @@
  },
  "teamStats": [
   {
-   "v": "83.2",
+   "v": "81.6",
    "k": "Points per game",
-   "rank": 72,
+   "rank": 109,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": false,
+   "d": "1142 points in 14 games"
+  },
+  {
+   "v": "72.4",
+   "k": "Points allowed per game",
+   "rank": 188,
    "of": 365,
    "tie": false,
-   "lowIsGood": false,
-   "d": "1082 points in 13 games"
-  },
-  {
-   "v": "72.5",
-   "k": "Points allowed per game",
-   "rank": 186,
-   "of": 365,
-   "tie": true,
    "lowIsGood": true,
-   "d": "942 allowed"
+   "d": "1014 allowed"
   },
   {
-   "v": "+140",
+   "v": "+128",
    "k": "Point differential",
-   "rank": 108,
+   "rank": 119,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

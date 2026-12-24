@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-21T19:24:34Z",
- "updatedLabel": "Mon, Dec 21, 2026 · 2:24 PM ET",
+ "updated": "2026-12-24T07:44:55Z",
+ "updatedLabel": "Thu, Dec 24, 2026 · 2:44 AM ET",
  "team": {
   "abbr": "STAN",
   "name": "Stanford Cardinal",
@@ -10,39 +10,18 @@
   "league": "NCAAF"
  },
  "season": "2026",
- "record": "7-5",
+ "record": "8-5",
  "divisionPlace": "T-5th in ACC (5-4 conference)",
- "streak": "W3",
- "nextGame": {
-  "week": "San Diego County Credit Union Poinsettia Bowl",
-  "opponent": "Oregon State",
-  "opponentRecord": "7-5",
-  "home": false,
-  "kickoffISO": "2026-12-24T00:30:00Z",
-  "dateLabel": "Wed, Dec 23",
-  "timeLabel": "7:30 PM ET",
-  "venue": "Snapdragon Stadium",
-  "note": "Neutral site"
- },
+ "streak": "W4",
+ "nextGame": null,
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 35-34 vs. SMU",
-     "body": "Stanford beat SMU 35-34 at home (Sat, Nov 28). That puts them at 7-5, T-5th in ACC (5-4 conference).",
-     "sources": [
-      {
-       "name": "CollegeFootballData.com",
-       "url": "https://collegefootballdata.com"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "Up next: vs. Oregon State",
-     "body": "San Diego County Credit Union Poinsettia Bowl: vs. Oregon State (7-5), Wed, Dec 23 at 7:30 PM ET, Snapdragon Stadium.",
+     "tag": "new",
+     "title": "Won 50-35 vs. Oregon State",
+     "body": "Stanford beat Oregon State 50-35 on a neutral site (Wed, Dec 23). That puts them at 8-5, T-5th in ACC (5-4 conference).",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -85,18 +64,18 @@
    "me": false
   },
   {
-   "team": "SMU Mustangs",
-   "abbr": "SMU",
-   "w": 5,
-   "l": 4,
-   "me": false
-  },
-  {
    "team": "Stanford Cardinal",
    "abbr": "STAN",
    "w": 5,
    "l": 4,
    "me": true
+  },
+  {
+   "team": "SMU Mustangs",
+   "abbr": "SMU",
+   "w": 5,
+   "l": 4,
+   "me": false
   },
   {
    "team": "Virginia Cavaliers",
@@ -304,55 +283,20 @@
    "label": "Bowl",
    "labelSpoken": "San Diego County Credit Union Poinsettia Bowl",
    "date": "Wed, Dec 23",
-   "time": "7:30 PM ET",
-   "next": true
+   "result": "W",
+   "score": "50-35"
   }
  ],
- "scouting": {
-  "title": "Oregon State Beavers",
-  "facts": [
-   [
-    "Game",
-    "Wed, Dec 23 · 7:30 PM ET · Snapdragon Stadium"
-   ],
-   [
-    "Record",
-    "7-5 · 4th in Pac-12 (4-3 conference)"
-   ],
-   [
-    "Last game",
-    "W 38-10 at Fresno State"
-   ],
-   [
-    "Streak",
-    "W2"
-   ],
-   [
-    "Offense",
-    "37.7 points per game (11th of 138)"
-   ],
-   [
-    "Defense",
-    "26.8 points allowed per game (85th of 138)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeFootballData.com",
-    "url": "https://collegefootballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "25.2",
+   "v": "27.1",
    "k": "Points per game",
-   "rank": 87,
+   "rank": 76,
    "of": 138,
    "tie": false,
    "lowIsGood": false,
-   "d": "302 points in 12 games"
+   "d": "352 points in 13 games"
   },
   {
    "v": "35.0",
@@ -361,14 +305,14 @@
    "of": 138,
    "tie": false,
    "lowIsGood": true,
-   "d": "420 allowed"
+   "d": "455 allowed"
   },
   {
-   "v": "-118",
+   "v": "-103",
    "k": "Point differential",
-   "rank": 125,
+   "rank": 121,
    "of": 138,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

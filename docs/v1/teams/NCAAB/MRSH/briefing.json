@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-24T01:43:29Z",
- "updatedLabel": "Wed, Dec 23, 2026 · 8:43 PM ET",
+ "updated": "2026-12-24T07:44:55Z",
+ "updatedLabel": "Thu, Dec 24, 2026 · 2:44 AM ET",
  "team": {
   "abbr": "MRSH",
   "name": "Marshall Thundering Herd",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
+ "record": "8-6",
  "divisionPlace": "T-4th in Sun Belt (1-1 conference)",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "WVU Tech",
-  "opponentRecord": null,
+  "week": "Game 15",
+  "opponent": "South Alabama",
+  "opponentRecord": "7-7",
   "home": true,
-  "kickoffISO": "2026-12-24T00:00:00Z",
-  "dateLabel": "Wed, Dec 23",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-31T21:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "4:00 PM ET",
   "venue": "Cam Henderson Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 75-69 at Louisiana",
-     "body": "Marshall lost to Louisiana 75-69 on the road (Sat, Dec 19). That puts them at 7-6, T-4th in Sun Belt (1-1 conference).",
+     "tag": "new",
+     "title": "Won 105-60 vs. WVU Tech",
+     "body": "Marshall beat WVU Tech 105-60 at home (Wed, Dec 23). That puts them at 8-6, T-4th in Sun Belt (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. WVU Tech",
-     "body": "Game 14: vs. WVU Tech, Wed, Dec 23 at 7:00 PM ET, Cam Henderson Center.",
+     "title": "Up next: vs. South Alabama",
+     "body": "Game 15: vs. South Alabama (7-7), Thu, Dec 31 at 4:00 PM ET, Cam Henderson Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "new",
+     "kind": "article",
+     "title": "Herd Men’s Hoops Spreads Holiday Cheer with Wire-to-Wire Victory",
+     "body": "HUNTINGTON, W.Va. - Marshall Men's Basketball (8-6) handled business with a complete team victory over WVU Tech Wednesday evening, winning 105-60 at the Cam Henderson Center. The Herd never trailed in its final game before taking some time off with the holiday break.",
+     "sources": [
+      {
+       "name": "Marshall athletics",
+       "url": "https://herdzone.com/news/2026/12/23/mens-basketball-herd-mens-hoops-spreads-holiday-cheer-with-wire-to-wire-victory"
+      }
+     ],
+     "image": "https://herdzone.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/23/DSC00437.JPG",
+     "published": "2026-12-24T02:35:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -96,20 +110,6 @@
      ],
      "image": "https://herdzone.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/17/DSC09901.JPG",
      "published": "2026-12-17T18:40:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Marshall Men’s Basketball Tops Old Dominion to Start Conference Play With Win",
-     "body": "HUNTINGTON, W.Va. - Marshall Men's Basketball (7-5, 1-0 SBC) jumped out to an early 18-2 advantage and never looked back, defeating Old Dominion (8-4, 0-1 SBC) Wednesday night at the Cam Henderson Center, 88-75.",
-     "sources": [
-      {
-       "name": "Marshall athletics",
-       "url": "https://herdzone.com/news/2026/12/16/mens-basketball-marshall-mens-basketball-tops-old-dominion-to-start-conference-play-hot"
-      }
-     ],
-     "image": "https://herdzone.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/DSC09693.JPG",
-     "published": "2026-12-17T03:23:00Z"
     }
    ]
   }
@@ -354,8 +354,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 23",
-   "time": "7:00 PM ET",
-   "next": true
+   "result": "W",
+   "score": "105-60"
   },
   {
    "wk": "15",
@@ -364,7 +364,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
-   "time": "4:00 PM ET"
+   "time": "4:00 PM ET",
+   "next": true
   },
   {
    "wk": "16",
@@ -500,32 +501,67 @@
    "time": "9:00 PM ET"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "South Alabama Jaguars",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 4:00 PM ET · Cam Henderson Center"
+   ],
+   [
+    "Record",
+    "7-7 · T-9th in Sun Belt (0-2 conference)"
+   ],
+   [
+    "Last game",
+    "L 56-84 vs. Old Dominion"
+   ],
+   [
+    "Streak",
+    "L2"
+   ],
+   [
+    "Offense",
+    "73.6 points per game (253rd of 365)"
+   ],
+   [
+    "Defense",
+    "75.0 points allowed per game (245th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "79.8",
+   "v": "81.6",
    "k": "Points per game",
-   "rank": 136,
+   "rank": 109,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1037 points in 13 games"
+   "d": "1142 points in 14 games"
   },
   {
-   "v": "72.6",
+   "v": "71.7",
    "k": "Points allowed per game",
-   "rank": 190,
+   "rank": 174,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "944 allowed"
+   "d": "1004 allowed"
   },
   {
-   "v": "+93",
+   "v": "+138",
    "k": "Point differential",
-   "rank": 158,
+   "rank": 110,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],
