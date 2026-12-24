@@ -4,6 +4,7 @@ No teaser, image or summary is copied: the app shows the headline and the site's
 story on the site. Feeds that fail or go quiet are skipped, so a closed site just drops out.
 """
 import xml.etree.ElementTree as ET
+from headline_filter import is_news
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from urllib.request import Request, urlopen
@@ -45,6 +46,13 @@ NBA = {
     "UTA": ("SLC Dunk", "slcdunk.com"), "WAS": ("Bullets Forever", "bulletsforever.com"),
 }
 
+# College football teams whose own athletics site has no usable feed. Football stories only.
+NCAAF = {
+    "ND": ("One Foot Down", "onefootdown.com"), "BYU": ("Vanquish The Foe", "vanquishthefoe.com"),
+    "TEX": ("Burnt Orange Nation", "burntorangenation.com"), "IOWA": ("Black Heart Gold Pants", "blackheartgoldpants.com"),
+    "MIA": ("State of The U", "stateoftheu.com"),
+}
+
 ATOM = "{http://www.w3.org/2005/Atom}"
 UA = "SidelineBriefBot/1.0 (+https://fae-apps.github.io/sideline-brief-data/)"
 
@@ -64,7 +72,7 @@ def _when(text):
     return d.replace(tzinfo=timezone.utc) if d.tzinfo is None else d
 
 
-def fetch(site, now, days=7, limit=4, timeout=20):
+def fetch(site, now, days=7, limit=4, timeout=20, only=None):
     """[(title, link, when)] from the site's feed, newest first, from the last `days` days."""
     try:
         req = Request(f"https://www.{site}/rss/index.xml", headers={"User-Agent": UA})
@@ -83,30 +91,32 @@ def fetch(site, now, days=7, limit=4, timeout=20):
     for it in root.iter("item"):
         out.append(((it.findtext("title") or "").strip(), (it.findtext("link") or "").strip(), _when(it.findtext("pubDate"))))
     cutoff = now - timedelta(days=days)
+    if only:
+        out = [(t, l, w) for t, l, w in out if only in l.lower()]
     keep = [(t, l, w) for t, l, w in out
-            if t and l.startswith("https://") and site in l and w and w.astimezone(timezone.utc) >= cutoff]
+            if t and l.startswith("https://") and site in l and is_news(t, l) and w and w.astimezone(timezone.utc) >= cutoff]
     keep.sort(key=lambda x: x[2], reverse=True)
     return keep[:limit]
 
 
-def category(league_sites, abbr, now):
+def category(league_sites, abbr, now, only=None):
     """The "Around the team" briefing category, or None when the site has nothing recent. Never raises."""
     try:
-        return _category(league_sites, abbr, now)
+        return _category(league_sites, abbr, now, only)
     except Exception as e:  # a bad feed must never stop the briefing build
         print(f"warning: fan site for {abbr}: {e}")
         return None
 
 
-def _category(league_sites, abbr, now):
+def _category(league_sites, abbr, now, only=None):
     entry = league_sites.get(abbr)
     if not entry:
         return None
     name, site = entry
     items = []
-    for title, link, when in fetch(site, now):
+    for title, link, when in fetch(site, now, only=only):
         items.append({
-            "tag": "new" if now - when < timedelta(days=1) else "",
+            "tag": "",
             "kind": "link",
             "title": title,
             "body": f"From {name}, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",

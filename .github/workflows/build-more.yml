@@ -5,11 +5,14 @@ name: Build more leagues
 # Every 6 hours keeps college data well under the shared 1,000-call monthly free quota.
 on:
   schedule:
-    - cron: "41 */6 * * *"
+    # 10:41 UTC finishes before the 8 a.m. ET alert; 4:41 UTC picks up the evening's East Coast finals.
+    - cron: "41 4,10,16,22 * * *"
+    # NBA only (no monthly quota there), for late finals.
+    - cron: "11 3,6 * * *"
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["build_more.py", "college_sites.py", "fan_sites.py", ".github/workflows/build-more.yml"]
+    paths: ["build_more.py", "college_sites.py", "fan_sites.py", "headline_filter.py", ".github/workflows/build-more.yml"]
 
 permissions:
   contents: write
@@ -38,6 +41,7 @@ jobs:
         env:
           BDL_API_KEY: ${{ secrets.BDL_API_KEY }}
           CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
+          LEAGUES: ${{ github.event.schedule == '11 3,6 * * *' && 'NBA' || '' }}
         run: python build_more.py
       - name: Commit changed briefings
         run: |

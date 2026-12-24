@@ -20,6 +20,7 @@ Standard library only. MOCK_DIR=<dir> reads <dir>/<name>.json instead of calling
 """
 import html
 import fan_sites
+from headline_filter import is_news
 import json
 import os
 import re
@@ -290,7 +291,8 @@ def build_team(L, t, ranks, poll_name):
             "opponent": ranked(ok, L.name_of(nxt, o)),
             "opponentRecord": L.record_text(ok) if ok in L.teams else None,
             "home": nxt["home"] == t,
-            "kickoffISO": nxt["start"].strftime("%Y-%m-%dT%H:%M:%SZ") if nxt["start"] else None,
+            # No start time yet: the date alone would read as a midnight game and set off a reminder.
+            "kickoffISO": nxt["start"].strftime("%Y-%m-%dT%H:%M:%SZ") if nxt["start"] and not nxt["tbd"] else None,
             "dateLabel": date_label(nxt["start"]) if nxt["start"] else "TBD",
             "timeLabel": time_label(nxt["start"]) if nxt["start"] and not nxt["tbd"] else "TBD",
             "venue": nxt["venue"] or None,
@@ -400,6 +402,10 @@ def build_team(L, t, ranks, poll_name):
     team_news = news_items(L.news.get(t, []), team["short"]) if getattr(L, "news", None) else []
     if team_news:
         briefing.append({"category": "Team News", "items": team_news})
+    if L.code == "NCAAF" and not team_news and os.environ.get("SKIP_NEWS") != "1" and not MOCK:
+        around = fan_sites.category(fan_sites.NCAAF, team["abbr"], NOW, only="football")
+        if around:
+            briefing.append(around)
     if L.code == "NBA" and os.environ.get("SKIP_NEWS") != "1":
         around = fan_sites.category(fan_sites.NBA, team["abbr"], NOW)
         if around:
@@ -558,7 +564,7 @@ def story_image(it):
 
 def news_entry(title, link, when, teaser, image, site_name, source_name):
     when_txt = when.astimezone(ET_TZ).strftime("%a, %b %-d") if when else ""
-    item = {"tag": "new" if when and NOW - when < timedelta(hours=24) else "", "kind": "article", "title": title,
+    item = {"tag": "", "kind": "article", "title": title,
             "body": teaser or f"From the {site_name}{(' · ' + when_txt) if when_txt else ''}.",
             "sources": [{"name": source_name, "url": link}]}
     if image:
@@ -608,7 +614,7 @@ def news_items(headlines, team_name):
         window = timedelta(days=30)
     out, seen = [], set()
     for title, link, when, teaser, image in ordered:
-        if (when and NOW - when > window) or title in seen:
+        if (when and NOW - when > window) or title in seen or not is_news(title, link):
             continue
         seen.add(title)
         out.append(news_entry(title, link, when, teaser, image, f"{team_name} athletics site", f"{team_name} athletics"))
@@ -728,7 +734,9 @@ def latest_poll(weeks, prefer):
 
 
 def ncaaf(key, budget):
-    year = NOW.year if NOW.month >= 3 else NOW.year - 1
+    # The new season from July. Until then last season stays up, with this spring's headlines
+    # (from March the new season has no results, so every team would read 0-0).
+    year = NOW.year if NOW.month >= 7 else NOW.year - 1
     h = {"Authorization": f"Bearer {key}"}
     base = "https://api.collegefootballdata.com"
     if stale("cfb_teams", timedelta(days=7)):
@@ -841,8 +849,11 @@ def main():
         bdl = bdl or "mock"
         cfbd = cfbd or "mock"
     catalogs, failures = {}, []
+    only = {c for c in os.environ.get("LEAGUES", "").upper().split(",") if c}   # e.g. LEAGUES=NBA; empty = all
 
     def run(code, fn):
+        if only and code not in only:
+            return
         try:
             res = fn()
             if res and res[0]:

@@ -5,11 +5,13 @@ name: Build briefings
 # On game days, "Game-day briefings" (gameday.yml) also rebuilds NFL every 30 minutes.
 on:
   schedule:
-    - cron: "17 */3 * * *"
+    # 10:17 UTC is 5:17 a.m. ET (6:17 in summer): even when GitHub starts it late, it lands before the
+    # 8 a.m. morning alert.
+    - cron: "17 1,4,7,10,13,16,19,22 * * *"
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["build.py", "fan_sites.py", ".github/workflows/build.yml"]
+    paths: ["build.py", "fan_sites.py", "headline_filter.py", ".github/workflows/build.yml"]
 
 permissions:
   contents: write
@@ -27,6 +29,8 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+      - name: Check the headline filter
+        run: python headline_filter.py
       - name: Build all 32 team briefings
         run: python build.py
       - name: Commit changed briefings

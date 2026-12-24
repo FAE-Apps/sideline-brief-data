@@ -9,6 +9,7 @@ Standard library only, so the GitHub Actions job needs no installs.
 """
 import csv
 import fan_sites
+from headline_filter import is_news
 import io
 import html
 import json
@@ -23,7 +24,19 @@ from zoneinfo import ZoneInfo
 
 ET_TZ = ZoneInfo("America/New_York")
 NOW = datetime.now(timezone.utc)
+# NFL_NOW=2027-03-15T12:00:00 pretends it's that time (UTC), for testing the off-season.
+if os.environ.get("NFL_NOW"):
+    NOW = datetime.fromisoformat(os.environ["NFL_NOW"]).replace(tzinfo=timezone.utc)
 SEASON = NOW.year if NOW.month >= 3 else NOW.year - 1
+
+
+def newest_season(games, wanted):
+    """The wanted season, or the latest earlier one with games. From March until the schedule comes out in
+    May the new season has none, and the briefings must keep updating through free agency and the draft."""
+    seasons = {int(g["season"]) for g in games if g["season"].isdigit() and int(g["season"]) <= wanted}
+    return max(seasons) if seasons else wanted
+
+
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", "v1", "teams", "NFL")
 REL = "https://github.com/nflverse/nflverse-data/releases/download"
 UA = {"User-Agent": "SidelineBrief-data/1.0 (+https://github.com/FAE-Apps/sideline-brief-data)"}
@@ -305,7 +318,7 @@ def story_image(it):
 
 def news_entry(title, link, when, teaser, image, site_name, source_name):
     when_txt = when.astimezone(ET_TZ).strftime("%a, %b %-d") if when else ""
-    item = {"tag": "new" if when and NOW - when < timedelta(hours=24) else "", "kind": "article", "title": title,
+    item = {"tag": "", "kind": "article", "title": title,
             "body": teaser or f"From the {site_name}{(' · ' + when_txt) if when_txt else ''}.",
             "sources": [{"name": source_name, "url": link}]}
     if image:
@@ -410,7 +423,44 @@ def depth_chart(depth_rows, t):
             "source": {"name": "nflverse depth charts (CC BY 4.0)", "url": "https://github.com/nflverse/nflverse-data"}}
 
 
-def build_team(s, t, inj, pstats, tstats, headlines, week_rows=(), depth_rows=()):
+OFFICIAL = ("Out", "Doubtful", "Questionable")
+
+
+def report_rows(inj, t):
+    """(week, rows) of the team's newest injury report, without rest days and other non-injury entries."""
+    mine = [r for r in inj if code(r["team"]) == t]
+    if not mine:
+        return None, []
+    week = max(int(r["week"]) for r in mine)
+    rows = [r for r in mine if int(r["week"]) == week and "not injury related" not in
+            (r["report_primary_injury"] or r["practice_primary_injury"] or "").lower()]
+    return week, rows
+
+
+def report_is_final(s, inj, t, week):
+    """True once game designations are out. Until then only practice participation is known.
+    Someone can be ruled out early in the week, so "Out" alone isn't enough until 2 days before the game."""
+    g = next((g for g in s.team_games(t) if g["game_type"] == "REG" and int(g["week"]) == week), None)
+    if g is None:
+        g = next((g for g in s.team_games(t) if int(g["week"]) == week), None)
+    sides = {t} | ({g["home"], g["away"]} if g else set())
+    marks = {r["report_status"].strip() for r in inj if code(r["team"]) in sides and int(r["week"]) == week}
+    if marks & {"Doubtful", "Questionable"}:
+        return True
+    return "Out" in marks and bool(g and g["ko"] and g["ko"] - NOW < timedelta(hours=48))
+
+
+def practice_word(practice):
+    if "Did Not" in practice:
+        return "DNP"
+    if "Limited" in practice:
+        return "Limited"
+    if "Full" in practice:
+        return "Full"
+    return None
+
+
+def build_team(s, t, inj, pstats, tstats, headlines, week_rows=(), depth_rows=(), rosters=()):
     row = s.teams[t]
     nick, name = row["team_nick"], row["team_name"]
     games = s.team_games(t)
@@ -488,35 +538,48 @@ def build_team(s, t, inj, pstats, tstats, headlines, week_rows=(), depth_rows=()
             r["t"] = ti
         standings.append(r)
 
-    # Injuries: latest report week for this team
-    mine = [r for r in inj if code(r["team"]) == t]
-    injuries, inj_note, inj_week = [], None, None
-    if mine:
-        inj_week = max(int(r["week"]) for r in mine)
-        for r in mine:
-            if int(r["week"]) != inj_week:
-                continue
-            status = r["report_status"].strip()
-            practice = r["practice_status"].strip()
-            injury = r["report_primary_injury"] or r["practice_primary_injury"] or ""
-            if "not injury related" in injury.lower():
-                continue
-            if status in ("Out",):
-                cls = "out"
-            elif status in ("Doubtful", "Questionable"):
-                cls = "q"
-            elif "Did Not" in practice or "Limited" in practice:
-                cls, status = "q", status or practice.replace(" in Practice", "").replace(" Participation", "")
-            else:
-                continue
-            injuries.append({"player": r["full_name"], "pos": r["position"], "injury": injury or "Not listed",
-                             "status": status or "Listed", "cls": cls,
-                             "note": f"Week {inj_week} report" + (f" · practice: {practice}" if practice and status != practice else "")})
-        order = {"out": 0, "q": 1, "ir": 2, "ok": 3}
-        injuries.sort(key=lambda i: (order[i["cls"]], i["player"]))
-        inj_note = f"From the official Week {inj_week} injury report (via nflverse)."
-        if nxt and nxt["game_type"] == "REG" and int(nxt["week"]) > inj_week:
-            inj_note += f" The Week {nxt['week']} report starts with Wednesday's practice."
+    # Injuries. Only official designations (Out, Doubtful, Questionable) and injured reserve go in `injuries`.
+    # Practice participation isn't a game status, so it goes in `practiceReport` until designations are out.
+    inj_week, rows_now = report_rows(inj, t)
+    injuries, practice_report, inj_note = [], [], None
+    over = not nxt   # season finished: the last weekly report no longer means anything
+    played = inj_week is not None and any(g["done"] and int(g["week"]) == inj_week for g in games)
+    final = inj_week is not None and report_is_final(s, inj, t, inj_week)
+    if not over:
+        for r in rows_now:
+            status, practice = r["report_status"].strip(), r["practice_status"].strip()
+            injury = r["report_primary_injury"] or r["practice_primary_injury"] or "Not listed"
+            word = practice_word(practice)
+            if status in OFFICIAL:
+                injuries.append({"player": r["full_name"], "pos": r["position"], "injury": injury, "status": status,
+                                 "cls": "out" if status == "Out" else "q",
+                                 "note": f"Week {inj_week} report" + (f" · practice: {practice}" if practice else "")})
+            elif word and not final and not played:
+                practice_report.append({"player": r["full_name"], "pos": r["position"], "injury": injury, "status": word})
+        practice_report.sort(key=lambda p: ({"DNP": 0, "Limited": 1, "Full": 2}[p["status"]], p["player"]))
+    on_ir = [r for r in rosters if code(r["team"]) == t and r["status"] == "RES" and r["status_description_abbr"] in ("R01", "R48")]
+    last_injury = {}
+    for r in sorted((r for r in inj if code(r["team"]) == t), key=lambda r: int(r["week"])):
+        what = r["report_primary_injury"] or r["practice_primary_injury"]
+        if what and "not injury related" not in what.lower():
+            last_injury[r["gsis_id"]] = what
+    ir_names = {r["full_name"] for r in on_ir}
+    injuries = [i for i in injuries if i["player"] not in ir_names]
+    practice_report = [p for p in practice_report if p["player"] not in ir_names]
+    for r in on_ir:
+        injuries.append({"player": r["full_name"], "pos": r["position"], "injury": last_injury.get(r["gsis_id"], "Injury not listed"),
+                         "status": "IR", "cls": "ir", "note": "Injured reserve"})
+    order = {"out": 0, "q": 1, "ir": 2}
+    injuries.sort(key=lambda i: (order[i["cls"]], i["player"]))
+    if inj_week and not over:
+        inj_note = f"Out, doubtful and questionable are from the official Week {inj_week} injury report"
+        inj_note += " and injured reserve from team rosters (via nflverse)."
+        if nxt["game_type"] == "REG" and int(nxt["week"]) > inj_week:
+            inj_note += f" The Week {nxt['week']} report isn't in yet."
+        elif practice_report:
+            inj_note += " Game statuses aren't out yet, so practice participation is listed separately."
+    elif on_ir:
+        inj_note = "Injured reserve from team rosters (via nflverse)."
 
     # Team stats with league ranks
     pf, pa, gp = s.points()
@@ -592,11 +655,17 @@ def build_team(s, t, inj, pstats, tstats, headlines, week_rows=(), depth_rows=()
             rk2, _ = rank({x: pa[x] / gp[x] for x in gp if gp[x]}, o, True)
             facts.append(["Offense", f"{pf[o] / gp[o]:.1f} points per game ({ordinal(rk1)} of 32)"])
             facts.append(["Defense", f"{pa[o] / gp[o]:.1f} points allowed per game ({ordinal(rk2)} of 32)"])
-        oinj = [r for r in inj if code(r["team"]) == o]
-        if oinj:
-            wk = max(int(r["week"]) for r in oinj)
-            outs = [r["full_name"] for r in oinj if int(r["week"]) == wk and r["report_status"] == "Out"]
-            facts.append(["Injuries", f"Week {wk}: {len(outs)} ruled out" + (f" ({', '.join(outs[:3])}{'…' if len(outs) > 3 else ''})" if outs else "")])
+        owk, orows = report_rows(inj, o)
+        if owk and nxt["game_type"] == "REG" and owk == int(nxt["week"]):
+            outs = [r["full_name"] for r in orows if r["report_status"].strip() == "Out"]
+            if report_is_final(s, inj, o, owk):
+                facts.append(["Injuries", f"Week {owk}: {len(outs)} ruled out" + (f" ({', '.join(outs[:3])}{'…' if len(outs) > 3 else ''})" if outs else "")])
+            elif outs:
+                facts.append(["Injuries", f"Week {owk}: {', '.join(outs[:3])} out so far, other statuses pending"])
+            else:
+                facts.append(["Injuries", f"Week {owk}: game statuses pending"])
+        elif owk:
+            facts.append(["Injuries", f"{week_label(nxt)} report isn't in yet"])
         scouting = {"title": orow["team_name"], "facts": facts, "keys": [],
                     "sources": [NFLVERSE, {"name": f"{orow['team_name']} official site", "url": f"https://www.{SITES[o]}"}]}
 
@@ -623,23 +692,31 @@ def build_team(s, t, inj, pstats, tstats, headlines, week_rows=(), depth_rows=()
         body = (f"{week_label(nxt)}: {'vs.' if nxt['home'] == t else 'at'} the {s.teams[o]['team_name']} "
                 f"({s.record_text(o)}), {next_game['dateLabel']} at {next_game['timeLabel']}"
                 f"{', ' + nxt['stadium'] if nxt['stadium'] else ''}.")
-        if next_game["line"]:
-            body += f" Line: {next_game['line']}."
         game_items.append({"tag": "", "title": f"Up next: {'vs.' if nxt['home'] == t else 'at'} {s.teams[o]['team_nick']}",
                            "body": body, "sources": [NFLVERSE]})
     if game_items:
         briefing.append({"category": "Games", "items": game_items})
-    if injuries:
-        outs = [i for i in injuries if i["cls"] == "out"]
-        qs = [i for i in injuries if i["cls"] == "q"]
+    # Counts only: the names are in the injury report itself, which has its own section in the app.
+    outs = [i for i in injuries if i["cls"] == "out"]
+    qs = [i for i in injuries if i["cls"] == "q"]
+    ir_count = sum(1 for i in injuries if i["cls"] == "ir")
+    if not over and (outs or qs or practice_report):
         parts = []
-        if outs:
-            parts.append(f"Out: {', '.join(i['player'] + ' (' + i['pos'] + ')' for i in outs[:6])}{'…' if len(outs) > 6 else ''}.")
-        if qs:
-            parts.append(f"Questionable or limited: {', '.join(i['player'] + ' (' + i['pos'] + ')' for i in qs[:6])}{'…' if len(qs) > 6 else ''}.")
+        if final and not played:
+            parts.append(f"{len(outs)} out and {len(qs)} questionable or doubtful for {week_label(nxt)}.")
+        else:
+            if outs or qs:
+                parts.append(f"{len(outs)} out and {len(qs)} questionable or doubtful on the Week {inj_week} report.")
+            dnp = sum(1 for p in practice_report if p["status"] == "DNP")
+            lim = sum(1 for p in practice_report if p["status"] == "Limited")
+            if dnp or lim:
+                parts.append(f"In practice, {dnp} didn't take part and {lim} {'was' if lim == 1 else 'were'} limited. Game statuses aren't out yet.")
+        if ir_count:
+            parts.append(f"{ir_count} on injured reserve.")
+        label = "injury report" if (outs or qs or not practice_report) else "practice report"
         briefing.append({"category": "Injuries", "items": [{
-            "tag": "out" if outs else "q", "tagText": f"{len(outs)} OUT" if outs else f"{len(qs)} Q",
-            "title": f"Week {inj_week} injury report", "body": " ".join(parts), "sources": [NFLVERSE]}]})
+            "tag": "out" if outs else ("q" if qs else ""), "tagText": f"{len(outs)} OUT" if outs else (f"{len(qs)} Q" if qs else "Practice"),
+            "title": f"Week {inj_week} {label}", "body": " ".join(parts), "sources": [NFLVERSE]}]})
     news = []
     seen_titles = set()
     # Newest first (some team feeds list old stories at the top). Last 7 days; if a team's site has
@@ -652,7 +729,7 @@ def build_team(s, t, inj, pstats, tstats, headlines, week_rows=(), depth_rows=()
     for title, link, when, teaser, image in ordered:
         if when and NOW - when > window:
             continue
-        if title in seen_titles:
+        if title in seen_titles or not is_news(title, link):
             continue
         seen_titles.add(title)
         news.append(news_entry(title, link, when, teaser, image, f"{name} official site", f"{name} official site"))
@@ -680,6 +757,7 @@ def build_team(s, t, inj, pstats, tstats, headlines, week_rows=(), depth_rows=()
         "briefing": briefing,
         "injuries": injuries,
         "injuryNote": inj_note,
+        "practiceReport": practice_report,
         "standings": standings,
         "playoffRace": s.playoff_race(t),
         "depthChart": depth_chart(depth_rows, t),
@@ -688,13 +766,16 @@ def build_team(s, t, inj, pstats, tstats, headlines, week_rows=(), depth_rows=()
         "teamStats": team_stats,
         "playerStats": player_stats,
         "statsNote": f"Regular season stats and ranks through Week {weeks_done}." if weeks_done else None,
-        "sources": [NFLVERSE, team_src,
-                    {"name": "Pro Football Reference", "url": "https://www.pro-football-reference.com"}],
+        "sources": [NFLVERSE, team_src],
     }
 
 
 def main():
+    global SEASON
     games = csv_rows(f"{REL}/schedules/games.csv")
+    wanted, SEASON = SEASON, newest_season(games, SEASON)
+    if SEASON != wanted:
+        print(f"no {wanted} games yet: using {SEASON}")
     teams_rows = csv_rows(f"{REL}/teams/teams_colors_logos.csv")
     teams = {}
     for r in teams_rows:
@@ -714,6 +795,7 @@ def main():
     pstats = optional(f"{REL}/stats_player/stats_player_reg_{SEASON}.csv")
     tstats = optional(f"{REL}/stats_team/stats_team_reg_{SEASON}.csv")
     week_rows = optional(f"{REL}/stats_player/stats_player_week_{SEASON}.csv")
+    rosters = optional(f"{REL}/rosters/roster_{SEASON}.csv")
     try:
         depth_rows = latest_depth_rows(f"{REL}/depth_charts/depth_charts_{SEASON}.csv")
     except Exception as e:
@@ -728,11 +810,20 @@ def main():
     for t in sorted(teams):
         heads, feed = ([], None) if skip_news else fetch_headlines(t)
         feeds[t] = feed
-        doc = build_team(s, t, inj, pstats, tstats, heads, week_rows, depth_rows)
+        doc = build_team(s, t, inj, pstats, tstats, heads, week_rows, depth_rows, rosters)
         d = os.path.join(OUT, t)
         os.makedirs(d, exist_ok=True)
-        new = json.dumps(doc, ensure_ascii=False, indent=1)
         path = os.path.join(d, "briefing.json")
+        if not inj and os.path.exists(path):
+            # The injury file didn't download: keep the last good report instead of showing nobody hurt.
+            try:
+                last_good = json.load(open(path))
+                for k in ("injuries", "injuryNote", "practiceReport"):
+                    if k in last_good:
+                        doc[k] = last_good[k]
+            except ValueError:
+                pass
+        new = json.dumps(doc, ensure_ascii=False, indent=1)
         # Keep the old file (and its "updated" time) when nothing but the timestamp changed.
         if os.path.exists(path):
             old = json.load(open(path))

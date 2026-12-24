@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-24",
   "links": {
     "help": "https://fae-apps.github.io/sideline-brief-data/help.html",
     "privacy": "https://fae-apps.github.io/sideline-brief-data/privacy.html",
     "terms": "https://fae-apps.github.io/sideline-brief-data/terms.html"
   },
   "supportEmail": "mike@formeragencyexecs.com",
-  "shareURL": "https://apps.apple.com/app/id6839339736",
+  "shareURL": "https://apps.apple.com/app/apple-store/id6839339736?pt=129312181&ct=share&mt=8",
   "notifications": {
     "morningBriefHour": 8,
     "kickoffLeadMinutes": 60
@@ -61,11 +61,6 @@
   ],
   "tips": [
     {
-      "id": "playoff-race",
-      "title": "Follow the playoff race",
-      "message": "Add your division rivals to see every result that moves your seed. Free covers one team; Pro follows as many as you like."
-    },
-    {
       "id": "new-since",
       "title": "See what changed",
       "message": "When something is new or updated since your last visit, a line appears under the headline. Tap Show to see only those items."
@@ -73,7 +68,7 @@
     {
       "id": "matchup",
       "title": "Tap the game card",
-      "message": "Open the matchup preview for TV, venue, scouting and keys to the game."
+      "message": "Open the matchup preview for the time, the venue and a scouting report on the opponent."
     },
     {
       "id": "sources",
@@ -131,7 +126,9 @@
     "everyoneGetsPro": false,
     "gateBrief": true,
     "freeBriefsPerWeek": 1,
-    "freeSections": [],
+    "freeSections": [
+      "briefing"
+    ],
     "gameDayIsPro": true
   },
   "appStoreURL": "https://apps.apple.com/app/id6839339736",
@@ -4945,8 +4942,8 @@
     "features": [
       {
         "id": "fullBrief",
-        "title": "The full daily brief",
-        "line": "Stats and scouting, plus story summaries and the in-app reader where your team publishes news. NFL teams add the injury report."
+        "title": "Injuries, stats and scouting",
+        "line": "The injury report for NFL teams, stats with league ranks, and a scouting report on every opponent."
       },
       {
         "id": "gameDay",
@@ -4964,22 +4961,22 @@
         "line": "Know how the game ended. NFL teams also get injury alerts."
       }
     ],
-    "freeLine": "Next game, scores, standings and schedule stay free.",
+    "freeLine": "Your daily story brief, next game, scores and standings stay free.",
     "onboardingLine": "Try everything free for a week.",
     "preselect": "yearly",
     "featuresV11": [
       {
         "id": "fullBrief",
-        "title": "The full daily brief",
-        "line": "Story summaries, the in-app reader, the injury report, game leaders, stats and scouting.",
+        "title": "Injury report, stats and scouting",
+        "line": "Who's out and who's on injured reserve, stats with league ranks, and a report on every opponent.",
         "leagues": [
           "NFL"
         ]
       },
       {
         "id": "fullBrief",
-        "title": "The full daily brief",
-        "line": "Story summaries and the in-app reader where your school publishes news, plus stats and scouting.",
+        "title": "Stats and scouting",
+        "line": "Team stats with ranks, and a scouting report on every opponent.",
         "leagues": [
           "NCAAF",
           "NCAAB"
@@ -4987,8 +4984,8 @@
       },
       {
         "id": "fullBrief",
-        "title": "The full daily brief",
-        "line": "Team stats and scouting for every opponent, in one place.",
+        "title": "Stats and scouting",
+        "line": "Team stats with ranks, and a scouting report on every opponent.",
         "leagues": [
           "NBA"
         ]
@@ -5022,7 +5019,7 @@
         ]
       }
     ],
-    "teamHeadline": "Your daily brief on {team}.",
+    "teamHeadline": "Go deeper on {team}.",
     "showsPreview": true
   },
   "home": {
@@ -5045,8 +5042,8 @@
     }
   },
   "review": {
-    "minDays": 4,
-    "afterWinOnly": true,
+    "minDays": 2,
+    "afterWinOnly": false,
     "maxPrompts": 3,
     "spacingDays": 30,
     "afterPurchase": true,
@@ -5055,7 +5052,7 @@
   "faqV1": [
     {
       "q": "Where does the briefing come from?",
-      "a": "Each team's briefing is built automatically from free public sources, and every item links to where it came from. NFL: nflverse game, injury and stats data (CC BY 4.0) and the team's official news feed, about every 3 hours. NBA: scores and schedules from BALLDONTLIE. NFL and NBA teams also get free headlines from a fan site in the SB Nation network (not affiliated with the team); tap one to read it on that site. NFL game leaders and depth charts come from nflverse; the depth chart is the team's listed one and doesn't show injuries. College football and basketball: CollegeFootballData.com and CollegeBasketballData.com, plus headlines from each school's official athletics site. NBA and college briefings refresh about every 6 hours."
+      "a": "Each team's briefing is built automatically from free public sources, and every item links to where it came from. NFL: nflverse game, injury, roster and stats data (CC BY 4.0) and the team's official news feed, about every 3 hours. NBA: scores and schedules from BALLDONTLIE. NFL and NBA teams also get free headlines from a fan site in the SB Nation network (not affiliated with the team); tap one to read it on that site. NFL game leaders and depth charts come from nflverse; the depth chart is the team's listed one and doesn't show injuries. College football and basketball: CollegeFootballData.com and CollegeBasketballData.com, plus headlines from each school's official athletics site. A few college football teams whose school has no news feed get headlines from an SB Nation fan site instead. NBA and college briefings refresh about every 6 hours."
     },
     {
       "q": "How fresh is it?",
@@ -5075,11 +5072,15 @@
     },
     {
       "q": "What are the widgets and the Lock Screen game day?",
-      "a": "Add the Sideline Brief widget from your Home Screen or Lock Screen to see your team's next game and today's headlines. On game day, tap Follow on Lock Screen (Pro) to get a live countdown on your Lock Screen and in the Dynamic Island, then the final."
+      "a": "Add the Sideline Brief widget from your Home Screen or Lock Screen to see your team's next game and today's headlines. On game day, tap Follow on Lock Screen (Pro) to get a countdown on your Lock Screen and in the Dynamic Island, then the final score when your phone next updates. It doesn't show the score during the game."
+    },
+    {
+      "q": "What do the injury statuses mean?",
+      "a": "NFL teams only. Out, doubtful and questionable are official game statuses, usually set two days before a game. Until then the brief says how many players missed or were limited in practice, which isn't a game status. IR means injured reserve, from team rosters."
     },
     {
       "q": "What's in Pro, and what does it cost?",
-      "a": "Pro adds the full daily brief (stats and scouting, plus story summaries and the in-app reader where your team publishes news, and the injury report for NFL teams), game day on your Lock Screen, as many teams as you like, and final-score alerts (plus injury alerts for NFL teams). It's $2.99 a month or $19.99 a year in the US (local prices vary). Eligible new subscribers get a 1-week free trial: you can cancel anytime in Settings at least 24 hours before it ends, and if notifications are on we'll remind you 2 days before. The next game, scores, standings and schedule stay free, and free users get one full brief a week."
+      "a": "Pro adds the injury report for NFL teams, stats with league ranks, a scouting report on every opponent, game day on your Lock Screen, as many teams as you like, and final-score alerts (plus injury alerts for NFL teams). It's $2.99 a month or $19.99 a year in the US (local prices vary). Eligible new subscribers get a 1-week free trial: you can cancel anytime in Settings at least 24 hours before it ends, and if notifications are on we'll remind you 2 days before. Your daily story brief, the next game, scores, standings and schedule stay free, and free users can open the injury report, stats and scouting one day a week."
     },
     {
       "q": "How do I cancel or restore Pro?",
