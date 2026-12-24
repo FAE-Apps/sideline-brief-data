@@ -9,7 +9,7 @@ Standard library only, so the GitHub Actions job needs no installs.
 """
 import csv
 import fan_sites
-from headline_filter import is_news
+from headline_filter import is_news, keep_last_news
 import io
 import html
 import json
@@ -523,6 +523,7 @@ def build_team(s, t, inj, pstats, tstats, headlines, week_rows=(), depth_rows=()
         else:
             if g["gametime"] and g["ko"]:
                 e["time"] = time_label(g["ko"])
+                e["startISO"] = g["ko"].strftime("%Y-%m-%dT%H:%M:%SZ")   # app 1.2+ shows it in local time
             if g is nxt:
                 e["next"] = True
         sched.append(e)
@@ -814,6 +815,11 @@ def main():
         d = os.path.join(OUT, t)
         os.makedirs(d, exist_ok=True)
         path = os.path.join(d, "briefing.json")
+        if not skip_news and os.path.exists(path):
+            try:
+                keep_last_news(doc, json.load(open(path)), NOW)
+            except ValueError:
+                pass
         if not inj and os.path.exists(path):
             # The injury file didn't download: keep the last good report instead of showing nobody hurt.
             try:

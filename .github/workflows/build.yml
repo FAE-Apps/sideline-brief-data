@@ -39,5 +39,16 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
-          git commit -m "Update briefings $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push
+          git commit -q -m "Update briefings $(date -u +%Y-%m-%dT%H:%MZ)"
+          # The game-day job may have pushed meanwhile. The files are generated, so don't merge:
+          # start from its commit and build again.
+          for i in 1 2 3; do
+            if git push -q origin HEAD:main; then exit 0; fi
+            sleep 5
+            git fetch -q --depth=1 origin main && git reset -q --hard origin/main
+            python build.py
+            git add docs
+            if git diff --cached --quiet; then echo "Already up to date"; exit 0; fi
+            git commit -q -m "Update briefings $(date -u +%Y-%m-%dT%H:%MZ)"
+          done
+          echo "::error::push failed 3 times"; exit 1

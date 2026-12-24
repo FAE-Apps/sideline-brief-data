@@ -20,7 +20,7 @@ Standard library only. MOCK_DIR=<dir> reads <dir>/<name>.json instead of calling
 """
 import html
 import fan_sites
-from headline_filter import is_news
+from headline_filter import is_news, keep_last_news
 import json
 import os
 import re
@@ -319,6 +319,7 @@ def build_team(L, t, ranks, poll_name):
         else:
             if g["start"] and not g["tbd"]:
                 e["time"] = time_label(g["start"])
+                e["startISO"] = g["start"].strftime("%Y-%m-%dT%H:%M:%SZ")   # app 1.2+ shows it in local time
             if g is nxt:
                 e["next"] = True
         sched.append(e)
@@ -447,10 +448,17 @@ def write_league(L, ranks, poll_name):
         d = os.path.join(out, L.teams[t]["abbr"])
         os.makedirs(d, exist_ok=True)
         path = os.path.join(d, "briefing.json")
-        new = json.dumps(doc, ensure_ascii=False, indent=1)
+        old = None
         if os.path.exists(path):
             try:
-                if strip(json.load(open(path))) == strip(json.loads(new)):
+                old = json.load(open(path))
+                keep_last_news(doc, old, NOW)
+            except ValueError:
+                pass
+        new = json.dumps(doc, ensure_ascii=False, indent=1)
+        if old:
+            try:
+                if strip(old) == strip(json.loads(new)):
                     built += 1
                     continue
             except ValueError:

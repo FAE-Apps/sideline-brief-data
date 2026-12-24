@@ -3,6 +3,7 @@
 No teaser, image or summary is copied: the app shows the headline and the site's name and opens the
 story on the site. Feeds that fail or go quiet are skipped, so a closed site just drops out.
 """
+import html
 import xml.etree.ElementTree as ET
 from headline_filter import is_news
 from datetime import datetime, timedelta, timezone
@@ -118,7 +119,7 @@ def _category(league_sites, abbr, now, only=None):
         items.append({
             "tag": "",
             "kind": "link",
-            "title": title,
+            "title": html.unescape(title),
             "body": f"From {name}, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
             "sources": [{"name": name, "url": link}],
             "published": when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
