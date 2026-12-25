@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-25T17:17:14Z",
- "updatedLabel": "Fri, Dec 25, 2026 · 12:17 PM ET",
+ "updated": "2026-12-25T23:11:49Z",
+ "updatedLabel": "Fri, Dec 25, 2026 · 6:11 PM ET",
  "team": {
   "abbr": "SAS",
   "name": "San Antonio Spurs",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "26-7",
+ "record": "27-7",
  "divisionPlace": "1st in the Western Conference",
- "streak": "W3",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 34",
-  "opponent": "Knicks",
-  "opponentRecord": "15-15",
-  "home": false,
-  "kickoffISO": "2026-12-25T17:00:00Z",
-  "dateLabel": "Fri, Dec 25",
-  "timeLabel": "12:00 PM ET",
+  "week": "Game 35",
+  "opponent": "Hawks",
+  "opponentRecord": "18-11",
+  "home": true,
+  "kickoffISO": "2026-12-28T00:00:00Z",
+  "dateLabel": "Sun, Dec 27",
+  "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 94-90 at Nets",
-     "body": "The Spurs beat the Nets 94-90 on the road (Wed, Dec 23). They are 26-7, 1st in the Western Conference.",
+     "title": "Won 93-91 at Knicks",
+     "body": "The Spurs beat the Knicks 93-91 on the road (Fri, Dec 25). They are 27-7, 1st in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Knicks",
-     "body": "Game 34: at the Knicks (15-15), Fri, Dec 25 at 12:00 PM ET.",
+     "title": "Up next: vs. Hawks",
+     "body": "Game 35: vs. the Hawks (18-11), Sun, Dec 27 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "San Antonio vs. New York, Final Score:  Spurs gut out statement win over Knicks, 93-91",
+     "body": "From Pounding The Rock, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Pounding The Rock",
+       "url": "https://www.poundingtherock.com/game-recaps/112519/san-antonio-vs-new-york-final-score-spurs-gut-out-statement-win-over-knicks-93-91"
+      }
+     ],
+     "published": "2026-12-25T19:58:39Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-25T08:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Trade season is here, but don’t expect the Spurs to be very active",
-     "body": "From Pounding The Rock, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Pounding The Rock",
-       "url": "https://www.poundingtherock.com/spurs-analysis/112668/trade-season-is-here-but-dont-expect-the-spurs-to-be-very-active"
-      }
-     ],
-     "published": "2026-12-25T01:34:31Z"
     }
    ]
   }
@@ -116,7 +116,7 @@
   {
    "team": "San Antonio Spurs",
    "abbr": "SAS",
-   "w": 26,
+   "w": 27,
    "l": 7,
    "me": true
   },
@@ -557,9 +557,8 @@
    "label": "Gm 34",
    "labelSpoken": "Game 34",
    "date": "Fri, Dec 25",
-   "time": "12:00 PM ET",
-   "startISO": "2026-12-25T17:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "93-91"
   },
   {
    "wk": "35",
@@ -569,7 +568,8 @@
    "labelSpoken": "Game 35",
    "date": "Sun, Dec 27",
    "time": "7:00 PM ET",
-   "startISO": "2026-12-28T00:00:00Z"
+   "startISO": "2026-12-28T00:00:00Z",
+   "next": true
   },
   {
    "wk": "36",
@@ -1053,31 +1053,31 @@
   }
  ],
  "scouting": {
-  "title": "New York Knicks",
+  "title": "Atlanta Hawks",
   "facts": [
    [
     "Game",
-    "Fri, Dec 25 · 12:00 PM ET"
+    "Sun, Dec 27 · 7:00 PM ET"
    ],
    [
     "Record",
-    "15-15 · 7th in the Eastern Conference"
+    "18-11 · 4th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 114-127 vs. Jazz"
+    "W 129-102 vs. Pistons"
    ],
    [
     "Streak",
-    "L3"
+    "W1"
    ],
    [
     "Offense",
-    "109.2 points per game (25th of 30)"
+    "114.2 points per game (10th of 30)"
    ],
    [
     "Defense",
-    "107.3 points allowed per game (3rd of 30)"
+    "111.4 points allowed per game (12th of 30)"
    ]
   ],
   "keys": [],
@@ -1090,27 +1090,27 @@
  },
  "teamStats": [
   {
-   "v": "114.6",
+   "v": "114.0",
    "k": "Points per game",
-   "rank": 9,
+   "rank": 11,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3782 points in 33 games"
+   "d": "3875 points in 34 games"
   },
   {
-   "v": "105.3",
+   "v": "104.9",
    "k": "Points allowed per game",
    "rank": 2,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3475 allowed"
+   "d": "3566 allowed"
   },
   {
-   "v": "+307",
+   "v": "+309",
    "k": "Point differential",
-   "rank": 1,
+   "rank": 2,
    "of": 30,
    "tie": false,
    "lowIsGood": false

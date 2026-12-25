@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-25T17:17:14Z",
- "updatedLabel": "Fri, Dec 25, 2026 · 12:17 PM ET",
+ "updated": "2026-12-25T23:11:49Z",
+ "updatedLabel": "Fri, Dec 25, 2026 · 6:11 PM ET",
  "team": {
   "abbr": "NYK",
   "name": "New York Knicks",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "15-15",
+ "record": "15-16",
  "divisionPlace": "7th in the Eastern Conference",
- "streak": "L3",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 31",
-  "opponent": "Spurs",
-  "opponentRecord": "26-7",
+  "week": "Game 32",
+  "opponent": "Nets",
+  "opponentRecord": "11-19",
   "home": true,
-  "kickoffISO": "2026-12-25T17:00:00Z",
-  "dateLabel": "Fri, Dec 25",
-  "timeLabel": "12:00 PM ET",
+  "kickoffISO": "2026-12-27T23:00:00Z",
+  "dateLabel": "Sun, Dec 27",
+  "timeLabel": "6:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 127-114 vs. Jazz",
-     "body": "The Knicks lost to the Jazz 127-114 at home (Wed, Dec 23). They are 15-15, 7th in the Eastern Conference.",
+     "title": "Lost 93-91 vs. Spurs",
+     "body": "The Knicks lost to the Spurs 93-91 at home (Fri, Dec 25). They are 15-16, 7th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Spurs",
-     "body": "Game 31: vs. the Spurs (26-7), Fri, Dec 25 at 12:00 PM ET.",
+     "title": "Up next: vs. Nets",
+     "body": "Game 32: vs. the Nets (11-19), Sun, Dec 27 at 6:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Spurs 93, Knicks 91: “Wemby had more FT attempts than the Knicks….”",
+     "body": "From Posting and Toasting, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Posting and Toasting",
+       "url": "https://www.postingandtoasting.com/knicks-scores-results/92767/spurs-93-knicks-91-wemby-had-more-ft-attempts-than-the-knicks"
+      }
+     ],
+     "published": "2026-12-25T20:08:28Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-25T11:45:17Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "BREAKING: Karl-Anthony Towns gets an extension for Christmas",
-     "body": "From Posting and Toasting, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Posting and Toasting",
-       "url": "https://www.postingandtoasting.com/knicks-news/92737/breaking-karl-anthony-towns-gets-an-extension-for-christmas"
-      }
-     ],
-     "published": "2026-12-25T00:09:13Z"
     }
    ]
   }
@@ -116,7 +116,7 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 23,
+   "w": 24,
    "l": 8,
    "me": false
   },
@@ -124,7 +124,7 @@
    "team": "Miami Heat",
    "abbr": "MIA",
    "w": 20,
-   "l": 10,
+   "l": 11,
    "me": false
   },
   {
@@ -159,7 +159,7 @@
    "team": "New York Knicks",
    "abbr": "NYK",
    "w": 15,
-   "l": 15,
+   "l": 16,
    "me": true
   },
   {
@@ -527,9 +527,8 @@
    "label": "Gm 31",
    "labelSpoken": "Game 31",
    "date": "Fri, Dec 25",
-   "time": "12:00 PM ET",
-   "startISO": "2026-12-25T17:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "91-93"
   },
   {
    "wk": "32",
@@ -539,7 +538,8 @@
    "labelSpoken": "Game 32",
    "date": "Sun, Dec 27",
    "time": "6:00 PM ET",
-   "startISO": "2026-12-27T23:00:00Z"
+   "startISO": "2026-12-27T23:00:00Z",
+   "next": true
   },
   {
    "wk": "33",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "San Antonio Spurs",
+  "title": "Brooklyn Nets",
   "facts": [
    [
     "Game",
-    "Fri, Dec 25 · 12:00 PM ET"
+    "Sun, Dec 27 · 6:00 PM ET"
    ],
    [
     "Record",
-    "26-7 · 1st in the Western Conference"
+    "11-19 · 13th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 94-90 at Nets"
+    "L 90-94 vs. Spurs"
    ],
    [
     "Streak",
-    "W3"
+    "L1"
    ],
    [
     "Offense",
-    "114.6 points per game (9th of 30)"
+    "109.8 points per game (23rd of 30)"
    ],
    [
     "Defense",
-    "105.3 points allowed per game (2nd of 30)"
+    "114.2 points allowed per game (20th of 30)"
    ]
   ],
   "keys": [],
@@ -1080,25 +1080,25 @@
  },
  "teamStats": [
   {
-   "v": "109.2",
+   "v": "108.6",
    "k": "Points per game",
-   "rank": 25,
+   "rank": 27,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3276 points in 30 games"
+   "d": "3367 points in 31 games"
   },
   {
-   "v": "107.3",
+   "v": "106.8",
    "k": "Points allowed per game",
    "rank": 3,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3218 allowed"
+   "d": "3311 allowed"
   },
   {
-   "v": "+58",
+   "v": "+56",
    "k": "Point differential",
    "rank": 12,
    "of": 30,

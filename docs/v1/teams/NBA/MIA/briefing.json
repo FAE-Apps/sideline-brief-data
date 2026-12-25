@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-24T17:36:34Z",
- "updatedLabel": "Thu, Dec 24, 2026 · 12:36 PM ET",
+ "updated": "2026-12-25T23:11:49Z",
+ "updatedLabel": "Fri, Dec 25, 2026 · 6:11 PM ET",
  "team": {
   "abbr": "MIA",
   "name": "Miami Heat",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "20-10",
+ "record": "20-11",
  "divisionPlace": "2nd in the Eastern Conference",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 31",
-  "opponent": "Celtics",
-  "opponentRecord": "23-8",
-  "home": false,
-  "kickoffISO": "2026-12-25T19:30:00Z",
-  "dateLabel": "Fri, Dec 25",
-  "timeLabel": "2:30 PM ET",
+  "week": "Game 32",
+  "opponent": "Hornets",
+  "opponentRecord": "11-18",
+  "home": true,
+  "kickoffISO": "2026-12-27T23:00:00Z",
+  "dateLabel": "Sun, Dec 27",
+  "timeLabel": "6:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 143-110 vs. Bulls",
-     "body": "The Heat lost to the Bulls 143-110 at home (Wed, Dec 23). They are 20-10, 2nd in the Eastern Conference.",
+     "title": "Lost 131-85 at Celtics",
+     "body": "The Heat lost to the Celtics 131-85 on the road (Fri, Dec 25). They are 20-11, 2nd in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Celtics",
-     "body": "Game 31: at the Celtics (23-8), Fri, Dec 25 at 2:30 PM ET.",
+     "title": "Up next: vs. Hornets",
+     "body": "Game 32: vs. the Hornets (11-18), Sun, Dec 27 at 6:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -59,7 +59,7 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 23,
+   "w": 24,
    "l": 8,
    "me": false
   },
@@ -67,7 +67,7 @@
    "team": "Miami Heat",
    "abbr": "MIA",
    "w": 20,
-   "l": 10,
+   "l": 11,
    "me": true
   },
   {
@@ -102,7 +102,7 @@
    "team": "New York Knicks",
    "abbr": "NYK",
    "w": 15,
-   "l": 15,
+   "l": 16,
    "me": false
   },
   {
@@ -470,9 +470,8 @@
    "label": "Gm 31",
    "labelSpoken": "Game 31",
    "date": "Fri, Dec 25",
-   "time": "2:30 PM ET",
-   "startISO": "2026-12-25T19:30:00Z",
-   "next": true
+   "result": "L",
+   "score": "85-131"
   },
   {
    "wk": "32",
@@ -482,7 +481,8 @@
    "labelSpoken": "Game 32",
    "date": "Sun, Dec 27",
    "time": "6:00 PM ET",
-   "startISO": "2026-12-27T23:00:00Z"
+   "startISO": "2026-12-27T23:00:00Z",
+   "next": true
   },
   {
    "wk": "33",
@@ -986,31 +986,31 @@
   }
  ],
  "scouting": {
-  "title": "Boston Celtics",
+  "title": "Charlotte Hornets",
   "facts": [
    [
     "Game",
-    "Fri, Dec 25 · 2:30 PM ET"
+    "Sun, Dec 27 · 6:00 PM ET"
    ],
    [
     "Record",
-    "23-8 · 1st in the Eastern Conference"
+    "11-18 · 12th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 107-104 vs. Trail Blazers"
+    "W 129-114 at Magic"
    ],
    [
     "Streak",
-    "W11"
+    "W2"
    ],
    [
     "Offense",
-    "113.0 points per game (15th of 30)"
+    "104.8 points per game (30th of 30)"
    ],
    [
     "Defense",
-    "103.8 points allowed per game (1st of 30)"
+    "108.7 points allowed per game (6th of 30)"
    ]
   ],
   "keys": [],
@@ -1023,27 +1023,27 @@
  },
  "teamStats": [
   {
-   "v": "118.5",
+   "v": "117.4",
    "k": "Points per game",
-   "rank": 1,
+   "rank": 2,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3555 points in 30 games"
+   "d": "3640 points in 31 games"
   },
   {
-   "v": "116.8",
+   "v": "117.2",
    "k": "Points allowed per game",
-   "rank": 24,
+   "rank": 25,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3503 allowed"
+   "d": "3634 allowed"
   },
   {
-   "v": "+52",
+   "v": "+6",
    "k": "Point differential",
-   "rank": 13,
+   "rank": 16,
    "of": 30,
    "tie": false,
    "lowIsGood": false

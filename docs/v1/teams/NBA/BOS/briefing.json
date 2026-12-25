@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-25T17:17:14Z",
- "updatedLabel": "Fri, Dec 25, 2026 · 12:17 PM ET",
+ "updated": "2026-12-25T23:11:49Z",
+ "updatedLabel": "Fri, Dec 25, 2026 · 6:11 PM ET",
  "team": {
   "abbr": "BOS",
   "name": "Boston Celtics",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "23-8",
+ "record": "24-8",
  "divisionPlace": "1st in the Eastern Conference",
- "streak": "W11",
+ "streak": "W12",
  "nextGame": {
-  "week": "Game 32",
-  "opponent": "Heat",
-  "opponentRecord": "20-10",
+  "week": "Game 33",
+  "opponent": "Cavaliers",
+  "opponentRecord": "14-17",
   "home": true,
-  "kickoffISO": "2026-12-25T19:30:00Z",
-  "dateLabel": "Fri, Dec 25",
-  "timeLabel": "2:30 PM ET",
+  "kickoffISO": "2026-12-29T01:00:00Z",
+  "dateLabel": "Mon, Dec 28",
+  "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 107-104 vs. Trail Blazers",
-     "body": "The Celtics beat the Trail Blazers 107-104 at home (Wed, Dec 23). They are 23-8, 1st in the Eastern Conference.",
+     "title": "Won 131-85 vs. Heat",
+     "body": "The Celtics beat the Heat 131-85 at home (Fri, Dec 25). They are 24-8, 1st in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Heat",
-     "body": "Game 32: vs. the Heat (20-10), Fri, Dec 25 at 2:30 PM ET.",
+     "title": "Up next: vs. Cavaliers",
+     "body": "Game 33: vs. the Cavaliers (14-17), Mon, Dec 28 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Celtics destroy Heat in Christmas Day matchup",
+     "body": "From CelticsBlog, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "CelticsBlog",
+       "url": "https://www.celticsblog.com/boston-celtics-news/153232/celtics-jayson-tatum-heat-in-christmas-day-matchup"
+      }
+     ],
+     "published": "2026-12-25T22:05:22Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-24T22:05:22Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "A very Celtics Christmas Carol",
-     "body": "From CelticsBlog, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "CelticsBlog",
-       "url": "https://www.celticsblog.com/celtics-features-profiles/153120/a-very-celtics-christmas-carol"
-      }
-     ],
-     "published": "2026-12-24T15:00:00Z"
     }
    ]
   }
@@ -116,7 +116,7 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 23,
+   "w": 24,
    "l": 8,
    "me": true
   },
@@ -124,7 +124,7 @@
    "team": "Miami Heat",
    "abbr": "MIA",
    "w": 20,
-   "l": 10,
+   "l": 11,
    "me": false
   },
   {
@@ -159,7 +159,7 @@
    "team": "New York Knicks",
    "abbr": "NYK",
    "w": 15,
-   "l": 15,
+   "l": 16,
    "me": false
   },
   {
@@ -537,9 +537,8 @@
    "label": "Gm 32",
    "labelSpoken": "Game 32",
    "date": "Fri, Dec 25",
-   "time": "2:30 PM ET",
-   "startISO": "2026-12-25T19:30:00Z",
-   "next": true
+   "result": "W",
+   "score": "131-85"
   },
   {
    "wk": "33",
@@ -549,7 +548,8 @@
    "labelSpoken": "Game 33",
    "date": "Mon, Dec 28",
    "time": "8:00 PM ET",
-   "startISO": "2026-12-29T01:00:00Z"
+   "startISO": "2026-12-29T01:00:00Z",
+   "next": true
   },
   {
    "wk": "34",
@@ -1053,27 +1053,27 @@
   }
  ],
  "scouting": {
-  "title": "Miami Heat",
+  "title": "Cleveland Cavaliers",
   "facts": [
    [
     "Game",
-    "Fri, Dec 25 · 2:30 PM ET"
+    "Mon, Dec 28 · 8:00 PM ET"
    ],
    [
     "Record",
-    "20-10 · 2nd in the Eastern Conference"
+    "14-17 · 8th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 110-143 vs. Bulls"
+    "W 125-112 at Wizards"
    ],
    [
     "Streak",
-    "L1"
+    "W3"
    ],
    [
     "Offense",
-    "118.5 points per game (1st of 30)"
+    "115.3 points per game (8th of 30)"
    ],
    [
     "Defense",
@@ -1090,27 +1090,27 @@
  },
  "teamStats": [
   {
-   "v": "113.0",
+   "v": "113.5",
    "k": "Points per game",
-   "rank": 15,
+   "rank": 13,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3502 points in 31 games"
+   "d": "3633 points in 32 games"
   },
   {
-   "v": "103.8",
+   "v": "103.2",
    "k": "Points allowed per game",
    "rank": 1,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3219 allowed"
+   "d": "3304 allowed"
   },
   {
-   "v": "+283",
+   "v": "+329",
    "k": "Point differential",
-   "rank": 2,
+   "rank": 1,
    "of": 30,
    "tie": false,
    "lowIsGood": false
