@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-25T01:32:01Z",
- "updatedLabel": "Thu, Dec 24, 2026 · 8:32 PM ET",
+ "updated": "2026-12-25T04:32:01Z",
+ "updatedLabel": "Thu, Dec 24, 2026 · 11:32 PM ET",
  "team": {
   "abbr": "HOU",
   "name": "Houston Texans",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "5-9",
- "divisionPlace": "2nd in AFC South (5 games back)",
- "streak": "L3",
+ "record": "6-9",
+ "divisionPlace": "2nd in AFC South (4.5 games back)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Week 16",
-  "opponent": "Eagles",
-  "opponentRecord": "4-10",
+  "week": "Week 17",
+  "opponent": "Packers",
+  "opponentRecord": "8-6",
   "home": false,
-  "kickoffISO": "2026-12-25T01:15:00Z",
-  "dateLabel": "Thu, Dec 24",
+  "kickoffISO": "2027-01-05T01:15:00Z",
+  "dateLabel": "Mon, Jan 4",
   "timeLabel": "8:15 PM ET",
-  "venue": "Lincoln Financial Field",
-  "line": "HOU -6.5 · O/U 35.5",
-  "moneyline": "HOU -287 · PHI +235"
+  "venue": "Lambeau Field",
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 16-10 vs. Jaguars",
-     "body": "The Texans lost to the Jaguars 16-10 at home in Week 15 (Sun, Dec 20). That puts them at 5-9, 2nd in AFC South (5 games back). Passing: C.J. Stroud 27/45, 235 yds, 1 TD, 2 INT. Rushing: C.J. Stroud 3 car, 15 yds. Receiving: Tank Dell 5 rec, 68 yds.",
+     "tag": "new",
+     "title": "Won 17-13 at Eagles",
+     "body": "The Texans beat the Eagles 17-13 on the road in Week 16 (Thu, Dec 24). That puts them at 6-9, 2nd in AFC South (4.5 games back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202612200htx.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612240phi.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Eagles",
-     "body": "Week 16: at the Philadelphia Eagles (4-10), Thu, Dec 24 at 8:15 PM ET, Lincoln Financial Field.",
+     "title": "Up next: at Packers",
+     "body": "Week 17: at the Green Bay Packers (8-6), Mon, Jan 4 at 8:15 PM ET, Lambeau Field.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -64,7 +64,7 @@
      "tag": "out",
      "tagText": "4 OUT",
      "title": "Week 16 injury report",
-     "body": "4 out and 1 questionable or doubtful for Week 16. 15 on injured reserve.",
+     "body": "4 out and 1 questionable or doubtful on the Week 16 report. 15 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -411,7 +411,7 @@
    "note": "Injured reserve"
   }
  ],
- "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse).",
+ "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse). The Week 17 report isn't in yet.",
  "practiceReport": [],
  "standings": [
   {
@@ -424,7 +424,7 @@
   {
    "team": "Houston Texans",
    "abbr": "HOU",
-   "w": 5,
+   "w": 6,
    "l": 9,
    "me": true
   },
@@ -532,10 +532,10 @@
     "seed": 9,
     "team": "Houston Texans",
     "abbr": "HOU",
-    "w": 5,
+    "w": 6,
     "l": 9,
     "divisionLeader": false,
-    "tied": true,
+    "tied": false,
     "me": true
    },
    {
@@ -1006,9 +1006,8 @@
    "opp": "Philadelphia Eagles",
    "home": false,
    "date": "Thu, Dec 24",
-   "time": "8:15 PM ET",
-   "startISO": "2026-12-25T01:15:00Z",
-   "next": true
+   "result": "W",
+   "score": "17-13"
   },
   {
    "wk": "17",
@@ -1016,7 +1015,8 @@
    "home": false,
    "date": "Mon, Jan 4",
    "time": "8:15 PM ET",
-   "startISO": "2027-01-05T01:15:00Z"
+   "startISO": "2027-01-05T01:15:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -1028,39 +1028,35 @@
   }
  ],
  "scouting": {
-  "title": "Philadelphia Eagles",
+  "title": "Green Bay Packers",
   "facts": [
    [
     "Game",
-    "Thu, Dec 24 · 8:15 PM ET · Lincoln Financial Field"
+    "Mon, Jan 4 · 8:15 PM ET · Lambeau Field"
    ],
    [
     "Record",
-    "4-10 · 4th in NFC East (4.5 games back)"
-   ],
-   [
-    "Line",
-    "HOU -6.5 · O/U 35.5 · HOU -287 · PHI +235"
+    "8-6 · 4th in NFC North (3 games back)"
    ],
    [
     "Last game",
-    "L 17-25 vs. Seahawks"
+    "W 28-7 vs. Dolphins"
    ],
    [
     "Streak",
-    "L3"
+    "W1"
    ],
    [
     "Offense",
-    "18.6 points per game (29th of 32)"
+    "24.1 points per game (12th of 32)"
    ],
    [
     "Defense",
-    "26.1 points allowed per game (23rd of 32)"
+    "22.4 points allowed per game (14th of 32)"
    ],
    [
     "Injuries",
-    "Week 16: 6 ruled out (Saquon Barkley, Riq Woolen, Byron Young…)"
+    "Week 17 report isn't in yet"
    ]
   ],
   "keys": [],
@@ -1070,36 +1066,36 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Philadelphia Eagles official site",
-    "url": "https://www.philadelphiaeagles.com"
+    "name": "Green Bay Packers official site",
+    "url": "https://www.packers.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "23.1",
+   "v": "22.7",
    "k": "Points per game",
    "rank": 15,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "324 points in 14 games"
+   "d": "341 points in 15 games"
   },
   {
-   "v": "21.1",
+   "v": "20.6",
    "k": "Points allowed per game",
    "rank": 9,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "296 allowed"
+   "d": "309 allowed"
   },
   {
-   "v": "+28",
+   "v": "+32",
    "k": "Point differential",
-   "rank": 13,
+   "rank": 12,
    "of": 32,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   },
   {
@@ -1147,7 +1143,7 @@
    "tie": true
   }
  ],
- "statsNote": "Regular season stats and ranks through Week 15.",
+ "statsNote": "Regular season stats and ranks through Week 16.",
  "sources": [
   {
    "name": "nflverse (CC BY 4.0)",
