@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-25T04:32:01Z",
- "updatedLabel": "Thu, Dec 24, 2026 · 11:32 PM ET",
+ "updated": "2026-12-25T08:19:25Z",
+ "updatedLabel": "Fri, Dec 25, 2026 · 3:19 AM ET",
  "team": {
   "abbr": "DEN",
   "name": "Denver Broncos",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "",
-     "tagText": "Practice",
-     "title": "Week 16 practice report",
-     "body": "In practice, 5 didn't take part and 1 was limited. Game statuses aren't out yet. 7 on injured reserve.",
+     "tag": "out",
+     "tagText": "2 OUT",
+     "title": "Week 16 injury report",
+     "body": "2 out and 2 questionable or doubtful for Week 16. 7 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -251,6 +251,38 @@
  ],
  "injuries": [
   {
+   "player": "Alex Singleton",
+   "pos": "LB",
+   "injury": "Ankle",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 16 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Jonathon Cooper",
+   "pos": "LB",
+   "injury": "Ankle",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 16 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Malcolm Roach",
+   "pos": "DT",
+   "injury": "Illness",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 16 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Mike McGlinchey",
+   "pos": "T",
+   "injury": "Ankle",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 16 report · practice: Full Participation in Practice"
+  },
+  {
    "player": "Caleb Lohner",
    "pos": "TE",
    "injury": "Foot",
@@ -307,69 +339,8 @@
    "note": "Injured reserve"
   }
  ],
- "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse). Game statuses aren't out yet, so practice participation is listed separately.",
- "practiceReport": [
-  {
-   "player": "Alex Singleton",
-   "pos": "LB",
-   "injury": "Ankle",
-   "status": "DNP"
-  },
-  {
-   "player": "D.J. Jones",
-   "pos": "DT",
-   "injury": "Illness",
-   "status": "DNP"
-  },
-  {
-   "player": "Jonathon Cooper",
-   "pos": "LB",
-   "injury": "Ankle",
-   "status": "DNP"
-  },
-  {
-   "player": "Malcolm Roach",
-   "pos": "DT",
-   "injury": "Illness",
-   "status": "DNP"
-  },
-  {
-   "player": "Tyler Onyedim",
-   "pos": "DT",
-   "injury": "Illness",
-   "status": "DNP"
-  },
-  {
-   "player": "Mike McGlinchey",
-   "pos": "T",
-   "injury": "Ankle",
-   "status": "Limited"
-  },
-  {
-   "player": "Eyioma Uwazurike",
-   "pos": "DE",
-   "injury": "Illness",
-   "status": "Full"
-  },
-  {
-   "player": "JL Skinner",
-   "pos": "S",
-   "injury": "Illness",
-   "status": "Full"
-  },
-  {
-   "player": "Jordan Turner",
-   "pos": "LB",
-   "injury": "Elbow",
-   "status": "Full"
-  },
-  {
-   "player": "Nik Bonitto",
-   "pos": "LB",
-   "injury": "Knee",
-   "status": "Full"
-  }
- ],
+ "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse).",
+ "practiceReport": [],
  "standings": [
   {
    "team": "Denver Broncos",
@@ -570,7 +541,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Thu, Dec 24",
+  "updatedLabel": "As of Fri, Dec 25",
   "rows": [
    {
     "group": "Offense",
@@ -680,7 +651,7 @@
      "Zach Allen"
     ],
     "backups": [
-     "Sai'vion Jones"
+     "Eyioma Uwazurike"
     ]
    },
    {
@@ -740,7 +711,7 @@
      "Justin Strnad"
     ],
     "backups": [
-     "Levelle Bailey"
+     "Red Murdock"
     ]
    },
    {
@@ -1027,7 +998,7 @@
    ],
    [
     "Injuries",
-    "Week 16: game statuses pending"
+    "Week 16: 4 ruled out (Greg Gaines, Landon Jackson, Keleki Latu…)"
    ]
   ],
   "keys": [],
@@ -1080,7 +1051,7 @@
   {
    "v": "92.4",
    "k": "Rushing yards per game",
-   "rank": 27,
+   "rank": 28,
    "of": 32,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-25T05:06:35Z",
- "updatedLabel": "Fri, Dec 25, 2026 · 12:06 AM ET",
+ "updated": "2026-12-25T08:19:25Z",
+ "updatedLabel": "Fri, Dec 25, 2026 · 3:19 AM ET",
  "team": {
   "abbr": "IND",
   "name": "Indianapolis Colts",
@@ -23,7 +23,7 @@
   "timeLabel": "4:30 PM ET",
   "venue": "Lucas Oil Stadium",
   "line": "CIN -7.5 · O/U 53.5",
-  "moneyline": "CIN -396 · IND +313"
+  "moneyline": "CIN -388 · IND +308"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "",
-     "tagText": "Practice",
-     "title": "Week 16 practice report",
-     "body": "In practice, 1 didn't take part and 1 was limited. Game statuses aren't out yet. 11 on injured reserve.",
+     "tag": "out",
+     "tagText": "1 OUT",
+     "title": "Week 16 injury report",
+     "body": "1 out and 0 questionable or doubtful for Week 16. 11 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -251,6 +251,14 @@
  ],
  "injuries": [
   {
+   "player": "Justin Walley",
+   "pos": "CB",
+   "injury": "Concussion",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 16 report · practice: Did Not Participate In Practice"
+  },
+  {
    "player": "Akeem Davis-Gaither",
    "pos": "LB",
    "injury": "Knee",
@@ -339,45 +347,8 @@
    "note": "Injured reserve"
   }
  ],
- "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse). Game statuses aren't out yet, so practice participation is listed separately.",
- "practiceReport": [
-  {
-   "player": "Justin Walley",
-   "pos": "CB",
-   "injury": "Concussion",
-   "status": "DNP"
-  },
-  {
-   "player": "Anthony Gould",
-   "pos": "WR",
-   "injury": "Knee",
-   "status": "Limited"
-  },
-  {
-   "player": "Andrew Ogletree",
-   "pos": "TE",
-   "injury": "Knee",
-   "status": "Full"
-  },
-  {
-   "player": "Arden Key",
-   "pos": "DE",
-   "injury": "Ankle",
-   "status": "Full"
-  },
-  {
-   "player": "Bernhard Raimann",
-   "pos": "T",
-   "injury": "Elbow",
-   "status": "Full"
-  },
-  {
-   "player": "Micheal Clemons",
-   "pos": "DE",
-   "injury": "Elbow",
-   "status": "Full"
-  }
- ],
+ "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse).",
+ "practiceReport": [],
  "standings": [
   {
    "team": "Jacksonville Jaguars",
@@ -578,7 +549,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Thu, Dec 24",
+  "updatedLabel": "As of Fri, Dec 25",
   "rows": [
    {
     "group": "Offense",
@@ -687,10 +658,10 @@
     "group": "Defense",
     "pos": "LDT",
     "starters": [
-     "Jerry Tillery"
+     "Kevin Givens"
     ],
     "backups": [
-     "Kevin Givens"
+     "C.J. Ravenell"
     ]
    },
    {
@@ -720,7 +691,7 @@
      "West Weeks"
     ],
     "backups": [
-     "Jaylon Carlies"
+     "Akeem Davis-Gaither"
     ]
    },
    {
@@ -1007,7 +978,7 @@
    ],
    [
     "Line",
-    "CIN -7.5 · O/U 53.5 · CIN -396 · IND +313"
+    "CIN -7.5 · O/U 53.5 · CIN -388 · IND +308"
    ],
    [
     "Last game",
@@ -1027,7 +998,7 @@
    ],
    [
     "Injuries",
-    "Week 16: game statuses pending"
+    "Week 16: 3 ruled out (Kyle Dugger, Swayze Bozeman, Cedric Johnson)"
    ]
   ],
   "keys": [],

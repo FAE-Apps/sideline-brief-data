@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-25T04:32:01Z",
- "updatedLabel": "Thu, Dec 24, 2026 · 11:32 PM ET",
+ "updated": "2026-12-25T08:19:25Z",
+ "updatedLabel": "Fri, Dec 25, 2026 · 3:19 AM ET",
  "team": {
   "abbr": "WAS",
   "name": "Washington Commanders",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "",
-     "tagText": "Practice",
-     "title": "Week 16 practice report",
-     "body": "In practice, 3 didn't take part and 8 were limited. Game statuses aren't out yet. 12 on injured reserve.",
+     "tag": "out",
+     "tagText": "3 OUT",
+     "title": "Week 16 injury report",
+     "body": "3 out and 1 questionable or doubtful for Week 16. 12 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -167,6 +167,38 @@
  ],
  "injuries": [
   {
+   "player": "Charles Omenihu",
+   "pos": "DE",
+   "injury": "Calf",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 16 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Quan Martin",
+   "pos": "S",
+   "injury": "Groin",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 16 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Treylon Burks",
+   "pos": "WR",
+   "injury": "Quadricep",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 16 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Frankie Luvu",
+   "pos": "LB",
+   "injury": "Ankle",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
    "player": "Ale Kaho",
    "pos": "LB",
    "injury": "Hamstring",
@@ -263,81 +295,8 @@
    "note": "Injured reserve"
   }
  ],
- "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse). Game statuses aren't out yet, so practice participation is listed separately.",
- "practiceReport": [
-  {
-   "player": "Charles Omenihu",
-   "pos": "DE",
-   "injury": "Calf",
-   "status": "DNP"
-  },
-  {
-   "player": "Quan Martin",
-   "pos": "S",
-   "injury": "Groin",
-   "status": "DNP"
-  },
-  {
-   "player": "Treylon Burks",
-   "pos": "WR",
-   "injury": "Quadricep",
-   "status": "DNP"
-  },
-  {
-   "player": "Amik Robertson",
-   "pos": "CB",
-   "injury": "Ankle",
-   "status": "Limited"
-  },
-  {
-   "player": "Antonio Williams",
-   "pos": "WR",
-   "injury": "Knee",
-   "status": "Limited"
-  },
-  {
-   "player": "Deatrich Wise",
-   "pos": "DE",
-   "injury": "Foot",
-   "status": "Limited"
-  },
-  {
-   "player": "Frankie Luvu",
-   "pos": "LB",
-   "injury": "Ankle",
-   "status": "Limited"
-  },
-  {
-   "player": "Jordan Magee",
-   "pos": "LB",
-   "injury": "Ankle",
-   "status": "Limited"
-  },
-  {
-   "player": "K'Lavon Chaisson",
-   "pos": "LB",
-   "injury": "Knee",
-   "status": "Limited"
-  },
-  {
-   "player": "Sam Cosmi",
-   "pos": "G",
-   "injury": "Ankle",
-   "status": "Limited"
-  },
-  {
-   "player": "Stefon Diggs",
-   "pos": "WR",
-   "injury": "Knee",
-   "status": "Limited"
-  },
-  {
-   "player": "Jayden Daniels",
-   "pos": "QB",
-   "injury": "Elbow",
-   "status": "Full"
-  }
- ],
+ "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse).",
+ "practiceReport": [],
  "standings": [
   {
    "team": "New York Giants",
@@ -540,7 +499,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Thu, Dec 24",
+  "updatedLabel": "As of Fri, Dec 25",
   "rows": [
    {
     "group": "Offense",
@@ -662,7 +621,7 @@
      "Shy Tuttle"
     ],
     "backups": [
-     "Javon Kinlaw"
+     "Deatrich Wise Jr."
     ]
    },
    {
@@ -991,7 +950,7 @@
    ],
    [
     "Injuries",
-    "Week 16: game statuses pending"
+    "Week 16: 2 ruled out (Kyle Van Noy, Josh Oliver)"
    ]
   ],
   "keys": [],
