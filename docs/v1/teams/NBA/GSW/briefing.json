@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-26T03:48:03Z",
- "updatedLabel": "Fri, Dec 25, 2026 · 10:48 PM ET",
+ "updated": "2026-12-26T11:14:58Z",
+ "updatedLabel": "Sat, Dec 26, 2026 · 6:14 AM ET",
  "team": {
   "abbr": "GSW",
   "name": "Golden State Warriors",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "15-15",
- "divisionPlace": "T-10th in the Western Conference",
- "streak": "L2",
+ "record": "15-16",
+ "divisionPlace": "11th in the Western Conference",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 31",
-  "opponent": "Nuggets",
-  "opponentRecord": "16-12",
+  "week": "Game 32",
+  "opponent": "Timberwolves",
+  "opponentRecord": "21-11",
   "home": true,
-  "kickoffISO": "2026-12-26T03:30:00Z",
-  "dateLabel": "Fri, Dec 25",
-  "timeLabel": "10:30 PM ET",
+  "kickoffISO": "2026-12-28T01:30:00Z",
+  "dateLabel": "Sun, Dec 27",
+  "timeLabel": "8:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 114-109 at Clippers",
-     "body": "The Warriors lost to the Clippers 114-109 on the road (Wed, Dec 23). They are 15-15, T-10th in the Western Conference.",
+     "tag": "new",
+     "title": "Lost 116-108 vs. Nuggets",
+     "body": "The Warriors lost to the Nuggets 116-108 at home (Fri, Dec 25). They are 15-16, 11th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Nuggets",
-     "body": "Game 31: vs. the Nuggets (16-12), Fri, Dec 25 at 10:30 PM ET.",
+     "title": "Up next: vs. Timberwolves",
+     "body": "Game 32: vs. the Timberwolves (21-11), Sun, Dec 27 at 8:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "The Jokic Who Stole Christmas",
+     "body": "From Golden State Of Mind, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Golden State Of Mind",
+       "url": "https://www.goldenstateofmind.com/warriors-scores-results/114330/the-jokic-who-stole-christmas"
+      }
+     ],
+     "published": "2026-12-26T10:27:10Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-25T18:38:54Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Steph Curry is outshooting his MVP self on a .500 team",
-     "body": "From Golden State Of Mind, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Golden State Of Mind",
-       "url": "https://www.goldenstateofmind.com/general/114302/steph-curry-is-outshooting-his-mvp-self-on-a-500-team"
-      }
-     ],
-     "published": "2026-12-24T23:02:42Z"
     }
    ]
   }
@@ -158,7 +158,7 @@
   {
    "team": "Denver Nuggets",
    "abbr": "DEN",
-   "w": 16,
+   "w": 17,
    "l": 12,
    "me": false
   },
@@ -177,18 +177,18 @@
    "me": false
   },
   {
-   "team": "Golden State Warriors",
-   "abbr": "GSW",
-   "w": 15,
-   "l": 15,
-   "me": true
-  },
-  {
    "team": "Phoenix Suns",
    "abbr": "PHX",
    "w": 15,
    "l": 15,
    "me": false
+  },
+  {
+   "team": "Golden State Warriors",
+   "abbr": "GSW",
+   "w": 15,
+   "l": 16,
+   "me": true
   },
   {
    "team": "Utah Jazz",
@@ -527,9 +527,8 @@
    "label": "Gm 31",
    "labelSpoken": "Game 31",
    "date": "Fri, Dec 25",
-   "time": "10:30 PM ET",
-   "startISO": "2026-12-26T03:30:00Z",
-   "next": true
+   "result": "L",
+   "score": "108-116"
   },
   {
    "wk": "32",
@@ -539,7 +538,8 @@
    "labelSpoken": "Game 32",
    "date": "Sun, Dec 27",
    "time": "8:30 PM ET",
-   "startISO": "2026-12-28T01:30:00Z"
+   "startISO": "2026-12-28T01:30:00Z",
+   "next": true
   },
   {
    "wk": "33",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "Denver Nuggets",
+  "title": "Minnesota Timberwolves",
   "facts": [
    [
     "Game",
-    "Fri, Dec 25 · 10:30 PM ET"
+    "Sun, Dec 27 · 8:30 PM ET"
    ],
    [
     "Record",
-    "16-12 · 7th in the Western Conference"
+    "21-11 · T-4th in the Western Conference"
    ],
    [
     "Last game",
-    "W 132-110 at Lakers"
+    "L 107-114 vs. Thunder"
    ],
    [
     "Streak",
-    "W2"
+    "L1"
    ],
    [
     "Offense",
-    "116.1 points per game (4th of 30)"
+    "115.3 points per game (8th of 30)"
    ],
    [
     "Defense",
-    "114.9 points allowed per game (21st of 30)"
+    "108.6 points allowed per game (5th of 30)"
    ]
   ],
   "keys": [],
@@ -1080,25 +1080,25 @@
  },
  "teamStats": [
   {
-   "v": "113.2",
+   "v": "113.1",
    "k": "Points per game",
    "rank": 15,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3397 points in 30 games"
+   "d": "3505 points in 31 games"
   },
   {
-   "v": "113.7",
+   "v": "113.8",
    "k": "Points allowed per game",
    "rank": 19,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3412 allowed"
+   "d": "3528 allowed"
   },
   {
-   "v": "-15",
+   "v": "-23",
    "k": "Point differential",
    "rank": 17,
    "of": 30,

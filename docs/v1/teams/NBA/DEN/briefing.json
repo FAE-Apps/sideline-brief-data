@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-26T03:48:03Z",
- "updatedLabel": "Fri, Dec 25, 2026 · 10:48 PM ET",
+ "updated": "2026-12-26T11:14:58Z",
+ "updatedLabel": "Sat, Dec 26, 2026 · 6:14 AM ET",
  "team": {
   "abbr": "DEN",
   "name": "Denver Nuggets",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "16-12",
+ "record": "17-12",
  "divisionPlace": "7th in the Western Conference",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 29",
-  "opponent": "Warriors",
-  "opponentRecord": "15-15",
-  "home": false,
-  "kickoffISO": "2026-12-26T03:30:00Z",
-  "dateLabel": "Fri, Dec 25",
-  "timeLabel": "10:30 PM ET",
+  "week": "Game 30",
+  "opponent": "Pacers",
+  "opponentRecord": "13-17",
+  "home": true,
+  "kickoffISO": "2026-12-28T01:00:00Z",
+  "dateLabel": "Sun, Dec 27",
+  "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 132-110 at Lakers",
-     "body": "The Nuggets beat the Lakers 132-110 on the road (Wed, Dec 23). They are 16-12, 7th in the Western Conference.",
+     "tag": "new",
+     "title": "Won 116-108 at Warriors",
+     "body": "The Nuggets beat the Warriors 116-108 on the road (Fri, Dec 25). They are 17-12, 7th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Warriors",
-     "body": "Game 29: at the Warriors (15-15), Fri, Dec 25 at 10:30 PM ET.",
+     "title": "Up next: vs. Pacers",
+     "body": "Game 30: vs. the Pacers (13-17), Sun, Dec 27 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -101,7 +101,7 @@
   {
    "team": "Denver Nuggets",
    "abbr": "DEN",
-   "w": 16,
+   "w": 17,
    "l": 12,
    "me": true
   },
@@ -120,17 +120,17 @@
    "me": false
   },
   {
-   "team": "Golden State Warriors",
-   "abbr": "GSW",
+   "team": "Phoenix Suns",
+   "abbr": "PHX",
    "w": 15,
    "l": 15,
    "me": false
   },
   {
-   "team": "Phoenix Suns",
-   "abbr": "PHX",
+   "team": "Golden State Warriors",
+   "abbr": "GSW",
    "w": 15,
-   "l": 15,
+   "l": 16,
    "me": false
   },
   {
@@ -450,9 +450,8 @@
    "label": "Gm 29",
    "labelSpoken": "Game 29",
    "date": "Fri, Dec 25",
-   "time": "10:30 PM ET",
-   "startISO": "2026-12-26T03:30:00Z",
-   "next": true
+   "result": "W",
+   "score": "116-108"
   },
   {
    "wk": "30",
@@ -462,7 +461,8 @@
    "labelSpoken": "Game 30",
    "date": "Sun, Dec 27",
    "time": "8:00 PM ET",
-   "startISO": "2026-12-28T01:00:00Z"
+   "startISO": "2026-12-28T01:00:00Z",
+   "next": true
   },
   {
    "wk": "31",
@@ -986,31 +986,31 @@
   }
  ],
  "scouting": {
-  "title": "Golden State Warriors",
+  "title": "Indiana Pacers",
   "facts": [
    [
     "Game",
-    "Fri, Dec 25 · 10:30 PM ET"
+    "Sun, Dec 27 · 8:00 PM ET"
    ],
    [
     "Record",
-    "15-15 · T-10th in the Western Conference"
+    "13-17 · T-9th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 109-114 at Clippers"
+    "W 111-82 at Suns"
    ],
    [
     "Streak",
-    "L2"
+    "W1"
    ],
    [
     "Offense",
-    "113.2 points per game (15th of 30)"
+    "113.8 points per game (12th of 30)"
    ],
    [
     "Defense",
-    "113.7 points allowed per game (19th of 30)"
+    "112.7 points allowed per game (16th of 30)"
    ]
   ],
   "keys": [],
@@ -1029,19 +1029,19 @@
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3251 points in 28 games"
+   "d": "3367 points in 29 games"
   },
   {
-   "v": "114.9",
+   "v": "114.6",
    "k": "Points allowed per game",
    "rank": 21,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3216 allowed"
+   "d": "3324 allowed"
   },
   {
-   "v": "+35",
+   "v": "+43",
    "k": "Point differential",
    "rank": 13,
    "of": 30,
