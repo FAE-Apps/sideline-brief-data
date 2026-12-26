@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-26T00:32:00Z",
- "updatedLabel": "Fri, Dec 25, 2026 · 7:32 PM ET",
+ "updated": "2026-12-26T04:32:01Z",
+ "updatedLabel": "Fri, Dec 25, 2026 · 11:32 PM ET",
  "team": {
   "abbr": "GB",
   "name": "Green Bay Packers",
@@ -197,6 +197,19 @@
     {
      "tag": "",
      "kind": "link",
+     "title": "There is only one playoff path left for the Green Bay Packers",
+     "body": "From Acme Packing Company, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Acme Packing Company",
+       "url": "https://www.acmepackingcompany.com/green-bay-packers-nfl-playoffs/91539/there-is-only-one-playoff-path-left-for-the-green-bay-packers"
+      }
+     ],
+     "published": "2026-12-26T04:19:06Z"
+    },
+    {
+     "tag": "",
+     "kind": "link",
      "title": "Packers Winners and Losers: Week 16 vs. the Bears",
      "body": "From Acme Packing Company, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
      "sources": [
@@ -219,19 +232,6 @@
       }
      ],
      "published": "2026-12-25T21:56:43Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "There is only one playoff path left for the Green Bay Packers",
-     "body": "From Acme Packing Company, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Acme Packing Company",
-       "url": "https://www.acmepackingcompany.com/green-bay-packers-nfl-playoffs/91539/there-is-only-one-playoff-path-left-for-the-green-bay-packers"
-      }
-     ],
-     "published": "2026-12-25T21:20:13Z"
     },
     {
      "tag": "",
@@ -456,7 +456,7 @@
     "seed": 7,
     "team": "Seattle Seahawks",
     "abbr": "SEA",
-    "w": 9,
+    "w": 10,
     "l": 5,
     "divisionLeader": false,
     "tied": false,
@@ -464,23 +464,23 @@
    },
    {
     "seed": 8,
-    "team": "Los Angeles Rams",
-    "abbr": "LAR",
-    "w": 8,
-    "l": 6,
-    "divisionLeader": false,
-    "tied": false,
-    "me": false
-   },
-   {
-    "seed": 9,
     "team": "Green Bay Packers",
     "abbr": "GB",
     "w": 8,
     "l": 7,
     "divisionLeader": false,
-    "tied": false,
+    "tied": true,
     "me": true
+   },
+   {
+    "seed": 9,
+    "team": "Los Angeles Rams",
+    "abbr": "LAR",
+    "w": 8,
+    "l": 7,
+    "divisionLeader": false,
+    "tied": true,
+    "me": false
    },
    {
     "seed": 10,
@@ -998,7 +998,7 @@
    ],
    [
     "Offense",
-    "22.7 points per game (15th of 32)"
+    "22.7 points per game (14th of 32)"
    ],
    [
     "Defense",
