@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-25T23:11:49Z",
- "updatedLabel": "Fri, Dec 25, 2026 · 6:11 PM ET",
+ "updated": "2026-12-26T03:48:03Z",
+ "updatedLabel": "Fri, Dec 25, 2026 · 10:48 PM ET",
  "team": {
   "abbr": "LAL",
   "name": "Los Angeles Lakers",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "23-7",
+ "record": "23-8",
  "divisionPlace": "2nd in the Western Conference",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 31",
-  "opponent": "76ers",
-  "opponentRecord": "19-11",
+  "week": "Game 32",
+  "opponent": "Grizzlies",
+  "opponentRecord": "21-11",
   "home": true,
-  "kickoffISO": "2026-12-25T22:00:00Z",
-  "dateLabel": "Fri, Dec 25",
-  "timeLabel": "5:00 PM ET",
+  "kickoffISO": "2026-12-28T02:00:00Z",
+  "dateLabel": "Sun, Dec 27",
+  "timeLabel": "9:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 132-110 vs. Nuggets",
-     "body": "The Lakers lost to the Nuggets 132-110 at home (Wed, Dec 23). They are 23-7, 2nd in the Western Conference.",
+     "title": "Lost 126-104 vs. 76ers",
+     "body": "The Lakers lost to the 76ers 126-104 at home (Fri, Dec 25). They are 23-8, 2nd in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. 76ers",
-     "body": "Game 31: vs. the 76ers (19-11), Fri, Dec 25 at 5:00 PM ET.",
+     "title": "Up next: vs. Grizzlies",
+     "body": "Game 32: vs. the Grizzlies (21-11), Sun, Dec 27 at 9:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Lakers routed by Sixers in Christmas Day letdown",
+     "body": "From Silver Screen and Roll, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Silver Screen and Roll",
+       "url": "https://www.silverscreenandroll.com/lakers-scores-results/130674/lakers-vs-sixers-recap-box-score-stats-final-austin-reaves-austin-reaves-quentin-grimes"
+      }
+     ],
+     "published": "2026-12-26T00:45:26Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-24T06:28:40Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Luka Dončić exits vs. Nuggets with quad contusion, no imaging needed",
-     "body": "From Silver Screen and Roll, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Silver Screen and Roll",
-       "url": "https://www.silverscreenandroll.com/lakers-injury-report/130631/lakers-injury-report-luka-doncic-quad-contusion-nuggets-status-update"
-      }
-     ],
-     "published": "2026-12-24T06:01:38Z"
     }
    ]
   }
@@ -124,7 +124,7 @@
    "team": "Los Angeles Lakers",
    "abbr": "LAL",
    "w": 23,
-   "l": 7,
+   "l": 8,
    "me": true
   },
   {
@@ -135,15 +135,15 @@
    "me": false
   },
   {
-   "team": "Minnesota Timberwolves",
-   "abbr": "MIN",
+   "team": "Memphis Grizzlies",
+   "abbr": "MEM",
    "w": 21,
-   "l": 10,
+   "l": 11,
    "me": false
   },
   {
-   "team": "Memphis Grizzlies",
-   "abbr": "MEM",
+   "team": "Minnesota Timberwolves",
+   "abbr": "MIN",
    "w": 21,
    "l": 11,
    "me": false
@@ -172,7 +172,7 @@
   {
    "team": "Oklahoma City Thunder",
    "abbr": "OKC",
-   "w": 16,
+   "w": 17,
    "l": 14,
    "me": false
   },
@@ -527,9 +527,8 @@
    "label": "Gm 31",
    "labelSpoken": "Game 31",
    "date": "Fri, Dec 25",
-   "time": "5:00 PM ET",
-   "startISO": "2026-12-25T22:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "104-126"
   },
   {
    "wk": "32",
@@ -539,7 +538,8 @@
    "labelSpoken": "Game 32",
    "date": "Sun, Dec 27",
    "time": "9:00 PM ET",
-   "startISO": "2026-12-28T02:00:00Z"
+   "startISO": "2026-12-28T02:00:00Z",
+   "next": true
   },
   {
    "wk": "33",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "Philadelphia 76ers",
+  "title": "Memphis Grizzlies",
   "facts": [
    [
     "Game",
-    "Fri, Dec 25 · 5:00 PM ET"
+    "Sun, Dec 27 · 9:00 PM ET"
    ],
    [
     "Record",
-    "19-11 · 3rd in the Eastern Conference"
+    "21-11 · T-4th in the Western Conference"
    ],
    [
     "Last game",
-    "L 97-124 vs. Rockets"
+    "W 141-104 vs. Raptors"
    ],
    [
     "Streak",
-    "L2"
+    "W2"
    ],
    [
     "Offense",
-    "110.3 points per game (22nd of 30)"
+    "115.5 points per game (6th of 30)"
    ],
    [
     "Defense",
-    "112.4 points allowed per game (14th of 30)"
+    "108.8 points allowed per game (7th of 30)"
    ]
   ],
   "keys": [],
@@ -1080,25 +1080,25 @@
  },
  "teamStats": [
   {
-   "v": "117.1",
+   "v": "116.7",
    "k": "Points per game",
    "rank": 3,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3514 points in 30 games"
+   "d": "3618 points in 31 games"
   },
   {
-   "v": "112.4",
+   "v": "112.8",
    "k": "Points allowed per game",
-   "rank": 15,
+   "rank": 17,
    "of": 30,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "3372 allowed"
+   "d": "3498 allowed"
   },
   {
-   "v": "+142",
+   "v": "+120",
    "k": "Point differential",
    "rank": 6,
    "of": 30,
