@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-26T05:32:00Z",
- "updatedLabel": "Sat, Dec 26, 2026 · 12:32 AM ET",
+ "updated": "2026-12-26T10:59:25Z",
+ "updatedLabel": "Sat, Dec 26, 2026 · 5:59 AM ET",
  "team": {
   "abbr": "LV",
   "name": "Las Vegas Raiders",
@@ -23,7 +23,7 @@
   "timeLabel": "4:05 PM ET",
   "venue": "Allegiant Stadium",
   "line": "LV -3 · O/U 51.5",
-  "moneyline": "TEN +132 · LV -156"
+  "moneyline": "TEN +132 · LV -157"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "",
-     "tagText": "Practice",
-     "title": "Week 16 practice report",
-     "body": "In practice, 4 didn't take part and 1 was limited. Game statuses aren't out yet. 7 on injured reserve.",
+     "tag": "out",
+     "tagText": "2 OUT",
+     "title": "Week 16 injury report",
+     "body": "2 out and 1 questionable or doubtful for Week 16. 7 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -251,6 +251,30 @@
  ],
  "injuries": [
   {
+   "player": "Jeremy Chinn",
+   "pos": "S",
+   "injury": "Back",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 16 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Michael Mayer",
+   "pos": "TE",
+   "injury": "Knee",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 16 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Maxx Crosby",
+   "pos": "DE",
+   "injury": "Shoulder",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 16 report · practice: Did Not Participate In Practice"
+  },
+  {
    "player": "Brennan Jackson",
    "pos": "LB",
    "injury": "Injury not listed",
@@ -307,75 +331,8 @@
    "note": "Injured reserve"
   }
  ],
- "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse). Game statuses aren't out yet, so practice participation is listed separately.",
- "practiceReport": [
-  {
-   "player": "Adam Butler",
-   "pos": "DT",
-   "injury": "Illness",
-   "status": "DNP"
-  },
-  {
-   "player": "Jeremy Chinn",
-   "pos": "S",
-   "injury": "Back",
-   "status": "DNP"
-  },
-  {
-   "player": "Maxx Crosby",
-   "pos": "DE",
-   "injury": "Shoulder",
-   "status": "DNP"
-  },
-  {
-   "player": "Michael Mayer",
-   "pos": "TE",
-   "injury": "Knee",
-   "status": "DNP"
-  },
-  {
-   "player": "Folorunso Fatukasi",
-   "pos": "DT",
-   "injury": "Knee",
-   "status": "Limited"
-  },
-  {
-   "player": "Brock Bowers",
-   "pos": "TE",
-   "injury": "Ankle",
-   "status": "Full"
-  },
-  {
-   "player": "Dareke Young",
-   "pos": "WR",
-   "injury": "Hand",
-   "status": "Full"
-  },
-  {
-   "player": "Darrell Luter Jr.",
-   "pos": "CB",
-   "injury": "Hamstring",
-   "status": "Full"
-  },
-  {
-   "player": "JJ Pegues",
-   "pos": "DT",
-   "injury": "Elbow",
-   "status": "Full"
-  },
-  {
-   "player": "Jack Bech",
-   "pos": "WR",
-   "injury": "Neck",
-   "status": "Full"
-  },
-  {
-   "player": "Quay Walker",
-   "pos": "LB",
-   "injury": "Hand",
-   "status": "Full"
-  }
- ],
+ "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse).",
+ "practiceReport": [],
  "standings": [
   {
    "team": "Denver Broncos",
@@ -576,7 +533,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Fri, Dec 25",
+  "updatedLabel": "As of Sat, Dec 26",
   "rows": [
    {
     "group": "Offense",
@@ -1009,7 +966,7 @@
    ],
    [
     "Line",
-    "LV -3 · O/U 51.5 · TEN +132 · LV -156"
+    "LV -3 · O/U 51.5 · TEN +132 · LV -157"
    ],
    [
     "Last game",
@@ -1029,7 +986,7 @@
    ],
    [
     "Injuries",
-    "Week 16: game statuses pending"
+    "Week 16: 3 ruled out (John Franklin-Myers, Truman Jones, Carnell Tate)"
    ]
   ],
   "keys": [],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-26T01:02:00Z",
- "updatedLabel": "Fri, Dec 25, 2026 · 8:02 PM ET",
+ "updated": "2026-12-26T10:59:25Z",
+ "updatedLabel": "Sat, Dec 26, 2026 · 5:59 AM ET",
  "team": {
   "abbr": "LAC",
   "name": "Los Angeles Chargers",
@@ -23,7 +23,7 @@
   "timeLabel": "1:00 PM ET",
   "venue": "Hard Rock Stadium",
   "line": "LAC -4.5 · O/U 42.5",
-  "moneyline": "LAC -213 · MIA +178"
+  "moneyline": "LAC -214 · MIA +178"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "",
-     "tagText": "Practice",
-     "title": "Week 16 practice report",
-     "body": "In practice, 2 didn't take part and 3 were limited. Game statuses aren't out yet. 11 on injured reserve.",
+     "tag": "out",
+     "tagText": "3 OUT",
+     "title": "Week 16 injury report",
+     "body": "3 out and 3 questionable or doubtful for Week 16. 11 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -251,6 +251,54 @@
  ],
  "injuries": [
   {
+   "player": "Daiyan Henley",
+   "pos": "LB",
+   "injury": "Knee",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 16 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Isaiah World",
+   "pos": "T",
+   "injury": "Knee",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Tre Harris",
+   "pos": "WR",
+   "injury": "Back",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 16 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "David Njoku",
+   "pos": "TE",
+   "injury": "Foot",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 16 report · practice: Full Participation in Practice"
+  },
+  {
+   "player": "Kimani Vidal",
+   "pos": "RB",
+   "injury": "Knee",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "R.J. Mickens",
+   "pos": "S",
+   "injury": "Shin",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 16 report · practice: Full Participation in Practice"
+  },
+  {
    "player": "Alec Ingold",
    "pos": "RB",
    "injury": "Shoulder",
@@ -339,45 +387,8 @@
    "note": "Injured reserve"
   }
  ],
- "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse). Game statuses aren't out yet, so practice participation is listed separately.",
- "practiceReport": [
-  {
-   "player": "Daiyan Henley",
-   "pos": "LB",
-   "injury": "Knee",
-   "status": "DNP"
-  },
-  {
-   "player": "Tre Harris",
-   "pos": "WR",
-   "injury": "Back",
-   "status": "DNP"
-  },
-  {
-   "player": "Isaiah World",
-   "pos": "T",
-   "injury": "Knee",
-   "status": "Limited"
-  },
-  {
-   "player": "Kimani Vidal",
-   "pos": "RB",
-   "injury": "Knee",
-   "status": "Limited"
-  },
-  {
-   "player": "R.J. Mickens",
-   "pos": "S",
-   "injury": "Shin",
-   "status": "Limited"
-  },
-  {
-   "player": "David Njoku",
-   "pos": "TE",
-   "injury": "Foot",
-   "status": "Full"
-  }
- ],
+ "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse).",
+ "practiceReport": [],
  "standings": [
   {
    "team": "Denver Broncos",
@@ -578,7 +589,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Fri, Dec 25",
+  "updatedLabel": "As of Sat, Dec 26",
   "rows": [
    {
     "group": "Offense",
@@ -1015,7 +1026,7 @@
    ],
    [
     "Line",
-    "LAC -4.5 · O/U 42.5 · LAC -213 · MIA +178"
+    "LAC -4.5 · O/U 42.5 · LAC -214 · MIA +178"
    ],
    [
     "Last game",
@@ -1035,7 +1046,7 @@
    ],
    [
     "Injuries",
-    "Week 16: game statuses pending"
+    "Week 16: 3 ruled out (Jalen Reagor, Zayne Anderson, Jonah Savaiinaea)"
    ]
   ],
   "keys": [],

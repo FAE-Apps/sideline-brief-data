@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-26T04:32:01Z",
- "updatedLabel": "Fri, Dec 25, 2026 · 11:32 PM ET",
+ "updated": "2026-12-26T10:59:25Z",
+ "updatedLabel": "Sat, Dec 26, 2026 · 5:59 AM ET",
  "team": {
   "abbr": "TB",
   "name": "Tampa Bay Buccaneers",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "",
-     "tagText": "Practice",
-     "title": "Week 16 practice report",
-     "body": "In practice, 2 didn't take part and 2 were limited. Game statuses aren't out yet. 5 on injured reserve.",
+     "tag": "out",
+     "tagText": "2 OUT",
+     "title": "Week 16 injury report",
+     "body": "2 out and 2 questionable or doubtful for Week 16. 5 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -251,6 +251,38 @@
  ],
  "injuries": [
   {
+   "player": "Antoine Winfield Jr.",
+   "pos": "S",
+   "injury": "Ankle",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 16 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Bucky Irving",
+   "pos": "RB",
+   "injury": "Ankle",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 16 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Alex Anzalone",
+   "pos": "LB",
+   "injury": "Ankle",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 16 report · practice: Full Participation in Practice"
+  },
+  {
+   "player": "Justin Skule",
+   "pos": "T",
+   "injury": "Calf",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 16 report · practice: Full Participation in Practice"
+  },
+  {
    "player": "Benjamin Morrison",
    "pos": "DB",
    "injury": "Hamstring",
@@ -291,39 +323,8 @@
    "note": "Injured reserve"
   }
  ],
- "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse). Game statuses aren't out yet, so practice participation is listed separately.",
- "practiceReport": [
-  {
-   "player": "Alex Anzalone",
-   "pos": "LB",
-   "injury": "Ankle",
-   "status": "DNP"
-  },
-  {
-   "player": "Bucky Irving",
-   "pos": "RB",
-   "injury": "Ankle",
-   "status": "DNP"
-  },
-  {
-   "player": "Antoine Winfield Jr.",
-   "pos": "S",
-   "injury": "Ankle",
-   "status": "Limited"
-  },
-  {
-   "player": "Justin Skule",
-   "pos": "T",
-   "injury": "Calf",
-   "status": "Limited"
-  },
-  {
-   "player": "Evan Deckers",
-   "pos": "LS",
-   "injury": "Shoulder",
-   "status": "Full"
-  }
- ],
+ "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse).",
+ "practiceReport": [],
  "standings": [
   {
    "team": "Carolina Panthers",
@@ -524,7 +525,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Fri, Dec 25",
+  "updatedLabel": "As of Sat, Dec 26",
   "rows": [
    {
     "group": "Offense",
@@ -971,7 +972,7 @@
    ],
    [
     "Injuries",
-    "Week 16: game statuses pending"
+    "Week 16: 3 ruled out (Drake London, Bijan Robinson, Billy Bowman Jr.)"
    ]
   ],
   "keys": [],
@@ -1024,7 +1025,7 @@
   {
    "v": "147.6",
    "k": "Rushing yards per game",
-   "rank": 2,
+   "rank": 1,
    "of": 32,
    "tie": false,
    "lowIsGood": false

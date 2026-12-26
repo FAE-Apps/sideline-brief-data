@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-26T01:32:00Z",
- "updatedLabel": "Fri, Dec 25, 2026 · 8:32 PM ET",
+ "updated": "2026-12-26T10:59:25Z",
+ "updatedLabel": "Sat, Dec 26, 2026 · 5:59 AM ET",
  "team": {
   "abbr": "NE",
   "name": "New England Patriots",
@@ -23,7 +23,7 @@
   "timeLabel": "1:00 PM ET",
   "venue": "MetLife Stadium",
   "line": "NYJ -3 · O/U 41.5",
-  "moneyline": "NE +127 · NYJ -150"
+  "moneyline": "NE +128 · NYJ -152"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "",
-     "tagText": "Practice",
-     "title": "Week 16 practice report",
-     "body": "In practice, 2 didn't take part and 3 were limited. Game statuses aren't out yet. 8 on injured reserve.",
+     "tag": "out",
+     "tagText": "2 OUT",
+     "title": "Week 16 injury report",
+     "body": "2 out and 2 questionable or doubtful for Week 16. 8 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -195,6 +195,38 @@
  ],
  "injuries": [
   {
+   "player": "Drake Maye",
+   "pos": "QB",
+   "injury": "Fibula",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 16 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Reggie Gilliam",
+   "pos": "FB",
+   "injury": "Wrist",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 16 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Rhamondre Stevenson",
+   "pos": "RB",
+   "injury": "Knee",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Tommy DeVito",
+   "pos": "QB",
+   "injury": "Chest",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
    "player": "A.J. Brown",
    "pos": "WR",
    "injury": "Hamstring",
@@ -259,51 +291,8 @@
    "note": "Injured reserve"
   }
  ],
- "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse). Game statuses aren't out yet, so practice participation is listed separately.",
- "practiceReport": [
-  {
-   "player": "Drake Maye",
-   "pos": "QB",
-   "injury": "Fibula",
-   "status": "DNP"
-  },
-  {
-   "player": "Reggie Gilliam",
-   "pos": "FB",
-   "injury": "Wrist",
-   "status": "DNP"
-  },
-  {
-   "player": "Morgan Moses",
-   "pos": "T",
-   "injury": "Knee",
-   "status": "Limited"
-  },
-  {
-   "player": "Rhamondre Stevenson",
-   "pos": "RB",
-   "injury": "Knee",
-   "status": "Limited"
-  },
-  {
-   "player": "Tommy DeVito",
-   "pos": "QB",
-   "injury": "Chest",
-   "status": "Limited"
-  },
-  {
-   "player": "Charles Woods",
-   "pos": "CB",
-   "injury": "Ankle",
-   "status": "Full"
-  },
-  {
-   "player": "DeMario Douglas",
-   "pos": "WR",
-   "injury": "Ankle",
-   "status": "Full"
-  }
- ],
+ "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse).",
+ "practiceReport": [],
  "standings": [
   {
    "team": "Buffalo Bills",
@@ -504,7 +493,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Fri, Dec 25",
+  "updatedLabel": "As of Sat, Dec 26",
   "rows": [
    {
     "group": "Offense",
@@ -943,7 +932,7 @@
    ],
    [
     "Line",
-    "NYJ -3 · O/U 41.5 · NE +127 · NYJ -150"
+    "NYJ -3 · O/U 41.5 · NE +128 · NYJ -152"
    ],
    [
     "Last game",
@@ -963,7 +952,7 @@
    ],
    [
     "Injuries",
-    "Week 16: game statuses pending"
+    "Week 16: 2 ruled out (Tyler Baron, Anez Cooper)"
    ]
   ],
   "keys": [],
