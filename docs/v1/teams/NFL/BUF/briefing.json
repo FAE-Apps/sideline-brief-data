@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-26T00:32:00Z",
- "updatedLabel": "Fri, Dec 25, 2026 · 7:32 PM ET",
+ "updated": "2026-12-26T01:02:00Z",
+ "updatedLabel": "Fri, Dec 25, 2026 · 8:02 PM ET",
  "team": {
   "abbr": "BUF",
   "name": "Buffalo Bills",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "12-2",
- "divisionPlace": "1st in AFC East (leads by 4 games)",
- "streak": "W2",
+ "record": "13-2",
+ "divisionPlace": "1st in AFC East (leads by 4.5 games)",
+ "streak": "W3",
  "nextGame": {
-  "week": "Week 16",
-  "opponent": "Broncos",
-  "opponentRecord": "11-3",
+  "week": "Week 17",
+  "opponent": "Dolphins",
+  "opponentRecord": "1-13",
   "home": false,
-  "kickoffISO": "2026-12-25T21:30:00Z",
-  "dateLabel": "Fri, Dec 25",
-  "timeLabel": "4:30 PM ET",
-  "venue": "Empower Field at Mile High",
-  "line": "BUF -3 · O/U 53.5",
-  "moneyline": "BUF -171 · DEN +144"
+  "kickoffISO": "2027-01-03T18:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Hard Rock Stadium",
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 34-28 vs. Bears",
-     "body": "The Bills beat the Bears 34-28 at home in Week 15 (Sat, Dec 19). That puts them at 12-2, 1st in AFC East (leads by 4 games). Passing: Josh Allen 17/28, 296 yds, 4 TD, 1 INT. Rushing: James Cook 20 car, 115 yds. Receiving: Khalil Shakir 5 rec, 130 yds, 1 TD.",
+     "tag": "new",
+     "title": "Won 24-20 at Broncos",
+     "body": "The Bills beat the Broncos 24-20 on the road in Week 16 (Fri, Dec 25). That puts them at 13-2, 1st in AFC East (leads by 4.5 games).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202612190buf.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612250den.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Broncos",
-     "body": "Week 16: at the Denver Broncos (11-3), Fri, Dec 25 at 4:30 PM ET, Empower Field at Mile High.",
+     "title": "Up next: at Dolphins",
+     "body": "Week 17: at the Miami Dolphins (1-13), Sun, Jan 3 at 1:00 PM ET, Hard Rock Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -64,7 +64,7 @@
      "tag": "out",
      "tagText": "2 OUT",
      "title": "Week 16 injury report",
-     "body": "2 out and 1 questionable or doubtful for Week 16. 6 on injured reserve.",
+     "body": "2 out and 1 questionable or doubtful on the Week 16 report. 6 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -323,13 +323,13 @@
    "note": "Injured reserve"
   }
  ],
- "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse).",
+ "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse). The Week 17 report isn't in yet.",
  "practiceReport": [],
  "standings": [
   {
    "team": "Buffalo Bills",
    "abbr": "BUF",
-   "w": 12,
+   "w": 13,
    "l": 2,
    "me": true
   },
@@ -363,7 +363,7 @@
     "seed": 1,
     "team": "Buffalo Bills",
     "abbr": "BUF",
-    "w": 12,
+    "w": 13,
     "l": 2,
     "divisionLeader": true,
     "tied": false,
@@ -374,7 +374,7 @@
     "team": "Denver Broncos",
     "abbr": "DEN",
     "w": 11,
-    "l": 3,
+    "l": 4,
     "divisionLeader": true,
     "tied": false,
     "me": false
@@ -920,9 +920,8 @@
    "opp": "Denver Broncos",
    "home": false,
    "date": "Fri, Dec 25",
-   "time": "4:30 PM ET",
-   "startISO": "2026-12-25T21:30:00Z",
-   "next": true
+   "result": "W",
+   "score": "24-20"
   },
   {
    "wk": "17",
@@ -930,7 +929,8 @@
    "home": false,
    "date": "Sun, Jan 3",
    "time": "1:00 PM ET",
-   "startISO": "2027-01-03T18:00:00Z"
+   "startISO": "2027-01-03T18:00:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -942,39 +942,35 @@
   }
  ],
  "scouting": {
-  "title": "Denver Broncos",
+  "title": "Miami Dolphins",
   "facts": [
    [
     "Game",
-    "Fri, Dec 25 · 4:30 PM ET · Empower Field at Mile High"
+    "Sun, Jan 3 · 1:00 PM ET · Hard Rock Stadium"
    ],
    [
     "Record",
-    "11-3 · 1st in AFC West (leads by 2 games)"
-   ],
-   [
-    "Line",
-    "BUF -3 · O/U 53.5 · BUF -171 · DEN +144"
+    "1-13 · 4th in AFC East (11.5 games back)"
    ],
    [
     "Last game",
-    "W 31-30 at Raiders"
+    "L 7-28 at Packers"
    ],
    [
     "Streak",
-    "W3"
+    "L8"
    ],
    [
     "Offense",
-    "24.1 points per game (12th of 32)"
+    "14.9 points per game (32nd of 32)"
    ],
    [
     "Defense",
-    "21.4 points allowed per game (11th of 32)"
+    "26.5 points allowed per game (26th of 32)"
    ],
    [
     "Injuries",
-    "Week 16: 2 ruled out (Alex Singleton, Jonathon Cooper)"
+    "Week 17 report isn't in yet"
    ]
   ],
   "keys": [],
@@ -984,32 +980,32 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Denver Broncos official site",
-    "url": "https://www.denverbroncos.com"
+    "name": "Miami Dolphins official site",
+    "url": "https://www.miamidolphins.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "30.3",
+   "v": "29.9",
    "k": "Points per game",
    "rank": 2,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "424 points in 14 games"
+   "d": "448 points in 15 games"
   },
   {
-   "v": "22.1",
+   "v": "21.9",
    "k": "Points allowed per game",
    "rank": 13,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "309 allowed"
+   "d": "329 allowed"
   },
   {
-   "v": "+115",
+   "v": "+119",
    "k": "Point differential",
    "rank": 3,
    "of": 32,

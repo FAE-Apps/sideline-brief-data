@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-26T00:32:00Z",
- "updatedLabel": "Fri, Dec 25, 2026 · 7:32 PM ET",
+ "updated": "2026-12-26T01:02:00Z",
+ "updatedLabel": "Fri, Dec 25, 2026 · 8:02 PM ET",
  "team": {
   "abbr": "DEN",
   "name": "Denver Broncos",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "11-3",
- "divisionPlace": "1st in AFC West (leads by 2 games)",
- "streak": "W3",
+ "record": "11-4",
+ "divisionPlace": "1st in AFC West (leads by 1.5 games)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Week 16",
-  "opponent": "Bills",
-  "opponentRecord": "12-2",
-  "home": true,
-  "kickoffISO": "2026-12-25T21:30:00Z",
-  "dateLabel": "Fri, Dec 25",
-  "timeLabel": "4:30 PM ET",
-  "venue": "Empower Field at Mile High",
-  "line": "BUF -3 · O/U 53.5",
-  "moneyline": "BUF -171 · DEN +144"
+  "week": "Week 17",
+  "opponent": "Patriots",
+  "opponentRecord": "8-6",
+  "home": false,
+  "kickoffISO": "2027-01-04T01:20:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "8:20 PM ET",
+  "venue": "Gillette Stadium",
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 31-30 at Raiders",
-     "body": "The Broncos beat the Raiders 31-30 on the road in Week 15 (Sun, Dec 20). That puts them at 11-3, 1st in AFC West (leads by 2 games). Passing: Bo Nix 30/42, 326 yds, 3 TD, 2 INT. Rushing: Jonah Coleman 10 car, 48 yds, 1 TD. Receiving: Pat Bryant 7 rec, 84 yds, 1 TD.",
+     "tag": "new",
+     "title": "Lost 24-20 vs. Bills",
+     "body": "The Broncos lost to the Bills 24-20 at home in Week 16 (Fri, Dec 25). That puts them at 11-4, 1st in AFC West (leads by 1.5 games).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202612200rai.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612250den.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bills",
-     "body": "Week 16: vs. the Buffalo Bills (12-2), Fri, Dec 25 at 4:30 PM ET, Empower Field at Mile High.",
+     "title": "Up next: at Patriots",
+     "body": "Week 17: at the New England Patriots (8-6), Sun, Jan 3 at 8:20 PM ET, Gillette Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -64,7 +64,7 @@
      "tag": "out",
      "tagText": "2 OUT",
      "title": "Week 16 injury report",
-     "body": "2 out and 2 questionable or doubtful for Week 16. 7 on injured reserve.",
+     "body": "2 out and 2 questionable or doubtful on the Week 16 report. 7 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -197,6 +197,19 @@
     {
      "tag": "",
      "kind": "link",
+     "title": "Bills end the Broncos streak of one-score wins in wild game on Christmas Day",
+     "body": "From Mile High Report, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Mile High Report",
+       "url": "https://www.milehighreport.com/denver-broncos-scores-results/197193/broncos-vs-bills-final-score-christmas-day-week-16"
+      }
+     ],
+     "published": "2026-12-26T00:50:14Z"
+    },
+    {
+     "tag": "",
+     "kind": "link",
      "title": "Denver Broncos vs. Buffalo Bills: Week 16 Live Christmas Day Fan Discussion",
      "body": "From Mile High Report, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
      "sources": [
@@ -205,7 +218,7 @@
        "url": "https://www.milehighreport.com/denver-broncos-discussion/197185/broncos-vs-bills-live-updates-christmas-week-16"
       }
      ],
-     "published": "2026-12-26T00:02:21Z"
+     "published": "2026-12-26T00:49:41Z"
     },
     {
      "tag": "",
@@ -232,19 +245,6 @@
       }
      ],
      "published": "2026-12-25T23:07:25Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Broncos vs. Bills first quarter recap",
-     "body": "From Mile High Report, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Mile High Report",
-       "url": "https://www.milehighreport.com/denver-broncos-news/197191/broncos-vs-bills-first-quarter-recap"
-      }
-     ],
-     "published": "2026-12-25T22:09:44Z"
     }
    ]
   }
@@ -339,14 +339,14 @@
    "note": "Injured reserve"
   }
  ],
- "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse).",
+ "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse). The Week 17 report isn't in yet.",
  "practiceReport": [],
  "standings": [
   {
    "team": "Denver Broncos",
    "abbr": "DEN",
    "w": 11,
-   "l": 3,
+   "l": 4,
    "me": true
   },
   {
@@ -379,7 +379,7 @@
     "seed": 1,
     "team": "Buffalo Bills",
     "abbr": "BUF",
-    "w": 12,
+    "w": 13,
     "l": 2,
     "divisionLeader": true,
     "tied": false,
@@ -390,7 +390,7 @@
     "team": "Denver Broncos",
     "abbr": "DEN",
     "w": 11,
-    "l": 3,
+    "l": 4,
     "divisionLeader": true,
     "tied": false,
     "me": true
@@ -944,9 +944,8 @@
    "opp": "Buffalo Bills",
    "home": true,
    "date": "Fri, Dec 25",
-   "time": "4:30 PM ET",
-   "startISO": "2026-12-25T21:30:00Z",
-   "next": true
+   "result": "L",
+   "score": "20-24"
   },
   {
    "wk": "17",
@@ -954,7 +953,8 @@
    "home": false,
    "date": "Sun, Jan 3",
    "time": "8:20 PM ET",
-   "startISO": "2027-01-04T01:20:00Z"
+   "startISO": "2027-01-04T01:20:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -966,39 +966,35 @@
   }
  ],
  "scouting": {
-  "title": "Buffalo Bills",
+  "title": "New England Patriots",
   "facts": [
    [
     "Game",
-    "Fri, Dec 25 · 4:30 PM ET · Empower Field at Mile High"
+    "Sun, Jan 3 · 8:20 PM ET · Gillette Stadium"
    ],
    [
     "Record",
-    "12-2 · 1st in AFC East (leads by 4 games)"
-   ],
-   [
-    "Line",
-    "BUF -3 · O/U 53.5 · BUF -171 · DEN +144"
+    "8-6 · 2nd in AFC East (4.5 games back)"
    ],
    [
     "Last game",
-    "W 34-28 vs. Bears"
+    "W 23-20 at Chiefs"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "30.3 points per game (2nd of 32)"
+    "22.4 points per game (17th of 32)"
    ],
    [
     "Defense",
-    "22.1 points allowed per game (13th of 32)"
+    "21.9 points allowed per game (12th of 32)"
    ],
    [
     "Injuries",
-    "Week 16: 4 ruled out (Greg Gaines, Landon Jackson, Keleki Latu…)"
+    "Week 17 report isn't in yet"
    ]
   ],
   "keys": [],
@@ -1008,32 +1004,32 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Buffalo Bills official site",
-    "url": "https://www.buffalobills.com"
+    "name": "New England Patriots official site",
+    "url": "https://www.patriots.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "24.1",
+   "v": "23.8",
    "k": "Points per game",
    "rank": 12,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "337 points in 14 games"
+   "d": "357 points in 15 games"
   },
   {
-   "v": "21.4",
+   "v": "21.5",
    "k": "Points allowed per game",
    "rank": 11,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "299 allowed"
+   "d": "323 allowed"
   },
   {
-   "v": "+38",
+   "v": "+34",
    "k": "Point differential",
    "rank": 11,
    "of": 32,
