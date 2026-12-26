@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-24T23:18:29Z",
- "updatedLabel": "Thu, Dec 24, 2026 · 6:18 PM ET",
+ "updated": "2026-12-26T20:24:32Z",
+ "updatedLabel": "Sat, Dec 26, 2026 · 3:24 PM ET",
  "team": {
   "abbr": "UVA",
   "name": "Virginia Cavaliers",
@@ -10,39 +10,18 @@
   "league": "NCAAF"
  },
  "season": "2026",
- "record": "7-5",
+ "record": "7-6",
  "divisionPlace": "T-5th in ACC (5-4 conference)",
- "streak": "W3",
- "nextGame": {
-  "week": "Bad Boy Mowers Pinstripe Bowl",
-  "opponent": "Northwestern",
-  "opponentRecord": "7-5",
-  "home": false,
-  "kickoffISO": "2026-12-26T17:00:00Z",
-  "dateLabel": "Sat, Dec 26",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Yankee Stadium",
-  "note": "Neutral site"
- },
+ "streak": "L1",
+ "nextGame": null,
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 37-13 at Virginia Tech",
-     "body": "Virginia beat Virginia Tech 37-13 on the road (Sat, Nov 28). That puts them at 7-5, T-5th in ACC (5-4 conference).",
-     "sources": [
-      {
-       "name": "CollegeFootballData.com",
-       "url": "https://collegefootballdata.com"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "Up next: vs. Northwestern",
-     "body": "Bad Boy Mowers Pinstripe Bowl: vs. Northwestern (7-5), Sat, Dec 26 at 12:00 PM ET, Yankee Stadium.",
+     "tag": "new",
+     "title": "Lost 20-14 vs. Northwestern",
+     "body": "Virginia lost to Northwestern 20-14 on a neutral site (Sat, Dec 26). That puts them at 7-6, T-5th in ACC (5-4 conference).",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -304,72 +283,36 @@
    "label": "Bowl",
    "labelSpoken": "Bad Boy Mowers Pinstripe Bowl",
    "date": "Sat, Dec 26",
-   "time": "12:00 PM ET",
-   "startISO": "2026-12-26T17:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "14-20"
   }
  ],
- "scouting": {
-  "title": "Northwestern Wildcats",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 26 · 12:00 PM ET · Yankee Stadium"
-   ],
-   [
-    "Record",
-    "7-5 · T-9th in Big Ten (4-5 conference)"
-   ],
-   [
-    "Last game",
-    "W 31-17 vs. Illinois"
-   ],
-   [
-    "Streak",
-    "W1"
-   ],
-   [
-    "Offense",
-    "28.8 points per game (56th of 138)"
-   ],
-   [
-    "Defense",
-    "19.9 points allowed per game (27th of 138)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeFootballData.com",
-    "url": "https://collegefootballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "28.9",
+   "v": "27.8",
    "k": "Points per game",
-   "rank": 55,
+   "rank": 65,
    "of": 138,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "347 points in 12 games"
+   "d": "361 points in 13 games"
   },
   {
-   "v": "21.0",
+   "v": "20.9",
    "k": "Points allowed per game",
    "rank": 35,
    "of": 138,
    "tie": false,
    "lowIsGood": true,
-   "d": "252 allowed"
+   "d": "272 allowed"
   },
   {
-   "v": "+95",
+   "v": "+89",
    "k": "Point differential",
-   "rank": 45,
+   "rank": 46,
    "of": 138,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],
