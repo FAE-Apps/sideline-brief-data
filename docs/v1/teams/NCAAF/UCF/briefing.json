@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T01:53:14Z",
- "updatedLabel": "Sat, Dec 26, 2026 · 8:53 PM ET",
+ "updated": "2026-12-27T11:25:20Z",
+ "updatedLabel": "Sun, Dec 27, 2026 · 6:25 AM ET",
  "team": {
   "abbr": "UCF",
   "name": "UCF Knights",
@@ -10,39 +10,18 @@
   "league": "NCAAF"
  },
  "season": "2026",
- "record": "6-6",
+ "record": "7-6",
  "divisionPlace": "T-7th in Big 12 (4-5 conference)",
- "streak": "L1",
- "nextGame": {
-  "week": "Cactus Bowl",
-  "opponent": "Minnesota",
-  "opponentRecord": "6-6",
-  "home": true,
-  "kickoffISO": "2026-12-27T00:30:00Z",
-  "dateLabel": "Sat, Dec 26",
-  "timeLabel": "7:30 PM ET",
-  "venue": "Mountain America Stadium",
-  "note": "Neutral site"
- },
+ "streak": "W1",
+ "nextGame": null,
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 47-28 at Colorado",
-     "body": "UCF lost to Colorado 47-28 on the road (Sat, Nov 28). That puts them at 6-6, T-7th in Big 12 (4-5 conference).",
-     "sources": [
-      {
-       "name": "CollegeFootballData.com",
-       "url": "https://collegefootballdata.com"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "Up next: vs. Minnesota",
-     "body": "Cactus Bowl: vs. Minnesota (6-6), Sat, Dec 26 at 7:30 PM ET, Mountain America Stadium.",
+     "tag": "new",
+     "title": "Won 24-3 vs. Minnesota",
+     "body": "UCF beat Minnesota 24-3 on a neutral site (Sat, Dec 26). That puts them at 7-6, T-7th in Big 12 (4-5 conference).",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -99,6 +78,13 @@
    "me": false
   },
   {
+   "team": "UCF Knights",
+   "abbr": "UCF",
+   "w": 4,
+   "l": 5,
+   "me": true
+  },
+  {
    "team": "Baylor Bears",
    "abbr": "BAY",
    "w": 4,
@@ -111,13 +97,6 @@
    "w": 4,
    "l": 5,
    "me": false
-  },
-  {
-   "team": "UCF Knights",
-   "abbr": "UCF",
-   "w": 4,
-   "l": 5,
-   "me": true
   },
   {
    "team": "Arizona State Sun Devils",
@@ -297,72 +276,36 @@
    "label": "Bowl",
    "labelSpoken": "Cactus Bowl",
    "date": "Sat, Dec 26",
-   "time": "7:30 PM ET",
-   "startISO": "2026-12-27T00:30:00Z",
-   "next": true
+   "result": "W",
+   "score": "24-3"
   }
  ],
- "scouting": {
-  "title": "Minnesota Golden Gophers",
-  "facts": [
-   [
-    "Game",
-    "Sat, Dec 26 · 7:30 PM ET · Mountain America Stadium"
-   ],
-   [
-    "Record",
-    "6-6 · T-9th in Big Ten (4-5 conference)"
-   ],
-   [
-    "Last game",
-    "L 5-28 at Wisconsin"
-   ],
-   [
-    "Streak",
-    "L1"
-   ],
-   [
-    "Offense",
-    "21.8 points per game (109th of 138)"
-   ],
-   [
-    "Defense",
-    "23.8 points allowed per game (63rd of 138)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeFootballData.com",
-    "url": "https://collegefootballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "30.0",
+   "v": "29.5",
    "k": "Points per game",
-   "rank": 44,
-   "of": 138,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "360 points in 12 games"
-  },
-  {
-   "v": "27.0",
-   "k": "Points allowed per game",
-   "rank": 86,
+   "rank": 47,
    "of": 138,
    "tie": true,
-   "lowIsGood": true,
-   "d": "324 allowed"
+   "lowIsGood": false,
+   "d": "384 points in 13 games"
   },
   {
-   "v": "+36",
-   "k": "Point differential",
-   "rank": 67,
+   "v": "25.2",
+   "k": "Points allowed per game",
+   "rank": 75,
    "of": 138,
    "tie": false,
+   "lowIsGood": true,
+   "d": "327 allowed"
+  },
+  {
+   "v": "+57",
+   "k": "Point differential",
+   "rank": 57,
+   "of": 138,
+   "tie": true,
    "lowIsGood": false
   }
  ],
