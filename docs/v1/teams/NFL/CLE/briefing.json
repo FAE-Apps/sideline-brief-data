@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T20:51:45Z",
- "updatedLabel": "Sun, Dec 27, 2026 · 3:51 PM ET",
+ "updated": "2026-12-27T21:32:00Z",
+ "updatedLabel": "Sun, Dec 27, 2026 · 4:32 PM ET",
  "team": {
   "abbr": "CLE",
   "name": "Cleveland Browns",
@@ -11,7 +11,7 @@
  },
  "season": "2026",
  "record": "8-6",
- "divisionPlace": "3rd in AFC North (1.5 games back)",
+ "divisionPlace": "2nd in AFC North (1.5 games back)",
  "streak": "L1",
  "nextGame": {
   "week": "Week 16",
@@ -32,7 +32,7 @@
     {
      "tag": "",
      "title": "Lost 21-13 at Giants",
-     "body": "The Browns lost to the Giants 21-13 on the road in Week 15 (Sun, Dec 20). That puts them at 8-6, 3rd in AFC North (1.5 games back). Passing: Shedeur Sanders 15/25, 208 yds, 2 INT. Rushing: Dylan Sampson 9 car, 48 yds. Receiving: Harold Fannin Jr. 7 rec, 114 yds.",
+     "body": "The Browns lost to the Giants 21-13 on the road in Week 15 (Sun, Dec 20). That puts them at 8-6, 2nd in AFC North (1.5 games back). Passing: Shedeur Sanders 15/25, 208 yds, 2 INT. Rushing: Dylan Sampson 9 car, 48 yds. Receiving: Harold Fannin Jr. 7 rec, 114 yds.",
      "sources": [
       {
        "name": "Pro Football Reference box score",
@@ -358,19 +358,19 @@
    "me": false
   },
   {
-   "team": "Pittsburgh Steelers",
-   "abbr": "PIT",
-   "w": 8,
-   "l": 5,
-   "me": false,
-   "t": 1
-  },
-  {
    "team": "Cleveland Browns",
    "abbr": "CLE",
    "w": 8,
    "l": 6,
    "me": true
+  },
+  {
+   "team": "Pittsburgh Steelers",
+   "abbr": "PIT",
+   "w": 8,
+   "l": 6,
+   "me": false,
+   "t": 1
   },
   {
    "team": "Baltimore Ravens",
@@ -437,33 +437,33 @@
    },
    {
     "seed": 6,
+    "team": "Cleveland Browns",
+    "abbr": "CLE",
+    "w": 8,
+    "l": 6,
+    "divisionLeader": false,
+    "tied": false,
+    "me": true
+   },
+   {
+    "seed": 7,
     "team": "Pittsburgh Steelers",
     "abbr": "PIT",
     "w": 8,
-    "l": 5,
+    "l": 6,
     "divisionLeader": false,
     "tied": false,
     "me": false,
     "t": 1
    },
    {
-    "seed": 7,
-    "team": "Cleveland Browns",
-    "abbr": "CLE",
-    "w": 8,
-    "l": 6,
-    "divisionLeader": false,
-    "tied": true,
-    "me": true
-   },
-   {
     "seed": 8,
     "team": "New England Patriots",
     "abbr": "NE",
     "w": 8,
-    "l": 6,
+    "l": 7,
     "divisionLeader": false,
-    "tied": true,
+    "tied": false,
     "me": false
    },
    {
@@ -473,14 +473,14 @@
     "w": 6,
     "l": 9,
     "divisionLeader": false,
-    "tied": false,
+    "tied": true,
     "me": false
    },
    {
     "seed": 10,
-    "team": "Las Vegas Raiders",
-    "abbr": "LV",
-    "w": 5,
+    "team": "New York Jets",
+    "abbr": "NYJ",
+    "w": 6,
     "l": 9,
     "divisionLeader": false,
     "tied": true,
@@ -488,12 +488,12 @@
    },
    {
     "seed": 11,
-    "team": "New York Jets",
-    "abbr": "NYJ",
+    "team": "Las Vegas Raiders",
+    "abbr": "LV",
     "w": 5,
     "l": 9,
     "divisionLeader": false,
-    "tied": true,
+    "tied": false,
     "me": false
    },
    {
@@ -531,7 +531,7 @@
     "seed": 15,
     "team": "Los Angeles Chargers",
     "abbr": "LAC",
-    "w": 2,
+    "w": 3,
     "l": 12,
     "divisionLeader": false,
     "tied": false,
@@ -542,7 +542,7 @@
     "team": "Miami Dolphins",
     "abbr": "MIA",
     "w": 1,
-    "l": 13,
+    "l": 14,
     "divisionLeader": false,
     "tied": false,
     "me": false
@@ -1004,7 +1004,7 @@
    ],
    [
     "Defense",
-    "26.1 points allowed per game (24th of 32)"
+    "26.1 points allowed per game (26th of 32)"
    ],
    [
     "Injuries",
@@ -1027,7 +1027,7 @@
   {
    "v": "19.1",
    "k": "Points per game",
-   "rank": 27,
+   "rank": 26,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
