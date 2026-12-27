@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T01:53:14Z",
- "updatedLabel": "Sat, Dec 26, 2026 · 8:53 PM ET",
+ "updated": "2026-12-27T20:58:36Z",
+ "updatedLabel": "Sun, Dec 27, 2026 · 3:58 PM ET",
  "team": {
   "abbr": "DUQ",
   "name": "Duquesne Dukes",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-5",
- "divisionPlace": "T-11th in A-10 by overall record",
- "streak": "L2",
+ "record": "9-5",
+ "divisionPlace": "T-10th in A-10 by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Cleary University",
-  "opponentRecord": null,
+  "week": "Game 15",
+  "opponent": "Davidson",
+  "opponentRecord": "12-2",
   "home": true,
-  "kickoffISO": "2026-12-27T19:00:00Z",
-  "dateLabel": "Sun, Dec 27",
-  "timeLabel": "2:00 PM ET",
+  "kickoffISO": "2026-12-31T00:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "7:00 PM ET",
   "venue": "UPMC Cooper Fieldhouse",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 79-76 vs. Niagara",
-     "body": "Duquesne lost to Niagara 79-76 at home (Sun, Dec 20). That puts them at 8-5, T-11th in A-10 by overall record.",
+     "tag": "new",
+     "title": "Won 100-77 vs. Cleary University",
+     "body": "Duquesne beat Cleary University 100-77 at home (Sun, Dec 27). That puts them at 9-5, T-10th in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Cleary University",
-     "body": "Game 14: vs. Cleary University, Sun, Dec 27 at 2:00 PM ET, UPMC Cooper Fieldhouse.",
+     "title": "Up next: vs. Davidson",
+     "body": "Game 15: vs. Davidson (12-2), Wed, Dec 30 at 7:00 PM ET, UPMC Cooper Fieldhouse.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -237,6 +237,13 @@
    "me": false
   },
   {
+   "team": "Duquesne Dukes",
+   "abbr": "DUQ",
+   "w": 9,
+   "l": 5,
+   "me": true
+  },
+  {
    "team": "Richmond Spiders",
    "abbr": "RICH",
    "w": 9,
@@ -249,13 +256,6 @@
    "w": 8,
    "l": 5,
    "me": false
-  },
-  {
-   "team": "Duquesne Dukes",
-   "abbr": "DUQ",
-   "w": 8,
-   "l": 5,
-   "me": true
   },
   {
    "team": "La Salle Explorers",
@@ -410,9 +410,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 27",
-   "time": "2:00 PM ET",
-   "startISO": "2026-12-27T19:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "100-77"
   },
   {
    "wk": "15",
@@ -422,7 +421,8 @@
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
    "time": "7:00 PM ET",
-   "startISO": "2026-12-31T00:00:00Z"
+   "startISO": "2026-12-31T00:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -569,32 +569,67 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Davidson Wildcats",
+  "facts": [
+   [
+    "Game",
+    "Wed, Dec 30 · 7:00 PM ET · UPMC Cooper Fieldhouse"
+   ],
+   [
+    "Record",
+    "12-2 · T-1st in A-10 by overall record"
+   ],
+   [
+    "Last game",
+    "W 98-79 vs. UT Martin"
+   ],
+   [
+    "Streak",
+    "W9"
+   ],
+   [
+    "Offense",
+    "75.4 points per game (215th of 365)"
+   ],
+   [
+    "Defense",
+    "62.9 points allowed per game (19th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "72.2",
+   "v": "74.2",
    "k": "Points per game",
-   "rank": 280,
+   "rank": 243,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "939 points in 13 games"
+   "d": "1039 points in 14 games"
   },
   {
-   "v": "66.8",
+   "v": "67.6",
    "k": "Points allowed per game",
-   "rank": 69,
+   "rank": 78,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "869 allowed"
+   "d": "946 allowed"
   },
   {
-   "v": "+70",
+   "v": "+93",
    "k": "Point differential",
-   "rank": 182,
+   "rank": 159,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],
