@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T21:32:00Z",
- "updatedLabel": "Sun, Dec 27, 2026 · 4:32 PM ET",
+ "updated": "2026-12-27T22:02:01Z",
+ "updatedLabel": "Sun, Dec 27, 2026 · 5:02 PM ET",
  "team": {
   "abbr": "LAC",
   "name": "Los Angeles Chargers",
@@ -197,12 +197,25 @@
     {
      "tag": "",
      "kind": "link",
-     "title": "Chargers-Dolphins Live Game Recap: Bolts, Fins battle for rights to No. 1 pick",
+     "title": "Chargers NFL draft 2027: 1st-round draft order, projected picks after Week 16",
      "body": "From Bolts From The Blue, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
      "sources": [
       {
        "name": "Bolts From The Blue",
-       "url": "https://www.boltsfromtheblue.com/los-angeles-chargers-news/68223/chargers-dolphins-live-game-recap-justin-herbert-no-1-pick-2027-draft"
+       "url": "https://www.boltsfromtheblue.com/los-angeles-chargers-draft/68107/chargers-nfl-draft-2027-1st-round-draft-order-projected-picks-week-16-updated"
+      }
+     ],
+     "published": "2026-12-27T21:45:40Z"
+    },
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Chargers-Dolphins Game Recap: Bolts escape as Miami misses game-winning kick",
+     "body": "From Bolts From The Blue, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Bolts From The Blue",
+       "url": "https://www.boltsfromtheblue.com/los-angeles-chargers-news/68223/chargers-dolphins-game-recap-justin-herbert-no-1-pick-2027-draft"
       }
      ],
      "published": "2026-12-27T17:47:07Z"
@@ -232,19 +245,6 @@
       }
      ],
      "published": "2026-12-27T15:03:32Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Chargers vs. Dolphins Week 16: How to watch, game time, TV schedule, streaming, and more",
-     "body": "From Bolts From The Blue, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Bolts From The Blue",
-       "url": "https://www.boltsfromtheblue.com/los-angeles-chargers-game-information/68206/chargers-vs-dolphins-week-16-how-to-watch-game-time-tv-schedule-streaming-and-more"
-      }
-     ],
-     "published": "2026-12-27T14:52:59Z"
     }
    ]
   }
@@ -475,16 +475,6 @@
    },
    {
     "seed": 6,
-    "team": "Cleveland Browns",
-    "abbr": "CLE",
-    "w": 8,
-    "l": 6,
-    "divisionLeader": false,
-    "tied": false,
-    "me": false
-   },
-   {
-    "seed": 7,
     "team": "Pittsburgh Steelers",
     "abbr": "PIT",
     "w": 8,
@@ -495,13 +485,23 @@
     "t": 1
    },
    {
+    "seed": 7,
+    "team": "Cleveland Browns",
+    "abbr": "CLE",
+    "w": 8,
+    "l": 7,
+    "divisionLeader": false,
+    "tied": true,
+    "me": false
+   },
+   {
     "seed": 8,
     "team": "New England Patriots",
     "abbr": "NE",
     "w": 8,
     "l": 7,
     "divisionLeader": false,
-    "tied": false,
+    "tied": true,
     "me": false
    },
    {
@@ -526,6 +526,17 @@
    },
    {
     "seed": 11,
+    "team": "Baltimore Ravens",
+    "abbr": "BAL",
+    "w": 5,
+    "l": 9,
+    "divisionLeader": false,
+    "tied": false,
+    "me": false,
+    "t": 1
+   },
+   {
+    "seed": 12,
     "team": "Las Vegas Raiders",
     "abbr": "LV",
     "w": 5,
@@ -533,17 +544,6 @@
     "divisionLeader": false,
     "tied": false,
     "me": false
-   },
-   {
-    "seed": 12,
-    "team": "Baltimore Ravens",
-    "abbr": "BAL",
-    "w": 4,
-    "l": 9,
-    "divisionLeader": false,
-    "tied": false,
-    "me": false,
-    "t": 1
    },
    {
     "seed": 13,
@@ -1070,7 +1070,7 @@
   {
    "v": "26.0",
    "k": "Points allowed per game",
-   "rank": 24,
+   "rank": 25,
    "of": 32,
    "tie": false,
    "lowIsGood": true,

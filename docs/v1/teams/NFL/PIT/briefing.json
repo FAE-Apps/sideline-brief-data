@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T21:32:00Z",
- "updatedLabel": "Sun, Dec 27, 2026 · 4:32 PM ET",
+ "updated": "2026-12-27T22:02:01Z",
+ "updatedLabel": "Sun, Dec 27, 2026 · 5:02 PM ET",
  "team": {
   "abbr": "PIT",
   "name": "Pittsburgh Steelers",
@@ -11,7 +11,7 @@
  },
  "season": "2026",
  "record": "8-6-1",
- "divisionPlace": "3rd in AFC North (1.5 games back)",
+ "divisionPlace": "2nd in AFC North (1.5 games back)",
  "streak": "L1",
  "nextGame": {
   "week": "Week 17",
@@ -32,7 +32,7 @@
     {
      "tag": "new",
      "title": "Lost 16-6 vs. Panthers",
-     "body": "The Steelers lost to the Panthers 16-6 at home in Week 16 (Sun, Dec 27). That puts them at 8-6-1, 3rd in AFC North (1.5 games back).",
+     "body": "The Steelers lost to the Panthers 16-6 at home in Week 16 (Sun, Dec 27). That puts them at 8-6-1, 2nd in AFC North (1.5 games back).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
@@ -197,6 +197,19 @@
     {
      "tag": "",
      "kind": "link",
+     "title": "Will Howard throws 4 INTs, Steelers fall to Panthers",
+     "body": "From Behind the Steel Curtain, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Behind the Steel Curtain",
+       "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-game-information/180202/will-howard-throws-4-ints-steelers-fall-to-panthers"
+      }
+     ],
+     "published": "2026-12-27T21:28:26Z"
+    },
+    {
+     "tag": "",
+     "kind": "link",
      "title": "Sunday NFL late games thread: Week 16",
      "body": "From Behind the Steel Curtain, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
      "sources": [
@@ -232,19 +245,6 @@
       }
      ],
      "published": "2026-12-27T17:45:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Steelers vs. Panthers: Week 16 game chat",
-     "body": "From Behind the Steel Curtain, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Behind the Steel Curtain",
-       "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-discussion/180072/steelers-vs-panthers-week-16-game-chat"
-      }
-     ],
-     "published": "2026-12-27T17:30:00Z"
     }
    ]
   }
@@ -382,13 +382,6 @@
    "me": false
   },
   {
-   "team": "Cleveland Browns",
-   "abbr": "CLE",
-   "w": 8,
-   "l": 6,
-   "me": false
-  },
-  {
    "team": "Pittsburgh Steelers",
    "abbr": "PIT",
    "w": 8,
@@ -397,9 +390,16 @@
    "t": 1
   },
   {
+   "team": "Cleveland Browns",
+   "abbr": "CLE",
+   "w": 8,
+   "l": 7,
+   "me": false
+  },
+  {
    "team": "Baltimore Ravens",
    "abbr": "BAL",
-   "w": 4,
+   "w": 5,
    "l": 9,
    "me": false,
    "t": 1
@@ -461,16 +461,6 @@
    },
    {
     "seed": 6,
-    "team": "Cleveland Browns",
-    "abbr": "CLE",
-    "w": 8,
-    "l": 6,
-    "divisionLeader": false,
-    "tied": false,
-    "me": false
-   },
-   {
-    "seed": 7,
     "team": "Pittsburgh Steelers",
     "abbr": "PIT",
     "w": 8,
@@ -481,13 +471,23 @@
     "t": 1
    },
    {
+    "seed": 7,
+    "team": "Cleveland Browns",
+    "abbr": "CLE",
+    "w": 8,
+    "l": 7,
+    "divisionLeader": false,
+    "tied": true,
+    "me": false
+   },
+   {
     "seed": 8,
     "team": "New England Patriots",
     "abbr": "NE",
     "w": 8,
     "l": 7,
     "divisionLeader": false,
-    "tied": false,
+    "tied": true,
     "me": false
    },
    {
@@ -512,6 +512,17 @@
    },
    {
     "seed": 11,
+    "team": "Baltimore Ravens",
+    "abbr": "BAL",
+    "w": 5,
+    "l": 9,
+    "divisionLeader": false,
+    "tied": false,
+    "me": false,
+    "t": 1
+   },
+   {
+    "seed": 12,
     "team": "Las Vegas Raiders",
     "abbr": "LV",
     "w": 5,
@@ -519,17 +530,6 @@
     "divisionLeader": false,
     "tied": false,
     "me": false
-   },
-   {
-    "seed": 12,
-    "team": "Baltimore Ravens",
-    "abbr": "BAL",
-    "w": 4,
-    "l": 9,
-    "divisionLeader": false,
-    "tied": false,
-    "me": false,
-    "t": 1
    },
    {
     "seed": 13,

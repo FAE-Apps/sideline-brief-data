@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T21:32:00Z",
- "updatedLabel": "Sun, Dec 27, 2026 · 4:32 PM ET",
+ "updated": "2026-12-27T22:02:01Z",
+ "updatedLabel": "Sun, Dec 27, 2026 · 5:02 PM ET",
  "team": {
   "abbr": "LV",
   "name": "Las Vegas Raiders",
@@ -419,16 +419,6 @@
    },
    {
     "seed": 6,
-    "team": "Cleveland Browns",
-    "abbr": "CLE",
-    "w": 8,
-    "l": 6,
-    "divisionLeader": false,
-    "tied": false,
-    "me": false
-   },
-   {
-    "seed": 7,
     "team": "Pittsburgh Steelers",
     "abbr": "PIT",
     "w": 8,
@@ -439,13 +429,23 @@
     "t": 1
    },
    {
+    "seed": 7,
+    "team": "Cleveland Browns",
+    "abbr": "CLE",
+    "w": 8,
+    "l": 7,
+    "divisionLeader": false,
+    "tied": true,
+    "me": false
+   },
+   {
     "seed": 8,
     "team": "New England Patriots",
     "abbr": "NE",
     "w": 8,
     "l": 7,
     "divisionLeader": false,
-    "tied": false,
+    "tied": true,
     "me": false
    },
    {
@@ -470,6 +470,17 @@
    },
    {
     "seed": 11,
+    "team": "Baltimore Ravens",
+    "abbr": "BAL",
+    "w": 5,
+    "l": 9,
+    "divisionLeader": false,
+    "tied": false,
+    "me": false,
+    "t": 1
+   },
+   {
+    "seed": 12,
     "team": "Las Vegas Raiders",
     "abbr": "LV",
     "w": 5,
@@ -477,17 +488,6 @@
     "divisionLeader": false,
     "tied": false,
     "me": true
-   },
-   {
-    "seed": 12,
-    "team": "Baltimore Ravens",
-    "abbr": "BAL",
-    "w": 4,
-    "l": 9,
-    "divisionLeader": false,
-    "tied": false,
-    "me": false,
-    "t": 1
    },
    {
     "seed": 13,

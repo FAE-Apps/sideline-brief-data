@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T21:32:00Z",
- "updatedLabel": "Sun, Dec 27, 2026 · 4:32 PM ET",
+ "updated": "2026-12-27T22:02:01Z",
+ "updatedLabel": "Sun, Dec 27, 2026 · 5:02 PM ET",
  "team": {
   "abbr": "IND",
   "name": "Indianapolis Colts",
@@ -16,7 +16,7 @@
  "nextGame": {
   "week": "Week 17",
   "opponent": "Browns",
-  "opponentRecord": "8-6",
+  "opponentRecord": "8-7",
   "home": false,
   "kickoffISO": "2027-01-03T18:00:00Z",
   "dateLabel": "Sun, Jan 3",
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: at Browns",
-     "body": "Week 17: at the Cleveland Browns (8-6), Sun, Jan 3 at 1:00 PM ET, Huntington Bank Field.",
+     "body": "Week 17: at the Cleveland Browns (8-7), Sun, Jan 3 at 1:00 PM ET, Huntington Bank Field.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -427,16 +427,6 @@
    },
    {
     "seed": 6,
-    "team": "Cleveland Browns",
-    "abbr": "CLE",
-    "w": 8,
-    "l": 6,
-    "divisionLeader": false,
-    "tied": false,
-    "me": false
-   },
-   {
-    "seed": 7,
     "team": "Pittsburgh Steelers",
     "abbr": "PIT",
     "w": 8,
@@ -447,13 +437,23 @@
     "t": 1
    },
    {
+    "seed": 7,
+    "team": "Cleveland Browns",
+    "abbr": "CLE",
+    "w": 8,
+    "l": 7,
+    "divisionLeader": false,
+    "tied": true,
+    "me": false
+   },
+   {
     "seed": 8,
     "team": "New England Patriots",
     "abbr": "NE",
     "w": 8,
     "l": 7,
     "divisionLeader": false,
-    "tied": false,
+    "tied": true,
     "me": false
    },
    {
@@ -478,6 +478,17 @@
    },
    {
     "seed": 11,
+    "team": "Baltimore Ravens",
+    "abbr": "BAL",
+    "w": 5,
+    "l": 9,
+    "divisionLeader": false,
+    "tied": false,
+    "me": false,
+    "t": 1
+   },
+   {
+    "seed": 12,
     "team": "Las Vegas Raiders",
     "abbr": "LV",
     "w": 5,
@@ -485,17 +496,6 @@
     "divisionLeader": false,
     "tied": false,
     "me": false
-   },
-   {
-    "seed": 12,
-    "team": "Baltimore Ravens",
-    "abbr": "BAL",
-    "w": 4,
-    "l": 9,
-    "divisionLeader": false,
-    "tied": false,
-    "me": false,
-    "t": 1
    },
    {
     "seed": 13,
@@ -966,23 +966,23 @@
    ],
    [
     "Record",
-    "8-6 · 2nd in AFC North (1.5 games back)"
+    "8-7 · 3rd in AFC North (2 games back)"
    ],
    [
     "Last game",
-    "L 13-21 at Giants"
+    "L 20-23 at Ravens"
    ],
    [
     "Streak",
-    "L1"
+    "L2"
    ],
    [
     "Offense",
-    "19.1 points per game (26th of 32)"
+    "19.2 points per game (25th of 32)"
    ],
    [
     "Defense",
-    "20.0 points allowed per game (8th of 32)"
+    "20.2 points allowed per game (8th of 32)"
    ],
    [
     "Injuries",
@@ -1014,7 +1014,7 @@
   {
    "v": "26.1",
    "k": "Points allowed per game",
-   "rank": 25,
+   "rank": 26,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
