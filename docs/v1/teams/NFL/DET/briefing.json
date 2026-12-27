@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T04:32:00Z",
- "updatedLabel": "Sat, Dec 26, 2026 · 11:32 PM ET",
+ "updated": "2026-12-27T07:17:43Z",
+ "updatedLabel": "Sun, Dec 27, 2026 · 2:17 AM ET",
  "team": {
   "abbr": "DET",
   "name": "Detroit Lions",
@@ -23,7 +23,7 @@
   "timeLabel": "8:15 PM ET",
   "venue": "Ford Field",
   "line": "DET -6 · O/U 50.5",
-  "moneyline": "NYG +230 · DET -281"
+  "moneyline": "NYG +230 · DET -282"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "",
-     "tagText": "Practice",
-     "title": "Week 16 practice report",
-     "body": "In practice, 1 didn't take part and 4 were limited. Game statuses aren't out yet. 15 on injured reserve.",
+     "tag": "out",
+     "tagText": "2 OUT",
+     "title": "Week 16 injury report",
+     "body": "2 out and 5 questionable or doubtful for Week 16. 15 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -251,6 +251,62 @@
  ],
  "injuries": [
   {
+   "player": "Blake Miller",
+   "pos": "T",
+   "injury": "Knee",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 16 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Giovanni Manu",
+   "pos": "T",
+   "injury": "Achilles",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 16 report · practice: Full Participation in Practice"
+  },
+  {
+   "player": "Amon-Ra St. Brown",
+   "pos": "WR",
+   "injury": "Ribs",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Devin Cochran",
+   "pos": "T",
+   "injury": "Knee",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Isiah Pacheco",
+   "pos": "RB",
+   "injury": "Ankle",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Trevor Nowaske",
+   "pos": "LB",
+   "injury": "Illness",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 16 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Tyler Lacy",
+   "pos": "DE",
+   "injury": "Shoulder",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
    "player": "Aidan Hutchinson",
    "pos": "DL",
    "injury": "Injury not listed",
@@ -371,57 +427,8 @@
    "note": "Injured reserve"
   }
  ],
- "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse). Game statuses aren't out yet, so practice participation is listed separately.",
- "practiceReport": [
-  {
-   "player": "Blake Miller",
-   "pos": "T",
-   "injury": "Knee",
-   "status": "DNP"
-  },
-  {
-   "player": "Amon-Ra St. Brown",
-   "pos": "WR",
-   "injury": "Ribs",
-   "status": "Limited"
-  },
-  {
-   "player": "Devin Cochran",
-   "pos": "T",
-   "injury": "Knee",
-   "status": "Limited"
-  },
-  {
-   "player": "Isiah Pacheco",
-   "pos": "RB",
-   "injury": "Ankle",
-   "status": "Limited"
-  },
-  {
-   "player": "Tyler Lacy",
-   "pos": "DE",
-   "injury": "Shoulder",
-   "status": "Limited"
-  },
-  {
-   "player": "Ennis Rakestraw Jr.",
-   "pos": "CB",
-   "injury": "Shoulder",
-   "status": "Full"
-  },
-  {
-   "player": "Giovanni Manu",
-   "pos": "T",
-   "injury": "Achilles",
-   "status": "Full"
-  },
-  {
-   "player": "Sione Vaki",
-   "pos": "RB",
-   "injury": "Concussion",
-   "status": "Full"
-  }
- ],
+ "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse).",
+ "practiceReport": [],
  "standings": [
   {
    "team": "Chicago Bears",
@@ -622,7 +629,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Sat, Dec 26",
+  "updatedLabel": "As of Sun, Dec 27",
   "rows": [
    {
     "group": "Offense",
@@ -1051,7 +1058,7 @@
    ],
    [
     "Line",
-    "DET -6 · O/U 50.5 · NYG +230 · DET -281"
+    "DET -6 · O/U 50.5 · NYG +230 · DET -282"
    ],
    [
     "Last game",
@@ -1071,7 +1078,7 @@
    ],
    [
     "Injuries",
-    "Week 16: game statuses pending"
+    "Week 16: 4 ruled out (Jon Runyan, Darnell Mooney, Paulson Adebo…)"
    ]
   ],
   "keys": [],

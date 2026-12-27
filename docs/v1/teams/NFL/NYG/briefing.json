@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T04:32:00Z",
- "updatedLabel": "Sat, Dec 26, 2026 · 11:32 PM ET",
+ "updated": "2026-12-27T07:17:43Z",
+ "updatedLabel": "Sun, Dec 27, 2026 · 2:17 AM ET",
  "team": {
   "abbr": "NYG",
   "name": "New York Giants",
@@ -23,7 +23,7 @@
   "timeLabel": "8:15 PM ET",
   "venue": "Ford Field",
   "line": "DET -6 · O/U 50.5",
-  "moneyline": "NYG +230 · DET -281"
+  "moneyline": "NYG +230 · DET -282"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "",
-     "tagText": "Practice",
-     "title": "Week 16 practice report",
-     "body": "In practice, 4 didn't take part and 2 were limited. Game statuses aren't out yet. 13 on injured reserve.",
+     "tag": "out",
+     "tagText": "4 OUT",
+     "title": "Week 16 injury report",
+     "body": "4 out and 0 questionable or doubtful for Week 16. 13 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -251,6 +251,38 @@
  ],
  "injuries": [
   {
+   "player": "Darnell Mooney",
+   "pos": "WR",
+   "injury": "Knee",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 16 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Deonte Banks",
+   "pos": "CB",
+   "injury": "Concussion",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 16 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Jon Runyan",
+   "pos": "G",
+   "injury": "Knee",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 16 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Paulson Adebo",
+   "pos": "CB",
+   "injury": "Shoulder",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 16 report · practice: Did Not Participate In Practice"
+  },
+  {
    "player": "Braxton Berrios",
    "pos": "WR",
    "injury": "Injury not listed",
@@ -355,57 +387,8 @@
    "note": "Injured reserve"
   }
  ],
- "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse). Game statuses aren't out yet, so practice participation is listed separately.",
- "practiceReport": [
-  {
-   "player": "Darnell Mooney",
-   "pos": "WR",
-   "injury": "Knee",
-   "status": "DNP"
-  },
-  {
-   "player": "Deonte Banks",
-   "pos": "CB",
-   "injury": "Concussion",
-   "status": "DNP"
-  },
-  {
-   "player": "Jon Runyan",
-   "pos": "G",
-   "injury": "Knee",
-   "status": "DNP"
-  },
-  {
-   "player": "Paulson Adebo",
-   "pos": "CB",
-   "injury": "Shoulder",
-   "status": "DNP"
-  },
-  {
-   "player": "Chris Manhertz",
-   "pos": "TE",
-   "injury": "Knee",
-   "status": "Limited"
-  },
-  {
-   "player": "Kayvon Thibodeaux",
-   "pos": "LB",
-   "injury": "Jaw",
-   "status": "Limited"
-  },
-  {
-   "player": "Cam Skattebo",
-   "pos": "RB",
-   "injury": "Illness",
-   "status": "Full"
-  },
-  {
-   "player": "Francis Mauigoa",
-   "pos": "T",
-   "injury": "Shoulder",
-   "status": "Full"
-  }
- ],
+ "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse).",
+ "practiceReport": [],
  "standings": [
   {
    "team": "New York Giants",
@@ -608,7 +591,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Sat, Dec 26",
+  "updatedLabel": "As of Sun, Dec 27",
   "rows": [
    {
     "group": "Offense",
@@ -675,10 +658,10 @@
     "group": "Offense",
     "pos": "LG",
     "starters": [
-     "Jon Runyan"
+     "Josh Sills"
     ],
     "backups": [
-     "Josh Sills"
+     "Jon Runyan"
     ]
    },
    {
@@ -1047,7 +1030,7 @@
    ],
    [
     "Line",
-    "DET -6 · O/U 50.5 · NYG +230 · DET -281"
+    "DET -6 · O/U 50.5 · NYG +230 · DET -282"
    ],
    [
     "Last game",
@@ -1067,7 +1050,7 @@
    ],
    [
     "Injuries",
-    "Week 16: game statuses pending"
+    "Week 16: 3 ruled out (Giovanni Manu, Thomas Harper, Blake Miller)"
    ]
   ],
   "keys": [],
