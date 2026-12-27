@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T01:53:14Z",
- "updatedLabel": "Sat, Dec 26, 2026 · 8:53 PM ET",
+ "updated": "2026-12-27T10:05:53Z",
+ "updatedLabel": "Sun, Dec 27, 2026 · 5:05 AM ET",
  "team": {
   "abbr": "ORL",
   "name": "Orlando Magic",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "15-14",
+ "record": "16-14",
  "divisionPlace": "6th in the Eastern Conference",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 30",
-  "opponent": "Raptors",
-  "opponentRecord": "12-18",
+  "week": "Game 31",
+  "opponent": "Bucks",
+  "opponentRecord": "5-27",
   "home": true,
-  "kickoffISO": "2026-12-27T00:00:00Z",
-  "dateLabel": "Sat, Dec 26",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-27T23:00:00Z",
+  "dateLabel": "Sun, Dec 27",
+  "timeLabel": "6:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 129-114 vs. Hornets",
-     "body": "The Magic lost to the Hornets 129-114 at home (Wed, Dec 23). They are 15-14, 6th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Won 94-84 vs. Raptors",
+     "body": "The Magic beat the Raptors 94-84 at home (Sat, Dec 26). They are 16-14, 6th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Raptors",
-     "body": "Game 30: vs. the Raptors (12-18), Sat, Dec 26 at 7:00 PM ET.",
+     "title": "Up next: vs. Bucks",
+     "body": "Game 31: vs. the Bucks (5-27), Sun, Dec 27 at 6:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -87,14 +87,14 @@
   {
    "team": "Detroit Pistons",
    "abbr": "DET",
-   "w": 17,
+   "w": 18,
    "l": 13,
    "me": false
   },
   {
    "team": "Orlando Magic",
    "abbr": "ORL",
-   "w": 15,
+   "w": 16,
    "l": 14,
    "me": true
   },
@@ -123,7 +123,7 @@
    "team": "Chicago Bulls",
    "abbr": "CHI",
    "w": 13,
-   "l": 17,
+   "l": 18,
    "me": false
   },
   {
@@ -134,15 +134,15 @@
    "me": false
   },
   {
-   "team": "Toronto Raptors",
-   "abbr": "TOR",
+   "team": "Brooklyn Nets",
+   "abbr": "BKN",
    "w": 12,
-   "l": 18,
+   "l": 19,
    "me": false
   },
   {
-   "team": "Brooklyn Nets",
-   "abbr": "BKN",
+   "team": "Toronto Raptors",
+   "abbr": "TOR",
    "w": 12,
    "l": 19,
    "me": false
@@ -460,9 +460,8 @@
    "label": "Gm 30",
    "labelSpoken": "Game 30",
    "date": "Sat, Dec 26",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-27T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "94-84"
   },
   {
    "wk": "31",
@@ -472,7 +471,8 @@
    "labelSpoken": "Game 31",
    "date": "Sun, Dec 27",
    "time": "6:00 PM ET",
-   "startISO": "2026-12-27T23:00:00Z"
+   "startISO": "2026-12-27T23:00:00Z",
+   "next": true
   },
   {
    "wk": "32",
@@ -986,31 +986,31 @@
   }
  ],
  "scouting": {
-  "title": "Toronto Raptors",
+  "title": "Milwaukee Bucks",
   "facts": [
    [
     "Game",
-    "Sat, Dec 26 · 7:00 PM ET"
+    "Sun, Dec 27 · 6:00 PM ET"
    ],
    [
     "Record",
-    "12-18 · T-11th in the Eastern Conference"
+    "5-27 · 15th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 104-141 at Grizzlies"
+    "L 96-104 vs. Timberwolves"
    ],
    [
     "Streak",
-    "L2"
+    "L9"
    ],
    [
     "Offense",
-    "111.3 points per game (20th of 30)"
+    "109.2 points per game (25th of 30)"
    ],
    [
     "Defense",
-    "112.4 points allowed per game (15th of 30)"
+    "119.9 points allowed per game (30th of 30)"
    ]
   ],
   "keys": [],
@@ -1023,25 +1023,25 @@
  },
  "teamStats": [
   {
-   "v": "109.6",
+   "v": "109.1",
    "k": "Points per game",
-   "rank": 24,
+   "rank": 26,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3178 points in 29 games"
+   "d": "3272 points in 30 games"
   },
   {
-   "v": "109.2",
+   "v": "108.4",
    "k": "Points allowed per game",
-   "rank": 9,
+   "rank": 5,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3168 allowed"
+   "d": "3252 allowed"
   },
   {
-   "v": "+10",
+   "v": "+20",
    "k": "Point differential",
    "rank": 15,
    "of": 30,

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T01:53:14Z",
- "updatedLabel": "Sat, Dec 26, 2026 · 8:53 PM ET",
+ "updated": "2026-12-27T10:05:53Z",
+ "updatedLabel": "Sun, Dec 27, 2026 · 5:05 AM ET",
  "team": {
   "abbr": "DET",
   "name": "Detroit Pistons",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "17-13",
+ "record": "18-13",
  "divisionPlace": "5th in the Eastern Conference",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 31",
-  "opponent": "Bulls",
-  "opponentRecord": "13-17",
-  "home": false,
-  "kickoffISO": "2026-12-27T01:00:00Z",
-  "dateLabel": "Sat, Dec 26",
-  "timeLabel": "8:00 PM ET",
+  "week": "Game 32",
+  "opponent": "Trail Blazers",
+  "opponentRecord": "17-14",
+  "home": true,
+  "kickoffISO": "2026-12-28T00:00:00Z",
+  "dateLabel": "Sun, Dec 27",
+  "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 129-102 at Hawks",
-     "body": "The Pistons lost to the Hawks 129-102 on the road (Wed, Dec 23). They are 17-13, 5th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Won 115-106 at Bulls",
+     "body": "The Pistons beat the Bulls 115-106 on the road (Sat, Dec 26). They are 18-13, 5th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Bulls",
-     "body": "Game 31: at the Bulls (13-17), Sat, Dec 26 at 8:00 PM ET.",
+     "title": "Up next: vs. Trail Blazers",
+     "body": "Game 32: vs. the Trail Blazers (17-14), Sun, Dec 27 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Pistons vs. Bulls final score: Isaiah Joe leads Detroit to win",
+     "body": "From Detroit Bad Boys, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Detroit Bad Boys",
+       "url": "https://www.detroitbadboys.com/detroit-pistons-game-day/51827/pistons-vs-bulls-final-score-isaiah-joe-leads-detroit-to-win"
+      }
+     ],
+     "published": "2026-12-27T04:44:48Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-22T17:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Pistons vs. Celtics final score: Great team effort can’t overcome Celtics stars",
-     "body": "From Detroit Bad Boys, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Detroit Bad Boys",
-       "url": "https://www.detroitbadboys.com/detroit-pistons-game-day/51800/pistons-vs-celtics-final-score-great-team-effort-cant-overcome-celtics-stars"
-      }
-     ],
-     "published": "2026-12-21T04:35:56Z"
     }
    ]
   }
@@ -144,14 +144,14 @@
   {
    "team": "Detroit Pistons",
    "abbr": "DET",
-   "w": 17,
+   "w": 18,
    "l": 13,
    "me": true
   },
   {
    "team": "Orlando Magic",
    "abbr": "ORL",
-   "w": 15,
+   "w": 16,
    "l": 14,
    "me": false
   },
@@ -180,7 +180,7 @@
    "team": "Chicago Bulls",
    "abbr": "CHI",
    "w": 13,
-   "l": 17,
+   "l": 18,
    "me": false
   },
   {
@@ -191,15 +191,15 @@
    "me": false
   },
   {
-   "team": "Toronto Raptors",
-   "abbr": "TOR",
+   "team": "Brooklyn Nets",
+   "abbr": "BKN",
    "w": 12,
-   "l": 18,
+   "l": 19,
    "me": false
   },
   {
-   "team": "Brooklyn Nets",
-   "abbr": "BKN",
+   "team": "Toronto Raptors",
+   "abbr": "TOR",
    "w": 12,
    "l": 19,
    "me": false
@@ -527,9 +527,8 @@
    "label": "Gm 31",
    "labelSpoken": "Game 31",
    "date": "Sat, Dec 26",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-27T01:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "115-106"
   },
   {
    "wk": "32",
@@ -539,7 +538,8 @@
    "labelSpoken": "Game 32",
    "date": "Sun, Dec 27",
    "time": "7:00 PM ET",
-   "startISO": "2026-12-28T00:00:00Z"
+   "startISO": "2026-12-28T00:00:00Z",
+   "next": true
   },
   {
    "wk": "33",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "Chicago Bulls",
+  "title": "Portland Trail Blazers",
   "facts": [
    [
     "Game",
-    "Sat, Dec 26 · 8:00 PM ET"
+    "Sun, Dec 27 · 7:00 PM ET"
    ],
    [
     "Record",
-    "13-17 · 10th in the Eastern Conference"
+    "17-14 · T-8th in the Western Conference"
    ],
    [
     "Last game",
-    "W 143-110 at Heat"
+    "L 113-123 at Wizards"
    ],
    [
     "Streak",
-    "W1"
+    "L3"
    ],
    [
     "Offense",
-    "115.9 points per game (5th of 30)"
+    "112.9 points per game (16th of 30)"
    ],
    [
     "Defense",
-    "118.9 points allowed per game (29th of 30)"
+    "110.8 points allowed per game (11th of 30)"
    ]
   ],
   "keys": [],
@@ -1080,13 +1080,13 @@
  },
  "teamStats": [
   {
-   "v": "111.3",
+   "v": "111.4",
    "k": "Points per game",
-   "rank": 21,
+   "rank": 20,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3338 points in 30 games"
+   "d": "3453 points in 31 games"
   },
   {
    "v": "108.3",
@@ -1095,10 +1095,10 @@
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3250 allowed"
+   "d": "3356 allowed"
   },
   {
-   "v": "+88",
+   "v": "+97",
    "k": "Point differential",
    "rank": 7,
    "of": 30,

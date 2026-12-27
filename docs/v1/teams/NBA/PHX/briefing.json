@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T01:53:14Z",
- "updatedLabel": "Sat, Dec 26, 2026 · 8:53 PM ET",
+ "updated": "2026-12-27T10:05:53Z",
+ "updatedLabel": "Sun, Dec 27, 2026 · 5:05 AM ET",
  "team": {
   "abbr": "PHX",
   "name": "Phoenix Suns",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "15-15",
- "divisionPlace": "10th in the Western Conference",
- "streak": "L1",
+ "record": "15-16",
+ "divisionPlace": "T-10th in the Western Conference",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 31",
-  "opponent": "Mavericks",
-  "opponentRecord": "18-11",
-  "home": false,
-  "kickoffISO": "2026-12-27T01:00:00Z",
-  "dateLabel": "Sat, Dec 26",
-  "timeLabel": "8:00 PM ET",
+  "week": "Game 32",
+  "opponent": "Warriors",
+  "opponentRecord": "15-16",
+  "home": true,
+  "kickoffISO": "2026-12-29T02:00:00Z",
+  "dateLabel": "Mon, Dec 28",
+  "timeLabel": "9:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 111-82 vs. Pacers",
-     "body": "The Suns lost to the Pacers 111-82 at home (Wed, Dec 23). They are 15-15, 10th in the Western Conference.",
+     "tag": "new",
+     "title": "Lost 117-109 at Mavericks",
+     "body": "The Suns lost to the Mavericks 117-109 on the road (Sat, Dec 26). They are 15-16, T-10th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Mavericks",
-     "body": "Game 31: at the Mavericks (18-11), Sat, Dec 26 at 8:00 PM ET.",
+     "title": "Up next: vs. Warriors",
+     "body": "Game 32: vs. the Warriors (15-16), Mon, Dec 28 at 9:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,32 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Game Recap: Suns blow 14-point lead, lose to Mavs 117-109",
+     "body": "From Bright Side Of The Sun, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Bright Side Of The Sun",
+       "url": "https://www.brightsideofthesun.com/suns-scores-results/116666/game-recap-suns-blow-second-half-14-point-lead-to-mavs-lose-117-109"
+      }
+     ],
+     "published": "2026-12-27T03:43:41Z"
+    },
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Suns JAM Session Podcast: Suns Get Flagged Again",
+     "body": "From Bright Side Of The Sun, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Bright Side Of The Sun",
+       "url": "https://www.brightsideofthesun.com/suns-jam/116653/suns-jam-session-podcast-suns-get-flagged-again"
+      }
+     ],
+     "published": "2026-12-27T03:10:00Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -80,32 +106,6 @@
       }
      ],
      "published": "2026-12-26T18:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "You can appreciate Devin Booker without drinking the Kool-Aid",
-     "body": "From Bright Side Of The Sun, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Bright Side Of The Sun",
-       "url": "https://www.brightsideofthesun.com/suns-analysis/116632/devin-booker-superstar-debate-realistic-expectations-fandom-roster-limitations-30-game-assessment"
-      }
-     ],
-     "published": "2026-12-26T12:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Suns JAM Session Podcast: Spare Me the Cheerleading",
-     "body": "From Bright Side Of The Sun, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Bright Side Of The Sun",
-       "url": "https://www.brightsideofthesun.com/suns-jam/116650/suns-jam-session-podcast-spare-me-the-cheerleading"
-      }
-     ],
-     "published": "2026-12-26T11:00:00Z"
     }
    ]
   }
@@ -137,7 +137,7 @@
   {
    "team": "Memphis Grizzlies",
    "abbr": "MEM",
-   "w": 21,
+   "w": 22,
    "l": 11,
    "me": false
   },
@@ -151,7 +151,7 @@
   {
    "team": "Dallas Mavericks",
    "abbr": "DAL",
-   "w": 18,
+   "w": 19,
    "l": 11,
    "me": false
   },
@@ -177,18 +177,18 @@
    "me": false
   },
   {
-   "team": "Phoenix Suns",
-   "abbr": "PHX",
-   "w": 15,
-   "l": 15,
-   "me": true
-  },
-  {
    "team": "Golden State Warriors",
    "abbr": "GSW",
    "w": 15,
    "l": 16,
    "me": false
+  },
+  {
+   "team": "Phoenix Suns",
+   "abbr": "PHX",
+   "w": 15,
+   "l": 16,
+   "me": true
   },
   {
    "team": "Utah Jazz",
@@ -208,7 +208,7 @@
    "team": "LA Clippers",
    "abbr": "LAC",
    "w": 6,
-   "l": 23,
+   "l": 24,
    "me": false
   },
   {
@@ -527,9 +527,8 @@
    "label": "Gm 31",
    "labelSpoken": "Game 31",
    "date": "Sat, Dec 26",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-27T01:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "109-117"
   },
   {
    "wk": "32",
@@ -539,7 +538,8 @@
    "labelSpoken": "Game 32",
    "date": "Mon, Dec 28",
    "time": "9:00 PM ET",
-   "startISO": "2026-12-29T02:00:00Z"
+   "startISO": "2026-12-29T02:00:00Z",
+   "next": true
   },
   {
    "wk": "33",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "Dallas Mavericks",
+  "title": "Golden State Warriors",
   "facts": [
    [
     "Game",
-    "Sat, Dec 26 · 8:00 PM ET"
+    "Mon, Dec 28 · 9:00 PM ET"
    ],
    [
     "Record",
-    "18-11 · 6th in the Western Conference"
+    "15-16 · T-10th in the Western Conference"
    ],
    [
     "Last game",
-    "W 117-111 at Kings"
+    "L 108-116 vs. Nuggets"
    ],
    [
     "Streak",
-    "W3"
+    "L3"
    ],
    [
     "Offense",
-    "114.3 points per game (9th of 30)"
+    "113.1 points per game (15th of 30)"
    ],
    [
     "Defense",
-    "111.9 points allowed per game (13th of 30)"
+    "113.8 points allowed per game (19th of 30)"
    ]
   ],
   "keys": [],
@@ -1080,29 +1080,29 @@
  },
  "teamStats": [
   {
-   "v": "112.0",
+   "v": "111.9",
    "k": "Points per game",
    "rank": 18,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3361 points in 30 games"
+   "d": "3470 points in 31 games"
   },
   {
-   "v": "113.6",
+   "v": "113.7",
    "k": "Points allowed per game",
    "rank": 18,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3408 allowed"
+   "d": "3525 allowed"
   },
   {
-   "v": "-47",
+   "v": "-55",
    "k": "Point differential",
-   "rank": 20,
+   "rank": 21,
    "of": 30,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

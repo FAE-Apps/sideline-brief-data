@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T01:53:14Z",
- "updatedLabel": "Sat, Dec 26, 2026 · 8:53 PM ET",
+ "updated": "2026-12-27T10:05:53Z",
+ "updatedLabel": "Sun, Dec 27, 2026 · 5:05 AM ET",
  "team": {
   "abbr": "TOR",
   "name": "Toronto Raptors",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "12-18",
- "divisionPlace": "T-11th in the Eastern Conference",
- "streak": "L2",
+ "record": "12-19",
+ "divisionPlace": "T-12th in the Eastern Conference",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 31",
-  "opponent": "Magic",
-  "opponentRecord": "15-14",
-  "home": false,
-  "kickoffISO": "2026-12-27T00:00:00Z",
-  "dateLabel": "Sat, Dec 26",
-  "timeLabel": "7:00 PM ET",
+  "week": "Game 32",
+  "opponent": "Pelicans",
+  "opponentRecord": "8-25",
+  "home": true,
+  "kickoffISO": "2026-12-29T00:30:00Z",
+  "dateLabel": "Mon, Dec 28",
+  "timeLabel": "7:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 141-104 at Grizzlies",
-     "body": "The Raptors lost to the Grizzlies 141-104 on the road (Wed, Dec 23). They are 12-18, T-11th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Lost 94-84 at Magic",
+     "body": "The Raptors lost to the Magic 94-84 on the road (Sat, Dec 26). They are 12-19, T-12th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Magic",
-     "body": "Game 31: at the Magic (15-14), Sat, Dec 26 at 7:00 PM ET.",
+     "title": "Up next: vs. Pelicans",
+     "body": "Game 32: vs. the Pelicans (8-25), Mon, Dec 28 at 7:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Offensive woes continue for Raptors who drop third straight",
+     "body": "From Raptors HQ, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Raptors HQ",
+       "url": "https://www.raptorshq.com/raptors-scores-results/53864/offensive-woes-continue-for-raptors-who-drop-third-straight"
+      }
+     ],
+     "published": "2026-12-27T02:44:14Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-24T03:55:55Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "All-Star Vote Case: Scottie Barnes leads the Eastern Conference in scoring",
-     "body": "From Raptors HQ, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Raptors HQ",
-       "url": "https://www.raptorshq.com/general/53798/all-star-vote-case-scottie-barnes-leads-the-eastern-conference-in-scoring"
-      }
-     ],
-     "published": "2026-12-23T23:00:00Z"
     }
    ]
   }
@@ -144,14 +144,14 @@
   {
    "team": "Detroit Pistons",
    "abbr": "DET",
-   "w": 17,
+   "w": 18,
    "l": 13,
    "me": false
   },
   {
    "team": "Orlando Magic",
    "abbr": "ORL",
-   "w": 15,
+   "w": 16,
    "l": 14,
    "me": false
   },
@@ -180,7 +180,7 @@
    "team": "Chicago Bulls",
    "abbr": "CHI",
    "w": 13,
-   "l": 17,
+   "l": 18,
    "me": false
   },
   {
@@ -191,18 +191,18 @@
    "me": false
   },
   {
-   "team": "Toronto Raptors",
-   "abbr": "TOR",
-   "w": 12,
-   "l": 18,
-   "me": true
-  },
-  {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
    "w": 12,
    "l": 19,
    "me": false
+  },
+  {
+   "team": "Toronto Raptors",
+   "abbr": "TOR",
+   "w": 12,
+   "l": 19,
+   "me": true
   },
   {
    "team": "Washington Wizards",
@@ -527,9 +527,8 @@
    "label": "Gm 31",
    "labelSpoken": "Game 31",
    "date": "Sat, Dec 26",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-27T00:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "84-94"
   },
   {
    "wk": "32",
@@ -539,7 +538,8 @@
    "labelSpoken": "Game 32",
    "date": "Mon, Dec 28",
    "time": "7:30 PM ET",
-   "startISO": "2026-12-29T00:30:00Z"
+   "startISO": "2026-12-29T00:30:00Z",
+   "next": true
   },
   {
    "wk": "33",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "Orlando Magic",
+  "title": "New Orleans Pelicans",
   "facts": [
    [
     "Game",
-    "Sat, Dec 26 · 7:00 PM ET"
+    "Mon, Dec 28 · 7:30 PM ET"
    ],
    [
     "Record",
-    "15-14 · 6th in the Eastern Conference"
+    "8-25 · 13th in the Western Conference"
    ],
    [
     "Last game",
-    "L 114-129 vs. Hornets"
+    "L 110-113 at Nets"
    ],
    [
     "Streak",
-    "L1"
+    "L7"
    ],
    [
     "Offense",
-    "109.6 points per game (24th of 30)"
+    "112.3 points per game (17th of 30)"
    ],
    [
     "Defense",
-    "109.2 points allowed per game (9th of 30)"
+    "118.5 points allowed per game (27th of 30)"
    ]
   ],
   "keys": [],
@@ -1080,27 +1080,27 @@
  },
  "teamStats": [
   {
-   "v": "111.3",
+   "v": "110.4",
    "k": "Points per game",
-   "rank": 20,
+   "rank": 22,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3339 points in 30 games"
+   "d": "3423 points in 31 games"
   },
   {
-   "v": "112.4",
+   "v": "111.8",
    "k": "Points allowed per game",
-   "rank": 15,
+   "rank": 14,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3372 allowed"
+   "d": "3466 allowed"
   },
   {
-   "v": "-33",
+   "v": "-43",
    "k": "Point differential",
-   "rank": 18,
+   "rank": 19,
    "of": 30,
    "tie": false,
    "lowIsGood": false
