@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-26T20:24:32Z",
- "updatedLabel": "Sat, Dec 26, 2026 · 3:24 PM ET",
+ "updated": "2026-12-27T01:53:14Z",
+ "updatedLabel": "Sat, Dec 26, 2026 · 8:53 PM ET",
  "team": {
   "abbr": "ATL",
   "name": "Atlanta Hawks",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "18-11",
+ "record": "18-12",
  "divisionPlace": "4th in the Eastern Conference",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 30",
-  "opponent": "Hornets",
-  "opponentRecord": "11-18",
-  "home": true,
-  "kickoffISO": "2026-12-26T20:30:00Z",
-  "dateLabel": "Sat, Dec 26",
-  "timeLabel": "3:30 PM ET",
+  "week": "Game 31",
+  "opponent": "Spurs",
+  "opponentRecord": "27-7",
+  "home": false,
+  "kickoffISO": "2026-12-28T00:00:00Z",
+  "dateLabel": "Sun, Dec 27",
+  "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 129-102 vs. Pistons",
-     "body": "The Hawks beat the Pistons 129-102 at home (Wed, Dec 23). They are 18-11, 4th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Lost 111-107 vs. Hornets",
+     "body": "The Hawks lost to the Hornets 111-107 at home (Sat, Dec 26). They are 18-12, 4th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Hornets",
-     "body": "Game 30: vs. the Hornets (11-18), Sat, Dec 26 at 3:30 PM ET.",
+     "title": "Up next: at Spurs",
+     "body": "Game 31: at the Spurs (27-7), Sun, Dec 27 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Hawks struggle in the clutch, lose 111-107 to Hornets",
+     "body": "From Peachtree Hoops, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Peachtree Hoops",
+       "url": "https://www.peachtreehoops.com/recaps/74397/hawks-struggle-in-the-clutch-lose-111-107-to-hornets"
+      }
+     ],
+     "published": "2026-12-26T23:16:39Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-24T15:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Dort leads Hawks to dominant 129-102 victory over Pistons",
-     "body": "From Peachtree Hoops, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Peachtree Hoops",
-       "url": "https://www.peachtreehoops.com/recaps/74316/luguentz-dort-leads-hawks-atlanta-dominant-129-102-victory-detroit-pistons-video-final-score-kingston-flemings"
-      }
-     ],
-     "published": "2026-12-24T02:48:00Z"
     }
    ]
   }
@@ -138,7 +138,7 @@
    "team": "Atlanta Hawks",
    "abbr": "ATL",
    "w": 18,
-   "l": 11,
+   "l": 12,
    "me": true
   },
   {
@@ -170,6 +170,13 @@
    "me": false
   },
   {
+   "team": "Indiana Pacers",
+   "abbr": "IND",
+   "w": 14,
+   "l": 17,
+   "me": false
+  },
+  {
    "team": "Chicago Bulls",
    "abbr": "CHI",
    "w": 13,
@@ -177,10 +184,10 @@
    "me": false
   },
   {
-   "team": "Indiana Pacers",
-   "abbr": "IND",
-   "w": 13,
-   "l": 17,
+   "team": "Charlotte Hornets",
+   "abbr": "CHA",
+   "w": 12,
+   "l": 18,
    "me": false
   },
   {
@@ -191,23 +198,16 @@
    "me": false
   },
   {
-   "team": "Charlotte Hornets",
-   "abbr": "CHA",
-   "w": 11,
-   "l": 18,
-   "me": false
-  },
-  {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
-   "w": 11,
+   "w": 12,
    "l": 19,
    "me": false
   },
   {
    "team": "Washington Wizards",
    "abbr": "WAS",
-   "w": 11,
+   "w": 12,
    "l": 20,
    "me": false
   },
@@ -517,9 +517,8 @@
    "label": "Gm 30",
    "labelSpoken": "Game 30",
    "date": "Sat, Dec 26",
-   "time": "3:30 PM ET",
-   "startISO": "2026-12-26T20:30:00Z",
-   "next": true
+   "result": "L",
+   "score": "107-111"
   },
   {
    "wk": "31",
@@ -529,7 +528,8 @@
    "labelSpoken": "Game 31",
    "date": "Sun, Dec 27",
    "time": "7:00 PM ET",
-   "startISO": "2026-12-28T00:00:00Z"
+   "startISO": "2026-12-28T00:00:00Z",
+   "next": true
   },
   {
    "wk": "32",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "Charlotte Hornets",
+  "title": "San Antonio Spurs",
   "facts": [
    [
     "Game",
-    "Sat, Dec 26 · 3:30 PM ET"
+    "Sun, Dec 27 · 7:00 PM ET"
    ],
    [
     "Record",
-    "11-18 · 12th in the Eastern Conference"
+    "27-7 · 1st in the Western Conference"
    ],
    [
     "Last game",
-    "W 129-114 at Magic"
+    "W 93-91 at Knicks"
    ],
    [
     "Streak",
-    "W2"
+    "W4"
    ],
    [
     "Offense",
-    "104.8 points per game (30th of 30)"
+    "114.0 points per game (11th of 30)"
    ],
    [
     "Defense",
-    "108.7 points allowed per game (6th of 30)"
+    "104.9 points allowed per game (2nd of 30)"
    ]
   ],
   "keys": [],
@@ -1080,13 +1080,13 @@
  },
  "teamStats": [
   {
-   "v": "114.2",
+   "v": "114.0",
    "k": "Points per game",
    "rank": 10,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3313 points in 29 games"
+   "d": "3420 points in 30 games"
   },
   {
    "v": "111.4",
@@ -1095,12 +1095,12 @@
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3232 allowed"
+   "d": "3343 allowed"
   },
   {
-   "v": "+81",
+   "v": "+77",
    "k": "Point differential",
-   "rank": 8,
+   "rank": 9,
    "of": 30,
    "tie": false,
    "lowIsGood": false

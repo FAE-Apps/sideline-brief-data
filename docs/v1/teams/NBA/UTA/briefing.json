@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-26T12:51:56Z",
- "updatedLabel": "Sat, Dec 26, 2026 · 7:51 AM ET",
+ "updated": "2026-12-27T01:53:14Z",
+ "updatedLabel": "Sat, Dec 26, 2026 · 8:53 PM ET",
  "team": {
   "abbr": "UTA",
   "name": "Utah Jazz",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "8-23",
+ "record": "8-24",
  "divisionPlace": "12th in the Western Conference",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 32",
-  "opponent": "Pacers",
-  "opponentRecord": "13-17",
-  "home": true,
-  "kickoffISO": "2026-12-26T22:00:00Z",
-  "dateLabel": "Sat, Dec 26",
-  "timeLabel": "5:00 PM ET",
+  "week": "Game 33",
+  "opponent": "Kings",
+  "opponentRecord": "4-25",
+  "home": false,
+  "kickoffISO": "2026-12-27T23:00:00Z",
+  "dateLabel": "Sun, Dec 27",
+  "timeLabel": "6:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 127-114 at Knicks",
-     "body": "The Jazz beat the Knicks 127-114 on the road (Wed, Dec 23). They are 8-23, 12th in the Western Conference.",
+     "tag": "new",
+     "title": "Lost 118-114 vs. Pacers",
+     "body": "The Jazz lost to the Pacers 118-114 at home (Sat, Dec 26). They are 8-24, 12th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Pacers",
-     "body": "Game 32: vs. the Pacers (13-17), Sat, Dec 26 at 5:00 PM ET.",
+     "title": "Up next: at Kings",
+     "body": "Game 33: at the Kings (4-25), Sun, Dec 27 at 6:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Indiana Pacers vs Utah Jazz: Recap and Final Score",
+     "body": "From SLC Dunk, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "SLC Dunk",
+       "url": "https://www.slcdunk.com/utah-jazz-game-coverage/71293/indiana-pacers-vs-utah-jazz-recap-and-final-score"
+      }
+     ],
+     "published": "2026-12-27T00:39:09Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-25T14:21:07Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "The Jazz Down the Champs behind Keyonte’s Career Night",
-     "body": "From SLC Dunk, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "SLC Dunk",
-       "url": "https://www.slcdunk.com/utah-jazz-game-coverage/71253/the-jazz-down-the-champs-behind-keyontes-career-night"
-      }
-     ],
-     "published": "2026-12-24T04:09:04Z"
     }
    ]
   }
@@ -163,15 +163,15 @@
    "me": false
   },
   {
-   "team": "Portland Trail Blazers",
-   "abbr": "POR",
+   "team": "Oklahoma City Thunder",
+   "abbr": "OKC",
    "w": 17,
-   "l": 13,
+   "l": 14,
    "me": false
   },
   {
-   "team": "Oklahoma City Thunder",
-   "abbr": "OKC",
+   "team": "Portland Trail Blazers",
+   "abbr": "POR",
    "w": 17,
    "l": 14,
    "me": false
@@ -194,14 +194,14 @@
    "team": "Utah Jazz",
    "abbr": "UTA",
    "w": 8,
-   "l": 23,
+   "l": 24,
    "me": true
   },
   {
    "team": "New Orleans Pelicans",
    "abbr": "NOP",
    "w": 8,
-   "l": 24,
+   "l": 25,
    "me": false
   },
   {
@@ -537,9 +537,8 @@
    "label": "Gm 32",
    "labelSpoken": "Game 32",
    "date": "Sat, Dec 26",
-   "time": "5:00 PM ET",
-   "startISO": "2026-12-26T22:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "114-118"
   },
   {
    "wk": "33",
@@ -549,7 +548,8 @@
    "labelSpoken": "Game 33",
    "date": "Sun, Dec 27",
    "time": "6:00 PM ET",
-   "startISO": "2026-12-27T23:00:00Z"
+   "startISO": "2026-12-27T23:00:00Z",
+   "next": true
   },
   {
    "wk": "34",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "Indiana Pacers",
+  "title": "Sacramento Kings",
   "facts": [
    [
     "Game",
-    "Sat, Dec 26 · 5:00 PM ET"
+    "Sun, Dec 27 · 6:00 PM ET"
    ],
    [
     "Record",
-    "13-17 · T-9th in the Eastern Conference"
+    "4-25 · 15th in the Western Conference"
    ],
    [
     "Last game",
-    "W 111-82 at Suns"
+    "L 111-117 vs. Mavericks"
    ],
    [
     "Streak",
-    "W1"
+    "L3"
    ],
    [
     "Offense",
-    "113.8 points per game (12th of 30)"
+    "106.8 points per game (29th of 30)"
    ],
    [
     "Defense",
-    "112.7 points allowed per game (16th of 30)"
+    "118.7 points allowed per game (28th of 30)"
    ]
   ],
   "keys": [],
@@ -1086,7 +1086,7 @@
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3452 points in 31 games"
+   "d": "3566 points in 32 games"
   },
   {
    "v": "117.3",
@@ -1095,12 +1095,12 @@
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3637 allowed"
+   "d": "3755 allowed"
   },
   {
-   "v": "-185",
+   "v": "-189",
    "k": "Point differential",
-   "rank": 25,
+   "rank": 26,
    "of": 30,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-26T11:14:58Z",
- "updatedLabel": "Sat, Dec 26, 2026 · 6:14 AM ET",
+ "updated": "2026-12-27T01:53:14Z",
+ "updatedLabel": "Sat, Dec 26, 2026 · 8:53 PM ET",
  "team": {
   "abbr": "NOP",
   "name": "New Orleans Pelicans",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "8-24",
+ "record": "8-25",
  "divisionPlace": "13th in the Western Conference",
- "streak": "L6",
+ "streak": "L7",
  "nextGame": {
-  "week": "Game 33",
-  "opponent": "Nets",
-  "opponentRecord": "11-19",
+  "week": "Game 34",
+  "opponent": "Raptors",
+  "opponentRecord": "12-18",
   "home": false,
-  "kickoffISO": "2026-12-26T23:00:00Z",
-  "dateLabel": "Sat, Dec 26",
-  "timeLabel": "6:00 PM ET",
+  "kickoffISO": "2026-12-29T00:30:00Z",
+  "dateLabel": "Mon, Dec 28",
+  "timeLabel": "7:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 108-98 vs. Thunder",
-     "body": "The Pelicans lost to the Thunder 108-98 at home (Wed, Dec 23). They are 8-24, 13th in the Western Conference.",
+     "tag": "new",
+     "title": "Lost 113-110 at Nets",
+     "body": "The Pelicans lost to the Nets 113-110 on the road (Sat, Dec 26). They are 8-25, 13th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Nets",
-     "body": "Game 33: at the Nets (11-19), Sat, Dec 26 at 6:00 PM ET.",
+     "title": "Up next: at Raptors",
+     "body": "Game 34: at the Raptors (12-18), Mon, Dec 28 at 7:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -106,15 +106,15 @@
    "me": false
   },
   {
-   "team": "Portland Trail Blazers",
-   "abbr": "POR",
+   "team": "Oklahoma City Thunder",
+   "abbr": "OKC",
    "w": 17,
-   "l": 13,
+   "l": 14,
    "me": false
   },
   {
-   "team": "Oklahoma City Thunder",
-   "abbr": "OKC",
+   "team": "Portland Trail Blazers",
+   "abbr": "POR",
    "w": 17,
    "l": 14,
    "me": false
@@ -137,14 +137,14 @@
    "team": "Utah Jazz",
    "abbr": "UTA",
    "w": 8,
-   "l": 23,
+   "l": 24,
    "me": false
   },
   {
    "team": "New Orleans Pelicans",
    "abbr": "NOP",
    "w": 8,
-   "l": 24,
+   "l": 25,
    "me": true
   },
   {
@@ -490,9 +490,8 @@
    "label": "Gm 33",
    "labelSpoken": "Game 33",
    "date": "Sat, Dec 26",
-   "time": "6:00 PM ET",
-   "startISO": "2026-12-26T23:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "110-113"
   },
   {
    "wk": "34",
@@ -502,7 +501,8 @@
    "labelSpoken": "Game 34",
    "date": "Mon, Dec 28",
    "time": "7:30 PM ET",
-   "startISO": "2026-12-29T00:30:00Z"
+   "startISO": "2026-12-29T00:30:00Z",
+   "next": true
   },
   {
    "wk": "35",
@@ -986,31 +986,31 @@
   }
  ],
  "scouting": {
-  "title": "Brooklyn Nets",
+  "title": "Toronto Raptors",
   "facts": [
    [
     "Game",
-    "Sat, Dec 26 · 6:00 PM ET"
+    "Mon, Dec 28 · 7:30 PM ET"
    ],
    [
     "Record",
-    "11-19 · 13th in the Eastern Conference"
+    "12-18 · T-11th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 90-94 vs. Spurs"
+    "L 104-141 at Grizzlies"
    ],
    [
     "Streak",
-    "L1"
+    "L2"
    ],
    [
     "Offense",
-    "109.8 points per game (23rd of 30)"
+    "111.3 points per game (20th of 30)"
    ],
    [
     "Defense",
-    "114.2 points allowed per game (20th of 30)"
+    "112.4 points allowed per game (15th of 30)"
    ]
   ],
   "keys": [],
@@ -1029,19 +1029,19 @@
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3595 points in 32 games"
+   "d": "3705 points in 33 games"
   },
   {
-   "v": "118.6",
+   "v": "118.5",
    "k": "Points allowed per game",
    "rank": 27,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3796 allowed"
+   "d": "3909 allowed"
   },
   {
-   "v": "-201",
+   "v": "-204",
    "k": "Point differential",
    "rank": 27,
    "of": 30,
