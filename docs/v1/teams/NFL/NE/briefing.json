@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T23:32:00Z",
- "updatedLabel": "Sun, Dec 27, 2026 · 6:32 PM ET",
+ "updated": "2026-12-28T00:32:01Z",
+ "updatedLabel": "Sun, Dec 27, 2026 · 7:32 PM ET",
  "team": {
   "abbr": "NE",
   "name": "New England Patriots",
@@ -94,6 +94,20 @@
     {
      "tag": "",
      "kind": "article",
+     "title": "New England Patriots Postgame Quotes 12/27",
+     "body": "New England Patriots Head Coach Mike Vrabel and select players comment on their Week 16 game against the New York Jets on Sunday, December 27, 2026.",
+     "sources": [
+      {
+       "name": "New England Patriots official site",
+       "url": "https://www.patriots.com/news/new-england-patriots-postgame-quotes-12-27"
+      }
+     ],
+     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/t2t5kbwy8twg4l9kijim.jpg",
+     "published": "2026-12-27T22:48:13Z"
+    },
+    {
+     "tag": "",
+     "kind": "article",
      "title": "Game Notes: Patriots at Jets | NFL Week 16",
      "body": "Full game notes from the New England Patriots Week 16 game against the New York Jets on Sunday, December 27, 2026.",
      "sources": [
@@ -108,6 +122,20 @@
     {
      "tag": "",
      "kind": "article",
+     "title": "New York Jets Postgame Quotes 12/27",
+     "body": "New York Jets Head Coach Aaron Glenn and select players comment on their Week 16 game against the New England Patriots on Sunday, December 27, 2026.",
+     "sources": [
+      {
+       "name": "New England Patriots official site",
+       "url": "https://www.patriots.com/news/new-york-jets-postgame-quotes-12-27"
+      }
+     ],
+     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/ectxugnbl07vzn2es2zz.jpg",
+     "published": "2026-12-27T21:10:00Z"
+    },
+    {
+     "tag": "",
+     "kind": "article",
      "title": "Gamebook: Patriots at Jets | NFL Week 16",
      "body": "Download the NFL Gamebook with all of the statistics from the Patriots Week 16 game against the New York Jets on Sunday, December 27, 2026.",
      "sources": [
@@ -118,34 +146,6 @@
      ],
      "image": "https://static.clubs.nfl.com/image/private/t_editorial_landscape_12_desktop/patriots/syqek5apqijmwjvrl8y0.jpg",
      "published": "2026-12-27T21:07:51Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Week 16 Inactives: Patriots at Jets",
-     "body": "The New England Patriots and New York Jets announce the following inactive players ahead of their NFL Week 16 game on December 27, 2026.",
-     "sources": [
-      {
-       "name": "New England Patriots official site",
-       "url": "https://www.patriots.com/news/week-16-inactives-patriots-at-jets"
-      }
-     ],
-     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/mw8cj9ko6llcd5qipobe.png",
-     "published": "2026-12-27T16:36:56Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Inactives Analysis: Christian Gonzalez, Rhamondre Stevenson, Tommy DeVito active for Patriots vs. Jets",
-     "body": "Gonzalez (illness), Stevenson (knee), and DeVito (chest) were questionable coming into Sunday's game.",
-     "sources": [
-      {
-       "name": "New England Patriots official site",
-       "url": "https://www.patriots.com/news/inactives-analysis-christian-gonzalez-rhamondre-stevenson-tommy-devito-active-for-patriots-vs-jets"
-      }
-     ],
-     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/dr9zr723f3vqa44ousrs.png",
-     "published": "2026-12-27T16:32:19Z"
     }
    ]
   },
@@ -393,7 +393,7 @@
     "seed": 5,
     "team": "Kansas City Chiefs",
     "abbr": "KC",
-    "w": 9,
+    "w": 10,
     "l": 5,
     "divisionLeader": false,
     "tied": false,
@@ -442,6 +442,16 @@
    },
    {
     "seed": 10,
+    "team": "Las Vegas Raiders",
+    "abbr": "LV",
+    "w": 6,
+    "l": 9,
+    "divisionLeader": false,
+    "tied": true,
+    "me": false
+   },
+   {
+    "seed": 11,
     "team": "New York Jets",
     "abbr": "NYJ",
     "w": 6,
@@ -451,7 +461,7 @@
     "me": false
    },
    {
-    "seed": 11,
+    "seed": 12,
     "team": "Baltimore Ravens",
     "abbr": "BAL",
     "w": 5,
@@ -460,16 +470,6 @@
     "tied": false,
     "me": false,
     "t": 1
-   },
-   {
-    "seed": 12,
-    "team": "Las Vegas Raiders",
-    "abbr": "LV",
-    "w": 5,
-    "l": 9,
-    "divisionLeader": false,
-    "tied": false,
-    "me": false
    },
    {
     "seed": 13,
@@ -483,22 +483,22 @@
    },
    {
     "seed": 14,
-    "team": "Tennessee Titans",
-    "abbr": "TEN",
-    "w": 3,
-    "l": 11,
-    "divisionLeader": false,
-    "tied": false,
-    "me": false
-   },
-   {
-    "seed": 15,
     "team": "Los Angeles Chargers",
     "abbr": "LAC",
     "w": 3,
     "l": 12,
     "divisionLeader": false,
-    "tied": false,
+    "tied": true,
+    "me": false
+   },
+   {
+    "seed": 15,
+    "team": "Tennessee Titans",
+    "abbr": "TEN",
+    "w": 3,
+    "l": 12,
+    "divisionLeader": false,
+    "tied": true,
     "me": false
    },
    {
@@ -950,7 +950,7 @@
    ],
    [
     "Record",
-    "11-4 · 1st in AFC West (leads by 1.5 games)"
+    "11-4 · 1st in AFC West (leads by 1 game)"
    ],
    [
     "Line",
@@ -966,7 +966,7 @@
    ],
    [
     "Offense",
-    "23.8 points per game (12th of 32)"
+    "23.8 points per game (11th of 32)"
    ],
    [
     "Defense",

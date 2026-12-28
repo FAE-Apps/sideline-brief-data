@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T23:32:00Z",
- "updatedLabel": "Sun, Dec 27, 2026 · 6:32 PM ET",
+ "updated": "2026-12-28T00:32:01Z",
+ "updatedLabel": "Sun, Dec 27, 2026 · 7:32 PM ET",
  "team": {
   "abbr": "IND",
   "name": "Indianapolis Colts",
@@ -367,7 +367,7 @@
    "team": "Tennessee Titans",
    "abbr": "TEN",
    "w": 3,
-   "l": 11,
+   "l": 12,
    "me": false
   }
  ],
@@ -419,7 +419,7 @@
     "seed": 5,
     "team": "Kansas City Chiefs",
     "abbr": "KC",
-    "w": 9,
+    "w": 10,
     "l": 5,
     "divisionLeader": false,
     "tied": false,
@@ -468,6 +468,16 @@
    },
    {
     "seed": 10,
+    "team": "Las Vegas Raiders",
+    "abbr": "LV",
+    "w": 6,
+    "l": 9,
+    "divisionLeader": false,
+    "tied": true,
+    "me": false
+   },
+   {
+    "seed": 11,
     "team": "New York Jets",
     "abbr": "NYJ",
     "w": 6,
@@ -477,7 +487,7 @@
     "me": false
    },
    {
-    "seed": 11,
+    "seed": 12,
     "team": "Baltimore Ravens",
     "abbr": "BAL",
     "w": 5,
@@ -486,16 +496,6 @@
     "tied": false,
     "me": false,
     "t": 1
-   },
-   {
-    "seed": 12,
-    "team": "Las Vegas Raiders",
-    "abbr": "LV",
-    "w": 5,
-    "l": 9,
-    "divisionLeader": false,
-    "tied": false,
-    "me": false
    },
    {
     "seed": 13,
@@ -509,22 +509,22 @@
    },
    {
     "seed": 14,
-    "team": "Tennessee Titans",
-    "abbr": "TEN",
-    "w": 3,
-    "l": 11,
-    "divisionLeader": false,
-    "tied": false,
-    "me": false
-   },
-   {
-    "seed": 15,
     "team": "Los Angeles Chargers",
     "abbr": "LAC",
     "w": 3,
     "l": 12,
     "divisionLeader": false,
-    "tied": false,
+    "tied": true,
+    "me": false
+   },
+   {
+    "seed": 15,
+    "team": "Tennessee Titans",
+    "abbr": "TEN",
+    "w": 3,
+    "l": 12,
+    "divisionLeader": false,
+    "tied": true,
     "me": false
    },
    {
@@ -1009,7 +1009,7 @@
   {
    "v": "20.3",
    "k": "Points per game",
-   "rank": 24,
+   "rank": 23,
    "of": 32,
    "tie": false,
    "lowIsGood": false,

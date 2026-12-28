@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-28T00:02:00Z",
- "updatedLabel": "Sun, Dec 27, 2026 · 7:02 PM ET",
+ "updated": "2026-12-28T00:32:01Z",
+ "updatedLabel": "Sun, Dec 27, 2026 · 7:32 PM ET",
  "team": {
   "abbr": "CLE",
   "name": "Cleveland Browns",
@@ -77,6 +77,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Browns' defense tallies season-high seven sacks in Week 16 | By the Numbers",
+     "body": "WR Denzel Boston recorded a team-high 79 receiving yards",
+     "sources": [
+      {
+       "name": "Cleveland Browns official site",
+       "url": "https://www.clevelandbrowns.com/news/browns-defense-tallies-season-high-seven-sacks-in-week-16-by-the-numbers"
+      }
+     ],
+     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/browns/xnessjfftn8u0soe2hwu.jpg",
+     "published": "2026-12-28T00:04:35Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -174,20 +188,6 @@
      ],
      "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/browns/nba1qoalwuc6rxsslfoe.jpg",
      "published": "2026-12-24T16:14:48Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Quinshon Judkins selected as Week 16 NFLPA Community MVP",
-     "body": "Judkins hosted his annual Winter Warm-Up on Dec. 15",
-     "sources": [
-      {
-       "name": "Cleveland Browns official site",
-       "url": "https://www.clevelandbrowns.com/news/quinshon-judkins-selected-as-week-16-nflpa-community-mvp"
-      }
-     ],
-     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/browns/kankn2ribmbbsyp84of6.jpg",
-     "published": "2026-12-24T15:59:10Z"
     }
    ]
   },
@@ -429,7 +429,7 @@
     "seed": 5,
     "team": "Kansas City Chiefs",
     "abbr": "KC",
-    "w": 9,
+    "w": 10,
     "l": 5,
     "divisionLeader": false,
     "tied": false,
@@ -478,6 +478,16 @@
    },
    {
     "seed": 10,
+    "team": "Las Vegas Raiders",
+    "abbr": "LV",
+    "w": 6,
+    "l": 9,
+    "divisionLeader": false,
+    "tied": true,
+    "me": false
+   },
+   {
+    "seed": 11,
     "team": "New York Jets",
     "abbr": "NYJ",
     "w": 6,
@@ -487,7 +497,7 @@
     "me": false
    },
    {
-    "seed": 11,
+    "seed": 12,
     "team": "Baltimore Ravens",
     "abbr": "BAL",
     "w": 5,
@@ -496,16 +506,6 @@
     "tied": false,
     "me": false,
     "t": 1
-   },
-   {
-    "seed": 12,
-    "team": "Las Vegas Raiders",
-    "abbr": "LV",
-    "w": 5,
-    "l": 9,
-    "divisionLeader": false,
-    "tied": false,
-    "me": false
    },
    {
     "seed": 13,
@@ -519,22 +519,22 @@
    },
    {
     "seed": 14,
-    "team": "Tennessee Titans",
-    "abbr": "TEN",
-    "w": 3,
-    "l": 11,
-    "divisionLeader": false,
-    "tied": false,
-    "me": false
-   },
-   {
-    "seed": 15,
     "team": "Los Angeles Chargers",
     "abbr": "LAC",
     "w": 3,
     "l": 12,
     "divisionLeader": false,
-    "tied": false,
+    "tied": true,
+    "me": false
+   },
+   {
+    "seed": 15,
+    "team": "Tennessee Titans",
+    "abbr": "TEN",
+    "w": 3,
+    "l": 12,
+    "divisionLeader": false,
+    "tied": true,
     "me": false
    },
    {
@@ -1000,7 +1000,7 @@
    ],
    [
     "Offense",
-    "20.3 points per game (24th of 32)"
+    "20.3 points per game (23rd of 32)"
    ],
    [
     "Defense",
