@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-28T02:21:39Z",
- "updatedLabel": "Sun, Dec 27, 2026 · 9:21 PM ET",
+ "updated": "2026-12-28T11:13:38Z",
+ "updatedLabel": "Mon, Dec 28, 2026 · 6:13 AM ET",
  "team": {
   "abbr": "LAC",
   "name": "LA Clippers",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "6-24",
+ "record": "6-25",
  "divisionPlace": "14th in the Western Conference",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 31",
-  "opponent": "76ers",
-  "opponentRecord": "20-11",
-  "home": true,
-  "kickoffISO": "2026-12-28T02:00:00Z",
-  "dateLabel": "Sun, Dec 27",
-  "timeLabel": "9:00 PM ET",
+  "week": "Game 32",
+  "opponent": "Pacers",
+  "opponentRecord": "14-18",
+  "home": false,
+  "kickoffISO": "2026-12-30T00:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 122-100 vs. Grizzlies",
-     "body": "The Clippers lost to the Grizzlies 122-100 at home (Sat, Dec 26). They are 6-24, 14th in the Western Conference.",
+     "title": "Lost 119-117 vs. 76ers",
+     "body": "The Clippers lost to the 76ers 119-117 at home (Sun, Dec 27). They are 6-25, 14th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. 76ers",
-     "body": "Game 31: vs. the 76ers (20-11), Sun, Dec 27 at 9:00 PM ET.",
+     "title": "Up next: at Pacers",
+     "body": "Game 32: at the Pacers (14-18), Tue, Dec 29 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -66,7 +66,7 @@
   {
    "team": "Los Angeles Lakers",
    "abbr": "LAL",
-   "w": 23,
+   "w": 24,
    "l": 8,
    "me": false
   },
@@ -81,14 +81,14 @@
    "team": "Memphis Grizzlies",
    "abbr": "MEM",
    "w": 22,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
    "team": "Minnesota Timberwolves",
    "abbr": "MIN",
    "w": 21,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
@@ -101,7 +101,7 @@
   {
    "team": "Denver Nuggets",
    "abbr": "DEN",
-   "w": 17,
+   "w": 18,
    "l": 12,
    "me": false
   },
@@ -116,13 +116,13 @@
    "team": "Portland Trail Blazers",
    "abbr": "POR",
    "w": 17,
-   "l": 14,
+   "l": 15,
    "me": false
   },
   {
    "team": "Golden State Warriors",
    "abbr": "GSW",
-   "w": 15,
+   "w": 16,
    "l": 16,
    "me": false
   },
@@ -151,7 +151,7 @@
    "team": "LA Clippers",
    "abbr": "LAC",
    "w": 6,
-   "l": 24,
+   "l": 25,
    "me": true
   },
   {
@@ -470,9 +470,8 @@
    "label": "Gm 31",
    "labelSpoken": "Game 31",
    "date": "Sun, Dec 27",
-   "time": "9:00 PM ET",
-   "startISO": "2026-12-28T02:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "117-119"
   },
   {
    "wk": "32",
@@ -482,7 +481,8 @@
    "labelSpoken": "Game 32",
    "date": "Tue, Dec 29",
    "time": "7:00 PM ET",
-   "startISO": "2026-12-30T00:00:00Z"
+   "startISO": "2026-12-30T00:00:00Z",
+   "next": true
   },
   {
    "wk": "33",
@@ -986,31 +986,31 @@
   }
  ],
  "scouting": {
-  "title": "Philadelphia 76ers",
+  "title": "Indiana Pacers",
   "facts": [
    [
     "Game",
-    "Sun, Dec 27 · 9:00 PM ET"
+    "Tue, Dec 29 · 7:00 PM ET"
    ],
    [
     "Record",
-    "20-11 · 2nd in the Eastern Conference"
+    "14-18 · 9th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 126-104 at Lakers"
+    "L 102-125 at Nuggets"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "110.8 points per game (21st of 30)"
+    "113.5 points per game (11th of 30)"
    ],
    [
     "Defense",
-    "112.1 points allowed per game (14th of 30)"
+    "113.1 points allowed per game (17th of 30)"
    ]
   ],
   "keys": [],
@@ -1023,25 +1023,25 @@
  },
  "teamStats": [
   {
-   "v": "108.1",
+   "v": "108.4",
    "k": "Points per game",
    "rank": 28,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3242 points in 30 games"
+   "d": "3359 points in 31 games"
   },
   {
-   "v": "116.0",
+   "v": "116.1",
    "k": "Points allowed per game",
    "rank": 23,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3481 allowed"
+   "d": "3600 allowed"
   },
   {
-   "v": "-239",
+   "v": "-241",
    "k": "Point differential",
    "rank": 28,
    "of": 30,
