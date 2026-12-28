@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T20:58:36Z",
- "updatedLabel": "Sun, Dec 27, 2026 · 3:58 PM ET",
+ "updated": "2026-12-28T02:21:39Z",
+ "updatedLabel": "Sun, Dec 27, 2026 · 9:21 PM ET",
  "team": {
   "abbr": "GMU",
   "name": "George Mason Patriots",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "11-2",
- "divisionPlace": "T-4th in A-10 by overall record",
- "streak": "W4",
+ "record": "12-2",
+ "divisionPlace": "T-1st in A-10 by overall record",
+ "streak": "W5",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "McDaniel",
-  "opponentRecord": null,
+  "week": "Game 15",
+  "opponent": "Richmond",
+  "opponentRecord": "9-5",
   "home": true,
-  "kickoffISO": "2026-12-27T21:00:00Z",
-  "dateLabel": "Sun, Dec 27",
-  "timeLabel": "4:00 PM ET",
+  "kickoffISO": "2026-12-31T00:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "7:00 PM ET",
   "venue": "EagleBank Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 77-63 vs. Bryant",
-     "body": "George Mason beat Bryant 77-63 at home (Tue, Dec 22). That puts them at 11-2, T-4th in A-10 by overall record.",
+     "tag": "new",
+     "title": "Won 93-33 vs. McDaniel",
+     "body": "George Mason beat McDaniel 93-33 at home (Sun, Dec 27). That puts them at 12-2, T-1st in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. McDaniel",
-     "body": "Game 14: vs. McDaniel, Sun, Dec 27 at 4:00 PM ET, EagleBank Arena.",
+     "title": "Up next: vs. Richmond",
+     "body": "Game 15: vs. Richmond (9-5), Wed, Dec 30 at 7:00 PM ET, EagleBank Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Patriots Match Non-Conference Wins Record with Victory over McDaniel",
+     "body": "The George Mason University men's basketball team reached 12 non-conference victories for the second straight season and just the third time ever after a 93-63 triumph over McDaniel Sunday inside EagleBank Arena.",
+     "sources": [
+      {
+       "name": "George Mason athletics",
+       "url": "https://gomason.com/news/2026/12/27/mens-basketball-patriots-match-non-conference-wins-record-with-victory-over-mcdaniel.aspx"
+      }
+     ],
+     "image": "https://gomason.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/27/PendergrassBrU024.jpg",
+     "published": "2026-12-28T00:10:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -118,6 +132,13 @@
    "me": false
   },
   {
+   "team": "George Mason Patriots",
+   "abbr": "GMU",
+   "w": 12,
+   "l": 2,
+   "me": true
+  },
+  {
    "team": "Davidson Wildcats",
    "abbr": "DAV",
    "w": 12,
@@ -130,13 +151,6 @@
    "w": 11,
    "l": 2,
    "me": false
-  },
-  {
-   "team": "George Mason Patriots",
-   "abbr": "GMU",
-   "w": 11,
-   "l": 2,
-   "me": true
   },
   {
    "team": "Rhode Island Rams",
@@ -155,7 +169,7 @@
   {
    "team": "Saint Louis Billikens",
    "abbr": "SLU",
-   "w": 9,
+   "w": 10,
    "l": 4,
    "me": false
   },
@@ -340,9 +354,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 27",
-   "time": "4:00 PM ET",
-   "startISO": "2026-12-27T21:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "93-33"
   },
   {
    "wk": "15",
@@ -352,7 +365,8 @@
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
    "time": "7:00 PM ET",
-   "startISO": "2026-12-31T00:00:00Z"
+   "startISO": "2026-12-31T00:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -499,32 +513,67 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Richmond Spiders",
+  "facts": [
+   [
+    "Game",
+    "Wed, Dec 30 · 7:00 PM ET · EagleBank Arena"
+   ],
+   [
+    "Record",
+    "9-5 · T-10th in A-10 by overall record"
+   ],
+   [
+    "Last game",
+    "W 100-76 vs. Lafayette"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "84.2 points per game (55th of 365)"
+   ],
+   [
+    "Defense",
+    "75.9 points allowed per game (260th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "75.0",
+   "v": "76.3",
    "k": "Points per game",
-   "rank": 221,
+   "rank": 198,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "975 points in 13 games"
+   "d": "1068 points in 14 games"
   },
   {
-   "v": "60.2",
+   "v": "58.2",
    "k": "Points allowed per game",
-   "rank": 4,
+   "rank": 3,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "782 allowed"
+   "d": "815 allowed"
   },
   {
-   "v": "+193",
+   "v": "+253",
    "k": "Point differential",
-   "rank": 56,
+   "rank": 26,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

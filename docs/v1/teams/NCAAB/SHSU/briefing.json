@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T01:53:14Z",
- "updatedLabel": "Sat, Dec 26, 2026 · 8:53 PM ET",
+ "updated": "2026-12-28T02:21:39Z",
+ "updatedLabel": "Sun, Dec 27, 2026 · 9:21 PM ET",
  "team": {
   "abbr": "SHSU",
   "name": "Sam Houston Bearkats",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
- "divisionPlace": "8th in CUSA by overall record",
- "streak": "W2",
+ "record": "8-6",
+ "divisionPlace": "T-7th in CUSA by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Our Lady Of The Lake",
-  "opponentRecord": null,
+  "week": "Game 15",
+  "opponent": "Missouri State",
+  "opponentRecord": "5-7",
   "home": true,
-  "kickoffISO": "2026-12-27T20:30:00Z",
-  "dateLabel": "Sun, Dec 27",
+  "kickoffISO": "2026-12-31T20:30:00Z",
+  "dateLabel": "Thu, Dec 31",
   "timeLabel": "3:30 PM ET",
   "venue": "Bernard G. Johnson Coliseum",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 79-68 at Utah",
-     "body": "Sam Houston beat Utah 79-68 on the road (Sat, Dec 19). That puts them at 7-6, 8th in CUSA by overall record.",
+     "tag": "new",
+     "title": "Won 94-70 vs. Our Lady Of The Lake",
+     "body": "Sam Houston beat Our Lady Of The Lake 94-70 at home (Sun, Dec 27). That puts them at 8-6, T-7th in CUSA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Our Lady Of The Lake",
-     "body": "Game 14: vs. Our Lady Of The Lake, Sun, Dec 27 at 3:30 PM ET, Bernard G. Johnson Coliseum.",
+     "title": "Up next: vs. Missouri State",
+     "body": "Game 15: vs. Missouri State (5-7), Thu, Dec 31 at 3:30 PM ET, Bernard G. Johnson Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Kats close nonconference with win",
+     "body": "HUNTSVILLE — Sam Houston was on cruise control in the second half to close nonconference play with a 94-70 victory over Our Lady of the Lake on Sunday afternoon at Johnson Coliseum.",
+     "sources": [
+      {
+       "name": "Sam Houston athletics",
+       "url": "https://gobearkats.com/news/2026/12/27/mens-basketball-kats-close-nonconference-with-win"
+      }
+     ],
+     "image": "https://gobearkats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/27/_GD11392.JPG",
+     "published": "2026-12-27T22:27:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -197,7 +211,7 @@
   {
    "team": "Sam Houston Bearkats",
    "abbr": "SHSU",
-   "w": 7,
+   "w": 8,
    "l": 6,
    "me": true
   },
@@ -354,9 +368,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 27",
-   "time": "3:30 PM ET",
-   "startISO": "2026-12-27T20:30:00Z",
-   "next": true
+   "result": "W",
+   "score": "94-70"
   },
   {
    "wk": "15",
@@ -366,7 +379,8 @@
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
    "time": "3:30 PM ET",
-   "startISO": "2026-12-31T20:30:00Z"
+   "startISO": "2026-12-31T20:30:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -519,30 +533,65 @@
    "startISO": "2027-03-06T18:00:00Z"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Missouri State Bears",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 3:30 PM ET · Bernard G. Johnson Coliseum"
+   ],
+   [
+    "Record",
+    "5-7 · 9th in CUSA by overall record"
+   ],
+   [
+    "Last game",
+    "L 49-71 vs. UIC"
+   ],
+   [
+    "Streak",
+    "L7"
+   ],
+   [
+    "Offense",
+    "67.0 points per game (330th of 365)"
+   ],
+   [
+    "Defense",
+    "69.9 points allowed per game (121st of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "78.2",
+   "v": "79.4",
    "k": "Points per game",
-   "rank": 163,
+   "rank": 141,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1017 points in 13 games"
+   "d": "1111 points in 14 games"
   },
   {
-   "v": "76.0",
+   "v": "75.6",
    "k": "Points allowed per game",
-   "rank": 260,
+   "rank": 256,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "988 allowed"
+   "d": "1058 allowed"
   },
   {
-   "v": "+29",
+   "v": "+53",
    "k": "Point differential",
-   "rank": 227,
+   "rank": 201,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T20:58:36Z",
- "updatedLabel": "Sun, Dec 27, 2026 · 3:58 PM ET",
+ "updated": "2026-12-28T02:21:39Z",
+ "updatedLabel": "Sun, Dec 27, 2026 · 9:21 PM ET",
  "team": {
   "abbr": "MIA",
   "name": "Miami Heat",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "20-11",
- "divisionPlace": "T-2nd in the Eastern Conference",
- "streak": "L2",
+ "record": "20-12",
+ "divisionPlace": "3rd in the Eastern Conference",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 32",
-  "opponent": "Hornets",
-  "opponentRecord": "12-18",
-  "home": true,
-  "kickoffISO": "2026-12-27T23:00:00Z",
-  "dateLabel": "Sun, Dec 27",
-  "timeLabel": "6:00 PM ET",
+  "week": "Game 33",
+  "opponent": "Mavericks",
+  "opponentRecord": "19-11",
+  "home": false,
+  "kickoffISO": "2026-12-30T01:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 131-85 at Celtics",
-     "body": "The Heat lost to the Celtics 131-85 on the road (Fri, Dec 25). They are 20-11, T-2nd in the Eastern Conference.",
+     "tag": "new",
+     "title": "Lost 129-123 vs. Hornets",
+     "body": "The Heat lost to the Hornets 129-123 at home (Sun, Dec 27). They are 20-12, 3rd in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Hornets",
-     "body": "Game 32: vs. the Hornets (12-18), Sun, Dec 27 at 6:00 PM ET.",
+     "title": "Up next: at Mavericks",
+     "body": "Game 33: at the Mavericks (19-11), Tue, Dec 29 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -64,13 +64,6 @@
    "me": false
   },
   {
-   "team": "Miami Heat",
-   "abbr": "MIA",
-   "w": 20,
-   "l": 11,
-   "me": true
-  },
-  {
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
    "w": 20,
@@ -78,10 +71,17 @@
    "me": false
   },
   {
+   "team": "Miami Heat",
+   "abbr": "MIA",
+   "w": 20,
+   "l": 12,
+   "me": true
+  },
+  {
    "team": "Atlanta Hawks",
    "abbr": "ATL",
    "w": 18,
-   "l": 12,
+   "l": 13,
    "me": false
   },
   {
@@ -94,21 +94,21 @@
   {
    "team": "Orlando Magic",
    "abbr": "ORL",
-   "w": 16,
+   "w": 17,
    "l": 14,
    "me": false
   },
   {
    "team": "New York Knicks",
    "abbr": "NYK",
-   "w": 15,
+   "w": 16,
    "l": 16,
    "me": false
   },
   {
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
-   "w": 14,
+   "w": 15,
    "l": 17,
    "me": false
   },
@@ -120,24 +120,17 @@
    "me": false
   },
   {
-   "team": "Chicago Bulls",
-   "abbr": "CHI",
+   "team": "Charlotte Hornets",
+   "abbr": "CHA",
    "w": 13,
    "l": 18,
    "me": false
   },
   {
-   "team": "Charlotte Hornets",
-   "abbr": "CHA",
-   "w": 12,
+   "team": "Chicago Bulls",
+   "abbr": "CHI",
+   "w": 13,
    "l": 18,
-   "me": false
-  },
-  {
-   "team": "Brooklyn Nets",
-   "abbr": "BKN",
-   "w": 12,
-   "l": 19,
    "me": false
   },
   {
@@ -148,17 +141,24 @@
    "me": false
   },
   {
+   "team": "Brooklyn Nets",
+   "abbr": "BKN",
+   "w": 12,
+   "l": 20,
+   "me": false
+  },
+  {
    "team": "Washington Wizards",
    "abbr": "WAS",
    "w": 12,
-   "l": 20,
+   "l": 21,
    "me": false
   },
   {
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 27,
+   "l": 28,
    "me": false
   }
  ],
@@ -480,9 +480,8 @@
    "label": "Gm 32",
    "labelSpoken": "Game 32",
    "date": "Sun, Dec 27",
-   "time": "6:00 PM ET",
-   "startISO": "2026-12-27T23:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "123-129"
   },
   {
    "wk": "33",
@@ -492,7 +491,8 @@
    "labelSpoken": "Game 33",
    "date": "Tue, Dec 29",
    "time": "8:00 PM ET",
-   "startISO": "2026-12-30T01:00:00Z"
+   "startISO": "2026-12-30T01:00:00Z",
+   "next": true
   },
   {
    "wk": "34",
@@ -986,31 +986,31 @@
   }
  ],
  "scouting": {
-  "title": "Charlotte Hornets",
+  "title": "Dallas Mavericks",
   "facts": [
    [
     "Game",
-    "Sun, Dec 27 · 6:00 PM ET"
+    "Tue, Dec 29 · 8:00 PM ET"
    ],
    [
     "Record",
-    "12-18 · 11th in the Eastern Conference"
+    "19-11 · 6th in the Western Conference"
    ],
    [
     "Last game",
-    "W 111-107 at Hawks"
+    "W 117-109 vs. Suns"
    ],
    [
     "Streak",
-    "W3"
+    "W4"
    ],
    [
     "Offense",
-    "105.0 points per game (30th of 30)"
+    "114.4 points per game (10th of 30)"
    ],
    [
     "Defense",
-    "108.6 points allowed per game (7th of 30)"
+    "111.8 points allowed per game (12th of 30)"
    ]
   ],
   "keys": [],
@@ -1023,25 +1023,25 @@
  },
  "teamStats": [
   {
-   "v": "117.4",
+   "v": "117.6",
    "k": "Points per game",
    "rank": 2,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3640 points in 31 games"
+   "d": "3763 points in 32 games"
   },
   {
-   "v": "117.2",
+   "v": "117.6",
    "k": "Points allowed per game",
-   "rank": 25,
+   "rank": 26,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3634 allowed"
+   "d": "3763 allowed"
   },
   {
-   "v": "+6",
+   "v": "+0",
    "k": "Point differential",
    "rank": 16,
    "of": 30,

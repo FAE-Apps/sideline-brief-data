@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T20:58:36Z",
- "updatedLabel": "Sun, Dec 27, 2026 · 3:58 PM ET",
+ "updated": "2026-12-28T02:21:39Z",
+ "updatedLabel": "Sun, Dec 27, 2026 · 9:21 PM ET",
  "team": {
   "abbr": "BKN",
   "name": "Brooklyn Nets",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "12-19",
- "divisionPlace": "T-12th in the Eastern Conference",
- "streak": "W1",
+ "record": "12-20",
+ "divisionPlace": "13th in the Eastern Conference",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 32",
-  "opponent": "Knicks",
-  "opponentRecord": "15-16",
+  "week": "Game 33",
+  "opponent": "Trail Blazers",
+  "opponentRecord": "17-14",
   "home": false,
-  "kickoffISO": "2026-12-27T23:00:00Z",
-  "dateLabel": "Sun, Dec 27",
-  "timeLabel": "6:00 PM ET",
+  "kickoffISO": "2026-12-30T03:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "10:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 113-110 vs. Pelicans",
-     "body": "The Nets beat the Pelicans 113-110 at home (Sat, Dec 26). They are 12-19, T-12th in the Eastern Conference.",
+     "title": "Lost 115-106 at Knicks",
+     "body": "The Nets lost to the Knicks 115-106 on the road (Sun, Dec 27). They are 12-20, 13th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Knicks",
-     "body": "Game 32: at the Knicks (15-16), Sun, Dec 27 at 6:00 PM ET.",
+     "title": "Up next: at Trail Blazers",
+     "body": "Game 33: at the Trail Blazers (17-14), Tue, Dec 29 at 10:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Live Discussion: Brooklyn Nets vs. New York Knicks, 6 p.m. ET",
+     "body": "From NetsDaily, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "NetsDaily",
+       "url": "https://www.netsdaily.com/nets-discussion/118227/live-discussion-brooklyn-nets-vs-new-york-knicks-6-p-m-et"
+      }
+     ],
+     "published": "2026-12-27T22:30:00Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-26T22:53:12Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "LIVE DISCUSSION: Brooklyn Nets vs. New Orleans Pelicans, 6 p.m. ET",
-     "body": "From NetsDaily, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "NetsDaily",
-       "url": "https://www.netsdaily.com/nets-discussion/118156/nets-pelicans-game-thread-december-26-2026"
-      }
-     ],
-     "published": "2026-12-26T22:30:00Z"
     }
    ]
   }
@@ -121,13 +121,6 @@
    "me": false
   },
   {
-   "team": "Miami Heat",
-   "abbr": "MIA",
-   "w": 20,
-   "l": 11,
-   "me": false
-  },
-  {
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
    "w": 20,
@@ -135,10 +128,17 @@
    "me": false
   },
   {
+   "team": "Miami Heat",
+   "abbr": "MIA",
+   "w": 20,
+   "l": 12,
+   "me": false
+  },
+  {
    "team": "Atlanta Hawks",
    "abbr": "ATL",
    "w": 18,
-   "l": 12,
+   "l": 13,
    "me": false
   },
   {
@@ -151,21 +151,21 @@
   {
    "team": "Orlando Magic",
    "abbr": "ORL",
-   "w": 16,
+   "w": 17,
    "l": 14,
    "me": false
   },
   {
    "team": "New York Knicks",
    "abbr": "NYK",
-   "w": 15,
+   "w": 16,
    "l": 16,
    "me": false
   },
   {
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
-   "w": 14,
+   "w": 15,
    "l": 17,
    "me": false
   },
@@ -177,25 +177,18 @@
    "me": false
   },
   {
-   "team": "Chicago Bulls",
-   "abbr": "CHI",
+   "team": "Charlotte Hornets",
+   "abbr": "CHA",
    "w": 13,
    "l": 18,
    "me": false
   },
   {
-   "team": "Charlotte Hornets",
-   "abbr": "CHA",
-   "w": 12,
+   "team": "Chicago Bulls",
+   "abbr": "CHI",
+   "w": 13,
    "l": 18,
    "me": false
-  },
-  {
-   "team": "Brooklyn Nets",
-   "abbr": "BKN",
-   "w": 12,
-   "l": 19,
-   "me": true
   },
   {
    "team": "Toronto Raptors",
@@ -205,17 +198,24 @@
    "me": false
   },
   {
+   "team": "Brooklyn Nets",
+   "abbr": "BKN",
+   "w": 12,
+   "l": 20,
+   "me": true
+  },
+  {
    "team": "Washington Wizards",
    "abbr": "WAS",
    "w": 12,
-   "l": 20,
+   "l": 21,
    "me": false
   },
   {
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 27,
+   "l": 28,
    "me": false
   }
  ],
@@ -537,9 +537,8 @@
    "label": "Gm 32",
    "labelSpoken": "Game 32",
    "date": "Sun, Dec 27",
-   "time": "6:00 PM ET",
-   "startISO": "2026-12-27T23:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "106-115"
   },
   {
    "wk": "33",
@@ -549,7 +548,8 @@
    "labelSpoken": "Game 33",
    "date": "Tue, Dec 29",
    "time": "10:00 PM ET",
-   "startISO": "2026-12-30T03:00:00Z"
+   "startISO": "2026-12-30T03:00:00Z",
+   "next": true
   },
   {
    "wk": "34",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "New York Knicks",
+  "title": "Portland Trail Blazers",
   "facts": [
    [
     "Game",
-    "Sun, Dec 27 · 6:00 PM ET"
+    "Tue, Dec 29 · 10:00 PM ET"
    ],
    [
     "Record",
-    "15-16 · 7th in the Eastern Conference"
+    "17-14 · 9th in the Western Conference"
    ],
    [
     "Last game",
-    "L 91-93 vs. Spurs"
+    "L 113-123 at Wizards"
    ],
    [
     "Streak",
-    "L4"
+    "L3"
    ],
    [
     "Offense",
-    "108.6 points per game (27th of 30)"
+    "112.9 points per game (16th of 30)"
    ],
    [
     "Defense",
-    "106.8 points allowed per game (3rd of 30)"
+    "110.8 points allowed per game (11th of 30)"
    ]
   ],
   "keys": [],
@@ -1080,25 +1080,25 @@
  },
  "teamStats": [
   {
-   "v": "109.9",
+   "v": "109.8",
    "k": "Points per game",
    "rank": 23,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3408 points in 31 games"
+   "d": "3514 points in 32 games"
   },
   {
-   "v": "114.0",
+   "v": "114.1",
    "k": "Points allowed per game",
    "rank": 20,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3535 allowed"
+   "d": "3650 allowed"
   },
   {
-   "v": "-127",
+   "v": "-136",
    "k": "Point differential",
    "rank": 24,
    "of": 30,

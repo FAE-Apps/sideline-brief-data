@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T10:05:53Z",
- "updatedLabel": "Sun, Dec 27, 2026 · 5:05 AM ET",
+ "updated": "2026-12-28T02:21:39Z",
+ "updatedLabel": "Sun, Dec 27, 2026 · 9:21 PM ET",
  "team": {
   "abbr": "OKC",
   "name": "Oklahoma City Thunder",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "17-14",
- "divisionPlace": "T-8th in the Western Conference",
- "streak": "W2",
+ "record": "18-14",
+ "divisionPlace": "8th in the Western Conference",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 32",
-  "opponent": "Rockets",
-  "opponentRecord": "22-8",
-  "home": false,
-  "kickoffISO": "2026-12-27T20:30:00Z",
-  "dateLabel": "Sun, Dec 27",
-  "timeLabel": "3:30 PM ET",
+  "week": "Game 33",
+  "opponent": "Bucks",
+  "opponentRecord": "5-28",
+  "home": true,
+  "kickoffISO": "2026-12-30T01:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 114-107 at Timberwolves",
-     "body": "The Thunder beat the Timberwolves 114-107 on the road (Fri, Dec 25). They are 17-14, T-8th in the Western Conference.",
+     "title": "Won 119-102 at Rockets",
+     "body": "The Thunder beat the Rockets 119-102 on the road (Sun, Dec 27). They are 18-14, 8th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Rockets",
-     "body": "Game 32: at the Rockets (22-8), Sun, Dec 27 at 3:30 PM ET.",
+     "title": "Up next: vs. Bucks",
+     "body": "Game 33: vs. the Bucks (5-28), Tue, Dec 29 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -59,7 +59,7 @@
   {
    "team": "San Antonio Spurs",
    "abbr": "SAS",
-   "w": 27,
+   "w": 28,
    "l": 7,
    "me": false
   },
@@ -74,7 +74,7 @@
    "team": "Houston Rockets",
    "abbr": "HOU",
    "w": 22,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
@@ -108,7 +108,7 @@
   {
    "team": "Oklahoma City Thunder",
    "abbr": "OKC",
-   "w": 17,
+   "w": 18,
    "l": 14,
    "me": true
   },
@@ -136,7 +136,7 @@
   {
    "team": "Utah Jazz",
    "abbr": "UTA",
-   "w": 8,
+   "w": 9,
    "l": 24,
    "me": false
   },
@@ -158,7 +158,7 @@
    "team": "Sacramento Kings",
    "abbr": "SAC",
    "w": 4,
-   "l": 25,
+   "l": 26,
    "me": false
   }
  ],
@@ -480,9 +480,8 @@
    "label": "Gm 32",
    "labelSpoken": "Game 32",
    "date": "Sun, Dec 27",
-   "time": "3:30 PM ET",
-   "startISO": "2026-12-27T20:30:00Z",
-   "next": true
+   "result": "W",
+   "score": "119-102"
   },
   {
    "wk": "33",
@@ -492,7 +491,8 @@
    "labelSpoken": "Game 33",
    "date": "Tue, Dec 29",
    "time": "8:00 PM ET",
-   "startISO": "2026-12-30T01:00:00Z"
+   "startISO": "2026-12-30T01:00:00Z",
+   "next": true
   },
   {
    "wk": "34",
@@ -986,31 +986,31 @@
   }
  ],
  "scouting": {
-  "title": "Houston Rockets",
+  "title": "Milwaukee Bucks",
   "facts": [
    [
     "Game",
-    "Sun, Dec 27 · 3:30 PM ET"
+    "Tue, Dec 29 · 8:00 PM ET"
    ],
    [
     "Record",
-    "22-8 · 3rd in the Western Conference"
+    "5-28 · 15th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 124-97 at 76ers"
+    "L 92-113 at Magic"
    ],
    [
     "Streak",
-    "W1"
+    "L10"
    ],
    [
     "Offense",
-    "118.2 points per game (1st of 30)"
+    "108.7 points per game (27th of 30)"
    ],
    [
     "Defense",
-    "109.0 points allowed per game (9th of 30)"
+    "119.7 points allowed per game (30th of 30)"
    ]
   ],
   "keys": [],
@@ -1023,27 +1023,27 @@
  },
  "teamStats": [
   {
-   "v": "113.3",
+   "v": "113.4",
    "k": "Points per game",
-   "rank": 14,
+   "rank": 13,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3511 points in 31 games"
+   "d": "3630 points in 32 games"
   },
   {
-   "v": "110.7",
+   "v": "110.4",
    "k": "Points allowed per game",
    "rank": 10,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3432 allowed"
+   "d": "3534 allowed"
   },
   {
-   "v": "+79",
+   "v": "+96",
    "k": "Point differential",
-   "rank": 9,
+   "rank": 8,
    "of": 30,
    "tie": false,
    "lowIsGood": false

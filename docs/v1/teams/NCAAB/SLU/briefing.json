@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T20:58:36Z",
- "updatedLabel": "Sun, Dec 27, 2026 · 3:58 PM ET",
+ "updated": "2026-12-28T02:21:39Z",
+ "updatedLabel": "Sun, Dec 27, 2026 · 9:21 PM ET",
  "team": {
   "abbr": "SLU",
   "name": "Saint Louis Billikens",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-4",
- "divisionPlace": "T-8th in A-10 by overall record",
- "streak": "W5",
+ "record": "10-4",
+ "divisionPlace": "8th in A-10 by overall record",
+ "streak": "W6",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Missouri Baptist",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-27T20:00:00Z",
-  "dateLabel": "Sun, Dec 27",
-  "timeLabel": "3:00 PM ET",
-  "venue": "Chaifetz Arena",
+  "week": "Game 15",
+  "opponent": "Fordham",
+  "opponentRecord": "12-2",
+  "home": false,
+  "kickoffISO": "2026-12-31T00:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Rose Hill Gym",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 79-63 vs. Jackson State",
-     "body": "Saint Louis beat Jackson State 79-63 at home (Sun, Dec 20). That puts them at 9-4, T-8th in A-10 by overall record.",
+     "tag": "new",
+     "title": "Won 104-62 vs. Missouri Baptist",
+     "body": "Saint Louis beat Missouri Baptist 104-62 at home (Sun, Dec 27). That puts them at 10-4, 8th in A-10 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Missouri Baptist",
-     "body": "Game 14: vs. Missouri Baptist, Sun, Dec 27 at 3:00 PM ET, Chaifetz Arena.",
+     "title": "Up next: at Fordham",
+     "body": "Game 15: at Fordham (12-2), Wed, Dec 30 at 7:00 PM ET, Rose Hill Gym.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Billikens Cruise Past Missouri Baptist, 104-62",
+     "body": "Saint Louis closed out its non-conference schedule with a 104-62 victory over Missouri Baptist Sunday afternoon at Chaifetz Arena.",
+     "sources": [
+      {
+       "name": "Saint Louis athletics",
+       "url": "https://slubillikens.com/news/2026/12/27/mens-basketball-billikens-cruise-past-missouri-baptist-104-62.aspx"
+      }
+     ],
+     "image": "https://slubillikens.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/27/Jax_Kerr.jpg",
+     "published": "2026-12-27T22:22:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://slubillikens.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/Kellen_Thames.jpg",
      "published": "2026-12-13T02:33:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "MBB PREVIEW: Billikens, Blue Demons Clash on Saturday",
-     "body": "The Billikens welcome an old conference rival when DePaul visits Chaifetz Arena on Saturday. Game time is 5:30 p.m.",
-     "sources": [
-      {
-       "name": "Saint Louis athletics",
-       "url": "https://slubillikens.com/news/2026/12/10/mens-basketball-mbb-preview-billikens-blue-demons-clash-on-saturday.aspx"
-      }
-     ],
-     "image": "https://slubillikens.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/Sheek_Pearson.jpg",
-     "published": "2026-12-10T17:52:00Z"
     }
    ]
   }
@@ -188,6 +188,13 @@
    "me": false
   },
   {
+   "team": "George Mason Patriots",
+   "abbr": "GMU",
+   "w": 12,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Davidson Wildcats",
    "abbr": "DAV",
    "w": 12,
@@ -197,13 +204,6 @@
   {
    "team": "Saint Joseph's Hawks",
    "abbr": "JOES",
-   "w": 11,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "George Mason Patriots",
-   "abbr": "GMU",
    "w": 11,
    "l": 2,
    "me": false
@@ -225,7 +225,7 @@
   {
    "team": "Saint Louis Billikens",
    "abbr": "SLU",
-   "w": 9,
+   "w": 10,
    "l": 4,
    "me": true
   },
@@ -410,9 +410,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Sun, Dec 27",
-   "time": "3:00 PM ET",
-   "startISO": "2026-12-27T20:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "104-62"
   },
   {
    "wk": "15",
@@ -422,7 +421,8 @@
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
    "time": "7:00 PM ET",
-   "startISO": "2026-12-31T00:00:00Z"
+   "startISO": "2026-12-31T00:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -569,32 +569,67 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Fordham Rams",
+  "facts": [
+   [
+    "Game",
+    "Wed, Dec 30 · 7:00 PM ET · Rose Hill Gym"
+   ],
+   [
+    "Record",
+    "12-2 · T-1st in A-10 by overall record"
+   ],
+   [
+    "Last game",
+    "W 75-57 vs. Central Connecticut"
+   ],
+   [
+    "Streak",
+    "W7"
+   ],
+   [
+    "Offense",
+    "78.3 points per game (161st of 365)"
+   ],
+   [
+    "Defense",
+    "65.5 points allowed per game (47th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "88.2",
+   "v": "89.4",
    "k": "Points per game",
-   "rank": 22,
+   "rank": 13,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1147 points in 13 games"
+   "d": "1251 points in 14 games"
   },
   {
-   "v": "73.5",
+   "v": "72.6",
    "k": "Points allowed per game",
-   "rank": 211,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "955 allowed"
-  },
-  {
-   "v": "+192",
-   "k": "Point differential",
-   "rank": 58,
+   "rank": 193,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "1017 allowed"
+  },
+  {
+   "v": "+234",
+   "k": "Point differential",
+   "rank": 33,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],
