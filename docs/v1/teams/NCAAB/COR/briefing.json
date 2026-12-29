@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T00:47:16Z",
- "updatedLabel": "Mon, Dec 28, 2026 · 7:47 PM ET",
+ "updated": "2026-12-29T13:01:22Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 8:01 AM ET",
  "team": {
   "abbr": "COR",
   "name": "Cornell Big Red",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-5",
- "divisionPlace": "3rd in Ivy by overall record",
- "streak": "L1",
+ "record": "8-6",
+ "divisionPlace": "T-3rd in Ivy by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Washington",
-  "opponentRecord": "7-6",
+  "week": "Game 15",
+  "opponent": "Gonzaga",
+  "opponentRecord": "7-5",
   "home": false,
-  "kickoffISO": "2026-12-29T03:00:00Z",
-  "dateLabel": "Mon, Dec 28",
-  "timeLabel": "10:00 PM ET",
-  "venue": "Alaska Airlines Arena",
+  "kickoffISO": "2027-01-01T01:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "8:00 PM ET",
+  "venue": "McCarthey Athletic Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 70-66 at Monmouth",
-     "body": "Cornell lost to Monmouth 70-66 on the road (Mon, Dec 21). That puts them at 8-5, 3rd in Ivy by overall record.",
+     "tag": "new",
+     "title": "Lost 85-64 at Washington",
+     "body": "Cornell lost to Washington 85-64 on the road (Mon, Dec 28). That puts them at 8-6, T-3rd in Ivy by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Washington",
-     "body": "Game 14: at Washington (7-6), Mon, Dec 28 at 10:00 PM ET, Alaska Airlines Arena.",
+     "title": "Up next: at Gonzaga",
+     "body": "Game 15: at Gonzaga (7-5), Thu, Dec 31 at 8:00 PM ET, McCarthey Athletic Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Washington's Early Run Sends Men's Hoops To Second Straight Loss",
+     "body": "SEATTLE, Wash. -- Washington scored the game's first 24 points and Cornell never recovered as it dropped an 85-64 decision on Monday evening at Alaska Airlines Arena. The Big Red slipped to 8-6 overall, while the Huskies improved to 8-6.",
+     "sources": [
+      {
+       "name": "Cornell athletics",
+       "url": "https://cornellbigred.com/news/2026/12/29/mens-basketball-washingtons-early-run-sends-mens-hoops-to-second-straight-loss.aspx"
+      }
+     ],
+     "image": "https://cornellbigred.com/common/controls/image_handler.aspx?thumb_prefix=rp_rss&image_path=/images/2026/12/28/974bfbd7-79f5-4f9c-9dcb-ad9f4b3ad1abBGD23870.jpg",
+     "published": "2026-12-29T05:11:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -124,20 +138,6 @@
      ],
      "image": "https://cornellbigred.com/common/controls/image_handler.aspx?thumb_prefix=rp_rss&image_path=/images/2026/12/8/CLS_202611180721.JPG",
      "published": "2026-12-09T02:22:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men's Hoops Home For Two Before Exam Break",
-     "body": "From the Cornell athletics site · Mon, Dec 7.",
-     "sources": [
-      {
-       "name": "Cornell athletics",
-       "url": "https://cornellbigred.com/news/2026/12/7/mens-basketball-mens-hoops-home-for-two-before-exam-break.aspx"
-      }
-     ],
-     "image": "https://cornellbigred.com/common/controls/image_handler.aspx?thumb_prefix=rp_rss&image_path=/images/2026/12/6/CLS_202611180933.JPG",
-     "published": "2026-12-07T14:00:00Z"
     }
    ]
   }
@@ -160,18 +160,18 @@
    "me": false
   },
   {
-   "team": "Cornell Big Red",
-   "abbr": "COR",
-   "w": 8,
-   "l": 5,
-   "me": true
-  },
-  {
    "team": "Princeton Tigers",
    "abbr": "PRIN",
    "w": 8,
    "l": 6,
    "me": false
+  },
+  {
+   "team": "Cornell Big Red",
+   "abbr": "COR",
+   "w": 8,
+   "l": 6,
+   "me": true
   },
   {
    "team": "Yale Bulldogs",
@@ -340,9 +340,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 28",
-   "time": "10:00 PM ET",
-   "startISO": "2026-12-29T03:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "64-85"
   },
   {
    "wk": "15",
@@ -352,7 +351,8 @@
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
    "time": "8:00 PM ET",
-   "startISO": "2027-01-01T01:00:00Z"
+   "startISO": "2027-01-01T01:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -494,19 +494,19 @@
   }
  ],
  "scouting": {
-  "title": "Washington Huskies",
+  "title": "Gonzaga Bulldogs",
   "facts": [
    [
     "Game",
-    "Mon, Dec 28 · 10:00 PM ET · Alaska Airlines Arena"
+    "Thu, Dec 31 · 8:00 PM ET · McCarthey Athletic Center"
    ],
    [
     "Record",
-    "7-6 · T-14th in Big Ten (0-2 conference)"
+    "7-5 · 8th in Pac-12 by overall record"
    ],
    [
     "Last game",
-    "L 70-79 vs. Baylor"
+    "L 74-76 vs. Michigan State"
    ],
    [
     "Streak",
@@ -514,11 +514,11 @@
    ],
    [
     "Offense",
-    "77.4 points per game (179th of 365)"
+    "85.7 points per game (43rd of 365)"
    ],
    [
     "Defense",
-    "72.2 points allowed per game (182nd of 365)"
+    "72.3 points allowed per game (184th of 365)"
    ]
   ],
   "keys": [],
@@ -531,29 +531,29 @@
  },
  "teamStats": [
   {
-   "v": "82.5",
+   "v": "81.2",
    "k": "Points per game",
-   "rank": 83,
+   "rank": 120,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1073 points in 13 games"
+   "d": "1137 points in 14 games"
   },
   {
-   "v": "74.0",
+   "v": "74.8",
    "k": "Points allowed per game",
-   "rank": 226,
+   "rank": 246,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "962 allowed"
+   "d": "1047 allowed"
   },
   {
-   "v": "+111",
+   "v": "+90",
    "k": "Point differential",
-   "rank": 135,
+   "rank": 165,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

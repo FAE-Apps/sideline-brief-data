@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T00:47:16Z",
- "updatedLabel": "Mon, Dec 28, 2026 · 7:47 PM ET",
+ "updated": "2026-12-29T13:01:22Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 8:01 AM ET",
  "team": {
   "abbr": "STET",
   "name": "Stetson Hatters",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-10",
+ "record": "4-11",
  "divisionPlace": "7th in ASUN by overall record",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Central Arkansas",
-  "opponentRecord": "10-4",
+  "week": "Game 16",
+  "opponent": "Little Rock",
+  "opponentRecord": "5-9",
   "home": false,
-  "kickoffISO": "2026-12-29T00:30:00Z",
-  "dateLabel": "Mon, Dec 28",
-  "timeLabel": "7:30 PM ET",
-  "venue": "Farris Center",
+  "kickoffISO": "2026-12-31T01:00:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Jack Stephens Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 83-76 vs. Tarleton State",
-     "body": "Stetson lost to Tarleton State 83-76 at home (Mon, Dec 21). That puts them at 4-10, 7th in ASUN by overall record.",
+     "tag": "new",
+     "title": "Lost 79-77 at Central Arkansas",
+     "body": "Stetson lost to Central Arkansas 79-77 on the road (Mon, Dec 28). That puts them at 4-11, 7th in ASUN by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Central Arkansas",
-     "body": "Game 15: at Central Arkansas (10-4), Mon, Dec 28 at 7:30 PM ET, Farris Center.",
+     "title": "Up next: at Little Rock",
+     "body": "Game 16: at Little Rock (5-9), Wed, Dec 30 at 8:00 PM ET, Jack Stephens Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Hatters' Second-Half Rally Falls Just Short at Central Arkansas, 79-77",
+     "body": "CONWAY, Ark. – Stetson men's basketball battled back from a 12-point second-half deficit and took the lead with less than two minutes remaining, but Central Arkansas delivered a late three-pointer and survived a potential game-winning shot at the buzzer to escape with a 79-77 victory Monday night at the Farris Center.",
+     "sources": [
+      {
+       "name": "Stetson athletics",
+       "url": "https://gohatters.com/news/2026/12/28/mens-basketball-hatters-second-half-rally-falls-just-short-at-central-arkansas-79-77.aspx"
+      }
+     ],
+     "image": "https://gohatters.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/28/55641782452_bd03d690f1_o.jpg",
+     "published": "2026-12-29T02:55:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://gohatters.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/55643180375_98bbe61636_o.jpg",
      "published": "2026-12-15T03:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Hatters Continue Road Swing with Monday Night Matchup at Cincinnati",
-     "body": "From the Stetson athletics site · Sat, Dec 12.",
-     "sources": [
-      {
-       "name": "Stetson athletics",
-       "url": "https://gohatters.com/news/2026/12/12/mens-basketball-hatters-continue-road-swing-with-monday-night-matchup-at-cincinnati.aspx"
-      }
-     ],
-     "image": "https://gohatters.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/55683833742_6cae69937a_o.jpg",
-     "published": "2026-12-12T18:20:00Z"
     }
    ]
   }
@@ -219,14 +219,14 @@
    "team": "Stetson Hatters",
    "abbr": "STET",
    "w": 4,
-   "l": 10,
+   "l": 11,
    "me": true
   },
   {
    "team": "West Florida Argonauts",
    "abbr": "WEST",
    "w": 4,
-   "l": 11,
+   "l": 12,
    "me": false
   }
  ],
@@ -378,9 +378,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Mon, Dec 28",
-   "time": "7:30 PM ET",
-   "startISO": "2026-12-29T00:30:00Z",
-   "next": true
+   "result": "L",
+   "score": "77-79"
   },
   {
    "wk": "16",
@@ -390,7 +389,8 @@
    "labelSpoken": "Game 16",
    "date": "Wed, Dec 30",
    "time": "8:00 PM ET",
-   "startISO": "2026-12-31T01:00:00Z"
+   "startISO": "2026-12-31T01:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -532,31 +532,31 @@
   }
  ],
  "scouting": {
-  "title": "Central Arkansas Bears",
+  "title": "Little Rock Trojans",
   "facts": [
    [
     "Game",
-    "Mon, Dec 28 · 7:30 PM ET · Farris Center"
+    "Wed, Dec 30 · 8:00 PM ET · Jack Stephens Center"
    ],
    [
     "Record",
-    "10-4 · 1st in UAC by overall record"
+    "5-9 · 9th in UAC by overall record"
    ],
    [
     "Last game",
-    "W 96-93 at Oral Roberts"
+    "L 67-102 at Memphis"
    ],
    [
     "Streak",
-    "W5"
+    "L2"
    ],
    [
     "Offense",
-    "87.5 points per game (28th of 365)"
+    "78.2 points per game (166th of 365)"
    ],
    [
     "Defense",
-    "72.4 points allowed per game (185th of 365)"
+    "81.2 points allowed per game (339th of 365)"
    ]
   ],
   "keys": [],
@@ -569,29 +569,29 @@
  },
  "teamStats": [
   {
-   "v": "73.9",
+   "v": "74.1",
    "k": "Points per game",
    "rank": 247,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1035 points in 14 games"
+   "d": "1112 points in 15 games"
   },
   {
-   "v": "80.3",
+   "v": "80.2",
    "k": "Points allowed per game",
    "rank": 329,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1124 allowed"
+   "d": "1203 allowed"
   },
   {
-   "v": "-89",
+   "v": "-91",
    "k": "Point differential",
-   "rank": 317,
+   "rank": 318,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

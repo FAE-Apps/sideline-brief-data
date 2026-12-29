@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T00:47:16Z",
- "updatedLabel": "Mon, Dec 28, 2026 · 7:47 PM ET",
+ "updated": "2026-12-29T13:01:22Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 8:01 AM ET",
  "team": {
   "abbr": "CAM",
   "name": "Campbell Fighting Camels",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-7",
+ "record": "6-8",
  "divisionPlace": "9th in CAA by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Mississippi State",
-  "opponentRecord": "9-4",
+  "week": "Game 15",
+  "opponent": "UNC Wilmington",
+  "opponentRecord": "13-1",
   "home": false,
-  "kickoffISO": "2026-12-29T00:30:00Z",
-  "dateLabel": "Mon, Dec 28",
-  "timeLabel": "7:30 PM ET",
-  "venue": "Humphrey Coliseum",
+  "kickoffISO": "2026-12-31T19:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Trask Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 89-80 at East Carolina",
-     "body": "Campbell beat East Carolina 89-80 on the road (Fri, Dec 18). That puts them at 6-7, 9th in CAA by overall record.",
+     "tag": "new",
+     "title": "Lost 89-67 at Mississippi State",
+     "body": "Campbell lost to Mississippi State 89-67 on the road (Mon, Dec 28). That puts them at 6-8, 9th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Mississippi State",
-     "body": "Game 14: at Mississippi State (9-4), Mon, Dec 28 at 7:30 PM ET, Humphrey Coliseum.",
+     "title": "Up next: at UNC Wilmington",
+     "body": "Game 15: at UNC Wilmington (13-1), Thu, Dec 31 at 2:00 PM ET, Trask Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Camels fall at Mississippi State",
+     "body": "STARKVILLE, MISS. – Campbell fell 89-67 at Mississippi State in the final non-conference game of the season Monday night inside Humphrey Coliseum.",
+     "sources": [
+      {
+       "name": "Campbell athletics",
+       "url": "https://gocamels.com/news/2026/12/28/mens-basketball-camels-fall-at-mississippi-state.aspx"
+      }
+     ],
+     "image": "https://gocamels.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/28/MooreMSUCover.jpg",
+     "published": "2026-12-29T03:39:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -124,20 +138,6 @@
      ],
      "image": "https://gocamels.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/InglemonDukeCover.jpg",
      "published": "2026-12-16T02:57:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Camels face No. 6 Duke Tuesday night",
-     "body": "BUIES CREEK - Campbell is set for a short trip to Durham to face No. 6 Duke inside Cameron Indoor Stadium Tuesday night. The game is scheduled for a 7 p.m. tip and will be broadcast on the ACC Network.",
-     "sources": [
-      {
-       "name": "Campbell athletics",
-       "url": "https://gocamels.com/news/2026/12/14/mens-basketball-camels-face-no-6-duke-tuesday-night.aspx"
-      }
-     ],
-     "image": "https://gocamels.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/NordinDookCover.jpg",
-     "published": "2026-12-14T19:51:00Z"
     }
    ]
   }
@@ -181,15 +181,15 @@
    "me": false
   },
   {
-   "team": "North Carolina A&T Aggies",
-   "abbr": "NCAT",
-   "w": 7,
+   "team": "Towson Tigers",
+   "abbr": "TOW",
+   "w": 8,
    "l": 6,
    "me": false
   },
   {
-   "team": "Towson Tigers",
-   "abbr": "TOW",
+   "team": "North Carolina A&T Aggies",
+   "abbr": "NCAT",
    "w": 7,
    "l": 6,
    "me": false
@@ -205,7 +205,7 @@
    "team": "Campbell Fighting Camels",
    "abbr": "CAM",
    "w": 6,
-   "l": 7,
+   "l": 8,
    "me": true
   },
   {
@@ -375,9 +375,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 28",
-   "time": "7:30 PM ET",
-   "startISO": "2026-12-29T00:30:00Z",
-   "next": true
+   "result": "L",
+   "score": "67-89"
   },
   {
    "wk": "15",
@@ -387,7 +386,8 @@
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
    "time": "2:00 PM ET",
-   "startISO": "2026-12-31T19:00:00Z"
+   "startISO": "2026-12-31T19:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -539,31 +539,31 @@
   }
  ],
  "scouting": {
-  "title": "Mississippi State Bulldogs",
+  "title": "UNC Wilmington Seahawks",
   "facts": [
    [
     "Game",
-    "Mon, Dec 28 · 7:30 PM ET · Humphrey Coliseum"
+    "Thu, Dec 31 · 2:00 PM ET · Trask Coliseum"
    ],
    [
     "Record",
-    "9-4 · T-11th in SEC by overall record"
+    "13-1 · 1st in CAA by overall record"
    ],
    [
     "Last game",
-    "W 90-86 vs. VCU"
+    "W 101-54 vs. Columbia College (SC)"
    ],
    [
     "Streak",
-    "W2"
+    "W9"
    ],
    [
     "Offense",
-    "81.1 points per game (121st of 365)"
+    "89.6 points per game (13th of 365)"
    ],
    [
     "Defense",
-    "69.5 points allowed per game (109th of 365)"
+    "72.1 points allowed per game (182nd of 365)"
    ]
   ],
   "keys": [],
@@ -576,29 +576,29 @@
  },
  "teamStats": [
   {
-   "v": "74.8",
+   "v": "74.2",
    "k": "Points per game",
-   "rank": 225,
+   "rank": 244,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "972 points in 13 games"
+   "d": "1039 points in 14 games"
   },
   {
-   "v": "76.9",
+   "v": "77.8",
    "k": "Points allowed per game",
-   "rank": 281,
+   "rank": 294,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1000 allowed"
+   "d": "1089 allowed"
   },
   {
-   "v": "-28",
+   "v": "-50",
    "k": "Point differential",
-   "rank": 275,
+   "rank": 295,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

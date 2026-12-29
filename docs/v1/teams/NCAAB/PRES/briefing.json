@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T00:47:16Z",
- "updatedLabel": "Mon, Dec 28, 2026 · 7:47 PM ET",
+ "updated": "2026-12-29T13:01:22Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 8:01 AM ET",
  "team": {
   "abbr": "PRES",
   "name": "Presbyterian Blue Hose",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-8",
- "divisionPlace": "5th in Big South by overall record",
- "streak": "L1",
+ "record": "7-8",
+ "divisionPlace": "T-3rd in Big South by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Columbia International",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-29T00:00:00Z",
-  "dateLabel": "Mon, Dec 28",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Templeton Center",
+  "week": "Game 16",
+  "opponent": "Radford",
+  "opponentRecord": "7-8",
+  "home": false,
+  "kickoffISO": "2027-01-01T21:00:00Z",
+  "dateLabel": "Fri, Jan 1",
+  "timeLabel": "4:00 PM ET",
+  "venue": "The Dedmon Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 94-76 at Wake Forest",
-     "body": "Presbyterian lost to Wake Forest 94-76 on the road (Tue, Dec 22). That puts them at 6-8, 5th in Big South by overall record.",
+     "tag": "new",
+     "title": "Won 84-53 vs. Columbia International",
+     "body": "Presbyterian beat Columbia International 84-53 at home (Mon, Dec 28). That puts them at 7-8, T-3rd in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Columbia International",
-     "body": "Game 15: vs. Columbia International, Mon, Dec 28 at 7:00 PM ET, Templeton Center.",
+     "title": "Up next: at Radford",
+     "body": "Game 16: at Radford (7-8), Fri, Jan 1 at 4:00 PM ET, The Dedmon Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Blue Hose Roll Past CIU to Close Non-Conference Slate",
+     "body": "A balanced offensive attack and a dominant defensive effort powered the Presbyterian Blue Hose to a convincing 84-53 victory over the CIU Rams at the Templeton Center, closing out non-conference play in impressive fashion.",
+     "sources": [
+      {
+       "name": "Presbyterian athletics",
+       "url": "https://gobluehose.com/news/2026/12/28/mens-basketball-blue-hose-roll-past-ciu-to-close-non-conference-slate.aspx"
+      }
+     ],
+     "image": "https://gobluehose.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/28/Carl_Parrish.jpg",
+     "published": "2026-12-29T03:30:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -120,7 +134,7 @@
   {
    "team": "High Point Panthers",
    "abbr": "HPU",
-   "w": 14,
+   "w": 15,
    "l": 1,
    "me": false
   },
@@ -139,18 +153,18 @@
    "me": false
   },
   {
+   "team": "Presbyterian Blue Hose",
+   "abbr": "PRES",
+   "w": 7,
+   "l": 8,
+   "me": true
+  },
+  {
    "team": "Charleston Southern Buccaneers",
    "abbr": "CHSO",
    "w": 7,
    "l": 9,
    "me": false
-  },
-  {
-   "team": "Presbyterian Blue Hose",
-   "abbr": "PRES",
-   "w": 6,
-   "l": 8,
-   "me": true
   },
   {
    "team": "South Carolina Upstate Spartans",
@@ -177,7 +191,7 @@
    "team": "Gardner-Webb Runnin' Bulldogs",
    "abbr": "GWEB",
    "w": 4,
-   "l": 10,
+   "l": 11,
    "me": false
   }
  ],
@@ -329,9 +343,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Mon, Dec 28",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-29T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "84-53"
   },
   {
    "wk": "16",
@@ -341,7 +354,8 @@
    "labelSpoken": "Game 16",
    "date": "Fri, Jan 1",
    "time": "4:00 PM ET",
-   "startISO": "2027-01-01T21:00:00Z"
+   "startISO": "2027-01-01T21:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -492,32 +506,67 @@
    "startISO": "2027-02-27T19:00:00Z"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Radford Highlanders",
+  "facts": [
+   [
+    "Game",
+    "Fri, Jan 1 · 4:00 PM ET · The Dedmon Center"
+   ],
+   [
+    "Record",
+    "7-8 · T-3rd in Big South by overall record"
+   ],
+   [
+    "Last game",
+    "W 77-73 vs. Elon"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "76.3 points per game (199th of 365)"
+   ],
+   [
+    "Defense",
+    "70.7 points allowed per game (146th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "79.1",
+   "v": "79.5",
    "k": "Points per game",
-   "rank": 145,
+   "rank": 141,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1108 points in 14 games"
+   "d": "1192 points in 15 games"
   },
   {
-   "v": "77.0",
+   "v": "75.4",
    "k": "Points allowed per game",
-   "rank": 283,
+   "rank": 257,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "1078 allowed"
+   "d": "1131 allowed"
   },
   {
-   "v": "+30",
+   "v": "+61",
    "k": "Point differential",
-   "rank": 227,
+   "rank": 195,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

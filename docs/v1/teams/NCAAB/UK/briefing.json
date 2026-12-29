@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T00:47:16Z",
- "updatedLabel": "Mon, Dec 28, 2026 · 7:47 PM ET",
+ "updated": "2026-12-29T13:01:22Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 8:01 AM ET",
  "team": {
   "abbr": "UK",
   "name": "Kentucky Wildcats",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-3",
- "divisionPlace": "T-8th in SEC by overall record",
- "streak": "W6",
+ "record": "11-3",
+ "divisionPlace": "8th in SEC by overall record",
+ "streak": "W7",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Gardner-Webb",
-  "opponentRecord": "4-10",
-  "home": true,
-  "kickoffISO": "2026-12-29T00:00:00Z",
-  "dateLabel": "Mon, Dec 28",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Rupp Arena",
+  "week": "Game 15",
+  "opponent": "Oklahoma",
+  "opponentRecord": "9-5",
+  "home": false,
+  "kickoffISO": "2027-01-02T17:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "12:00 PM ET",
+  "venue": "Lloyd Noble Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 91-66 vs. Sacred Heart",
-     "body": "Kentucky beat Sacred Heart 91-66 at home (Tue, Dec 22). That puts them at 10-3, T-8th in SEC by overall record.",
+     "tag": "new",
+     "title": "Won 73-60 vs. Gardner-Webb",
+     "body": "Kentucky beat Gardner-Webb 73-60 at home (Mon, Dec 28). That puts them at 11-3, 8th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Gardner-Webb",
-     "body": "Game 14: vs. Gardner-Webb (4-10), Mon, Dec 28 at 7:00 PM ET, Rupp Arena.",
+     "title": "Up next: at Oklahoma",
+     "body": "Game 15: at Oklahoma (9-5), Sat, Jan 2 at 12:00 PM ET, Lloyd Noble Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 25 in the AP Top 25",
-     "body": "Kentucky is ranked No. 25 in the latest AP Top 25, at 10-3.",
+     "body": "Kentucky is ranked No. 25 in the latest AP Top 25, at 11-3.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -184,7 +184,7 @@
   {
    "team": "LSU Tigers",
    "abbr": "LSU",
-   "w": 13,
+   "w": 14,
    "l": 0,
    "me": false
   },
@@ -203,15 +203,15 @@
    "me": false
   },
   {
-   "team": "Texas A&M Aggies",
-   "abbr": "TAM",
-   "w": 12,
+   "team": "Ole Miss Rebels",
+   "abbr": "MISS",
+   "w": 13,
    "l": 1,
    "me": false
   },
   {
-   "team": "Ole Miss Rebels",
-   "abbr": "MISS",
+   "team": "Texas A&M Aggies",
+   "abbr": "TAM",
    "w": 12,
    "l": 1,
    "me": false
@@ -231,6 +231,13 @@
    "me": false
   },
   {
+   "team": "Kentucky Wildcats",
+   "abbr": "UK",
+   "w": 11,
+   "l": 3,
+   "me": true
+  },
+  {
    "team": "Tennessee Volunteers",
    "abbr": "TENN",
    "w": 10,
@@ -245,22 +252,15 @@
    "me": false
   },
   {
-   "team": "Kentucky Wildcats",
-   "abbr": "UK",
+   "team": "Mississippi State Bulldogs",
+   "abbr": "MSST",
    "w": 10,
-   "l": 3,
-   "me": true
-  },
-  {
-   "team": "Auburn Tigers",
-   "abbr": "AUB",
-   "w": 9,
    "l": 4,
    "me": false
   },
   {
-   "team": "Mississippi State Bulldogs",
-   "abbr": "MSST",
+   "team": "Auburn Tigers",
+   "abbr": "AUB",
    "w": 9,
    "l": 4,
    "me": false
@@ -273,15 +273,15 @@
    "me": false
   },
   {
-   "team": "Alabama Crimson Tide",
-   "abbr": "ALA",
-   "w": 8,
+   "team": "Oklahoma Sooners",
+   "abbr": "OU",
+   "w": 9,
    "l": 5,
    "me": false
   },
   {
-   "team": "Oklahoma Sooners",
-   "abbr": "OU",
+   "team": "Alabama Crimson Tide",
+   "abbr": "ALA",
    "w": 8,
    "l": 5,
    "me": false
@@ -432,9 +432,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 28",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-29T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "73-60"
   },
   {
    "wk": "15",
@@ -444,7 +443,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "12:00 PM ET",
-   "startISO": "2027-01-02T17:00:00Z"
+   "startISO": "2027-01-02T17:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -612,31 +612,31 @@
   }
  ],
  "scouting": {
-  "title": "Gardner-Webb Runnin' Bulldogs",
+  "title": "Oklahoma Sooners",
   "facts": [
    [
     "Game",
-    "Mon, Dec 28 · 7:00 PM ET · Rupp Arena"
+    "Sat, Jan 2 · 12:00 PM ET · Lloyd Noble Center"
    ],
    [
     "Record",
-    "4-10 · 9th in Big South by overall record"
+    "9-5 · 14th in SEC by overall record"
    ],
    [
     "Last game",
-    "L 50-71 at Georgia"
+    "W 69-60 vs. UL Monroe"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "70.7 points per game (301st of 365)"
+    "73.5 points per game (258th of 365)"
    ],
    [
     "Defense",
-    "78.7 points allowed per game (311th of 365)"
+    "65.1 points allowed per game (41st of 365)"
    ]
   ],
   "keys": [],
@@ -649,27 +649,27 @@
  },
  "teamStats": [
   {
-   "v": "80.5",
+   "v": "80.0",
    "k": "Points per game",
-   "rank": 127,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "1047 points in 13 games"
-  },
-  {
-   "v": "70.1",
-   "k": "Points allowed per game",
-   "rank": 128,
+   "rank": 135,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "911 allowed"
+   "lowIsGood": false,
+   "d": "1120 points in 14 games"
   },
   {
-   "v": "+136",
+   "v": "69.4",
+   "k": "Points allowed per game",
+   "rank": 111,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "971 allowed"
+  },
+  {
+   "v": "+149",
    "k": "Point differential",
-   "rank": 115,
+   "rank": 105,
    "of": 365,
    "tie": false,
    "lowIsGood": false

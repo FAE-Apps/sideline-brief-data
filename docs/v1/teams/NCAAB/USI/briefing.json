@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T00:47:16Z",
- "updatedLabel": "Mon, Dec 28, 2026 · 7:47 PM ET",
+ "updated": "2026-12-29T13:01:22Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 8:01 AM ET",
  "team": {
   "abbr": "USI",
   "name": "Southern Indiana Screaming Eagles",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-9",
+ "record": "6-9",
  "divisionPlace": "T-2nd in OVC (0-0 conference)",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Brescia",
-  "opponentRecord": null,
+  "week": "Game 16",
+  "opponent": "Tennessee State",
+  "opponentRecord": "7-4",
   "home": true,
-  "kickoffISO": "2026-12-29T01:00:00Z",
-  "dateLabel": "Mon, Dec 28",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2027-01-01T01:30:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "8:30 PM ET",
   "venue": "Screaming Eagles Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 107-62 vs. Wright State - Lake",
-     "body": "Southern Indiana beat Wright State - Lake 107-62 at home (Mon, Dec 21). That puts them at 5-9, T-2nd in OVC (0-0 conference).",
+     "tag": "new",
+     "title": "Won 95-62 vs. Brescia",
+     "body": "Southern Indiana beat Brescia 95-62 at home (Mon, Dec 28). That puts them at 6-9, T-2nd in OVC (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Brescia",
-     "body": "Game 15: vs. Brescia, Mon, Dec 28 at 8:00 PM ET, Screaming Eagles Arena.",
+     "title": "Up next: vs. Tennessee State",
+     "body": "Game 16: vs. Tennessee State (7-4), Thu, Dec 31 at 8:30 PM ET, Screaming Eagles Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "USI bests Brescia to cap off non-conference slate",
+     "body": "EVANSVILLE, Ind. – University of Southern Indiana Men's Basketball closed out the non-conference portion of the schedule with a dominating victory over Brescia University at Liberty Arena on Monday night.",
+     "sources": [
+      {
+       "name": "Southern Indiana athletics",
+       "url": "https://usiscreamingeagles.com/news/2026/12/28/mens-basketball-usi-bests-brescia-to-cap-off-non-conference-slate.aspx"
+      }
+     ],
+     "image": "https://usiscreamingeagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/28/MBB-vs-Brescia_DSC9106.jpg",
+     "published": "2026-12-29T03:38:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://usiscreamingeagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/23/Pautsch_DSC8137.jpg",
      "published": "2026-12-26T16:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Screaming Eagles top Lakers to begin homestand",
-     "body": "EVANSVILLE, Ind. – University of Southern Indiana Men's Basketball kicked off its three-game homestand with an emphatic victory over Wright State University-Lake Campus on Monday at Liberty Arena.",
-     "sources": [
-      {
-       "name": "Southern Indiana athletics",
-       "url": "https://usiscreamingeagles.com/news/2026/12/21/mens-basketball-screaming-eagles-top-lakers-to-begin-homestand.aspx"
-      }
-     ],
-     "image": "https://usiscreamingeagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/USIMBBvsWSULC_DSC8654.jpg",
-     "published": "2026-12-22T04:38:00Z"
     }
    ]
   }
@@ -315,9 +315,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Mon, Dec 28",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-29T01:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "95-62"
   },
   {
    "wk": "16",
@@ -327,7 +326,8 @@
    "labelSpoken": "Game 16",
    "date": "Thu, Dec 31",
    "time": "8:30 PM ET",
-   "startISO": "2027-01-01T01:30:00Z"
+   "startISO": "2027-01-01T01:30:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -478,30 +478,65 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Tennessee State Tigers",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 8:30 PM ET · Screaming Eagles Arena"
+   ],
+   [
+    "Record",
+    "7-4 · 1st in OVC (1-0 conference)"
+   ],
+   [
+    "Last game",
+    "W 81-63 vs. Alabama A&M"
+   ],
+   [
+    "Streak",
+    "W5"
+   ],
+   [
+    "Offense",
+    "86.9 points per game (34th of 365)"
+   ],
+   [
+    "Defense",
+    "71.4 points allowed per game (164th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "74.4",
+   "v": "75.8",
    "k": "Points per game",
-   "rank": 234,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "1042 points in 14 games"
-  },
-  {
-   "v": "74.5",
-   "k": "Points allowed per game",
-   "rank": 238,
+   "rank": 211,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "1043 allowed"
+   "lowIsGood": false,
+   "d": "1137 points in 15 games"
   },
   {
-   "v": "-1",
+   "v": "73.7",
+   "k": "Points allowed per game",
+   "rank": 220,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "1105 allowed"
+  },
+  {
+   "v": "+32",
    "k": "Point differential",
-   "rank": 252,
+   "rank": 227,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T00:47:16Z",
- "updatedLabel": "Mon, Dec 28, 2026 · 7:47 PM ET",
+ "updated": "2026-12-29T13:01:22Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 8:01 AM ET",
  "team": {
   "abbr": "TAR",
   "name": "Tarleton State Texans",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-5",
+ "record": "10-5",
  "divisionPlace": "2nd in UAC by overall record",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "West Florida",
-  "opponentRecord": "4-11",
+  "week": "Game 16",
+  "opponent": "North Florida",
+  "opponentRecord": "9-6",
   "home": true,
-  "kickoffISO": "2026-12-29T01:00:00Z",
-  "dateLabel": "Mon, Dec 28",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2027-01-02T22:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "5:00 PM ET",
   "venue": "ECCU Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 83-76 at Stetson",
-     "body": "Tarleton State beat Stetson 83-76 on the road (Mon, Dec 21). That puts them at 9-5, 2nd in UAC by overall record.",
+     "tag": "new",
+     "title": "Won 77-70 vs. West Florida",
+     "body": "Tarleton State beat West Florida 77-70 at home (Mon, Dec 28). That puts them at 10-5, 2nd in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. West Florida",
-     "body": "Game 15: vs. West Florida (4-11), Mon, Dec 28 at 8:00 PM ET, ECCU Center.",
+     "title": "Up next: vs. North Florida",
+     "body": "Game 16: vs. North Florida (9-6), Sat, Jan 2 at 5:00 PM ET, ECCU Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Emmou scores 30, leads Texans over Argos to close 2026",
+     "body": "STEPHENVILLE, Texas — Franck Emmou scored a Texan season best 30 points to lead Tarleton State Men's Basketball to a 77-70 hard-fought victory over West Florida on Monday night at the EECU Center. The Texans (10-5) reach the 10-win mark in non-conference play for the second-straight season with the victory.",
+     "sources": [
+      {
+       "name": "Tarleton State athletics",
+       "url": "https://tarletonsports.com/news/2026/12/28/mens-basketball-emmou-scores-30-leads-texans-over-argos-to-close-2026.aspx"
+      }
+     ],
+     "image": "https://tarletonsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/28/AMG_5962.png",
+     "published": "2026-12-29T05:29:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://tarletonsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/27/website.png",
      "published": "2026-12-27T20:32:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Tarleton State Men’s Basketball bounces back with statement victory at Stetson",
-     "body": "DELAND, Fla. — Tarleton State Men's Basketball bounced back with an 83-76 victory on Monday night at Stetson at the Insight Credit Union Arena at Edmunds Center. The Texans (9-5) led all but 30 seconds including the entire second half.",
-     "sources": [
-      {
-       "name": "Tarleton State athletics",
-       "url": "https://tarletonsports.com/news/2026/12/21/mens-basketball-tarleton-state-mens-basketball-bounces-back-with-statement-victory-at-stetson.aspx"
-      }
-     ],
-     "image": "https://tarletonsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/website.png",
-     "published": "2026-12-22T03:41:00Z"
     }
    ]
   }
@@ -106,14 +106,14 @@
   {
    "team": "Central Arkansas Bears",
    "abbr": "CARK",
-   "w": 10,
+   "w": 11,
    "l": 4,
    "me": false
   },
   {
    "team": "Tarleton State Texans",
    "abbr": "TAR",
-   "w": 9,
+   "w": 10,
    "l": 5,
    "me": true
   },
@@ -146,16 +146,16 @@
    "me": false
   },
   {
-   "team": "West Georgia Wolves",
-   "abbr": "WGA",
+   "team": "Austin Peay Governors",
+   "abbr": "APSU",
    "w": 6,
    "l": 8,
    "me": false
   },
   {
-   "team": "Austin Peay Governors",
-   "abbr": "APSU",
-   "w": 5,
+   "team": "West Georgia Wolves",
+   "abbr": "WGA",
+   "w": 6,
    "l": 8,
    "me": false
   },
@@ -315,9 +315,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Mon, Dec 28",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-29T01:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "77-70"
   },
   {
    "wk": "16",
@@ -327,7 +326,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "5:00 PM ET",
-   "startISO": "2027-01-02T22:00:00Z"
+   "startISO": "2027-01-02T22:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -491,31 +491,31 @@
   }
  ],
  "scouting": {
-  "title": "West Florida Argonauts",
+  "title": "North Florida Ospreys",
   "facts": [
    [
     "Game",
-    "Mon, Dec 28 · 8:00 PM ET · ECCU Center"
+    "Sat, Jan 2 · 5:00 PM ET · ECCU Center"
    ],
    [
     "Record",
-    "4-11 · 8th in ASUN by overall record"
+    "9-6 · 1st in ASUN by overall record"
    ],
    [
     "Last game",
-    "L 77-87 at North Alabama"
+    "L 73-95 at Texas A&M"
    ],
    [
     "Streak",
-    "L4"
+    "L1"
    ],
    [
     "Offense",
-    "79.1 points per game (147th of 365)"
+    "81.3 points per game (118th of 365)"
    ],
    [
     "Defense",
-    "71.6 points allowed per game (169th of 365)"
+    "81.4 points allowed per game (340th of 365)"
    ]
   ],
   "keys": [],
@@ -528,27 +528,27 @@
  },
  "teamStats": [
   {
-   "v": "75.9",
+   "v": "76.0",
    "k": "Points per game",
-   "rank": 204,
+   "rank": 205,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1063 points in 14 games"
+   "d": "1140 points in 15 games"
   },
   {
-   "v": "72.6",
+   "v": "72.5",
    "k": "Points allowed per game",
-   "rank": 194,
+   "rank": 190,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "1017 allowed"
+   "d": "1087 allowed"
   },
   {
-   "v": "+46",
+   "v": "+53",
    "k": "Point differential",
-   "rank": 208,
+   "rank": 203,
    "of": 365,
    "tie": true,
    "lowIsGood": false

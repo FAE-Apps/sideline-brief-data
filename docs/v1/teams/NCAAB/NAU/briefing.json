@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T00:47:16Z",
- "updatedLabel": "Mon, Dec 28, 2026 · 7:47 PM ET",
+ "updated": "2026-12-29T13:01:22Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 8:01 AM ET",
  "team": {
   "abbr": "NAU",
   "name": "Northern Arizona Lumberjacks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-8",
+ "record": "6-8",
  "divisionPlace": "T-5th in Big Sky (1-1 conference)",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Benedictine (AZ)",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-29T01:00:00Z",
-  "dateLabel": "Mon, Dec 28",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Rolle Activity Center",
+  "week": "Game 15",
+  "opponent": "Weber State",
+  "opponentRecord": "4-9",
+  "home": false,
+  "kickoffISO": "2026-12-31T21:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Dee Events Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 75-52 at Iowa State",
-     "body": "Northern Arizona lost to Iowa State 75-52 on the road (Mon, Dec 21). That puts them at 5-8, T-5th in Big Sky (1-1 conference).",
+     "tag": "new",
+     "title": "Won 80-56 vs. Benedictine (AZ)",
+     "body": "Northern Arizona beat Benedictine (AZ) 80-56 at home (Mon, Dec 28). That puts them at 6-8, T-5th in Big Sky (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Benedictine (AZ)",
-     "body": "Game 14: vs. Benedictine (AZ), Mon, Dec 28 at 8:00 PM ET, Rolle Activity Center.",
+     "title": "Up next: at Weber State",
+     "body": "Game 15: at Weber State (4-9), Thu, Dec 31 at 4:00 PM ET, Dee Events Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Four Players Score in Double-Figures as NAU Defeats Benedictine Mesa, 80-56",
+     "body": "FLAGSTAFF, Ariz. (December 28, 2026) – The Northern Arizona men's basketball team used a balanced effort to win their non-conference finale Monday night, 80-56 over Benedictine Mesa on Findlay Toyota Court at the Rolle Activity Center.",
+     "sources": [
+      {
+       "name": "Northern Arizona athletics",
+       "url": "https://nauathletics.com/news/2026/12/28/mens-basketball-four-players-score-in-double-figures-as-nau-defeats-benedictine-mesa-80-56.aspx"
+      }
+     ],
+     "image": "https://nauathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/28/Dylan_Anderson.png",
+     "published": "2026-12-29T05:15:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://nauathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/Cade_Bennett.png",
      "published": "2026-12-12T20:35:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men’s Basketball Locks Down Nelson University for Second Consecutive Win",
-     "body": "FLAGSTAFF, Ariz. (December 10, 2026) – The Northern Arizona men's basketball team locked down defensively in the second half, holding Nelson University to 24 points, as the Lumberjacks won their second consecutive game, 82-68, on Thursday.",
-     "sources": [
-      {
-       "name": "Northern Arizona athletics",
-       "url": "https://nauathletics.com/news/2026/12/10/mens-basketball-mens-basketball-locks-down-nelson-university-for-second-consecutive-win.aspx"
-      }
-     ],
-     "image": "https://nauathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/Wieskamp.png",
-     "published": "2026-12-11T05:29:00Z"
     }
    ]
   }
@@ -389,9 +389,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 28",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-29T01:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "80-56"
   },
   {
    "wk": "15",
@@ -401,7 +400,8 @@
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
    "time": "4:00 PM ET",
-   "startISO": "2026-12-31T21:00:00Z"
+   "startISO": "2026-12-31T21:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -556,30 +556,65 @@
    "date": "Mon, Mar 1"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Weber State Wildcats",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 4:00 PM ET · Dee Events Center"
+   ],
+   [
+    "Record",
+    "4-9 · T-5th in Big Sky (1-1 conference)"
+   ],
+   [
+    "Last game",
+    "L 79-103 at UC Santa Barbara"
+   ],
+   [
+    "Streak",
+    "L2"
+   ],
+   [
+    "Offense",
+    "75.7 points per game (214th of 365)"
+   ],
+   [
+    "Defense",
+    "89.8 points allowed per game (363rd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "72.2",
+   "v": "72.8",
    "k": "Points per game",
-   "rank": 282,
+   "rank": 270,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "939 points in 13 games"
+   "d": "1019 points in 14 games"
   },
   {
-   "v": "76.2",
+   "v": "74.8",
    "k": "Points allowed per game",
-   "rank": 266,
+   "rank": 246,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "991 allowed"
+   "d": "1047 allowed"
   },
   {
-   "v": "-52",
+   "v": "-28",
    "k": "Point differential",
-   "rank": 295,
+   "rank": 274,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T00:47:16Z",
- "updatedLabel": "Mon, Dec 28, 2026 · 7:47 PM ET",
+ "updated": "2026-12-29T13:01:22Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 8:01 AM ET",
  "team": {
   "abbr": "WKU",
   "name": "Western Kentucky Hilltoppers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-4",
- "divisionPlace": "T-3rd in CUSA by overall record",
- "streak": "W3",
+ "record": "10-4",
+ "divisionPlace": "T-2nd in CUSA by overall record",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Bethel (TN)",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-29T00:30:00Z",
-  "dateLabel": "Mon, Dec 28",
-  "timeLabel": "7:30 PM ET",
-  "venue": "E.A. Diddle Arena",
+  "week": "Game 15",
+  "opponent": "Kennesaw State",
+  "opponentRecord": "9-3",
+  "home": false,
+  "kickoffISO": "2026-12-31T23:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "6:00 PM ET",
+  "venue": "KSU Convocation Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 93-88 vs. Tulane",
-     "body": "Western Kentucky beat Tulane 93-88 on a neutral site (Tue, Dec 22). That puts them at 9-4, T-3rd in CUSA by overall record.",
+     "tag": "new",
+     "title": "Won 91-68 vs. Bethel (TN)",
+     "body": "Western Kentucky beat Bethel (TN) 91-68 at home (Mon, Dec 28). That puts them at 10-4, T-2nd in CUSA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bethel (TN)",
-     "body": "Game 14: vs. Bethel (TN), Mon, Dec 28 at 7:30 PM ET, E.A. Diddle Arena.",
+     "title": "Up next: at Kennesaw State",
+     "body": "Game 15: at Kennesaw State (9-3), Thu, Dec 31 at 6:00 PM ET, KSU Convocation Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "WKU Caps Nonconference Play with 91-68 Win Over Bethel (Tenn.)",
+     "body": "WKU Hilltopper Basketball (10-4) defeated Bethel (Tenn.) 91-68 on Monday night inside E.A. Diddle Arena. The Hilltoppers extend their win streak to four and finish nonconference play 7-0 at home.",
+     "sources": [
+      {
+       "name": "Western Kentucky athletics",
+       "url": "https://wkusports.com/news/2026/12/28/mens-basketball-wku-caps-nonconference-play-with-91-68-win-over-bethel-tenn"
+      }
+     ],
+     "image": "https://wkusports.com/common/controls/image_handler.aspx?thumb_prefix=6fsvovrm&image_path=/images/2026/12/28/team_post.png",
+     "published": "2026-12-29T03:50:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -111,18 +125,18 @@
    "me": false
   },
   {
+   "team": "Western Kentucky Hilltoppers",
+   "abbr": "WKU",
+   "w": 10,
+   "l": 4,
+   "me": true
+  },
+  {
    "team": "Liberty Flames",
    "abbr": "LIB",
    "w": 10,
    "l": 4,
    "me": false
-  },
-  {
-   "team": "Western Kentucky Hilltoppers",
-   "abbr": "WKU",
-   "w": 9,
-   "l": 4,
-   "me": true
   },
   {
    "team": "Florida International Panthers",
@@ -312,9 +326,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 28",
-   "time": "7:30 PM ET",
-   "startISO": "2026-12-29T00:30:00Z",
-   "next": true
+   "result": "W",
+   "score": "91-68"
   },
   {
    "wk": "15",
@@ -324,7 +337,8 @@
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
    "time": "6:00 PM ET",
-   "startISO": "2026-12-31T23:00:00Z"
+   "startISO": "2026-12-31T23:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -475,32 +489,67 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Kennesaw State Owls",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 6:00 PM ET · KSU Convocation Center"
+   ],
+   [
+    "Record",
+    "9-3 · 1st in CUSA by overall record"
+   ],
+   [
+    "Last game",
+    "W 90-82 at South Florida"
+   ],
+   [
+    "Streak",
+    "W4"
+   ],
+   [
+    "Offense",
+    "85.1 points per game (48th of 365)"
+   ],
+   [
+    "Defense",
+    "71.1 points allowed per game (159th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "81.8",
+   "v": "82.4",
    "k": "Points per game",
-   "rank": 104,
+   "rank": 86,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1063 points in 13 games"
+   "d": "1154 points in 14 games"
   },
   {
-   "v": "73.9",
+   "v": "73.5",
    "k": "Points allowed per game",
-   "rank": 224,
+   "rank": 216,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "961 allowed"
+   "d": "1029 allowed"
   },
   {
-   "v": "+102",
+   "v": "+125",
    "k": "Point differential",
-   "rank": 152,
+   "rank": 122,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

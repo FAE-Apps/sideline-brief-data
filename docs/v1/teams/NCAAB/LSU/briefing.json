@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T00:47:16Z",
- "updatedLabel": "Mon, Dec 28, 2026 · 7:47 PM ET",
+ "updated": "2026-12-29T13:01:22Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 8:01 AM ET",
  "team": {
   "abbr": "LSU",
   "name": "LSU Tigers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "13-0",
+ "record": "14-0",
  "divisionPlace": "T-1st in SEC by overall record",
- "streak": "W13",
+ "streak": "W14",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Washington State",
-  "opponentRecord": "6-9",
+  "week": "Game 15",
+  "opponent": "South Carolina",
+  "opponentRecord": "11-2",
   "home": true,
-  "kickoffISO": "2026-12-29T01:00:00Z",
-  "dateLabel": "Mon, Dec 28",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2027-01-02T20:30:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "3:30 PM ET",
   "venue": "Pete Maravich Assembly Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 83-66 vs. Louisiana",
-     "body": "LSU beat Louisiana 83-66 at home (Tue, Dec 22). That puts them at 13-0, T-1st in SEC by overall record.",
+     "tag": "new",
+     "title": "Won 86-63 vs. Washington State",
+     "body": "LSU beat Washington State 86-63 at home (Mon, Dec 28). That puts them at 14-0, T-1st in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Washington State",
-     "body": "Game 14: vs. Washington State (6-9), Mon, Dec 28 at 8:00 PM ET, Pete Maravich Assembly Center.",
+     "title": "Up next: vs. South Carolina",
+     "body": "Game 15: vs. South Carolina (11-2), Sat, Jan 2 at 3:30 PM ET, Pete Maravich Assembly Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 4 in the AP Top 25",
-     "body": "LSU is ranked No. 4 in the latest AP Top 25, at 13-0.",
+     "body": "LSU is ranked No. 4 in the latest AP Top 25, at 14-0.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -75,7 +75,7 @@
   {
    "team": "LSU Tigers",
    "abbr": "LSU",
-   "w": 13,
+   "w": 14,
    "l": 0,
    "me": true
   },
@@ -94,15 +94,15 @@
    "me": false
   },
   {
-   "team": "Texas A&M Aggies",
-   "abbr": "TAM",
-   "w": 12,
+   "team": "Ole Miss Rebels",
+   "abbr": "MISS",
+   "w": 13,
    "l": 1,
    "me": false
   },
   {
-   "team": "Ole Miss Rebels",
-   "abbr": "MISS",
+   "team": "Texas A&M Aggies",
+   "abbr": "TAM",
    "w": 12,
    "l": 1,
    "me": false
@@ -122,6 +122,13 @@
    "me": false
   },
   {
+   "team": "Kentucky Wildcats",
+   "abbr": "UK",
+   "w": 11,
+   "l": 3,
+   "me": false
+  },
+  {
    "team": "Tennessee Volunteers",
    "abbr": "TENN",
    "w": 10,
@@ -136,22 +143,15 @@
    "me": false
   },
   {
-   "team": "Kentucky Wildcats",
-   "abbr": "UK",
+   "team": "Mississippi State Bulldogs",
+   "abbr": "MSST",
    "w": 10,
-   "l": 3,
+   "l": 4,
    "me": false
   },
   {
    "team": "Auburn Tigers",
    "abbr": "AUB",
-   "w": 9,
-   "l": 4,
-   "me": false
-  },
-  {
-   "team": "Mississippi State Bulldogs",
-   "abbr": "MSST",
    "w": 9,
    "l": 4,
    "me": false
@@ -164,15 +164,15 @@
    "me": false
   },
   {
-   "team": "Alabama Crimson Tide",
-   "abbr": "ALA",
-   "w": 8,
+   "team": "Oklahoma Sooners",
+   "abbr": "OU",
+   "w": 9,
    "l": 5,
    "me": false
   },
   {
-   "team": "Oklahoma Sooners",
-   "abbr": "OU",
+   "team": "Alabama Crimson Tide",
+   "abbr": "ALA",
    "w": 8,
    "l": 5,
    "me": false
@@ -323,9 +323,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 28",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-29T01:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "86-63"
   },
   {
    "wk": "15",
@@ -335,7 +334,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "3:30 PM ET",
-   "startISO": "2027-01-02T20:30:00Z"
+   "startISO": "2027-01-02T20:30:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -509,31 +509,31 @@
   }
  ],
  "scouting": {
-  "title": "Washington State Cougars",
+  "title": "South Carolina Gamecocks",
   "facts": [
    [
     "Game",
-    "Mon, Dec 28 · 8:00 PM ET · Pete Maravich Assembly Center"
+    "Sat, Jan 2 · 3:30 PM ET · Pete Maravich Assembly Center"
    ],
    [
     "Record",
-    "6-9 · 9th in Pac-12 by overall record"
+    "11-2 · T-6th in SEC by overall record"
    ],
    [
     "Last game",
-    "W 65-59 vs. Eastern Washington"
+    "W 98-62 vs. North Carolina Central"
    ],
    [
     "Streak",
-    "W1"
+    "W2"
    ],
    [
     "Offense",
-    "74.3 points per game (238th of 365)"
+    "75.8 points per game (209th of 365)"
    ],
    [
     "Defense",
-    "75.1 points allowed per game (253rd of 365)"
+    "63.7 points allowed per game (29th of 365)"
    ]
   ],
   "keys": [],
@@ -546,29 +546,29 @@
  },
  "teamStats": [
   {
-   "v": "90.7",
+   "v": "90.4",
    "k": "Points per game",
-   "rank": 10,
+   "rank": 11,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1179 points in 13 games"
+   "d": "1265 points in 14 games"
   },
   {
-   "v": "69.5",
+   "v": "69.1",
    "k": "Points allowed per game",
-   "rank": 110,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "904 allowed"
-  },
-  {
-   "v": "+275",
-   "k": "Point differential",
-   "rank": 17,
+   "rank": 103,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "967 allowed"
+  },
+  {
+   "v": "+298",
+   "k": "Point differential",
+   "rank": 11,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],
