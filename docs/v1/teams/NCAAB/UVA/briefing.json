@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T13:01:22Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 8:01 AM ET",
+ "updated": "2026-12-29T22:23:46Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
  "team": {
   "abbr": "UVA",
   "name": "Virginia Cavaliers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "12-1",
- "divisionPlace": "T-2nd in ACC (0-0 conference)",
- "streak": "W3",
+ "record": "13-1",
+ "divisionPlace": "T-1st in ACC (1-0 conference)",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Clemson",
-  "opponentRecord": "7-7",
-  "home": false,
-  "kickoffISO": "2026-12-29T17:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Littlejohn Coliseum",
+  "week": "Game 15",
+  "opponent": "SMU",
+  "opponentRecord": "12-2",
+  "home": true,
+  "kickoffISO": "2027-01-02T23:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "6:00 PM ET",
+  "venue": "John Paul Jones Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 70-59 vs. UConn",
-     "body": "Virginia beat No. 21 UConn 70-59 on a neutral site (Sun, Dec 20). That puts them at 12-1, T-2nd in ACC (0-0 conference).",
+     "tag": "new",
+     "title": "Won 74-65 at Clemson",
+     "body": "Virginia beat Clemson 74-65 on the road (Tue, Dec 29). That puts them at 13-1, T-1st in ACC (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Clemson",
-     "body": "Game 14: at Clemson (7-7), Tue, Dec 29 at 12:00 PM ET, Littlejohn Coliseum.",
+     "title": "Up next: vs. SMU",
+     "body": "Game 15: vs. SMU (12-2), Sat, Jan 2 at 6:00 PM ET, John Paul Jones Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 7 in the AP Top 25",
-     "body": "Virginia is ranked No. 7 in the latest AP Top 25, at 12-1.",
+     "body": "Virginia is ranked No. 7 in the latest AP Top 25, at 13-1.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -73,6 +73,13 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Virginia Cavaliers",
+   "abbr": "UVA",
+   "w": 1,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "North Carolina Tar Heels",
    "abbr": "UNC",
    "w": 1,
@@ -85,13 +92,6 @@
    "w": 0,
    "l": 0,
    "me": false
-  },
-  {
-   "team": "Virginia Cavaliers",
-   "abbr": "UVA",
-   "w": 0,
-   "l": 0,
-   "me": true
   },
   {
    "team": "SMU Mustangs",
@@ -195,7 +195,7 @@
    "team": "Clemson Tigers",
    "abbr": "CLEM",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   }
  ],
@@ -337,9 +337,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "12:00 PM ET",
-   "startISO": "2026-12-29T17:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "74-65"
   },
   {
    "wk": "15",
@@ -349,7 +348,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "6:00 PM ET",
-   "startISO": "2027-01-02T23:00:00Z"
+   "startISO": "2027-01-02T23:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -511,31 +511,31 @@
   }
  ],
  "scouting": {
-  "title": "Clemson Tigers",
+  "title": "SMU Mustangs",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 12:00 PM ET · Littlejohn Coliseum"
+    "Sat, Jan 2 · 6:00 PM ET · John Paul Jones Arena"
    ],
    [
     "Record",
-    "7-7 · T-2nd in ACC (0-0 conference)"
+    "12-2 · T-3rd in ACC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 72-61 vs. Colgate"
+    "W 73-51 vs. Oklahoma"
    ],
    [
     "Streak",
-    "W1"
+    "W6"
    ],
    [
     "Offense",
-    "70.0 points per game (304th of 365)"
+    "84.5 points per game (53rd of 365)"
    ],
    [
     "Defense",
-    "67.6 points allowed per game (81st of 365)"
+    "70.2 points allowed per game (135th of 365)"
    ]
   ],
   "keys": [],
@@ -548,29 +548,29 @@
  },
  "teamStats": [
   {
-   "v": "84.2",
+   "v": "83.5",
    "k": "Points per game",
-   "rank": 54,
+   "rank": 69,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "1095 points in 13 games"
+   "d": "1169 points in 14 games"
   },
   {
-   "v": "63.8",
+   "v": "63.9",
    "k": "Points allowed per game",
-   "rank": 30,
+   "rank": 31,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "830 allowed"
+   "d": "895 allowed"
   },
   {
-   "v": "+265",
+   "v": "+274",
    "k": "Point differential",
    "rank": 21,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

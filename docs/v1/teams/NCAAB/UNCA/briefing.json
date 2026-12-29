@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T13:01:22Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 8:01 AM ET",
+ "updated": "2026-12-29T22:23:46Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
  "team": {
   "abbr": "UNCA",
   "name": "UNC Asheville Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-10",
- "divisionPlace": "T-6th in Big South by overall record",
- "streak": "L4",
+ "record": "6-10",
+ "divisionPlace": "6th in Big South by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Spartanburg Methodist",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-29T19:00:00Z",
-  "dateLabel": "Tue, Dec 29",
+  "week": "Game 17",
+  "opponent": "South Carolina Upstate",
+  "opponentRecord": "5-10",
+  "home": false,
+  "kickoffISO": "2027-01-01T19:00:00Z",
+  "dateLabel": "Fri, Jan 1",
   "timeLabel": "2:00 PM ET",
-  "venue": "Kimmel Arena",
+  "venue": "G.B. Hodge Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 65-55 at UAB",
-     "body": "UNC Asheville lost to UAB 65-55 on the road (Mon, Dec 21). That puts them at 5-10, T-6th in Big South by overall record.",
+     "tag": "new",
+     "title": "Won 111-48 vs. Spartanburg Methodist",
+     "body": "UNC Asheville beat Spartanburg Methodist 111-48 at home (Tue, Dec 29). That puts them at 6-10, 6th in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Spartanburg Methodist",
-     "body": "Game 16: vs. Spartanburg Methodist, Tue, Dec 29 at 2:00 PM ET, Kimmel Arena.",
+     "title": "Up next: at South Carolina Upstate",
+     "body": "Game 17: at South Carolina Upstate (5-10), Fri, Jan 1 at 2:00 PM ET, G.B. Hodge Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -209,18 +209,18 @@
    "me": false
   },
   {
+   "team": "UNC Asheville Bulldogs",
+   "abbr": "UNCA",
+   "w": 6,
+   "l": 10,
+   "me": true
+  },
+  {
    "team": "South Carolina Upstate Spartans",
    "abbr": "UPST",
    "w": 5,
    "l": 10,
    "me": false
-  },
-  {
-   "team": "UNC Asheville Bulldogs",
-   "abbr": "UNCA",
-   "w": 5,
-   "l": 10,
-   "me": true
   },
   {
    "team": "Winthrop Eagles",
@@ -395,9 +395,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 29",
-   "time": "2:00 PM ET",
-   "startISO": "2026-12-29T19:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "111-48"
   },
   {
    "wk": "17",
@@ -407,7 +406,8 @@
    "labelSpoken": "Game 17",
    "date": "Fri, Jan 1",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-01T19:00:00Z"
+   "startISO": "2027-01-01T19:00:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -558,30 +558,65 @@
    "startISO": "2027-02-27T19:00:00Z"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "South Carolina Upstate Spartans",
+  "facts": [
+   [
+    "Game",
+    "Fri, Jan 1 · 2:00 PM ET · G.B. Hodge Center"
+   ],
+   [
+    "Record",
+    "5-10 · 7th in Big South by overall record"
+   ],
+   [
+    "Last game",
+    "L 69-97 at Miami"
+   ],
+   [
+    "Streak",
+    "L3"
+   ],
+   [
+    "Offense",
+    "70.2 points per game (302nd of 365)"
+   ],
+   [
+    "Defense",
+    "75.8 points allowed per game (262nd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "76.1",
+   "v": "78.2",
    "k": "Points per game",
-   "rank": 204,
+   "rank": 164,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1141 points in 15 games"
+   "d": "1252 points in 16 games"
   },
   {
-   "v": "79.7",
+   "v": "77.8",
    "k": "Points allowed per game",
-   "rank": 325,
+   "rank": 294,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1196 allowed"
+   "d": "1244 allowed"
   },
   {
-   "v": "-55",
+   "v": "+8",
    "k": "Point differential",
-   "rank": 298,
+   "rank": 250,
    "of": 365,
    "tie": true,
    "lowIsGood": false

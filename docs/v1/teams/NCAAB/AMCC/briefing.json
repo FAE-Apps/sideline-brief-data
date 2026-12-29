@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T13:01:22Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 8:01 AM ET",
+ "updated": "2026-12-29T22:23:46Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
  "team": {
   "abbr": "AMCC",
   "name": "Texas A&M-Corpus Christi Islanders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
+ "record": "7-7",
  "divisionPlace": "T-1st in Southland (4-0 conference)",
- "streak": "W2",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "No. 3 Houston",
-  "opponentRecord": "12-1",
+  "week": "Game 15",
+  "opponent": "UT Rio Grande Valley",
+  "opponentRecord": "7-6",
   "home": false,
-  "kickoffISO": "2026-12-29T19:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Fertitta Center",
+  "kickoffISO": "2027-01-02T22:30:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "5:30 PM ET",
+  "venue": "UTRGV Fieldhouse",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 81-78 vs. Stephen F. Austin",
-     "body": "Texas A&M-Corpus Christi beat Stephen F. Austin 81-78 at home (Mon, Dec 21). That puts them at 7-6, T-1st in Southland (4-0 conference).",
+     "tag": "new",
+     "title": "Lost 95-58 at Houston",
+     "body": "Texas A&M-Corpus Christi lost to No. 3 Houston 95-58 on the road (Tue, Dec 29). That puts them at 7-7, T-1st in Southland (4-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Houston",
-     "body": "Game 14: at No. 3 Houston (12-1), Tue, Dec 29 at 2:00 PM ET, Fertitta Center.",
+     "title": "Up next: at UT Rio Grande Valley",
+     "body": "Game 15: at UT Rio Grande Valley (7-6), Sat, Jan 2 at 5:30 PM ET, UTRGV Fieldhouse.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Islanders Fall at No. 3 Houston",
+     "body": "HOUSTON, Texas - The Texas A&M - Corpus Christi men's basketball team faced its toughest test of the season today at No. 3 Houston.",
+     "sources": [
+      {
+       "name": "Texas A&M-Corpus Christi athletics",
+       "url": "https://goislanders.com/news/2026/12/29/mens-basketball-islanders-fall-at-no-3-houston.aspx"
+      }
+     ],
+     "image": "https://goislanders.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/houston_final_pic.png",
+     "published": "2026-12-29T20:58:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://goislanders.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/DSC09989__1_.jpg",
      "published": "2026-12-11T20:01:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Islanders Start Southland Play 2-0 After 86-77 Win at LSU New Orleans",
-     "body": "NEW ORLEANS, La. - The Texas A&M - Corpus Christi men's basketball team wrapped up its opening weekend roadtrip tonight against LSU New Orleans. The Islanders pulled away down the stretch, on their way to an 86-77 win tonight. The Islanders start Southland Conference play 2-0 and improve to 5-5 on the season overall.",
-     "sources": [
-      {
-       "name": "Texas A&M-Corpus Christi athletics",
-       "url": "https://goislanders.com/news/2026/12/7/mens-basketball-islanders-start-southland-play-2-0-after-86-77-win-at-lsu-new-orleans.aspx"
-      }
-     ],
-     "image": "https://goislanders.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/DSC00467.jpg",
-     "published": "2026-12-08T03:05:00Z"
     }
    ]
   }
@@ -396,9 +396,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "2:00 PM ET",
-   "startISO": "2026-12-29T19:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "58-95"
   },
   {
    "wk": "15",
@@ -408,7 +407,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "5:30 PM ET",
-   "startISO": "2027-01-02T22:30:00Z"
+   "startISO": "2027-01-02T22:30:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -568,35 +568,31 @@
   }
  ],
  "scouting": {
-  "title": "Houston Cougars",
+  "title": "UT Rio Grande Valley Vaqueros",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 2:00 PM ET · Fertitta Center"
+    "Sat, Jan 2 · 5:30 PM ET · UTRGV Fieldhouse"
    ],
    [
     "Record",
-    "12-1 · T-1st in Big 12 by overall record"
-   ],
-   [
-    "Ranking",
-    "No. 3 in the AP Top 25"
+    "7-6 · T-3rd in Southland (3-1 conference)"
    ],
    [
     "Last game",
-    "W 81-70 vs. Florida State"
+    "L 70-72 vs. Lamar"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "83.5 points per game (71st of 365)"
+    "73.0 points per game (264th of 365)"
    ],
    [
     "Defense",
-    "63.1 points allowed per game (26th of 365)"
+    "68.8 points allowed per game (99th of 365)"
    ]
   ],
   "keys": [],
@@ -609,29 +605,29 @@
  },
  "teamStats": [
   {
-   "v": "75.5",
+   "v": "74.2",
    "k": "Points per game",
-   "rank": 219,
+   "rank": 243,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "981 points in 13 games"
+   "d": "1039 points in 14 games"
   },
   {
-   "v": "72.6",
+   "v": "74.2",
    "k": "Points allowed per game",
-   "rank": 193,
+   "rank": 233,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "944 allowed"
+   "d": "1039 allowed"
   },
   {
-   "v": "+37",
+   "v": "+0",
    "k": "Point differential",
-   "rank": 222,
+   "rank": 256,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T13:01:22Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 8:01 AM ET",
+ "updated": "2026-12-29T22:23:46Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
  "team": {
   "abbr": "OHIO",
   "name": "Ohio Bobcats",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-3",
+ "record": "10-3",
  "divisionPlace": "T-3rd in MAC (3-1 conference)",
- "streak": "W5",
+ "streak": "W6",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Bryant & Stratton (Ohio)",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-29T20:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "3:00 PM ET",
-  "venue": "Convocation Center (OH)",
+  "week": "Game 14",
+  "opponent": "Bowling Green",
+  "opponentRecord": "6-6",
+  "home": false,
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Stroh Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 92-74 at Robert Morris",
-     "body": "Ohio beat Robert Morris 92-74 on the road (Wed, Dec 23). That puts them at 9-3, T-3rd in MAC (3-1 conference).",
+     "tag": "new",
+     "title": "Won 109-63 vs. Bryant & Stratton (Ohio)",
+     "body": "Ohio beat Bryant & Stratton (Ohio) 109-63 at home (Tue, Dec 29). That puts them at 10-3, T-3rd in MAC (3-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bryant & Stratton (Ohio)",
-     "body": "Game 13: vs. Bryant & Stratton (Ohio), Tue, Dec 29 at 3:00 PM ET, Convocation Center (OH).",
+     "title": "Up next: at Bowling Green",
+     "body": "Game 14: at Bowling Green (6-6), Sat, Jan 2 at 2:00 PM ET, Stroh Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -110,20 +110,6 @@
      ],
      "image": "https://ohiobobcats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/23/image00009.jpeg",
      "published": "2026-12-23T21:24:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Ohio Men's Basketball Set for Afternoon Tilt at Robert Morris on Wednesday",
-     "body": "ATHENS, Ohio The Ohio men's basketball team (8-3, 3-1 MAC) is back in action one more time before a short break for the holiday when they head to Moon Township, Pa. on Wednesday, Dec. 23 to take on Robert Morris (3-10, 0-2 Horizon). Tip-off is set for 2 p.m. ET inside UPMC Events Center and can be seen on ESPN+.",
-     "sources": [
-      {
-       "name": "Ohio athletics",
-       "url": "https://ohiobobcats.com/news/2026/12/22/ohio-mens-basketball-set-for-afternoon-tilt-at-robert-morris-on-wednesday"
-      }
-     ],
-     "image": "https://ohiobobcats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/MBBvsBuffalo_12_18_2026_RG_385.jpg",
-     "published": "2026-12-22T15:44:00Z"
     }
    ]
   }
@@ -344,9 +330,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 29",
-   "time": "3:00 PM ET",
-   "startISO": "2026-12-29T20:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "109-63"
   },
   {
    "wk": "14",
@@ -356,7 +341,8 @@
    "labelSpoken": "Game 14",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "15",
@@ -505,30 +491,65 @@
    "date": "Fri, Mar 5"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Bowling Green Falcons",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 2:00 PM ET · Stroh Center"
+   ],
+   [
+    "Record",
+    "6-6 · T-9th in MAC (1-3 conference)"
+   ],
+   [
+    "Last game",
+    "W 102-54 vs. Cornerstone University"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "80.7 points per game (124th of 365)"
+   ],
+   [
+    "Defense",
+    "77.2 points allowed per game (289th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "83.5",
+   "v": "85.5",
    "k": "Points per game",
-   "rank": 69,
+   "rank": 46,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1002 points in 12 games"
+   "d": "1111 points in 13 games"
   },
   {
-   "v": "74.3",
+   "v": "73.5",
    "k": "Points allowed per game",
-   "rank": 234,
+   "rank": 215,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "892 allowed"
+   "d": "955 allowed"
   },
   {
-   "v": "+110",
+   "v": "+156",
    "k": "Point differential",
-   "rank": 137,
+   "rank": 98,
    "of": 365,
    "tie": false,
    "lowIsGood": false

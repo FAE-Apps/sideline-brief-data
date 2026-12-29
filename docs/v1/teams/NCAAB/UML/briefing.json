@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T13:01:22Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 8:01 AM ET",
+ "updated": "2026-12-29T22:23:46Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
  "team": {
   "abbr": "UML",
   "name": "UMass Lowell River Hawks",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-7",
+ "record": "9-7",
  "divisionPlace": "2nd in Am. East by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Emerson",
-  "opponentRecord": null,
+  "week": "Game 17",
+  "opponent": "New Hampshire",
+  "opponentRecord": "6-9",
   "home": true,
-  "kickoffISO": "2026-12-29T19:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "2:00 PM ET",
+  "kickoffISO": "2027-01-02T17:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "12:00 PM ET",
   "venue": "Costello Athletic Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 84-61 vs. Boston University",
-     "body": "UMass Lowell lost to Boston University 84-61 at home (Sun, Dec 20). That puts them at 8-7, 2nd in Am. East by overall record.",
+     "tag": "new",
+     "title": "Won 85-52 vs. Emerson",
+     "body": "UMass Lowell beat Emerson 85-52 at home (Tue, Dec 29). That puts them at 9-7, 2nd in Am. East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Emerson",
-     "body": "Game 16: vs. Emerson, Tue, Dec 29 at 2:00 PM ET, Costello Athletic Center.",
+     "title": "Up next: vs. New Hampshire",
+     "body": "Game 17: vs. New Hampshire (6-9), Sat, Jan 2 at 12:00 PM ET, Costello Athletic Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -183,7 +183,7 @@
   {
    "team": "UMass Lowell River Hawks",
    "abbr": "UML",
-   "w": 8,
+   "w": 9,
    "l": 7,
    "me": true
   },
@@ -195,17 +195,17 @@
    "me": false
   },
   {
-   "team": "Bryant Bulldogs",
-   "abbr": "BRY",
+   "team": "UMBC Retrievers",
+   "abbr": "UMBC",
    "w": 6,
    "l": 9,
    "me": false
   },
   {
-   "team": "UMBC Retrievers",
-   "abbr": "UMBC",
+   "team": "Bryant Bulldogs",
+   "abbr": "BRY",
    "w": 6,
-   "l": 9,
+   "l": 10,
    "me": false
   },
   {
@@ -232,7 +232,7 @@
   {
    "team": "NJIT Highlanders",
    "abbr": "NJIT",
-   "w": 3,
+   "w": 4,
    "l": 12,
    "me": false
   }
@@ -395,9 +395,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 29",
-   "time": "2:00 PM ET",
-   "startISO": "2026-12-29T19:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "85-52"
   },
   {
    "wk": "17",
@@ -407,7 +406,8 @@
    "labelSpoken": "Game 17",
    "date": "Sat, Jan 2",
    "time": "12:00 PM ET",
-   "startISO": "2027-01-02T17:00:00Z"
+   "startISO": "2027-01-02T17:00:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -552,32 +552,67 @@
    "date": "Tue, Mar 2"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "New Hampshire Wildcats",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 12:00 PM ET · Costello Athletic Center"
+   ],
+   [
+    "Record",
+    "6-9 · T-3rd in Am. East by overall record"
+   ],
+   [
+    "Last game",
+    "L 66-70 vs. Fairfield"
+   ],
+   [
+    "Streak",
+    "L5"
+   ],
+   [
+    "Offense",
+    "65.1 points per game (340th of 365)"
+   ],
+   [
+    "Defense",
+    "67.7 points allowed per game (82nd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "74.6",
+   "v": "75.2",
    "k": "Points per game",
-   "rank": 233,
+   "rank": 223,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1119 points in 15 games"
+   "d": "1204 points in 16 games"
   },
   {
-   "v": "67.5",
+   "v": "66.6",
    "k": "Points allowed per game",
-   "rank": 78,
+   "rank": 61,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1013 allowed"
+   "d": "1065 allowed"
   },
   {
-   "v": "+106",
+   "v": "+139",
    "k": "Point differential",
-   "rank": 146,
+   "rank": 112,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

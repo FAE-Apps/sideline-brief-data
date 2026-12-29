@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T13:01:22Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 8:01 AM ET",
+ "updated": "2026-12-29T22:23:46Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
  "team": {
   "abbr": "CLEM",
   "name": "Clemson Tigers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-7",
- "divisionPlace": "T-2nd in ACC (0-0 conference)",
- "streak": "W1",
+ "record": "7-8",
+ "divisionPlace": "T-3rd in ACC (0-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "No. 7 Virginia",
-  "opponentRecord": "12-1",
-  "home": true,
-  "kickoffISO": "2026-12-29T17:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Littlejohn Coliseum",
+  "week": "Game 16",
+  "opponent": "NC State",
+  "opponentRecord": "10-4",
+  "home": false,
+  "kickoffISO": "2027-01-02T18:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Lenovo Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 72-61 vs. Colgate",
-     "body": "Clemson beat Colgate 72-61 at home (Tue, Dec 22). That puts them at 7-7, T-2nd in ACC (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 74-65 vs. Virginia",
+     "body": "Clemson lost to No. 7 Virginia 74-65 at home (Tue, Dec 29). That puts them at 7-8, T-3rd in ACC (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Virginia",
-     "body": "Game 15: vs. No. 7 Virginia (12-1), Tue, Dec 29 at 12:00 PM ET, Littlejohn Coliseum.",
+     "title": "Up next: at NC State",
+     "body": "Game 16: at NC State (10-4), Sat, Jan 2 at 1:00 PM ET, Lenovo Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -57,6 +57,13 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Virginia Cavaliers",
+   "abbr": "UVA",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "North Carolina Tar Heels",
    "abbr": "UNC",
    "w": 1,
@@ -66,13 +73,6 @@
   {
    "team": "Pittsburgh Panthers",
    "abbr": "PITT",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Virginia Cavaliers",
-   "abbr": "UVA",
    "w": 0,
    "l": 0,
    "me": false
@@ -179,7 +179,7 @@
    "team": "Clemson Tigers",
    "abbr": "CLEM",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": true
   }
  ],
@@ -331,9 +331,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "12:00 PM ET",
-   "startISO": "2026-12-29T17:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "65-74"
   },
   {
    "wk": "16",
@@ -343,7 +342,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "1:00 PM ET",
-   "startISO": "2027-01-02T18:00:00Z"
+   "startISO": "2027-01-02T18:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -505,35 +505,31 @@
   }
  ],
  "scouting": {
-  "title": "Virginia Cavaliers",
+  "title": "NC State Wolfpack",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 12:00 PM ET · Littlejohn Coliseum"
+    "Sat, Jan 2 · 1:00 PM ET · Lenovo Center"
    ],
    [
     "Record",
-    "12-1 · T-2nd in ACC (0-0 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 7 in the AP Top 25"
+    "10-4 · T-3rd in ACC (0-1 conference)"
    ],
    [
     "Last game",
-    "W 70-59 vs. UConn"
+    "W 88-42 vs. Alabama A&M"
    ],
    [
     "Streak",
-    "W3"
+    "W1"
    ],
    [
     "Offense",
-    "84.2 points per game (54th of 365)"
+    "82.1 points per game (90th of 365)"
    ],
    [
     "Defense",
-    "63.8 points allowed per game (30th of 365)"
+    "67.9 points allowed per game (89th of 365)"
    ]
   ],
   "keys": [],
@@ -546,27 +542,27 @@
  },
  "teamStats": [
   {
-   "v": "70.0",
+   "v": "69.7",
    "k": "Points per game",
-   "rank": 304,
+   "rank": 305,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "980 points in 14 games"
+   "d": "1045 points in 15 games"
   },
   {
-   "v": "67.6",
+   "v": "68.1",
    "k": "Points allowed per game",
-   "rank": 81,
+   "rank": 91,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "947 allowed"
+   "d": "1021 allowed"
   },
   {
-   "v": "+33",
+   "v": "+24",
    "k": "Point differential",
-   "rank": 226,
+   "rank": 235,
    "of": 365,
    "tie": false,
    "lowIsGood": false

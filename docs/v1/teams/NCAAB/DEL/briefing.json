@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T13:01:22Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 8:01 AM ET",
+ "updated": "2026-12-29T22:23:46Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
  "team": {
   "abbr": "DEL",
   "name": "Delaware Blue Hens",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-5",
- "divisionPlace": "6th in CUSA by overall record",
- "streak": "L1",
+ "record": "9-5",
+ "divisionPlace": "T-5th in CUSA by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Georgian Court",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-29T19:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Bob Carpenter Center",
+  "week": "Game 15",
+  "opponent": "Liberty",
+  "opponentRecord": "10-4",
+  "home": false,
+  "kickoffISO": "2027-01-02T23:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Liberty Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 99-94 at Bryant",
-     "body": "Delaware lost to Bryant 99-94 on the road (Sun, Dec 20). That puts them at 8-5, 6th in CUSA by overall record.",
+     "tag": "new",
+     "title": "Won 77-56 vs. Georgian Court",
+     "body": "Delaware beat Georgian Court 77-56 at home (Tue, Dec 29). That puts them at 9-5, T-5th in CUSA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Georgian Court",
-     "body": "Game 14: vs. Georgian Court, Tue, Dec 29 at 2:00 PM ET, Bob Carpenter Center.",
+     "title": "Up next: at Liberty",
+     "body": "Game 15: at Liberty (10-4), Sat, Jan 2 at 6:00 PM ET, Liberty Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Men's Basketball Ends Non-Conference Play with Win Over Georgian Court",
+     "body": "NEWARK, Del. - The University of Delaware men's basketball program rounded out non-conference play with a 77-56 win over Georgian Court inside the Bob Carpenter Center on Tuesday afternoon.",
+     "sources": [
+      {
+       "name": "Delaware athletics",
+       "url": "https://bluehens.com/news/2026/12/29/mens-basketball-ends-non-conference-play-with-win-over-georgian-court"
+      }
+     ],
+     "image": "https://bluehens.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/DSC03992.jpeg",
+     "published": "2026-12-29T21:43:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://bluehens.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/DSC01292.jpg",
      "published": "2026-12-11T02:38:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Delaware Athletics Announces Annual 12 Days of Deals",
-     "body": "NEWARK, Del. – Delaware basketball fans can take advantage of the 12 Days of Deals campaign for the month of December, with 12 different ticket deals starting Friday, December 11 through Tuesday, December 22.",
-     "sources": [
-      {
-       "name": "Delaware athletics",
-       "url": "https://bluehens.com/news/2026/12/10/delaware-athletics-announces-annual-12-days-of-deals"
-      }
-     ],
-     "image": "https://bluehens.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/2026-27_12_Days_of_Deals_-_All_Sizes1920x1080.jpg",
-     "published": "2026-12-10T16:25:00Z"
     }
    ]
   }
@@ -211,7 +211,7 @@
   {
    "team": "Delaware Blue Hens",
    "abbr": "DEL",
-   "w": 8,
+   "w": 9,
    "l": 5,
    "me": true
   },
@@ -382,9 +382,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "2:00 PM ET",
-   "startISO": "2026-12-29T19:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "77-56"
   },
   {
    "wk": "15",
@@ -394,7 +393,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "6:00 PM ET",
-   "startISO": "2027-01-02T23:00:00Z"
+   "startISO": "2027-01-02T23:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -545,32 +545,67 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Liberty Flames",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 6:00 PM ET · Liberty Arena"
+   ],
+   [
+    "Record",
+    "10-4 · T-2nd in CUSA by overall record"
+   ],
+   [
+    "Last game",
+    "W 97-50 vs. Maryland Eastern Shore"
+   ],
+   [
+    "Streak",
+    "W5"
+   ],
+   [
+    "Offense",
+    "85.0 points per game (50th of 365)"
+   ],
+   [
+    "Defense",
+    "67.7 points allowed per game (84th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "77.3",
    "k": "Points per game",
-   "rank": 182,
+   "rank": 183,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1005 points in 13 games"
+   "d": "1082 points in 14 games"
   },
   {
-   "v": "68.6",
+   "v": "67.7",
    "k": "Points allowed per game",
-   "rank": 95,
+   "rank": 84,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "892 allowed"
+   "d": "948 allowed"
   },
   {
-   "v": "+113",
+   "v": "+134",
    "k": "Point differential",
-   "rank": 134,
+   "rank": 117,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],
