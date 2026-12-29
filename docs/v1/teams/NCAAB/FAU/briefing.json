@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-28T02:21:39Z",
- "updatedLabel": "Sun, Dec 27, 2026 · 9:21 PM ET",
+ "updated": "2026-12-29T00:47:16Z",
+ "updatedLabel": "Mon, Dec 28, 2026 · 7:47 PM ET",
  "team": {
   "abbr": "FAU",
   "name": "Florida Atlantic Owls",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
- "divisionPlace": "9th in American by overall record",
- "streak": "L3",
+ "record": "8-6",
+ "divisionPlace": "T-8th in American by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "St. Thomas (FL)",
-  "opponentRecord": null,
+  "week": "Game 15",
+  "opponent": "Charlotte",
+  "opponentRecord": "12-2",
   "home": true,
-  "kickoffISO": "2026-12-28T18:00:00Z",
-  "dateLabel": "Mon, Dec 28",
-  "timeLabel": "1:00 PM ET",
+  "kickoffISO": "2026-12-31T23:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "6:00 PM ET",
   "venue": "Eleanor R. Baldwin Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 96-74 vs. Colorado State",
-     "body": "Florida Atlantic lost to Colorado State 96-74 on a neutral site (Sun, Dec 20). That puts them at 7-6, 9th in American by overall record.",
+     "tag": "new",
+     "title": "Won 109-61 vs. St. Thomas (FL)",
+     "body": "Florida Atlantic beat St. Thomas (FL) 109-61 at home (Mon, Dec 28). That puts them at 8-6, T-8th in American by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. St. Thomas (FL)",
-     "body": "Game 14: vs. St. Thomas (FL), Mon, Dec 28 at 1:00 PM ET, Eleanor R. Baldwin Arena.",
+     "title": "Up next: vs. Charlotte",
+     "body": "Game 15: vs. Charlotte (12-2), Thu, Dec 31 at 6:00 PM ET, Eleanor R. Baldwin Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Owls Go Up and Over the Century Mark in Beating St. Thomas",
+     "body": "BOCA RATON, Fla. – In the team's final prep for conference play, Florida Atlantic men's basketball scored 68 points in the second half and turned away St. Thomas, 109-61, Monday afternoon on Abessinio Court at Eleanor R. Baldwin Arena.",
+     "sources": [
+      {
+       "name": "Florida Atlantic athletics",
+       "url": "https://fausports.com/news/2026/12/28/owls-go-up-and-over-the-century-mark-in-beating-st-thomas"
+      }
+     ],
+     "image": "https://fausports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/28/FAURecapSTU.jpg",
+     "published": "2026-12-28T21:05:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://fausports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/MBBVCUPreview.jpg",
      "published": "2026-12-11T14:24:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Owls Move to 7-3 with Win over Barry",
-     "body": "BOCA RATON, Fla. – The Florida Atlantic men's basketball team torched the nets in the second half to turn away Barry on Wednesday night on Abessinio Court at Eleanor R. Baldwin Arena, 88-61.",
-     "sources": [
-      {
-       "name": "Florida Atlantic athletics",
-       "url": "https://fausports.com/news/2026/12/9/owls-move-to-7-3-with-win-over-barry"
-      }
-     ],
-     "image": "https://fausports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/MBBBarryRecap.jpg",
-     "published": "2026-12-10T02:40:00Z"
     }
    ]
   }
@@ -232,7 +232,7 @@
   {
    "team": "Florida Atlantic Owls",
    "abbr": "FAU",
-   "w": 7,
+   "w": 8,
    "l": 6,
    "me": true
   },
@@ -403,9 +403,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 28",
-   "time": "1:00 PM ET",
-   "startISO": "2026-12-28T18:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "109-61"
   },
   {
    "wk": "15",
@@ -415,7 +414,8 @@
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
    "time": "6:00 PM ET",
-   "startISO": "2026-12-31T23:00:00Z"
+   "startISO": "2026-12-31T23:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -562,32 +562,67 @@
    "date": "Sun, Mar 7"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Charlotte 49ers",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 6:00 PM ET · Eleanor R. Baldwin Arena"
+   ],
+   [
+    "Record",
+    "12-2 · 1st in American by overall record"
+   ],
+   [
+    "Last game",
+    "W 89-70 vs. North Carolina A&T"
+   ],
+   [
+    "Streak",
+    "W10"
+   ],
+   [
+    "Offense",
+    "78.3 points per game (161st of 365)"
+   ],
+   [
+    "Defense",
+    "67.3 points allowed per game (73rd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "78.7",
+   "v": "80.9",
    "k": "Points per game",
-   "rank": 154,
+   "rank": 124,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1023 points in 13 games"
+   "d": "1132 points in 14 games"
   },
   {
-   "v": "78.4",
+   "v": "77.1",
    "k": "Points allowed per game",
-   "rank": 305,
+   "rank": 290,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1019 allowed"
+   "d": "1080 allowed"
   },
   {
-   "v": "+4",
+   "v": "+52",
    "k": "Point differential",
-   "rank": 247,
+   "rank": 203,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T20:58:36Z",
- "updatedLabel": "Sun, Dec 27, 2026 · 3:58 PM ET",
+ "updated": "2026-12-29T00:47:16Z",
+ "updatedLabel": "Mon, Dec 28, 2026 · 7:47 PM ET",
  "team": {
   "abbr": "FDU",
   "name": "Fairleigh Dickinson Knights",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-6",
+ "record": "9-6",
  "divisionPlace": "1st in NEC by overall record",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Manhattanville",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-28T17:00:00Z",
-  "dateLabel": "Mon, Dec 28",
-  "timeLabel": "12:00 PM ET",
-  "venue": "Bogota Savings Bank Center",
+  "week": "Game 16",
+  "opponent": "Villanova",
+  "opponentRecord": "9-4",
+  "home": false,
+  "kickoffISO": "2026-12-30T00:00:00Z",
+  "dateLabel": "Tue, Dec 29",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Finneran Pavilion",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 92-61 at Indiana",
-     "body": "Fairleigh Dickinson lost to No. 13 Indiana 92-61 on the road (Tue, Dec 22). That puts them at 8-6, 1st in NEC by overall record.",
+     "tag": "new",
+     "title": "Won 89-46 vs. Manhattanville",
+     "body": "Fairleigh Dickinson beat Manhattanville 89-46 at home (Mon, Dec 28). That puts them at 9-6, 1st in NEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Manhattanville",
-     "body": "Game 15: vs. Manhattanville, Mon, Dec 28 at 12:00 PM ET, Bogota Savings Bank Center.",
+     "title": "Up next: at Villanova",
+     "body": "Game 16: at Villanova (9-4), Tue, Dec 29 at 7:00 PM ET, Finneran Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Wright Logs 21 Points in Win Over Manhattanville",
+     "body": "HACKENSACK, N.J. – FDU (9-6, 0-0) put together a dominant performance on Sunday afternoon, shooting 55.9 percent from the field to cruise past Manhattanville, 89-46, at the Bogota Savings Bank Center.",
+     "sources": [
+      {
+       "name": "Fairleigh Dickinson athletics",
+       "url": "https://fduknights.com/news/2026/12/28/mens-basketball-wright-logs-21-points-in-win-over-manhattanville.aspx"
+      }
+     ],
+     "image": "https://fduknights.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/28/DSC06602.jpg",
+     "published": "2026-12-28T19:09:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -148,7 +162,7 @@
   {
    "team": "Fairleigh Dickinson Knights",
    "abbr": "FDU",
-   "w": 8,
+   "w": 9,
    "l": 6,
    "me": true
   },
@@ -357,9 +371,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Mon, Dec 28",
-   "time": "12:00 PM ET",
-   "startISO": "2026-12-28T17:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "89-46"
   },
   {
    "wk": "16",
@@ -369,7 +382,8 @@
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 29",
    "time": "7:00 PM ET",
-   "startISO": "2026-12-30T00:00:00Z"
+   "startISO": "2026-12-30T00:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -510,32 +524,67 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Villanova Wildcats",
+  "facts": [
+   [
+    "Game",
+    "Tue, Dec 29 · 7:00 PM ET · Finneran Pavilion"
+   ],
+   [
+    "Record",
+    "9-4 · T-4th in Big East (1-1 conference)"
+   ],
+   [
+    "Last game",
+    "W 73-64 vs. Providence"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "74.8 points per game (225th of 365)"
+   ],
+   [
+    "Defense",
+    "67.5 points allowed per game (78th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "72.8",
+   "v": "73.9",
    "k": "Points per game",
-   "rank": 269,
+   "rank": 248,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": false,
+   "d": "1108 points in 15 games"
+  },
+  {
+   "v": "74.3",
+   "k": "Points allowed per game",
+   "rank": 232,
    "of": 365,
    "tie": true,
-   "lowIsGood": false,
-   "d": "1019 points in 14 games"
-  },
-  {
-   "v": "76.4",
-   "k": "Points allowed per game",
-   "rank": 269,
-   "of": 365,
-   "tie": false,
    "lowIsGood": true,
-   "d": "1069 allowed"
+   "d": "1115 allowed"
   },
   {
-   "v": "-50",
+   "v": "-7",
    "k": "Point differential",
-   "rank": 293,
+   "rank": 264,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

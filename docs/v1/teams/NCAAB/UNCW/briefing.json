@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-28T02:21:39Z",
- "updatedLabel": "Sun, Dec 27, 2026 · 9:21 PM ET",
+ "updated": "2026-12-29T00:47:16Z",
+ "updatedLabel": "Mon, Dec 28, 2026 · 7:47 PM ET",
  "team": {
   "abbr": "UNCW",
   "name": "UNC Wilmington Seahawks",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "12-1",
+ "record": "13-1",
  "divisionPlace": "1st in CAA by overall record",
- "streak": "W8",
+ "streak": "W9",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Columbia College (SC)",
-  "opponentRecord": null,
+  "week": "Game 15",
+  "opponent": "Campbell",
+  "opponentRecord": "6-7",
   "home": true,
-  "kickoffISO": "2026-12-28T22:00:00Z",
-  "dateLabel": "Mon, Dec 28",
-  "timeLabel": "5:00 PM ET",
+  "kickoffISO": "2026-12-31T19:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "2:00 PM ET",
   "venue": "Trask Coliseum",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 92-64 vs. Radford",
-     "body": "UNC Wilmington beat Radford 92-64 at home (Sat, Dec 19). That puts them at 12-1, 1st in CAA by overall record.",
+     "tag": "new",
+     "title": "Won 101-54 vs. Columbia College (SC)",
+     "body": "UNC Wilmington beat Columbia College (SC) 101-54 at home (Mon, Dec 28). That puts them at 13-1, 1st in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Columbia College (SC)",
-     "body": "Game 14: vs. Columbia College (SC), Mon, Dec 28 at 5:00 PM ET, Trask Coliseum.",
+     "title": "Up next: vs. Campbell",
+     "body": "Game 15: vs. Campbell (6-7), Thu, Dec 31 at 2:00 PM ET, Trask Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Men's Hoops Closes Non-Conference Play with Flourish",
+     "body": "The UNCW men's basketball team ran a win streak to nine games for the fourth time in the last six seasons as it closed out non-conference play with a 101-54 victory over Columbia College (S.C.) on Monday evening at a sold-out Trask Coliseum.",
+     "sources": [
+      {
+       "name": "UNC Wilmington athletics",
+       "url": "https://uncwsports.com/news/2026/12/28/mens-basketball-mens-hoops-closes-non-conference-play-with-flourish.aspx"
+      }
+     ],
+     "image": "https://uncwsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/28/IMG_7208.jpeg",
+     "published": "2026-12-29T00:07:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://uncwsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/IMG_6500.jpeg",
      "published": "2026-12-07T16:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Lamothe Keys Overtime Win vs. Valpo",
-     "body": "Senior guard Jahnathan Lamothe scored nine of UNCW's 12 points in overtime as the Seahawks men's basketball team prevailed 87-77 over Valparaiso before a sold-out Trask Coliseum on Saturday night.",
-     "sources": [
-      {
-       "name": "UNC Wilmington athletics",
-       "url": "https://uncwsports.com/news/2026/12/5/mens-basketball-lamothe-keys-overtime-win-vs-valpo.aspx"
-      }
-     ],
-     "image": "https://uncwsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/IMG_6505.JPEG",
-     "published": "2026-12-06T03:13:00Z"
     }
    ]
   }
@@ -176,7 +176,7 @@
   {
    "team": "UNC Wilmington Seahawks",
    "abbr": "UNCW",
-   "w": 12,
+   "w": 13,
    "l": 1,
    "me": true
   },
@@ -195,16 +195,16 @@
    "me": false
   },
   {
-   "team": "Charleston Cougars",
-   "abbr": "COFC",
+   "team": "Drexel Dragons",
+   "abbr": "DREX",
    "w": 8,
    "l": 6,
    "me": false
   },
   {
-   "team": "Drexel Dragons",
-   "abbr": "DREX",
-   "w": 7,
+   "team": "Charleston Cougars",
+   "abbr": "COFC",
+   "w": 8,
    "l": 6,
    "me": false
   },
@@ -403,9 +403,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 28",
-   "time": "5:00 PM ET",
-   "startISO": "2026-12-28T22:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "101-54"
   },
   {
    "wk": "15",
@@ -415,7 +414,8 @@
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
    "time": "2:00 PM ET",
-   "startISO": "2026-12-31T19:00:00Z"
+   "startISO": "2026-12-31T19:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -463,7 +463,9 @@
    "home": true,
    "label": "Gm 20",
    "labelSpoken": "Game 20",
-   "date": "Mon, Jan 18"
+   "date": "Mon, Jan 18",
+   "time": "7:00 PM ET",
+   "startISO": "2027-01-19T00:00:00Z"
   },
   {
    "wk": "21",
@@ -562,30 +564,65 @@
    "date": "Tue, Mar 2"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Campbell Fighting Camels",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 2:00 PM ET · Trask Coliseum"
+   ],
+   [
+    "Record",
+    "6-7 · 9th in CAA by overall record"
+   ],
+   [
+    "Last game",
+    "W 89-80 at East Carolina"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "74.8 points per game (225th of 365)"
+   ],
+   [
+    "Defense",
+    "76.9 points allowed per game (281st of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "88.7",
+   "v": "89.6",
    "k": "Points per game",
-   "rank": 17,
+   "rank": 13,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1153 points in 13 games"
+   "d": "1254 points in 14 games"
   },
   {
-   "v": "73.5",
+   "v": "72.1",
    "k": "Points allowed per game",
-   "rank": 212,
+   "rank": 181,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "956 allowed"
+   "d": "1010 allowed"
   },
   {
-   "v": "+197",
+   "v": "+244",
    "k": "Point differential",
-   "rank": 56,
+   "rank": 29,
    "of": 365,
    "tie": false,
    "lowIsGood": false

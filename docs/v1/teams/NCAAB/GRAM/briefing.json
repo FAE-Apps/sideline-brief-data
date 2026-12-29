@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T11:25:20Z",
- "updatedLabel": "Sun, Dec 27, 2026 · 6:25 AM ET",
+ "updated": "2026-12-29T00:47:16Z",
+ "updatedLabel": "Mon, Dec 28, 2026 · 7:47 PM ET",
  "team": {
   "abbr": "GRAM",
   "name": "Grambling Tigers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
+ "record": "8-6",
  "divisionPlace": "1st in SWAC by overall record",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "College Of Biblical Studies",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-28T20:00:00Z",
-  "dateLabel": "Mon, Dec 28",
-  "timeLabel": "3:00 PM ET",
-  "venue": "Fredrick C. Hobdy Assembly Center",
+  "week": "Game 15",
+  "opponent": "Prairie View A&M",
+  "opponentRecord": "4-9",
+  "home": false,
+  "kickoffISO": "2027-01-02T22:30:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "5:30 PM ET",
+  "venue": "William Nicks Building",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 68-62 vs. App State",
-     "body": "Grambling beat App State 68-62 at home (Mon, Dec 21). That puts them at 7-6, 1st in SWAC by overall record.",
+     "tag": "new",
+     "title": "Won 77-70 vs. College Of Biblical Studies",
+     "body": "Grambling beat College Of Biblical Studies 77-70 at home (Mon, Dec 28). That puts them at 8-6, 1st in SWAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. College Of Biblical Studies",
-     "body": "Game 14: vs. College Of Biblical Studies, Mon, Dec 28 at 3:00 PM ET, Fredrick C. Hobdy Assembly Center.",
+     "title": "Up next: at Prairie View A&M",
+     "body": "Game 15: at Prairie View A&M (4-9), Sat, Jan 2 at 5:30 PM ET, William Nicks Building.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -162,7 +162,7 @@
   {
    "team": "Grambling Tigers",
    "abbr": "GRAM",
-   "w": 7,
+   "w": 8,
    "l": 6,
    "me": true
   },
@@ -188,6 +188,13 @@
    "me": false
   },
   {
+   "team": "Southern Jaguars",
+   "abbr": "SOU",
+   "w": 3,
+   "l": 11,
+   "me": false
+  },
+  {
    "team": "Jackson State Tigers",
    "abbr": "JKST",
    "w": 2,
@@ -204,13 +211,6 @@
   {
    "team": "Texas Southern Tigers",
    "abbr": "TXSO",
-   "w": 2,
-   "l": 11,
-   "me": false
-  },
-  {
-   "team": "Southern Jaguars",
-   "abbr": "SOU",
    "w": 2,
    "l": 11,
    "me": false
@@ -382,9 +382,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 28",
-   "time": "3:00 PM ET",
-   "startISO": "2026-12-28T20:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "77-70"
   },
   {
    "wk": "15",
@@ -394,7 +393,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "5:30 PM ET",
-   "startISO": "2027-01-02T22:30:00Z"
+   "startISO": "2027-01-02T22:30:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -545,30 +545,65 @@
    "date": "Thu, Mar 4"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Prairie View A&M Panthers",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 5:30 PM ET · William Nicks Building"
+   ],
+   [
+    "Record",
+    "4-9 · 3rd in SWAC by overall record"
+   ],
+   [
+    "Last game",
+    "L 55-117 at Texas"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "70.8 points per game (300th of 365)"
+   ],
+   [
+    "Defense",
+    "78.2 points allowed per game (303rd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "77.3",
    "k": "Points per game",
-   "rank": 180,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "1005 points in 13 games"
-  },
-  {
-   "v": "76.3",
-   "k": "Points allowed per game",
-   "rank": 268,
+   "rank": 183,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "992 allowed"
+   "lowIsGood": false,
+   "d": "1082 points in 14 games"
   },
   {
-   "v": "+13",
+   "v": "75.9",
+   "k": "Points allowed per game",
+   "rank": 262,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "1062 allowed"
+  },
+  {
+   "v": "+20",
    "k": "Point differential",
-   "rank": 240,
+   "rank": 236,
    "of": 365,
    "tie": true,
    "lowIsGood": false

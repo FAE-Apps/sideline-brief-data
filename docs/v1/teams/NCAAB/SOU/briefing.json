@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T11:25:20Z",
- "updatedLabel": "Sun, Dec 27, 2026 · 6:25 AM ET",
+ "updated": "2026-12-29T00:47:16Z",
+ "updatedLabel": "Mon, Dec 28, 2026 · 7:47 PM ET",
  "team": {
   "abbr": "SOU",
   "name": "Southern Jaguars",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-11",
- "divisionPlace": "T-5th in SWAC by overall record",
- "streak": "L4",
+ "record": "3-11",
+ "divisionPlace": "5th in SWAC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Southern-New Orleans",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-28T20:00:00Z",
-  "dateLabel": "Mon, Dec 28",
-  "timeLabel": "3:00 PM ET",
-  "venue": "F.G. Clark Activity Center",
+  "week": "Game 15",
+  "opponent": "Texas Southern",
+  "opponentRecord": "2-11",
+  "home": false,
+  "kickoffISO": "2027-01-02T22:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "5:00 PM ET",
+  "venue": "H&PE Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 101-57 at California",
-     "body": "Southern lost to California 101-57 on the road (Sun, Dec 20). That puts them at 2-11, T-5th in SWAC by overall record.",
+     "tag": "new",
+     "title": "Won 89-67 vs. Southern-New Orleans",
+     "body": "Southern beat Southern-New Orleans 89-67 at home (Mon, Dec 28). That puts them at 3-11, 5th in SWAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Southern-New Orleans",
-     "body": "Game 14: vs. Southern-New Orleans, Mon, Dec 28 at 3:00 PM ET, F.G. Clark Activity Center.",
+     "title": "Up next: at Texas Southern",
+     "body": "Game 15: at Texas Southern (2-11), Sat, Jan 2 at 5:00 PM ET, H&PE Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -176,7 +176,7 @@
   {
    "team": "Grambling Tigers",
    "abbr": "GRAM",
-   "w": 7,
+   "w": 8,
    "l": 6,
    "me": false
   },
@@ -202,6 +202,13 @@
    "me": false
   },
   {
+   "team": "Southern Jaguars",
+   "abbr": "SOU",
+   "w": 3,
+   "l": 11,
+   "me": true
+  },
+  {
    "team": "Jackson State Tigers",
    "abbr": "JKST",
    "w": 2,
@@ -221,13 +228,6 @@
    "w": 2,
    "l": 11,
    "me": false
-  },
-  {
-   "team": "Southern Jaguars",
-   "abbr": "SOU",
-   "w": 2,
-   "l": 11,
-   "me": true
   },
   {
    "team": "Arkansas-Pine Bluff Golden Lions",
@@ -396,9 +396,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Mon, Dec 28",
-   "time": "3:00 PM ET",
-   "startISO": "2026-12-28T20:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "89-67"
   },
   {
    "wk": "15",
@@ -408,7 +407,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "5:00 PM ET",
-   "startISO": "2027-01-02T22:00:00Z"
+   "startISO": "2027-01-02T22:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -557,30 +557,65 @@
    "date": "Thu, Mar 4"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Texas Southern Tigers",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 5:00 PM ET · H&PE Arena"
+   ],
+   [
+    "Record",
+    "2-11 · T-6th in SWAC by overall record"
+   ],
+   [
+    "Last game",
+    "W 83-79 at Rice"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "70.4 points per game (302nd of 365)"
+   ],
+   [
+    "Defense",
+    "88.5 points allowed per game (361st of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "71.8",
+   "v": "73.0",
    "k": "Points per game",
-   "rank": 286,
+   "rank": 265,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "933 points in 13 games"
+   "d": "1022 points in 14 games"
   },
   {
-   "v": "88.0",
+   "v": "86.5",
    "k": "Points allowed per game",
-   "rank": 359,
+   "rank": 357,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1144 allowed"
+   "d": "1211 allowed"
   },
   {
-   "v": "-211",
+   "v": "-189",
    "k": "Point differential",
-   "rank": 355,
+   "rank": 350,
    "of": 365,
    "tie": false,
    "lowIsGood": false

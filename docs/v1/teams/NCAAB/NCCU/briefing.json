@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-28T02:21:39Z",
- "updatedLabel": "Sun, Dec 27, 2026 · 9:21 PM ET",
+ "updated": "2026-12-29T00:47:16Z",
+ "updatedLabel": "Mon, Dec 28, 2026 · 7:47 PM ET",
  "team": {
   "abbr": "NCCU",
   "name": "North Carolina Central Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-12",
+ "record": "4-12",
  "divisionPlace": "6th in MEAC by overall record",
- "streak": "L6",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Truett-McConnell",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-28T19:00:00Z",
-  "dateLabel": "Mon, Dec 28",
+  "week": "Game 17",
+  "opponent": "Norfolk State",
+  "opponentRecord": "5-12",
+  "home": false,
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
   "timeLabel": "2:00 PM ET",
-  "venue": "McDougald-McLendon Arena",
+  "venue": "Joseph G. Echols Hall",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 98-62 at South Carolina",
-     "body": "North Carolina Central lost to South Carolina 98-62 on the road (Tue, Dec 22). That puts them at 3-12, 6th in MEAC by overall record.",
+     "tag": "new",
+     "title": "Won 98-65 vs. Truett-McConnell",
+     "body": "North Carolina Central beat Truett-McConnell 98-65 at home (Mon, Dec 28). That puts them at 4-12, 6th in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Truett-McConnell",
-     "body": "Game 16: vs. Truett-McConnell, Mon, Dec 28 at 2:00 PM ET, McDougald-McLendon Arena.",
+     "title": "Up next: at Norfolk State",
+     "body": "Game 17: at Norfolk State (5-12), Sat, Jan 2 at 2:00 PM ET, Joseph G. Echols Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Sanon’s Sharpshooting Leads Eagles Past Truett McConnell",
+     "body": "DURHAM, N.C. – Cristian Sanon's near-perfect shooting performance propelled North Carolina Central to a 98-65 victory over Truett McConnell on Monday afternoon at McDougald-McLendon Arena.",
+     "sources": [
+      {
+       "name": "North Carolina Central athletics",
+       "url": "https://nccueaglepride.com/news/2026/12/28/mens-basketball-sanons-sharpshooting-leads-eagles-past-truett-mcconnell.aspx"
+      }
+     ],
+     "image": "https://nccueaglepride.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/28/NCCUMBB_20080_2026_27_NC_Central_MBB_vs_VUL_KLD.jpg",
+     "published": "2026-12-28T22:49:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://nccueaglepride.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/NCCUMBB_20090_2026_27_NC_Central_MBB_vs_VUL_KLD.jpg",
      "published": "2026-12-22T23:47:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Eagles Travel to South Carolina for SEC Matchup",
-     "body": "COLUMBIA, S.C. – The North Carolina Central men's basketball team returns to the road Tuesday, Dec. 22, for a matchup against South Carolina at Colonial Life Arena. Tipoff is set for 4 p.m., with the game streaming on SEC Network+, as the Eagles look to close out the pre-holiday stretch with an upset of the Gamecocks.",
-     "sources": [
-      {
-       "name": "North Carolina Central athletics",
-       "url": "https://nccueaglepride.com/news/2026/12/21/mens-basketball-eagles-travel-to-south-carolina-for-sec-matchup.aspx"
-      }
-     ],
-     "image": "https://nccueaglepride.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/20/NCCUMBB_22901_2027_NC_Central_MBB_at_HPU_KLD.jpg",
-     "published": "2026-12-21T18:00:00Z"
     }
    ]
   }
@@ -141,7 +141,7 @@
   {
    "team": "North Carolina Central Eagles",
    "abbr": "NCCU",
-   "w": 3,
+   "w": 4,
    "l": 12,
    "me": true
   },
@@ -318,9 +318,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Mon, Dec 28",
-   "time": "2:00 PM ET",
-   "startISO": "2026-12-28T19:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "98-65"
   },
   {
    "wk": "17",
@@ -330,7 +329,8 @@
    "labelSpoken": "Game 17",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -455,30 +455,65 @@
    "date": "Thu, Mar 4"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Norfolk State Spartans",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 2:00 PM ET · Joseph G. Echols Hall"
+   ],
+   [
+    "Record",
+    "5-12 · 3rd in MEAC by overall record"
+   ],
+   [
+    "Last game",
+    "L 73-77 at Drexel"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "71.6 points per game (290th of 365)"
+   ],
+   [
+    "Defense",
+    "76.6 points allowed per game (273rd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "69.0",
+   "v": "70.8",
    "k": "Points per game",
-   "rank": 315,
+   "rank": 299,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1035 points in 15 games"
+   "d": "1133 points in 16 games"
   },
   {
-   "v": "75.3",
+   "v": "74.6",
    "k": "Points allowed per game",
-   "rank": 254,
+   "rank": 242,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1129 allowed"
+   "d": "1194 allowed"
   },
   {
-   "v": "-94",
+   "v": "-61",
    "k": "Point differential",
-   "rank": 319,
+   "rank": 302,
    "of": 365,
    "tie": true,
    "lowIsGood": false

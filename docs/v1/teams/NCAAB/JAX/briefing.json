@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-28T02:21:39Z",
- "updatedLabel": "Sun, Dec 27, 2026 · 9:21 PM ET",
+ "updated": "2026-12-29T00:47:16Z",
+ "updatedLabel": "Mon, Dec 28, 2026 · 7:47 PM ET",
  "team": {
   "abbr": "JAX",
   "name": "Jacksonville Dolphins",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-10",
- "divisionPlace": "T-6th in ASUN by overall record",
- "streak": "L2",
+ "record": "5-10",
+ "divisionPlace": "5th in ASUN by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Fort Lauderdale",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-28T19:00:00Z",
-  "dateLabel": "Mon, Dec 28",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Swisher Gymnasium",
+  "week": "Game 16",
+  "opponent": "UT Arlington",
+  "opponentRecord": "8-6",
+  "home": false,
+  "kickoffISO": "2026-12-31T20:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "3:00 PM ET",
+  "venue": "College Park Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 97-52 at USC",
-     "body": "Jacksonville lost to No. 15 USC 97-52 on the road (Sat, Dec 19). That puts them at 4-10, T-6th in ASUN by overall record.",
+     "tag": "new",
+     "title": "Won 102-60 vs. Fort Lauderdale",
+     "body": "Jacksonville beat Fort Lauderdale 102-60 at home (Mon, Dec 28). That puts them at 5-10, 5th in ASUN by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Fort Lauderdale",
-     "body": "Game 15: vs. Fort Lauderdale, Mon, Dec 28 at 2:00 PM ET, Swisher Gymnasium.",
+     "title": "Up next: at UT Arlington",
+     "body": "Game 16: at UT Arlington (8-6), Thu, Dec 31 at 3:00 PM ET, College Park Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Steals Lead Dolphins To Big Win Over Fort Lauderdale",
+     "body": "JACKSONVILLE, Fla. – The Jacksonville Dolphins and the Grinch don't share much in common outside of their color schemes. But on Monday, the Dolphins were stealing their way to victory over Fort Lauderdale 102-60.",
+     "sources": [
+      {
+       "name": "Jacksonville athletics",
+       "url": "https://judolphins.com/news/2026/12/28/mens-basketball-steals-lead-dolphins-to-big-win-over-fort-lauderdale.aspx"
+      }
+     ],
+     "image": "https://judolphins.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/28/DSC03739-Enhanced-NR.jpg",
+     "published": "2026-12-28T21:22:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://judolphins.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/DSC01035-Enhanced-NR_9UBuu.jpg",
      "published": "2026-12-02T02:43:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Newell, Freshmen Help Lead Jacksonville Over Trinity",
-     "body": "JACKSONVILLE, Fla. – With help from graduate forward Jaden Newell, the Jacksonville Dolphins completed the season sweep over Trinity College of Jacksonville, 96-60.",
-     "sources": [
-      {
-       "name": "Jacksonville athletics",
-       "url": "https://judolphins.com/news/2026/11/28/mens-basketball-newell-freshmen-help-lead-jacksonville-over-trinity.aspx"
-      }
-     ],
-     "image": "https://judolphins.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/DSC01729.jpg",
-     "published": "2026-11-29T01:31:00Z"
     }
    ]
   }
@@ -197,9 +197,16 @@
   {
    "team": "Florida Gulf Coast Eagles",
    "abbr": "FGCU",
-   "w": 6,
+   "w": 7,
    "l": 8,
    "me": false
+  },
+  {
+   "team": "Jacksonville Dolphins",
+   "abbr": "JAX",
+   "w": 5,
+   "l": 10,
+   "me": true
   },
   {
    "team": "Lipscomb Bisons",
@@ -207,13 +214,6 @@
    "w": 5,
    "l": 11,
    "me": false
-  },
-  {
-   "team": "Jacksonville Dolphins",
-   "abbr": "JAX",
-   "w": 4,
-   "l": 10,
-   "me": true
   },
   {
    "team": "Stetson Hatters",
@@ -378,9 +378,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Mon, Dec 28",
-   "time": "2:00 PM ET",
-   "startISO": "2026-12-28T19:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "102-60"
   },
   {
    "wk": "16",
@@ -390,7 +389,8 @@
    "labelSpoken": "Game 16",
    "date": "Thu, Dec 31",
    "time": "3:00 PM ET",
-   "startISO": "2026-12-31T20:00:00Z"
+   "startISO": "2026-12-31T20:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -523,30 +523,65 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "UT Arlington Mavericks",
+  "facts": [
+   [
+    "Game",
+    "Thu, Dec 31 · 3:00 PM ET · College Park Center"
+   ],
+   [
+    "Record",
+    "8-6 · T-3rd in UAC by overall record"
+   ],
+   [
+    "Last game",
+    "W 91-63 vs. Arlington Baptist"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "83.5 points per game (68th of 365)"
+   ],
+   [
+    "Defense",
+    "77.2 points allowed per game (292nd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "75.7",
+   "v": "77.5",
    "k": "Points per game",
-   "rank": 210,
+   "rank": 173,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1060 points in 14 games"
+   "d": "1162 points in 15 games"
   },
   {
-   "v": "78.9",
+   "v": "77.6",
    "k": "Points allowed per game",
-   "rank": 316,
+   "rank": 295,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1104 allowed"
+   "d": "1164 allowed"
   },
   {
-   "v": "-44",
+   "v": "-2",
    "k": "Point differential",
-   "rank": 288,
+   "rank": 255,
    "of": 365,
    "tie": true,
    "lowIsGood": false

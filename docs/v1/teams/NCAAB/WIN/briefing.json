@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-27T20:58:36Z",
- "updatedLabel": "Sun, Dec 27, 2026 · 3:58 PM ET",
+ "updated": "2026-12-29T00:47:16Z",
+ "updatedLabel": "Mon, Dec 28, 2026 · 7:47 PM ET",
  "team": {
   "abbr": "WIN",
   "name": "Winthrop Eagles",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-11",
- "divisionPlace": "9th in Big South by overall record",
- "streak": "W1",
+ "record": "5-11",
+ "divisionPlace": "8th in Big South by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Morris College",
-  "opponentRecord": null,
+  "week": "Game 17",
+  "opponent": "Gardner-Webb",
+  "opponentRecord": "4-10",
   "home": true,
-  "kickoffISO": "2026-12-28T20:00:00Z",
-  "dateLabel": "Mon, Dec 28",
-  "timeLabel": "3:00 PM ET",
+  "kickoffISO": "2027-01-01T19:00:00Z",
+  "dateLabel": "Fri, Jan 1",
+  "timeLabel": "2:00 PM ET",
   "venue": "Winthrop Coliseum",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 105-58 vs. Toccoa Falls",
-     "body": "Winthrop beat Toccoa Falls 105-58 at home (Mon, Dec 21). That puts them at 4-11, 9th in Big South by overall record.",
+     "tag": "new",
+     "title": "Won 104-84 vs. Morris College",
+     "body": "Winthrop beat Morris College 104-84 at home (Mon, Dec 28). That puts them at 5-11, 8th in Big South by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Morris College",
-     "body": "Game 16: vs. Morris College, Mon, Dec 28 at 3:00 PM ET, Winthrop Coliseum.",
+     "title": "Up next: vs. Gardner-Webb",
+     "body": "Game 17: vs. Gardner-Webb (4-10), Fri, Jan 1 at 2:00 PM ET, Winthrop Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Morgan's 23 Leads Eagles To 4th Straight Home Win",
+     "body": "Rock Hill, S.C. – Kyle Morgan tied a career-high 23 points to lead Winthrop to a 104-84 victory over Morris College, Monday .",
+     "sources": [
+      {
+       "name": "Winthrop athletics",
+       "url": "https://winthropeagles.com/news/2026/12/28/mens-basketball-morgans-23-leads-eagles-to-4th-straight-home-win.aspx"
+      }
+     ],
+     "image": "https://winthropeagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/28/RECAP_MORRIS.png",
+     "published": "2026-12-28T23:01:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://winthropeagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/CWIK_FOW.png",
      "published": "2026-12-14T20:30:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "The Diaper Derby at the Sippy Cup Speedway Presented by Atrium Health (Feb. 6)",
-     "body": "Rock Hill, S.C. – The Winthrop Athletic Department and Atrium Health invites parents of crawling infants to register for the chance to compete in \"The Diaper Derby at the Sippy Cup Speedway\" when the men's basketball team hosts UNC Asheville at Winthrop Coliseum on Saturday, February 6th at 2 p,m.",
-     "sources": [
-      {
-       "name": "Winthrop athletics",
-       "url": "https://winthropeagles.com/news/2026/12/14/mens-basketball-the-diaper-derby-at-the-sippy-cup-speedway-presented-by-atrium-health-feb-6.aspx"
-      }
-     ],
-     "image": "https://winthropeagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/baby_race.png",
-     "published": "2026-12-14T20:19:00Z"
     }
    ]
   }
@@ -183,7 +183,7 @@
   {
    "team": "Longwood Lancers",
    "abbr": "LONG",
-   "w": 8,
+   "w": 9,
    "l": 7,
    "me": false
   },
@@ -198,7 +198,7 @@
    "team": "Charleston Southern Buccaneers",
    "abbr": "CHSO",
    "w": 7,
-   "l": 8,
+   "l": 9,
    "me": false
   },
   {
@@ -223,18 +223,18 @@
    "me": false
   },
   {
+   "team": "Winthrop Eagles",
+   "abbr": "WIN",
+   "w": 5,
+   "l": 11,
+   "me": true
+  },
+  {
    "team": "Gardner-Webb Runnin' Bulldogs",
    "abbr": "GWEB",
    "w": 4,
    "l": 10,
    "me": false
-  },
-  {
-   "team": "Winthrop Eagles",
-   "abbr": "WIN",
-   "w": 4,
-   "l": 11,
-   "me": true
   }
  ],
  "schedule": [
@@ -395,9 +395,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Mon, Dec 28",
-   "time": "3:00 PM ET",
-   "startISO": "2026-12-28T20:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "104-84"
   },
   {
    "wk": "17",
@@ -407,7 +406,8 @@
    "labelSpoken": "Game 17",
    "date": "Fri, Jan 1",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-01T19:00:00Z"
+   "startISO": "2027-01-01T19:00:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -556,32 +556,67 @@
    "startISO": "2027-02-25T23:30:00Z"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Gardner-Webb Runnin' Bulldogs",
+  "facts": [
+   [
+    "Game",
+    "Fri, Jan 1 · 2:00 PM ET · Winthrop Coliseum"
+   ],
+   [
+    "Record",
+    "4-10 · 9th in Big South by overall record"
+   ],
+   [
+    "Last game",
+    "L 50-71 at Georgia"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "70.7 points per game (301st of 365)"
+   ],
+   [
+    "Defense",
+    "78.7 points allowed per game (311th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "86.4",
+   "v": "87.5",
    "k": "Points per game",
-   "rank": 41,
+   "rank": 28,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1296 points in 15 games"
+   "d": "1400 points in 16 games"
   },
   {
-   "v": "88.2",
+   "v": "87.9",
    "k": "Points allowed per game",
-   "rank": 360,
+   "rank": 359,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "1323 allowed"
+   "d": "1407 allowed"
   },
   {
-   "v": "-27",
+   "v": "-7",
    "k": "Point differential",
-   "rank": 271,
+   "rank": 264,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],
