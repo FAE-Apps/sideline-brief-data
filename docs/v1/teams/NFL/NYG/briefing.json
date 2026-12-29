@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T04:13:56Z",
- "updatedLabel": "Mon, Dec 28, 2026 · 11:13 PM ET",
+ "updated": "2026-12-29T04:32:00Z",
+ "updatedLabel": "Mon, Dec 28, 2026 · 11:32 PM ET",
  "team": {
   "abbr": "NYG",
   "name": "New York Giants",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "8-5-1",
- "divisionPlace": "1st in NFC East (leads by 1.5 games)",
- "streak": "W1",
+ "record": "8-6-1",
+ "divisionPlace": "1st in NFC East (leads by 1 game)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Week 16",
-  "opponent": "Lions",
-  "opponentRecord": "11-3",
+  "week": "Week 17",
+  "opponent": "Cowboys",
+  "opponentRecord": "5-10",
   "home": false,
-  "kickoffISO": "2026-12-29T01:15:00Z",
-  "dateLabel": "Mon, Dec 28",
-  "timeLabel": "8:15 PM ET",
-  "venue": "Ford Field",
-  "line": "DET -7 · O/U 50.5",
-  "moneyline": "NYG +287 · DET -359"
+  "kickoffISO": "2027-01-03T18:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "1:00 PM ET",
+  "venue": "AT&T Stadium",
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 21-13 vs. Browns",
-     "body": "The Giants beat the Browns 21-13 at home in Week 15 (Sun, Dec 20). That puts them at 8-5-1, 1st in NFC East (leads by 1.5 games). Passing: J.J. McCarthy 11/18, 133 yds, 1 TD. Rushing: Cam Skattebo 18 car, 117 yds, 1 TD. Receiving: Malik Nabers 6 rec, 94 yds, 1 TD.",
+     "tag": "new",
+     "title": "Lost 17-10 at Lions",
+     "body": "The Giants lost to the Lions 17-10 on the road in Week 16 (Mon, Dec 28). That puts them at 8-6-1, 1st in NFC East (leads by 1 game).",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202612200nyg.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612280det.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Lions",
-     "body": "Week 16: at the Detroit Lions (11-3), Mon, Dec 28 at 8:15 PM ET, Ford Field.",
+     "title": "Up next: at Cowboys",
+     "body": "Week 17: at the Dallas Cowboys (5-10), Sun, Jan 3 at 1:00 PM ET, AT&T Stadium.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -64,7 +64,7 @@
      "tag": "out",
      "tagText": "4 OUT",
      "title": "Week 16 injury report",
-     "body": "4 out and 0 questionable or doubtful for Week 16. 13 on injured reserve.",
+     "body": "4 out and 0 questionable or doubtful on the Week 16 report. 13 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -94,7 +94,7 @@
     {
      "tag": "",
      "kind": "article",
-     "title": "Live: Highlights & updates from Giants vs. Lions",
+     "title": "Highlights & updates from Giants vs. Lions",
      "body": "News, notes and highlights from the Week 16 matchup between the New York Giants and Detroit Lions.",
      "sources": [
       {
@@ -205,7 +205,7 @@
        "url": "https://www.bigblueview.com/new-york-giants-discussion/185477/ny-giants-vs-detroit-lions-week-16-live-updates-discussion-highlights-score-mnf"
       }
      ],
-     "published": "2026-12-29T03:48:14Z"
+     "published": "2026-12-29T04:20:26Z"
     },
     {
      "tag": "",
@@ -387,14 +387,14 @@
    "note": "Injured reserve"
   }
  ],
- "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse).",
+ "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse). The Week 17 report isn't in yet.",
  "practiceReport": [],
  "standings": [
   {
    "team": "New York Giants",
    "abbr": "NYG",
    "w": 8,
-   "l": 5,
+   "l": 6,
    "me": true,
    "t": 1
   },
@@ -442,22 +442,11 @@
     "w": 12,
     "l": 3,
     "divisionLeader": true,
-    "tied": false,
+    "tied": true,
     "me": false
    },
    {
     "seed": 3,
-    "team": "New York Giants",
-    "abbr": "NYG",
-    "w": 8,
-    "l": 5,
-    "divisionLeader": true,
-    "tied": false,
-    "me": true,
-    "t": 1
-   },
-   {
-    "seed": 4,
     "team": "Carolina Panthers",
     "abbr": "CAR",
     "w": 9,
@@ -467,13 +456,24 @@
     "me": false
    },
    {
+    "seed": 4,
+    "team": "New York Giants",
+    "abbr": "NYG",
+    "w": 8,
+    "l": 6,
+    "divisionLeader": true,
+    "tied": false,
+    "me": true,
+    "t": 1
+   },
+   {
     "seed": 5,
     "team": "Detroit Lions",
     "abbr": "DET",
-    "w": 11,
+    "w": 12,
     "l": 3,
     "divisionLeader": false,
-    "tied": false,
+    "tied": true,
     "me": false
    },
    {
@@ -996,9 +996,8 @@
    "opp": "Detroit Lions",
    "home": false,
    "date": "Mon, Dec 28",
-   "time": "8:15 PM ET",
-   "startISO": "2026-12-29T01:15:00Z",
-   "next": true
+   "result": "L",
+   "score": "10-17"
   },
   {
    "wk": "17",
@@ -1006,7 +1005,8 @@
    "home": false,
    "date": "Sun, Jan 3",
    "time": "1:00 PM ET",
-   "startISO": "2027-01-03T18:00:00Z"
+   "startISO": "2027-01-03T18:00:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -1018,39 +1018,35 @@
   }
  ],
  "scouting": {
-  "title": "Detroit Lions",
+  "title": "Dallas Cowboys",
   "facts": [
    [
     "Game",
-    "Mon, Dec 28 · 8:15 PM ET · Ford Field"
+    "Sun, Jan 3 · 1:00 PM ET · AT&T Stadium"
    ],
    [
     "Record",
-    "11-3 · 2nd in NFC North (0.5 games back)"
-   ],
-   [
-    "Line",
-    "DET -7 · O/U 50.5 · NYG +287 · DET -359"
+    "5-10 · 3rd in NFC East (3.5 games back)"
    ],
    [
     "Last game",
-    "W 27-24 at Vikings"
+    "L 24-30 vs. Jaguars"
    ],
    [
     "Streak",
-    "W3"
+    "L4"
    ],
    [
     "Offense",
-    "28.6 points per game (4th of 32)"
+    "28.8 points per game (3rd of 32)"
    ],
    [
     "Defense",
-    "22.8 points allowed per game (19th of 32)"
+    "29.8 points allowed per game (31st of 32)"
    ],
    [
     "Injuries",
-    "Week 16: 3 ruled out (Giovanni Manu, Thomas Harper, Blake Miller)"
+    "Week 17 report isn't in yet"
    ]
   ],
   "keys": [],
@@ -1060,34 +1056,34 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "Detroit Lions official site",
-    "url": "https://www.detroitlions.com"
+    "name": "Dallas Cowboys official site",
+    "url": "https://www.dallascowboys.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "22.4",
+   "v": "21.6",
    "k": "Points per game",
-   "rank": 18,
+   "rank": 21,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
-   "d": "314 points in 14 games"
+   "d": "324 points in 15 games"
   },
   {
-   "v": "23.4",
+   "v": "23.0",
    "k": "Points allowed per game",
    "rank": 20,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
-   "d": "328 allowed"
+   "d": "345 allowed"
   },
   {
-   "v": "-14",
+   "v": "-21",
    "k": "Point differential",
-   "rank": 19,
+   "rank": 21,
    "of": 32,
    "tie": false,
    "lowIsGood": false

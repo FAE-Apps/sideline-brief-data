@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T04:02:00Z",
- "updatedLabel": "Mon, Dec 28, 2026 · 11:02 PM ET",
+ "updated": "2026-12-29T04:32:00Z",
+ "updatedLabel": "Mon, Dec 28, 2026 · 11:32 PM ET",
  "team": {
   "abbr": "CHI",
   "name": "Chicago Bears",
@@ -11,12 +11,12 @@
  },
  "season": "2026",
  "record": "12-3",
- "divisionPlace": "1st in NFC North (leads by 0.5 games)",
+ "divisionPlace": "T-1st in NFC North",
  "streak": "W1",
  "nextGame": {
   "week": "Week 17",
   "opponent": "Lions",
-  "opponentRecord": "11-3",
+  "opponentRecord": "12-3",
   "home": true,
   "kickoffISO": "2027-01-03T21:25:00Z",
   "dateLabel": "Sun, Jan 3",
@@ -32,7 +32,7 @@
     {
      "tag": "",
      "title": "Won 21-19 vs. Packers",
-     "body": "The Bears beat the Packers 21-19 at home in Week 16 (Fri, Dec 25). That puts them at 12-3, 1st in NFC North (leads by 0.5 games). Passing: Caleb Williams 17/28, 120 yds, 1 TD. Rushing: D'Andre Swift 19 car, 63 yds, 2 TD. Receiving: Colston Loveland 3 rec, 22 yds.",
+     "body": "The Bears beat the Packers 21-19 at home in Week 16 (Fri, Dec 25). That puts them at 12-3, T-1st in NFC North. Passing: Caleb Williams 17/28, 120 yds, 1 TD. Rushing: D'Andre Swift 19 car, 63 yds, 2 TD. Receiving: Colston Loveland 3 rec, 22 yds.",
      "sources": [
       {
        "name": "Pro Football Reference box score",
@@ -47,7 +47,7 @@
     {
      "tag": "",
      "title": "Up next: vs. Lions",
-     "body": "Week 17: vs. the Detroit Lions (11-3), Sun, Jan 3 at 4:25 PM ET, Soldier Field.",
+     "body": "Week 17: vs. the Detroit Lions (12-3), Sun, Jan 3 at 4:25 PM ET, Soldier Field.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -80,6 +80,20 @@
     {
      "tag": "",
      "kind": "article",
+     "title": "Chicago Bears up-to-date playoff scenarios",
+     "body": "With Detroit's 17-10 victory over the Giants Monday night, the winner of Sunday's Bears-Lions game at Soldier Field will capture the NFC North title.",
+     "sources": [
+      {
+       "name": "Chicago Bears official site",
+       "url": "https://www.chicagobears.com/news/chicago-bears-playoff-scenarios-standings-2026-wild-card-nfc-north-division"
+      }
+     ],
+     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/gbkd1vtd5c0gb68qyu1q.jpg",
+     "published": "2026-12-29T04:23:00Z"
+    },
+    {
+     "tag": "",
+     "kind": "article",
      "title": "Bears launch One-of-a-Kind Scavenger Hunt in app",
      "body": "To kick off the week leading into the Fan Appreciation game on Jan. 3, the Chicago Bears and Dr Pepper are giving fans the opportunity to win unique prizes through the One-of-a-Kind Scavenger Hunt, exclusively in the Bears App by Verizon.",
      "sources": [
@@ -104,20 +118,6 @@
      ],
      "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/onlvjnu0sjcswdwhaxf3.jpg",
      "published": "2026-12-28T15:00:22Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Chicago Bears up-to-date playoff scenarios",
-     "body": "The Bears, who clinched a playoff berth with a win over the Packers Christmas Day, can capture their second straight NFC North title with a victory over the Lions next Sunday at Soldier Field.",
-     "sources": [
-      {
-       "name": "Chicago Bears official site",
-       "url": "https://www.chicagobears.com/news/chicago-bears-playoff-scenarios-standings-2026-wild-card-nfc-north-division"
-      }
-     ],
-     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/gbkd1vtd5c0gb68qyu1q.jpg",
-     "published": "2026-12-28T02:25:00Z"
     },
     {
      "tag": "",
@@ -456,7 +456,7 @@
   {
    "team": "Detroit Lions",
    "abbr": "DET",
-   "w": 11,
+   "w": 12,
    "l": 3,
    "me": false
   },
@@ -496,22 +496,11 @@
     "w": 12,
     "l": 3,
     "divisionLeader": true,
-    "tied": false,
+    "tied": true,
     "me": true
    },
    {
     "seed": 3,
-    "team": "New York Giants",
-    "abbr": "NYG",
-    "w": 8,
-    "l": 5,
-    "divisionLeader": true,
-    "tied": false,
-    "me": false,
-    "t": 1
-   },
-   {
-    "seed": 4,
     "team": "Carolina Panthers",
     "abbr": "CAR",
     "w": 9,
@@ -521,13 +510,24 @@
     "me": false
    },
    {
+    "seed": 4,
+    "team": "New York Giants",
+    "abbr": "NYG",
+    "w": 8,
+    "l": 6,
+    "divisionLeader": true,
+    "tied": false,
+    "me": false,
+    "t": 1
+   },
+   {
     "seed": 5,
     "team": "Detroit Lions",
     "abbr": "DET",
-    "w": 11,
+    "w": 12,
     "l": 3,
     "divisionLeader": false,
-    "tied": false,
+    "tied": true,
     "me": false
    },
    {
@@ -1070,23 +1070,23 @@
    ],
    [
     "Record",
-    "11-3 · 2nd in NFC North (0.5 games back)"
+    "12-3 · T-1st in NFC North"
    ],
    [
     "Last game",
-    "W 27-24 at Vikings"
+    "W 17-10 vs. Giants"
    ],
    [
     "Streak",
-    "W3"
+    "W4"
    ],
    [
     "Offense",
-    "28.6 points per game (4th of 32)"
+    "27.9 points per game (5th of 32)"
    ],
    [
     "Defense",
-    "22.8 points allowed per game (19th of 32)"
+    "21.9 points allowed per game (13th of 32)"
    ],
    [
     "Injuries",
@@ -1129,7 +1129,7 @@
    "k": "Point differential",
    "rank": 6,
    "of": 32,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   },
   {

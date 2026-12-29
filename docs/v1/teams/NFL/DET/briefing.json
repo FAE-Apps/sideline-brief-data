@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T04:02:00Z",
- "updatedLabel": "Mon, Dec 28, 2026 · 11:02 PM ET",
+ "updated": "2026-12-29T04:32:00Z",
+ "updatedLabel": "Mon, Dec 28, 2026 · 11:32 PM ET",
  "team": {
   "abbr": "DET",
   "name": "Detroit Lions",
@@ -10,33 +10,33 @@
   "league": "NFL"
  },
  "season": "2026",
- "record": "11-3",
- "divisionPlace": "2nd in NFC North (0.5 games back)",
- "streak": "W3",
+ "record": "12-3",
+ "divisionPlace": "T-1st in NFC North",
+ "streak": "W4",
  "nextGame": {
-  "week": "Week 16",
-  "opponent": "Giants",
-  "opponentRecord": "8-5-1",
-  "home": true,
-  "kickoffISO": "2026-12-29T01:15:00Z",
-  "dateLabel": "Mon, Dec 28",
-  "timeLabel": "8:15 PM ET",
-  "venue": "Ford Field",
-  "line": "DET -7 · O/U 50.5",
-  "moneyline": "NYG +287 · DET -359"
+  "week": "Week 17",
+  "opponent": "Bears",
+  "opponentRecord": "12-3",
+  "home": false,
+  "kickoffISO": "2027-01-03T21:25:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "4:25 PM ET",
+  "venue": "Soldier Field",
+  "line": null,
+  "moneyline": null
  },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 27-24 at Vikings",
-     "body": "The Lions beat the Vikings 27-24 on the road in Week 15 (Sun, Dec 20). That puts them at 11-3, 2nd in NFC North (0.5 games back). Passing: Jared Goff 19/26, 167 yds. Rushing: Jahmyr Gibbs 26 car, 133 yds, 2 TD. Receiving: Jameson Williams 6 rec, 78 yds.",
+     "tag": "new",
+     "title": "Won 17-10 vs. Giants",
+     "body": "The Lions beat the Giants 17-10 at home in Week 16 (Mon, Dec 28). That puts them at 12-3, T-1st in NFC North.",
      "sources": [
       {
        "name": "Pro Football Reference box score",
-       "url": "https://www.pro-football-reference.com/boxscores/202612200min.htm"
+       "url": "https://www.pro-football-reference.com/boxscores/202612280det.htm"
       },
       {
        "name": "nflverse (CC BY 4.0)",
@@ -46,8 +46,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Giants",
-     "body": "Week 16: vs. the New York Giants (8-5-1), Mon, Dec 28 at 8:15 PM ET, Ford Field.",
+     "title": "Up next: at Bears",
+     "body": "Week 17: at the Chicago Bears (12-3), Sun, Jan 3 at 4:25 PM ET, Soldier Field.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -64,7 +64,7 @@
      "tag": "out",
      "tagText": "2 OUT",
      "title": "Week 16 injury report",
-     "body": "2 out and 5 questionable or doubtful for Week 16. 15 on injured reserve.",
+     "body": "2 out and 5 questionable or doubtful on the Week 16 report. 15 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -197,6 +197,19 @@
     {
      "tag": "",
      "kind": "link",
+     "title": "Lions, Giants recap & highlights: Detroit survives injuries, turnovers for 12th win",
+     "body": "From Pride of Detroit, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Pride of Detroit",
+       "url": "https://www.prideofdetroit.com/detroit-lions-game-recaps/186958/detroit-lions-vs-new-york-giants-live-score-updates-highlights-injury-news"
+      }
+     ],
+     "published": "2026-12-29T04:26:27Z"
+    },
+    {
+     "tag": "",
+     "kind": "link",
      "title": "Detroit Lions safety Brian Branch goes to hospital after touchdown-saving tackle",
      "body": "From Pride of Detroit, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
      "sources": [
@@ -206,19 +219,6 @@
       }
      ],
      "published": "2026-12-29T03:29:27Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Detroit Lions vs. New York Giants live score updates, highlights, injury news",
-     "body": "From Pride of Detroit, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Pride of Detroit",
-       "url": "https://www.prideofdetroit.com/detroit-lions-game-recaps/186958/detroit-lions-vs-new-york-giants-live-score-updates-highlights-injury-news"
-      }
-     ],
-     "published": "2026-12-29T01:00:00Z"
     },
     {
      "tag": "",
@@ -427,7 +427,7 @@
    "note": "Injured reserve"
   }
  ],
- "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse).",
+ "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse). The Week 17 report isn't in yet.",
  "practiceReport": [],
  "standings": [
   {
@@ -440,7 +440,7 @@
   {
    "team": "Detroit Lions",
    "abbr": "DET",
-   "w": 11,
+   "w": 12,
    "l": 3,
    "me": true
   },
@@ -480,22 +480,11 @@
     "w": 12,
     "l": 3,
     "divisionLeader": true,
-    "tied": false,
+    "tied": true,
     "me": false
    },
    {
     "seed": 3,
-    "team": "New York Giants",
-    "abbr": "NYG",
-    "w": 8,
-    "l": 5,
-    "divisionLeader": true,
-    "tied": false,
-    "me": false,
-    "t": 1
-   },
-   {
-    "seed": 4,
     "team": "Carolina Panthers",
     "abbr": "CAR",
     "w": 9,
@@ -505,13 +494,24 @@
     "me": false
    },
    {
+    "seed": 4,
+    "team": "New York Giants",
+    "abbr": "NYG",
+    "w": 8,
+    "l": 6,
+    "divisionLeader": true,
+    "tied": false,
+    "me": false,
+    "t": 1
+   },
+   {
     "seed": 5,
     "team": "Detroit Lions",
     "abbr": "DET",
-    "w": 11,
+    "w": 12,
     "l": 3,
     "divisionLeader": false,
-    "tied": false,
+    "tied": true,
     "me": true
    },
    {
@@ -1024,9 +1024,8 @@
    "opp": "New York Giants",
    "home": true,
    "date": "Mon, Dec 28",
-   "time": "8:15 PM ET",
-   "startISO": "2026-12-29T01:15:00Z",
-   "next": true
+   "result": "W",
+   "score": "17-10"
   },
   {
    "wk": "17",
@@ -1034,7 +1033,8 @@
    "home": false,
    "date": "Sun, Jan 3",
    "time": "4:25 PM ET",
-   "startISO": "2027-01-03T21:25:00Z"
+   "startISO": "2027-01-03T21:25:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -1046,23 +1046,19 @@
   }
  ],
  "scouting": {
-  "title": "New York Giants",
+  "title": "Chicago Bears",
   "facts": [
    [
     "Game",
-    "Mon, Dec 28 · 8:15 PM ET · Ford Field"
+    "Sun, Jan 3 · 4:25 PM ET · Soldier Field"
    ],
    [
     "Record",
-    "8-5-1 · 1st in NFC East (leads by 1.5 games)"
-   ],
-   [
-    "Line",
-    "DET -7 · O/U 50.5 · NYG +287 · DET -359"
+    "12-3 · T-1st in NFC North"
    ],
    [
     "Last game",
-    "W 21-13 vs. Browns"
+    "W 21-19 vs. Packers"
    ],
    [
     "Streak",
@@ -1070,15 +1066,15 @@
    ],
    [
     "Offense",
-    "22.4 points per game (18th of 32)"
+    "27.1 points per game (7th of 32)"
    ],
    [
     "Defense",
-    "23.4 points allowed per game (20th of 32)"
+    "21.1 points allowed per game (10th of 32)"
    ],
    [
     "Injuries",
-    "Week 16: 4 ruled out (Jon Runyan, Darnell Mooney, Paulson Adebo…)"
+    "Week 17 report isn't in yet"
    ]
   ],
   "keys": [],
@@ -1088,36 +1084,36 @@
     "url": "https://github.com/nflverse/nflverse-data"
    },
    {
-    "name": "New York Giants official site",
-    "url": "https://www.giants.com"
+    "name": "Chicago Bears official site",
+    "url": "https://www.chicagobears.com"
    }
   ]
  },
  "teamStats": [
   {
-   "v": "28.6",
+   "v": "27.9",
    "k": "Points per game",
-   "rank": 4,
+   "rank": 5,
    "of": 32,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "401 points in 14 games"
+   "d": "418 points in 15 games"
   },
   {
-   "v": "22.8",
+   "v": "21.9",
    "k": "Points allowed per game",
-   "rank": 19,
+   "rank": 13,
    "of": 32,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "319 allowed"
+   "d": "329 allowed"
   },
   {
-   "v": "+82",
+   "v": "+89",
    "k": "Point differential",
-   "rank": 7,
+   "rank": 6,
    "of": 32,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   },
   {

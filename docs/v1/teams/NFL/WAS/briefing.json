@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T03:02:00Z",
- "updatedLabel": "Mon, Dec 28, 2026 · 10:02 PM ET",
+ "updated": "2026-12-29T04:32:00Z",
+ "updatedLabel": "Mon, Dec 28, 2026 · 11:32 PM ET",
  "team": {
   "abbr": "WAS",
   "name": "Washington Commanders",
@@ -11,7 +11,7 @@
  },
  "season": "2026",
  "record": "7-7-1",
- "divisionPlace": "2nd in NFC East (1.5 games back)",
+ "divisionPlace": "2nd in NFC East (1 game back)",
  "streak": "W1",
  "nextGame": {
   "week": "Week 17",
@@ -32,7 +32,7 @@
     {
      "tag": "new",
      "title": "Won 17-10 at Vikings",
-     "body": "The Commanders beat the Vikings 17-10 on the road in Week 16 (Sat, Dec 26). That puts them at 7-7-1, 2nd in NFC East (1.5 games back). Passing: Jayden Daniels 13/19, 218 yds, 1 TD. Rushing: Jacory Croskey-Merritt 23 car, 128 yds, 1 TD. Receiving: Antonio Williams 5 rec, 103 yds, 1 TD.",
+     "body": "The Commanders beat the Vikings 17-10 on the road in Week 16 (Sat, Dec 26). That puts them at 7-7-1, 2nd in NFC East (1 game back). Passing: Jayden Daniels 13/19, 218 yds, 1 TD. Rushing: Jacory Croskey-Merritt 23 car, 128 yds, 1 TD. Receiving: Antonio Williams 5 rec, 103 yds, 1 TD.",
      "sources": [
       {
        "name": "Pro Football Reference box score",
@@ -113,6 +113,19 @@
     {
      "tag": "",
      "kind": "link",
+     "title": "Commanders playoff picture: Giants loss cuts Washington NFC East deficit",
+     "body": "From Hogs Haven, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Hogs Haven",
+       "url": "https://www.hogshaven.com/washington-commanders-news/465264/commanders-playoff-picture-washington-nfc-east-standings-vikings-giants-lions"
+      }
+     ],
+     "published": "2026-12-29T04:22:31Z"
+    },
+    {
+     "tag": "",
+     "kind": "link",
      "title": "Who was the Player of the Game against the Vikings? – survey",
      "body": "From Hogs Haven, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
      "sources": [
@@ -148,19 +161,6 @@
       }
      ],
      "published": "2026-12-28T18:01:12Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Commanders vs. Vikings – Studs and Duds",
-     "body": "From Hogs Haven, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Hogs Haven",
-       "url": "https://www.hogshaven.com/washington-commanders-analysis/465006/commanders-minnesota-vikings-analysis-studs-duds-winners-losers-daronte-jones-antonio-williams-sonny-styles-croskey-merritt"
-      }
-     ],
-     "published": "2026-12-28T16:30:00Z"
     }
    ]
   }
@@ -302,7 +302,7 @@
    "team": "New York Giants",
    "abbr": "NYG",
    "w": 8,
-   "l": 5,
+   "l": 6,
    "me": false,
    "t": 1
   },
@@ -350,22 +350,11 @@
     "w": 12,
     "l": 3,
     "divisionLeader": true,
-    "tied": false,
+    "tied": true,
     "me": false
    },
    {
     "seed": 3,
-    "team": "New York Giants",
-    "abbr": "NYG",
-    "w": 8,
-    "l": 5,
-    "divisionLeader": true,
-    "tied": false,
-    "me": false,
-    "t": 1
-   },
-   {
-    "seed": 4,
     "team": "Carolina Panthers",
     "abbr": "CAR",
     "w": 9,
@@ -375,13 +364,24 @@
     "me": false
    },
    {
+    "seed": 4,
+    "team": "New York Giants",
+    "abbr": "NYG",
+    "w": 8,
+    "l": 6,
+    "divisionLeader": true,
+    "tied": false,
+    "me": false,
+    "t": 1
+   },
+   {
     "seed": 5,
     "team": "Detroit Lions",
     "abbr": "DET",
-    "w": 11,
+    "w": 12,
     "l": 3,
     "divisionLeader": false,
-    "tied": false,
+    "tied": true,
     "me": false
    },
    {
@@ -969,7 +969,7 @@
   {
    "v": "21.7",
    "k": "Points per game",
-   "rank": 21,
+   "rank": 20,
    "of": 32,
    "tie": false,
    "lowIsGood": false,
@@ -978,7 +978,7 @@
   {
    "v": "22.5",
    "k": "Points allowed per game",
-   "rank": 16,
+   "rank": 17,
    "of": 32,
    "tie": false,
    "lowIsGood": true,
