@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T00:47:16Z",
- "updatedLabel": "Mon, Dec 28, 2026 · 7:47 PM ET",
+ "updated": "2026-12-29T10:46:30Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 5:46 AM ET",
  "team": {
   "abbr": "BOS",
   "name": "Boston Celtics",
@@ -10,16 +10,16 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "24-8",
+ "record": "25-8",
  "divisionPlace": "1st in the Eastern Conference",
- "streak": "W12",
+ "streak": "W13",
  "nextGame": {
-  "week": "Game 33",
-  "opponent": "Cavaliers",
-  "opponentRecord": "15-17",
-  "home": true,
-  "kickoffISO": "2026-12-29T01:00:00Z",
-  "dateLabel": "Mon, Dec 28",
+  "week": "Game 34",
+  "opponent": "Bulls",
+  "opponentRecord": "13-18",
+  "home": false,
+  "kickoffISO": "2026-12-31T01:00:00Z",
+  "dateLabel": "Wed, Dec 30",
   "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 131-85 vs. Heat",
-     "body": "The Celtics beat the Heat 131-85 at home (Fri, Dec 25). They are 24-8, 1st in the Eastern Conference.",
+     "tag": "new",
+     "title": "Won 134-120 vs. Cavaliers",
+     "body": "The Celtics beat the Cavaliers 134-120 at home (Mon, Dec 28). They are 25-8, 1st in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Cavaliers",
-     "body": "Game 33: vs. the Cavaliers (15-17), Mon, Dec 28 at 8:00 PM ET.",
+     "title": "Up next: at Bulls",
+     "body": "Game 34: at the Bulls (13-18), Wed, Dec 30 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,32 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Neemias Queta shines in Celtics win over Cavaliers",
+     "body": "From CelticsBlog, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "CelticsBlog",
+       "url": "https://www.celticsblog.com/boston-celtics-news/153368/neemias-queta-shines-in-celtics-win-over-cavaliers"
+      }
+     ],
+     "published": "2026-12-29T10:00:00Z"
+    },
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Pritchard’s 28 points lead Celtics over Cavaliers, 134-120",
+     "body": "From CelticsBlog, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "CelticsBlog",
+       "url": "https://www.celticsblog.com/celtics-scores-results/153353/pritchards-28-points-lead-celtics-over-cavaliers-134-120"
+      }
+     ],
+     "published": "2026-12-29T03:48:08Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -80,32 +106,6 @@
       }
      ],
      "published": "2026-12-28T20:06:37Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Celtics still see greater potential as win streak continues",
-     "body": "From CelticsBlog, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "CelticsBlog",
-       "url": "https://www.celticsblog.com/boston-celtics-news/153306/celtics-still-see-greater-potential-as-win-streak-continues"
-      }
-     ],
-     "published": "2026-12-28T09:57:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Celtics, Cavs both get good injury news ahead of match-up",
-     "body": "From CelticsBlog, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "CelticsBlog",
-       "url": "https://www.celticsblog.com/boston-celtics-news/153296/celtics-cavaliers-schedule"
-      }
-     ],
-     "published": "2026-12-28T00:20:22Z"
     }
    ]
   }
@@ -116,7 +116,7 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 24,
+   "w": 25,
    "l": 8,
    "me": true
   },
@@ -166,7 +166,7 @@
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
    "w": 15,
-   "l": 17,
+   "l": 18,
    "me": false
   },
   {
@@ -193,7 +193,7 @@
   {
    "team": "Toronto Raptors",
    "abbr": "TOR",
-   "w": 12,
+   "w": 13,
    "l": 19,
    "me": false
   },
@@ -547,9 +547,8 @@
    "label": "Gm 33",
    "labelSpoken": "Game 33",
    "date": "Mon, Dec 28",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-29T01:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "134-120"
   },
   {
    "wk": "34",
@@ -559,7 +558,8 @@
    "labelSpoken": "Game 34",
    "date": "Wed, Dec 30",
    "time": "8:00 PM ET",
-   "startISO": "2026-12-31T01:00:00Z"
+   "startISO": "2026-12-31T01:00:00Z",
+   "next": true
   },
   {
    "wk": "35",
@@ -1053,31 +1053,31 @@
   }
  ],
  "scouting": {
-  "title": "Cleveland Cavaliers",
+  "title": "Chicago Bulls",
   "facts": [
    [
     "Game",
-    "Mon, Dec 28 · 8:00 PM ET"
+    "Wed, Dec 30 · 8:00 PM ET"
    ],
    [
     "Record",
-    "15-17 · 8th in the Eastern Conference"
+    "13-18 · T-10th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 123-104 vs. Wizards"
+    "L 106-115 vs. Pistons"
    ],
    [
     "Streak",
-    "W4"
+    "L1"
    ],
    [
     "Offense",
-    "115.6 points per game (5th of 30)"
+    "115.5 points per game (6th of 30)"
    ],
    [
     "Defense",
-    "116.4 points allowed per game (24th of 30)"
+    "118.7 points allowed per game (28th of 30)"
    ]
   ],
   "keys": [],
@@ -1090,25 +1090,25 @@
  },
  "teamStats": [
   {
-   "v": "113.5",
+   "v": "114.2",
    "k": "Points per game",
    "rank": 11,
    "of": 30,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "3633 points in 32 games"
+   "d": "3767 points in 33 games"
   },
   {
-   "v": "103.2",
+   "v": "103.8",
    "k": "Points allowed per game",
    "rank": 1,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3304 allowed"
+   "d": "3424 allowed"
   },
   {
-   "v": "+329",
+   "v": "+343",
    "k": "Point differential",
    "rank": 2,
    "of": 30,

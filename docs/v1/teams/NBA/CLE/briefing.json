@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T00:47:16Z",
- "updatedLabel": "Mon, Dec 28, 2026 · 7:47 PM ET",
+ "updated": "2026-12-29T10:46:30Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 5:46 AM ET",
  "team": {
   "abbr": "CLE",
   "name": "Cleveland Cavaliers",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "15-17",
+ "record": "15-18",
  "divisionPlace": "8th in the Eastern Conference",
- "streak": "W4",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 33",
-  "opponent": "Celtics",
-  "opponentRecord": "24-8",
-  "home": false,
-  "kickoffISO": "2026-12-29T01:00:00Z",
-  "dateLabel": "Mon, Dec 28",
-  "timeLabel": "8:00 PM ET",
+  "week": "Game 34",
+  "opponent": "Clippers",
+  "opponentRecord": "6-25",
+  "home": true,
+  "kickoffISO": "2026-12-31T20:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "3:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 123-104 vs. Wizards",
-     "body": "The Cavaliers beat the Wizards 123-104 at home (Sun, Dec 27). They are 15-17, 8th in the Eastern Conference.",
+     "title": "Lost 134-120 at Celtics",
+     "body": "The Cavaliers lost to the Celtics 134-120 on the road (Mon, Dec 28). They are 15-18, 8th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Celtics",
-     "body": "Game 33: at the Celtics (24-8), Mon, Dec 28 at 8:00 PM ET.",
+     "title": "Up next: vs. Clippers",
+     "body": "Game 34: vs. the Clippers (6-25), Thu, Dec 31 at 3:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Cavs at Celtics game thread",
+     "body": "From Fear The Sword, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Fear The Sword",
+       "url": "https://www.fearthesword.com/cavs-game-previews/55418/cavs-at-celtics-game-thread"
+      }
+     ],
+     "published": "2026-12-29T01:00:00Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-28T01:22:21Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Cavs aren’t worried about a ‘rookie wall’ for Meleek Thomas",
-     "body": "From Fear The Sword, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Fear The Sword",
-       "url": "https://www.fearthesword.com/cavs-analysis/55933/cavs-arent-worried-about-a-rookie-wall-for-meleek-thomas"
-      }
-     ],
-     "published": "2026-12-27T23:30:28Z"
     }
    ]
   }
@@ -116,7 +116,7 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 24,
+   "w": 25,
    "l": 8,
    "me": false
   },
@@ -166,7 +166,7 @@
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
    "w": 15,
-   "l": 17,
+   "l": 18,
    "me": true
   },
   {
@@ -193,7 +193,7 @@
   {
    "team": "Toronto Raptors",
    "abbr": "TOR",
-   "w": 12,
+   "w": 13,
    "l": 19,
    "me": false
   },
@@ -547,9 +547,8 @@
    "label": "Gm 33",
    "labelSpoken": "Game 33",
    "date": "Mon, Dec 28",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-29T01:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "120-134"
   },
   {
    "wk": "34",
@@ -559,7 +558,8 @@
    "labelSpoken": "Game 34",
    "date": "Thu, Dec 31",
    "time": "3:00 PM ET",
-   "startISO": "2026-12-31T20:00:00Z"
+   "startISO": "2026-12-31T20:00:00Z",
+   "next": true
   },
   {
    "wk": "35",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "Boston Celtics",
+  "title": "LA Clippers",
   "facts": [
    [
     "Game",
-    "Mon, Dec 28 · 8:00 PM ET"
+    "Thu, Dec 31 · 3:00 PM ET"
    ],
    [
     "Record",
-    "24-8 · 1st in the Eastern Conference"
+    "6-25 · 14th in the Western Conference"
    ],
    [
     "Last game",
-    "W 131-85 vs. Heat"
+    "L 117-119 vs. 76ers"
    ],
    [
     "Streak",
-    "W12"
+    "L2"
    ],
    [
     "Offense",
-    "113.5 points per game (11th of 30)"
+    "108.4 points per game (28th of 30)"
    ],
    [
     "Defense",
-    "103.2 points allowed per game (1st of 30)"
+    "116.1 points allowed per game (23rd of 30)"
    ]
   ],
   "keys": [],
@@ -1080,27 +1080,27 @@
  },
  "teamStats": [
   {
-   "v": "115.6",
+   "v": "115.7",
    "k": "Points per game",
    "rank": 5,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3698 points in 32 games"
+   "d": "3818 points in 33 games"
   },
   {
-   "v": "116.4",
+   "v": "117.0",
    "k": "Points allowed per game",
    "rank": 24,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3726 allowed"
+   "d": "3860 allowed"
   },
   {
-   "v": "-28",
+   "v": "-42",
    "k": "Point differential",
-   "rank": 18,
+   "rank": 20,
    "of": 30,
    "tie": false,
    "lowIsGood": false

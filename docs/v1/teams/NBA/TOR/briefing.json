@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T00:47:16Z",
- "updatedLabel": "Mon, Dec 28, 2026 · 7:47 PM ET",
+ "updated": "2026-12-29T10:46:30Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 5:46 AM ET",
  "team": {
   "abbr": "TOR",
   "name": "Toronto Raptors",
@@ -10,16 +10,16 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "12-19",
+ "record": "13-19",
  "divisionPlace": "12th in the Eastern Conference",
- "streak": "L3",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 32",
-  "opponent": "Pelicans",
-  "opponentRecord": "8-25",
+  "week": "Game 33",
+  "opponent": "Wizards",
+  "opponentRecord": "12-21",
   "home": true,
-  "kickoffISO": "2026-12-29T00:30:00Z",
-  "dateLabel": "Mon, Dec 28",
+  "kickoffISO": "2026-12-31T00:30:00Z",
+  "dateLabel": "Wed, Dec 30",
   "timeLabel": "7:30 PM ET",
   "venue": null,
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 94-84 at Magic",
-     "body": "The Raptors lost to the Magic 94-84 on the road (Sat, Dec 26). They are 12-19, 12th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Won 108-95 vs. Pelicans",
+     "body": "The Raptors beat the Pelicans 108-95 at home (Mon, Dec 28). They are 13-19, 12th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Pelicans",
-     "body": "Game 32: vs. the Pelicans (8-25), Mon, Dec 28 at 7:30 PM ET.",
+     "title": "Up next: vs. Wizards",
+     "body": "Game 33: vs. the Wizards (12-21), Wed, Dec 30 at 7:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,32 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "RJ Barrett: I was definitely pressing a little bit",
+     "body": "From Raptors HQ, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Raptors HQ",
+       "url": "https://www.raptorshq.com/raptors-news/53930/rj-barrett-i-was-definitely-pressing-a-little-bit"
+      }
+     ],
+     "published": "2026-12-29T03:49:00Z"
+    },
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "We the Others: A look at role players in Raptors 108-95 win over Pelicans",
+     "body": "From Raptors HQ, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Raptors HQ",
+       "url": "https://www.raptorshq.com/raptors-scores-results/53903/we-the-others-a-look-at-role-players-in-raptors-108-95-win-over-pelicans"
+      }
+     ],
+     "published": "2026-12-29T03:38:34Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -80,32 +106,6 @@
       }
      ],
      "published": "2026-12-28T12:49:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Offensive woes continue for Raptors who drop third straight",
-     "body": "From Raptors HQ, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Raptors HQ",
-       "url": "https://www.raptorshq.com/raptors-scores-results/53864/offensive-woes-continue-for-raptors-who-drop-third-straight"
-      }
-     ],
-     "published": "2026-12-27T02:44:14Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Raptors looking for bounceback in Orlando",
-     "body": "From Raptors HQ, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Raptors HQ",
-       "url": "https://www.raptorshq.com/raptors-schedule/53860/raptors-looking-for-bounceback-in-orlando"
-      }
-     ],
-     "published": "2026-12-26T15:55:25Z"
     }
    ]
   }
@@ -116,7 +116,7 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 24,
+   "w": 25,
    "l": 8,
    "me": false
   },
@@ -166,7 +166,7 @@
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
    "w": 15,
-   "l": 17,
+   "l": 18,
    "me": false
   },
   {
@@ -193,7 +193,7 @@
   {
    "team": "Toronto Raptors",
    "abbr": "TOR",
-   "w": 12,
+   "w": 13,
    "l": 19,
    "me": true
   },
@@ -537,9 +537,8 @@
    "label": "Gm 32",
    "labelSpoken": "Game 32",
    "date": "Mon, Dec 28",
-   "time": "7:30 PM ET",
-   "startISO": "2026-12-29T00:30:00Z",
-   "next": true
+   "result": "W",
+   "score": "108-95"
   },
   {
    "wk": "33",
@@ -549,7 +548,8 @@
    "labelSpoken": "Game 33",
    "date": "Wed, Dec 30",
    "time": "7:30 PM ET",
-   "startISO": "2026-12-31T00:30:00Z"
+   "startISO": "2026-12-31T00:30:00Z",
+   "next": true
   },
   {
    "wk": "34",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "New Orleans Pelicans",
+  "title": "Washington Wizards",
   "facts": [
    [
     "Game",
-    "Mon, Dec 28 · 7:30 PM ET"
+    "Wed, Dec 30 · 7:30 PM ET"
    ],
    [
     "Record",
-    "8-25 · 13th in the Western Conference"
+    "12-21 · 14th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 110-113 at Nets"
+    "L 104-123 at Cavaliers"
    ],
    [
     "Streak",
-    "L7"
+    "L1"
    ],
    [
     "Offense",
-    "112.3 points per game (17th of 30)"
+    "109.2 points per game (25th of 30)"
    ],
    [
     "Defense",
-    "118.5 points allowed per game (27th of 30)"
+    "115.2 points allowed per game (22nd of 30)"
    ]
   ],
   "keys": [],
@@ -1080,27 +1080,27 @@
  },
  "teamStats": [
   {
-   "v": "110.4",
+   "v": "110.3",
    "k": "Points per game",
    "rank": 22,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3423 points in 31 games"
+   "d": "3531 points in 32 games"
   },
   {
-   "v": "111.8",
+   "v": "111.3",
    "k": "Points allowed per game",
-   "rank": 13,
+   "rank": 12,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3466 allowed"
+   "d": "3561 allowed"
   },
   {
-   "v": "-43",
+   "v": "-30",
    "k": "Point differential",
-   "rank": 20,
+   "rank": 18,
    "of": 30,
    "tie": false,
    "lowIsGood": false
