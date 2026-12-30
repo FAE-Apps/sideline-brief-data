@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:42:24Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:42 PM ET",
+ "updated": "2026-12-30T11:54:54Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 6:54 AM ET",
  "team": {
   "abbr": "WAS",
   "name": "Washington Commanders",
@@ -23,7 +23,7 @@
   "timeLabel": "4:30 PM ET",
   "venue": "EverBank Stadium",
   "line": "JAX -6.5 · O/U 43.5",
-  "moneyline": "WAS +239 · JAX -292"
+  "moneyline": "WAS +239 · JAX -293"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "3 OUT",
-     "title": "Week 16 injury report",
-     "body": "3 out and 1 questionable or doubtful on the Week 16 report. 12 on injured reserve.",
+     "tag": "",
+     "tagText": "Practice",
+     "title": "Week 17 practice report",
+     "body": "In practice, 5 didn't take part and 7 were limited. Game statuses aren't out yet. 13 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -113,6 +113,19 @@
     {
      "tag": "",
      "kind": "link",
+     "title": "The job’s not finished for Jayden Daniels & Commanders – All aTwitter",
+     "body": "From Hogs Haven, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Hogs Haven",
+       "url": "https://www.hogshaven.com/washington-commanders-discussion/465511/the-jobs-not-finished-for-jayden-daniels-commanders-all-atwitter"
+      }
+     ],
+     "published": "2026-12-30T05:00:00Z"
+    },
+    {
+     "tag": "",
+     "kind": "link",
      "title": "Commanders vs. Jaguars Tuesday injury report: Veteran WR didn’t practice",
      "body": "From Hogs Haven, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
      "sources": [
@@ -148,56 +161,11 @@
       }
      ],
      "published": "2026-12-29T18:16:05Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Dan Quinn optimistic about Treylon Burks, “There’s a reason we didn’t put him on IR”",
-     "body": "From Hogs Haven, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Hogs Haven",
-       "url": "https://www.hogshaven.com/pressers/465418/dan-quinn-optimistic-about-treylon-burks-theres-a-reason-we-didnt-put-him-on-ir"
-      }
-     ],
-     "published": "2026-12-29T17:36:38Z"
     }
    ]
   }
  ],
  "injuries": [
-  {
-   "player": "Charles Omenihu",
-   "pos": "DE",
-   "injury": "Calf",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 16 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Quan Martin",
-   "pos": "S",
-   "injury": "Groin",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 16 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Treylon Burks",
-   "pos": "WR",
-   "injury": "Quadricep",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 16 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Frankie Luvu",
-   "pos": "LB",
-   "injury": "Ankle",
-   "status": "Questionable",
-   "cls": "q",
-   "note": "Week 16 report · practice: Limited Participation in Practice"
-  },
   {
    "player": "Ale Kaho",
    "pos": "LB",
@@ -208,6 +176,14 @@
   },
   {
    "player": "Daron Payne",
+   "pos": "DL",
+   "injury": "Foot",
+   "status": "IR",
+   "cls": "ir",
+   "note": "Injured reserve"
+  },
+  {
+   "player": "Deatrich Wise",
    "pos": "DL",
    "injury": "Foot",
    "status": "IR",
@@ -295,8 +271,99 @@
    "note": "Injured reserve"
   }
  ],
- "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse). The Week 17 report isn't in yet.",
- "practiceReport": [],
+ "injuryNote": "Out, doubtful and questionable are from the official Week 17 injury report and injured reserve from team rosters (via nflverse). Game statuses aren't out yet, so practice participation is listed separately.",
+ "practiceReport": [
+  {
+   "player": "Charles Omenihu",
+   "pos": "DE",
+   "injury": "Calf",
+   "status": "DNP"
+  },
+  {
+   "player": "Percy Butler",
+   "pos": "S",
+   "injury": "Hamstring",
+   "status": "DNP"
+  },
+  {
+   "player": "Quan Martin",
+   "pos": "S",
+   "injury": "Groin",
+   "status": "DNP"
+  },
+  {
+   "player": "Stefon Diggs",
+   "pos": "WR",
+   "injury": "Illness",
+   "status": "DNP"
+  },
+  {
+   "player": "Treylon Burks",
+   "pos": "WR",
+   "injury": "Quadricep",
+   "status": "DNP"
+  },
+  {
+   "player": "Amik Robertson",
+   "pos": "CB",
+   "injury": "Ankle",
+   "status": "Limited"
+  },
+  {
+   "player": "Austin Keys",
+   "pos": "LB",
+   "injury": "Neck",
+   "status": "Limited"
+  },
+  {
+   "player": "Brandon Coleman",
+   "pos": "T",
+   "injury": "Knee",
+   "status": "Limited"
+  },
+  {
+   "player": "K'Lavon Chaisson",
+   "pos": "LB",
+   "injury": "Knee",
+   "status": "Limited"
+  },
+  {
+   "player": "Lucas Patrick",
+   "pos": "C",
+   "injury": "Elbow",
+   "status": "Limited"
+  },
+  {
+   "player": "Sam Cosmi",
+   "pos": "G",
+   "injury": "Knee",
+   "status": "Limited"
+  },
+  {
+   "player": "Tim Settle",
+   "pos": "DT",
+   "injury": "Knee",
+   "status": "Limited"
+  },
+  {
+   "player": "Frankie Luvu",
+   "pos": "LB",
+   "injury": "Hand",
+   "status": "Full"
+  },
+  {
+   "player": "Jayden Daniels",
+   "pos": "QB",
+   "injury": "Elbow",
+   "status": "Full"
+  },
+  {
+   "player": "Jordan Magee",
+   "pos": "LB",
+   "injury": "Ankle",
+   "status": "Full"
+  }
+ ],
  "standings": [
   {
    "team": "New York Giants",
@@ -499,7 +566,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Tue, Dec 29",
+  "updatedLabel": "As of Wed, Dec 30",
   "rows": [
    {
     "group": "Offense",
@@ -601,7 +668,7 @@
      "Charles Omenihu"
     ],
     "backups": [
-     "Jer'Zhan Newton"
+     "Daniel Ekuale"
     ]
    },
    {
@@ -618,10 +685,10 @@
     "group": "Defense",
     "pos": "RDE",
     "starters": [
-     "Shy Tuttle"
+     "Jer'Zhan Newton"
     ],
     "backups": [
-     "Deatrich Wise Jr."
+     "Shy Tuttle"
     ]
    },
    {
@@ -930,7 +997,7 @@
    ],
    [
     "Line",
-    "JAX -6.5 · O/U 43.5 · WAS +239 · JAX -292"
+    "JAX -6.5 · O/U 43.5 · WAS +239 · JAX -293"
    ],
    [
     "Last game",
@@ -950,7 +1017,7 @@
    ],
    [
     "Injuries",
-    "Week 17 report isn't in yet"
+    "Week 17: game statuses pending"
    ]
   ],
   "keys": [],
