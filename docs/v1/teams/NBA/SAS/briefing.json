@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T10:35:20Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 5:35 AM ET",
  "team": {
   "abbr": "SAS",
   "name": "San Antonio Spurs",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "28-7",
+ "record": "29-7",
  "divisionPlace": "1st in the Western Conference",
- "streak": "W5",
+ "streak": "W6",
  "nextGame": {
-  "week": "Game 36",
-  "opponent": "Grizzlies",
-  "opponentRecord": "22-12",
+  "week": "Game 37",
+  "opponent": "Hornets",
+  "opponentRecord": "14-18",
   "home": false,
-  "kickoffISO": "2026-12-30T01:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2026-12-31T18:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "1:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 132-96 vs. Hawks",
-     "body": "The Spurs beat the Hawks 132-96 at home (Sun, Dec 27). They are 28-7, 1st in the Western Conference.",
+     "tag": "new",
+     "title": "Won 123-104 at Grizzlies",
+     "body": "The Spurs beat the Grizzlies 123-104 on the road (Tue, Dec 29). They are 29-7, 1st in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Grizzlies",
-     "body": "Game 36: at the Grizzlies (22-12), Tue, Dec 29 at 8:00 PM ET.",
+     "title": "Up next: at Hornets",
+     "body": "Game 37: at the Hornets (14-18), Thu, Dec 31 at 1:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,32 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "San Antonio puts on a clinic in win over Memphis",
+     "body": "From Pounding The Rock, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Pounding The Rock",
+       "url": "https://www.poundingtherock.com/game-recaps/112957/san-antonio-puts-on-a-clinic-in-win-over-memphis"
+      }
+     ],
+     "published": "2026-12-30T04:45:00Z"
+    },
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "San Antonio at Memphis, Final Score: Spurs dominate first half to put away Grizzlies, 123-104",
+     "body": "From Pounding The Rock, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Pounding The Rock",
+       "url": "https://www.poundingtherock.com/game-recaps/112956/san-antonio-at-memphis-final-score-spurs-dominate-first-half-to-put-away-grizzlies-123-104"
+      }
+     ],
+     "published": "2026-12-30T03:32:08Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -80,32 +106,6 @@
       }
      ],
      "published": "2026-12-29T22:26:12Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Open Thread: Victor Wembanyama passes Ron Harper, Sr. in all-time blocks",
-     "body": "From Pounding The Rock, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Pounding The Rock",
-       "url": "https://www.poundingtherock.com/spurs-discussion-threads/112179/open-thread-victor-wembanyama-passes-ron-harper-sr-in-all-time-blocks"
-      }
-     ],
-     "published": "2026-12-29T12:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Game Preview: San Antonio Spurs at Memphis Grizzlies",
-     "body": "From Pounding The Rock, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Pounding The Rock",
-       "url": "https://www.poundingtherock.com/spurs-game-previews/112937/game-preview-san-antonio-spurs-at-memphis-grizzlies"
-      }
-     ],
-     "published": "2026-12-29T08:05:00Z"
     }
    ]
   }
@@ -116,14 +116,14 @@
   {
    "team": "San Antonio Spurs",
    "abbr": "SAS",
-   "w": 28,
+   "w": 29,
    "l": 7,
    "me": true
   },
   {
    "team": "Los Angeles Lakers",
    "abbr": "LAL",
-   "w": 24,
+   "w": 25,
    "l": 8,
    "me": false
   },
@@ -131,14 +131,7 @@
    "team": "Houston Rockets",
    "abbr": "HOU",
    "w": 22,
-   "l": 9,
-   "me": false
-  },
-  {
-   "team": "Memphis Grizzlies",
-   "abbr": "MEM",
-   "w": 22,
-   "l": 12,
+   "l": 10,
    "me": false
   },
   {
@@ -151,8 +144,15 @@
   {
    "team": "Dallas Mavericks",
    "abbr": "DAL",
-   "w": 19,
+   "w": 20,
    "l": 11,
+   "me": false
+  },
+  {
+   "team": "Memphis Grizzlies",
+   "abbr": "MEM",
+   "w": 22,
+   "l": 13,
    "me": false
   },
   {
@@ -165,14 +165,14 @@
   {
    "team": "Oklahoma City Thunder",
    "abbr": "OKC",
-   "w": 18,
+   "w": 19,
    "l": 14,
    "me": false
   },
   {
    "team": "Portland Trail Blazers",
    "abbr": "POR",
-   "w": 17,
+   "w": 18,
    "l": 15,
    "me": false
   },
@@ -215,7 +215,7 @@
    "team": "Sacramento Kings",
    "abbr": "SAC",
    "w": 4,
-   "l": 26,
+   "l": 27,
    "me": false
   }
  ],
@@ -577,9 +577,8 @@
    "label": "Gm 36",
    "labelSpoken": "Game 36",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-30T01:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "123-104"
   },
   {
    "wk": "37",
@@ -589,7 +588,8 @@
    "labelSpoken": "Game 37",
    "date": "Thu, Dec 31",
    "time": "1:00 PM ET",
-   "startISO": "2026-12-31T18:00:00Z"
+   "startISO": "2026-12-31T18:00:00Z",
+   "next": true
   },
   {
    "wk": "38",
@@ -1053,31 +1053,31 @@
   }
  ],
  "scouting": {
-  "title": "Memphis Grizzlies",
+  "title": "Charlotte Hornets",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 8:00 PM ET"
+    "Thu, Dec 31 · 1:00 PM ET"
    ],
    [
     "Record",
-    "22-12 · T-4th in the Western Conference"
+    "14-18 · 10th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 98-110 at Lakers"
+    "W 102-79 vs. Magic"
    ],
    [
     "Streak",
-    "L1"
+    "W5"
    ],
    [
     "Offense",
-    "115.2 points per game (7th of 30)"
+    "105.7 points per game (30th of 30)"
    ],
    [
     "Defense",
-    "108.5 points allowed per game (8th of 30)"
+    "108.1 points allowed per game (6th of 30)"
    ]
   ],
   "keys": [],
@@ -1090,13 +1090,13 @@
  },
  "teamStats": [
   {
-   "v": "114.5",
+   "v": "114.7",
    "k": "Points per game",
    "rank": 9,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "4007 points in 35 games"
+   "d": "4130 points in 36 games"
   },
   {
    "v": "104.6",
@@ -1105,10 +1105,10 @@
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3662 allowed"
+   "d": "3766 allowed"
   },
   {
-   "v": "+345",
+   "v": "+364",
    "k": "Point differential",
    "rank": 1,
    "of": 30,

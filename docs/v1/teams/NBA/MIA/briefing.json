@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T10:35:20Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 5:35 AM ET",
  "team": {
   "abbr": "MIA",
   "name": "Miami Heat",
@@ -10,16 +10,16 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "20-12",
+ "record": "20-13",
  "divisionPlace": "3rd in the Eastern Conference",
- "streak": "L3",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 33",
-  "opponent": "Mavericks",
-  "opponentRecord": "19-11",
+  "week": "Game 34",
+  "opponent": "Thunder",
+  "opponentRecord": "19-14",
   "home": false,
-  "kickoffISO": "2026-12-30T01:00:00Z",
-  "dateLabel": "Tue, Dec 29",
+  "kickoffISO": "2027-01-01T01:00:00Z",
+  "dateLabel": "Thu, Dec 31",
   "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 129-123 vs. Hornets",
-     "body": "The Heat lost to the Hornets 129-123 at home (Sun, Dec 27). They are 20-12, 3rd in the Eastern Conference.",
+     "tag": "new",
+     "title": "Lost 115-99 at Mavericks",
+     "body": "The Heat lost to the Mavericks 115-99 on the road (Tue, Dec 29). They are 20-13, 3rd in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Mavericks",
-     "body": "Game 33: at the Mavericks (19-11), Tue, Dec 29 at 8:00 PM ET.",
+     "title": "Up next: at Thunder",
+     "body": "Game 34: at the Thunder (19-14), Thu, Dec 31 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -66,7 +66,7 @@
   {
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
-   "w": 21,
+   "w": 22,
    "l": 11,
    "me": false
   },
@@ -74,7 +74,7 @@
    "team": "Miami Heat",
    "abbr": "MIA",
    "w": 20,
-   "l": 12,
+   "l": 13,
    "me": true
   },
   {
@@ -144,7 +144,7 @@
    "team": "Brooklyn Nets",
    "abbr": "BKN",
    "w": 12,
-   "l": 20,
+   "l": 21,
    "me": false
   },
   {
@@ -158,7 +158,7 @@
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 28,
+   "l": 29,
    "me": false
   }
  ],
@@ -490,9 +490,8 @@
    "label": "Gm 33",
    "labelSpoken": "Game 33",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-30T01:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "99-115"
   },
   {
    "wk": "34",
@@ -502,7 +501,8 @@
    "labelSpoken": "Game 34",
    "date": "Thu, Dec 31",
    "time": "8:00 PM ET",
-   "startISO": "2027-01-01T01:00:00Z"
+   "startISO": "2027-01-01T01:00:00Z",
+   "next": true
   },
   {
    "wk": "35",
@@ -986,19 +986,19 @@
   }
  ],
  "scouting": {
-  "title": "Dallas Mavericks",
+  "title": "Oklahoma City Thunder",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 8:00 PM ET"
+    "Thu, Dec 31 · 8:00 PM ET"
    ],
    [
     "Record",
-    "19-11 · 6th in the Western Conference"
+    "19-14 · 8th in the Western Conference"
    ],
    [
     "Last game",
-    "W 117-109 vs. Suns"
+    "W 116-104 vs. Bucks"
    ],
    [
     "Streak",
@@ -1006,11 +1006,11 @@
    ],
    [
     "Offense",
-    "114.4 points per game (10th of 30)"
+    "113.5 points per game (13th of 30)"
    ],
    [
     "Defense",
-    "111.8 points allowed per game (13th of 30)"
+    "110.2 points allowed per game (10th of 30)"
    ]
   ],
   "keys": [],
@@ -1023,27 +1023,27 @@
  },
  "teamStats": [
   {
-   "v": "117.6",
+   "v": "117.0",
    "k": "Points per game",
    "rank": 2,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3763 points in 32 games"
+   "d": "3862 points in 33 games"
   },
   {
-   "v": "117.6",
+   "v": "117.5",
    "k": "Points allowed per game",
    "rank": 26,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3763 allowed"
+   "d": "3878 allowed"
   },
   {
-   "v": "+0",
+   "v": "-16",
    "k": "Point differential",
-   "rank": 16,
+   "rank": 17,
    "of": 30,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T10:35:20Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 5:35 AM ET",
  "team": {
   "abbr": "MEM",
   "name": "Memphis Grizzlies",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "22-12",
- "divisionPlace": "T-4th in the Western Conference",
- "streak": "L1",
+ "record": "22-13",
+ "divisionPlace": "6th in the Western Conference",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 35",
-  "opponent": "Spurs",
-  "opponentRecord": "28-7",
-  "home": true,
-  "kickoffISO": "2026-12-30T01:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "8:00 PM ET",
+  "week": "Game 36",
+  "opponent": "Magic",
+  "opponentRecord": "17-15",
+  "home": false,
+  "kickoffISO": "2027-01-03T23:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "6:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 110-98 at Lakers",
-     "body": "The Grizzlies lost to the Lakers 110-98 on the road (Sun, Dec 27). They are 22-12, T-4th in the Western Conference.",
+     "tag": "new",
+     "title": "Lost 123-104 vs. Spurs",
+     "body": "The Grizzlies lost to the Spurs 123-104 at home (Tue, Dec 29). They are 22-13, 6th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Spurs",
-     "body": "Game 35: vs. the Spurs (28-7), Tue, Dec 29 at 8:00 PM ET.",
+     "title": "Up next: at Magic",
+     "body": "Game 36: at the Magic (17-15), Sun, Jan 3 at 6:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -59,14 +59,14 @@
   {
    "team": "San Antonio Spurs",
    "abbr": "SAS",
-   "w": 28,
+   "w": 29,
    "l": 7,
    "me": false
   },
   {
    "team": "Los Angeles Lakers",
    "abbr": "LAL",
-   "w": 24,
+   "w": 25,
    "l": 8,
    "me": false
   },
@@ -74,15 +74,8 @@
    "team": "Houston Rockets",
    "abbr": "HOU",
    "w": 22,
-   "l": 9,
+   "l": 10,
    "me": false
-  },
-  {
-   "team": "Memphis Grizzlies",
-   "abbr": "MEM",
-   "w": 22,
-   "l": 12,
-   "me": true
   },
   {
    "team": "Minnesota Timberwolves",
@@ -94,9 +87,16 @@
   {
    "team": "Dallas Mavericks",
    "abbr": "DAL",
-   "w": 19,
+   "w": 20,
    "l": 11,
    "me": false
+  },
+  {
+   "team": "Memphis Grizzlies",
+   "abbr": "MEM",
+   "w": 22,
+   "l": 13,
+   "me": true
   },
   {
    "team": "Denver Nuggets",
@@ -108,14 +108,14 @@
   {
    "team": "Oklahoma City Thunder",
    "abbr": "OKC",
-   "w": 18,
+   "w": 19,
    "l": 14,
    "me": false
   },
   {
    "team": "Portland Trail Blazers",
    "abbr": "POR",
-   "w": 17,
+   "w": 18,
    "l": 15,
    "me": false
   },
@@ -158,7 +158,7 @@
    "team": "Sacramento Kings",
    "abbr": "SAC",
    "w": 4,
-   "l": 26,
+   "l": 27,
    "me": false
   }
  ],
@@ -510,9 +510,8 @@
    "label": "Gm 35",
    "labelSpoken": "Game 35",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-30T01:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "104-123"
   },
   {
    "wk": "36",
@@ -522,7 +521,8 @@
    "labelSpoken": "Game 36",
    "date": "Sun, Jan 3",
    "time": "6:00 PM ET",
-   "startISO": "2027-01-03T23:00:00Z"
+   "startISO": "2027-01-03T23:00:00Z",
+   "next": true
   },
   {
    "wk": "37",
@@ -986,31 +986,31 @@
   }
  ],
  "scouting": {
-  "title": "San Antonio Spurs",
+  "title": "Orlando Magic",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 8:00 PM ET"
+    "Sun, Jan 3 · 6:00 PM ET"
    ],
    [
     "Record",
-    "28-7 · 1st in the Western Conference"
+    "17-15 · 6th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 132-96 vs. Hawks"
+    "L 79-102 at Hornets"
    ],
    [
     "Streak",
-    "W5"
+    "L1"
    ],
    [
     "Offense",
-    "114.5 points per game (9th of 30)"
+    "108.2 points per game (28th of 30)"
    ],
    [
     "Defense",
-    "104.6 points allowed per game (2nd of 30)"
+    "107.7 points allowed per game (4th of 30)"
    ]
   ],
   "keys": [],
@@ -1023,27 +1023,27 @@
  },
  "teamStats": [
   {
-   "v": "115.2",
+   "v": "114.9",
    "k": "Points per game",
-   "rank": 7,
+   "rank": 8,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3916 points in 34 games"
+   "d": "4020 points in 35 games"
   },
   {
-   "v": "108.5",
+   "v": "108.9",
    "k": "Points allowed per game",
    "rank": 8,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3690 allowed"
+   "d": "3813 allowed"
   },
   {
-   "v": "+226",
+   "v": "+207",
    "k": "Point differential",
-   "rank": 4,
+   "rank": 5,
    "of": 30,
    "tie": false,
    "lowIsGood": false

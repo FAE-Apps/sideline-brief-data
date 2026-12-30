@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T10:35:20Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 5:35 AM ET",
  "team": {
   "abbr": "MIL",
   "name": "Milwaukee Bucks",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "5-28",
+ "record": "5-29",
  "divisionPlace": "15th in the Eastern Conference",
- "streak": "L10",
+ "streak": "L11",
  "nextGame": {
-  "week": "Game 34",
-  "opponent": "Thunder",
-  "opponentRecord": "18-14",
+  "week": "Game 35",
+  "opponent": "Hawks",
+  "opponentRecord": "19-13",
   "home": false,
-  "kickoffISO": "2026-12-30T01:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2026-12-31T20:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "3:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 113-92 at Magic",
-     "body": "The Bucks lost to the Magic 113-92 on the road (Sun, Dec 27). They are 5-28, 15th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Lost 116-104 at Thunder",
+     "body": "The Bucks lost to the Thunder 116-104 on the road (Tue, Dec 29). They are 5-29, 15th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Thunder",
-     "body": "Game 34: at the Thunder (18-14), Tue, Dec 29 at 8:00 PM ET.",
+     "title": "Up next: at Hawks",
+     "body": "Game 35: at the Hawks (19-13), Thu, Dec 31 at 3:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Thunder 116, Bucks 104: “Actually one of Milwaukee’s better showings this season”",
+     "body": "From Brew Hoop, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Brew Hoop",
+       "url": "https://www.brewhoop.com/bucks-scores-results/85704/milwaukee-vs-oklahoma-city-thunder-final-score-recap-brayden-burries-shai-gilgeous-alexander"
+      }
+     ],
+     "published": "2026-12-30T03:47:30Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-28T15:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Bucks vs. Magic Player Grades: Jakucionis flashes, Herro and Rollins do not",
-     "body": "From Brew Hoop, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Brew Hoop",
-       "url": "https://www.brewhoop.com/bucks-analysis/85490/milwaukee-vs-orlando-magic-player-grades-stats-kasparas-jakucionis-tyler-herro"
-      }
-     ],
-     "published": "2026-12-28T13:00:00Z"
     }
    ]
   }
@@ -123,7 +123,7 @@
   {
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
-   "w": 21,
+   "w": 22,
    "l": 11,
    "me": false
   },
@@ -131,7 +131,7 @@
    "team": "Miami Heat",
    "abbr": "MIA",
    "w": 20,
-   "l": 12,
+   "l": 13,
    "me": false
   },
   {
@@ -201,7 +201,7 @@
    "team": "Brooklyn Nets",
    "abbr": "BKN",
    "w": 12,
-   "l": 20,
+   "l": 21,
    "me": false
   },
   {
@@ -215,7 +215,7 @@
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 28,
+   "l": 29,
    "me": true
   }
  ],
@@ -557,9 +557,8 @@
    "label": "Gm 34",
    "labelSpoken": "Game 34",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-30T01:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "104-116"
   },
   {
    "wk": "35",
@@ -569,7 +568,8 @@
    "labelSpoken": "Game 35",
    "date": "Thu, Dec 31",
    "time": "3:00 PM ET",
-   "startISO": "2026-12-31T20:00:00Z"
+   "startISO": "2026-12-31T20:00:00Z",
+   "next": true
   },
   {
    "wk": "36",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "Oklahoma City Thunder",
+  "title": "Atlanta Hawks",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 8:00 PM ET"
+    "Thu, Dec 31 · 3:00 PM ET"
    ],
    [
     "Record",
-    "18-14 · 8th in the Western Conference"
+    "19-13 · T-4th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 119-102 at Rockets"
+    "W 112-111 vs. Bulls"
    ],
    [
     "Streak",
-    "W3"
+    "W1"
    ],
    [
     "Offense",
-    "113.4 points per game (13th of 30)"
+    "113.4 points per game (14th of 30)"
    ],
    [
     "Defense",
-    "110.4 points allowed per game (10th of 30)"
+    "112.1 points allowed per game (15th of 30)"
    ]
   ],
   "keys": [],
@@ -1080,27 +1080,27 @@
  },
  "teamStats": [
   {
-   "v": "108.7",
+   "v": "108.5",
    "k": "Points per game",
-   "rank": 26,
+   "rank": 27,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3586 points in 33 games"
+   "d": "3690 points in 34 games"
   },
   {
-   "v": "119.7",
+   "v": "119.6",
    "k": "Points allowed per game",
    "rank": 30,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3949 allowed"
+   "d": "4065 allowed"
   },
   {
-   "v": "-363",
+   "v": "-375",
    "k": "Point differential",
-   "rank": 30,
+   "rank": 29,
    "of": 30,
    "tie": false,
    "lowIsGood": false
