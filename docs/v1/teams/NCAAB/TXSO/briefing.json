@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T13:01:22Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 8:01 AM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "TXSO",
   "name": "Texas Southern Tigers",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-11",
- "divisionPlace": "T-6th in SWAC by overall record",
- "streak": "W1",
+ "record": "3-11",
+ "divisionPlace": "T-5th in SWAC by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Texas A&M-San Antonio",
-  "opponentRecord": null,
+  "week": "Game 15",
+  "opponent": "Southern",
+  "opponentRecord": "3-11",
   "home": true,
-  "kickoffISO": "2026-12-29T22:00:00Z",
-  "dateLabel": "Tue, Dec 29",
+  "kickoffISO": "2027-01-02T22:00:00Z",
+  "dateLabel": "Sat, Jan 2",
   "timeLabel": "5:00 PM ET",
   "venue": "H&PE Arena",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 83-79 at Rice",
-     "body": "Texas Southern beat Rice 83-79 on the road (Tue, Dec 22). That puts them at 2-11, T-6th in SWAC by overall record.",
+     "tag": "new",
+     "title": "Won 89-81 vs. Texas A&M-San Antonio",
+     "body": "Texas Southern beat Texas A&M-San Antonio 89-81 at home (Tue, Dec 29). That puts them at 3-11, T-5th in SWAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Texas A&M-San Antonio",
-     "body": "Game 14: vs. Texas A&M-San Antonio, Tue, Dec 29 at 5:00 PM ET, H&PE Arena.",
+     "title": "Up next: vs. Southern",
+     "body": "Game 15: vs. Southern (3-11), Sat, Jan 2 at 5:00 PM ET, H&PE Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -202,6 +202,13 @@
    "me": false
   },
   {
+   "team": "Texas Southern Tigers",
+   "abbr": "TXSO",
+   "w": 3,
+   "l": 11,
+   "me": true
+  },
+  {
    "team": "Southern Jaguars",
    "abbr": "SOU",
    "w": 3,
@@ -209,22 +216,15 @@
    "me": false
   },
   {
-   "team": "Bethune-Cookman Wildcats",
-   "abbr": "BCU",
+   "team": "Jackson State Tigers",
+   "abbr": "JKST",
    "w": 2,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
-   "team": "Texas Southern Tigers",
-   "abbr": "TXSO",
-   "w": 2,
-   "l": 11,
-   "me": true
-  },
-  {
-   "team": "Jackson State Tigers",
-   "abbr": "JKST",
+   "team": "Bethune-Cookman Wildcats",
+   "abbr": "BCU",
    "w": 2,
    "l": 12,
    "me": false
@@ -240,7 +240,7 @@
    "team": "Mississippi Valley State Delta Devils",
    "abbr": "MVSU",
    "w": 0,
-   "l": 13,
+   "l": 14,
    "me": false
   },
   {
@@ -396,9 +396,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "5:00 PM ET",
-   "startISO": "2026-12-29T22:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "89-81"
   },
   {
    "wk": "15",
@@ -408,7 +407,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "5:00 PM ET",
-   "startISO": "2027-01-02T22:00:00Z"
+   "startISO": "2027-01-02T22:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -551,30 +551,65 @@
    "date": "Thu, Mar 4"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Southern Jaguars",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 5:00 PM ET · H&PE Arena"
+   ],
+   [
+    "Record",
+    "3-11 · T-5th in SWAC by overall record"
+   ],
+   [
+    "Last game",
+    "W 89-67 vs. Southern-New Orleans"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "73.0 points per game (264th of 365)"
+   ],
+   [
+    "Defense",
+    "86.5 points allowed per game (357th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "70.4",
+   "v": "71.7",
    "k": "Points per game",
-   "rank": 301,
+   "rank": 289,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "915 points in 13 games"
+   "d": "1004 points in 14 games"
   },
   {
-   "v": "88.5",
+   "v": "88.0",
    "k": "Points allowed per game",
    "rank": 361,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1151 allowed"
+   "d": "1232 allowed"
   },
   {
-   "v": "-236",
+   "v": "-228",
    "k": "Point differential",
-   "rank": 356,
+   "rank": 355,
    "of": 365,
    "tie": false,
    "lowIsGood": false

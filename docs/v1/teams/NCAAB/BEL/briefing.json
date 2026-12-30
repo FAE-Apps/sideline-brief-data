@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "BEL",
   "name": "Belmont Bruins",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-5",
- "divisionPlace": "T-4th in MVC (1-1 conference)",
- "streak": "L1",
+ "record": "9-6",
+ "divisionPlace": "T-8th in MVC (1-2 conference)",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Northern Iowa",
-  "opponentRecord": "6-8",
+  "week": "Game 16",
+  "opponent": "UIC",
+  "opponentRecord": "10-4",
   "home": true,
-  "kickoffISO": "2026-12-30T00:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2027-01-01T22:00:00Z",
+  "dateLabel": "Fri, Jan 1",
+  "timeLabel": "5:00 PM ET",
   "venue": "Curb Event Center Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 75-67 at Illinois State",
-     "body": "Belmont lost to Illinois State 75-67 on the road (Mon, Dec 21). That puts them at 9-5, T-4th in MVC (1-1 conference).",
+     "tag": "new",
+     "title": "Lost 69-58 vs. Northern Iowa",
+     "body": "Belmont lost to Northern Iowa 69-58 at home (Tue, Dec 29). That puts them at 9-6, T-8th in MVC (1-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Northern Iowa",
-     "body": "Game 15: vs. Northern Iowa (6-8), Tue, Dec 29 at 7:00 PM ET, Curb Event Center Arena.",
+     "title": "Up next: vs. UIC",
+     "body": "Game 16: vs. UIC (10-4), Fri, Jan 1 at 5:00 PM ET, Curb Event Center Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -188,29 +188,29 @@
    "me": false
   },
   {
+   "team": "Illinois State Redbirds",
+   "abbr": "ILST",
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Drake Bulldogs",
    "abbr": "DRKE",
    "w": 2,
-   "l": 0,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Northern Iowa Panthers",
+   "abbr": "UNI",
+   "w": 2,
+   "l": 1,
    "me": false
   },
   {
    "team": "Valparaiso Beacons",
    "abbr": "VAL",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Belmont Bruins",
-   "abbr": "BEL",
-   "w": 1,
-   "l": 1,
-   "me": true
-  },
-  {
-   "team": "Illinois State Redbirds",
-   "abbr": "ILST",
    "w": 1,
    "l": 1,
    "me": false
@@ -223,24 +223,24 @@
    "me": false
   },
   {
-   "team": "Northern Iowa Panthers",
-   "abbr": "UNI",
+   "team": "Belmont Bruins",
+   "abbr": "BEL",
    "w": 1,
-   "l": 1,
+   "l": 2,
+   "me": true
+  },
+  {
+   "team": "Indiana State Sycamores",
+   "abbr": "INST",
+   "w": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Evansville Purple Aces",
    "abbr": "EVAN",
    "w": 0,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Indiana State Sycamores",
-   "abbr": "INST",
-   "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
@@ -399,9 +399,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-30T00:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "58-69"
   },
   {
    "wk": "16",
@@ -411,7 +410,8 @@
    "labelSpoken": "Game 16",
    "date": "Fri, Jan 1",
    "time": "5:00 PM ET",
-   "startISO": "2027-01-01T22:00:00Z"
+   "startISO": "2027-01-01T22:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -459,7 +459,9 @@
    "home": true,
    "label": "Gm 21",
    "labelSpoken": "Game 21",
-   "date": "Mon, Jan 18"
+   "date": "Mon, Jan 18",
+   "time": "7:30 PM ET",
+   "startISO": "2027-01-19T00:30:00Z"
   },
   {
    "wk": "22",
@@ -551,19 +553,19 @@
   }
  ],
  "scouting": {
-  "title": "Northern Iowa Panthers",
+  "title": "UIC Flames",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 7:00 PM ET · Curb Event Center Arena"
+    "Fri, Jan 1 · 5:00 PM ET · Curb Event Center Arena"
    ],
    [
     "Record",
-    "6-8 · T-4th in MVC (1-1 conference)"
+    "10-4 · T-1st in MVC (2-0 conference)"
    ],
    [
     "Last game",
-    "W 69-66 vs. Bradley"
+    "W 71-49 at Missouri State"
    ],
    [
     "Streak",
@@ -571,11 +573,11 @@
    ],
    [
     "Offense",
-    "74.9 points per game (229th of 365)"
+    "77.5 points per game (174th of 365)"
    ],
    [
     "Defense",
-    "77.9 points allowed per game (298th of 365)"
+    "62.9 points allowed per game (23rd of 365)"
    ]
   ],
   "keys": [],
@@ -588,27 +590,27 @@
  },
  "teamStats": [
   {
-   "v": "71.7",
+   "v": "70.8",
    "k": "Points per game",
-   "rank": 288,
+   "rank": 302,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1004 points in 14 games"
+   "d": "1062 points in 15 games"
   },
   {
-   "v": "66.4",
+   "v": "66.5",
    "k": "Points allowed per game",
-   "rank": 58,
+   "rank": 62,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "929 allowed"
+   "d": "998 allowed"
   },
   {
-   "v": "+75",
+   "v": "+64",
    "k": "Point differential",
-   "rank": 183,
+   "rank": 193,
    "of": 365,
    "tie": false,
    "lowIsGood": false

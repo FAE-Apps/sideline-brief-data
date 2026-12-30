@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T10:46:30Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:46 AM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "ATL",
   "name": "Atlanta Hawks",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "18-13",
- "divisionPlace": "5th in the Eastern Conference",
- "streak": "L2",
+ "record": "19-13",
+ "divisionPlace": "T-4th in the Eastern Conference",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 32",
-  "opponent": "Bulls",
-  "opponentRecord": "13-18",
+  "week": "Game 33",
+  "opponent": "Bucks",
+  "opponentRecord": "5-28",
   "home": true,
-  "kickoffISO": "2026-12-30T00:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-31T20:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "3:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 132-96 at Spurs",
-     "body": "The Hawks lost to the Spurs 132-96 on the road (Sun, Dec 27). They are 18-13, 5th in the Eastern Conference.",
+     "title": "Won 112-111 vs. Bulls",
+     "body": "The Hawks beat the Bulls 112-111 at home (Tue, Dec 29). They are 19-13, T-4th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bulls",
-     "body": "Game 32: vs. the Bulls (13-18), Tue, Dec 29 at 7:00 PM ET.",
+     "title": "Up next: vs. Bucks",
+     "body": "Game 33: vs. the Bucks (5-28), Thu, Dec 31 at 3:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Bulls at Hawks: start time, TV, streaming, radio, game thread",
+     "body": "From Peachtree Hoops, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Peachtree Hoops",
+       "url": "https://www.peachtreehoops.com/atlanta-hawks-game-threads/74453/chicago-bulls-atlanta-hawks-start-time-tv-streaming-radio-game-thread"
+      }
+     ],
+     "published": "2026-12-29T23:00:00Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-27T23:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Hawks struggle in the clutch, lose 111-107 to Hornets",
-     "body": "From Peachtree Hoops, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Peachtree Hoops",
-       "url": "https://www.peachtreehoops.com/recaps/74397/hawks-struggle-in-the-clutch-lose-111-107-to-hornets"
-      }
-     ],
-     "published": "2026-12-26T23:16:39Z"
     }
    ]
   }
@@ -135,6 +135,13 @@
    "me": false
   },
   {
+   "team": "Atlanta Hawks",
+   "abbr": "ATL",
+   "w": 19,
+   "l": 13,
+   "me": true
+  },
+  {
    "team": "Detroit Pistons",
    "abbr": "DET",
    "w": 19,
@@ -142,17 +149,10 @@
    "me": false
   },
   {
-   "team": "Atlanta Hawks",
-   "abbr": "ATL",
-   "w": 18,
-   "l": 13,
-   "me": true
-  },
-  {
    "team": "Orlando Magic",
    "abbr": "ORL",
    "w": 17,
-   "l": 14,
+   "l": 15,
    "me": false
   },
   {
@@ -172,14 +172,14 @@
   {
    "team": "Indiana Pacers",
    "abbr": "IND",
-   "w": 14,
+   "w": 15,
    "l": 18,
    "me": false
   },
   {
    "team": "Charlotte Hornets",
    "abbr": "CHA",
-   "w": 13,
+   "w": 14,
    "l": 18,
    "me": false
   },
@@ -187,7 +187,7 @@
    "team": "Chicago Bulls",
    "abbr": "CHI",
    "w": 13,
-   "l": 18,
+   "l": 19,
    "me": false
   },
   {
@@ -537,9 +537,8 @@
    "label": "Gm 32",
    "labelSpoken": "Game 32",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-30T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "112-111"
   },
   {
    "wk": "33",
@@ -549,7 +548,8 @@
    "labelSpoken": "Game 33",
    "date": "Thu, Dec 31",
    "time": "3:00 PM ET",
-   "startISO": "2026-12-31T20:00:00Z"
+   "startISO": "2026-12-31T20:00:00Z",
+   "next": true
   },
   {
    "wk": "34",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "Chicago Bulls",
+  "title": "Milwaukee Bucks",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 7:00 PM ET"
+    "Thu, Dec 31 · 3:00 PM ET"
    ],
    [
     "Record",
-    "13-18 · T-10th in the Eastern Conference"
+    "5-28 · 15th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 106-115 vs. Pistons"
+    "L 92-113 at Magic"
    ],
    [
     "Streak",
-    "L1"
+    "L10"
    ],
    [
     "Offense",
-    "115.5 points per game (6th of 30)"
+    "108.7 points per game (26th of 30)"
    ],
    [
     "Defense",
-    "118.7 points allowed per game (28th of 30)"
+    "119.7 points allowed per game (30th of 30)"
    ]
   ],
   "keys": [],
@@ -1086,7 +1086,7 @@
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3516 points in 31 games"
+   "d": "3628 points in 32 games"
   },
   {
    "v": "112.1",
@@ -1095,14 +1095,14 @@
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3475 allowed"
+   "d": "3586 allowed"
   },
   {
-   "v": "+41",
+   "v": "+42",
    "k": "Point differential",
    "rank": 13,
    "of": 30,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

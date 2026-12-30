@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "UNLV",
   "name": "UNLV Rebels",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
+ "record": "8-6",
  "divisionPlace": "10th in Mountain West by overall record",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Westminster (UT)",
-  "opponentRecord": null,
+  "week": "Game 15",
+  "opponent": "North Dakota",
+  "opponentRecord": "8-8",
   "home": true,
-  "kickoffISO": "2026-12-30T00:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2027-01-03T01:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "8:00 PM ET",
   "venue": "Thomas & Mack Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 92-89 vs. Cal Poly",
-     "body": "UNLV beat Cal Poly 92-89 at home (Tue, Dec 22). That puts them at 7-6, 10th in Mountain West by overall record.",
+     "tag": "new",
+     "title": "Won 88-62 vs. Westminster (UT)",
+     "body": "UNLV beat Westminster (UT) 88-62 at home (Tue, Dec 29). That puts them at 8-6, 10th in Mountain West by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Westminster (UT)",
-     "body": "Game 14: vs. Westminster (UT), Tue, Dec 29 at 7:00 PM ET, Thomas & Mack Center.",
+     "title": "Up next: vs. North Dakota",
+     "body": "Game 15: vs. North Dakota (8-8), Sat, Jan 2 at 8:00 PM ET, Thomas & Mack Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -223,6 +223,13 @@
    "me": false
   },
   {
+   "team": "San José State Spartans",
+   "abbr": "SJSU",
+   "w": 9,
+   "l": 5,
+   "me": false
+  },
+  {
    "team": "Air Force Falcons",
    "abbr": "AFA",
    "w": 8,
@@ -230,16 +237,9 @@
    "me": false
   },
   {
-   "team": "San José State Spartans",
-   "abbr": "SJSU",
-   "w": 8,
-   "l": 5,
-   "me": false
-  },
-  {
    "team": "UNLV Rebels",
    "abbr": "UNLV",
-   "w": 7,
+   "w": 8,
    "l": 6,
    "me": true
   }
@@ -382,9 +382,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-30T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "88-62"
   },
   {
    "wk": "15",
@@ -394,7 +393,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "8:00 PM ET",
-   "startISO": "2027-01-03T01:00:00Z"
+   "startISO": "2027-01-03T01:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -567,30 +567,65 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "North Dakota Fighting Hawks",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 8:00 PM ET · Thomas & Mack Center"
+   ],
+   [
+    "Record",
+    "8-8 · T-4th in Summit by overall record"
+   ],
+   [
+    "Last game",
+    "L 58-106 at Colorado"
+   ],
+   [
+    "Streak",
+    "L2"
+   ],
+   [
+    "Offense",
+    "75.5 points per game (216th of 365)"
+   ],
+   [
+    "Defense",
+    "79.2 points allowed per game (323rd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "78.1",
+   "v": "78.8",
    "k": "Points per game",
-   "rank": 169,
+   "rank": 153,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "1015 points in 13 games"
+   "d": "1103 points in 14 games"
   },
   {
-   "v": "78.2",
+   "v": "77.1",
    "k": "Points allowed per game",
-   "rank": 306,
+   "rank": 286,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1017 allowed"
+   "d": "1079 allowed"
   },
   {
-   "v": "-2",
+   "v": "+24",
    "k": "Point differential",
-   "rank": 259,
+   "rank": 236,
    "of": 365,
    "tie": true,
    "lowIsGood": false

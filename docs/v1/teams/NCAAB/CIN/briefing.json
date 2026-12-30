@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "CIN",
   "name": "Cincinnati Bearcats",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "12-1",
- "divisionPlace": "2nd in Big 12 by overall record",
- "streak": "W10",
+ "record": "13-1",
+ "divisionPlace": "T-1st in Big 12 by overall record",
+ "streak": "W11",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Bethune-Cookman",
-  "opponentRecord": "2-11",
+  "week": "Game 15",
+  "opponent": "No. 16 Texas Tech",
+  "opponentRecord": "10-3",
   "home": true,
-  "kickoffISO": "2026-12-29T22:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "5:00 PM ET",
+  "kickoffISO": "2027-01-02T17:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "12:00 PM ET",
   "venue": "Fifth Third Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 73-55 vs. Marist",
-     "body": "Cincinnati beat Marist 73-55 at home (Tue, Dec 22). That puts them at 12-1, 2nd in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Won 94-59 vs. Bethune-Cookman",
+     "body": "Cincinnati beat Bethune-Cookman 94-59 at home (Tue, Dec 29). That puts them at 13-1, T-1st in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bethune-Cookman",
-     "body": "Game 14: vs. Bethune-Cookman (2-11), Tue, Dec 29 at 5:00 PM ET, Fifth Third Arena.",
+     "title": "Up next: vs. Texas Tech",
+     "body": "Game 15: vs. No. 16 Texas Tech (10-3), Sat, Jan 2 at 12:00 PM ET, Fifth Third Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -66,7 +66,7 @@
   {
    "team": "Cincinnati Bearcats",
    "abbr": "CIN",
-   "w": 12,
+   "w": 13,
    "l": 1,
    "me": true
   },
@@ -78,23 +78,23 @@
    "me": false
   },
   {
-   "team": "West Virginia Mountaineers",
-   "abbr": "WVU",
-   "w": 12,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "Kansas Jayhawks",
    "abbr": "KU",
-   "w": 11,
+   "w": 12,
    "l": 2,
    "me": false
   },
   {
    "team": "TCU Horned Frogs",
    "abbr": "TCU",
-   "w": 11,
+   "w": 12,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "West Virginia Mountaineers",
+   "abbr": "WVU",
+   "w": 12,
    "l": 2,
    "me": false
   },
@@ -136,7 +136,7 @@
   {
    "team": "Baylor Bears",
    "abbr": "BAY",
-   "w": 8,
+   "w": 9,
    "l": 3,
    "me": false
   },
@@ -307,9 +307,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "5:00 PM ET",
-   "startISO": "2026-12-29T22:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "94-59"
   },
   {
    "wk": "15",
@@ -319,7 +318,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "12:00 PM ET",
-   "startISO": "2027-01-02T17:00:00Z"
+   "startISO": "2027-01-02T17:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -485,31 +485,35 @@
   }
  ],
  "scouting": {
-  "title": "Bethune-Cookman Wildcats",
+  "title": "Texas Tech Red Raiders",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 5:00 PM ET · Fifth Third Arena"
+    "Sat, Jan 2 · 12:00 PM ET · Fifth Third Arena"
    ],
    [
     "Record",
-    "2-11 · T-6th in SWAC by overall record"
+    "10-3 · T-9th in Big 12 by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 16 in the AP Top 25"
    ],
    [
     "Last game",
-    "L 73-76 at Florida State"
+    "W 93-55 vs. Mississippi Valley State"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "69.5 points per game (307th of 365)"
+    "75.1 points per game (224th of 365)"
    ],
    [
     "Defense",
-    "78.1 points allowed per game (302nd of 365)"
+    "55.9 points allowed per game (1st of 365)"
    ]
   ],
   "keys": [],
@@ -522,29 +526,29 @@
  },
  "teamStats": [
   {
-   "v": "79.5",
+   "v": "80.5",
    "k": "Points per game",
-   "rank": 142,
+   "rank": 126,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1033 points in 13 games"
+   "d": "1127 points in 14 games"
   },
   {
-   "v": "62.8",
+   "v": "62.6",
    "k": "Points allowed per game",
-   "rank": 18,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "817 allowed"
-  },
-  {
-   "v": "+216",
-   "k": "Point differential",
-   "rank": 50,
+   "rank": 17,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "876 allowed"
+  },
+  {
+   "v": "+251",
+   "k": "Point differential",
+   "rank": 29,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

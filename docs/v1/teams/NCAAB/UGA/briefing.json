@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "UGA",
   "name": "Georgia Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-3",
- "divisionPlace": "T-9th in SEC by overall record",
- "streak": "W3",
+ "record": "11-3",
+ "divisionPlace": "T-8th in SEC by overall record",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "North Florida",
-  "opponentRecord": "9-6",
-  "home": true,
-  "kickoffISO": "2026-12-30T00:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Stegeman Coliseum",
+  "week": "Game 15",
+  "opponent": "No. 19 Ole Miss",
+  "opponentRecord": "13-1",
+  "home": false,
+  "kickoffISO": "2027-01-02T18:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "1:00 PM ET",
+  "venue": "The Sandy and John Black Pavilion at Ole Miss",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 71-50 vs. Gardner-Webb",
-     "body": "Georgia beat Gardner-Webb 71-50 at home (Sun, Dec 20). That puts them at 10-3, T-9th in SEC by overall record.",
+     "tag": "new",
+     "title": "Won 106-61 vs. North Florida",
+     "body": "Georgia beat North Florida 106-61 at home (Tue, Dec 29). That puts them at 11-3, T-8th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. North Florida",
-     "body": "Game 14: vs. North Florida (9-6), Tue, Dec 29 at 7:00 PM ET, Stegeman Coliseum.",
+     "title": "Up next: at Ole Miss",
+     "body": "Game 15: at No. 19 Ole Miss (13-1), Sat, Jan 2 at 1:00 PM ET, The Sandy and John Black Pavilion at Ole Miss.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -211,16 +211,30 @@
   {
    "team": "Florida Gators",
    "abbr": "FLA",
-   "w": 11,
+   "w": 12,
    "l": 2,
    "me": false
   },
   {
    "team": "South Carolina Gamecocks",
    "abbr": "SC",
-   "w": 11,
+   "w": 12,
    "l": 2,
    "me": false
+  },
+  {
+   "team": "Tennessee Volunteers",
+   "abbr": "TENN",
+   "w": 11,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "Georgia Bulldogs",
+   "abbr": "UGA",
+   "w": 11,
+   "l": 3,
+   "me": true
   },
   {
    "team": "Kentucky Wildcats",
@@ -228,20 +242,6 @@
    "w": 11,
    "l": 3,
    "me": false
-  },
-  {
-   "team": "Tennessee Volunteers",
-   "abbr": "TENN",
-   "w": 10,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Georgia Bulldogs",
-   "abbr": "UGA",
-   "w": 10,
-   "l": 3,
-   "me": true
   },
   {
    "team": "Mississippi State Bulldogs",
@@ -424,9 +424,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-30T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "106-61"
   },
   {
    "wk": "15",
@@ -436,7 +435,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "1:00 PM ET",
-   "startISO": "2027-01-02T18:00:00Z"
+   "startISO": "2027-01-02T18:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -610,31 +610,35 @@
   }
  ],
  "scouting": {
-  "title": "North Florida Ospreys",
+  "title": "Ole Miss Rebels",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 7:00 PM ET · Stegeman Coliseum"
+    "Sat, Jan 2 · 1:00 PM ET · The Sandy and John Black Pavilion at Ole Miss"
    ],
    [
     "Record",
-    "9-6 · 1st in ASUN by overall record"
+    "13-1 · 4th in SEC by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 19 in the AP Top 25"
    ],
    [
     "Last game",
-    "L 73-95 at Texas A&M"
+    "W 94-49 vs. Jackson State"
    ],
    [
     "Streak",
-    "L1"
+    "W7"
    ],
    [
     "Offense",
-    "81.3 points per game (117th of 365)"
+    "85.2 points per game (50th of 365)"
    ],
    [
     "Defense",
-    "81.4 points allowed per game (340th of 365)"
+    "60.7 points allowed per game (8th of 365)"
    ]
   ],
   "keys": [],
@@ -647,27 +651,27 @@
  },
  "teamStats": [
   {
-   "v": "81.8",
+   "v": "83.5",
    "k": "Points per game",
-   "rank": 103,
+   "rank": 71,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1063 points in 13 games"
+   "d": "1169 points in 14 games"
   },
   {
-   "v": "69.8",
+   "v": "69.2",
    "k": "Points allowed per game",
-   "rank": 122,
+   "rank": 111,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "908 allowed"
+   "d": "969 allowed"
   },
   {
-   "v": "+155",
+   "v": "+200",
    "k": "Point differential",
-   "rank": 99,
+   "rank": 59,
    "of": 365,
    "tie": true,
    "lowIsGood": false

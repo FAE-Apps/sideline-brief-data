@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "FSU",
   "name": "Florida State Seminoles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-4",
- "divisionPlace": "T-3rd in ACC (0-0 conference)",
- "streak": "W1",
+ "record": "11-4",
+ "divisionPlace": "T-1st in ACC (1-0 conference)",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Syracuse",
-  "opponentRecord": "11-2",
-  "home": true,
-  "kickoffISO": "2026-12-29T23:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Tucker Center",
+  "week": "Game 16",
+  "opponent": "California",
+  "opponentRecord": "11-3",
+  "home": false,
+  "kickoffISO": "2027-01-07T02:00:00Z",
+  "dateLabel": "Wed, Jan 6",
+  "timeLabel": "9:00 PM ET",
+  "venue": "Haas Pavilion",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 76-73 vs. Bethune-Cookman",
-     "body": "Florida State beat Bethune-Cookman 76-73 at home (Tue, Dec 22). That puts them at 10-4, T-3rd in ACC (0-0 conference).",
+     "tag": "new",
+     "title": "Won 67-53 vs. Syracuse",
+     "body": "Florida State beat Syracuse 67-53 at home (Tue, Dec 29). That puts them at 11-4, T-1st in ACC (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Syracuse",
-     "body": "Game 15: vs. Syracuse (11-2), Tue, Dec 29 at 6:00 PM ET, Tucker Center.",
+     "title": "Up next: at California",
+     "body": "Game 16: at California (11-3), Wed, Jan 6 at 9:00 PM ET, Haas Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -181,6 +181,13 @@
    "me": false
   },
   {
+   "team": "Florida State Seminoles",
+   "abbr": "FSU",
+   "w": 1,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "North Carolina Tar Heels",
    "abbr": "UNC",
    "w": 1,
@@ -209,17 +216,17 @@
    "me": false
   },
   {
-   "team": "Syracuse Orange",
-   "abbr": "SYR",
+   "team": "California Golden Bears",
+   "abbr": "CAL",
    "w": 0,
    "l": 0,
    "me": false
   },
   {
-   "team": "California Golden Bears",
-   "abbr": "CAL",
+   "team": "Syracuse Orange",
+   "abbr": "SYR",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -263,13 +270,6 @@
    "w": 0,
    "l": 1,
    "me": false
-  },
-  {
-   "team": "Florida State Seminoles",
-   "abbr": "FSU",
-   "w": 0,
-   "l": 0,
-   "me": true
   },
   {
    "team": "Wake Forest Demon Deacons",
@@ -448,9 +448,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "6:00 PM ET",
-   "startISO": "2026-12-29T23:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "67-53"
   },
   {
    "wk": "16",
@@ -460,7 +459,8 @@
    "labelSpoken": "Game 16",
    "date": "Wed, Jan 6",
    "time": "9:00 PM ET",
-   "startISO": "2027-01-07T02:00:00Z"
+   "startISO": "2027-01-07T02:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -624,31 +624,31 @@
   }
  ],
  "scouting": {
-  "title": "Syracuse Orange",
+  "title": "California Golden Bears",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 6:00 PM ET · Tucker Center"
+    "Wed, Jan 6 · 9:00 PM ET · Haas Pavilion"
    ],
    [
     "Record",
-    "11-2 · T-3rd in ACC (0-0 conference)"
+    "11-3 · T-4th in ACC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 92-44 vs. Binghamton"
+    "W 73-57 vs. Northeastern"
    ],
    [
     "Streak",
-    "W9"
+    "W4"
    ],
    [
     "Offense",
-    "83.2 points per game (75th of 365)"
+    "82.0 points per game (95th of 365)"
    ],
    [
     "Defense",
-    "62.0 points allowed per game (9th of 365)"
+    "68.8 points allowed per game (103rd of 365)"
    ]
   ],
   "keys": [],
@@ -661,27 +661,27 @@
  },
  "teamStats": [
   {
-   "v": "86.6",
+   "v": "85.3",
    "k": "Points per game",
-   "rank": 40,
+   "rank": 49,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1212 points in 14 games"
+   "d": "1279 points in 15 games"
   },
   {
-   "v": "73.8",
+   "v": "72.4",
    "k": "Points allowed per game",
-   "rank": 224,
+   "rank": 191,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1033 allowed"
+   "d": "1086 allowed"
   },
   {
-   "v": "+179",
+   "v": "+193",
    "k": "Point differential",
-   "rank": 69,
+   "rank": 64,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "LEM",
   "name": "Le Moyne Dolphins",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-10",
+ "record": "6-10",
  "divisionPlace": "6th in NEC by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Suny Esf",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-30T00:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Ted Grant Court",
+  "week": "Game 17",
+  "opponent": "Long Island University",
+  "opponentRecord": "2-13",
+  "home": false,
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Steinberg Wellness Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 81-66 at Notre Dame",
-     "body": "Le Moyne lost to Notre Dame 81-66 on the road (Mon, Dec 21). That puts them at 5-10, 6th in NEC by overall record.",
+     "tag": "new",
+     "title": "Won 125-51 vs. Suny Esf",
+     "body": "Le Moyne beat Suny Esf 125-51 at home (Tue, Dec 29). That puts them at 6-10, 6th in NEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Suny Esf",
-     "body": "Game 16: vs. Suny Esf, Tue, Dec 29 at 7:00 PM ET, Ted Grant Court.",
+     "title": "Up next: at Long Island University",
+     "body": "Game 17: at Long Island University (2-13), Sat, Jan 2 at 2:00 PM ET, Steinberg Wellness Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -177,7 +177,7 @@
    "team": "Fairleigh Dickinson Knights",
    "abbr": "FDU",
    "w": 9,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
@@ -188,17 +188,17 @@
    "me": false
   },
   {
+   "team": "Central Connecticut Blue Devils",
+   "abbr": "CCSU",
+   "w": 7,
+   "l": 7,
+   "me": false
+  },
+  {
    "team": "Stonehill Skyhawks",
    "abbr": "STO",
    "w": 7,
    "l": 8,
-   "me": false
-  },
-  {
-   "team": "Central Connecticut Blue Devils",
-   "abbr": "CCSU",
-   "w": 6,
-   "l": 7,
    "me": false
   },
   {
@@ -211,7 +211,7 @@
   {
    "team": "Le Moyne Dolphins",
    "abbr": "LEM",
-   "w": 5,
+   "w": 6,
    "l": 10,
    "me": true
   },
@@ -226,14 +226,14 @@
    "team": "Chicago State Cougars",
    "abbr": "CHST",
    "w": 4,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
    "team": "Long Island University Sharks",
    "abbr": "LIU",
    "w": 2,
-   "l": 12,
+   "l": 13,
    "me": false
   }
  ],
@@ -395,9 +395,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-30T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "125-51"
   },
   {
    "wk": "17",
@@ -407,7 +406,8 @@
    "labelSpoken": "Game 17",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -552,32 +552,67 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Long Island University Sharks",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 2:00 PM ET · Steinberg Wellness Center"
+   ],
+   [
+    "Record",
+    "2-13 · 9th in NEC by overall record"
+   ],
+   [
+    "Last game",
+    "L 48-77 at Florida"
+   ],
+   [
+    "Streak",
+    "L3"
+   ],
+   [
+    "Offense",
+    "65.5 points per game (338th of 365)"
+   ],
+   [
+    "Defense",
+    "81.4 points allowed per game (340th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "69.3",
+   "v": "72.8",
    "k": "Points per game",
-   "rank": 313,
+   "rank": 273,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "1039 points in 15 games"
+   "d": "1164 points in 16 games"
   },
   {
-   "v": "73.7",
+   "v": "72.2",
    "k": "Points allowed per game",
-   "rank": 220,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "1105 allowed"
-  },
-  {
-   "v": "-66",
-   "k": "Point differential",
-   "rank": 307,
+   "rank": 187,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "1156 allowed"
+  },
+  {
+   "v": "+8",
+   "k": "Point differential",
+   "rank": 253,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

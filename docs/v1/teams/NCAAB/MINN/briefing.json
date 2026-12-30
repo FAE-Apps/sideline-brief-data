@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "MINN",
   "name": "Minnesota Golden Gophers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-4",
+ "record": "10-4",
  "divisionPlace": "T-14th in Big Ten (0-2 conference)",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "UTSA",
-  "opponentRecord": "6-7",
-  "home": true,
-  "kickoffISO": "2026-12-30T01:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Williams Arena",
+  "week": "Game 15",
+  "opponent": "Northwestern",
+  "opponentRecord": "7-7",
+  "home": false,
+  "kickoffISO": "2027-01-04T00:30:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "7:30 PM ET",
+  "venue": "Welsh-Ryan Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 113-59 vs. Alcorn State",
-     "body": "Minnesota beat Alcorn State 113-59 at home (Sun, Dec 20). That puts them at 9-4, T-14th in Big Ten (0-2 conference).",
+     "tag": "new",
+     "title": "Won 91-56 vs. UTSA",
+     "body": "Minnesota beat UTSA 91-56 at home (Tue, Dec 29). That puts them at 10-4, T-14th in Big Ten (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. UTSA",
-     "body": "Game 14: vs. UTSA (6-7), Tue, Dec 29 at 8:00 PM ET, Williams Arena.",
+     "title": "Up next: at Northwestern",
+     "body": "Game 15: at Northwestern (7-7), Sun, Jan 3 at 7:30 PM ET, Welsh-Ryan Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -438,9 +438,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-30T01:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "91-56"
   },
   {
    "wk": "15",
@@ -450,7 +449,8 @@
    "labelSpoken": "Game 15",
    "date": "Sun, Jan 3",
    "time": "7:30 PM ET",
-   "startISO": "2027-01-04T00:30:00Z"
+   "startISO": "2027-01-04T00:30:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -624,31 +624,31 @@
   }
  ],
  "scouting": {
-  "title": "UTSA Roadrunners",
+  "title": "Northwestern Wildcats",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 8:00 PM ET · Williams Arena"
+    "Sun, Jan 3 · 7:30 PM ET · Welsh-Ryan Arena"
    ],
    [
     "Record",
-    "6-7 · 12th in American by overall record"
+    "7-7 · T-14th in Big Ten (0-2 conference)"
    ],
    [
     "Last game",
-    "W 107-62 vs. Huston-Tillotson"
+    "W 83-62 vs. Chicago State"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "75.9 points per game (206th of 365)"
+    "70.2 points per game (305th of 365)"
    ],
    [
     "Defense",
-    "76.2 points allowed per game (268th of 365)"
+    "72.4 points allowed per game (189th of 365)"
    ]
   ],
   "keys": [],
@@ -661,27 +661,27 @@
  },
  "teamStats": [
   {
-   "v": "80.2",
+   "v": "81.0",
    "k": "Points per game",
-   "rank": 128,
+   "rank": 120,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "1043 points in 13 games"
+   "d": "1134 points in 14 games"
   },
   {
-   "v": "66.6",
+   "v": "65.9",
    "k": "Points allowed per game",
-   "rank": 64,
+   "rank": 52,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "866 allowed"
+   "d": "922 allowed"
   },
   {
-   "v": "+177",
+   "v": "+212",
    "k": "Point differential",
-   "rank": 74,
+   "rank": 53,
    "of": 365,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "MOH",
   "name": "Miami (OH) RedHawks",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-2",
+ "record": "11-2",
  "divisionPlace": "T-3rd in MAC (3-1 conference)",
- "streak": "W3",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Union (KY)",
-  "opponentRecord": null,
+  "week": "Game 14",
+  "opponent": "Eastern Michigan",
+  "opponentRecord": "8-5",
   "home": true,
-  "kickoffISO": "2026-12-30T00:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "2:00 PM ET",
   "venue": "Millett Hall",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 70-61 vs. Wright State",
-     "body": "Miami (OH) beat Wright State 70-61 at home (Tue, Dec 22). That puts them at 10-2, T-3rd in MAC (3-1 conference).",
+     "tag": "new",
+     "title": "Won 102-61 vs. Union (KY)",
+     "body": "Miami (OH) beat Union (KY) 102-61 at home (Tue, Dec 29). That puts them at 11-2, T-3rd in MAC (3-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Union (KY)",
-     "body": "Game 13: vs. Union (KY), Tue, Dec 29 at 7:00 PM ET, Millett Hall.",
+     "title": "Up next: vs. Eastern Michigan",
+     "body": "Game 14: vs. Eastern Michigan (8-5), Sat, Jan 2 at 2:00 PM ET, Millett Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -386,9 +386,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-30T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "102-61"
   },
   {
    "wk": "14",
@@ -398,7 +397,8 @@
    "labelSpoken": "Game 14",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "15",
@@ -446,7 +446,9 @@
    "home": true,
    "label": "Gm 19",
    "labelSpoken": "Game 19",
-   "date": "Tue, Jan 19"
+   "date": "Tue, Jan 19",
+   "time": "7:00 PM ET",
+   "startISO": "2027-01-20T00:00:00Z"
   },
   {
    "wk": "20",
@@ -547,30 +549,65 @@
    "date": "Fri, Mar 5"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Eastern Michigan Eagles",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 2:00 PM ET · Millett Hall"
+   ],
+   [
+    "Record",
+    "8-5 · T-5th in MAC (2-2 conference)"
+   ],
+   [
+    "Last game",
+    "W 101-34 vs. Grace Christian"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "73.5 points per game (258th of 365)"
+   ],
+   [
+    "Defense",
+    "62.9 points allowed per game (22nd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "81.2",
+   "v": "82.8",
    "k": "Points per game",
-   "rank": 120,
+   "rank": 80,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "974 points in 12 games"
+   "d": "1076 points in 13 games"
   },
   {
-   "v": "73.1",
+   "v": "72.2",
    "k": "Points allowed per game",
-   "rank": 205,
+   "rank": 186,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "877 allowed"
+   "d": "938 allowed"
   },
   {
-   "v": "+97",
+   "v": "+138",
    "k": "Point differential",
-   "rank": 156,
+   "rank": 114,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "NU",
   "name": "Northwestern Wildcats",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-7",
+ "record": "7-7",
  "divisionPlace": "T-14th in Big Ten (0-2 conference)",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Chicago State",
-  "opponentRecord": "4-11",
+  "week": "Game 15",
+  "opponent": "Minnesota",
+  "opponentRecord": "10-4",
   "home": true,
-  "kickoffISO": "2026-12-30T01:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2027-01-04T00:30:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "7:30 PM ET",
   "venue": "Welsh-Ryan Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 96-71 vs. Oklahoma State",
-     "body": "Northwestern lost to Oklahoma State 96-71 on a neutral site (Sun, Dec 20). That puts them at 6-7, T-14th in Big Ten (0-2 conference).",
+     "tag": "new",
+     "title": "Won 83-62 vs. Chicago State",
+     "body": "Northwestern beat Chicago State 83-62 at home (Tue, Dec 29). That puts them at 7-7, T-14th in Big Ten (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Chicago State",
-     "body": "Game 14: vs. Chicago State (4-11), Tue, Dec 29 at 8:00 PM ET, Welsh-Ryan Arena.",
+     "title": "Up next: vs. Minnesota",
+     "body": "Game 15: vs. Minnesota (10-4), Sun, Jan 3 at 7:30 PM ET, Welsh-Ryan Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -321,9 +321,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-30T01:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "83-62"
   },
   {
    "wk": "15",
@@ -333,7 +332,8 @@
    "labelSpoken": "Game 15",
    "date": "Sun, Jan 3",
    "time": "7:30 PM ET",
-   "startISO": "2027-01-04T00:30:00Z"
+   "startISO": "2027-01-04T00:30:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -507,31 +507,31 @@
   }
  ],
  "scouting": {
-  "title": "Chicago State Cougars",
+  "title": "Minnesota Golden Gophers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 8:00 PM ET · Welsh-Ryan Arena"
+    "Sun, Jan 3 · 7:30 PM ET · Welsh-Ryan Arena"
    ],
    [
     "Record",
-    "4-11 · 8th in NEC by overall record"
+    "10-4 · T-14th in Big Ten (0-2 conference)"
    ],
    [
     "Last game",
-    "L 48-71 at Missouri"
+    "W 91-56 vs. UTSA"
    ],
    [
     "Streak",
-    "L3"
+    "W3"
    ],
    [
     "Offense",
-    "61.0 points per game (359th of 365)"
+    "81.0 points per game (120th of 365)"
    ],
    [
     "Defense",
-    "76.8 points allowed per game (280th of 365)"
+    "65.9 points allowed per game (52nd of 365)"
    ]
   ],
   "keys": [],
@@ -544,29 +544,29 @@
  },
  "teamStats": [
   {
-   "v": "69.2",
+   "v": "70.2",
    "k": "Points per game",
-   "rank": 315,
+   "rank": 305,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "900 points in 13 games"
+   "d": "983 points in 14 games"
   },
   {
-   "v": "73.2",
+   "v": "72.4",
    "k": "Points allowed per game",
-   "rank": 207,
+   "rank": 189,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "951 allowed"
+   "d": "1013 allowed"
   },
   {
-   "v": "-51",
+   "v": "-30",
    "k": "Point differential",
-   "rank": 298,
+   "rank": 279,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

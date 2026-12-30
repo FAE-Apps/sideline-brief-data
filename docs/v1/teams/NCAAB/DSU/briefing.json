@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "DSU",
   "name": "Delaware State Hornets",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-8",
+ "record": "6-9",
  "divisionPlace": "2nd in MEAC by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Rutgers",
-  "opponentRecord": "8-4",
+  "week": "Game 16",
+  "opponent": "Coppin State",
+  "opponentRecord": "4-13",
   "home": false,
-  "kickoffISO": "2026-12-29T23:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Jersey Mike’s Arena",
+  "kickoffISO": "2027-01-02T22:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Physical Education Complex",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 77-68 vs. Franklin Pierce",
-     "body": "Delaware State beat Franklin Pierce 77-68 at home (Sat, Dec 19). That puts them at 6-8, 2nd in MEAC by overall record.",
+     "tag": "new",
+     "title": "Lost 104-51 at Rutgers",
+     "body": "Delaware State lost to Rutgers 104-51 on the road (Tue, Dec 29). That puts them at 6-9, 2nd in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Rutgers",
-     "body": "Game 15: at Rutgers (8-4), Tue, Dec 29 at 6:00 PM ET, Jersey Mike’s Arena.",
+     "title": "Up next: at Coppin State",
+     "body": "Game 16: at Coppin State (4-13), Sat, Jan 2 at 5:00 PM ET, Physical Education Complex.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -184,15 +184,8 @@
    "team": "Delaware State Hornets",
    "abbr": "DSU",
    "w": 6,
-   "l": 8,
+   "l": 9,
    "me": true
-  },
-  {
-   "team": "Norfolk State Spartans",
-   "abbr": "NORF",
-   "w": 5,
-   "l": 12,
-   "me": false
   },
   {
    "team": "Morgan State Bears",
@@ -202,10 +195,17 @@
    "me": false
   },
   {
+   "team": "Norfolk State Spartans",
+   "abbr": "NORF",
+   "w": 5,
+   "l": 13,
+   "me": false
+  },
+  {
    "team": "South Carolina State Bulldogs",
    "abbr": "SCST",
    "w": 4,
-   "l": 10,
+   "l": 11,
    "me": false
   },
   {
@@ -218,7 +218,7 @@
   {
    "team": "Coppin State Eagles",
    "abbr": "COPP",
-   "w": 3,
+   "w": 4,
    "l": 13,
    "me": false
   },
@@ -378,9 +378,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "6:00 PM ET",
-   "startISO": "2026-12-29T23:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "51-104"
   },
   {
    "wk": "16",
@@ -390,7 +389,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "5:00 PM ET",
-   "startISO": "2027-01-02T22:00:00Z"
+   "startISO": "2027-01-02T22:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -512,31 +512,31 @@
   }
  ],
  "scouting": {
-  "title": "Rutgers Scarlet Knights",
+  "title": "Coppin State Eagles",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 6:00 PM ET · Jersey Mike’s Arena"
+    "Sat, Jan 2 · 5:00 PM ET · Physical Education Complex"
    ],
    [
     "Record",
-    "8-4 · T-6th in Big Ten (1-1 conference)"
+    "4-13 · 7th in MEAC by overall record"
    ],
    [
     "Last game",
-    "W 85-54 vs. Army"
+    "W 75-63 at UMBC"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "83.3 points per game (72nd of 365)"
+    "64.3 points per game (347th of 365)"
    ],
    [
     "Defense",
-    "70.4 points allowed per game (140th of 365)"
+    "72.0 points allowed per game (184th of 365)"
    ]
   ],
   "keys": [],
@@ -549,29 +549,29 @@
  },
  "teamStats": [
   {
-   "v": "72.7",
+   "v": "71.3",
    "k": "Points per game",
-   "rank": 274,
+   "rank": 296,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1018 points in 14 games"
+   "d": "1069 points in 15 games"
   },
   {
-   "v": "73.6",
+   "v": "75.7",
    "k": "Points allowed per game",
-   "rank": 217,
+   "rank": 260,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "1031 allowed"
+   "d": "1135 allowed"
   },
   {
-   "v": "-13",
+   "v": "-66",
    "k": "Point differential",
-   "rank": 271,
+   "rank": 306,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

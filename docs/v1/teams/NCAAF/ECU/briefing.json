@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T00:47:16Z",
- "updatedLabel": "Mon, Dec 28, 2026 · 7:47 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "ECU",
   "name": "East Carolina Pirates",
@@ -10,39 +10,18 @@
   "league": "NCAAF"
  },
  "season": "2026",
- "record": "7-5",
+ "record": "7-6",
  "divisionPlace": "T-4th in American Athletic (5-3 conference)",
- "streak": "L1",
- "nextGame": {
-  "week": "JLab Birmingham Bowl",
-  "opponent": "South Carolina",
-  "opponentRecord": "6-6",
-  "home": false,
-  "kickoffISO": "2026-12-29T19:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Protective Stadium",
-  "note": "Neutral site"
- },
+ "streak": "L2",
+ "nextGame": null,
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 42-16 vs. Florida Atlantic",
-     "body": "East Carolina lost to Florida Atlantic 42-16 at home (Sat, Nov 28). That puts them at 7-5, T-4th in American Athletic (5-3 conference).",
-     "sources": [
-      {
-       "name": "CollegeFootballData.com",
-       "url": "https://collegefootballdata.com"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "Up next: vs. South Carolina",
-     "body": "JLab Birmingham Bowl: vs. South Carolina (6-6), Tue, Dec 29 at 2:00 PM ET, Protective Stadium.",
+     "tag": "new",
+     "title": "Lost 35-27 vs. South Carolina",
+     "body": "East Carolina lost to South Carolina 35-27 on a neutral site (Tue, Dec 29). That puts them at 7-6, T-4th in American Athletic (5-3 conference).",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -55,6 +34,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "ECU Falls To South Carolina In JLab Birmingham Bowl, 35-27",
+     "body": "BIRMINGHAM, Ala. (AP) — LaNorris Sellers passed for 258 yards and a touchdown, rushed for 85 yards and another score and became South Carolina's all-time leader in total offense as the Gamecocks beat East Carolina 35-27 in the Birmingham Bowl on Tuesday.",
+     "sources": [
+      {
+       "name": "East Carolina athletics",
+       "url": "https://ecupirates.com/news/2026/12/29/football-ecu-falls-to-south-carolina-in-jlab-birmingham-bowl-35-27"
+      }
+     ],
+     "image": "https://ecupirates.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/Engleman2026.jpg",
+     "published": "2026-12-30T00:02:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -372,72 +365,36 @@
    "label": "Bowl",
    "labelSpoken": "JLab Birmingham Bowl",
    "date": "Tue, Dec 29",
-   "time": "2:00 PM ET",
-   "startISO": "2026-12-29T19:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "27-35"
   }
  ],
- "scouting": {
-  "title": "South Carolina Gamecocks",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 29 · 2:00 PM ET · Protective Stadium"
-   ],
-   [
-    "Record",
-    "6-6 · T-10th in SEC (4-5 conference)"
-   ],
-   [
-    "Last game",
-    "L 17-21 at Clemson"
-   ],
-   [
-    "Streak",
-    "L3"
-   ],
-   [
-    "Offense",
-    "28.4 points per game (58th of 138)"
-   ],
-   [
-    "Defense",
-    "25.0 points allowed per game (73rd of 138)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeFootballData.com",
-    "url": "https://collegefootballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "21.2",
+   "v": "21.7",
    "k": "Points per game",
-   "rank": 111,
-   "of": 138,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "255 points in 12 games"
-  },
-  {
-   "v": "22.8",
-   "k": "Points allowed per game",
-   "rank": 48,
+   "rank": 109,
    "of": 138,
    "tie": false,
-   "lowIsGood": true,
-   "d": "274 allowed"
+   "lowIsGood": false,
+   "d": "282 points in 13 games"
   },
   {
-   "v": "-19",
-   "k": "Point differential",
-   "rank": 90,
+   "v": "23.8",
+   "k": "Points allowed per game",
+   "rank": 61,
    "of": 138,
    "tie": true,
+   "lowIsGood": true,
+   "d": "309 allowed"
+  },
+  {
+   "v": "-27",
+   "k": "Point differential",
+   "rank": 92,
+   "of": 138,
+   "tie": false,
    "lowIsGood": false
   }
  ],

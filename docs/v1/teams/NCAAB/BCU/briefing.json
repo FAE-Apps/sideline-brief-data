@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "BCU",
   "name": "Bethune-Cookman Wildcats",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-11",
- "divisionPlace": "T-6th in SWAC by overall record",
- "streak": "L1",
+ "record": "2-12",
+ "divisionPlace": "T-7th in SWAC by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Cincinnati",
-  "opponentRecord": "12-1",
+  "week": "Game 15",
+  "opponent": "Florida A&M",
+  "opponentRecord": "0-13",
   "home": false,
-  "kickoffISO": "2026-12-29T22:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "5:00 PM ET",
-  "venue": "Fifth Third Arena",
+  "kickoffISO": "2027-01-02T20:30:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "3:30 PM ET",
+  "venue": "Al Lawson Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 76-73 at Florida State",
-     "body": "Bethune-Cookman lost to Florida State 76-73 on the road (Tue, Dec 22). That puts them at 2-11, T-6th in SWAC by overall record.",
+     "tag": "new",
+     "title": "Lost 94-59 at Cincinnati",
+     "body": "Bethune-Cookman lost to Cincinnati 94-59 on the road (Tue, Dec 29). That puts them at 2-12, T-7th in SWAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Cincinnati",
-     "body": "Game 14: at Cincinnati (12-1), Tue, Dec 29 at 5:00 PM ET, Fifth Third Arena.",
+     "title": "Up next: at Florida A&M",
+     "body": "Game 15: at Florida A&M (0-13), Sat, Jan 2 at 3:30 PM ET, Al Lawson Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "B-CU Drops Nonconference Finale",
+     "body": "CINCINNATI – Four Bearcats reached double figures as Cincinnati defeated Bethune-Cookman 94-59 at Fifth Third Arena.",
+     "sources": [
+      {
+       "name": "Bethune-Cookman athletics",
+       "url": "https://bcuathletics.com/news/2026/12/29/mens-basketball-b-cu-drops-nonconference-finale.aspx"
+      }
+     ],
+     "image": "https://bcuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/RTG20261115-1123.jpg",
+     "published": "2026-12-30T00:15:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://bcuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/23/JORDANPOTW_1223.png",
      "published": "2026-12-23T22:30:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Bethune-Cookman Nearly Pulls Off Road Upset at Florida State",
-     "body": "TALLAHASSEE, Fla. – FSU's Kameron Taylor hit a three-pointer with just 0.9 seconds remaining to help the Seminoles avoid the upset with a 76-73 win over Bethune-Cookman at the Donald L. Tucker Center.",
-     "sources": [
-      {
-       "name": "Bethune-Cookman athletics",
-       "url": "https://bcuathletics.com/news/2026/12/22/mens-basketball-bethune-cookman-nearly-pulls-off-road-upset-at-florida-state.aspx"
-      }
-     ],
-     "image": "https://bcuathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/IMG_2417.jpeg",
-     "published": "2026-12-23T01:54:00Z"
     }
    ]
   }
@@ -132,23 +132,16 @@
    "me": false
   },
   {
-   "team": "Southern Jaguars",
-   "abbr": "SOU",
+   "team": "Texas Southern Tigers",
+   "abbr": "TXSO",
    "w": 3,
    "l": 11,
    "me": false
   },
   {
-   "team": "Bethune-Cookman Wildcats",
-   "abbr": "BCU",
-   "w": 2,
-   "l": 11,
-   "me": true
-  },
-  {
-   "team": "Texas Southern Tigers",
-   "abbr": "TXSO",
-   "w": 2,
+   "team": "Southern Jaguars",
+   "abbr": "SOU",
+   "w": 3,
    "l": 11,
    "me": false
   },
@@ -158,6 +151,13 @@
    "w": 2,
    "l": 12,
    "me": false
+  },
+  {
+   "team": "Bethune-Cookman Wildcats",
+   "abbr": "BCU",
+   "w": 2,
+   "l": 12,
+   "me": true
   },
   {
    "team": "Arkansas-Pine Bluff Golden Lions",
@@ -170,7 +170,7 @@
    "team": "Mississippi Valley State Delta Devils",
    "abbr": "MVSU",
    "w": 0,
-   "l": 13,
+   "l": 14,
    "me": false
   },
   {
@@ -326,9 +326,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "5:00 PM ET",
-   "startISO": "2026-12-29T22:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "59-94"
   },
   {
    "wk": "15",
@@ -338,7 +337,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "3:30 PM ET",
-   "startISO": "2027-01-02T20:30:00Z"
+   "startISO": "2027-01-02T20:30:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -492,31 +492,31 @@
   }
  ],
  "scouting": {
-  "title": "Cincinnati Bearcats",
+  "title": "Florida A&M Rattlers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 5:00 PM ET · Fifth Third Arena"
+    "Sat, Jan 2 · 3:30 PM ET · Al Lawson Center"
    ],
    [
     "Record",
-    "12-1 · 2nd in Big 12 by overall record"
+    "0-13 · T-10th in SWAC by overall record"
    ],
    [
     "Last game",
-    "W 73-55 vs. Marist"
+    "L 48-109 at Florida"
    ],
    [
     "Streak",
-    "W10"
+    "L13"
    ],
    [
     "Offense",
-    "79.5 points per game (142nd of 365)"
+    "59.5 points per game (363rd of 365)"
    ],
    [
     "Defense",
-    "62.8 points allowed per game (18th of 365)"
+    "87.5 points allowed per game (358th of 365)"
    ]
   ],
   "keys": [],
@@ -529,27 +529,27 @@
  },
  "teamStats": [
   {
-   "v": "69.5",
+   "v": "68.7",
    "k": "Points per game",
-   "rank": 307,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "903 points in 13 games"
-  },
-  {
-   "v": "78.1",
-   "k": "Points allowed per game",
-   "rank": 302,
+   "rank": 321,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "1015 allowed"
+   "lowIsGood": false,
+   "d": "962 points in 14 games"
   },
   {
-   "v": "-112",
+   "v": "79.2",
+   "k": "Points allowed per game",
+   "rank": 319,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "1109 allowed"
+  },
+  {
+   "v": "-147",
    "k": "Point differential",
-   "rank": 332,
+   "rank": 341,
    "of": 365,
    "tie": false,
    "lowIsGood": false

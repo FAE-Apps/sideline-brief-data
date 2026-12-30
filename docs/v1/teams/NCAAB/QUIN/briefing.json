@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "QUIN",
   "name": "Quinnipiac Bobcats",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-9",
- "divisionPlace": "T-10th in Metro (0-2 conference)",
- "streak": "L2",
+ "record": "5-9",
+ "divisionPlace": "T-8th in Metro (1-2 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Rider",
-  "opponentRecord": "3-10",
-  "home": false,
-  "kickoffISO": "2026-12-30T00:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Alumni Gymnasium (Rider)",
+  "week": "Game 15",
+  "opponent": "Saint Peter's",
+  "opponentRecord": "3-9",
+  "home": true,
+  "kickoffISO": "2027-01-01T19:00:00Z",
+  "dateLabel": "Fri, Jan 1",
+  "timeLabel": "2:00 PM ET",
+  "venue": "M&T Bank Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 88-63 at Pepperdine",
-     "body": "Quinnipiac lost to Pepperdine 88-63 on the road (Mon, Dec 21). That puts them at 4-9, T-10th in Metro (0-2 conference).",
+     "tag": "new",
+     "title": "Won 70-61 at Rider",
+     "body": "Quinnipiac beat Rider 70-61 on the road (Tue, Dec 29). That puts them at 5-9, T-8th in Metro (1-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Rider",
-     "body": "Game 14: at Rider (3-10), Tue, Dec 29 at 7:00 PM ET, Alumni Gymnasium (Rider).",
+     "title": "Up next: vs. Saint Peter's",
+     "body": "Game 15: vs. Saint Peter's (3-9), Fri, Jan 1 at 2:00 PM ET, M&T Bank Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -176,20 +176,13 @@
   {
    "team": "Siena Saints",
    "abbr": "SIE",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
   {
    "team": "Niagara Purple Eagles",
    "abbr": "NIA",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Iona Gaels",
-   "abbr": "IONA",
    "w": 2,
    "l": 0,
    "me": false
@@ -202,23 +195,23 @@
    "me": false
   },
   {
-   "team": "Fairfield Stags",
-   "abbr": "FAIR",
-   "w": 1,
+   "team": "Merrimack Warriors",
+   "abbr": "MRMK",
+   "w": 2,
    "l": 1,
    "me": false
   },
   {
-   "team": "Merrimack Warriors",
-   "abbr": "MRMK",
-   "w": 1,
+   "team": "Iona Gaels",
+   "abbr": "IONA",
+   "w": 2,
    "l": 1,
    "me": false
   },
   {
    "team": "Mount St. Mary's Mountaineers",
    "abbr": "MSM",
-   "w": 1,
+   "w": 2,
    "l": 1,
    "me": false
   },
@@ -230,10 +223,24 @@
    "me": false
   },
   {
+   "team": "Fairfield Stags",
+   "abbr": "FAIR",
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Quinnipiac Bobcats",
+   "abbr": "QUIN",
+   "w": 1,
+   "l": 2,
+   "me": true
+  },
+  {
    "team": "Rider Broncs",
    "abbr": "RID",
    "w": 1,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -247,15 +254,8 @@
    "team": "Marist Red Foxes",
    "abbr": "MRST",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
-  },
-  {
-   "team": "Quinnipiac Bobcats",
-   "abbr": "QUIN",
-   "w": 0,
-   "l": 2,
-   "me": true
   },
   {
    "team": "Canisius Golden Griffins",
@@ -403,9 +403,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-30T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "70-61"
   },
   {
    "wk": "15",
@@ -415,7 +414,8 @@
    "labelSpoken": "Game 15",
    "date": "Fri, Jan 1",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-01T19:00:00Z"
+   "startISO": "2027-01-01T19:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -577,31 +577,31 @@
   }
  ],
  "scouting": {
-  "title": "Rider Broncs",
+  "title": "Saint Peter's Peacocks",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 7:00 PM ET · Alumni Gymnasium (Rider)"
+    "Fri, Jan 1 · 2:00 PM ET · M&T Bank Arena"
    ],
    [
     "Record",
-    "3-10 · T-5th in Metro (1-1 conference)"
+    "3-9 · T-1st in Metro (2-0 conference)"
    ],
    [
     "Last game",
-    "L 87-119 at Georgetown"
+    "W 94-59 vs. Kean"
    ],
    [
     "Streak",
-    "L2"
+    "W1"
    ],
    [
     "Offense",
-    "64.3 points per game (347th of 365)"
+    "60.2 points per game (361st of 365)"
    ],
    [
     "Defense",
-    "80.5 points allowed per game (331st of 365)"
+    "67.5 points allowed per game (81st of 365)"
    ]
   ],
   "keys": [],
@@ -614,27 +614,27 @@
  },
  "teamStats": [
   {
-   "v": "68.0",
+   "v": "68.1",
    "k": "Points per game",
-   "rank": 324,
+   "rank": 326,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "884 points in 13 games"
+   "d": "954 points in 14 games"
   },
   {
-   "v": "77.9",
+   "v": "76.7",
    "k": "Points allowed per game",
-   "rank": 297,
+   "rank": 275,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "1013 allowed"
+   "d": "1074 allowed"
   },
   {
-   "v": "-129",
+   "v": "-120",
    "k": "Point differential",
-   "rank": 339,
+   "rank": 333,
    "of": 365,
    "tie": false,
    "lowIsGood": false

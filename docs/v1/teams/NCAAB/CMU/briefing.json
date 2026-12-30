@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T13:01:22Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 8:01 AM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "CMU",
   "name": "Central Michigan Chippewas",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-8",
+ "record": "5-8",
  "divisionPlace": "12th in MAC (0-4 conference)",
- "streak": "L8",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Michigan-Dearborn",
-  "opponentRecord": null,
+  "week": "Game 14",
+  "opponent": "Toledo",
+  "opponentRecord": "6-6",
   "home": true,
-  "kickoffISO": "2026-12-29T20:30:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "3:30 PM ET",
+  "kickoffISO": "2027-01-02T20:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "3:00 PM ET",
   "venue": "McGuirk Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 88-57 at Arkansas",
-     "body": "Central Michigan lost to Arkansas 88-57 on the road (Tue, Dec 22). That puts them at 4-8, 12th in MAC (0-4 conference).",
+     "tag": "new",
+     "title": "Won 92-75 vs. Michigan-Dearborn",
+     "body": "Central Michigan beat Michigan-Dearborn 92-75 at home (Tue, Dec 29). That puts them at 5-8, 12th in MAC (0-4 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Michigan-Dearborn",
-     "body": "Game 13: vs. Michigan-Dearborn, Tue, Dec 29 at 3:30 PM ET, McGuirk Arena.",
+     "title": "Up next: vs. Toledo",
+     "body": "Game 14: vs. Toledo (6-6), Sat, Jan 2 at 3:00 PM ET, McGuirk Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,21 @@
     {
      "tag": "",
      "kind": "article",
-     "title": "Chippewas Host UM-Dearborn on Tuesday Doublehader With Women's Team",
+     "title": "Men's Basketball Rides Big Second Half to Win Over UM-Dearborn",
+     "body": "MOUNT PLEASANT, Mich. – Phat Phat Brooks scored 24 points and two Chippewas recorded their first career double-double on Tuesday as the Central Michigan men's basketball team used a big second half in downing UM-Dearborn, 92-75, in a nonconference game at McGuirk Arena.",
+     "sources": [
+      {
+       "name": "Central Michigan athletics",
+       "url": "https://cmuchippewas.com/news/2026/12/29/mens-basketball-rides-big-second-half-to-win-over-um-dearborn"
+      }
+     ],
+     "image": "https://cmuchippewas.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/bascom_jake_mbb13_BPG_1782.jpg",
+     "published": "2026-12-30T00:10:00Z"
+    },
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Chippewas Host UM-Dearborn on Tuesday Doubleheader With Women's Team",
      "body": "From the Central Michigan athletics site · Mon, Dec 28.",
      "sources": [
       {
@@ -152,20 +166,6 @@
      ],
      "image": "https://cmuchippewas.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/MRM_8109.jpg",
      "published": "2026-12-10T03:01:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Chippewas Host Kent State on Wednesday at 7 p.m.",
-     "body": "From the Central Michigan athletics site · Mon, Dec 7.",
-     "sources": [
-      {
-       "name": "Central Michigan athletics",
-       "url": "https://cmuchippewas.com/news/2026/12/7/mens-basketball-chippewas-host-kent-state-on-wednesday-at-7-pm"
-      }
-     ],
-     "image": "https://cmuchippewas.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/brooks_phat_mbb09_JNR06455.jpg",
-     "published": "2026-12-07T20:54:00Z"
     }
    ]
   }
@@ -386,9 +386,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 29",
-   "time": "3:30 PM ET",
-   "startISO": "2026-12-29T20:30:00Z",
-   "next": true
+   "result": "W",
+   "score": "92-75"
   },
   {
    "wk": "14",
@@ -398,7 +397,8 @@
    "labelSpoken": "Game 14",
    "date": "Sat, Jan 2",
    "time": "3:00 PM ET",
-   "startISO": "2027-01-02T20:00:00Z"
+   "startISO": "2027-01-02T20:00:00Z",
+   "next": true
   },
   {
    "wk": "15",
@@ -549,30 +549,65 @@
    "date": "Fri, Mar 5"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Toledo Rockets",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 3:00 PM ET · McGuirk Arena"
+   ],
+   [
+    "Record",
+    "6-6 · T-5th in MAC (2-2 conference)"
+   ],
+   [
+    "Last game",
+    "W 84-83 vs. Oakland"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "73.6 points per game (257th of 365)"
+   ],
+   [
+    "Defense",
+    "76.2 points allowed per game (269th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "73.5",
+   "v": "74.9",
    "k": "Points per game",
-   "rank": 258,
+   "rank": 227,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "882 points in 12 games"
+   "d": "974 points in 13 games"
   },
   {
-   "v": "80.7",
+   "v": "80.2",
    "k": "Points allowed per game",
-   "rank": 334,
+   "rank": 331,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "968 allowed"
+   "d": "1043 allowed"
   },
   {
-   "v": "-86",
+   "v": "-69",
    "k": "Point differential",
-   "rank": 316,
+   "rank": 308,
    "of": 365,
    "tie": false,
    "lowIsGood": false

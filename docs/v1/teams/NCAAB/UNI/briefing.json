@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "UNI",
   "name": "Northern Iowa Panthers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-8",
- "divisionPlace": "T-4th in MVC (1-1 conference)",
- "streak": "W1",
+ "record": "7-8",
+ "divisionPlace": "T-3rd in MVC (2-1 conference)",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Belmont",
-  "opponentRecord": "9-5",
-  "home": false,
-  "kickoffISO": "2026-12-30T00:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Curb Event Center Arena",
+  "week": "Game 16",
+  "opponent": "Evansville",
+  "opponentRecord": "7-7",
+  "home": true,
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "2:00 PM ET",
+  "venue": "McLeod Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 69-66 vs. Bradley",
-     "body": "Northern Iowa beat Bradley 69-66 at home (Mon, Dec 21). That puts them at 6-8, T-4th in MVC (1-1 conference).",
+     "tag": "new",
+     "title": "Won 69-58 at Belmont",
+     "body": "Northern Iowa beat Belmont 69-58 on the road (Tue, Dec 29). That puts them at 7-8, T-3rd in MVC (2-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Belmont",
-     "body": "Game 15: at Belmont (9-5), Tue, Dec 29 at 7:00 PM ET, Curb Event Center Arena.",
+     "title": "Up next: vs. Evansville",
+     "body": "Game 16: vs. Evansville (7-7), Sat, Jan 2 at 2:00 PM ET, McLeod Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "UNI men’s basketball tops Belmont on the road, 69-58",
+     "body": "NASHVILLE --- The UNI men's basketball team forced a season-high 20 turnovers and buried a season-high tying 12 three-point baskets in a 69-58 road win over the Belmont Bruins in Missouri Valley Conference (MVC) play on Tuesday night.",
+     "sources": [
+      {
+       "name": "Northern Iowa athletics",
+       "url": "https://unipanthers.com/news/2026/12/29/mens-basketball-uni-mens-basketball-tops-belmont-on-the-road-69-58"
+      }
+     ],
+     "image": "https://unipanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/DSC02114.jpg",
+     "published": "2026-12-30T02:30:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://unipanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/279-DSC01270.jpg",
      "published": "2026-12-16T19:15:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "UNI men’s basketball falls at UC Irvine, 89-79",
-     "body": "IRVINE, Calif. --- Both Greyson Uelmen and Isaiah Johnson-Arigu posted 20+ point performances on Friday night as the UNI men's basketball team dropped its non-conference finale at reigning Big West Conference champion UC Irvine inside the Bren Events Center.",
-     "sources": [
-      {
-       "name": "Northern Iowa athletics",
-       "url": "https://unipanthers.com/news/2026/12/11/mens-basketball-uni-mens-basketball-falls-at-uc-irvine-89-79"
-      }
-     ],
-     "image": "https://unipanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/DSC00339.jpg",
-     "published": "2026-12-12T05:30:00Z"
     }
    ]
   }
@@ -188,29 +188,29 @@
    "me": false
   },
   {
+   "team": "Illinois State Redbirds",
+   "abbr": "ILST",
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Drake Bulldogs",
    "abbr": "DRKE",
    "w": 2,
-   "l": 0,
+   "l": 1,
    "me": false
+  },
+  {
+   "team": "Northern Iowa Panthers",
+   "abbr": "UNI",
+   "w": 2,
+   "l": 1,
+   "me": true
   },
   {
    "team": "Valparaiso Beacons",
    "abbr": "VAL",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Belmont Bruins",
-   "abbr": "BEL",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Illinois State Redbirds",
-   "abbr": "ILST",
    "w": 1,
    "l": 1,
    "me": false
@@ -223,24 +223,24 @@
    "me": false
   },
   {
-   "team": "Northern Iowa Panthers",
-   "abbr": "UNI",
+   "team": "Belmont Bruins",
+   "abbr": "BEL",
    "w": 1,
-   "l": 1,
-   "me": true
-  },
-  {
-   "team": "Evansville Purple Aces",
-   "abbr": "EVAN",
-   "w": 0,
    "l": 2,
    "me": false
   },
   {
    "team": "Indiana State Sycamores",
    "abbr": "INST",
-   "w": 0,
+   "w": 1,
    "l": 2,
+   "me": false
+  },
+  {
+   "team": "Evansville Purple Aces",
+   "abbr": "EVAN",
+   "w": 0,
+   "l": 3,
    "me": false
   },
   {
@@ -399,9 +399,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-30T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "69-58"
   },
   {
    "wk": "16",
@@ -411,7 +410,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -447,7 +447,9 @@
    "home": false,
    "label": "Gm 20",
    "labelSpoken": "Game 20",
-   "date": "Mon, Jan 18"
+   "date": "Mon, Jan 18",
+   "time": "8:00 PM ET",
+   "startISO": "2027-01-19T01:00:00Z"
   },
   {
    "wk": "21",
@@ -547,31 +549,31 @@
   }
  ],
  "scouting": {
-  "title": "Belmont Bruins",
+  "title": "Evansville Purple Aces",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 7:00 PM ET · Curb Event Center Arena"
+    "Sat, Jan 2 · 2:00 PM ET · McLeod Center"
    ],
    [
     "Record",
-    "9-5 · T-4th in MVC (1-1 conference)"
+    "7-7 · T-10th in MVC (0-3 conference)"
    ],
    [
     "Last game",
-    "L 67-75 at Illinois State"
+    "L 59-82 vs. Illinois State"
    ],
    [
     "Streak",
-    "L1"
+    "L3"
    ],
    [
     "Offense",
-    "71.7 points per game (288th of 365)"
+    "76.1 points per game (203rd of 365)"
    ],
    [
     "Defense",
-    "66.4 points allowed per game (58th of 365)"
+    "74.9 points allowed per game (249th of 365)"
    ]
   ],
   "keys": [],
@@ -584,27 +586,27 @@
  },
  "teamStats": [
   {
-   "v": "74.9",
+   "v": "74.5",
    "k": "Points per game",
-   "rank": 229,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "1048 points in 14 games"
-  },
-  {
-   "v": "77.9",
-   "k": "Points allowed per game",
-   "rank": 298,
+   "rank": 237,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "1091 allowed"
+   "lowIsGood": false,
+   "d": "1117 points in 15 games"
   },
   {
-   "v": "-43",
+   "v": "76.6",
+   "k": "Points allowed per game",
+   "rank": 273,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "1149 allowed"
+  },
+  {
+   "v": "-32",
    "k": "Point differential",
-   "rank": 292,
+   "rank": 281,
    "of": 365,
    "tie": true,
    "lowIsGood": false

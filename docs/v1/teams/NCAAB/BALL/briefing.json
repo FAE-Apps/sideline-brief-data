@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "BALL",
   "name": "Ball State Cardinals",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-8",
+ "record": "5-8",
  "divisionPlace": "T-9th in MAC (1-3 conference)",
- "streak": "L3",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "East-West University",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-30T00:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Worthen Arena",
+  "week": "Game 14",
+  "opponent": "Massachusetts",
+  "opponentRecord": "7-5",
+  "home": false,
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Mullins Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 85-54 at Miami (OH)",
-     "body": "Ball State lost to Miami (OH) 85-54 on the road (Sat, Dec 19). That puts them at 4-8, T-9th in MAC (1-3 conference).",
+     "tag": "new",
+     "title": "Won 117-43 vs. East-West University",
+     "body": "Ball State beat East-West University 117-43 at home (Tue, Dec 29). That puts them at 5-8, T-9th in MAC (1-3 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. East-West University",
-     "body": "Game 13: vs. East-West University, Tue, Dec 29 at 7:00 PM ET, Worthen Arena.",
+     "title": "Up next: at Massachusetts",
+     "body": "Game 14: at Massachusetts (7-5), Sat, Jan 2 at 2:00 PM ET, Mullins Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Cardinals Cruise Past East-West 117-43",
+     "body": "MUNCIE, Ind. – The Ball State men's basketball team cruised to a 117-43 win over East-West University behind a balanced offensive attack on Tuesday night at Worthen Arena.",
+     "sources": [
+      {
+       "name": "Ball State athletics",
+       "url": "https://ballstatesports.com/news/2026/12/29/mens-basketball-cardinals-cruise-past-east-west-117-43"
+      }
+     ],
+     "image": "https://ballstatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/KMcGilveary_vs_East-West.jpg",
+     "published": "2026-12-30T02:45:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://ballstatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/JHenderson_at_SMU.jpg",
      "published": "2026-12-07T23:05:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Blake and Guy-King Lead Cardinals to Double Overtime Win over Eastern Michigan",
-     "body": "MUNCIE, Ind. – Sean Blake and Javion Guy-King put up season high offensive performances to lead the Ball State men's basketball team to an 87-83 double overtime win over Eastern Michigan on Saturday afternoon at Worthen Arena.",
-     "sources": [
-      {
-       "name": "Ball State athletics",
-       "url": "https://ballstatesports.com/news/2026/12/5/mens-basketball-blake-and-guy-king-lead-cardinals-to-double-overtime-win-over-eastern-michigan"
-      }
-     ],
-     "image": "https://ballstatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/JGuy-King_vs_EMU.jpg",
-     "published": "2026-12-05T22:19:00Z"
     }
    ]
   }
@@ -386,9 +386,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-30T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "117-43"
   },
   {
    "wk": "14",
@@ -398,7 +397,8 @@
    "labelSpoken": "Game 14",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "15",
@@ -446,7 +446,9 @@
    "home": true,
    "label": "Gm 19",
    "labelSpoken": "Game 19",
-   "date": "Tue, Jan 19"
+   "date": "Tue, Jan 19",
+   "time": "7:00 PM ET",
+   "startISO": "2027-01-20T00:00:00Z"
   },
   {
    "wk": "20",
@@ -545,30 +547,65 @@
    "date": "Fri, Mar 5"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Massachusetts Minutemen",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 2:00 PM ET · Mullins Center"
+   ],
+   [
+    "Record",
+    "7-5 · 8th in MAC (1-2 conference)"
+   ],
+   [
+    "Last game",
+    "W 105-51 vs. Massachusetts-Boston"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "72.0 points per game (284th of 365)"
+   ],
+   [
+    "Defense",
+    "66.2 points allowed per game (58th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "70.1",
+   "v": "73.7",
    "k": "Points per game",
-   "rank": 303,
+   "rank": 253,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "841 points in 12 games"
+   "d": "958 points in 13 games"
   },
   {
-   "v": "72.4",
+   "v": "70.2",
    "k": "Points allowed per game",
-   "rank": 185,
+   "rank": 138,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "869 allowed"
+   "d": "912 allowed"
   },
   {
-   "v": "-28",
+   "v": "+46",
    "k": "Point differential",
-   "rank": 275,
+   "rank": 213,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "VILL",
   "name": "Villanova Wildcats",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-4",
+ "record": "10-4",
  "divisionPlace": "T-4th in Big East (1-1 conference)",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Fairleigh Dickinson",
-  "opponentRecord": "9-6",
-  "home": true,
-  "kickoffISO": "2026-12-30T00:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Finneran Pavilion",
+  "week": "Game 15",
+  "opponent": "Georgetown",
+  "opponentRecord": "9-5",
+  "home": false,
+  "kickoffISO": "2027-01-03T17:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "12:00 PM ET",
+  "venue": "Capital One Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 73-64 vs. Providence",
-     "body": "Villanova beat Providence 73-64 at home (Tue, Dec 22). That puts them at 9-4, T-4th in Big East (1-1 conference).",
+     "tag": "new",
+     "title": "Won 76-59 vs. Fairleigh Dickinson",
+     "body": "Villanova beat Fairleigh Dickinson 76-59 at home (Tue, Dec 29). That puts them at 10-4, T-4th in Big East (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Fairleigh Dickinson",
-     "body": "Game 14: vs. Fairleigh Dickinson (9-6), Tue, Dec 29 at 7:00 PM ET, Finneran Pavilion.",
+     "title": "Up next: at Georgetown",
+     "body": "Game 15: at Georgetown (9-5), Sun, Jan 3 at 12:00 PM ET, Capital One Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -132,6 +132,13 @@
    "me": false
   },
   {
+   "team": "Villanova Wildcats",
+   "abbr": "VILL",
+   "w": 1,
+   "l": 1,
+   "me": true
+  },
+  {
    "team": "Xavier Musketeers",
    "abbr": "XAV",
    "w": 1,
@@ -144,13 +151,6 @@
    "w": 1,
    "l": 1,
    "me": false
-  },
-  {
-   "team": "Villanova Wildcats",
-   "abbr": "VILL",
-   "w": 1,
-   "l": 1,
-   "me": true
   },
   {
    "team": "Providence Friars",
@@ -319,9 +319,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-30T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "76-59"
   },
   {
    "wk": "15",
@@ -331,7 +330,8 @@
    "labelSpoken": "Game 15",
    "date": "Sun, Jan 3",
    "time": "12:00 PM ET",
-   "startISO": "2027-01-03T17:00:00Z"
+   "startISO": "2027-01-03T17:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -501,31 +501,31 @@
   }
  ],
  "scouting": {
-  "title": "Fairleigh Dickinson Knights",
+  "title": "Georgetown Hoyas",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 7:00 PM ET · Finneran Pavilion"
+    "Sun, Jan 3 · 12:00 PM ET · Capital One Arena"
    ],
    [
     "Record",
-    "9-6 · 1st in NEC by overall record"
+    "9-5 · T-9th in Big East (0-2 conference)"
    ],
    [
     "Last game",
-    "W 89-46 vs. Manhattanville"
+    "L 63-87 at UConn"
    ],
    [
     "Streak",
-    "W1"
+    "L2"
    ],
    [
     "Offense",
-    "73.9 points per game (250th of 365)"
+    "82.6 points per game (81st of 365)"
    ],
    [
     "Defense",
-    "74.3 points allowed per game (235th of 365)"
+    "75.1 points allowed per game (253rd of 365)"
    ]
   ],
   "keys": [],
@@ -538,27 +538,27 @@
  },
  "teamStats": [
   {
-   "v": "74.8",
+   "v": "74.9",
    "k": "Points per game",
-   "rank": 231,
+   "rank": 229,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "972 points in 13 games"
+   "d": "1048 points in 14 games"
   },
   {
-   "v": "67.5",
+   "v": "66.9",
    "k": "Points allowed per game",
-   "rank": 80,
+   "rank": 77,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "878 allowed"
+   "d": "937 allowed"
   },
   {
-   "v": "+94",
+   "v": "+111",
    "k": "Point differential",
-   "rank": 160,
+   "rank": 142,
    "of": 365,
    "tie": true,
    "lowIsGood": false

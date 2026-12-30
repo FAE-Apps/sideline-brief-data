@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "HOF",
   "name": "Hofstra Pride",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-9",
- "divisionPlace": "T-11th in CAA by overall record",
- "streak": "L2",
+ "record": "5-9",
+ "divisionPlace": "T-10th in CAA by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Molloy",
-  "opponentRecord": null,
+  "week": "Game 15",
+  "opponent": "Stony Brook",
+  "opponentRecord": "10-4",
   "home": true,
-  "kickoffISO": "2026-12-30T00:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "2:00 PM ET",
   "venue": "David S. Mack Sports and Exhibition Complex",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 72-68 vs. Bucknell",
-     "body": "Hofstra lost to Bucknell 72-68 at home (Mon, Dec 21). That puts them at 4-9, T-11th in CAA by overall record.",
+     "tag": "new",
+     "title": "Won 103-46 vs. Molloy",
+     "body": "Hofstra beat Molloy 103-46 at home (Tue, Dec 29). That puts them at 5-9, T-10th in CAA by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Molloy",
-     "body": "Game 14: vs. Molloy, Tue, Dec 29 at 7:00 PM ET, David S. Mack Sports and Exhibition Complex.",
+     "title": "Up next: vs. Stony Brook",
+     "body": "Game 15: vs. Stony Brook (10-4), Sat, Jan 2 at 2:00 PM ET, David S. Mack Sports and Exhibition Complex.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -244,18 +244,18 @@
    "me": false
   },
   {
+   "team": "Hofstra Pride",
+   "abbr": "HOF",
+   "w": 5,
+   "l": 9,
+   "me": true
+  },
+  {
    "team": "Hampton Pirates",
    "abbr": "HAMP",
    "w": 4,
    "l": 9,
    "me": false
-  },
-  {
-   "team": "Hofstra Pride",
-   "abbr": "HOF",
-   "w": 4,
-   "l": 9,
-   "me": true
   },
   {
    "team": "Monmouth Hawks",
@@ -403,9 +403,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-30T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "103-46"
   },
   {
    "wk": "15",
@@ -415,7 +414,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -564,30 +564,65 @@
    "date": "Tue, Mar 2"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Stony Brook Seawolves",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 2:00 PM ET · David S. Mack Sports and Exhibition Complex"
+   ],
+   [
+    "Record",
+    "10-4 · 2nd in CAA by overall record"
+   ],
+   [
+    "Last game",
+    "L 71-78 at Brown"
+   ],
+   [
+    "Streak",
+    "L1"
+   ],
+   [
+    "Offense",
+    "76.2 points per game (201st of 365)"
+   ],
+   [
+    "Defense",
+    "60.6 points allowed per game (5th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "66.5",
+   "v": "69.1",
    "k": "Points per game",
-   "rank": 334,
+   "rank": 317,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "865 points in 13 games"
+   "d": "968 points in 14 games"
   },
   {
-   "v": "69.6",
+   "v": "67.9",
    "k": "Points allowed per game",
-   "rank": 116,
+   "rank": 90,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "905 allowed"
+   "d": "951 allowed"
   },
   {
-   "v": "-40",
+   "v": "+17",
    "k": "Point differential",
-   "rank": 287,
+   "rank": 243,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "UNO",
   "name": "New Orleans Privateers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-10",
+ "record": "3-11",
  "divisionPlace": "T-11th in Southland (0-4 conference)",
- "streak": "L8",
+ "streak": "L9",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "No. 12 Kansas",
-  "opponentRecord": "11-2",
+  "week": "Game 15",
+  "opponent": "Northwestern State",
+  "opponentRecord": "7-7",
   "home": false,
-  "kickoffISO": "2026-12-30T01:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Allen Fieldhouse",
+  "kickoffISO": "2027-01-02T21:30:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "4:30 PM ET",
+  "venue": "Prather Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 68-62 at Incarnate Word",
-     "body": "New Orleans lost to Incarnate Word 68-62 on the road (Mon, Dec 21). That puts them at 3-10, T-11th in Southland (0-4 conference).",
+     "tag": "new",
+     "title": "Lost 93-58 at Kansas",
+     "body": "New Orleans lost to No. 12 Kansas 93-58 on the road (Tue, Dec 29). That puts them at 3-11, T-11th in Southland (0-4 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Kansas",
-     "body": "Game 14: at No. 12 Kansas (11-2), Tue, Dec 29 at 8:00 PM ET, Allen Fieldhouse.",
+     "title": "Up next: at Northwestern State",
+     "body": "Game 15: at Northwestern State (7-7), Sat, Jan 2 at 4:30 PM ET, Prather Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -78,16 +78,16 @@
    "me": false
   },
   {
-   "team": "SE Louisiana Lions",
-   "abbr": "SELA",
+   "team": "Northwestern State Demons",
+   "abbr": "NWST",
    "w": 3,
    "l": 1,
    "me": false
   },
   {
-   "team": "Northwestern State Demons",
-   "abbr": "NWST",
-   "w": 2,
+   "team": "SE Louisiana Lions",
+   "abbr": "SELA",
+   "w": 3,
    "l": 1,
    "me": false
   },
@@ -109,7 +109,7 @@
    "team": "Stephen F. Austin Lumberjacks",
    "abbr": "SFA",
    "w": 1,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
@@ -279,9 +279,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-30T01:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "58-93"
   },
   {
    "wk": "15",
@@ -291,7 +290,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "4:30 PM ET",
-   "startISO": "2027-01-02T21:30:00Z"
+   "startISO": "2027-01-02T21:30:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -445,23 +445,19 @@
   }
  ],
  "scouting": {
-  "title": "Kansas Jayhawks",
+  "title": "Northwestern State Demons",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 8:00 PM ET · Allen Fieldhouse"
+    "Sat, Jan 2 · 4:30 PM ET · Prather Coliseum"
    ],
    [
     "Record",
-    "11-2 · T-5th in Big 12 by overall record"
-   ],
-   [
-    "Ranking",
-    "No. 12 in the AP Top 25"
+    "7-7 · T-3rd in Southland (3-1 conference)"
    ],
    [
     "Last game",
-    "W 91-61 vs. Indiana State"
+    "W 74-73 at Stephen F. Austin"
    ],
    [
     "Streak",
@@ -469,11 +465,11 @@
    ],
    [
     "Offense",
-    "86.8 points per game (35th of 365)"
+    "72.9 points per game (270th of 365)"
    ],
    [
     "Defense",
-    "68.8 points allowed per game (102nd of 365)"
+    "70.0 points allowed per game (129th of 365)"
    ]
   ],
   "keys": [],
@@ -486,27 +482,27 @@
  },
  "teamStats": [
   {
-   "v": "73.0",
+   "v": "71.9",
    "k": "Points per game",
-   "rank": 264,
+   "rank": 286,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "949 points in 13 games"
+   "d": "1007 points in 14 games"
   },
   {
-   "v": "83.1",
+   "v": "83.8",
    "k": "Points allowed per game",
-   "rank": 349,
+   "rank": 351,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1080 allowed"
+   "d": "1173 allowed"
   },
   {
-   "v": "-131",
+   "v": "-166",
    "k": "Point differential",
-   "rank": 340,
+   "rank": 346,
    "of": 365,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "FLA",
   "name": "Florida Gators",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "11-2",
+ "record": "12-2",
  "divisionPlace": "T-6th in SEC by overall record",
- "streak": "W4",
+ "streak": "W5",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Long Island University",
-  "opponentRecord": "2-12",
-  "home": true,
-  "kickoffISO": "2026-12-29T23:00:00Z",
-  "dateLabel": "Tue, Dec 29",
+  "week": "Game 15",
+  "opponent": "No. 2 Texas",
+  "opponentRecord": "13-0",
+  "home": false,
+  "kickoffISO": "2027-01-02T23:00:00Z",
+  "dateLabel": "Sat, Jan 2",
   "timeLabel": "6:00 PM ET",
-  "venue": "Stephen C. O'Connell Center",
+  "venue": "Moody Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 109-48 vs. Florida A&M",
-     "body": "Florida beat Florida A&M 109-48 at home (Mon, Dec 21). That puts them at 11-2, T-6th in SEC by overall record.",
+     "tag": "new",
+     "title": "Won 77-48 vs. Long Island University",
+     "body": "Florida beat Long Island University 77-48 at home (Tue, Dec 29). That puts them at 12-2, T-6th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Long Island University",
-     "body": "Game 14: vs. Long Island University (2-12), Tue, Dec 29 at 6:00 PM ET, Stephen C. O'Connell Center.",
+     "title": "Up next: at Texas",
+     "body": "Game 15: at No. 2 Texas (13-0), Sat, Jan 2 at 6:00 PM ET, Moody Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 8 in the AP Top 25",
-     "body": "Florida is ranked No. 8 in the latest AP Top 25, at 11-2.",
+     "body": "Florida is ranked No. 8 in the latest AP Top 25, at 12-2.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -71,6 +71,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "FINAL: Florida 77, LIU 48",
+     "body": "A quick breakdown of Tuesday night's win over the Sharks in the final non-league tune-up before SEC plays opens Saturday.",
+     "sources": [
+      {
+       "name": "Florida athletics",
+       "url": "https://floridagators.com/news/2026/12/29/mens-basketball-final-florida-vs-liu-dec-29-2026"
+      }
+     ],
+     "image": "https://floridagators.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/10/16/AtTheBuzzer_CH_Boogie_Fland.jpg",
+     "published": "2026-12-30T01:00:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -168,20 +182,6 @@
      ],
      "image": "https://floridagators.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/27/Clark_Duke_Touchdown_260926_3424_VictoriaRiccobono.jpg",
      "published": "2026-12-27T23:47:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Carter's Corner: Gators Arrive In Tampa For ReliaQuest Bowl",
-     "body": "Florida faces Nebraska on Thursday in the ReliaQuest Bowl in Tampa.",
-     "sources": [
-      {
-       "name": "Florida athletics",
-       "url": "https://floridagators.com/news/2026/12/26/football-carters-corner-gators-arrive-in-tampa-for-reliaquest-bowl"
-      }
-     ],
-     "image": "https://floridagators.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/26/Tampa.jpg",
-     "published": "2026-12-27T04:19:00Z"
     }
    ]
   }
@@ -227,35 +227,35 @@
   {
    "team": "Florida Gators",
    "abbr": "FLA",
-   "w": 11,
+   "w": 12,
    "l": 2,
    "me": true
   },
   {
    "team": "South Carolina Gamecocks",
    "abbr": "SC",
-   "w": 11,
+   "w": 12,
    "l": 2,
-   "me": false
-  },
-  {
-   "team": "Kentucky Wildcats",
-   "abbr": "UK",
-   "w": 11,
-   "l": 3,
    "me": false
   },
   {
    "team": "Tennessee Volunteers",
    "abbr": "TENN",
-   "w": 10,
+   "w": 11,
    "l": 3,
    "me": false
   },
   {
    "team": "Georgia Bulldogs",
    "abbr": "UGA",
-   "w": 10,
+   "w": 11,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "Kentucky Wildcats",
+   "abbr": "UK",
+   "w": 11,
    "l": 3,
    "me": false
   },
@@ -440,9 +440,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "6:00 PM ET",
-   "startISO": "2026-12-29T23:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "77-48"
   },
   {
    "wk": "15",
@@ -452,7 +451,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "6:00 PM ET",
-   "startISO": "2027-01-02T23:00:00Z"
+   "startISO": "2027-01-02T23:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -622,31 +622,35 @@
   }
  ],
  "scouting": {
-  "title": "Long Island University Sharks",
+  "title": "Texas Longhorns",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 6:00 PM ET · Stephen C. O'Connell Center"
+    "Sat, Jan 2 · 6:00 PM ET · Moody Center"
    ],
    [
     "Record",
-    "2-12 · 9th in NEC by overall record"
+    "13-0 · T-1st in SEC by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 2 in the AP Top 25"
    ],
    [
     "Last game",
-    "L 49-86 at San Diego State"
+    "W 117-55 vs. Prairie View A&M"
    ],
    [
     "Streak",
-    "L2"
+    "W13"
    ],
    [
     "Offense",
-    "66.7 points per game (330th of 365)"
+    "90.9 points per game (9th of 365)"
    ],
    [
     "Defense",
-    "81.7 points allowed per game (341st of 365)"
+    "64.9 points allowed per game (38th of 365)"
    ]
   ],
   "keys": [],
@@ -659,27 +663,27 @@
  },
  "teamStats": [
   {
-   "v": "84.2",
+   "v": "83.7",
    "k": "Points per game",
-   "rank": 56,
+   "rank": 67,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1095 points in 13 games"
+   "d": "1172 points in 14 games"
   },
   {
-   "v": "68.2",
+   "v": "66.8",
    "k": "Points allowed per game",
-   "rank": 93,
+   "rank": 72,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "887 allowed"
+   "d": "935 allowed"
   },
   {
-   "v": "+208",
+   "v": "+237",
    "k": "Point differential",
-   "rank": 53,
+   "rank": 40,
    "of": 365,
    "tie": true,
    "lowIsGood": false

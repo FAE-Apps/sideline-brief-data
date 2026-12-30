@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "COLU",
   "name": "Columbia Lions",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-4",
- "divisionPlace": "2nd in Ivy by overall record",
- "streak": "W2",
+ "record": "10-4",
+ "divisionPlace": "T-1st in Ivy by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "UAlbany",
-  "opponentRecord": "4-11",
-  "home": false,
-  "kickoffISO": "2026-12-29T23:30:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "6:30 PM ET",
-  "venue": "Broadview Center",
+  "week": "Game 15",
+  "opponent": "Sarah Lawrence",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-31T18:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Levien Gymnasium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 89-77 vs. Norfolk State",
-     "body": "Columbia beat Norfolk State 89-77 at home (Wed, Dec 16). That puts them at 9-4, 2nd in Ivy by overall record.",
+     "tag": "new",
+     "title": "Won 80-75 at UAlbany",
+     "body": "Columbia beat UAlbany 80-75 on the road (Tue, Dec 29). That puts them at 10-4, T-1st in Ivy by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at UAlbany",
-     "body": "Game 14: at UAlbany (4-11), Tue, Dec 29 at 6:30 PM ET, Broadview Center.",
+     "title": "Up next: vs. Sarah Lawrence",
+     "body": "Game 15: vs. Sarah Lawrence, Thu, Dec 31 at 1:00 PM ET, Levien Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "O’Keefe Drills Clutch Three-Pointer With 18.8 Left as Men’s Basketball Defeats UAlbany, 80-75",
+     "body": "ALBANY, N.Y. — Gerard O'Keefe broke a tie with a clutch 3-pointer with 18.8 seconds remaining and Columbia men's basketball closed out an 80-75 victory over UAlbany on Tuesday night at Broadview Center.",
+     "sources": [
+      {
+       "name": "Columbia athletics",
+       "url": "https://gocolumbialions.com/news/2026/12/29/mens-basketball-o-keefe-drills-clutch-three-pointer-with-18-8-left-as-mens-basketball-defeats-ualbany-80-75"
+      }
+     ],
+     "image": "https://gocolumbialions.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/2026-12-29__UAlbany_CHEN_31.JPEG",
+     "published": "2026-12-30T02:34:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://gocolumbialions.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/2026.11.28-highlights-0011.jpg",
      "published": "2026-12-07T16:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men’s Basketball Dominates Second Half in 79-64 Win at New Haven",
-     "body": "WEST HAVEN, Conn. — Columbia men's basketball erased a double-digit halftime deficit with a dominant second-half performance Friday night, storming back to defeat New Haven, 79-64, at The Hazell Center.",
-     "sources": [
-      {
-       "name": "Columbia athletics",
-       "url": "https://gocolumbialions.com/news/2026/12/4/mens-basketball-mens-basketball-dominates-second-half-in-79-64-win-at-new-haven"
-      }
-     ],
-     "image": "https://gocolumbialions.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/DSC08563.JPEG",
-     "published": "2026-12-05T02:01:00Z"
     }
    ]
   }
@@ -183,7 +183,7 @@
   {
    "team": "Columbia Lions",
    "abbr": "COLU",
-   "w": 9,
+   "w": 10,
    "l": 4,
    "me": true
   },
@@ -218,7 +218,7 @@
   {
    "team": "Brown Bears",
    "abbr": "BRWN",
-   "w": 6,
+   "w": 7,
    "l": 8,
    "me": false
   },
@@ -368,9 +368,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "6:30 PM ET",
-   "startISO": "2026-12-29T23:30:00Z",
-   "next": true
+   "result": "W",
+   "score": "80-75"
   },
   {
    "wk": "15",
@@ -380,7 +379,8 @@
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
    "time": "1:00 PM ET",
-   "startISO": "2026-12-31T18:00:00Z"
+   "startISO": "2026-12-31T18:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -523,65 +523,30 @@
    "startISO": "2027-03-05T23:00:00Z"
   }
  ],
- "scouting": {
-  "title": "UAlbany Great Danes",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 29 · 6:30 PM ET · Broadview Center"
-   ],
-   [
-    "Record",
-    "4-11 · 8th in Am. East by overall record"
-   ],
-   [
-    "Last game",
-    "L 69-74 at Drexel"
-   ],
-   [
-    "Streak",
-    "L9"
-   ],
-   [
-    "Offense",
-    "69.3 points per game (313th of 365)"
-   ],
-   [
-    "Defense",
-    "79.3 points allowed per game (324th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "78.8",
+   "v": "78.9",
    "k": "Points per game",
-   "rank": 152,
+   "rank": 151,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1024 points in 13 games"
+   "d": "1104 points in 14 games"
   },
   {
-   "v": "69.3",
+   "v": "69.7",
    "k": "Points allowed per game",
-   "rank": 110,
+   "rank": 121,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "901 allowed"
+   "d": "976 allowed"
   },
   {
-   "v": "+123",
+   "v": "+128",
    "k": "Point differential",
-   "rank": 126,
+   "rank": 125,
    "of": 365,
    "tie": true,
    "lowIsGood": false

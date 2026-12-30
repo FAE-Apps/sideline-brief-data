@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "FDU",
   "name": "Fairleigh Dickinson Knights",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-6",
+ "record": "9-7",
  "divisionPlace": "1st in NEC by overall record",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Villanova",
-  "opponentRecord": "9-4",
+  "week": "Game 17",
+  "opponent": "Stonehill",
+  "opponentRecord": "7-8",
   "home": false,
-  "kickoffISO": "2026-12-30T00:00:00Z",
-  "dateLabel": "Tue, Dec 29",
+  "kickoffISO": "2027-01-05T00:00:00Z",
+  "dateLabel": "Mon, Jan 4",
   "timeLabel": "7:00 PM ET",
-  "venue": "Finneran Pavilion",
+  "venue": "Merkert Gymnasium",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 89-46 vs. Manhattanville",
-     "body": "Fairleigh Dickinson beat Manhattanville 89-46 at home (Mon, Dec 28). That puts them at 9-6, 1st in NEC by overall record.",
+     "title": "Lost 76-59 at Villanova",
+     "body": "Fairleigh Dickinson lost to Villanova 76-59 on the road (Tue, Dec 29). That puts them at 9-7, 1st in NEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Villanova",
-     "body": "Game 16: at Villanova (9-4), Tue, Dec 29 at 7:00 PM ET, Finneran Pavilion.",
+     "title": "Up next: at Stonehill",
+     "body": "Game 17: at Stonehill (7-8), Mon, Jan 4 at 7:00 PM ET, Merkert Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -163,7 +163,7 @@
    "team": "Fairleigh Dickinson Knights",
    "abbr": "FDU",
    "w": 9,
-   "l": 6,
+   "l": 7,
    "me": true
   },
   {
@@ -174,17 +174,17 @@
    "me": false
   },
   {
+   "team": "Central Connecticut Blue Devils",
+   "abbr": "CCSU",
+   "w": 7,
+   "l": 7,
+   "me": false
+  },
+  {
    "team": "Stonehill Skyhawks",
    "abbr": "STO",
    "w": 7,
    "l": 8,
-   "me": false
-  },
-  {
-   "team": "Central Connecticut Blue Devils",
-   "abbr": "CCSU",
-   "w": 6,
-   "l": 7,
    "me": false
   },
   {
@@ -197,7 +197,7 @@
   {
    "team": "Le Moyne Dolphins",
    "abbr": "LEM",
-   "w": 5,
+   "w": 6,
    "l": 10,
    "me": false
   },
@@ -212,14 +212,14 @@
    "team": "Chicago State Cougars",
    "abbr": "CHST",
    "w": 4,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
    "team": "Long Island University Sharks",
    "abbr": "LIU",
    "w": 2,
-   "l": 12,
+   "l": 13,
    "me": false
   }
  ],
@@ -381,9 +381,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-30T00:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "59-76"
   },
   {
    "wk": "17",
@@ -393,7 +392,8 @@
    "labelSpoken": "Game 17",
    "date": "Mon, Jan 4",
    "time": "7:00 PM ET",
-   "startISO": "2027-01-05T00:00:00Z"
+   "startISO": "2027-01-05T00:00:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -525,19 +525,19 @@
   }
  ],
  "scouting": {
-  "title": "Villanova Wildcats",
+  "title": "Stonehill Skyhawks",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 7:00 PM ET · Finneran Pavilion"
+    "Mon, Jan 4 · 7:00 PM ET · Merkert Gymnasium"
    ],
    [
     "Record",
-    "9-4 · T-4th in Big East (1-1 conference)"
+    "7-8 · 4th in NEC by overall record"
    ],
    [
     "Last game",
-    "W 73-64 vs. Providence"
+    "W 55-47 at Dartmouth"
    ],
    [
     "Streak",
@@ -545,11 +545,11 @@
    ],
    [
     "Offense",
-    "74.8 points per game (231st of 365)"
+    "68.5 points per game (322nd of 365)"
    ],
    [
     "Defense",
-    "67.5 points allowed per game (80th of 365)"
+    "68.1 points allowed per game (94th of 365)"
    ]
   ],
   "keys": [],
@@ -562,29 +562,29 @@
  },
  "teamStats": [
   {
-   "v": "73.9",
+   "v": "72.9",
    "k": "Points per game",
-   "rank": 250,
+   "rank": 267,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1108 points in 15 games"
+   "d": "1167 points in 16 games"
   },
   {
-   "v": "74.3",
+   "v": "74.4",
    "k": "Points allowed per game",
-   "rank": 235,
+   "rank": 237,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1115 allowed"
+   "d": "1191 allowed"
   },
   {
-   "v": "-7",
+   "v": "-24",
    "k": "Point differential",
-   "rank": 266,
+   "rank": 276,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

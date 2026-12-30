@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "EVAN",
   "name": "Evansville Purple Aces",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
- "divisionPlace": "T-9th in MVC (0-2 conference)",
- "streak": "L2",
+ "record": "7-7",
+ "divisionPlace": "T-10th in MVC (0-3 conference)",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Illinois State",
-  "opponentRecord": "8-6",
-  "home": true,
-  "kickoffISO": "2026-12-30T01:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Ford Center",
+  "week": "Game 15",
+  "opponent": "Northern Iowa",
+  "opponentRecord": "7-8",
+  "home": false,
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "2:00 PM ET",
+  "venue": "McLeod Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 82-75 at Valparaiso",
-     "body": "Evansville lost to Valparaiso 82-75 on the road (Tue, Dec 22). That puts them at 7-6, T-9th in MVC (0-2 conference).",
+     "tag": "new",
+     "title": "Lost 82-59 vs. Illinois State",
+     "body": "Evansville lost to Illinois State 82-59 at home (Tue, Dec 29). That puts them at 7-7, T-10th in MVC (0-3 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Illinois State",
-     "body": "Game 14: vs. Illinois State (8-6), Tue, Dec 29 at 8:00 PM ET, Ford Center.",
+     "title": "Up next: at Northern Iowa",
+     "body": "Game 15: at Northern Iowa (7-8), Sat, Jan 2 at 2:00 PM ET, McLeod Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -188,29 +188,29 @@
    "me": false
   },
   {
+   "team": "Illinois State Redbirds",
+   "abbr": "ILST",
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Drake Bulldogs",
    "abbr": "DRKE",
    "w": 2,
-   "l": 0,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Northern Iowa Panthers",
+   "abbr": "UNI",
+   "w": 2,
+   "l": 1,
    "me": false
   },
   {
    "team": "Valparaiso Beacons",
    "abbr": "VAL",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Belmont Bruins",
-   "abbr": "BEL",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Illinois State Redbirds",
-   "abbr": "ILST",
    "w": 1,
    "l": 1,
    "me": false
@@ -223,25 +223,25 @@
    "me": false
   },
   {
-   "team": "Northern Iowa Panthers",
-   "abbr": "UNI",
+   "team": "Belmont Bruins",
+   "abbr": "BEL",
    "w": 1,
-   "l": 1,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Indiana State Sycamores",
+   "abbr": "INST",
+   "w": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Evansville Purple Aces",
    "abbr": "EVAN",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": true
-  },
-  {
-   "team": "Indiana State Sycamores",
-   "abbr": "INST",
-   "w": 0,
-   "l": 2,
-   "me": false
   },
   {
    "team": "Bradley Braves",
@@ -389,9 +389,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-30T01:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "59-82"
   },
   {
    "wk": "15",
@@ -401,7 +400,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -449,7 +449,9 @@
    "home": false,
    "label": "Gm 20",
    "labelSpoken": "Game 20",
-   "date": "Mon, Jan 18"
+   "date": "Mon, Jan 18",
+   "time": "8:00 PM ET",
+   "startISO": "2027-01-19T01:00:00Z"
   },
   {
    "wk": "21",
@@ -541,31 +543,31 @@
   }
  ],
  "scouting": {
-  "title": "Illinois State Redbirds",
+  "title": "Northern Iowa Panthers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 8:00 PM ET · Ford Center"
+    "Sat, Jan 2 · 2:00 PM ET · McLeod Center"
    ],
    [
     "Record",
-    "8-6 · T-4th in MVC (1-1 conference)"
+    "7-8 · T-3rd in MVC (2-1 conference)"
    ],
    [
     "Last game",
-    "W 75-67 vs. Belmont"
+    "W 69-58 at Belmont"
    ],
    [
     "Streak",
-    "W1"
+    "W2"
    ],
    [
     "Offense",
-    "81.9 points per game (98th of 365)"
+    "74.5 points per game (237th of 365)"
    ],
    [
     "Defense",
-    "70.6 points allowed per game (143rd of 365)"
+    "76.6 points allowed per game (273rd of 365)"
    ]
   ],
   "keys": [],
@@ -578,27 +580,27 @@
  },
  "teamStats": [
   {
-   "v": "77.4",
+   "v": "76.1",
    "k": "Points per game",
-   "rank": 181,
+   "rank": 203,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1006 points in 13 games"
+   "d": "1065 points in 14 games"
   },
   {
-   "v": "74.3",
+   "v": "74.9",
    "k": "Points allowed per game",
-   "rank": 234,
+   "rank": 249,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "966 allowed"
+   "d": "1048 allowed"
   },
   {
-   "v": "+40",
+   "v": "+17",
    "k": "Point differential",
-   "rank": 217,
+   "rank": 243,
    "of": 365,
    "tie": true,
    "lowIsGood": false

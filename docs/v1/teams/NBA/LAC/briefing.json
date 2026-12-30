@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T10:46:30Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:46 AM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "LAC",
   "name": "LA Clippers",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "6-25",
+ "record": "6-26",
  "divisionPlace": "14th in the Western Conference",
- "streak": "L2",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 32",
-  "opponent": "Pacers",
-  "opponentRecord": "14-18",
+  "week": "Game 33",
+  "opponent": "Cavaliers",
+  "opponentRecord": "15-18",
   "home": false,
-  "kickoffISO": "2026-12-30T00:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-31T20:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "3:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 119-117 vs. 76ers",
-     "body": "The Clippers lost to the 76ers 119-117 at home (Sun, Dec 27). They are 6-25, 14th in the Western Conference.",
+     "title": "Lost 120-118 at Pacers",
+     "body": "The Clippers lost to the Pacers 120-118 on the road (Tue, Dec 29). They are 6-26, 14th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Pacers",
-     "body": "Game 32: at the Pacers (14-18), Tue, Dec 29 at 7:00 PM ET.",
+     "title": "Up next: at Cavaliers",
+     "body": "Game 33: at the Cavaliers (15-18), Thu, Dec 31 at 3:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -151,7 +151,7 @@
    "team": "LA Clippers",
    "abbr": "LAC",
    "w": 6,
-   "l": 25,
+   "l": 26,
    "me": true
   },
   {
@@ -480,9 +480,8 @@
    "label": "Gm 32",
    "labelSpoken": "Game 32",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-30T00:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "118-120"
   },
   {
    "wk": "33",
@@ -492,7 +491,8 @@
    "labelSpoken": "Game 33",
    "date": "Thu, Dec 31",
    "time": "3:00 PM ET",
-   "startISO": "2026-12-31T20:00:00Z"
+   "startISO": "2026-12-31T20:00:00Z",
+   "next": true
   },
   {
    "wk": "34",
@@ -986,19 +986,19 @@
   }
  ],
  "scouting": {
-  "title": "Indiana Pacers",
+  "title": "Cleveland Cavaliers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 7:00 PM ET"
+    "Thu, Dec 31 · 3:00 PM ET"
    ],
    [
     "Record",
-    "14-18 · 9th in the Eastern Conference"
+    "15-18 · T-8th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 102-125 at Nuggets"
+    "L 120-134 at Celtics"
    ],
    [
     "Streak",
@@ -1006,11 +1006,11 @@
    ],
    [
     "Offense",
-    "113.5 points per game (12th of 30)"
+    "115.7 points per game (5th of 30)"
    ],
    [
     "Defense",
-    "113.1 points allowed per game (17th of 30)"
+    "117.0 points allowed per game (24th of 30)"
    ]
   ],
   "keys": [],
@@ -1023,25 +1023,25 @@
  },
  "teamStats": [
   {
-   "v": "108.4",
+   "v": "108.7",
    "k": "Points per game",
-   "rank": 28,
+   "rank": 27,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3359 points in 31 games"
+   "d": "3477 points in 32 games"
   },
   {
-   "v": "116.1",
+   "v": "116.2",
    "k": "Points allowed per game",
    "rank": 23,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3600 allowed"
+   "d": "3720 allowed"
   },
   {
-   "v": "-241",
+   "v": "-243",
    "k": "Point differential",
    "rank": 28,
    "of": 30,

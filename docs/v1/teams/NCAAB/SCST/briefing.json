@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "SCST",
   "name": "South Carolina State Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-10",
- "divisionPlace": "T-4th in MEAC by overall record",
- "streak": "L4",
+ "record": "4-11",
+ "divisionPlace": "5th in MEAC by overall record",
+ "streak": "L5",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "South Carolina",
-  "opponentRecord": "11-2",
+  "week": "Game 16",
+  "opponent": "Howard",
+  "opponentRecord": "8-7",
   "home": false,
-  "kickoffISO": "2026-12-29T23:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Colonial Life Arena",
+  "kickoffISO": "2027-01-02T21:30:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "4:30 PM ET",
+  "venue": "Burr Gymnasium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 89-64 at West Virginia",
-     "body": "South Carolina State lost to No. 22 West Virginia 89-64 on the road (Mon, Dec 21). That puts them at 4-10, T-4th in MEAC by overall record.",
+     "tag": "new",
+     "title": "Lost 99-63 at South Carolina",
+     "body": "South Carolina State lost to South Carolina 99-63 on the road (Tue, Dec 29). That puts them at 4-11, 5th in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at South Carolina",
-     "body": "Game 15: at South Carolina (11-2), Tue, Dec 29 at 6:00 PM ET, Colonial Life Arena.",
+     "title": "Up next: at Howard",
+     "body": "Game 16: at Howard (8-7), Sat, Jan 2 at 4:30 PM ET, Burr Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -184,14 +184,7 @@
    "team": "Delaware State Hornets",
    "abbr": "DSU",
    "w": 6,
-   "l": 8,
-   "me": false
-  },
-  {
-   "team": "Norfolk State Spartans",
-   "abbr": "NORF",
-   "w": 5,
-   "l": 12,
+   "l": 9,
    "me": false
   },
   {
@@ -202,10 +195,17 @@
    "me": false
   },
   {
+   "team": "Norfolk State Spartans",
+   "abbr": "NORF",
+   "w": 5,
+   "l": 13,
+   "me": false
+  },
+  {
    "team": "South Carolina State Bulldogs",
    "abbr": "SCST",
    "w": 4,
-   "l": 10,
+   "l": 11,
    "me": true
   },
   {
@@ -218,7 +218,7 @@
   {
    "team": "Coppin State Eagles",
    "abbr": "COPP",
-   "w": 3,
+   "w": 4,
    "l": 13,
    "me": false
   },
@@ -378,9 +378,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "6:00 PM ET",
-   "startISO": "2026-12-29T23:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "63-99"
   },
   {
    "wk": "16",
@@ -390,7 +389,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "4:30 PM ET",
-   "startISO": "2027-01-02T21:30:00Z"
+   "startISO": "2027-01-02T21:30:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -528,31 +528,31 @@
   }
  ],
  "scouting": {
-  "title": "South Carolina Gamecocks",
+  "title": "Howard Bison",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 6:00 PM ET · Colonial Life Arena"
+    "Sat, Jan 2 · 4:30 PM ET · Burr Gymnasium"
    ],
    [
     "Record",
-    "11-2 · T-6th in SEC by overall record"
+    "8-7 · 1st in MEAC by overall record"
    ],
    [
     "Last game",
-    "W 98-62 vs. North Carolina Central"
+    "W 68-63 vs. Omaha"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "75.8 points per game (209th of 365)"
+    "71.9 points per game (285th of 365)"
    ],
    [
     "Defense",
-    "63.7 points allowed per game (29th of 365)"
+    "71.0 points allowed per game (157th of 365)"
    ]
   ],
   "keys": [],
@@ -565,27 +565,27 @@
  },
  "teamStats": [
   {
-   "v": "68.7",
+   "v": "68.3",
    "k": "Points per game",
-   "rank": 320,
+   "rank": 324,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "962 points in 14 games"
+   "d": "1025 points in 15 games"
   },
   {
-   "v": "76.6",
+   "v": "78.1",
    "k": "Points allowed per game",
-   "rank": 273,
+   "rank": 302,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1072 allowed"
+   "d": "1171 allowed"
   },
   {
-   "v": "-110",
+   "v": "-146",
    "k": "Point differential",
-   "rank": 331,
+   "rank": 340,
    "of": 365,
    "tie": false,
    "lowIsGood": false

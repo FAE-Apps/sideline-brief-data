@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "CCSU",
   "name": "Central Connecticut Blue Devils",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-7",
- "divisionPlace": "4th in NEC by overall record",
- "streak": "L3",
+ "record": "7-7",
+ "divisionPlace": "T-2nd in NEC by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Elms College",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-30T00:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Detrick Gymnasium",
+  "week": "Game 15",
+  "opponent": "Chicago State",
+  "opponentRecord": "4-12",
+  "home": false,
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Jones Convocation Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 75-57 at Fordham",
-     "body": "Central Connecticut lost to Fordham 75-57 on the road (Sun, Dec 20). That puts them at 6-7, 4th in NEC by overall record.",
+     "tag": "new",
+     "title": "Won 91-54 vs. Elms College",
+     "body": "Central Connecticut beat Elms College 91-54 at home (Tue, Dec 29). That puts them at 7-7, T-2nd in NEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Elms College",
-     "body": "Game 14: vs. Elms College, Tue, Dec 29 at 7:00 PM ET, Detrick Gymnasium.",
+     "title": "Up next: at Chicago State",
+     "body": "Game 15: at Chicago State (4-12), Sat, Jan 2 at 2:00 PM ET, Jones Convocation Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -60,7 +60,7 @@
    "team": "Fairleigh Dickinson Knights",
    "abbr": "FDU",
    "w": 9,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
@@ -71,18 +71,18 @@
    "me": false
   },
   {
+   "team": "Central Connecticut Blue Devils",
+   "abbr": "CCSU",
+   "w": 7,
+   "l": 7,
+   "me": true
+  },
+  {
    "team": "Stonehill Skyhawks",
    "abbr": "STO",
    "w": 7,
    "l": 8,
    "me": false
-  },
-  {
-   "team": "Central Connecticut Blue Devils",
-   "abbr": "CCSU",
-   "w": 6,
-   "l": 7,
-   "me": true
   },
   {
    "team": "New Haven Chargers",
@@ -94,7 +94,7 @@
   {
    "team": "Le Moyne Dolphins",
    "abbr": "LEM",
-   "w": 5,
+   "w": 6,
    "l": 10,
    "me": false
   },
@@ -109,14 +109,14 @@
    "team": "Chicago State Cougars",
    "abbr": "CHST",
    "w": 4,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
    "team": "Long Island University Sharks",
    "abbr": "LIU",
    "w": 2,
-   "l": 12,
+   "l": 13,
    "me": false
   }
  ],
@@ -258,9 +258,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-30T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "91-54"
   },
   {
    "wk": "15",
@@ -270,7 +269,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -403,30 +403,65 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Chicago State Cougars",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 2:00 PM ET · Jones Convocation Center"
+   ],
+   [
+    "Record",
+    "4-12 · 8th in NEC by overall record"
+   ],
+   [
+    "Last game",
+    "L 62-83 at Northwestern"
+   ],
+   [
+    "Streak",
+    "L4"
+   ],
+   [
+    "Offense",
+    "61.1 points per game (359th of 365)"
+   ],
+   [
+    "Defense",
+    "77.2 points allowed per game (290th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "64.8",
+   "v": "66.6",
    "k": "Points per game",
-   "rank": 343,
+   "rank": 332,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "842 points in 13 games"
+   "d": "933 points in 14 games"
   },
   {
-   "v": "67.8",
+   "v": "66.9",
    "k": "Points allowed per game",
-   "rank": 88,
+   "rank": 74,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "882 allowed"
+   "d": "936 allowed"
   },
   {
-   "v": "-40",
+   "v": "-3",
    "k": "Point differential",
-   "rank": 287,
+   "rank": 263,
    "of": 365,
    "tie": true,
    "lowIsGood": false

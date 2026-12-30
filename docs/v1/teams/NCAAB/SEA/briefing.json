@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "SEA",
   "name": "Seattle U Redhawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "11-3",
- "divisionPlace": "1st in WCC by overall record",
- "streak": "W6",
+ "record": "11-4",
+ "divisionPlace": "T-1st in WCC by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "No. 1 Illinois",
-  "opponentRecord": "11-1",
-  "home": false,
-  "kickoffISO": "2026-12-30T00:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "7:00 PM ET",
-  "venue": "State Farm Center",
+  "week": "Game 16",
+  "opponent": "Loyola Marymount",
+  "opponentRecord": "7-8",
+  "home": true,
+  "kickoffISO": "2027-01-03T03:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "10:00 PM ET",
+  "venue": "Redhawk Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 85-71 vs. UC Davis",
-     "body": "Seattle U beat UC Davis 85-71 at home (Tue, Dec 22). That puts them at 11-3, 1st in WCC by overall record.",
+     "tag": "new",
+     "title": "Lost 99-76 at Illinois",
+     "body": "Seattle U lost to No. 1 Illinois 99-76 on the road (Tue, Dec 29). That puts them at 11-4, T-1st in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Illinois",
-     "body": "Game 15: at No. 1 Illinois (11-1), Tue, Dec 29 at 7:00 PM ET, State Farm Center.",
+     "title": "Up next: vs. Loyola Marymount",
+     "body": "Game 16: vs. Loyola Marymount (7-8), Sat, Jan 2 at 10:00 PM ET, Redhawk Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -56,13 +56,6 @@
  "injuries": [],
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
-  {
-   "team": "Seattle U Redhawks",
-   "abbr": "SEA",
-   "w": 11,
-   "l": 3,
-   "me": true
-  },
   {
    "team": "Saint Mary's Gaels",
    "abbr": "SMC",
@@ -78,6 +71,13 @@
    "me": false
   },
   {
+   "team": "Seattle U Redhawks",
+   "abbr": "SEA",
+   "w": 11,
+   "l": 4,
+   "me": true
+  },
+  {
    "team": "San Diego Toreros",
    "abbr": "USD",
    "w": 10,
@@ -85,15 +85,15 @@
    "me": false
   },
   {
-   "team": "Pacific Tigers",
-   "abbr": "PAC",
-   "w": 10,
+   "team": "Santa Clara Broncos",
+   "abbr": "SCU",
+   "w": 11,
    "l": 5,
    "me": false
   },
   {
-   "team": "Santa Clara Broncos",
-   "abbr": "SCU",
+   "team": "Pacific Tigers",
+   "abbr": "PAC",
    "w": 10,
    "l": 5,
    "me": false
@@ -275,9 +275,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-30T00:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "76-99"
   },
   {
    "wk": "16",
@@ -287,7 +286,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "10:00 PM ET",
-   "startISO": "2027-01-03T03:00:00Z"
+   "startISO": "2027-01-03T03:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -419,35 +419,31 @@
   }
  ],
  "scouting": {
-  "title": "Illinois Fighting Illini",
+  "title": "Loyola Marymount Lions",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 7:00 PM ET · State Farm Center"
+    "Sat, Jan 2 · 10:00 PM ET · Redhawk Center"
    ],
    [
     "Record",
-    "11-1 · T-1st in Big Ten (2-0 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 1 in the AP Top 25"
+    "7-8 · 9th in WCC by overall record"
    ],
    [
     "Last game",
-    "W 103-91 vs. Missouri"
+    "W 71-67 vs. Wyoming"
    ],
    [
     "Streak",
-    "W9"
+    "W1"
    ],
    [
     "Offense",
-    "106.6 points per game (1st of 365)"
+    "74.5 points per game (237th of 365)"
    ],
    [
     "Defense",
-    "72.8 points allowed per game (196th of 365)"
+    "71.2 points allowed per game (165th of 365)"
    ]
   ],
   "keys": [],
@@ -460,27 +456,27 @@
  },
  "teamStats": [
   {
-   "v": "79.1",
+   "v": "78.9",
    "k": "Points per game",
-   "rank": 146,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "1108 points in 14 games"
-  },
-  {
-   "v": "63.0",
-   "k": "Points allowed per game",
-   "rank": 24,
+   "rank": 148,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "882 allowed"
+   "lowIsGood": false,
+   "d": "1184 points in 15 games"
   },
   {
-   "v": "+226",
+   "v": "65.4",
+   "k": "Points allowed per game",
+   "rank": 44,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "981 allowed"
+  },
+  {
+   "v": "+203",
    "k": "Point differential",
-   "rank": 43,
+   "rank": 58,
    "of": 365,
    "tie": false,
    "lowIsGood": false

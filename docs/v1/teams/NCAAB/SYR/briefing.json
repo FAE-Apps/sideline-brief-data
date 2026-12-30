@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "SYR",
   "name": "Syracuse Orange",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "11-2",
- "divisionPlace": "T-3rd in ACC (0-0 conference)",
- "streak": "W9",
+ "record": "11-3",
+ "divisionPlace": "T-4th in ACC (0-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Florida State",
-  "opponentRecord": "10-4",
-  "home": false,
-  "kickoffISO": "2026-12-29T23:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Tucker Center",
+  "week": "Game 15",
+  "opponent": "Georgia Tech",
+  "opponentRecord": "8-6",
+  "home": true,
+  "kickoffISO": "2027-01-02T17:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "12:00 PM ET",
+  "venue": "JMA Wireless Dome",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 92-44 vs. Binghamton",
-     "body": "Syracuse beat Binghamton 92-44 at home (Tue, Dec 22). That puts them at 11-2, T-3rd in ACC (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 67-53 at Florida State",
+     "body": "Syracuse lost to Florida State 67-53 on the road (Tue, Dec 29). That puts them at 11-3, T-4th in ACC (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Florida State",
-     "body": "Game 14: at Florida State (10-4), Tue, Dec 29 at 6:00 PM ET, Tucker Center.",
+     "title": "Up next: vs. Georgia Tech",
+     "body": "Game 15: vs. Georgia Tech (8-6), Sat, Jan 2 at 12:00 PM ET, JMA Wireless Dome.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Orange Fall to Florida State in Conference Opener",
+     "body": "Luke Wilson paced the Orange with 16 points and eight rebounds, but Syracuse (11-3) couldn't overcome a late surge by Florida State (11-4) and dropped a 67-53 decision to the Seminoles in Tallahassee on Tuesday night.",
+     "sources": [
+      {
+       "name": "Syracuse athletics",
+       "url": "https://cuse.com/news/2026/12/29/mens-basketball-orange-fall-to-florida-state-in-conference-opener"
+      }
+     ],
+     "image": "https://cuse.com/common/controls/image_handler.aspx?thumb_prefix=player&image_path=/images/2026/12/29/1920x1080_NoTag_q1_1_05.jpg",
+     "published": "2026-12-30T01:38:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://cuse.com/common/controls/image_handler.aspx?thumb_prefix=player&image_path=/images/2026/12/26/Web.jpg",
      "published": "2026-12-26T23:01:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Orange Rank 14th in Learfield Directors Cup",
-     "body": "With four Syracuse programs earning NCAA Championships appearances this fall, the Orange rank 14th in the Learfield Directors' Cup.",
-     "sources": [
-      {
-       "name": "Syracuse athletics",
-       "url": "https://cuse.com/news/2026/12/23/cross-country-orange-rank-14th-in-learfield-directors-cup"
-      }
-     ],
-     "image": "https://cuse.com/common/controls/image_handler.aspx?thumb_prefix=player&image_path=/images/2026/11/10/2026-11-06_FH_vs_Boston_College_ACC_Championship_Keith_Selects_198.jpg",
-     "published": "2026-12-23T21:11:00Z"
     }
    ]
   }
@@ -176,6 +176,13 @@
   {
    "team": "Virginia Cavaliers",
    "abbr": "UVA",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Florida State Seminoles",
+   "abbr": "FSU",
    "w": 1,
    "l": 0,
    "me": false
@@ -209,18 +216,18 @@
    "me": false
   },
   {
-   "team": "Syracuse Orange",
-   "abbr": "SYR",
-   "w": 0,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "California Golden Bears",
    "abbr": "CAL",
    "w": 0,
    "l": 0,
    "me": false
+  },
+  {
+   "team": "Syracuse Orange",
+   "abbr": "SYR",
+   "w": 0,
+   "l": 1,
+   "me": true
   },
   {
    "team": "Miami Hurricanes",
@@ -262,13 +269,6 @@
    "abbr": "NCSU",
    "w": 0,
    "l": 1,
-   "me": false
-  },
-  {
-   "team": "Florida State Seminoles",
-   "abbr": "FSU",
-   "w": 0,
-   "l": 0,
    "me": false
   },
   {
@@ -438,9 +438,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "6:00 PM ET",
-   "startISO": "2026-12-29T23:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "53-67"
   },
   {
    "wk": "15",
@@ -450,7 +449,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "12:00 PM ET",
-   "startISO": "2027-01-02T17:00:00Z"
+   "startISO": "2027-01-02T17:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -624,19 +624,19 @@
   }
  ],
  "scouting": {
-  "title": "Florida State Seminoles",
+  "title": "Georgia Tech Yellow Jackets",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 6:00 PM ET · Tucker Center"
+    "Sat, Jan 2 · 12:00 PM ET · JMA Wireless Dome"
    ],
    [
     "Record",
-    "10-4 · T-3rd in ACC (0-0 conference)"
+    "8-6 · T-4th in ACC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 76-73 vs. Bethune-Cookman"
+    "W 84-74 vs. Longwood"
    ],
    [
     "Streak",
@@ -644,11 +644,11 @@
    ],
    [
     "Offense",
-    "86.6 points per game (40th of 365)"
+    "81.4 points per game (116th of 365)"
    ],
    [
     "Defense",
-    "73.8 points allowed per game (224th of 365)"
+    "78.6 points allowed per game (312th of 365)"
    ]
   ],
   "keys": [],
@@ -661,27 +661,27 @@
  },
  "teamStats": [
   {
-   "v": "83.2",
+   "v": "81.0",
    "k": "Points per game",
-   "rank": 75,
+   "rank": 120,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1081 points in 13 games"
+   "d": "1134 points in 14 games"
   },
   {
-   "v": "62.0",
+   "v": "62.4",
    "k": "Points allowed per game",
-   "rank": 9,
+   "rank": 13,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "806 allowed"
+   "d": "873 allowed"
   },
   {
-   "v": "+275",
+   "v": "+261",
    "k": "Point differential",
-   "rank": 20,
+   "rank": 27,
    "of": 365,
    "tie": false,
    "lowIsGood": false

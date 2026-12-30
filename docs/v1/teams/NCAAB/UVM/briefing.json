@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "UVM",
   "name": "Vermont Catamounts",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-10",
- "divisionPlace": "T-6th in Am. East by overall record",
- "streak": "W1",
+ "record": "6-10",
+ "divisionPlace": "T-4th in Am. East by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Western New England",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-30T00:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Patrick Gymnasium",
+  "week": "Game 17",
+  "opponent": "Binghamton",
+  "opponentRecord": "9-6",
+  "home": false,
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Events Center (Binghamton)",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 74-43 at Robert Morris",
-     "body": "Vermont beat Robert Morris 74-43 on the road (Sun, Dec 20). That puts them at 5-10, T-6th in Am. East by overall record.",
+     "tag": "new",
+     "title": "Won 78-53 vs. Western New England",
+     "body": "Vermont beat Western New England 78-53 at home (Tue, Dec 29). That puts them at 6-10, T-4th in Am. East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Western New England",
-     "body": "Game 16: vs. Western New England, Tue, Dec 29 at 7:00 PM ET, Patrick Gymnasium.",
+     "title": "Up next: at Binghamton",
+     "body": "Game 17: at Binghamton (9-6), Sat, Jan 2 at 2:00 PM ET, Events Center (Binghamton).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -176,7 +176,7 @@
   {
    "team": "Binghamton Bearcats",
    "abbr": "BING",
-   "w": 8,
+   "w": 9,
    "l": 6,
    "me": false
   },
@@ -195,11 +195,11 @@
    "me": false
   },
   {
-   "team": "UMBC Retrievers",
-   "abbr": "UMBC",
+   "team": "Vermont Catamounts",
+   "abbr": "UVM",
    "w": 6,
-   "l": 9,
-   "me": false
+   "l": 10,
+   "me": true
   },
   {
    "team": "Bryant Bulldogs",
@@ -209,24 +209,24 @@
    "me": false
   },
   {
-   "team": "Vermont Catamounts",
-   "abbr": "UVM",
-   "w": 5,
+   "team": "UMBC Retrievers",
+   "abbr": "UMBC",
+   "w": 6,
    "l": 10,
-   "me": true
+   "me": false
   },
   {
    "team": "Maine Black Bears",
    "abbr": "ME",
    "w": 5,
-   "l": 10,
+   "l": 11,
    "me": false
   },
   {
    "team": "UAlbany Great Danes",
    "abbr": "ALB",
    "w": 4,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
@@ -395,9 +395,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-30T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "78-53"
   },
   {
    "wk": "17",
@@ -407,7 +406,8 @@
    "labelSpoken": "Game 17",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -550,32 +550,67 @@
    "startISO": "2027-03-03T00:00:00Z"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Binghamton Bearcats",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 2:00 PM ET · Events Center (Binghamton)"
+   ],
+   [
+    "Record",
+    "9-6 · 1st in Am. East by overall record"
+   ],
+   [
+    "Last game",
+    "W 88-59 vs. Marywood"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "70.1 points per game (307th of 365)"
+   ],
+   [
+    "Defense",
+    "70.9 points allowed per game (155th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "72.4",
+   "v": "72.8",
    "k": "Points per game",
-   "rank": 279,
+   "rank": 273,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1086 points in 15 games"
+   "d": "1164 points in 16 games"
   },
   {
-   "v": "72.3",
+   "v": "71.1",
    "k": "Points allowed per game",
-   "rank": 182,
+   "rank": 160,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1084 allowed"
+   "d": "1137 allowed"
   },
   {
-   "v": "+2",
+   "v": "+27",
    "k": "Point differential",
-   "rank": 255,
+   "rank": 233,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

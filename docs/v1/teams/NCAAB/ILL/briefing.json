@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "ILL",
   "name": "Illinois Fighting Illini",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "11-1",
+ "record": "12-1",
  "divisionPlace": "T-1st in Big Ten (2-0 conference)",
- "streak": "W9",
+ "streak": "W10",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Seattle U",
-  "opponentRecord": "11-3",
-  "home": true,
-  "kickoffISO": "2026-12-30T00:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "7:00 PM ET",
-  "venue": "State Farm Center",
+  "week": "Game 14",
+  "opponent": "Wisconsin",
+  "opponentRecord": "8-5",
+  "home": false,
+  "kickoffISO": "2027-01-03T01:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Kohl Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 103-91 vs. Missouri",
-     "body": "Illinois beat Missouri 103-91 on a neutral site (Sun, Dec 20). That puts them at 11-1, T-1st in Big Ten (2-0 conference).",
+     "tag": "new",
+     "title": "Won 99-76 vs. Seattle U",
+     "body": "Illinois beat Seattle U 99-76 at home (Tue, Dec 29). That puts them at 12-1, T-1st in Big Ten (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Seattle U",
-     "body": "Game 13: vs. Seattle U (11-3), Tue, Dec 29 at 7:00 PM ET, State Farm Center.",
+     "title": "Up next: at Wisconsin",
+     "body": "Game 14: at Wisconsin (8-5), Sat, Jan 2 at 8:00 PM ET, Kohl Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 1 in the AP Top 25",
-     "body": "Illinois is ranked No. 1 in the latest AP Top 25, at 11-1.",
+     "body": "Illinois is ranked No. 1 in the latest AP Top 25, at 12-1.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -444,9 +444,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-30T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "99-76"
   },
   {
    "wk": "14",
@@ -456,7 +455,8 @@
    "labelSpoken": "Game 14",
    "date": "Sat, Jan 2",
    "time": "8:00 PM ET",
-   "startISO": "2027-01-03T01:00:00Z"
+   "startISO": "2027-01-03T01:00:00Z",
+   "next": true
   },
   {
    "wk": "15",
@@ -636,31 +636,31 @@
   }
  ],
  "scouting": {
-  "title": "Seattle U Redhawks",
+  "title": "Wisconsin Badgers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 7:00 PM ET · State Farm Center"
+    "Sat, Jan 2 · 8:00 PM ET · Kohl Center"
    ],
    [
     "Record",
-    "11-3 · 1st in WCC by overall record"
+    "8-5 · T-6th in Big Ten (1-1 conference)"
    ],
    [
     "Last game",
-    "W 85-71 vs. UC Davis"
+    "W 71-40 vs. Purdue Fort Wayne"
    ],
    [
     "Streak",
-    "W6"
+    "W2"
    ],
    [
     "Offense",
-    "79.1 points per game (146th of 365)"
+    "71.7 points per game (290th of 365)"
    ],
    [
     "Defense",
-    "63.0 points allowed per game (24th of 365)"
+    "64.3 points allowed per game (34th of 365)"
    ]
   ],
   "keys": [],
@@ -673,25 +673,25 @@
  },
  "teamStats": [
   {
-   "v": "106.6",
+   "v": "106.0",
    "k": "Points per game",
    "rank": 1,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1279 points in 12 games"
+   "d": "1378 points in 13 games"
   },
   {
-   "v": "72.8",
+   "v": "73.0",
    "k": "Points allowed per game",
-   "rank": 196,
+   "rank": 206,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "873 allowed"
+   "d": "949 allowed"
   },
   {
-   "v": "+406",
+   "v": "+429",
    "k": "Point differential",
    "rank": 1,
    "of": 365,

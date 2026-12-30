@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "TCU",
   "name": "TCU Horned Frogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "11-2",
- "divisionPlace": "T-5th in Big 12 by overall record",
- "streak": "W6",
+ "record": "12-2",
+ "divisionPlace": "T-3rd in Big 12 by overall record",
+ "streak": "W7",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Oral Roberts",
-  "opponentRecord": "7-6",
-  "home": true,
-  "kickoffISO": "2026-12-30T01:00:00Z",
-  "dateLabel": "Tue, Dec 29",
+  "week": "Game 15",
+  "opponent": "No. 3 Houston",
+  "opponentRecord": "13-1",
+  "home": false,
+  "kickoffISO": "2027-01-03T01:00:00Z",
+  "dateLabel": "Sat, Jan 2",
   "timeLabel": "8:00 PM ET",
-  "venue": "Schollmaier Arena",
+  "venue": "Fertitta Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 99-79 vs. Houston Christian",
-     "body": "TCU beat Houston Christian 99-79 at home (Tue, Dec 22). That puts them at 11-2, T-5th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Won 78-67 vs. Oral Roberts",
+     "body": "TCU beat Oral Roberts 78-67 at home (Tue, Dec 29). That puts them at 12-2, T-3rd in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Oral Roberts",
-     "body": "Game 14: vs. Oral Roberts (7-6), Tue, Dec 29 at 8:00 PM ET, Schollmaier Arena.",
+     "title": "Up next: at Houston",
+     "body": "Game 15: at No. 3 Houston (13-1), Sat, Jan 2 at 8:00 PM ET, Fertitta Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -183,7 +183,7 @@
   {
    "team": "Cincinnati Bearcats",
    "abbr": "CIN",
-   "w": 12,
+   "w": 13,
    "l": 1,
    "me": false
   },
@@ -195,25 +195,25 @@
    "me": false
   },
   {
-   "team": "West Virginia Mountaineers",
-   "abbr": "WVU",
-   "w": 12,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "Kansas Jayhawks",
    "abbr": "KU",
-   "w": 11,
+   "w": 12,
    "l": 2,
    "me": false
   },
   {
    "team": "TCU Horned Frogs",
    "abbr": "TCU",
-   "w": 11,
+   "w": 12,
    "l": 2,
    "me": true
+  },
+  {
+   "team": "West Virginia Mountaineers",
+   "abbr": "WVU",
+   "w": 12,
+   "l": 2,
+   "me": false
   },
   {
    "team": "Oklahoma State Cowboys",
@@ -253,7 +253,7 @@
   {
    "team": "Baylor Bears",
    "abbr": "BAY",
-   "w": 8,
+   "w": 9,
    "l": 3,
    "me": false
   },
@@ -424,9 +424,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-30T01:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "78-67"
   },
   {
    "wk": "15",
@@ -436,7 +435,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "8:00 PM ET",
-   "startISO": "2027-01-03T01:00:00Z"
+   "startISO": "2027-01-03T01:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -604,31 +604,35 @@
   }
  ],
  "scouting": {
-  "title": "Oral Roberts Golden Eagles",
+  "title": "Houston Cougars",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 8:00 PM ET · Schollmaier Arena"
+    "Sat, Jan 2 · 8:00 PM ET · Fertitta Center"
    ],
    [
     "Record",
-    "7-6 · 3rd in Summit by overall record"
+    "13-1 · T-1st in Big 12 by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 3 in the AP Top 25"
    ],
    [
     "Last game",
-    "W 105-57 vs. Central Baptist College"
+    "W 95-58 vs. Texas A&M-Corpus Christi"
    ],
    [
     "Streak",
-    "W1"
+    "W2"
    ],
    [
     "Offense",
-    "77.5 points per game (177th of 365)"
+    "84.3 points per game (57th of 365)"
    ],
    [
     "Defense",
-    "70.6 points allowed per game (145th of 365)"
+    "62.7 points allowed per game (18th of 365)"
    ]
   ],
   "keys": [],
@@ -641,29 +645,29 @@
  },
  "teamStats": [
   {
-   "v": "88.7",
+   "v": "87.9",
    "k": "Points per game",
-   "rank": 18,
+   "rank": 25,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1153 points in 13 games"
+   "d": "1231 points in 14 games"
   },
   {
-   "v": "71.1",
+   "v": "70.8",
    "k": "Points allowed per game",
-   "rank": 159,
+   "rank": 150,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "924 allowed"
+   "d": "991 allowed"
   },
   {
-   "v": "+229",
+   "v": "+240",
    "k": "Point differential",
-   "rank": 41,
+   "rank": 37,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "CHST",
   "name": "Chicago State Cougars",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-11",
+ "record": "4-12",
  "divisionPlace": "8th in NEC by overall record",
- "streak": "L3",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Northwestern",
-  "opponentRecord": "6-7",
-  "home": false,
-  "kickoffISO": "2026-12-30T01:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Welsh-Ryan Arena",
+  "week": "Game 17",
+  "opponent": "Central Connecticut",
+  "opponentRecord": "7-7",
+  "home": true,
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Jones Convocation Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 71-48 at Missouri",
-     "body": "Chicago State lost to Missouri 71-48 on the road (Tue, Dec 22). That puts them at 4-11, 8th in NEC by overall record.",
+     "tag": "new",
+     "title": "Lost 83-62 at Northwestern",
+     "body": "Chicago State lost to Northwestern 83-62 on the road (Tue, Dec 29). That puts them at 4-12, 8th in NEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Northwestern",
-     "body": "Game 16: at Northwestern (6-7), Tue, Dec 29 at 8:00 PM ET, Welsh-Ryan Arena.",
+     "title": "Up next: vs. Central Connecticut",
+     "body": "Game 17: vs. Central Connecticut (7-7), Sat, Jan 2 at 2:00 PM ET, Jones Convocation Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -135,7 +135,7 @@
    "team": "Fairleigh Dickinson Knights",
    "abbr": "FDU",
    "w": 9,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
@@ -146,17 +146,17 @@
    "me": false
   },
   {
+   "team": "Central Connecticut Blue Devils",
+   "abbr": "CCSU",
+   "w": 7,
+   "l": 7,
+   "me": false
+  },
+  {
    "team": "Stonehill Skyhawks",
    "abbr": "STO",
    "w": 7,
    "l": 8,
-   "me": false
-  },
-  {
-   "team": "Central Connecticut Blue Devils",
-   "abbr": "CCSU",
-   "w": 6,
-   "l": 7,
    "me": false
   },
   {
@@ -169,7 +169,7 @@
   {
    "team": "Le Moyne Dolphins",
    "abbr": "LEM",
-   "w": 5,
+   "w": 6,
    "l": 10,
    "me": false
   },
@@ -184,14 +184,14 @@
    "team": "Chicago State Cougars",
    "abbr": "CHST",
    "w": 4,
-   "l": 11,
+   "l": 12,
    "me": true
   },
   {
    "team": "Long Island University Sharks",
    "abbr": "LIU",
    "w": 2,
-   "l": 12,
+   "l": 13,
    "me": false
   }
  ],
@@ -353,9 +353,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-30T01:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "62-83"
   },
   {
    "wk": "17",
@@ -365,7 +364,8 @@
    "labelSpoken": "Game 17",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -497,31 +497,31 @@
   }
  ],
  "scouting": {
-  "title": "Northwestern Wildcats",
+  "title": "Central Connecticut Blue Devils",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 8:00 PM ET · Welsh-Ryan Arena"
+    "Sat, Jan 2 · 2:00 PM ET · Jones Convocation Center"
    ],
    [
     "Record",
-    "6-7 · T-14th in Big Ten (0-2 conference)"
+    "7-7 · T-2nd in NEC by overall record"
    ],
    [
     "Last game",
-    "L 71-96 vs. Oklahoma State"
+    "W 91-54 vs. Elms College"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "69.2 points per game (315th of 365)"
+    "66.6 points per game (332nd of 365)"
    ],
    [
     "Defense",
-    "73.2 points allowed per game (207th of 365)"
+    "66.9 points allowed per game (74th of 365)"
    ]
   ],
   "keys": [],
@@ -534,27 +534,27 @@
  },
  "teamStats": [
   {
-   "v": "61.0",
+   "v": "61.1",
    "k": "Points per game",
    "rank": 359,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "915 points in 15 games"
+   "d": "977 points in 16 games"
   },
   {
-   "v": "76.8",
+   "v": "77.2",
    "k": "Points allowed per game",
-   "rank": 280,
+   "rank": 290,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1152 allowed"
+   "d": "1235 allowed"
   },
   {
-   "v": "-237",
+   "v": "-258",
    "k": "Point differential",
-   "rank": 357,
+   "rank": 358,
    "of": 365,
    "tie": false,
    "lowIsGood": false

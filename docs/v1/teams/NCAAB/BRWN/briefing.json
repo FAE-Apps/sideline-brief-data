@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "BRWN",
   "name": "Brown Bears",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-8",
+ "record": "7-8",
  "divisionPlace": "7th in Ivy by overall record",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Maine",
-  "opponentRecord": "5-10",
-  "home": true,
-  "kickoffISO": "2026-12-29T23:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Pizzitola Sports Center",
+  "week": "Game 16",
+  "opponent": "Yale",
+  "opponentRecord": "8-6",
+  "home": false,
+  "kickoffISO": "2027-01-05T00:00:00Z",
+  "dateLabel": "Mon, Jan 4",
+  "timeLabel": "7:00 PM ET",
+  "venue": "John J. Lee Amphitheater",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 78-71 vs. Stony Brook",
-     "body": "Brown beat Stony Brook 78-71 at home (Tue, Dec 22). That puts them at 6-8, 7th in Ivy by overall record.",
+     "tag": "new",
+     "title": "Won 62-46 vs. Maine",
+     "body": "Brown beat Maine 62-46 at home (Tue, Dec 29). That puts them at 7-8, 7th in Ivy by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Maine",
-     "body": "Game 15: vs. Maine (5-10), Tue, Dec 29 at 6:00 PM ET, Pizzitola Sports Center.",
+     "title": "Up next: at Yale",
+     "body": "Game 16: at Yale (8-6), Mon, Jan 4 at 7:00 PM ET, John J. Lee Amphitheater.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Men’s Basketball Cruises Past Maine, 62-46",
+     "body": "PROVIDENCE, R.I. - Behind a strong defensive performance and a balanced scoring effort, the Brown men's basketball team (7-8) defeated Maine (5-11), 62-46, on Tuesday evening at the Pizzitola Sports Center.",
+     "sources": [
+      {
+       "name": "Brown athletics",
+       "url": "https://brownbears.com/news/2026/12/29/mens-basketball-mens-basketball-cruises-past-maine-62-46"
+      }
+     ],
+     "image": "https://brownbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/story_image_safe_area_copy.jpg",
+     "published": "2026-12-30T01:42:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -82,20 +96,6 @@
      ],
      "image": "https://brownbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/24/MBB_Preview_-_Maine.jpg",
      "published": "2026-12-28T13:44:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Bollin Nets Career High as Men’s Basketball Outlasts Stony Brook in Overtime",
-     "body": "PROVIDENCE, R.I. - Behind a career-high 22 points from Timmy Bollin and a game-tying three-pointer from Jeremiah Jenkins with four seconds remaining in regulation, the Brown men's basketball team (6-8) defeated Stony Brook (10-4), 78-71, in overtime on Tuesday afternoon at the Pizzitola Sports Center.",
-     "sources": [
-      {
-       "name": "Brown athletics",
-       "url": "https://brownbears.com/news/2026/12/22/mens-basketball-bollin-nets-career-high-as-mens-basketball-outlasts-stony-brook-in-overtime"
-      }
-     ],
-     "image": "https://brownbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/story_image_safe_area_copy.jpg",
-     "published": "2026-12-23T00:06:00Z"
     }
    ]
   }
@@ -113,7 +113,7 @@
   {
    "team": "Columbia Lions",
    "abbr": "COLU",
-   "w": 9,
+   "w": 10,
    "l": 4,
    "me": false
   },
@@ -148,7 +148,7 @@
   {
    "team": "Brown Bears",
    "abbr": "BRWN",
-   "w": 6,
+   "w": 7,
    "l": 8,
    "me": true
   },
@@ -308,9 +308,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "6:00 PM ET",
-   "startISO": "2026-12-29T23:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "62-46"
   },
   {
    "wk": "16",
@@ -320,7 +319,8 @@
    "labelSpoken": "Game 16",
    "date": "Mon, Jan 4",
    "time": "7:00 PM ET",
-   "startISO": "2027-01-05T00:00:00Z"
+   "startISO": "2027-01-05T00:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -452,31 +452,31 @@
   }
  ],
  "scouting": {
-  "title": "Maine Black Bears",
+  "title": "Yale Bulldogs",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 6:00 PM ET · Pizzitola Sports Center"
+    "Mon, Jan 4 · 7:00 PM ET · John J. Lee Amphitheater"
    ],
    [
     "Record",
-    "5-10 · T-6th in Am. East by overall record"
+    "8-6 · T-3rd in Ivy by overall record"
    ],
    [
     "Last game",
-    "L 56-72 vs. Merrimack"
+    "W 100-50 vs. St. Joseph's (NY)"
    ],
    [
     "Streak",
-    "L4"
+    "W1"
    ],
    [
     "Offense",
-    "66.0 points per game (337th of 365)"
+    "72.8 points per game (271st of 365)"
    ],
    [
     "Defense",
-    "73.1 points allowed per game (206th of 365)"
+    "66.6 points allowed per game (64th of 365)"
    ]
   ],
   "keys": [],
@@ -489,27 +489,27 @@
  },
  "teamStats": [
   {
-   "v": "72.9",
+   "v": "72.2",
    "k": "Points per game",
-   "rank": 268,
+   "rank": 283,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1021 points in 14 games"
+   "d": "1083 points in 15 games"
   },
   {
-   "v": "70.1",
+   "v": "68.5",
    "k": "Points allowed per game",
-   "rank": 128,
+   "rank": 98,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "981 allowed"
+   "d": "1027 allowed"
   },
   {
-   "v": "+40",
+   "v": "+56",
    "k": "Point differential",
-   "rank": 217,
+   "rank": 202,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T10:46:30Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:46 AM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "CHA",
   "name": "Charlotte Hornets",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "13-18",
- "divisionPlace": "T-10th in the Eastern Conference",
- "streak": "W4",
+ "record": "14-18",
+ "divisionPlace": "10th in the Eastern Conference",
+ "streak": "W5",
  "nextGame": {
-  "week": "Game 32",
-  "opponent": "Magic",
-  "opponentRecord": "17-14",
+  "week": "Game 33",
+  "opponent": "Spurs",
+  "opponentRecord": "28-7",
   "home": true,
-  "kickoffISO": "2026-12-30T00:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2026-12-31T18:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "1:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 129-123 at Heat",
-     "body": "The Hornets beat the Heat 129-123 on the road (Sun, Dec 27). They are 13-18, T-10th in the Eastern Conference.",
+     "title": "Won 102-79 vs. Magic",
+     "body": "The Hornets beat the Magic 102-79 at home (Tue, Dec 29). They are 14-18, 10th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Magic",
-     "body": "Game 32: vs. the Magic (17-14), Tue, Dec 29 at 7:00 PM ET.",
+     "title": "Up next: vs. Spurs",
+     "body": "Game 33: vs. the Spurs (28-7), Thu, Dec 31 at 1:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -78,6 +78,13 @@
    "me": false
   },
   {
+   "team": "Atlanta Hawks",
+   "abbr": "ATL",
+   "w": 19,
+   "l": 13,
+   "me": false
+  },
+  {
    "team": "Detroit Pistons",
    "abbr": "DET",
    "w": 19,
@@ -85,17 +92,10 @@
    "me": false
   },
   {
-   "team": "Atlanta Hawks",
-   "abbr": "ATL",
-   "w": 18,
-   "l": 13,
-   "me": false
-  },
-  {
    "team": "Orlando Magic",
    "abbr": "ORL",
    "w": 17,
-   "l": 14,
+   "l": 15,
    "me": false
   },
   {
@@ -115,14 +115,14 @@
   {
    "team": "Indiana Pacers",
    "abbr": "IND",
-   "w": 14,
+   "w": 15,
    "l": 18,
    "me": false
   },
   {
    "team": "Charlotte Hornets",
    "abbr": "CHA",
-   "w": 13,
+   "w": 14,
    "l": 18,
    "me": true
   },
@@ -130,7 +130,7 @@
    "team": "Chicago Bulls",
    "abbr": "CHI",
    "w": 13,
-   "l": 18,
+   "l": 19,
    "me": false
   },
   {
@@ -480,9 +480,8 @@
    "label": "Gm 32",
    "labelSpoken": "Game 32",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-30T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "102-79"
   },
   {
    "wk": "33",
@@ -492,7 +491,8 @@
    "labelSpoken": "Game 33",
    "date": "Thu, Dec 31",
    "time": "1:00 PM ET",
-   "startISO": "2026-12-31T18:00:00Z"
+   "startISO": "2026-12-31T18:00:00Z",
+   "next": true
   },
   {
    "wk": "34",
@@ -986,31 +986,31 @@
   }
  ],
  "scouting": {
-  "title": "Orlando Magic",
+  "title": "San Antonio Spurs",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 7:00 PM ET"
+    "Thu, Dec 31 · 1:00 PM ET"
    ],
    [
     "Record",
-    "17-14 · 6th in the Eastern Conference"
+    "28-7 · 1st in the Western Conference"
    ],
    [
     "Last game",
-    "W 113-92 vs. Bucks"
+    "W 132-96 vs. Hawks"
    ],
    [
     "Streak",
-    "W2"
+    "W5"
    ],
    [
     "Offense",
-    "109.2 points per game (24th of 30)"
+    "114.5 points per game (9th of 30)"
    ],
    [
     "Defense",
-    "107.9 points allowed per game (4th of 30)"
+    "104.6 points allowed per game (2nd of 30)"
    ]
   ],
   "keys": [],
@@ -1023,27 +1023,27 @@
  },
  "teamStats": [
   {
-   "v": "105.8",
+   "v": "105.7",
    "k": "Points per game",
    "rank": 30,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3279 points in 31 games"
+   "d": "3381 points in 32 games"
   },
   {
-   "v": "109.1",
+   "v": "108.1",
    "k": "Points allowed per game",
-   "rank": 8,
+   "rank": 6,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3381 allowed"
+   "d": "3460 allowed"
   },
   {
-   "v": "-102",
+   "v": "-79",
    "k": "Point differential",
-   "rank": 23,
+   "rank": 22,
    "of": 30,
    "tie": false,
    "lowIsGood": false

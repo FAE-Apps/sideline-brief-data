@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "SCU",
   "name": "Santa Clara Broncos",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-5",
- "divisionPlace": "T-5th in WCC by overall record",
- "streak": "W2",
+ "record": "11-5",
+ "divisionPlace": "5th in WCC by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Dominican (CA)",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-30T01:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Leavey Center",
+  "week": "Game 17",
+  "opponent": "Pacific",
+  "opponentRecord": "10-5",
+  "home": false,
+  "kickoffISO": "2027-01-03T00:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Alex G. Spanos Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 100-85 vs. Oregon State",
-     "body": "Santa Clara beat Oregon State 100-85 on a neutral site (Wed, Dec 23). That puts them at 10-5, T-5th in WCC by overall record.",
+     "tag": "new",
+     "title": "Won 139-70 vs. Dominican (CA)",
+     "body": "Santa Clara beat Dominican (CA) 139-70 at home (Tue, Dec 29). That puts them at 11-5, 5th in WCC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Dominican (CA)",
-     "body": "Game 16: vs. Dominican (CA), Tue, Dec 29 at 8:00 PM ET, Leavey Center.",
+     "title": "Up next: at Pacific",
+     "body": "Game 17: at Pacific (10-5), Sat, Jan 2 at 7:00 PM ET, Alex G. Spanos Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -174,13 +174,6 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Seattle U Redhawks",
-   "abbr": "SEA",
-   "w": 11,
-   "l": 3,
-   "me": false
-  },
-  {
    "team": "Saint Mary's Gaels",
    "abbr": "SMC",
    "w": 11,
@@ -195,6 +188,13 @@
    "me": false
   },
   {
+   "team": "Seattle U Redhawks",
+   "abbr": "SEA",
+   "w": 11,
+   "l": 4,
+   "me": false
+  },
+  {
    "team": "San Diego Toreros",
    "abbr": "USD",
    "w": 10,
@@ -202,18 +202,18 @@
    "me": false
   },
   {
+   "team": "Santa Clara Broncos",
+   "abbr": "SCU",
+   "w": 11,
+   "l": 5,
+   "me": true
+  },
+  {
    "team": "Pacific Tigers",
    "abbr": "PAC",
    "w": 10,
    "l": 5,
    "me": false
-  },
-  {
-   "team": "Santa Clara Broncos",
-   "abbr": "SCU",
-   "w": 10,
-   "l": 5,
-   "me": true
   },
   {
    "team": "San Francisco Dons",
@@ -402,9 +402,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-30T01:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "139-70"
   },
   {
    "wk": "17",
@@ -414,7 +413,8 @@
    "labelSpoken": "Game 17",
    "date": "Sat, Jan 2",
    "time": "7:00 PM ET",
-   "startISO": "2027-01-03T00:00:00Z"
+   "startISO": "2027-01-03T00:00:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -543,30 +543,65 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Pacific Tigers",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 7:00 PM ET · Alex G. Spanos Center"
+   ],
+   [
+    "Record",
+    "10-5 · 6th in WCC by overall record"
+   ],
+   [
+    "Last game",
+    "W 83-75 at Sacramento State"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "74.3 points per game (242nd of 365)"
+   ],
+   [
+    "Defense",
+    "63.3 points allowed per game (26th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "84.5",
+   "v": "87.9",
    "k": "Points per game",
-   "rank": 52,
+   "rank": 24,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1268 points in 15 games"
+   "d": "1407 points in 16 games"
   },
   {
-   "v": "78.8",
+   "v": "78.2",
    "k": "Points allowed per game",
-   "rank": 316,
+   "rank": 306,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "1182 allowed"
+   "d": "1252 allowed"
   },
   {
-   "v": "+86",
+   "v": "+155",
    "k": "Point differential",
-   "rank": 172,
+   "rank": 102,
    "of": 365,
    "tie": true,
    "lowIsGood": false

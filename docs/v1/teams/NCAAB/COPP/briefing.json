@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "COPP",
   "name": "Coppin State Eagles",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-13",
+ "record": "4-13",
  "divisionPlace": "7th in MEAC by overall record",
- "streak": "L4",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 17",
-  "opponent": "UMBC",
+  "week": "Game 18",
+  "opponent": "Delaware State",
   "opponentRecord": "6-9",
-  "home": false,
-  "kickoffISO": "2026-12-29T23:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Chesapeake Employers Insurance Arena",
+  "home": true,
+  "kickoffISO": "2027-01-02T22:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Physical Education Complex",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 70-57 at James Madison",
-     "body": "Coppin State lost to James Madison 70-57 on the road (Tue, Dec 22). That puts them at 3-13, 7th in MEAC by overall record.",
+     "tag": "new",
+     "title": "Won 75-63 at UMBC",
+     "body": "Coppin State beat UMBC 75-63 on the road (Tue, Dec 29). That puts them at 4-13, 7th in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at UMBC",
-     "body": "Game 17: at UMBC (6-9), Tue, Dec 29 at 6:00 PM ET, Chesapeake Employers Insurance Arena.",
+     "title": "Up next: vs. Delaware State",
+     "body": "Game 18: vs. Delaware State (6-9), Sat, Jan 2 at 5:00 PM ET, Physical Education Complex.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Williams Scores Career High as Men’s Hoops Closes 2026 with Win at UMBC",
+     "body": "CATONSVILLE, Md. – Hussain Williams hit five 3-pointers and scored a career-high 26 points to lead Coppin State's men's basketball team to a 75-63 victory at UMBC on Tuesday night at Chesapeake Employers Insurance Arena. The Eagles now stand at 4-13 on the season while the Retrievers fell to 6-10.",
+     "sources": [
+      {
+       "name": "Coppin State athletics",
+       "url": "https://coppinstatesports.com/news/2026/12/29/mens-basketball-williams-scores-career-high-as-mens-hoops-closes-2026-with-win-at-umbc.aspx"
+      }
+     ],
+     "image": "https://coppinstatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/Williams_vsCentralPenn_MBB_00033.jpg",
+     "published": "2026-12-30T01:24:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://coppinstatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/Johnson_A126524.jpg",
      "published": "2026-12-04T18:55:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men’s Hoops Breaks Record for Points Allowed in Shot Clock Era in Win Over Central Penn",
-     "body": "BALTIMORE – Coppin State's men's basketball team broke a school-record for fewest points allowed during the shot clock era with a 106-27 victory over Central Penn on Monday night at PEC Arena.",
-     "sources": [
-      {
-       "name": "Coppin State athletics",
-       "url": "https://coppinstatesports.com/news/2026/11/30/mens-basketball-mens-hoops-breaks-record-for-points-allowed-in-shot-clock-era-in-win-over-central-penn.aspx"
-      }
-     ],
-     "image": "https://coppinstatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/Taylor_A128390.jpg",
-     "published": "2026-12-01T03:40:00Z"
     }
    ]
   }
@@ -184,14 +184,7 @@
    "team": "Delaware State Hornets",
    "abbr": "DSU",
    "w": 6,
-   "l": 8,
-   "me": false
-  },
-  {
-   "team": "Norfolk State Spartans",
-   "abbr": "NORF",
-   "w": 5,
-   "l": 12,
+   "l": 9,
    "me": false
   },
   {
@@ -202,10 +195,17 @@
    "me": false
   },
   {
+   "team": "Norfolk State Spartans",
+   "abbr": "NORF",
+   "w": 5,
+   "l": 13,
+   "me": false
+  },
+  {
    "team": "South Carolina State Bulldogs",
    "abbr": "SCST",
    "w": 4,
-   "l": 10,
+   "l": 11,
    "me": false
   },
   {
@@ -218,7 +218,7 @@
   {
    "team": "Coppin State Eagles",
    "abbr": "COPP",
-   "w": 3,
+   "w": 4,
    "l": 13,
    "me": true
   },
@@ -398,9 +398,8 @@
    "label": "Gm 17",
    "labelSpoken": "Game 17",
    "date": "Tue, Dec 29",
-   "time": "6:00 PM ET",
-   "startISO": "2026-12-29T23:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "75-63"
   },
   {
    "wk": "18",
@@ -410,7 +409,8 @@
    "labelSpoken": "Game 18",
    "date": "Sat, Jan 2",
    "time": "5:00 PM ET",
-   "startISO": "2027-01-02T22:00:00Z"
+   "startISO": "2027-01-02T22:00:00Z",
+   "next": true
   },
   {
    "wk": "19",
@@ -554,31 +554,31 @@
   }
  ],
  "scouting": {
-  "title": "UMBC Retrievers",
+  "title": "Delaware State Hornets",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 6:00 PM ET · Chesapeake Employers Insurance Arena"
+    "Sat, Jan 2 · 5:00 PM ET · Physical Education Complex"
    ],
    [
     "Record",
-    "6-9 · T-3rd in Am. East by overall record"
+    "6-9 · 2nd in MEAC by overall record"
    ],
    [
     "Last game",
-    "L 54-94 at Grand Canyon"
+    "L 51-104 at Rutgers"
    ],
    [
     "Streak",
-    "L3"
+    "L1"
    ],
    [
     "Offense",
-    "64.5 points per game (345th of 365)"
+    "71.3 points per game (296th of 365)"
    ],
    [
     "Defense",
-    "73.0 points allowed per game (201st of 365)"
+    "75.7 points allowed per game (260th of 365)"
    ]
   ],
   "keys": [],
@@ -591,27 +591,27 @@
  },
  "teamStats": [
   {
-   "v": "63.6",
+   "v": "64.3",
    "k": "Points per game",
-   "rank": 355,
+   "rank": 347,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1018 points in 16 games"
+   "d": "1093 points in 17 games"
   },
   {
-   "v": "72.6",
+   "v": "72.0",
    "k": "Points allowed per game",
-   "rank": 190,
+   "rank": 184,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1161 allowed"
+   "d": "1224 allowed"
   },
   {
-   "v": "-143",
+   "v": "-131",
    "k": "Point differential",
-   "rank": 342,
+   "rank": 337,
    "of": 365,
    "tie": false,
    "lowIsGood": false

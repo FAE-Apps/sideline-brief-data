@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "MRMK",
   "name": "Merrimack Warriors",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-8",
- "divisionPlace": "T-5th in Metro (1-1 conference)",
- "streak": "W1",
+ "record": "6-8",
+ "divisionPlace": "T-4th in Metro (2-1 conference)",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Iona",
-  "opponentRecord": "6-8",
-  "home": true,
-  "kickoffISO": "2026-12-30T00:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Lawler Arena",
+  "week": "Game 15",
+  "opponent": "Manhattan",
+  "opponentRecord": "7-7",
+  "home": false,
+  "kickoffISO": "2027-01-01T19:00:00Z",
+  "dateLabel": "Fri, Jan 1",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Draddy Gymnasium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 72-56 at Maine",
-     "body": "Merrimack beat Maine 72-56 on the road (Mon, Dec 21). That puts them at 5-8, T-5th in Metro (1-1 conference).",
+     "tag": "new",
+     "title": "Won 64-61 vs. Iona",
+     "body": "Merrimack beat Iona 64-61 at home (Tue, Dec 29). That puts them at 6-8, T-4th in Metro (2-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Iona",
-     "body": "Game 14: vs. Iona (6-8), Tue, Dec 29 at 7:00 PM ET, Lawler Arena.",
+     "title": "Up next: at Manhattan",
+     "body": "Game 15: at Manhattan (7-7), Fri, Jan 1 at 2:00 PM ET, Draddy Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -106,20 +106,13 @@
   {
    "team": "Siena Saints",
    "abbr": "SIE",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
   {
    "team": "Niagara Purple Eagles",
    "abbr": "NIA",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Iona Gaels",
-   "abbr": "IONA",
    "w": 2,
    "l": 0,
    "me": false
@@ -132,23 +125,23 @@
    "me": false
   },
   {
-   "team": "Fairfield Stags",
-   "abbr": "FAIR",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Merrimack Warriors",
    "abbr": "MRMK",
-   "w": 1,
+   "w": 2,
    "l": 1,
    "me": true
   },
   {
+   "team": "Iona Gaels",
+   "abbr": "IONA",
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Mount St. Mary's Mountaineers",
    "abbr": "MSM",
-   "w": 1,
+   "w": 2,
    "l": 1,
    "me": false
   },
@@ -160,10 +153,24 @@
    "me": false
   },
   {
+   "team": "Fairfield Stags",
+   "abbr": "FAIR",
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Quinnipiac Bobcats",
+   "abbr": "QUIN",
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Rider Broncs",
    "abbr": "RID",
    "w": 1,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -177,14 +184,7 @@
    "team": "Marist Red Foxes",
    "abbr": "MRST",
    "w": 0,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Quinnipiac Bobcats",
-   "abbr": "QUIN",
-   "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
@@ -333,9 +333,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-30T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "64-61"
   },
   {
    "wk": "15",
@@ -345,7 +344,8 @@
    "labelSpoken": "Game 15",
    "date": "Fri, Jan 1",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-01T19:00:00Z"
+   "startISO": "2027-01-01T19:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -503,31 +503,31 @@
   }
  ],
  "scouting": {
-  "title": "Iona Gaels",
+  "title": "Manhattan Jaspers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 7:00 PM ET · Lawler Arena"
+    "Fri, Jan 1 · 2:00 PM ET · Draddy Gymnasium"
    ],
    [
     "Record",
-    "6-8 · T-1st in Metro (2-0 conference)"
+    "7-7 · T-11th in Metro (0-2 conference)"
    ],
    [
     "Last game",
-    "L 75-83 at Saint Mary's"
+    "W 64-55 at New Hampshire"
    ],
    [
     "Streak",
-    "L2"
+    "W4"
    ],
    [
     "Offense",
-    "66.4 points per game (336th of 365)"
+    "71.4 points per game (294th of 365)"
    ],
    [
     "Defense",
-    "69.1 points allowed per game (107th of 365)"
+    "73.4 points allowed per game (215th of 365)"
    ]
   ],
   "keys": [],
@@ -540,29 +540,29 @@
  },
  "teamStats": [
   {
-   "v": "64.2",
+   "v": "64.1",
    "k": "Points per game",
-   "rank": 349,
+   "rank": 350,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": false,
+   "d": "898 points in 14 games"
+  },
+  {
+   "v": "66.9",
+   "k": "Points allowed per game",
+   "rank": 74,
    "of": 365,
    "tie": true,
-   "lowIsGood": false,
-   "d": "834 points in 13 games"
-  },
-  {
-   "v": "67.3",
-   "k": "Points allowed per game",
-   "rank": 77,
-   "of": 365,
-   "tie": false,
    "lowIsGood": true,
-   "d": "875 allowed"
+   "d": "936 allowed"
   },
   {
-   "v": "-41",
+   "v": "-38",
    "k": "Point differential",
-   "rank": 289,
+   "rank": 288,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

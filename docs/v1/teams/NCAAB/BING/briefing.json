@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "BING",
   "name": "Binghamton Bearcats",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-6",
+ "record": "9-6",
  "divisionPlace": "1st in Am. East by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Marywood",
-  "opponentRecord": null,
+  "week": "Game 16",
+  "opponent": "Vermont",
+  "opponentRecord": "6-10",
   "home": true,
-  "kickoffISO": "2026-12-29T23:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "6:00 PM ET",
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "2:00 PM ET",
   "venue": "Events Center (Binghamton)",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 92-44 at Syracuse",
-     "body": "Binghamton lost to Syracuse 92-44 on the road (Tue, Dec 22). That puts them at 8-6, 1st in Am. East by overall record.",
+     "tag": "new",
+     "title": "Won 88-59 vs. Marywood",
+     "body": "Binghamton beat Marywood 88-59 at home (Tue, Dec 29). That puts them at 9-6, 1st in Am. East by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Marywood",
-     "body": "Game 15: vs. Marywood, Tue, Dec 29 at 6:00 PM ET, Events Center (Binghamton).",
+     "title": "Up next: vs. Vermont",
+     "body": "Game 16: vs. Vermont (6-10), Sat, Jan 2 at 2:00 PM ET, Events Center (Binghamton).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -59,7 +59,7 @@
   {
    "team": "Binghamton Bearcats",
    "abbr": "BING",
-   "w": 8,
+   "w": 9,
    "l": 6,
    "me": true
   },
@@ -78,10 +78,10 @@
    "me": false
   },
   {
-   "team": "UMBC Retrievers",
-   "abbr": "UMBC",
+   "team": "Vermont Catamounts",
+   "abbr": "UVM",
    "w": 6,
-   "l": 9,
+   "l": 10,
    "me": false
   },
   {
@@ -92,9 +92,9 @@
    "me": false
   },
   {
-   "team": "Vermont Catamounts",
-   "abbr": "UVM",
-   "w": 5,
+   "team": "UMBC Retrievers",
+   "abbr": "UMBC",
+   "w": 6,
    "l": 10,
    "me": false
   },
@@ -102,14 +102,14 @@
    "team": "Maine Black Bears",
    "abbr": "ME",
    "w": 5,
-   "l": 10,
+   "l": 11,
    "me": false
   },
   {
    "team": "UAlbany Great Danes",
    "abbr": "ALB",
    "w": 4,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
@@ -268,9 +268,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "6:00 PM ET",
-   "startISO": "2026-12-29T23:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "88-59"
   },
   {
    "wk": "16",
@@ -280,7 +279,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -427,30 +427,65 @@
    "startISO": "2027-03-02T23:00:00Z"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Vermont Catamounts",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 2:00 PM ET · Events Center (Binghamton)"
+   ],
+   [
+    "Record",
+    "6-10 · T-4th in Am. East by overall record"
+   ],
+   [
+    "Last game",
+    "W 78-53 vs. Western New England"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "72.8 points per game (273rd of 365)"
+   ],
+   [
+    "Defense",
+    "71.1 points allowed per game (160th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "68.8",
+   "v": "70.1",
    "k": "Points per game",
-   "rank": 319,
+   "rank": 307,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "963 points in 14 games"
+   "d": "1051 points in 15 games"
   },
   {
-   "v": "71.8",
+   "v": "70.9",
    "k": "Points allowed per game",
-   "rank": 176,
+   "rank": 155,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "1005 allowed"
+   "d": "1064 allowed"
   },
   {
-   "v": "-42",
+   "v": "-13",
    "k": "Point differential",
-   "rank": 290,
+   "rank": 272,
    "of": 365,
    "tie": true,
    "lowIsGood": false

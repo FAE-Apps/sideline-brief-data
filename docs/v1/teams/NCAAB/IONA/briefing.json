@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-29T22:23:46Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 5:23 PM ET",
+ "updated": "2026-12-30T02:58:54Z",
+ "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
  "team": {
   "abbr": "IONA",
   "name": "Iona Gaels",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-8",
- "divisionPlace": "T-1st in Metro (2-0 conference)",
- "streak": "L2",
+ "record": "6-9",
+ "divisionPlace": "T-4th in Metro (2-1 conference)",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Merrimack",
-  "opponentRecord": "5-8",
+  "week": "Game 16",
+  "opponent": "Siena",
+  "opponentRecord": "11-4",
   "home": false,
-  "kickoffISO": "2026-12-30T00:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Lawler Arena",
+  "kickoffISO": "2027-01-01T20:00:00Z",
+  "dateLabel": "Fri, Jan 1",
+  "timeLabel": "3:00 PM ET",
+  "venue": "MVP Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 83-75 at Saint Mary's",
-     "body": "Iona lost to Saint Mary's 83-75 on the road (Fri, Dec 18). That puts them at 6-8, T-1st in Metro (2-0 conference).",
+     "tag": "new",
+     "title": "Lost 64-61 at Merrimack",
+     "body": "Iona lost to Merrimack 64-61 on the road (Tue, Dec 29). That puts them at 6-9, T-4th in Metro (2-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Merrimack",
-     "body": "Game 15: at Merrimack (5-8), Tue, Dec 29 at 7:00 PM ET, Lawler Arena.",
+     "title": "Up next: at Siena",
+     "body": "Game 16: at Siena (11-4), Fri, Jan 1 at 3:00 PM ET, MVP Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -59,7 +59,7 @@
      "tag": "",
      "kind": "article",
      "title": "Iona MBB Game at Merrimack Relocated, Tipoff Moved to 7:30 p.m.",
-     "body": "Due to power outages in the North Andover area and on the campus of Merrimack College, tonight's Metro Atlantic Athletic Conference men's basketball contest between Iona University and Merrimack has been relocated to the Tsongas Center on the campus of UMass Lowell.",
+     "body": "Due to power outages in the North Andover area and on the campus of Merrimack College, tonight's Metro Conference men's basketball contest between Iona University and Merrimack has been relocated to the Tsongas Center on the campus of UMass Lowell.",
      "sources": [
       {
        "name": "Iona athletics",
@@ -176,7 +176,7 @@
   {
    "team": "Siena Saints",
    "abbr": "SIE",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
@@ -188,13 +188,6 @@
    "me": false
   },
   {
-   "team": "Iona Gaels",
-   "abbr": "IONA",
-   "w": 2,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "Saint Peter's Peacocks",
    "abbr": "SPU",
    "w": 2,
@@ -202,23 +195,23 @@
    "me": false
   },
   {
-   "team": "Fairfield Stags",
-   "abbr": "FAIR",
-   "w": 1,
+   "team": "Merrimack Warriors",
+   "abbr": "MRMK",
+   "w": 2,
    "l": 1,
    "me": false
   },
   {
-   "team": "Merrimack Warriors",
-   "abbr": "MRMK",
-   "w": 1,
+   "team": "Iona Gaels",
+   "abbr": "IONA",
+   "w": 2,
    "l": 1,
-   "me": false
+   "me": true
   },
   {
    "team": "Mount St. Mary's Mountaineers",
    "abbr": "MSM",
-   "w": 1,
+   "w": 2,
    "l": 1,
    "me": false
   },
@@ -230,10 +223,24 @@
    "me": false
   },
   {
+   "team": "Fairfield Stags",
+   "abbr": "FAIR",
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Quinnipiac Bobcats",
+   "abbr": "QUIN",
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Rider Broncs",
    "abbr": "RID",
    "w": 1,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -247,14 +254,7 @@
    "team": "Marist Red Foxes",
    "abbr": "MRST",
    "w": 0,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Quinnipiac Bobcats",
-   "abbr": "QUIN",
-   "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
@@ -413,9 +413,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-30T00:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "61-64"
   },
   {
    "wk": "16",
@@ -425,7 +424,8 @@
    "labelSpoken": "Game 16",
    "date": "Fri, Jan 1",
    "time": "3:00 PM ET",
-   "startISO": "2027-01-01T20:00:00Z"
+   "startISO": "2027-01-01T20:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -587,19 +587,19 @@
   }
  ],
  "scouting": {
-  "title": "Merrimack Warriors",
+  "title": "Siena Saints",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 7:00 PM ET · Lawler Arena"
+    "Fri, Jan 1 · 3:00 PM ET · MVP Arena"
    ],
    [
     "Record",
-    "5-8 · T-5th in Metro (1-1 conference)"
+    "11-4 · T-1st in Metro (3-0 conference)"
    ],
    [
     "Last game",
-    "W 72-56 at Maine"
+    "W 79-72 at Fairfield"
    ],
    [
     "Streak",
@@ -607,11 +607,11 @@
    ],
    [
     "Offense",
-    "64.2 points per game (349th of 365)"
+    "86.6 points per game (39th of 365)"
    ],
    [
     "Defense",
-    "67.3 points allowed per game (77th of 365)"
+    "84.2 points allowed per game (353rd of 365)"
    ]
   ],
   "keys": [],
@@ -624,29 +624,29 @@
  },
  "teamStats": [
   {
-   "v": "66.4",
+   "v": "66.0",
    "k": "Points per game",
    "rank": 336,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "929 points in 14 games"
+   "d": "990 points in 15 games"
   },
   {
-   "v": "69.1",
+   "v": "68.8",
    "k": "Points allowed per game",
-   "rank": 107,
+   "rank": 105,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "968 allowed"
+   "d": "1032 allowed"
   },
   {
-   "v": "-39",
+   "v": "-42",
    "k": "Point differential",
-   "rank": 286,
+   "rank": 291,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],
