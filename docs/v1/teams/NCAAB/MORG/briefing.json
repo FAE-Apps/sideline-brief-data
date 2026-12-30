@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T12:14:09Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
  "team": {
   "abbr": "MORG",
   "name": "Morgan State Bears",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-10",
- "divisionPlace": "3rd in MEAC by overall record",
- "streak": "L9",
+ "record": "4-11",
+ "divisionPlace": "T-4th in MEAC by overall record",
+ "streak": "L10",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Auburn",
-  "opponentRecord": "9-4",
-  "home": false,
-  "kickoffISO": "2026-12-30T01:30:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "8:30 PM ET",
-  "venue": "Neville Arena",
+  "week": "Game 16",
+  "opponent": "Maryland Eastern Shore",
+  "opponentRecord": "2-15",
+  "home": true,
+  "kickoffISO": null,
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "TBD",
+  "venue": "Hill Field House",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 100-71 at VCU",
-     "body": "Morgan State lost to VCU 100-71 on the road (Tue, Dec 22). That puts them at 4-10, 3rd in MEAC by overall record.",
+     "tag": "new",
+     "title": "Lost 109-56 at Auburn",
+     "body": "Morgan State lost to Auburn 109-56 on the road (Tue, Dec 29). That puts them at 4-11, T-4th in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Auburn",
-     "body": "Game 15: at Auburn (9-4), Tue, Dec 29 at 8:30 PM ET, Neville Arena.",
+     "title": "Up next: vs. Maryland Eastern Shore",
+     "body": "Game 16: vs. Maryland Eastern Shore (2-15), Sat, Jan 2, Hill Field House.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Auburn's Early Surge Propels Tigers Past Morgan State, 109-56",
+     "body": "From the Morgan State athletics site · Tue, Dec 29.",
+     "sources": [
+      {
+       "name": "Morgan State athletics",
+       "url": "https://morganstatebears.com/news/2026/12/29/mens-basketball-auburns-early-surge-propels-tigers-past-morgan-state-109-56.aspx"
+      }
+     ],
+     "image": "https://morganstatebears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/PettigrewAuburn.jpg",
+     "published": "2026-12-30T03:00:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://morganstatebears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/FredoWLLL.jpg",
      "published": "2026-12-13T17:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "The Broadus Blueprint",
-     "body": "BALTIMORE, Md. (Nov. xx, 2026) – Ask Morgan State men's basketball head coach Kevin Broadus what it takes to build a championship program, and his answer isn't complicated.",
-     "sources": [
-      {
-       "name": "Morgan State athletics",
-       "url": "https://morganstatebears.com/news/2026/12/11/mens-basketball-ll.aspx"
-      }
-     ],
-     "image": "https://morganstatebears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/FeatureBlueprint.jpg",
-     "published": "2026-12-11T15:00:00Z"
     }
    ]
   }
@@ -188,18 +188,18 @@
    "me": false
   },
   {
-   "team": "Morgan State Bears",
-   "abbr": "MORG",
-   "w": 4,
-   "l": 10,
-   "me": true
-  },
-  {
    "team": "Norfolk State Spartans",
    "abbr": "NORF",
    "w": 5,
    "l": 13,
    "me": false
+  },
+  {
+   "team": "Morgan State Bears",
+   "abbr": "MORG",
+   "w": 4,
+   "l": 11,
+   "me": true
   },
   {
    "team": "South Carolina State Bulldogs",
@@ -378,9 +378,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "8:30 PM ET",
-   "startISO": "2026-12-30T01:30:00Z",
-   "next": true
+   "result": "L",
+   "score": "56-109"
   },
   {
    "wk": "16",
@@ -388,7 +387,8 @@
    "home": true,
    "label": "Gm 16",
    "labelSpoken": "Game 16",
-   "date": "Sat, Jan 2"
+   "date": "Sat, Jan 2",
+   "next": true
   },
   {
    "wk": "17",
@@ -512,31 +512,31 @@
   }
  ],
  "scouting": {
-  "title": "Auburn Tigers",
+  "title": "Maryland Eastern Shore Hawks",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 8:30 PM ET · Neville Arena"
+    "Sat, Jan 2 · TBD · Hill Field House"
    ],
    [
     "Record",
-    "9-4 · T-12th in SEC by overall record"
+    "2-15 · 8th in MEAC by overall record"
    ],
    [
     "Last game",
-    "W 90-59 vs. Lehigh"
+    "L 50-97 at Liberty"
    ],
    [
     "Streak",
-    "W1"
+    "L10"
    ],
    [
     "Offense",
-    "81.7 points per game (107th of 365)"
+    "54.9 points per game (365th of 365)"
    ],
    [
     "Defense",
-    "64.2 points allowed per game (33rd of 365)"
+    "74.7 points allowed per game (242nd of 365)"
    ]
   ],
   "keys": [],
@@ -549,29 +549,29 @@
  },
  "teamStats": [
   {
-   "v": "71.0",
+   "v": "70.0",
    "k": "Points per game",
-   "rank": 300,
+   "rank": 307,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": false,
+   "d": "1050 points in 15 games"
+  },
+  {
+   "v": "80.5",
+   "k": "Points allowed per game",
+   "rank": 331,
    "of": 365,
    "tie": false,
-   "lowIsGood": false,
-   "d": "994 points in 14 games"
-  },
-  {
-   "v": "78.5",
-   "k": "Points allowed per game",
-   "rank": 309,
-   "of": 365,
-   "tie": true,
    "lowIsGood": true,
-   "d": "1099 allowed"
+   "d": "1208 allowed"
   },
   {
-   "v": "-105",
+   "v": "-158",
    "k": "Point differential",
-   "rank": 327,
+   "rank": 345,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T12:14:09Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
  "team": {
   "abbr": "TAM",
   "name": "Texas A&M Aggies",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "12-1",
- "divisionPlace": "5th in SEC by overall record",
- "streak": "W6",
+ "record": "13-1",
+ "divisionPlace": "T-4th in SEC by overall record",
+ "streak": "W7",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Prairie View A&M",
-  "opponentRecord": "4-9",
+  "week": "Game 15",
+  "opponent": "Auburn",
+  "opponentRecord": "10-4",
   "home": true,
-  "kickoffISO": "2026-12-30T01:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2027-01-03T01:30:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "8:30 PM ET",
   "venue": "Reed Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 95-73 vs. North Florida",
-     "body": "Texas A&M beat North Florida 95-73 at home (Mon, Dec 21). That puts them at 12-1, 5th in SEC by overall record.",
+     "tag": "new",
+     "title": "Won 120-70 vs. Prairie View A&M",
+     "body": "Texas A&M beat Prairie View A&M 120-70 at home (Tue, Dec 29). That puts them at 13-1, T-4th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Prairie View A&M",
-     "body": "Game 14: vs. Prairie View A&M (4-9), Tue, Dec 29 at 8:00 PM ET, Reed Arena.",
+     "title": "Up next: vs. Auburn",
+     "body": "Game 15: vs. Auburn (10-4), Sat, Jan 2 at 8:30 PM ET, Reed Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 23 in the AP Top 25",
-     "body": "Texas A&M is ranked No. 23 in the latest AP Top 25, at 12-1.",
+     "body": "Texas A&M is ranked No. 23 in the latest AP Top 25, at 13-1.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -199,16 +199,23 @@
   {
    "team": "Vanderbilt Commodores",
    "abbr": "VAN",
-   "w": 13,
+   "w": 14,
    "l": 0,
    "me": false
   },
   {
    "team": "Texas Longhorns",
    "abbr": "TEX",
-   "w": 13,
+   "w": 14,
    "l": 0,
    "me": false
+  },
+  {
+   "team": "Texas A&M Aggies",
+   "abbr": "TAM",
+   "w": 13,
+   "l": 1,
+   "me": true
   },
   {
    "team": "Ole Miss Rebels",
@@ -216,13 +223,6 @@
    "w": 13,
    "l": 1,
    "me": false
-  },
-  {
-   "team": "Texas A&M Aggies",
-   "abbr": "TAM",
-   "w": 12,
-   "l": 1,
-   "me": true
   },
   {
    "team": "Florida Gators",
@@ -260,6 +260,13 @@
    "me": false
   },
   {
+   "team": "Auburn Tigers",
+   "abbr": "AUB",
+   "w": 10,
+   "l": 4,
+   "me": false
+  },
+  {
    "team": "Mississippi State Bulldogs",
    "abbr": "MSST",
    "w": 10,
@@ -267,30 +274,23 @@
    "me": false
   },
   {
-   "team": "Auburn Tigers",
-   "abbr": "AUB",
-   "w": 9,
+   "team": "Arkansas Razorbacks",
+   "abbr": "ARK",
+   "w": 10,
    "l": 4,
    "me": false
   },
   {
-   "team": "Arkansas Razorbacks",
-   "abbr": "ARK",
+   "team": "Alabama Crimson Tide",
+   "abbr": "ALA",
    "w": 9,
-   "l": 4,
+   "l": 5,
    "me": false
   },
   {
    "team": "Oklahoma Sooners",
    "abbr": "OU",
    "w": 9,
-   "l": 5,
-   "me": false
-  },
-  {
-   "team": "Alabama Crimson Tide",
-   "abbr": "ALA",
-   "w": 8,
    "l": 5,
    "me": false
   },
@@ -440,9 +440,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-30T01:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "120-70"
   },
   {
    "wk": "15",
@@ -452,7 +451,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "8:30 PM ET",
-   "startISO": "2027-01-03T01:30:00Z"
+   "startISO": "2027-01-03T01:30:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -624,31 +624,31 @@
   }
  ],
  "scouting": {
-  "title": "Prairie View A&M Panthers",
+  "title": "Auburn Tigers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 8:00 PM ET · Reed Arena"
+    "Sat, Jan 2 · 8:30 PM ET · Reed Arena"
    ],
    [
     "Record",
-    "4-9 · 3rd in SWAC by overall record"
+    "10-4 · T-11th in SEC by overall record"
    ],
    [
     "Last game",
-    "L 55-117 at Texas"
+    "W 109-56 vs. Morgan State"
    ],
    [
     "Streak",
-    "L1"
+    "W2"
    ],
    [
     "Offense",
-    "70.8 points per game (303rd of 365)"
+    "83.6 points per game (70th of 365)"
    ],
    [
     "Defense",
-    "78.2 points allowed per game (304th of 365)"
+    "63.6 points allowed per game (27th of 365)"
    ]
   ],
   "keys": [],
@@ -661,27 +661,27 @@
  },
  "teamStats": [
   {
-   "v": "94.4",
+   "v": "96.2",
    "k": "Points per game",
-   "rank": 4,
+   "rank": 3,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1227 points in 13 games"
+   "d": "1347 points in 14 games"
   },
   {
-   "v": "72.4",
+   "v": "72.2",
    "k": "Points allowed per game",
-   "rank": 190,
+   "rank": 186,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "941 allowed"
+   "d": "1011 allowed"
   },
   {
-   "v": "+286",
+   "v": "+336",
    "k": "Point differential",
-   "rank": 16,
+   "rank": 8,
    "of": 365,
    "tie": false,
    "lowIsGood": false

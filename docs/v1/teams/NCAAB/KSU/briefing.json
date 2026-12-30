@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T12:14:09Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
  "team": {
   "abbr": "KSU",
   "name": "Kansas State Wildcats",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
- "divisionPlace": "T-14th in Big 12 by overall record",
- "streak": "W4",
+ "record": "8-6",
+ "divisionPlace": "T-13th in Big 12 by overall record",
+ "streak": "W5",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Omaha",
-  "opponentRecord": "6-9",
-  "home": true,
-  "kickoffISO": "2026-12-30T01:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Bramlage Coliseum",
+  "week": "Game 15",
+  "opponent": "Baylor",
+  "opponentRecord": "9-3",
+  "home": false,
+  "kickoffISO": "2027-01-02T17:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "12:00 PM ET",
+  "venue": "Foster Pavilion",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 89-62 vs. Lindenwood",
-     "body": "Kansas State beat Lindenwood 89-62 at home (Mon, Dec 21). That puts them at 7-6, T-14th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Won 76-59 vs. Omaha",
+     "body": "Kansas State beat Omaha 76-59 at home (Tue, Dec 29). That puts them at 8-6, T-13th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Omaha",
-     "body": "Game 14: vs. Omaha (6-9), Tue, Dec 29 at 8:00 PM ET, Bramlage Coliseum.",
+     "title": "Up next: at Baylor",
+     "body": "Game 15: at Baylor (9-3), Sat, Jan 2 at 12:00 PM ET, Foster Pavilion.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -99,6 +99,20 @@
    "me": false
   },
   {
+   "team": "Iowa State Cyclones",
+   "abbr": "ISU",
+   "w": 11,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "Arizona State Sun Devils",
+   "abbr": "ASU",
+   "w": 11,
+   "l": 3,
+   "me": false
+  },
+  {
    "team": "Oklahoma State Cowboys",
    "abbr": "OKST",
    "w": 11,
@@ -109,20 +123,6 @@
    "team": "BYU Cougars",
    "abbr": "BYU",
    "w": 11,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Iowa State Cyclones",
-   "abbr": "ISU",
-   "w": 10,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Arizona State Sun Devils",
-   "abbr": "ASU",
-   "w": 10,
    "l": 3,
    "me": false
   },
@@ -141,6 +141,20 @@
    "me": false
   },
   {
+   "team": "Kansas State Wildcats",
+   "abbr": "KSU",
+   "w": 8,
+   "l": 6,
+   "me": true
+  },
+  {
+   "team": "Colorado Buffaloes",
+   "abbr": "COLO",
+   "w": 8,
+   "l": 6,
+   "me": false
+  },
+  {
    "team": "UCF Knights",
    "abbr": "UCF",
    "w": 8,
@@ -148,24 +162,10 @@
    "me": false
   },
   {
-   "team": "Kansas State Wildcats",
-   "abbr": "KSU",
-   "w": 7,
-   "l": 6,
-   "me": true
-  },
-  {
    "team": "Utah Utes",
    "abbr": "UTAH",
    "w": 7,
-   "l": 6,
-   "me": false
-  },
-  {
-   "team": "Colorado Buffaloes",
-   "abbr": "COLO",
-   "w": 7,
-   "l": 6,
+   "l": 7,
    "me": false
   }
  ],
@@ -307,9 +307,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-30T01:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "76-59"
   },
   {
    "wk": "15",
@@ -319,7 +318,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "12:00 PM ET",
-   "startISO": "2027-01-02T17:00:00Z"
+   "startISO": "2027-01-02T17:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -483,31 +483,31 @@
   }
  ],
  "scouting": {
-  "title": "Omaha Mavericks",
+  "title": "Baylor Bears",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 8:00 PM ET · Bramlage Coliseum"
+    "Sat, Jan 2 · 12:00 PM ET · Foster Pavilion"
    ],
    [
     "Record",
-    "6-9 · 7th in Summit by overall record"
+    "9-3 · 12th in Big 12 by overall record"
    ],
    [
     "Last game",
-    "L 63-68 vs. Howard"
+    "W 112-49 vs. Mississippi Valley State"
    ],
    [
     "Streak",
-    "L4"
+    "W4"
    ],
    [
     "Offense",
-    "68.5 points per game (322nd of 365)"
+    "85.8 points per game (44th of 365)"
    ],
    [
     "Defense",
-    "74.1 points allowed per game (229th of 365)"
+    "65.6 points allowed per game (47th of 365)"
    ]
   ],
   "keys": [],
@@ -520,29 +520,29 @@
  },
  "teamStats": [
   {
-   "v": "78.2",
+   "v": "78.1",
    "k": "Points per game",
-   "rank": 166,
+   "rank": 169,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1017 points in 13 games"
+   "d": "1093 points in 14 games"
   },
   {
-   "v": "77.0",
+   "v": "75.7",
    "k": "Points allowed per game",
-   "rank": 282,
+   "rank": 259,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "1001 allowed"
+   "d": "1060 allowed"
   },
   {
-   "v": "+16",
+   "v": "+33",
    "k": "Point differential",
-   "rank": 245,
+   "rank": 226,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

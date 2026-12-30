@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T12:14:09Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
  "team": {
   "abbr": "USU",
   "name": "Utah State Aggies",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "11-2",
+ "record": "12-2",
  "divisionPlace": "3rd in Pac-12 by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Pacific",
-  "opponentRecord": "10-5",
+  "week": "Game 15",
+  "opponent": "Westminster (UT)",
+  "opponentRecord": null,
   "home": true,
-  "kickoffISO": "2026-12-30T02:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "9:00 PM ET",
+  "kickoffISO": "2027-01-01T21:00:00Z",
+  "dateLabel": "Fri, Jan 1",
+  "timeLabel": "4:00 PM ET",
   "venue": "Dee Glen Smith Spectrum",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 78-66 vs. George Washington",
-     "body": "Utah State lost to George Washington 78-66 on a neutral site (Mon, Dec 21). That puts them at 11-2, 3rd in Pac-12 by overall record.",
+     "tag": "new",
+     "title": "Won 81-53 vs. Pacific",
+     "body": "Utah State beat Pacific 81-53 at home (Tue, Dec 29). That puts them at 12-2, 3rd in Pac-12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Pacific",
-     "body": "Game 14: vs. Pacific (10-5), Tue, Dec 29 at 9:00 PM ET, Dee Glen Smith Spectrum.",
+     "title": "Up next: vs. Westminster (UT)",
+     "body": "Game 15: vs. Westminster (UT), Fri, Jan 1 at 4:00 PM ET, Dee Glen Smith Spectrum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 17 in the AP Top 25",
-     "body": "Utah State is ranked No. 17 in the latest AP Top 25, at 11-2.",
+     "body": "Utah State is ranked No. 17 in the latest AP Top 25, at 12-2.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -71,6 +71,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Aggies Lock Down Pacific in 81-53 Victory",
+     "body": "No. 17 Utah State men's basketball (12-2, 0-0 Pac-12) closed out the 2026 calendar year with a decisive victory, putting on a defensive showcase to improve to 12-2 with an 81-53 win over Pacific Tuesday evening at the Dee Glen Smith Spectrum.",
+     "sources": [
+      {
+       "name": "Utah State athletics",
+       "url": "https://utahstateaggies.com/news/2026/12/29/mens-basketball-aggies-lock-down-pacific-in-81-53-victory.aspx"
+      }
+     ],
+     "image": "https://utahstateaggies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/DSC01943.jpeg",
+     "published": "2026-12-30T04:45:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -168,20 +182,6 @@
      ],
      "image": "https://utahstateaggies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/DSC07928.jpg",
      "published": "2026-12-14T22:06:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Falslev Earns Second National Player of the Week Recognition",
-     "body": "For the second time this season, Utah State men's basketball senior guard Mason Falslev was named the Lute Olson Award National Player of the Week, after helping the Aggies go 2-0 last week with a 95-82 win at No. 19 BYU and a 127-72 win over Winthrop.",
-     "sources": [
-      {
-       "name": "Utah State athletics",
-       "url": "https://utahstateaggies.com/news/2026/12/14/mens-basketball-falslev-earns-second-national-player-of-the-week-recognition.aspx"
-      }
-     ],
-     "image": "https://utahstateaggies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/PAN_USUMBBvsWinthrop0056.jpg",
-     "published": "2026-12-14T17:29:00Z"
     }
    ]
   }
@@ -206,7 +206,7 @@
   {
    "team": "Utah State Aggies",
    "abbr": "USU",
-   "w": 11,
+   "w": 12,
    "l": 2,
    "me": true
   },
@@ -214,7 +214,14 @@
    "team": "San Diego State Aztecs",
    "abbr": "SDSU",
    "w": 10,
-   "l": 2,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "Boise State Broncos",
+   "abbr": "BOIS",
+   "w": 10,
+   "l": 5,
    "me": false
   },
   {
@@ -228,14 +235,7 @@
    "team": "Fresno State Bulldogs",
    "abbr": "FRES",
    "w": 9,
-   "l": 5,
-   "me": false
-  },
-  {
-   "team": "Boise State Broncos",
-   "abbr": "BOIS",
-   "w": 9,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
@@ -391,9 +391,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "9:00 PM ET",
-   "startISO": "2026-12-30T02:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "81-53"
   },
   {
    "wk": "15",
@@ -403,7 +402,8 @@
    "labelSpoken": "Game 15",
    "date": "Fri, Jan 1",
    "time": "4:00 PM ET",
-   "startISO": "2027-01-01T21:00:00Z"
+   "startISO": "2027-01-01T21:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -548,65 +548,30 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": {
-  "title": "Pacific Tigers",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 29 · 9:00 PM ET · Dee Glen Smith Spectrum"
-   ],
-   [
-    "Record",
-    "10-5 · 6th in WCC by overall record"
-   ],
-   [
-    "Last game",
-    "W 83-75 at Sacramento State"
-   ],
-   [
-    "Streak",
-    "W2"
-   ],
-   [
-    "Offense",
-    "74.3 points per game (242nd of 365)"
-   ],
-   [
-    "Defense",
-    "63.3 points allowed per game (26th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "94.6",
+   "v": "93.6",
    "k": "Points per game",
-   "rank": 3,
+   "rank": 4,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1230 points in 13 games"
+   "d": "1311 points in 14 games"
   },
   {
-   "v": "70.1",
+   "v": "68.9",
    "k": "Points allowed per game",
-   "rank": 133,
+   "rank": 103,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "911 allowed"
+   "d": "964 allowed"
   },
   {
-   "v": "+319",
+   "v": "+347",
    "k": "Point differential",
-   "rank": 8,
+   "rank": 5,
    "of": 365,
    "tie": false,
    "lowIsGood": false

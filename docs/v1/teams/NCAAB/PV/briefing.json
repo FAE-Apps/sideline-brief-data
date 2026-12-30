@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T12:14:09Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
  "team": {
   "abbr": "PV",
   "name": "Prairie View A&M Panthers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-9",
- "divisionPlace": "3rd in SWAC by overall record",
- "streak": "L1",
+ "record": "4-10",
+ "divisionPlace": "T-3rd in SWAC by overall record",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "No. 23 Texas A&M",
-  "opponentRecord": "12-1",
-  "home": false,
-  "kickoffISO": "2026-12-30T01:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Reed Arena",
+  "week": "Game 15",
+  "opponent": "Grambling",
+  "opponentRecord": "8-6",
+  "home": true,
+  "kickoffISO": "2027-01-02T22:30:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "5:30 PM ET",
+  "venue": "William Nicks Building",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 117-55 at Texas",
-     "body": "Prairie View A&M lost to No. 2 Texas 117-55 on the road (Mon, Dec 21). That puts them at 4-9, 3rd in SWAC by overall record.",
+     "tag": "new",
+     "title": "Lost 120-70 at Texas A&M",
+     "body": "Prairie View A&M lost to No. 23 Texas A&M 120-70 on the road (Tue, Dec 29). That puts them at 4-10, T-3rd in SWAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Texas A&M",
-     "body": "Game 14: at No. 23 Texas A&M (12-1), Tue, Dec 29 at 8:00 PM ET, Reed Arena.",
+     "title": "Up next: vs. Grambling",
+     "body": "Game 15: vs. Grambling (8-6), Sat, Jan 2 at 5:30 PM ET, William Nicks Building.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Eley scores 34 points in Prairie View A&M's loss to Texas A&M to close out non-conference play",
+     "body": "From the Prairie View A&M athletics site · Tue, Dec 29.",
+     "sources": [
+      {
+       "name": "Prairie View A&M athletics",
+       "url": "https://pvpanthers.com/news/2026/12/29/mens-basketball-eley-scores-34-points-in-prairie-view-ams-120-70-loss-to-texas-am.aspx"
+      }
+     ],
+     "image": "https://pvpanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/CNR72895__1_.jpg",
+     "published": "2026-12-30T03:25:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://pvpanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/CNR77904.jpg",
      "published": "2026-12-13T01:14:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Prairie View A&M comes up short in loss to San Diego",
-     "body": "From the Prairie View A&M athletics site · Fri, Dec 11.",
-     "sources": [
-      {
-       "name": "Prairie View A&M athletics",
-       "url": "https://pvpanthers.com/news/2026/12/11/mens-basketball-prairie-view-am-comes-up-short-in-87-66-loss-to-san-diego.aspx"
-      }
-     ],
-     "image": "https://pvpanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/_S0A2358.jpg",
-     "published": "2026-12-12T04:53:00Z"
     }
    ]
   }
@@ -191,7 +191,7 @@
    "team": "Prairie View A&M Panthers",
    "abbr": "PV",
    "w": 4,
-   "l": 9,
+   "l": 10,
    "me": true
   },
   {
@@ -247,7 +247,7 @@
    "team": "Alcorn State Braves",
    "abbr": "ALCN",
    "w": 0,
-   "l": 13,
+   "l": 14,
    "me": false
   },
   {
@@ -396,9 +396,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-30T01:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "70-120"
   },
   {
    "wk": "15",
@@ -408,7 +407,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "5:30 PM ET",
-   "startISO": "2027-01-02T22:30:00Z"
+   "startISO": "2027-01-02T22:30:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -560,35 +560,31 @@
   }
  ],
  "scouting": {
-  "title": "Texas A&M Aggies",
+  "title": "Grambling Tigers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 8:00 PM ET · Reed Arena"
+    "Sat, Jan 2 · 5:30 PM ET · William Nicks Building"
    ],
    [
     "Record",
-    "12-1 · 5th in SEC by overall record"
-   ],
-   [
-    "Ranking",
-    "No. 23 in the AP Top 25"
+    "8-6 · 1st in SWAC by overall record"
    ],
    [
     "Last game",
-    "W 95-73 vs. North Florida"
+    "W 77-70 vs. College Of Biblical Studies"
    ],
    [
     "Streak",
-    "W6"
+    "W2"
    ],
    [
     "Offense",
-    "94.4 points per game (4th of 365)"
+    "77.3 points per game (181st of 365)"
    ],
    [
     "Defense",
-    "72.4 points allowed per game (190th of 365)"
+    "75.9 points allowed per game (263rd of 365)"
    ]
   ],
   "keys": [],
@@ -601,29 +597,29 @@
  },
  "teamStats": [
   {
-   "v": "70.8",
+   "v": "70.7",
    "k": "Points per game",
-   "rank": 303,
+   "rank": 302,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "920 points in 13 games"
+   "d": "990 points in 14 games"
   },
   {
-   "v": "78.2",
+   "v": "81.1",
    "k": "Points allowed per game",
-   "rank": 304,
+   "rank": 338,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1016 allowed"
+   "d": "1136 allowed"
   },
   {
-   "v": "-96",
+   "v": "-146",
    "k": "Point differential",
-   "rank": 323,
+   "rank": 337,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T12:14:09Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
  "team": {
   "abbr": "SDAK",
   "name": "South Dakota Coyotes",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-8",
- "divisionPlace": "T-4th in Summit by overall record",
- "streak": "W1",
+ "record": "8-9",
+ "divisionPlace": "6th in Summit by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 17",
-  "opponent": "Iowa",
-  "opponentRecord": "9-4",
-  "home": false,
-  "kickoffISO": "2026-12-30T01:30:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "8:30 PM ET",
-  "venue": "Carver-Hawkeye Arena",
+  "week": "Game 18",
+  "opponent": "Ozark Christian",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2027-01-02T22:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Sanford Coyote Sports Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 71-53 vs. Chicago State",
-     "body": "South Dakota beat Chicago State 71-53 at home (Sat, Dec 19). That puts them at 8-8, T-4th in Summit by overall record.",
+     "tag": "new",
+     "title": "Lost 72-45 at Iowa",
+     "body": "South Dakota lost to Iowa 72-45 on the road (Tue, Dec 29). That puts them at 8-9, 6th in Summit by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Iowa",
-     "body": "Game 17: at Iowa (9-4), Tue, Dec 29 at 8:30 PM ET, Carver-Hawkeye Arena.",
+     "title": "Up next: vs. Ozark Christian",
+     "body": "Game 18: vs. Ozark Christian, Sat, Jan 2 at 5:00 PM ET, Sanford Coyote Sports Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Coyotes drop road contest at Iowa",
+     "body": "IOWA CITY, Iowa – South Dakota men's basketball fell on the road to the Iowa Hawkeyes Tuesday night, 72-45, at Carver-Hawkeye Arena.",
+     "sources": [
+      {
+       "name": "South Dakota athletics",
+       "url": "https://goyotes.com/news/2026/12/29/mens-basketball-coyotes-drop-road-contest-at-iowa.aspx"
+      }
+     ],
+     "image": "https://goyotes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/SR503841.jpg",
+     "published": "2026-12-30T05:05:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://goyotes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/DSC_8569.JPG",
      "published": "2026-12-09T05:02:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "PREVIEW: Yotes head to Montana to face Grizzlies",
-     "body": "VERMILLION, S.D. – South Dakota basketball closes out its three-game road trip Tuesday against Montana in Missoula, Montana at 8 p.m. CT.",
-     "sources": [
-      {
-       "name": "South Dakota athletics",
-       "url": "https://goyotes.com/news/2026/12/7/mens-basketball-preview-yotes-head-to-montana-to-face-grizzlies.aspx"
-      }
-     ],
-     "image": "https://goyotes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/DSC_7959.jpg",
-     "published": "2026-12-07T21:09:00Z"
     }
    ]
   }
@@ -177,7 +177,7 @@
    "team": "South Dakota State Jackrabbits",
    "abbr": "SDST",
    "w": 11,
-   "l": 4,
+   "l": 5,
    "me": false
   },
   {
@@ -202,13 +202,6 @@
    "me": false
   },
   {
-   "team": "South Dakota Coyotes",
-   "abbr": "SDAK",
-   "w": 8,
-   "l": 8,
-   "me": true
-  },
-  {
    "team": "Oral Roberts Golden Eagles",
    "abbr": "ORU",
    "w": 7,
@@ -216,10 +209,17 @@
    "me": false
   },
   {
+   "team": "South Dakota Coyotes",
+   "abbr": "SDAK",
+   "w": 8,
+   "l": 9,
+   "me": true
+  },
+  {
    "team": "Omaha Mavericks",
    "abbr": "OMA",
    "w": 6,
-   "l": 9,
+   "l": 10,
    "me": false
   },
   {
@@ -398,9 +398,8 @@
    "label": "Gm 17",
    "labelSpoken": "Game 17",
    "date": "Tue, Dec 29",
-   "time": "8:30 PM ET",
-   "startISO": "2026-12-30T01:30:00Z",
-   "next": true
+   "result": "L",
+   "score": "45-72"
   },
   {
    "wk": "18",
@@ -410,7 +409,8 @@
    "labelSpoken": "Game 18",
    "date": "Sat, Jan 2",
    "time": "5:00 PM ET",
-   "startISO": "2027-01-02T22:00:00Z"
+   "startISO": "2027-01-02T22:00:00Z",
+   "next": true
   },
   {
    "wk": "19",
@@ -539,65 +539,30 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "Iowa Hawkeyes",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 29 · 8:30 PM ET · Carver-Hawkeye Arena"
-   ],
-   [
-    "Record",
-    "9-4 · T-6th in Big Ten (1-1 conference)"
-   ],
-   [
-    "Last game",
-    "W 76-69 vs. Alabama"
-   ],
-   [
-    "Streak",
-    "W3"
-   ],
-   [
-    "Offense",
-    "76.8 points per game (192nd of 365)"
-   ],
-   [
-    "Defense",
-    "63.8 points allowed per game (29th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "77.2",
+   "v": "75.3",
    "k": "Points per game",
-   "rank": 188,
+   "rank": 222,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1235 points in 16 games"
+   "d": "1280 points in 17 games"
   },
   {
    "v": "71.5",
    "k": "Points allowed per game",
-   "rank": 171,
+   "rank": 168,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1144 allowed"
+   "d": "1216 allowed"
   },
   {
-   "v": "+91",
+   "v": "+64",
    "k": "Point differential",
-   "rank": 165,
+   "rank": 188,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T12:14:09Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
  "team": {
   "abbr": "UTAH",
   "name": "Utah Utes",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
- "divisionPlace": "T-14th in Big 12 by overall record",
- "streak": "W1",
+ "record": "7-7",
+ "divisionPlace": "16th in Big 12 by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Air Force",
-  "opponentRecord": "8-5",
-  "home": true,
-  "kickoffISO": "2026-12-30T03:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "10:00 PM ET",
-  "venue": "Jon M. Huntsman Center",
+  "week": "Game 15",
+  "opponent": "UCF",
+  "opponentRecord": "8-6",
+  "home": false,
+  "kickoffISO": "2027-01-02T21:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Addition Financial Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 68-58 vs. Southern Utah",
-     "body": "Utah beat Southern Utah 68-58 at home (Tue, Dec 22). That puts them at 7-6, T-14th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Lost 98-95 vs. Air Force",
+     "body": "Utah lost to Air Force 98-95 at home (Tue, Dec 29). That puts them at 7-7, 16th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Air Force",
-     "body": "Game 14: vs. Air Force (8-5), Tue, Dec 29 at 10:00 PM ET, Jon M. Huntsman Center.",
+     "title": "Up next: at UCF",
+     "body": "Game 15: at UCF (8-6), Sat, Jan 2 at 4:00 PM ET, Addition Financial Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Runnin' Utes fall to Air Force in overtime, 98-95",
+     "body": "Five players in double-figures not enough OT loss to Air Force for Utah men's basketball.",
+     "sources": [
+      {
+       "name": "Utah athletics",
+       "url": "https://utahutes.com/news/2026/12/29/mens-basketball-runnin-utes-fall-to-air-force-in-overtime-98-95"
+      }
+     ],
+     "image": "https://utahutes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/img_tag_reuters.com_2026_newsml_MT1USATODAY30684419_1355436547_bI5kV.jpg",
+     "published": "2026-12-30T06:29:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://utahutes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/11_-_Portland.jpg",
      "published": "2026-12-14T22:09:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Runnin' Utes Defeat Abilene Christian in overtime, 100-96",
-     "body": "Utah holds off Abilene Christian in overtime to secure its fifth win of the season",
-     "sources": [
-      {
-       "name": "Utah athletics",
-       "url": "https://utahutes.com/news/2026/12/13/mens-basketball-runnin-utes-defeat-abilene-christian-in-overtime-100-96"
-      }
-     ],
-     "image": "https://utahutes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/EC1_0126.jpg",
-     "published": "2026-12-13T23:28:00Z"
     }
    ]
   }
@@ -216,6 +216,20 @@
    "me": false
   },
   {
+   "team": "Iowa State Cyclones",
+   "abbr": "ISU",
+   "w": 11,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "Arizona State Sun Devils",
+   "abbr": "ASU",
+   "w": 11,
+   "l": 3,
+   "me": false
+  },
+  {
    "team": "Oklahoma State Cowboys",
    "abbr": "OKST",
    "w": 11,
@@ -226,20 +240,6 @@
    "team": "BYU Cougars",
    "abbr": "BYU",
    "w": 11,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Iowa State Cyclones",
-   "abbr": "ISU",
-   "w": 10,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Arizona State Sun Devils",
-   "abbr": "ASU",
-   "w": 10,
    "l": 3,
    "me": false
   },
@@ -258,6 +258,20 @@
    "me": false
   },
   {
+   "team": "Kansas State Wildcats",
+   "abbr": "KSU",
+   "w": 8,
+   "l": 6,
+   "me": false
+  },
+  {
+   "team": "Colorado Buffaloes",
+   "abbr": "COLO",
+   "w": 8,
+   "l": 6,
+   "me": false
+  },
+  {
    "team": "UCF Knights",
    "abbr": "UCF",
    "w": 8,
@@ -265,25 +279,11 @@
    "me": false
   },
   {
-   "team": "Kansas State Wildcats",
-   "abbr": "KSU",
-   "w": 7,
-   "l": 6,
-   "me": false
-  },
-  {
    "team": "Utah Utes",
    "abbr": "UTAH",
    "w": 7,
-   "l": 6,
+   "l": 7,
    "me": true
-  },
-  {
-   "team": "Colorado Buffaloes",
-   "abbr": "COLO",
-   "w": 7,
-   "l": 6,
-   "me": false
   }
  ],
  "schedule": [
@@ -424,9 +424,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "10:00 PM ET",
-   "startISO": "2026-12-30T03:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "95-98"
   },
   {
    "wk": "15",
@@ -436,7 +435,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "4:00 PM ET",
-   "startISO": "2027-01-02T21:00:00Z"
+   "startISO": "2027-01-02T21:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -600,31 +600,31 @@
   }
  ],
  "scouting": {
-  "title": "Air Force Falcons",
+  "title": "UCF Knights",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 10:00 PM ET · Jon M. Huntsman Center"
+    "Sat, Jan 2 · 4:00 PM ET · Addition Financial Arena"
    ],
    [
     "Record",
-    "8-5 · 9th in Mountain West by overall record"
+    "8-6 · T-13th in Big 12 by overall record"
    ],
    [
     "Last game",
-    "W 111-95 vs. Eastern Kentucky"
+    "W 83-48 vs. Towson"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "87.5 points per game (28th of 365)"
+    "82.2 points per game (91st of 365)"
    ],
    [
     "Defense",
-    "83.2 points allowed per game (349th of 365)"
+    "74.4 points allowed per game (234th of 365)"
    ]
   ],
   "keys": [],
@@ -637,27 +637,27 @@
  },
  "teamStats": [
   {
-   "v": "71.6",
+   "v": "73.3",
    "k": "Points per game",
-   "rank": 291,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "931 points in 13 games"
-  },
-  {
-   "v": "70.8",
-   "k": "Points allowed per game",
-   "rank": 151,
+   "rank": 261,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "921 allowed"
+   "lowIsGood": false,
+   "d": "1026 points in 14 games"
   },
   {
-   "v": "+10",
+   "v": "72.8",
+   "k": "Points allowed per game",
+   "rank": 202,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "1019 allowed"
+  },
+  {
+   "v": "+7",
    "k": "Point differential",
-   "rank": 252,
+   "rank": 254,
    "of": 365,
    "tie": false,
    "lowIsGood": false

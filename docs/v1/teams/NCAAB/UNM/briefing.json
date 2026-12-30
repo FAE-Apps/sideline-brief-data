@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T12:14:09Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
  "team": {
   "abbr": "UNM",
   "name": "New Mexico Lobos",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-3",
+ "record": "11-3",
  "divisionPlace": "3rd in Mountain West by overall record",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Northern New Mexico",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-30T02:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "9:00 PM ET",
-  "venue": "The Pit",
+  "week": "Game 15",
+  "opponent": "UTEP",
+  "opponentRecord": "9-4",
+  "home": false,
+  "kickoffISO": "2027-01-03T01:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Don Haskins Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 73-61 vs. Boise State",
-     "body": "New Mexico beat Boise State 73-61 on a neutral site (Wed, Dec 23). That puts them at 10-3, 3rd in Mountain West by overall record.",
+     "tag": "new",
+     "title": "Won 120-58 vs. Northern New Mexico",
+     "body": "New Mexico beat Northern New Mexico 120-58 at home (Tue, Dec 29). That puts them at 11-3, 3rd in Mountain West by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Northern New Mexico",
-     "body": "Game 14: vs. Northern New Mexico, Tue, Dec 29 at 9:00 PM ET, The Pit.",
+     "title": "Up next: at UTEP",
+     "body": "Game 15: at UTEP (9-4), Sat, Jan 2 at 8:00 PM ET, Don Haskins Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -59,21 +59,21 @@
   {
    "team": "Nevada Wolf Pack",
    "abbr": "NEV",
-   "w": 11,
+   "w": 12,
    "l": 2,
    "me": false
   },
   {
    "team": "Grand Canyon Lopes",
    "abbr": "GCU",
-   "w": 11,
+   "w": 12,
    "l": 2,
    "me": false
   },
   {
    "team": "New Mexico Lobos",
    "abbr": "UNM",
-   "w": 10,
+   "w": 11,
    "l": 3,
    "me": true
   },
@@ -85,6 +85,13 @@
    "me": false
   },
   {
+   "team": "UTEP Miners",
+   "abbr": "UTEP",
+   "w": 9,
+   "l": 4,
+   "me": false
+  },
+  {
    "team": "Hawai'i Rainbow Warriors",
    "abbr": "HAW",
    "w": 8,
@@ -92,10 +99,10 @@
    "me": false
   },
   {
-   "team": "UTEP Miners",
-   "abbr": "UTEP",
-   "w": 8,
-   "l": 4,
+   "team": "Air Force Falcons",
+   "abbr": "AFA",
+   "w": 9,
+   "l": 5,
    "me": false
   },
   {
@@ -109,13 +116,6 @@
    "team": "San José State Spartans",
    "abbr": "SJSU",
    "w": 9,
-   "l": 5,
-   "me": false
-  },
-  {
-   "team": "Air Force Falcons",
-   "abbr": "AFA",
-   "w": 8,
    "l": 5,
    "me": false
   },
@@ -265,9 +265,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "9:00 PM ET",
-   "startISO": "2026-12-30T02:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "120-58"
   },
   {
    "wk": "15",
@@ -277,7 +276,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "8:00 PM ET",
-   "startISO": "2027-01-03T01:00:00Z"
+   "startISO": "2027-01-03T01:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -434,30 +434,65 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "UTEP Miners",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 8:00 PM ET · Don Haskins Center"
+   ],
+   [
+    "Record",
+    "9-4 · 5th in Mountain West by overall record"
+   ],
+   [
+    "Last game",
+    "W 107-61 vs. New Mexico Highlands"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "76.6 points per game (194th of 365)"
+   ],
+   [
+    "Defense",
+    "66.4 points allowed per game (61st of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "84.7",
+   "v": "87.2",
    "k": "Points per game",
-   "rank": 54,
+   "rank": 33,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1101 points in 13 games"
+   "d": "1221 points in 14 games"
   },
   {
-   "v": "75.2",
+   "v": "73.9",
    "k": "Points allowed per game",
-   "rank": 256,
+   "rank": 227,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "977 allowed"
+   "d": "1035 allowed"
   },
   {
-   "v": "+124",
+   "v": "+186",
    "k": "Point differential",
-   "rank": 128,
+   "rank": 72,
    "of": 365,
    "tie": false,
    "lowIsGood": false

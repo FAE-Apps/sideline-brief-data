@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T12:14:09Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
  "team": {
   "abbr": "CLEM",
   "name": "Clemson Tigers",
@@ -11,12 +11,12 @@
  },
  "season": "2026-27",
  "record": "7-8",
- "divisionPlace": "T-4th in ACC (0-1 conference)",
+ "divisionPlace": "T-5th in ACC (0-1 conference)",
  "streak": "L1",
  "nextGame": {
   "week": "Game 16",
   "opponent": "NC State",
-  "opponentRecord": "10-4",
+  "opponentRecord": "10-5",
   "home": false,
   "kickoffISO": "2027-01-02T18:00:00Z",
   "dateLabel": "Sat, Jan 2",
@@ -31,7 +31,7 @@
     {
      "tag": "new",
      "title": "Lost 74-65 vs. Virginia",
-     "body": "Clemson lost to No. 7 Virginia 74-65 at home (Tue, Dec 29). That puts them at 7-8, T-4th in ACC (0-1 conference).",
+     "body": "Clemson lost to No. 7 Virginia 74-65 at home (Tue, Dec 29). That puts them at 7-8, T-5th in ACC (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -42,7 +42,7 @@
     {
      "tag": "",
      "title": "Up next: at NC State",
-     "body": "Game 16: at NC State (10-4), Sat, Jan 2 at 1:00 PM ET, Lenovo Center.",
+     "body": "Game 16: at NC State (10-5), Sat, Jan 2 at 1:00 PM ET, Lenovo Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -59,6 +59,13 @@
   {
    "team": "Virginia Cavaliers",
    "abbr": "UVA",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Miami Hurricanes",
+   "abbr": "MIA",
    "w": 1,
    "l": 0,
    "me": false
@@ -113,13 +120,6 @@
    "me": false
   },
   {
-   "team": "Miami Hurricanes",
-   "abbr": "MIA",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Virginia Tech Hokies",
    "abbr": "VT",
    "w": 0,
@@ -148,13 +148,6 @@
    "me": false
   },
   {
-   "team": "NC State Wolfpack",
-   "abbr": "NCSU",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Wake Forest Demon Deacons",
    "abbr": "WAKE",
    "w": 0,
@@ -166,6 +159,13 @@
    "abbr": "LOU",
    "w": 0,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "NC State Wolfpack",
+   "abbr": "NCSU",
+   "w": 0,
+   "l": 2,
    "me": false
   },
   {
@@ -513,23 +513,23 @@
    ],
    [
     "Record",
-    "10-4 · T-4th in ACC (0-1 conference)"
+    "10-5 · T-5th in ACC (0-2 conference)"
    ],
    [
     "Last game",
-    "W 88-42 vs. Alabama A&M"
+    "L 75-85 at Miami"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "82.1 points per game (91st of 365)"
+    "81.7 points per game (106th of 365)"
    ],
    [
     "Defense",
-    "67.9 points allowed per game (90th of 365)"
+    "69.1 points allowed per game (107th of 365)"
    ]
   ],
   "keys": [],
@@ -553,16 +553,16 @@
   {
    "v": "68.1",
    "k": "Points allowed per game",
-   "rank": 92,
+   "rank": 90,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
    "d": "1021 allowed"
   },
   {
    "v": "+24",
    "k": "Point differential",
-   "rank": 236,
+   "rank": 237,
    "of": 365,
    "tie": true,
    "lowIsGood": false

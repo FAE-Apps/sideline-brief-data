@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T12:14:09Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
  "team": {
   "abbr": "NCSU",
   "name": "NC State Wolfpack",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-4",
- "divisionPlace": "T-4th in ACC (0-1 conference)",
- "streak": "W1",
+ "record": "10-5",
+ "divisionPlace": "T-5th in ACC (0-2 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "No. 18 Miami",
-  "opponentRecord": "11-3",
-  "home": false,
-  "kickoffISO": "2026-12-30T01:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Watsco Center",
+  "week": "Game 16",
+  "opponent": "Clemson",
+  "opponentRecord": "7-8",
+  "home": true,
+  "kickoffISO": "2027-01-02T18:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Lenovo Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 88-42 vs. Alabama A&M",
-     "body": "NC State beat Alabama A&M 88-42 at home (Tue, Dec 22). That puts them at 10-4, T-4th in ACC (0-1 conference).",
+     "tag": "new",
+     "title": "Lost 85-75 at Miami",
+     "body": "NC State lost to No. 18 Miami 85-75 on the road (Tue, Dec 29). That puts them at 10-5, T-5th in ACC (0-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Miami",
-     "body": "Game 15: at No. 18 Miami (11-3), Tue, Dec 29 at 8:00 PM ET, Watsco Center.",
+     "title": "Up next: vs. Clemson",
+     "body": "Game 16: vs. Clemson (7-8), Sat, Jan 2 at 1:00 PM ET, Lenovo Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "No. 18 Miami Knocks Off Pack to Open ACC Play",
+     "body": "CORAL GABLES, Fla. – The NC State men's basketball team dropped its ACC opener Tuesday night, falling to 18th-ranked Miami, 85-75, in the Watsco Center.",
+     "sources": [
+      {
+       "name": "NC State athletics",
+       "url": "https://gopack.com/news/2026/12/29/mens-basketball-no-18-miami-knocks-off-pack-to-open-acc-play"
+      }
+     ],
+     "image": "https://gopack.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/Preston_Edmead_layup_vs_Miami.JPG",
+     "published": "2026-12-30T03:55:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://gopack.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/12/Ven-Allen_Lubin_Dunk_Presbyterian.JPG",
      "published": "2026-12-14T18:46:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Pack Jumps on UNCG Early; Cruises to 80-49 Win",
-     "body": "RALEIGH, NC — The NC State men's basketball team jumped out to a 20-2 lead and never looked back in defeating UNCG, 80-49, Friday night in the program's annual Heritage Game played at Reynolds Coliseum.",
-     "sources": [
-      {
-       "name": "NC State athletics",
-       "url": "https://gopack.com/news/2026/12/11/mens-basketball-pack-jumps-on-uncg-early-cruises-to-80-49-win"
-      }
-     ],
-     "image": "https://gopack.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/DSC09779.JPG",
-     "published": "2026-12-12T03:01:00Z"
     }
    ]
   }
@@ -176,6 +176,13 @@
   {
    "team": "Virginia Cavaliers",
    "abbr": "UVA",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Miami Hurricanes",
+   "abbr": "MIA",
    "w": 1,
    "l": 0,
    "me": false
@@ -230,13 +237,6 @@
    "me": false
   },
   {
-   "team": "Miami Hurricanes",
-   "abbr": "MIA",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Virginia Tech Hokies",
    "abbr": "VT",
    "w": 0,
@@ -265,13 +265,6 @@
    "me": false
   },
   {
-   "team": "NC State Wolfpack",
-   "abbr": "NCSU",
-   "w": 0,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Wake Forest Demon Deacons",
    "abbr": "WAKE",
    "w": 0,
@@ -284,6 +277,13 @@
    "w": 0,
    "l": 0,
    "me": false
+  },
+  {
+   "team": "NC State Wolfpack",
+   "abbr": "NCSU",
+   "w": 0,
+   "l": 2,
+   "me": true
   },
   {
    "team": "Georgia Tech Yellow Jackets",
@@ -448,9 +448,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-30T01:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "75-85"
   },
   {
    "wk": "16",
@@ -460,7 +459,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "1:00 PM ET",
-   "startISO": "2027-01-02T18:00:00Z"
+   "startISO": "2027-01-02T18:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -624,35 +624,31 @@
   }
  ],
  "scouting": {
-  "title": "Miami Hurricanes",
+  "title": "Clemson Tigers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 8:00 PM ET · Watsco Center"
+    "Sat, Jan 2 · 1:00 PM ET · Lenovo Center"
    ],
    [
     "Record",
-    "11-3 · T-4th in ACC (0-0 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 18 in the AP Top 25"
+    "7-8 · T-5th in ACC (0-1 conference)"
    ],
    [
     "Last game",
-    "W 97-69 vs. South Carolina Upstate"
+    "L 65-74 vs. Virginia"
    ],
    [
     "Streak",
-    "W2"
+    "L1"
    ],
    [
     "Offense",
-    "92.0 points per game (5th of 365)"
+    "69.7 points per game (309th of 365)"
    ],
    [
     "Defense",
-    "65.2 points allowed per game (42nd of 365)"
+    "68.1 points allowed per game (90th of 365)"
    ]
   ],
   "keys": [],
@@ -665,27 +661,27 @@
  },
  "teamStats": [
   {
-   "v": "82.1",
+   "v": "81.7",
    "k": "Points per game",
-   "rank": 91,
+   "rank": 106,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1150 points in 14 games"
+   "d": "1225 points in 15 games"
   },
   {
-   "v": "67.9",
+   "v": "69.1",
    "k": "Points allowed per game",
-   "rank": 90,
+   "rank": 107,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "951 allowed"
+   "d": "1036 allowed"
   },
   {
-   "v": "+199",
+   "v": "+189",
    "k": "Point differential",
-   "rank": 61,
+   "rank": 70,
    "of": 365,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T12:14:09Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
  "team": {
   "abbr": "PRIN",
   "name": "Princeton Tigers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-6",
- "divisionPlace": "T-3rd in Ivy by overall record",
- "streak": "L2",
+ "record": "8-7",
+ "divisionPlace": "T-4th in Ivy by overall record",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Saint Mary's",
-  "opponentRecord": "11-4",
-  "home": false,
-  "kickoffISO": "2026-12-30T03:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "10:00 PM ET",
-  "venue": "University Credit Union Pavilion",
+  "week": "Game 16",
+  "opponent": "Pennsylvania",
+  "opponentRecord": "10-5",
+  "home": true,
+  "kickoffISO": "2027-01-04T23:00:00Z",
+  "dateLabel": "Mon, Jan 4",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Jadwin Gymnasium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 78-67 vs. Temple",
-     "body": "Princeton lost to Temple 78-67 at home (Tue, Dec 22). That puts them at 8-6, T-3rd in Ivy by overall record.",
+     "tag": "new",
+     "title": "Lost 97-87 at Saint Mary's",
+     "body": "Princeton lost to Saint Mary's 97-87 on the road (Tue, Dec 29). That puts them at 8-7, T-4th in Ivy by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Saint Mary's",
-     "body": "Game 15: at Saint Mary's (11-4), Tue, Dec 29 at 10:00 PM ET, University Credit Union Pavilion.",
+     "title": "Up next: vs. Pennsylvania",
+     "body": "Game 16: vs. Pennsylvania (10-5), Mon, Jan 4 at 6:00 PM ET, Jadwin Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Kirkpatrick Scores Career-High 30 as Tigers Fall to St. Mary's",
+     "body": "MORAGA, CALIF. – Christopher Kirkpatrick scored a career-high 30 points as the Princeton men's basketball team fell, 97-87, to St. Mary's in Moraga on Tuesday night.",
+     "sources": [
+      {
+       "name": "Princeton athletics",
+       "url": "https://goprincetontigers.com/news/2026/12/29/mens-basketball-kirkpatrick-scores-career-high-30-as-tigers-fall-to-st-mary-s"
+      }
+     ],
+     "image": "https://goprincetontigers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/Saint_Marys_MBB_vs_Princeton__2026___0115.jpg",
+     "published": "2026-12-30T04:57:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://goprincetontigers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/YSH_2969.JPG",
      "published": "2026-12-09T02:14:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men's Basketball Returns Home to Host Bryant & Stratton Tuesday",
-     "body": "Game 12: Princeton (7-4) vs Bryant & Stratton (6-3)",
-     "sources": [
-      {
-       "name": "Princeton athletics",
-       "url": "https://goprincetontigers.com/news/2026/12/7/mens-basketball-returns-home-to-host-bryant-stratton-tuesday"
-      }
-     ],
-     "image": "https://goprincetontigers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/2026_Louis_Okeefe.JPG",
-     "published": "2026-12-07T21:42:00Z"
     }
    ]
   }
@@ -174,13 +174,6 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Pennsylvania Quakers",
-   "abbr": "PENN",
-   "w": 10,
-   "l": 4,
-   "me": false
-  },
-  {
    "team": "Columbia Lions",
    "abbr": "COLU",
    "w": 10,
@@ -188,11 +181,11 @@
    "me": false
   },
   {
-   "team": "Princeton Tigers",
-   "abbr": "PRIN",
-   "w": 8,
-   "l": 6,
-   "me": true
+   "team": "Pennsylvania Quakers",
+   "abbr": "PENN",
+   "w": 10,
+   "l": 5,
+   "me": false
   },
   {
    "team": "Cornell Big Red",
@@ -202,10 +195,17 @@
    "me": false
   },
   {
+   "team": "Princeton Tigers",
+   "abbr": "PRIN",
+   "w": 8,
+   "l": 7,
+   "me": true
+  },
+  {
    "team": "Yale Bulldogs",
    "abbr": "YALE",
    "w": 8,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
@@ -378,9 +378,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "10:00 PM ET",
-   "startISO": "2026-12-30T03:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "87-97"
   },
   {
    "wk": "16",
@@ -390,7 +389,8 @@
    "labelSpoken": "Game 16",
    "date": "Mon, Jan 4",
    "time": "6:00 PM ET",
-   "startISO": "2027-01-04T23:00:00Z"
+   "startISO": "2027-01-04T23:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -520,31 +520,31 @@
   }
  ],
  "scouting": {
-  "title": "Saint Mary's Gaels",
+  "title": "Pennsylvania Quakers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 10:00 PM ET · University Credit Union Pavilion"
+    "Mon, Jan 4 · 6:00 PM ET · Jadwin Gymnasium"
    ],
    [
     "Record",
-    "11-4 · T-1st in WCC by overall record"
+    "10-5 · 2nd in Ivy by overall record"
    ],
    [
     "Last game",
-    "W 87-72 vs. Harvard"
+    "L 65-110 at Michigan State"
    ],
    [
     "Streak",
-    "W2"
+    "L1"
    ],
    [
     "Offense",
-    "86.6 points per game (39th of 365)"
+    "79.1 points per game (147th of 365)"
    ],
    [
     "Defense",
-    "77.1 points allowed per game (285th of 365)"
+    "75.8 points allowed per game (260th of 365)"
    ]
   ],
   "keys": [],
@@ -557,29 +557,29 @@
  },
  "teamStats": [
   {
-   "v": "74.8",
+   "v": "75.6",
    "k": "Points per game",
-   "rank": 230,
+   "rank": 215,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1047 points in 14 games"
+   "d": "1134 points in 15 games"
   },
   {
-   "v": "70.1",
+   "v": "71.9",
    "k": "Points allowed per game",
-   "rank": 137,
+   "rank": 180,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "982 allowed"
+   "d": "1079 allowed"
   },
   {
-   "v": "+65",
+   "v": "+55",
    "k": "Point differential",
-   "rank": 191,
+   "rank": 202,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

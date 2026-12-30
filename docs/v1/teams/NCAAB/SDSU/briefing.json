@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T12:14:09Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
  "team": {
   "abbr": "SDSU",
   "name": "San Diego State Aztecs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-2",
+ "record": "10-3",
  "divisionPlace": "4th in Pac-12 by overall record",
- "streak": "W4",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "No. 10 UCLA",
-  "opponentRecord": "12-1",
-  "home": false,
-  "kickoffISO": "2026-12-30T03:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "10:00 PM ET",
-  "venue": "Pauley Pavilion",
+  "week": "Game 14",
+  "opponent": "Life Pacific",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-31T22:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Viejas Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 86-49 vs. Long Island University",
-     "body": "San Diego State beat Long Island University 86-49 at home (Tue, Dec 22). That puts them at 10-2, 4th in Pac-12 by overall record.",
+     "tag": "new",
+     "title": "Lost 85-84 at UCLA",
+     "body": "San Diego State lost to No. 10 UCLA 85-84 on the road (Tue, Dec 29). That puts them at 10-3, 4th in Pac-12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at UCLA",
-     "body": "Game 13: at No. 10 UCLA (12-1), Tue, Dec 29 at 10:00 PM ET, Pauley Pavilion.",
+     "title": "Up next: vs. Life Pacific",
+     "body": "Game 14: vs. Life Pacific, Thu, Dec 31 at 5:00 PM ET, Viejas Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -190,7 +190,7 @@
   {
    "team": "Utah State Aggies",
    "abbr": "USU",
-   "w": 11,
+   "w": 12,
    "l": 2,
    "me": false
   },
@@ -198,8 +198,15 @@
    "team": "San Diego State Aztecs",
    "abbr": "SDSU",
    "w": 10,
-   "l": 2,
+   "l": 3,
    "me": true
+  },
+  {
+   "team": "Boise State Broncos",
+   "abbr": "BOIS",
+   "w": 10,
+   "l": 5,
+   "me": false
   },
   {
    "team": "Colorado State Rams",
@@ -212,14 +219,7 @@
    "team": "Fresno State Bulldogs",
    "abbr": "FRES",
    "w": 9,
-   "l": 5,
-   "me": false
-  },
-  {
-   "team": "Boise State Broncos",
-   "abbr": "BOIS",
-   "w": 9,
-   "l": 5,
+   "l": 6,
    "me": false
   },
   {
@@ -365,9 +365,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Tue, Dec 29",
-   "time": "10:00 PM ET",
-   "startISO": "2026-12-30T03:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "84-85"
   },
   {
    "wk": "14",
@@ -377,7 +376,8 @@
    "labelSpoken": "Game 14",
    "date": "Thu, Dec 31",
    "time": "5:00 PM ET",
-   "startISO": "2026-12-31T22:00:00Z"
+   "startISO": "2026-12-31T22:00:00Z",
+   "next": true
   },
   {
    "wk": "15",
@@ -516,69 +516,30 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": {
-  "title": "UCLA Bruins",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 29 · 10:00 PM ET · Pauley Pavilion"
-   ],
-   [
-    "Record",
-    "12-1 · T-1st in Big Ten (2-0 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 10 in the AP Top 25"
-   ],
-   [
-    "Last game",
-    "W 82-50 vs. UC Riverside"
-   ],
-   [
-    "Streak",
-    "W6"
-   ],
-   [
-    "Offense",
-    "90.6 points per game (10th of 365)"
-   ],
-   [
-    "Defense",
-    "64.3 points allowed per game (34th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "81.6",
+   "v": "81.8",
    "k": "Points per game",
-   "rank": 109,
+   "rank": 103,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "979 points in 12 games"
+   "d": "1063 points in 13 games"
   },
   {
-   "v": "66.8",
+   "v": "68.2",
    "k": "Points allowed per game",
-   "rank": 68,
+   "rank": 94,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "801 allowed"
+   "d": "886 allowed"
   },
   {
-   "v": "+178",
+   "v": "+177",
    "k": "Point differential",
-   "rank": 78,
+   "rank": 81,
    "of": 365,
    "tie": false,
    "lowIsGood": false

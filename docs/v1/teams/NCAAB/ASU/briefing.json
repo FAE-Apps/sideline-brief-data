@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T12:14:09Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
  "team": {
   "abbr": "ASU",
   "name": "Arizona State Sun Devils",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-3",
- "divisionPlace": "T-9th in Big 12 by overall record",
- "streak": "W2",
+ "record": "11-3",
+ "divisionPlace": "T-7th in Big 12 by overall record",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Southern Illinois",
-  "opponentRecord": "7-6",
+  "week": "Game 15",
+  "opponent": "BYU",
+  "opponentRecord": "11-3",
   "home": true,
-  "kickoffISO": "2026-12-30T02:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "9:00 PM ET",
+  "kickoffISO": "2027-01-03T03:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "10:00 PM ET",
   "venue": "Desert Financial Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 72-60 vs. Idaho",
-     "body": "Arizona State beat Idaho 72-60 at home (Wed, Dec 23). That puts them at 10-3, T-9th in Big 12 by overall record.",
+     "tag": "new",
+     "title": "Won 92-71 vs. Southern Illinois",
+     "body": "Arizona State beat Southern Illinois 92-71 at home (Tue, Dec 29). That puts them at 11-3, T-7th in Big 12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Southern Illinois",
-     "body": "Game 14: vs. Southern Illinois (7-6), Tue, Dec 29 at 9:00 PM ET, Desert Financial Arena.",
+     "title": "Up next: vs. BYU",
+     "body": "Game 15: vs. BYU (11-3), Sat, Jan 2 at 10:00 PM ET, Desert Financial Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -99,6 +99,20 @@
    "me": false
   },
   {
+   "team": "Iowa State Cyclones",
+   "abbr": "ISU",
+   "w": 11,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "Arizona State Sun Devils",
+   "abbr": "ASU",
+   "w": 11,
+   "l": 3,
+   "me": true
+  },
+  {
    "team": "Oklahoma State Cowboys",
    "abbr": "OKST",
    "w": 11,
@@ -111,20 +125,6 @@
    "w": 11,
    "l": 3,
    "me": false
-  },
-  {
-   "team": "Iowa State Cyclones",
-   "abbr": "ISU",
-   "w": 10,
-   "l": 3,
-   "me": false
-  },
-  {
-   "team": "Arizona State Sun Devils",
-   "abbr": "ASU",
-   "w": 10,
-   "l": 3,
-   "me": true
   },
   {
    "team": "Texas Tech Red Raiders",
@@ -141,6 +141,20 @@
    "me": false
   },
   {
+   "team": "Kansas State Wildcats",
+   "abbr": "KSU",
+   "w": 8,
+   "l": 6,
+   "me": false
+  },
+  {
+   "team": "Colorado Buffaloes",
+   "abbr": "COLO",
+   "w": 8,
+   "l": 6,
+   "me": false
+  },
+  {
    "team": "UCF Knights",
    "abbr": "UCF",
    "w": 8,
@@ -148,24 +162,10 @@
    "me": false
   },
   {
-   "team": "Kansas State Wildcats",
-   "abbr": "KSU",
-   "w": 7,
-   "l": 6,
-   "me": false
-  },
-  {
    "team": "Utah Utes",
    "abbr": "UTAH",
    "w": 7,
-   "l": 6,
-   "me": false
-  },
-  {
-   "team": "Colorado Buffaloes",
-   "abbr": "COLO",
-   "w": 7,
-   "l": 6,
+   "l": 7,
    "me": false
   }
  ],
@@ -307,9 +307,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "9:00 PM ET",
-   "startISO": "2026-12-30T02:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "92-71"
   },
   {
    "wk": "15",
@@ -319,7 +318,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "10:00 PM ET",
-   "startISO": "2027-01-03T03:00:00Z"
+   "startISO": "2027-01-03T03:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -491,31 +491,31 @@
   }
  ],
  "scouting": {
-  "title": "Southern Illinois Salukis",
+  "title": "BYU Cougars",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 9:00 PM ET · Desert Financial Arena"
+    "Sat, Jan 2 · 10:00 PM ET · Desert Financial Arena"
    ],
    [
     "Record",
-    "7-6 · T-6th in MVC (1-1 conference)"
+    "11-3 · T-7th in Big 12 by overall record"
    ],
    [
     "Last game",
-    "L 70-79 at Drake"
+    "W 78-49 vs. La Salle"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "80.2 points per game (129th of 365)"
+    "88.5 points per game (21st of 365)"
    ],
    [
     "Defense",
-    "74.1 points allowed per game (231st of 365)"
+    "69.6 points allowed per game (117th of 365)"
    ]
   ],
   "keys": [],
@@ -528,29 +528,29 @@
  },
  "teamStats": [
   {
-   "v": "78.8",
+   "v": "79.8",
    "k": "Points per game",
-   "rank": 152,
+   "rank": 137,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1025 points in 13 games"
+   "d": "1117 points in 14 games"
   },
   {
-   "v": "66.8",
+   "v": "67.1",
    "k": "Points allowed per game",
-   "rank": 70,
+   "rank": 76,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "868 allowed"
+   "d": "939 allowed"
   },
   {
-   "v": "+157",
+   "v": "+178",
    "k": "Point differential",
-   "rank": 98,
+   "rank": 80,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

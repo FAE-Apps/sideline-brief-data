@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T12:14:09Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
  "team": {
   "abbr": "LMU",
   "name": "Loyola Marymount Lions",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-8",
- "divisionPlace": "9th in WCC by overall record",
- "streak": "W1",
+ "record": "8-8",
+ "divisionPlace": "1st in WCC (1-0 conference)",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Pepperdine",
+  "week": "Game 17",
+  "opponent": "Seattle U",
   "opponentRecord": "11-4",
-  "home": true,
-  "kickoffISO": "2026-12-30T03:00:00Z",
-  "dateLabel": "Tue, Dec 29",
+  "home": false,
+  "kickoffISO": "2027-01-03T03:00:00Z",
+  "dateLabel": "Sat, Jan 2",
   "timeLabel": "10:00 PM ET",
-  "venue": "Gersten Pavilion",
+  "venue": "Redhawk Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 71-67 vs. Wyoming",
-     "body": "Loyola Marymount beat Wyoming 71-67 at home (Tue, Dec 22). That puts them at 7-8, 9th in WCC by overall record.",
+     "tag": "new",
+     "title": "Won 80-77 vs. Pepperdine",
+     "body": "Loyola Marymount beat Pepperdine 80-77 at home (Tue, Dec 29). That puts them at 8-8, 1st in WCC (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Pepperdine",
-     "body": "Game 16: vs. Pepperdine (11-4), Tue, Dec 29 at 10:00 PM ET, Gersten Pavilion.",
+     "title": "Up next: at Seattle U",
+     "body": "Game 17: at Seattle U (11-4), Sat, Jan 2 at 10:00 PM ET, Redhawk Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -174,73 +174,73 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Saint Mary's Gaels",
-   "abbr": "SMC",
-   "w": 11,
-   "l": 4,
-   "me": false
+   "team": "Loyola Marymount Lions",
+   "abbr": "LMU",
+   "w": 1,
+   "l": 0,
+   "me": true
   },
   {
-   "team": "Pepperdine Waves",
-   "abbr": "PEPP",
-   "w": 11,
-   "l": 4,
+   "team": "Saint Mary's Gaels",
+   "abbr": "SMC",
+   "w": 0,
+   "l": 0,
    "me": false
   },
   {
    "team": "Seattle U Redhawks",
    "abbr": "SEA",
-   "w": 11,
-   "l": 4,
+   "w": 0,
+   "l": 0,
    "me": false
   },
   {
    "team": "San Diego Toreros",
    "abbr": "USD",
-   "w": 10,
-   "l": 4,
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Pepperdine Waves",
+   "abbr": "PEPP",
+   "w": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Santa Clara Broncos",
    "abbr": "SCU",
-   "w": 11,
-   "l": 5,
+   "w": 0,
+   "l": 0,
    "me": false
   },
   {
    "team": "Pacific Tigers",
    "abbr": "PAC",
-   "w": 10,
-   "l": 5,
+   "w": 0,
+   "l": 0,
    "me": false
   },
   {
    "team": "San Francisco Dons",
    "abbr": "SF",
-   "w": 9,
-   "l": 6,
+   "w": 0,
+   "l": 0,
    "me": false
   },
   {
    "team": "Portland Pilots",
    "abbr": "PORT",
-   "w": 8,
-   "l": 8,
+   "w": 0,
+   "l": 0,
    "me": false
-  },
-  {
-   "team": "Loyola Marymount Lions",
-   "abbr": "LMU",
-   "w": 7,
-   "l": 8,
-   "me": true
   },
   {
    "team": "Denver Pioneers",
    "abbr": "DEN",
-   "w": 6,
-   "l": 9,
+   "w": 0,
+   "l": 0,
    "me": false
   }
  ],
@@ -402,9 +402,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Tue, Dec 29",
-   "time": "10:00 PM ET",
-   "startISO": "2026-12-30T03:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "80-77"
   },
   {
    "wk": "17",
@@ -414,7 +413,8 @@
    "labelSpoken": "Game 17",
    "date": "Sat, Jan 2",
    "time": "10:00 PM ET",
-   "startISO": "2027-01-03T03:00:00Z"
+   "startISO": "2027-01-03T03:00:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -546,31 +546,31 @@
   }
  ],
  "scouting": {
-  "title": "Pepperdine Waves",
+  "title": "Seattle U Redhawks",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 10:00 PM ET · Gersten Pavilion"
+    "Sat, Jan 2 · 10:00 PM ET · Redhawk Center"
    ],
    [
     "Record",
-    "11-4 · T-1st in WCC by overall record"
+    "11-4 · T-2nd in WCC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 88-63 vs. Quinnipiac"
+    "L 76-99 at Illinois"
    ],
    [
     "Streak",
-    "W5"
+    "L1"
    ],
    [
     "Offense",
-    "86.5 points per game (41st of 365)"
+    "78.9 points per game (149th of 365)"
    ],
    [
     "Defense",
-    "68.7 points allowed per game (100th of 365)"
+    "65.4 points allowed per game (41st of 365)"
    ]
   ],
   "keys": [],
@@ -583,27 +583,27 @@
  },
  "teamStats": [
   {
-   "v": "74.5",
+   "v": "74.8",
    "k": "Points per game",
-   "rank": 237,
+   "rank": 232,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1117 points in 15 games"
+   "d": "1197 points in 16 games"
   },
   {
-   "v": "71.2",
+   "v": "71.6",
    "k": "Points allowed per game",
-   "rank": 165,
+   "rank": 169,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "1068 allowed"
+   "d": "1145 allowed"
   },
   {
-   "v": "+49",
+   "v": "+52",
    "k": "Point differential",
-   "rank": 209,
+   "rank": 206,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T12:14:09Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
  "team": {
   "abbr": "YALE",
   "name": "Yale Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-6",
- "divisionPlace": "T-3rd in Ivy by overall record",
- "streak": "W1",
+ "record": "8-7",
+ "divisionPlace": "T-4th in Ivy by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "San Francisco",
-  "opponentRecord": "9-6",
-  "home": false,
-  "kickoffISO": "2026-12-30T03:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "10:00 PM ET",
-  "venue": "The Sobrato Center",
+  "week": "Game 16",
+  "opponent": "Brown",
+  "opponentRecord": "7-8",
+  "home": true,
+  "kickoffISO": "2027-01-05T00:00:00Z",
+  "dateLabel": "Mon, Jan 4",
+  "timeLabel": "7:00 PM ET",
+  "venue": "John J. Lee Amphitheater",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 100-50 vs. St. Joseph's (NY)",
-     "body": "Yale beat St. Joseph's (NY) 100-50 at home (Sat, Dec 19). That puts them at 8-6, T-3rd in Ivy by overall record.",
+     "tag": "new",
+     "title": "Lost 77-61 at San Francisco",
+     "body": "Yale lost to San Francisco 77-61 on the road (Tue, Dec 29). That puts them at 8-7, T-4th in Ivy by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at San Francisco",
-     "body": "Game 15: at San Francisco (9-6), Tue, Dec 29 at 10:00 PM ET, The Sobrato Center.",
+     "title": "Up next: vs. Brown",
+     "body": "Game 16: vs. Brown (7-8), Mon, Jan 4 at 7:00 PM ET, John J. Lee Amphitheater.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Men’s Basketball Falls to San Francisco in Non-Conference Finale",
+     "body": "SAN FRANCISCO, Calif. – Two Bulldogs tallied double figures, but it wasn't enough as the Yale men's basketball team fell to the University of San Francisco, 77-61, with the Dons pulling away in the second half on Tuesday night at War Memorial Gym.",
+     "sources": [
+      {
+       "name": "Yale athletics",
+       "url": "https://yalebulldogs.com/news/2026/12/30/mens-basketball-mens-basketball-falls-to-san-francisco-in-non-conference-finale.aspx"
+      }
+     ],
+     "image": "https://yalebulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/A1200906.jpg",
+     "published": "2026-12-30T06:27:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://yalebulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/122A0137_2egZb.jpg",
      "published": "2026-12-05T21:51:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men’s Basketball Set to Face Delaware on the Road",
-     "body": "NEW HAVEN, Conn. – Coming off its third consecutive victory, the Yale men's basketball team looks to extend its winning streak to four games when it hits the road to face Delaware on Saturday, Dec. 5 at 2 p.m.",
-     "sources": [
-      {
-       "name": "Yale athletics",
-       "url": "https://yalebulldogs.com/news/2026/12/3/mens-basketball-mens-basketball-set-to-face-delaware-on-the-road.aspx"
-      }
-     ],
-     "image": "https://yalebulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/A1208627__1_.jpg",
-     "published": "2026-12-03T14:47:00Z"
     }
    ]
   }
@@ -174,13 +174,6 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Pennsylvania Quakers",
-   "abbr": "PENN",
-   "w": 10,
-   "l": 4,
-   "me": false
-  },
-  {
    "team": "Columbia Lions",
    "abbr": "COLU",
    "w": 10,
@@ -188,10 +181,10 @@
    "me": false
   },
   {
-   "team": "Princeton Tigers",
-   "abbr": "PRIN",
-   "w": 8,
-   "l": 6,
+   "team": "Pennsylvania Quakers",
+   "abbr": "PENN",
+   "w": 10,
+   "l": 5,
    "me": false
   },
   {
@@ -202,10 +195,17 @@
    "me": false
   },
   {
+   "team": "Princeton Tigers",
+   "abbr": "PRIN",
+   "w": 8,
+   "l": 7,
+   "me": false
+  },
+  {
    "team": "Yale Bulldogs",
    "abbr": "YALE",
    "w": 8,
-   "l": 6,
+   "l": 7,
    "me": true
   },
   {
@@ -378,9 +378,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "10:00 PM ET",
-   "startISO": "2026-12-30T03:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "61-77"
   },
   {
    "wk": "16",
@@ -390,7 +389,8 @@
    "labelSpoken": "Game 16",
    "date": "Mon, Jan 4",
    "time": "7:00 PM ET",
-   "startISO": "2027-01-05T00:00:00Z"
+   "startISO": "2027-01-05T00:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -524,31 +524,31 @@
   }
  ],
  "scouting": {
-  "title": "San Francisco Dons",
+  "title": "Brown Bears",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 10:00 PM ET · The Sobrato Center"
+    "Mon, Jan 4 · 7:00 PM ET · John J. Lee Amphitheater"
    ],
    [
     "Record",
-    "9-6 · 7th in WCC by overall record"
+    "7-8 · 7th in Ivy by overall record"
    ],
    [
     "Last game",
-    "L 48-77 vs. Tulsa"
+    "W 62-46 vs. Maine"
    ],
    [
     "Streak",
-    "L2"
+    "W3"
    ],
    [
     "Offense",
-    "71.5 points per game (293rd of 365)"
+    "72.2 points per game (283rd of 365)"
    ],
    [
     "Defense",
-    "67.0 points allowed per game (78th of 365)"
+    "68.5 points allowed per game (97th of 365)"
    ]
   ],
   "keys": [],
@@ -561,29 +561,29 @@
  },
  "teamStats": [
   {
-   "v": "72.8",
+   "v": "72.0",
    "k": "Points per game",
-   "rank": 271,
+   "rank": 284,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "1019 points in 14 games"
+   "d": "1080 points in 15 games"
   },
   {
-   "v": "66.6",
+   "v": "67.3",
    "k": "Points allowed per game",
-   "rank": 64,
+   "rank": 78,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "932 allowed"
+   "d": "1009 allowed"
   },
   {
-   "v": "+87",
+   "v": "+71",
    "k": "Point differential",
-   "rank": 170,
+   "rank": 182,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T12:14:09Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
  "team": {
   "abbr": "ARK",
   "name": "Arkansas Razorbacks",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-4",
- "divisionPlace": "T-12th in SEC by overall record",
- "streak": "W1",
+ "record": "10-4",
+ "divisionPlace": "T-11th in SEC by overall record",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "UT Rio Grande Valley",
-  "opponentRecord": "7-6",
+  "week": "Game 15",
+  "opponent": "Missouri",
+  "opponentRecord": "8-6",
   "home": true,
-  "kickoffISO": "2026-12-30T01:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2027-01-02T21:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "4:00 PM ET",
   "venue": "Bud Walton Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 88-57 vs. Central Michigan",
-     "body": "Arkansas beat Central Michigan 88-57 at home (Tue, Dec 22). That puts them at 9-4, T-12th in SEC by overall record.",
+     "tag": "new",
+     "title": "Won 84-67 vs. UT Rio Grande Valley",
+     "body": "Arkansas beat UT Rio Grande Valley 84-67 at home (Tue, Dec 29). That puts them at 10-4, T-11th in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. UT Rio Grande Valley",
-     "body": "Game 14: vs. UT Rio Grande Valley (7-6), Tue, Dec 29 at 8:00 PM ET, Bud Walton Arena.",
+     "title": "Up next: vs. Missouri",
+     "body": "Game 15: vs. Missouri (8-6), Sat, Jan 2 at 4:00 PM ET, Bud Walton Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -183,28 +183,28 @@
   {
    "team": "Vanderbilt Commodores",
    "abbr": "VAN",
-   "w": 13,
+   "w": 14,
    "l": 0,
    "me": false
   },
   {
    "team": "Texas Longhorns",
    "abbr": "TEX",
-   "w": 13,
+   "w": 14,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Texas A&M Aggies",
+   "abbr": "TAM",
+   "w": 13,
+   "l": 1,
    "me": false
   },
   {
    "team": "Ole Miss Rebels",
    "abbr": "MISS",
    "w": 13,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Texas A&M Aggies",
-   "abbr": "TAM",
-   "w": 12,
    "l": 1,
    "me": false
   },
@@ -244,6 +244,13 @@
    "me": false
   },
   {
+   "team": "Auburn Tigers",
+   "abbr": "AUB",
+   "w": 10,
+   "l": 4,
+   "me": false
+  },
+  {
    "team": "Mississippi State Bulldogs",
    "abbr": "MSST",
    "w": 10,
@@ -251,30 +258,23 @@
    "me": false
   },
   {
-   "team": "Auburn Tigers",
-   "abbr": "AUB",
-   "w": 9,
-   "l": 4,
-   "me": false
-  },
-  {
    "team": "Arkansas Razorbacks",
    "abbr": "ARK",
-   "w": 9,
+   "w": 10,
    "l": 4,
    "me": true
   },
   {
-   "team": "Oklahoma Sooners",
-   "abbr": "OU",
+   "team": "Alabama Crimson Tide",
+   "abbr": "ALA",
    "w": 9,
    "l": 5,
    "me": false
   },
   {
-   "team": "Alabama Crimson Tide",
-   "abbr": "ALA",
-   "w": 8,
+   "team": "Oklahoma Sooners",
+   "abbr": "OU",
+   "w": 9,
    "l": 5,
    "me": false
   },
@@ -424,9 +424,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-30T01:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "84-67"
   },
   {
    "wk": "15",
@@ -436,7 +435,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "4:00 PM ET",
-   "startISO": "2027-01-02T21:00:00Z"
+   "startISO": "2027-01-02T21:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -606,31 +606,31 @@
   }
  ],
  "scouting": {
-  "title": "UT Rio Grande Valley Vaqueros",
+  "title": "Missouri Tigers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 8:00 PM ET · Bud Walton Arena"
+    "Sat, Jan 2 · 4:00 PM ET · Bud Walton Arena"
    ],
    [
     "Record",
-    "7-6 · T-3rd in Southland (3-1 conference)"
+    "8-6 · 16th in SEC by overall record"
    ],
    [
     "Last game",
-    "L 70-72 vs. Lamar"
+    "W 71-48 vs. Chicago State"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "73.0 points per game (264th of 365)"
+    "81.9 points per game (97th of 365)"
    ],
    [
     "Defense",
-    "68.8 points allowed per game (101st of 365)"
+    "70.9 points allowed per game (150th of 365)"
    ]
   ],
   "keys": [],
@@ -643,27 +643,27 @@
  },
  "teamStats": [
   {
-   "v": "83.3",
+   "v": "83.4",
    "k": "Points per game",
-   "rank": 74,
+   "rank": 76,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1083 points in 13 games"
+   "d": "1167 points in 14 games"
   },
   {
-   "v": "68.8",
+   "v": "68.6",
    "k": "Points allowed per game",
-   "rank": 101,
+   "rank": 98,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "894 allowed"
+   "d": "961 allowed"
   },
   {
-   "v": "+189",
+   "v": "+206",
    "k": "Point differential",
-   "rank": 68,
+   "rank": 58,
    "of": 365,
    "tie": false,
    "lowIsGood": false

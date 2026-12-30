@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T12:14:09Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
  "team": {
   "abbr": "RGV",
   "name": "UT Rio Grande Valley Vaqueros",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
+ "record": "7-7",
  "divisionPlace": "T-3rd in Southland (3-1 conference)",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Arkansas",
-  "opponentRecord": "9-4",
-  "home": false,
-  "kickoffISO": "2026-12-30T01:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Bud Walton Arena",
+  "week": "Game 15",
+  "opponent": "Texas A&M-Corpus Christi",
+  "opponentRecord": "7-7",
+  "home": true,
+  "kickoffISO": "2027-01-02T22:30:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "5:30 PM ET",
+  "venue": "UTRGV Fieldhouse",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 72-70 vs. Lamar",
-     "body": "UT Rio Grande Valley lost to Lamar 72-70 at home (Mon, Dec 21). That puts them at 7-6, T-3rd in Southland (3-1 conference).",
+     "tag": "new",
+     "title": "Lost 84-67 at Arkansas",
+     "body": "UT Rio Grande Valley lost to Arkansas 84-67 on the road (Tue, Dec 29). That puts them at 7-7, T-3rd in Southland (3-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Arkansas",
-     "body": "Game 14: at Arkansas (9-4), Tue, Dec 29 at 8:00 PM ET, Bud Walton Arena.",
+     "title": "Up next: vs. Texas A&M-Corpus Christi",
+     "body": "Game 15: vs. Texas A&M-Corpus Christi (7-7), Sat, Jan 2 at 5:30 PM ET, UTRGV Fieldhouse.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Men's Basketball Defeated at (RV) Arkansas",
+     "body": "FAYETTEVILLE, Ark. – The University of Texas Rio Grande Valley (UTRGV) Vaqueros men's basketball team was defeated, 84-67, by the (RV) Arkansas Razorbacks Tuesday in the final non-conference game of the season at Bud Walton Arena.",
+     "sources": [
+      {
+       "name": "UT Rio Grande Valley athletics",
+       "url": "https://goutrgv.com/news/2026/12/29/mens-basketball-defeated-at-rv-arkansas.aspx"
+      }
+     ],
+     "image": "https://goutrgv.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/MBB_at_Arkansas_final.png",
+     "published": "2026-12-30T03:20:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://goutrgv.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/17/Chambers_presser_Dec._17.jpeg",
      "published": "2026-12-18T01:09:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men's Basketball Defeated at Dayton",
-     "body": "DAYTON, Ohio – The University of Texas Rio Grande Valley (UTRGV) Vaqueros men's basketball team dropped a 67-55 non-conference game Tuesday to the Dayton Flyers at UD Arena in Dayton, Ohio.",
-     "sources": [
-      {
-       "name": "UT Rio Grande Valley athletics",
-       "url": "https://goutrgv.com/news/2026/12/15/mens-basketball-defeated-at-dayton.aspx"
-      }
-     ],
-     "image": "https://goutrgv.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/MBB_at_Dayton_Final.png",
-     "published": "2026-12-16T02:26:00Z"
     }
    ]
   }
@@ -188,18 +188,18 @@
    "me": false
   },
   {
-   "team": "UT Rio Grande Valley Vaqueros",
-   "abbr": "RGV",
-   "w": 3,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Northwestern State Demons",
    "abbr": "NWST",
    "w": 3,
    "l": 1,
    "me": false
+  },
+  {
+   "team": "UT Rio Grande Valley Vaqueros",
+   "abbr": "RGV",
+   "w": 3,
+   "l": 1,
+   "me": true
   },
   {
    "team": "SE Louisiana Lions",
@@ -396,9 +396,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-30T01:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "67-84"
   },
   {
    "wk": "15",
@@ -408,7 +407,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "5:30 PM ET",
-   "startISO": "2027-01-02T22:30:00Z"
+   "startISO": "2027-01-02T22:30:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -570,31 +570,31 @@
   }
  ],
  "scouting": {
-  "title": "Arkansas Razorbacks",
+  "title": "Texas A&M-Corpus Christi Islanders",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 8:00 PM ET · Bud Walton Arena"
+    "Sat, Jan 2 · 5:30 PM ET · UTRGV Fieldhouse"
    ],
    [
     "Record",
-    "9-4 · T-12th in SEC by overall record"
+    "7-7 · T-1st in Southland (4-0 conference)"
    ],
    [
     "Last game",
-    "W 88-57 vs. Central Michigan"
+    "L 58-95 at Houston"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "83.3 points per game (74th of 365)"
+    "74.2 points per game (243rd of 365)"
    ],
    [
     "Defense",
-    "68.8 points allowed per game (101st of 365)"
+    "74.2 points allowed per game (231st of 365)"
    ]
   ],
   "keys": [],
@@ -607,27 +607,27 @@
  },
  "teamStats": [
   {
-   "v": "73.0",
+   "v": "72.6",
    "k": "Points per game",
-   "rank": 264,
+   "rank": 275,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "949 points in 13 games"
+   "d": "1016 points in 14 games"
   },
   {
-   "v": "68.8",
+   "v": "69.9",
    "k": "Points allowed per game",
-   "rank": 101,
+   "rank": 125,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "894 allowed"
+   "d": "978 allowed"
   },
   {
-   "v": "+55",
+   "v": "+38",
    "k": "Point differential",
-   "rank": 204,
+   "rank": 221,
    "of": 365,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T12:14:09Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
  "team": {
   "abbr": "SAM",
   "name": "Samford Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-5",
+ "record": "8-6",
  "divisionPlace": "T-7th in SoCon (1-2 conference)",
- "streak": "W1",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Alabama",
-  "opponentRecord": "8-5",
-  "home": false,
-  "kickoffISO": "2026-12-30T03:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "10:00 PM ET",
-  "venue": "Coleman Coliseum",
+  "week": "Game 15",
+  "opponent": "Covenant",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2026-12-31T00:30:00Z",
+  "dateLabel": "Wed, Dec 30",
+  "timeLabel": "7:30 PM ET",
+  "venue": "Pete Hanna Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 78-74 at Chattanooga",
-     "body": "Samford beat Chattanooga 78-74 on the road (Tue, Dec 22). That puts them at 8-5, T-7th in SoCon (1-2 conference).",
+     "tag": "new",
+     "title": "Lost 82-64 at Alabama",
+     "body": "Samford lost to Alabama 82-64 on the road (Tue, Dec 29). That puts them at 8-6, T-7th in SoCon (1-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Alabama",
-     "body": "Game 14: at Alabama (8-5), Tue, Dec 29 at 10:00 PM ET, Coleman Coliseum.",
+     "title": "Up next: vs. Covenant",
+     "body": "Game 15: vs. Covenant, Wed, Dec 30 at 7:30 PM ET, Pete Hanna Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Samford Basketball Falls At Alabama",
+     "body": "TUSCALOOSA, Ala. – The Samford men's basketball team dropped an 82-64 decision at Alabama Tuesday evening at Coleman Coliseum.",
+     "sources": [
+      {
+       "name": "Samford athletics",
+       "url": "https://samfordsports.com/news/2026/12/29/mens-basketball-samford-basketball-falls-at-alabama"
+      }
+     ],
+     "image": "https://samfordsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/Cooper_Nooard_at_Alabama2026.jpg",
+     "published": "2026-12-30T05:22:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://samfordsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/fussell_story.png",
      "published": "2026-12-14T23:55:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Bulldogs Fall At Presbyterian",
-     "body": "CLINTON, S.C. – The Samford men's basketball team fell to Presbyterian, 73-57, Saturday evening at the Ross E. Templeton Center.",
-     "sources": [
-      {
-       "name": "Samford athletics",
-       "url": "https://samfordsports.com/news/2026/12/12/mens-basketball-bulldogs-fall-at-presbyterian"
-      }
-     ],
-     "image": "https://samfordsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/SUA06990.jpeg",
-     "published": "2026-12-13T03:46:00Z"
     }
    ]
   }
@@ -389,9 +389,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "10:00 PM ET",
-   "startISO": "2026-12-30T03:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "64-82"
   },
   {
    "wk": "15",
@@ -401,7 +400,8 @@
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
    "time": "7:30 PM ET",
-   "startISO": "2026-12-31T00:30:00Z"
+   "startISO": "2026-12-31T00:30:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -554,65 +554,30 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": {
-  "title": "Alabama Crimson Tide",
-  "facts": [
-   [
-    "Game",
-    "Tue, Dec 29 · 10:00 PM ET · Coleman Coliseum"
-   ],
-   [
-    "Record",
-    "8-5 · 15th in SEC by overall record"
-   ],
-   [
-    "Last game",
-    "L 69-76 vs. Iowa"
-   ],
-   [
-    "Streak",
-    "L1"
-   ],
-   [
-    "Offense",
-    "88.6 points per game (19th of 365)"
-   ],
-   [
-    "Defense",
-    "82.8 points allowed per game (346th of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "81.9",
+   "v": "80.6",
    "k": "Points per game",
-   "rank": 99,
+   "rank": 125,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1065 points in 13 games"
+   "d": "1129 points in 14 games"
   },
   {
-   "v": "75.7",
+   "v": "76.1",
    "k": "Points allowed per game",
-   "rank": 261,
+   "rank": 265,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "984 allowed"
+   "d": "1066 allowed"
   },
   {
-   "v": "+81",
+   "v": "+63",
    "k": "Point differential",
-   "rank": 178,
+   "rank": 190,
    "of": 365,
    "tie": false,
    "lowIsGood": false

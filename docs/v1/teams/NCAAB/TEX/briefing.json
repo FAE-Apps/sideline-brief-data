@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T12:14:09Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
  "team": {
   "abbr": "TEX",
   "name": "Texas Longhorns",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "13-0",
+ "record": "14-0",
  "divisionPlace": "T-1st in SEC by overall record",
- "streak": "W13",
+ "streak": "W14",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "East Texas A&M",
-  "opponentRecord": "4-9",
+  "week": "Game 15",
+  "opponent": "No. 8 Florida",
+  "opponentRecord": "12-2",
   "home": true,
-  "kickoffISO": "2026-12-30T01:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2027-01-02T23:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "6:00 PM ET",
   "venue": "Moody Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 117-55 vs. Prairie View A&M",
-     "body": "Texas beat Prairie View A&M 117-55 at home (Mon, Dec 21). That puts them at 13-0, T-1st in SEC by overall record.",
+     "tag": "new",
+     "title": "Won 97-66 vs. East Texas A&M",
+     "body": "Texas beat East Texas A&M 97-66 at home (Tue, Dec 29). That puts them at 14-0, T-1st in SEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. East Texas A&M",
-     "body": "Game 14: vs. East Texas A&M (4-9), Tue, Dec 29 at 8:00 PM ET, Moody Center.",
+     "title": "Up next: vs. Florida",
+     "body": "Game 15: vs. No. 8 Florida (12-2), Sat, Jan 2 at 6:00 PM ET, Moody Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 2 in the AP Top 25",
-     "body": "Texas is ranked No. 2 in the latest AP Top 25, at 13-0.",
+     "body": "Texas is ranked No. 2 in the latest AP Top 25, at 14-0.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -82,28 +82,28 @@
   {
    "team": "Vanderbilt Commodores",
    "abbr": "VAN",
-   "w": 13,
+   "w": 14,
    "l": 0,
    "me": false
   },
   {
    "team": "Texas Longhorns",
    "abbr": "TEX",
-   "w": 13,
+   "w": 14,
    "l": 0,
    "me": true
   },
   {
-   "team": "Ole Miss Rebels",
-   "abbr": "MISS",
+   "team": "Texas A&M Aggies",
+   "abbr": "TAM",
    "w": 13,
    "l": 1,
    "me": false
   },
   {
-   "team": "Texas A&M Aggies",
-   "abbr": "TAM",
-   "w": 12,
+   "team": "Ole Miss Rebels",
+   "abbr": "MISS",
+   "w": 13,
    "l": 1,
    "me": false
   },
@@ -143,6 +143,13 @@
    "me": false
   },
   {
+   "team": "Auburn Tigers",
+   "abbr": "AUB",
+   "w": 10,
+   "l": 4,
+   "me": false
+  },
+  {
    "team": "Mississippi State Bulldogs",
    "abbr": "MSST",
    "w": 10,
@@ -150,30 +157,23 @@
    "me": false
   },
   {
-   "team": "Auburn Tigers",
-   "abbr": "AUB",
-   "w": 9,
+   "team": "Arkansas Razorbacks",
+   "abbr": "ARK",
+   "w": 10,
    "l": 4,
    "me": false
   },
   {
-   "team": "Arkansas Razorbacks",
-   "abbr": "ARK",
+   "team": "Alabama Crimson Tide",
+   "abbr": "ALA",
    "w": 9,
-   "l": 4,
+   "l": 5,
    "me": false
   },
   {
    "team": "Oklahoma Sooners",
    "abbr": "OU",
    "w": 9,
-   "l": 5,
-   "me": false
-  },
-  {
-   "team": "Alabama Crimson Tide",
-   "abbr": "ALA",
-   "w": 8,
    "l": 5,
    "me": false
   },
@@ -323,9 +323,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-30T01:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "97-66"
   },
   {
    "wk": "15",
@@ -335,7 +334,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "6:00 PM ET",
-   "startISO": "2027-01-02T23:00:00Z"
+   "startISO": "2027-01-02T23:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -507,31 +507,35 @@
   }
  ],
  "scouting": {
-  "title": "East Texas A&M Lions",
+  "title": "Florida Gators",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 8:00 PM ET · Moody Center"
+    "Sat, Jan 2 · 6:00 PM ET · Moody Center"
    ],
    [
     "Record",
-    "4-9 · T-11th in Southland (0-4 conference)"
+    "12-2 · T-6th in SEC by overall record"
+   ],
+   [
+    "Ranking",
+    "No. 8 in the AP Top 25"
    ],
    [
     "Last game",
-    "L 69-78 vs. McNeese"
+    "W 77-48 vs. Long Island University"
    ],
    [
     "Streak",
-    "L6"
+    "W5"
    ],
    [
     "Offense",
-    "72.9 points per game (268th of 365)"
+    "83.7 points per game (68th of 365)"
    ],
    [
     "Defense",
-    "82.1 points allowed per game (343rd of 365)"
+    "66.8 points allowed per game (71st of 365)"
    ]
   ],
   "keys": [],
@@ -544,27 +548,27 @@
  },
  "teamStats": [
   {
-   "v": "90.9",
+   "v": "91.4",
    "k": "Points per game",
    "rank": 9,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1182 points in 13 games"
+   "d": "1279 points in 14 games"
   },
   {
-   "v": "64.9",
+   "v": "65.0",
    "k": "Points allowed per game",
-   "rank": 38,
+   "rank": 37,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "844 allowed"
+   "d": "910 allowed"
   },
   {
-   "v": "+338",
+   "v": "+369",
    "k": "Point differential",
-   "rank": 6,
+   "rank": 4,
    "of": 365,
    "tie": false,
    "lowIsGood": false

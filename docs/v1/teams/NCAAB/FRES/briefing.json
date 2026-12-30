@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T12:14:09Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
  "team": {
   "abbr": "FRES",
   "name": "Fresno State Bulldogs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-5",
- "divisionPlace": "T-5th in Pac-12 by overall record",
- "streak": "W1",
+ "record": "9-6",
+ "divisionPlace": "7th in Pac-12 by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "UC Irvine",
-  "opponentRecord": "9-3",
-  "home": false,
-  "kickoffISO": "2026-12-30T02:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "9:00 PM ET",
-  "venue": "Bren Events Center",
+  "week": "Game 16",
+  "opponent": "Washington State",
+  "opponentRecord": "6-10",
+  "home": true,
+  "kickoffISO": "2027-01-03T21:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Save Mart Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 68-56 vs. UC Santa Barbara",
-     "body": "Fresno State beat UC Santa Barbara 68-56 at home (Tue, Dec 22). That puts them at 9-5, T-5th in Pac-12 by overall record.",
+     "tag": "new",
+     "title": "Lost 94-48 at UC Irvine",
+     "body": "Fresno State lost to UC Irvine 94-48 on the road (Tue, Dec 29). That puts them at 9-6, 7th in Pac-12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at UC Irvine",
-     "body": "Game 15: at UC Irvine (9-3), Tue, Dec 29 at 9:00 PM ET, Bren Events Center.",
+     "title": "Up next: vs. Washington State",
+     "body": "Game 16: vs. Washington State (6-10), Sun, Jan 3 at 4:00 PM ET, Save Mart Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Bulldogs stumble in nonconference finale at UC Irvine",
+     "body": "IRVINE, Calif. – The Fresno State men's basketball team struggled to find an offensive rhythm in its nonconference finale, falling 94-48 to UC Irvine on Tuesday evening at the Bren Events Center.",
+     "sources": [
+      {
+       "name": "Fresno State athletics",
+       "url": "https://gobulldogs.com/news/2026/12/29/mens-basketball-bulldogs-stumble-in-nonconference-finale-at-uc-irvine"
+      }
+     ],
+     "image": "https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/IMG_6324.JPG",
+     "published": "2026-12-30T05:23:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/DSC01563.JPG",
      "published": "2026-12-13T21:26:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Bulldogs fall to San Francisco at home",
-     "body": "FRESNO, Calif. – Fresno State pulled within two points on multiple occasions in the second half but was unable to overcome San Francisco, falling 64-52 on Saturday afternoon at the Save Mart Center.",
-     "sources": [
-      {
-       "name": "Fresno State athletics",
-       "url": "https://gobulldogs.com/news/2026/12/12/mens-basketball-bulldogs-fall-to-san-francisco-at-home"
-      }
-     ],
-     "image": "https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/2026-12-12-NC-MBB-vs-USF-24.jpg",
-     "published": "2026-12-13T00:26:00Z"
     }
    ]
   }
@@ -190,7 +190,7 @@
   {
    "team": "Utah State Aggies",
    "abbr": "USU",
-   "w": 11,
+   "w": 12,
    "l": 2,
    "me": false
   },
@@ -198,7 +198,14 @@
    "team": "San Diego State Aztecs",
    "abbr": "SDSU",
    "w": 10,
-   "l": 2,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "Boise State Broncos",
+   "abbr": "BOIS",
+   "w": 10,
+   "l": 5,
    "me": false
   },
   {
@@ -212,15 +219,8 @@
    "team": "Fresno State Bulldogs",
    "abbr": "FRES",
    "w": 9,
-   "l": 5,
+   "l": 6,
    "me": true
-  },
-  {
-   "team": "Boise State Broncos",
-   "abbr": "BOIS",
-   "w": 9,
-   "l": 5,
-   "me": false
   },
   {
    "team": "Gonzaga Bulldogs",
@@ -385,9 +385,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "9:00 PM ET",
-   "startISO": "2026-12-30T02:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "48-94"
   },
   {
    "wk": "16",
@@ -397,7 +396,8 @@
    "labelSpoken": "Game 16",
    "date": "Sun, Jan 3",
    "time": "4:00 PM ET",
-   "startISO": "2027-01-03T21:00:00Z"
+   "startISO": "2027-01-03T21:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -527,31 +527,31 @@
   }
  ],
  "scouting": {
-  "title": "UC Irvine Anteaters",
+  "title": "Washington State Cougars",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 9:00 PM ET · Bren Events Center"
+    "Sun, Jan 3 · 4:00 PM ET · Save Mart Center"
    ],
    [
     "Record",
-    "9-3 · T-1st in Big West (2-0 conference)"
+    "6-10 · 9th in Pac-12 by overall record"
    ],
    [
     "Last game",
-    "W 72-70 at Hawai'i"
+    "L 63-86 at LSU"
    ],
    [
     "Streak",
-    "W6"
+    "L1"
    ],
    [
     "Offense",
-    "80.2 points per game (132nd of 365)"
+    "73.6 points per game (253rd of 365)"
    ],
    [
     "Defense",
-    "69.3 points allowed per game (115th of 365)"
+    "75.8 points allowed per game (262nd of 365)"
    ]
   ],
   "keys": [],
@@ -564,27 +564,27 @@
  },
  "teamStats": [
   {
-   "v": "78.9",
+   "v": "76.9",
    "k": "Points per game",
-   "rank": 150,
+   "rank": 189,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1105 points in 14 games"
+   "d": "1153 points in 15 games"
   },
   {
-   "v": "77.5",
+   "v": "78.6",
    "k": "Points allowed per game",
-   "rank": 293,
+   "rank": 308,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1085 allowed"
+   "d": "1179 allowed"
   },
   {
-   "v": "+20",
+   "v": "-26",
    "k": "Point differential",
-   "rank": 241,
+   "rank": 275,
    "of": 365,
    "tie": true,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T02:58:54Z",
- "updatedLabel": "Tue, Dec 29, 2026 · 9:58 PM ET",
+ "updated": "2026-12-30T12:14:09Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
  "team": {
   "abbr": "PENN",
   "name": "Pennsylvania Quakers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-4",
- "divisionPlace": "T-1st in Ivy by overall record",
- "streak": "W6",
+ "record": "10-5",
+ "divisionPlace": "2nd in Ivy by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "No. 5 Michigan State",
-  "opponentRecord": "12-1",
+  "week": "Game 16",
+  "opponent": "Princeton",
+  "opponentRecord": "8-7",
   "home": false,
-  "kickoffISO": "2026-12-30T01:00:00Z",
-  "dateLabel": "Tue, Dec 29",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Breslin Center",
+  "kickoffISO": "2027-01-04T23:00:00Z",
+  "dateLabel": "Mon, Jan 4",
+  "timeLabel": "6:00 PM ET",
+  "venue": "Jadwin Gymnasium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 73-57 vs. American University",
-     "body": "Pennsylvania beat American University 73-57 at home (Tue, Dec 22). That puts them at 10-4, T-1st in Ivy by overall record.",
+     "tag": "new",
+     "title": "Lost 110-65 at Michigan State",
+     "body": "Pennsylvania lost to No. 5 Michigan State 110-65 on the road (Tue, Dec 29). That puts them at 10-5, 2nd in Ivy by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Michigan State",
-     "body": "Game 15: at No. 5 Michigan State (12-1), Tue, Dec 29 at 8:00 PM ET, Breslin Center.",
+     "title": "Up next: at Princeton",
+     "body": "Game 16: at Princeton (8-7), Mon, Jan 4 at 6:00 PM ET, Jadwin Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Penn Falls at No. 5 Michigan State to Close Non-Conference",
+     "body": "Penn fell to No. 5 Michigan State on Tuesday night to complete non-conference play.",
+     "sources": [
+      {
+       "name": "Pennsylvania athletics",
+       "url": "https://pennathletics.com/news/2026/12/29/mens-basketball-michigan-state-recap.aspx"
+      }
+     ],
+     "image": "https://pennathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/REY16521.JPG",
+     "published": "2026-12-30T02:31:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://pennathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/19/Ethan_Young_-_Howard-132.jpg",
      "published": "2026-12-14T20:25:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Power, Zanoni Named to Mid-Major Madness All-America Watch List",
-     "body": "TJ Power and Michael Zanoni were named to the Mid-Major Madness All-America Watchlist.",
-     "sources": [
-      {
-       "name": "Pennsylvania athletics",
-       "url": "https://pennathletics.com/news/2026/12/11/mens-basketball-power-zanoni-named-to-mid-major-madness-all-america-watch-list.aspx"
-      }
-     ],
-     "image": "https://pennathletics.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/Mike_and_TJ.png",
-     "published": "2026-12-11T23:36:00Z"
     }
    ]
   }
@@ -174,13 +174,6 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Pennsylvania Quakers",
-   "abbr": "PENN",
-   "w": 10,
-   "l": 4,
-   "me": true
-  },
-  {
    "team": "Columbia Lions",
    "abbr": "COLU",
    "w": 10,
@@ -188,11 +181,11 @@
    "me": false
   },
   {
-   "team": "Princeton Tigers",
-   "abbr": "PRIN",
-   "w": 8,
-   "l": 6,
-   "me": false
+   "team": "Pennsylvania Quakers",
+   "abbr": "PENN",
+   "w": 10,
+   "l": 5,
+   "me": true
   },
   {
    "team": "Cornell Big Red",
@@ -202,10 +195,17 @@
    "me": false
   },
   {
+   "team": "Princeton Tigers",
+   "abbr": "PRIN",
+   "w": 8,
+   "l": 7,
+   "me": false
+  },
+  {
    "team": "Yale Bulldogs",
    "abbr": "YALE",
    "w": 8,
-   "l": 6,
+   "l": 7,
    "me": false
   },
   {
@@ -378,9 +378,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Tue, Dec 29",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-30T01:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "65-110"
   },
   {
    "wk": "16",
@@ -390,7 +389,8 @@
    "labelSpoken": "Game 16",
    "date": "Mon, Jan 4",
    "time": "6:00 PM ET",
-   "startISO": "2027-01-04T23:00:00Z"
+   "startISO": "2027-01-04T23:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -522,35 +522,31 @@
   }
  ],
  "scouting": {
-  "title": "Michigan State Spartans",
+  "title": "Princeton Tigers",
   "facts": [
    [
     "Game",
-    "Tue, Dec 29 · 8:00 PM ET · Breslin Center"
+    "Mon, Jan 4 · 6:00 PM ET · Jadwin Gymnasium"
    ],
    [
     "Record",
-    "12-1 · T-1st in Big Ten (2-0 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 5 in the AP Top 25"
+    "8-7 · T-4th in Ivy by overall record"
    ],
    [
     "Last game",
-    "W 100-57 vs. Oakland"
+    "L 87-97 at Saint Mary's"
    ],
    [
     "Streak",
-    "W8"
+    "L3"
    ],
    [
     "Offense",
-    "82.5 points per game (84th of 365)"
+    "75.6 points per game (215th of 365)"
    ],
    [
     "Defense",
-    "65.3 points allowed per game (43rd of 365)"
+    "71.9 points allowed per game (180th of 365)"
    ]
   ],
   "keys": [],
@@ -563,29 +559,29 @@
  },
  "teamStats": [
   {
-   "v": "80.1",
+   "v": "79.1",
    "k": "Points per game",
-   "rank": 133,
+   "rank": 147,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "1121 points in 14 games"
+   "d": "1186 points in 15 games"
   },
   {
-   "v": "73.4",
+   "v": "75.8",
    "k": "Points allowed per game",
-   "rank": 212,
+   "rank": 260,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "1027 allowed"
+   "d": "1137 allowed"
   },
   {
-   "v": "+94",
+   "v": "+49",
    "k": "Point differential",
-   "rank": 163,
+   "rank": 208,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],
