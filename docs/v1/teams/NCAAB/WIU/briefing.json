@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T12:14:09Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
+ "updated": "2026-12-30T22:26:57Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
  "team": {
   "abbr": "WIU",
   "name": "Western Illinois Leathernecks",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-11",
+ "record": "5-11",
  "divisionPlace": "T-2nd in OVC (0-1 conference)",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Culver-Stockton",
-  "opponentRecord": null,
+  "week": "Game 17",
+  "opponent": "SIU Edwardsville",
+  "opponentRecord": "7-8",
   "home": true,
-  "kickoffISO": "2026-12-30T19:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "2:00 PM ET",
+  "kickoffISO": "2027-01-02T21:30:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "4:30 PM ET",
   "venue": "Western Hall",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 112-71 vs. East-West University",
-     "body": "Western Illinois beat East-West University 112-71 at home (Mon, Dec 21). That puts them at 4-11, T-2nd in OVC (0-1 conference).",
+     "tag": "new",
+     "title": "Won 104-76 vs. Culver-Stockton",
+     "body": "Western Illinois beat Culver-Stockton 104-76 at home (Wed, Dec 30). That puts them at 5-11, T-2nd in OVC (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Culver-Stockton",
-     "body": "Game 16: vs. Culver-Stockton, Wed, Dec 30 at 2:00 PM ET, Western Hall.",
+     "title": "Up next: vs. SIU Edwardsville",
+     "body": "Game 17: vs. SIU Edwardsville (7-8), Sat, Jan 2 at 4:30 PM ET, Western Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Leathernecks close out 2026 with a win over Culver Stockton",
+     "body": "MACOMB, IL – Western Illinois men's basketball returned to the win column in dominant fashion Wednesday afternoon, earning a 104-76 victory over Culver-Stockton at Western Hall. The Leathernecks delivered one of their strongest offensive and defensive performances of the season, improving to 5-11 overall.",
+     "sources": [
+      {
+       "name": "Western Illinois athletics",
+       "url": "https://goleathernecks.com/news/2026/12/30/mens-basketball-leathernecks-close-out-2026-with-a-win-over-culver-stockton.aspx"
+      }
+     ],
+     "image": "https://goleathernecks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/2/700.5331.066r.JPG",
+     "published": "2026-12-30T22:13:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -139,18 +153,18 @@
    "me": false
   },
   {
-   "team": "Eastern Illinois Panthers",
-   "abbr": "EIU",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Western Illinois Leathernecks",
    "abbr": "WIU",
    "w": 0,
    "l": 1,
    "me": true
+  },
+  {
+   "team": "Eastern Illinois Panthers",
+   "abbr": "EIU",
+   "w": 0,
+   "l": 0,
+   "me": false
   }
  ],
  "schedule": [
@@ -311,9 +325,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Wed, Dec 30",
-   "time": "2:00 PM ET",
-   "startISO": "2026-12-30T19:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "104-76"
   },
   {
    "wk": "17",
@@ -323,7 +336,8 @@
    "labelSpoken": "Game 17",
    "date": "Sat, Jan 2",
    "time": "4:30 PM ET",
-   "startISO": "2027-01-02T21:30:00Z"
+   "startISO": "2027-01-02T21:30:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -466,32 +480,67 @@
    "startISO": "2027-02-27T21:30:00Z"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "SIU Edwardsville Cougars",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 4:30 PM ET · Western Hall"
+   ],
+   [
+    "Record",
+    "7-8 · T-2nd in OVC (0-0 conference)"
+   ],
+   [
+    "Last game",
+    "L 60-64 at Kansas City"
+   ],
+   [
+    "Streak",
+    "L2"
+   ],
+   [
+    "Offense",
+    "71.3 points per game (296th of 365)"
+   ],
+   [
+    "Defense",
+    "65.9 points allowed per game (53rd of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "69.6",
+   "v": "71.8",
    "k": "Points per game",
-   "rank": 311,
+   "rank": 290,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1044 points in 15 games"
+   "d": "1148 points in 16 games"
   },
   {
-   "v": "71.8",
+   "v": "72.1",
    "k": "Points allowed per game",
-   "rank": 177,
+   "rank": 183,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1077 allowed"
+   "d": "1153 allowed"
   },
   {
-   "v": "-33",
+   "v": "-5",
    "k": "Point differential",
-   "rank": 283,
+   "rank": 264,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

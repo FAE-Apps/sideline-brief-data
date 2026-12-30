@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T12:14:09Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
+ "updated": "2026-12-30T22:26:57Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
  "team": {
   "abbr": "NHVN",
   "name": "New Haven Chargers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-8",
+ "record": "6-9",
  "divisionPlace": "5th in NEC by overall record",
- "streak": "L3",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "No. 20 Nebraska",
-  "opponentRecord": "12-1",
-  "home": false,
-  "kickoffISO": "2026-12-30T19:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Pinnacle Bank Arena",
+  "week": "Game 16",
+  "opponent": "Mercyhurst",
+  "opponentRecord": "8-8",
+  "home": true,
+  "kickoffISO": "2027-01-02T18:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Jeffery P. Hazell Athletics Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 82-46 at Boston College",
-     "body": "New Haven lost to Boston College 82-46 on the road (Sun, Dec 20). That puts them at 6-8, 5th in NEC by overall record.",
+     "tag": "new",
+     "title": "Lost 93-53 at Nebraska",
+     "body": "New Haven lost to No. 20 Nebraska 93-53 on the road (Wed, Dec 30). That puts them at 6-9, 5th in NEC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Nebraska",
-     "body": "Game 15: at No. 20 Nebraska (12-1), Wed, Dec 30 at 2:00 PM ET, Pinnacle Bank Arena.",
+     "title": "Up next: vs. Mercyhurst",
+     "body": "Game 16: vs. Mercyhurst (8-8), Sat, Jan 2 at 1:00 PM ET, Jeffery P. Hazell Athletics Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "#20 Nebraska Hosts New Haven in Chargers Non-Conference Finale",
+     "body": "LINCOLN, Neb. — New Haven Men's Basketball (6-9) dropped a 93-53 road game at Nebraska (13-1) on Wednesday after going 7 1/2 minutes and 12 possessions without scoring in the first half. The Chargers committed 15 turnovers to Nebraska's five, and Nebraska had a 21-2 edge in points off turnovers.",
+     "sources": [
+      {
+       "name": "New Haven athletics",
+       "url": "https://newhavenchargers.com/news/2026/12/30/mens-basketball-20-nebraska-hosts-new-haven-in-chargers-non-conference-finale.aspx"
+      }
+     ],
+     "image": "https://newhavenchargers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/DSC05059_bUbUr.jpeg",
+     "published": "2026-12-30T20:50:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -110,20 +124,6 @@
      ],
      "image": "https://newhavenchargers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/aidan.jpg",
      "published": "2026-12-10T02:56:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "New Haven Runs Away with it on Sunday Night",
-     "body": "WEST HAVEN, Conn. — New Haven Men's Basketball (6-5) defeated Medgar Evers (1-6) 88-45 on Sunday at home at The Hazell Center, behind 16 points from Tim Walker (PG County, Md./South Kent School) and a 62-27 rebounding advantage.",
-     "sources": [
-      {
-       "name": "New Haven athletics",
-       "url": "https://newhavenchargers.com/news/2026/12/6/mens-basketball-new-haven-runs-away-with-it-on-sunday-night.aspx"
-      }
-     ],
-     "image": "https://newhavenchargers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/teshaun.jpg",
-     "published": "2026-12-06T23:58:00Z"
     }
    ]
   }
@@ -163,7 +163,7 @@
    "team": "New Haven Chargers",
    "abbr": "NHVN",
    "w": 6,
-   "l": 8,
+   "l": 9,
    "me": true
   },
   {
@@ -343,9 +343,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "2:00 PM ET",
-   "startISO": "2026-12-30T19:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "53-93"
   },
   {
    "wk": "16",
@@ -355,7 +354,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "1:00 PM ET",
-   "startISO": "2027-01-02T18:00:00Z"
+   "startISO": "2027-01-02T18:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -491,35 +491,31 @@
   }
  ],
  "scouting": {
-  "title": "Nebraska Cornhuskers",
+  "title": "Mercyhurst Lakers",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 2:00 PM ET · Pinnacle Bank Arena"
+    "Sat, Jan 2 · 1:00 PM ET · Jeffery P. Hazell Athletics Center"
    ],
    [
     "Record",
-    "12-1 · T-6th in Big Ten (1-1 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 20 in the AP Top 25"
+    "8-8 · T-2nd in NEC by overall record"
    ],
    [
     "Last game",
-    "W 99-57 vs. Fairleigh Dickinson"
+    "W 67-64 at St. Bonaventure"
    ],
    [
     "Streak",
-    "W5"
+    "W1"
    ],
    [
     "Offense",
-    "89.0 points per game (18th of 365)"
+    "68.2 points per game (324th of 365)"
    ],
    [
     "Defense",
-    "65.8 points allowed per game (50th of 365)"
+    "71.6 points allowed per game (171st of 365)"
    ]
   ],
   "keys": [],
@@ -532,29 +528,29 @@
  },
  "teamStats": [
   {
-   "v": "64.2",
+   "v": "63.5",
    "k": "Points per game",
-   "rank": 347,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "899 points in 14 games"
-  },
-  {
-   "v": "66.4",
-   "k": "Points allowed per game",
-   "rank": 60,
+   "rank": 356,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "929 allowed"
+   "lowIsGood": false,
+   "d": "952 points in 15 games"
   },
   {
-   "v": "-30",
-   "k": "Point differential",
-   "rank": 279,
+   "v": "68.1",
+   "k": "Points allowed per game",
+   "rank": 92,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "1022 allowed"
+  },
+  {
+   "v": "-70",
+   "k": "Point differential",
+   "rank": 307,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],

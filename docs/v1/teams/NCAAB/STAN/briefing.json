@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T12:14:09Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
+ "updated": "2026-12-30T22:26:57Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
  "team": {
   "abbr": "STAN",
   "name": "Stanford Cardinal",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-4",
- "divisionPlace": "T-5th in ACC (0-0 conference)",
- "streak": "W4",
+ "record": "10-5",
+ "divisionPlace": "T-6th in ACC (0-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Notre Dame",
-  "opponentRecord": "11-3",
+  "week": "Game 16",
+  "opponent": "Louisville",
+  "opponentRecord": "9-4",
   "home": false,
-  "kickoffISO": "2026-12-30T19:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Purcell Pavilion",
+  "kickoffISO": "2027-01-02T23:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "6:00 PM ET",
+  "venue": "KFC Yum! Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 72-59 vs. St. Thomas-Minnesota",
-     "body": "Stanford beat St. Thomas-Minnesota 72-59 at home (Tue, Dec 22). That puts them at 10-4, T-5th in ACC (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 60-49 at Notre Dame",
+     "body": "Stanford lost to Notre Dame 60-49 on the road (Wed, Dec 30). That puts them at 10-5, T-6th in ACC (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Notre Dame",
-     "body": "Game 15: at Notre Dame (11-3), Wed, Dec 30 at 2:00 PM ET, Purcell Pavilion.",
+     "title": "Up next: at Louisville",
+     "body": "Game 16: at Louisville (9-4), Sat, Jan 2 at 6:00 PM ET, KFC Yum! Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -188,6 +188,13 @@
    "me": false
   },
   {
+   "team": "Notre Dame Fighting Irish",
+   "abbr": "ND",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Florida State Seminoles",
    "abbr": "FSU",
    "w": 1,
@@ -251,20 +258,6 @@
    "me": false
   },
   {
-   "team": "Notre Dame Fighting Irish",
-   "abbr": "ND",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Stanford Cardinal",
-   "abbr": "STAN",
-   "w": 0,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "Wake Forest Demon Deacons",
    "abbr": "WAKE",
    "w": 0,
@@ -277,6 +270,13 @@
    "w": 0,
    "l": 0,
    "me": false
+  },
+  {
+   "team": "Stanford Cardinal",
+   "abbr": "STAN",
+   "w": 0,
+   "l": 1,
+   "me": true
   },
   {
    "team": "NC State Wolfpack",
@@ -448,9 +448,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "2:00 PM ET",
-   "startISO": "2026-12-30T19:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "49-60"
   },
   {
    "wk": "16",
@@ -460,7 +459,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "6:00 PM ET",
-   "startISO": "2027-01-02T23:00:00Z"
+   "startISO": "2027-01-02T23:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -624,31 +624,31 @@
   }
  ],
  "scouting": {
-  "title": "Notre Dame Fighting Irish",
+  "title": "Louisville Cardinals",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 2:00 PM ET · Purcell Pavilion"
+    "Sat, Jan 2 · 6:00 PM ET · KFC Yum! Center"
    ],
    [
     "Record",
-    "11-3 · T-5th in ACC (0-0 conference)"
+    "9-4 · T-6th in ACC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 81-66 vs. Le Moyne"
+    "W 61-55 vs. Eastern Michigan"
    ],
    [
     "Streak",
-    "W3"
+    "W2"
    ],
    [
     "Offense",
-    "83.1 points per game (78th of 365)"
+    "79.6 points per game (139th of 365)"
    ],
    [
     "Defense",
-    "70.9 points allowed per game (150th of 365)"
+    "71.5 points allowed per game (167th of 365)"
    ]
   ],
   "keys": [],
@@ -661,29 +661,29 @@
  },
  "teamStats": [
   {
-   "v": "73.3",
+   "v": "71.7",
    "k": "Points per game",
-   "rank": 261,
+   "rank": 293,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1026 points in 14 games"
+   "d": "1075 points in 15 games"
   },
   {
-   "v": "65.5",
+   "v": "65.1",
    "k": "Points allowed per game",
-   "rank": 43,
+   "rank": 40,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "917 allowed"
+   "d": "977 allowed"
   },
   {
-   "v": "+109",
+   "v": "+98",
    "k": "Point differential",
-   "rank": 145,
+   "rank": 161,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

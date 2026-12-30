@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T12:14:09Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
+ "updated": "2026-12-30T22:26:57Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
  "team": {
   "abbr": "NEB",
   "name": "Nebraska Cornhuskers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "12-1",
+ "record": "13-1",
  "divisionPlace": "T-6th in Big Ten (1-1 conference)",
- "streak": "W5",
+ "streak": "W6",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "New Haven",
-  "opponentRecord": "6-8",
+  "week": "Game 15",
+  "opponent": "No. 5 Michigan State",
+  "opponentRecord": "13-1",
   "home": true,
-  "kickoffISO": "2026-12-30T19:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "2:00 PM ET",
+  "kickoffISO": "2027-01-02T20:45:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "3:45 PM ET",
   "venue": "Pinnacle Bank Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 99-57 vs. Fairleigh Dickinson",
-     "body": "Nebraska beat Fairleigh Dickinson 99-57 at home (Sun, Dec 20). That puts them at 12-1, T-6th in Big Ten (1-1 conference).",
+     "tag": "new",
+     "title": "Won 93-53 vs. New Haven",
+     "body": "Nebraska beat New Haven 93-53 at home (Wed, Dec 30). That puts them at 13-1, T-6th in Big Ten (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. New Haven",
-     "body": "Game 14: vs. New Haven (6-8), Wed, Dec 30 at 2:00 PM ET, Pinnacle Bank Arena.",
+     "title": "Up next: vs. Michigan State",
+     "body": "Game 15: vs. No. 5 Michigan State (13-1), Sat, Jan 2 at 3:45 PM ET, Pinnacle Bank Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 20 in the AP Top 25",
-     "body": "Nebraska is ranked No. 20 in the latest AP Top 25, at 12-1.",
+     "body": "Nebraska is ranked No. 20 in the latest AP Top 25, at 13-1.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -129,15 +129,15 @@
    "me": false
   },
   {
-   "team": "Wisconsin Badgers",
-   "abbr": "WIS",
+   "team": "Michigan Wolverines",
+   "abbr": "MICH",
    "w": 1,
    "l": 1,
    "me": false
   },
   {
-   "team": "Michigan Wolverines",
-   "abbr": "MICH",
+   "team": "Wisconsin Badgers",
+   "abbr": "WIS",
    "w": 1,
    "l": 1,
    "me": false
@@ -337,9 +337,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 30",
-   "time": "2:00 PM ET",
-   "startISO": "2026-12-30T19:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "93-53"
   },
   {
    "wk": "15",
@@ -349,7 +348,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "3:45 PM ET",
-   "startISO": "2027-01-02T20:45:00Z"
+   "startISO": "2027-01-02T20:45:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -521,31 +521,35 @@
   }
  ],
  "scouting": {
-  "title": "New Haven Chargers",
+  "title": "Michigan State Spartans",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 2:00 PM ET · Pinnacle Bank Arena"
+    "Sat, Jan 2 · 3:45 PM ET · Pinnacle Bank Arena"
    ],
    [
     "Record",
-    "6-8 · 5th in NEC by overall record"
+    "13-1 · T-1st in Big Ten (2-0 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 5 in the AP Top 25"
    ],
    [
     "Last game",
-    "L 46-82 at Boston College"
+    "W 110-65 vs. Pennsylvania"
    ],
    [
     "Streak",
-    "L3"
+    "W9"
    ],
    [
     "Offense",
-    "64.2 points per game (347th of 365)"
+    "84.4 points per game (56th of 365)"
    ],
    [
     "Defense",
-    "66.4 points allowed per game (60th of 365)"
+    "65.3 points allowed per game (42nd of 365)"
    ]
   ],
   "keys": [],
@@ -558,27 +562,27 @@
  },
  "teamStats": [
   {
-   "v": "89.0",
+   "v": "89.3",
    "k": "Points per game",
    "rank": 18,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1157 points in 13 games"
+   "d": "1250 points in 14 games"
   },
   {
-   "v": "65.8",
+   "v": "64.9",
    "k": "Points allowed per game",
-   "rank": 50,
+   "rank": 37,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "856 allowed"
+   "d": "909 allowed"
   },
   {
-   "v": "+301",
+   "v": "+341",
    "k": "Point differential",
-   "rank": 13,
+   "rank": 8,
    "of": 365,
    "tie": false,
    "lowIsGood": false

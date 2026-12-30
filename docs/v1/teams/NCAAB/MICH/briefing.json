@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T12:14:09Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
+ "updated": "2026-12-30T22:26:57Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
  "team": {
   "abbr": "MICH",
   "name": "Michigan Wolverines",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-5",
+ "record": "9-5",
  "divisionPlace": "T-6th in Big Ten (1-1 conference)",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Toledo",
-  "opponentRecord": "6-6",
+  "week": "Game 15",
+  "opponent": "Washington",
+  "opponentRecord": "8-6",
   "home": true,
-  "kickoffISO": "2026-12-30T17:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "12:00 PM ET",
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "2:00 PM ET",
   "venue": "Crisler Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 106-74 vs. Detroit Mercy",
-     "body": "Michigan beat Detroit Mercy 106-74 at home (Mon, Dec 21). That puts them at 8-5, T-6th in Big Ten (1-1 conference).",
+     "tag": "new",
+     "title": "Won 86-61 vs. Toledo",
+     "body": "Michigan beat Toledo 86-61 at home (Wed, Dec 30). That puts them at 9-5, T-6th in Big Ten (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Toledo",
-     "body": "Game 14: vs. Toledo (6-6), Wed, Dec 30 at 12:00 PM ET, Crisler Center.",
+     "title": "Up next: vs. Washington",
+     "body": "Game 15: vs. Washington (8-6), Sat, Jan 2 at 2:00 PM ET, Crisler Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Wolverines Close Out 2026 with Convincing Victory over Toledo",
+     "body": "Michigan closed the first half on a 21-4 run to turn a one-point deficit into a 16-point halftime lead, while Elliot Cadeau and Trey McKenney scored 16 points apiece in an 86-61 victory over Toledo.",
+     "sources": [
+      {
+       "name": "Michigan athletics",
+       "url": "https://mgoblue.com/news/2026/12/30/mens-basketball-wolverines-close-out-2026-with-convincing-victory-over-toledo"
+      }
+     ],
+     "image": "https://mgoblue.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/20261230-bkm-cadeau.jpg",
+     "published": "2026-12-30T19:52:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -160,18 +174,18 @@
    "me": false
   },
   {
-   "team": "Wisconsin Badgers",
-   "abbr": "WIS",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Michigan Wolverines",
    "abbr": "MICH",
    "w": 1,
    "l": 1,
    "me": true
+  },
+  {
+   "team": "Wisconsin Badgers",
+   "abbr": "WIS",
+   "w": 1,
+   "l": 1,
+   "me": false
   },
   {
    "team": "Purdue Boilermakers",
@@ -368,9 +382,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 30",
-   "time": "12:00 PM ET",
-   "startISO": "2026-12-30T17:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "86-61"
   },
   {
    "wk": "15",
@@ -380,7 +393,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -550,19 +564,19 @@
   }
  ],
  "scouting": {
-  "title": "Toledo Rockets",
+  "title": "Washington Huskies",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 12:00 PM ET · Crisler Center"
+    "Sat, Jan 2 · 2:00 PM ET · Crisler Center"
    ],
    [
     "Record",
-    "6-6 · T-5th in MAC (2-2 conference)"
+    "8-6 · T-14th in Big Ten (0-2 conference)"
    ],
    [
     "Last game",
-    "W 84-83 vs. Oakland"
+    "W 85-64 vs. Cornell"
    ],
    [
     "Streak",
@@ -570,11 +584,11 @@
    ],
    [
     "Offense",
-    "73.6 points per game (256th of 365)"
+    "77.9 points per game (171st of 365)"
    ],
    [
     "Defense",
-    "76.2 points allowed per game (269th of 365)"
+    "71.6 points allowed per game (172nd of 365)"
    ]
   ],
   "keys": [],
@@ -587,27 +601,27 @@
  },
  "teamStats": [
   {
-   "v": "87.1",
+   "v": "87.0",
    "k": "Points per game",
    "rank": 35,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1132 points in 13 games"
+   "d": "1218 points in 14 games"
   },
   {
-   "v": "78.3",
+   "v": "77.1",
    "k": "Points allowed per game",
-   "rank": 304,
+   "rank": 285,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "1018 allowed"
+   "d": "1079 allowed"
   },
   {
-   "v": "+114",
+   "v": "+139",
    "k": "Point differential",
-   "rank": 139,
+   "rank": 114,
    "of": 365,
    "tie": true,
    "lowIsGood": false

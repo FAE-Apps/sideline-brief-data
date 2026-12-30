@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T12:14:09Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
+ "updated": "2026-12-30T22:26:57Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
  "team": {
   "abbr": "WCU",
   "name": "Western Carolina Catamounts",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-7",
- "divisionPlace": "T-3rd in SoCon (2-1 conference)",
- "streak": "W1",
+ "record": "8-7",
+ "divisionPlace": "3rd in SoCon (3-1 conference)",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Chattanooga",
+  "week": "Game 16",
+  "opponent": "VMI",
   "opponentRecord": "8-6",
   "home": true,
-  "kickoffISO": "2026-12-30T18:00:00Z",
-  "dateLabel": "Wed, Dec 30",
+  "kickoffISO": "2027-01-02T18:00:00Z",
+  "dateLabel": "Sat, Jan 2",
   "timeLabel": "1:00 PM ET",
   "venue": "Ramsey Center",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 84-72 at Wofford",
-     "body": "Western Carolina beat Wofford 84-72 on the road (Tue, Dec 22). That puts them at 7-7, T-3rd in SoCon (2-1 conference).",
+     "tag": "new",
+     "title": "Won 73-72 vs. Chattanooga",
+     "body": "Western Carolina beat Chattanooga 73-72 at home (Wed, Dec 30). That puts them at 8-7, 3rd in SoCon (3-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Chattanooga",
-     "body": "Game 15: vs. Chattanooga (8-6), Wed, Dec 30 at 1:00 PM ET, Ramsey Center.",
+     "title": "Up next: vs. VMI",
+     "body": "Game 16: vs. VMI (8-6), Sat, Jan 2 at 1:00 PM ET, Ramsey Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -188,18 +188,18 @@
    "me": false
   },
   {
+   "team": "Western Carolina Catamounts",
+   "abbr": "WCU",
+   "w": 3,
+   "l": 1,
+   "me": true
+  },
+  {
    "team": "Furman Paladins",
    "abbr": "FUR",
    "w": 2,
    "l": 1,
    "me": false
-  },
-  {
-   "team": "Western Carolina Catamounts",
-   "abbr": "WCU",
-   "w": 2,
-   "l": 1,
-   "me": true
   },
   {
    "team": "Mercer Bears",
@@ -233,7 +233,7 @@
    "team": "Chattanooga Mocs",
    "abbr": "UTC",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
@@ -399,9 +399,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "1:00 PM ET",
-   "startISO": "2026-12-30T18:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "73-72"
   },
   {
    "wk": "16",
@@ -411,7 +410,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "1:00 PM ET",
-   "startISO": "2027-01-02T18:00:00Z"
+   "startISO": "2027-01-02T18:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -547,31 +547,31 @@
   }
  ],
  "scouting": {
-  "title": "Chattanooga Mocs",
+  "title": "VMI Keydets",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 1:00 PM ET · Ramsey Center"
+    "Sat, Jan 2 · 1:00 PM ET · Ramsey Center"
    ],
    [
     "Record",
-    "8-6 · T-9th in SoCon (0-2 conference)"
+    "8-6 · 6th in SoCon (1-1 conference)"
    ],
    [
     "Last game",
-    "L 74-78 vs. Samford"
+    "L 54-77 at Virginia Tech"
    ],
    [
     "Streak",
-    "L2"
+    "L1"
    ],
    [
     "Offense",
-    "82.3 points per game (88th of 365)"
+    "78.1 points per game (167th of 365)"
    ],
    [
     "Defense",
-    "71.1 points allowed per game (159th of 365)"
+    "70.6 points allowed per game (143rd of 365)"
    ]
   ],
   "keys": [],
@@ -584,29 +584,29 @@
  },
  "teamStats": [
   {
-   "v": "81.0",
+   "v": "80.5",
    "k": "Points per game",
-   "rank": 120,
+   "rank": 126,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "1134 points in 14 games"
+   "d": "1207 points in 15 games"
   },
   {
-   "v": "70.5",
+   "v": "70.6",
    "k": "Points allowed per game",
-   "rank": 142,
+   "rank": 144,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "987 allowed"
+   "d": "1059 allowed"
   },
   {
-   "v": "+147",
+   "v": "+148",
    "k": "Point differential",
    "rank": 108,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

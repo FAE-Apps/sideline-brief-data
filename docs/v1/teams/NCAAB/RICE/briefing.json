@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T12:14:09Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
+ "updated": "2026-12-30T22:26:57Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
  "team": {
   "abbr": "RICE",
   "name": "Rice Owls",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-5",
- "divisionPlace": "T-4th in American by overall record",
- "streak": "L2",
+ "record": "10-5",
+ "divisionPlace": "1st in American (1-0 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Temple",
-  "opponentRecord": "8-6",
-  "home": true,
-  "kickoffISO": "2026-12-30T19:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Tudor Fieldhouse",
+  "week": "Game 16",
+  "opponent": "Tulane",
+  "opponentRecord": "7-7",
+  "home": false,
+  "kickoffISO": "2027-01-03T22:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Devlin Fieldhouse",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 83-79 vs. Texas Southern",
-     "body": "Rice lost to Texas Southern 83-79 at home (Tue, Dec 22). That puts them at 9-5, T-4th in American by overall record.",
+     "tag": "new",
+     "title": "Won 60-59 vs. Temple",
+     "body": "Rice beat Temple 60-59 at home (Wed, Dec 30). That puts them at 10-5, 1st in American (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Temple",
-     "body": "Game 15: vs. Temple (8-6), Wed, Dec 30 at 2:00 PM ET, Tudor Fieldhouse.",
+     "title": "Up next: at Tulane",
+     "body": "Game 16: at Tulane (7-7), Sun, Jan 3 at 5:00 PM ET, Devlin Fieldhouse.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -174,94 +174,94 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Rice Owls",
+   "abbr": "RICE",
+   "w": 1,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "Charlotte 49ers",
    "abbr": "CLT",
-   "w": 12,
-   "l": 2,
+   "w": 0,
+   "l": 0,
    "me": false
   },
   {
    "team": "Wichita State Shockers",
    "abbr": "WICH",
-   "w": 11,
-   "l": 3,
+   "w": 0,
+   "l": 0,
    "me": false
   },
   {
    "team": "Tulsa Golden Hurricane",
    "abbr": "TLSA",
-   "w": 10,
-   "l": 4,
+   "w": 0,
+   "l": 0,
    "me": false
-  },
-  {
-   "team": "Rice Owls",
-   "abbr": "RICE",
-   "w": 9,
-   "l": 5,
-   "me": true
   },
   {
    "team": "North Texas Mean Green",
    "abbr": "UNT",
-   "w": 9,
-   "l": 5,
+   "w": 0,
+   "l": 0,
    "me": false
   },
   {
    "team": "South Florida Bulls",
    "abbr": "USF",
-   "w": 9,
-   "l": 5,
+   "w": 0,
+   "l": 0,
    "me": false
   },
   {
    "team": "Memphis Tigers",
    "abbr": "MEM",
-   "w": 8,
-   "l": 5,
-   "me": false
-  },
-  {
-   "team": "Temple Owls",
-   "abbr": "TEM",
-   "w": 8,
-   "l": 6,
+   "w": 0,
+   "l": 0,
    "me": false
   },
   {
    "team": "Florida Atlantic Owls",
    "abbr": "FAU",
-   "w": 8,
-   "l": 6,
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Temple Owls",
+   "abbr": "TEM",
+   "w": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Tulane Green Wave",
    "abbr": "TULN",
-   "w": 7,
-   "l": 7,
+   "w": 0,
+   "l": 0,
    "me": false
   },
   {
    "team": "UAB Blazers",
    "abbr": "UAB",
-   "w": 7,
-   "l": 7,
+   "w": 0,
+   "l": 0,
    "me": false
   },
   {
    "team": "UTSA Roadrunners",
    "abbr": "UTSA",
-   "w": 6,
-   "l": 8,
+   "w": 0,
+   "l": 0,
    "me": false
   },
   {
    "team": "East Carolina Pirates",
    "abbr": "ECU",
-   "w": 5,
-   "l": 8,
+   "w": 0,
+   "l": 0,
    "me": false
   }
  ],
@@ -413,9 +413,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "2:00 PM ET",
-   "startISO": "2026-12-30T19:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "60-59"
   },
   {
    "wk": "16",
@@ -425,7 +424,8 @@
    "labelSpoken": "Game 16",
    "date": "Sun, Jan 3",
    "time": "5:00 PM ET",
-   "startISO": "2027-01-03T22:00:00Z"
+   "startISO": "2027-01-03T22:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -563,31 +563,31 @@
   }
  ],
  "scouting": {
-  "title": "Temple Owls",
+  "title": "Tulane Green Wave",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 2:00 PM ET · Tudor Fieldhouse"
+    "Sun, Jan 3 · 5:00 PM ET · Devlin Fieldhouse"
    ],
    [
     "Record",
-    "8-6 · T-8th in American by overall record"
+    "7-7 · T-2nd in American (0-0 conference)"
    ],
    [
     "Last game",
-    "W 78-67 at Princeton"
+    "L 88-93 vs. Western Kentucky"
    ],
    [
     "Streak",
-    "W5"
+    "L1"
    ],
    [
     "Offense",
-    "81.7 points per game (104th of 365)"
+    "76.5 points per game (196th of 365)"
    ],
    [
     "Defense",
-    "74.6 points allowed per game (237th of 365)"
+    "73.4 points allowed per game (213th of 365)"
    ]
   ],
   "keys": [],
@@ -600,29 +600,29 @@
  },
  "teamStats": [
   {
-   "v": "82.6",
+   "v": "81.1",
    "k": "Points per game",
-   "rank": 83,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "1157 points in 14 games"
-  },
-  {
-   "v": "76.4",
-   "k": "Points allowed per game",
-   "rank": 271,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "1070 allowed"
-  },
-  {
-   "v": "+87",
-   "k": "Point differential",
-   "rank": 170,
+   "rank": 117,
    "of": 365,
    "tie": false,
+   "lowIsGood": false,
+   "d": "1217 points in 15 games"
+  },
+  {
+   "v": "75.3",
+   "k": "Points allowed per game",
+   "rank": 254,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "1129 allowed"
+  },
+  {
+   "v": "+88",
+   "k": "Point differential",
+   "rank": 168,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

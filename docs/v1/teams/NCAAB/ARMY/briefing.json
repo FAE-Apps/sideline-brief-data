@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T12:14:09Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
+ "updated": "2026-12-30T22:26:57Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
  "team": {
   "abbr": "ARMY",
   "name": "Army Black Knights",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-8",
- "divisionPlace": "6th in Patriot by overall record",
- "streak": "L2",
+ "record": "7-8",
+ "divisionPlace": "T-1st in Patriot (1-0 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Holy Cross",
-  "opponentRecord": "3-11",
+  "week": "Game 16",
+  "opponent": "Loyola Maryland",
+  "opponentRecord": "4-10",
   "home": false,
-  "kickoffISO": "2026-12-30T19:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "2:00 PM ET",
-  "venue": "Hart Center",
+  "kickoffISO": "2027-01-02T22:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Reitz Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 85-54 at Rutgers",
-     "body": "Army lost to Rutgers 85-54 on the road (Sun, Dec 20). That puts them at 6-8, 6th in Patriot by overall record.",
+     "tag": "new",
+     "title": "Won 75-56 at Holy Cross",
+     "body": "Army beat Holy Cross 75-56 on the road (Wed, Dec 30). That puts them at 7-8, T-1st in Patriot (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Holy Cross",
-     "body": "Game 15: at Holy Cross (3-11), Wed, Dec 30 at 2:00 PM ET, Hart Center.",
+     "title": "Up next: at Loyola Maryland",
+     "body": "Game 16: at Loyola Maryland (4-10), Sat, Jan 2 at 5:00 PM ET, Reitz Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -176,71 +176,71 @@
   {
    "team": "Boston University Terriers",
    "abbr": "BU",
-   "w": 9,
-   "l": 4,
-   "me": false
-  },
-  {
-   "team": "American University Eagles",
-   "abbr": "AMER",
-   "w": 7,
-   "l": 7,
-   "me": false
-  },
-  {
-   "team": "Navy Midshipmen",
-   "abbr": "NAVY",
-   "w": 7,
-   "l": 7,
-   "me": false
-  },
-  {
-   "team": "Colgate Raiders",
-   "abbr": "COLG",
-   "w": 7,
-   "l": 7,
-   "me": false
-  },
-  {
-   "team": "Lehigh Mountain Hawks",
-   "abbr": "LEH",
-   "w": 6,
-   "l": 7,
+   "w": 1,
+   "l": 0,
    "me": false
   },
   {
    "team": "Army Black Knights",
    "abbr": "ARMY",
-   "w": 6,
-   "l": 8,
+   "w": 1,
+   "l": 0,
    "me": true
+  },
+  {
+   "team": "American University Eagles",
+   "abbr": "AMER",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Navy Midshipmen",
+   "abbr": "NAVY",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Colgate Raiders",
+   "abbr": "COLG",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Lehigh Mountain Hawks",
+   "abbr": "LEH",
+   "w": 0,
+   "l": 0,
+   "me": false
   },
   {
    "team": "Lafayette Leopards",
    "abbr": "LAF",
-   "w": 5,
-   "l": 9,
+   "w": 0,
+   "l": 0,
    "me": false
   },
   {
    "team": "Bucknell Bison",
    "abbr": "BUCK",
-   "w": 5,
-   "l": 9,
+   "w": 0,
+   "l": 0,
    "me": false
   },
   {
    "team": "Loyola Maryland Greyhounds",
    "abbr": "LMD",
-   "w": 4,
-   "l": 9,
+   "w": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Holy Cross Crusaders",
    "abbr": "HC",
-   "w": 3,
-   "l": 11,
+   "w": 0,
+   "l": 1,
    "me": false
   }
  ],
@@ -392,9 +392,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "2:00 PM ET",
-   "startISO": "2026-12-30T19:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "75-56"
   },
   {
    "wk": "16",
@@ -404,7 +403,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "5:00 PM ET",
-   "startISO": "2027-01-02T22:00:00Z"
+   "startISO": "2027-01-02T22:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -548,31 +548,31 @@
   }
  ],
  "scouting": {
-  "title": "Holy Cross Crusaders",
+  "title": "Loyola Maryland Greyhounds",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 2:00 PM ET · Hart Center"
+    "Sat, Jan 2 · 5:00 PM ET · Reitz Arena"
    ],
    [
     "Record",
-    "3-11 · 10th in Patriot by overall record"
+    "4-10 · T-3rd in Patriot (0-1 conference)"
    ],
    [
     "Last game",
-    "L 67-90 at TCU"
+    "L 70-77 vs. Boston University"
    ],
    [
     "Streak",
-    "L2"
+    "L3"
    ],
    [
     "Offense",
-    "67.8 points per game (328th of 365)"
+    "64.8 points per game (342nd of 365)"
    ],
    [
     "Defense",
-    "76.4 points allowed per game (271st of 365)"
+    "73.1 points allowed per game (207th of 365)"
    ]
   ],
   "keys": [],
@@ -585,29 +585,29 @@
  },
  "teamStats": [
   {
-   "v": "72.4",
+   "v": "72.6",
    "k": "Points per game",
-   "rank": 277,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "1014 points in 14 games"
-  },
-  {
-   "v": "70.4",
-   "k": "Points allowed per game",
-   "rank": 139,
+   "rank": 274,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "985 allowed"
+   "lowIsGood": false,
+   "d": "1089 points in 15 games"
   },
   {
-   "v": "+29",
-   "k": "Point differential",
-   "rank": 230,
+   "v": "69.4",
+   "k": "Points allowed per game",
+   "rank": 116,
    "of": 365,
    "tie": true,
+   "lowIsGood": true,
+   "d": "1041 allowed"
+  },
+  {
+   "v": "+48",
+   "k": "Point differential",
+   "rank": 210,
+   "of": 365,
+   "tie": false,
    "lowIsGood": false
   }
  ],
