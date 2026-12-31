@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T03:02:12Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
+ "updated": "2026-12-31T10:38:08Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 5:38 AM ET",
  "team": {
   "abbr": "NYK",
   "name": "New York Knicks",
@@ -10,16 +10,16 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "16-16",
+ "record": "17-16",
  "divisionPlace": "7th in the Eastern Conference",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 33",
-  "opponent": "Jazz",
-  "opponentRecord": "9-24",
+  "week": "Game 34",
+  "opponent": "Suns",
+  "opponentRecord": "17-16",
   "home": false,
-  "kickoffISO": "2026-12-31T02:00:00Z",
-  "dateLabel": "Wed, Dec 30",
+  "kickoffISO": "2027-01-01T02:00:00Z",
+  "dateLabel": "Thu, Dec 31",
   "timeLabel": "9:00 PM ET",
   "venue": null,
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 115-106 vs. Nets",
-     "body": "The Knicks beat the Nets 115-106 at home (Sun, Dec 27). They are 16-16, 7th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Won 115-111 at Jazz",
+     "body": "The Knicks beat the Jazz 115-111 on the road (Wed, Dec 30). They are 17-16, 7th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Jazz",
-     "body": "Game 33: at the Jazz (9-24), Wed, Dec 30 at 9:00 PM ET.",
+     "title": "Up next: at Suns",
+     "body": "Game 34: at the Suns (17-16), Thu, Dec 31 at 9:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,19 +55,6 @@
   {
    "category": "Around the team",
    "items": [
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Game Discussion Thread: Knicks at Jazz, December 30, 2026",
-     "body": "From Posting and Toasting, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Posting and Toasting",
-       "url": "https://www.postingandtoasting.com/knicks-game-threads/92936/game-discussion-thread-knicks-at-jazz-december-30-2026"
-      }
-     ],
-     "published": "2026-12-31T01:30:00Z"
-    },
     {
      "tag": "",
      "kind": "link",
@@ -106,6 +93,19 @@
       }
      ],
      "published": "2026-12-30T11:38:41Z"
+    },
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "P&T Comments Of The Week (Dec 22-28)",
+     "body": "From Posting and Toasting, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Posting and Toasting",
+       "url": "https://www.postingandtoasting.com/knicks-game-threads/92920/pt-comments-of-the-week-dec-22-28"
+      }
+     ],
+     "published": "2026-12-29T20:00:00Z"
     }
    ]
   }
@@ -116,7 +116,7 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 25,
+   "w": 26,
    "l": 8,
    "me": false
   },
@@ -124,7 +124,7 @@
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
    "w": 22,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
@@ -158,7 +158,7 @@
   {
    "team": "New York Knicks",
    "abbr": "NYK",
-   "w": 16,
+   "w": 17,
    "l": 16,
    "me": true
   },
@@ -184,17 +184,17 @@
    "me": false
   },
   {
-   "team": "Chicago Bulls",
-   "abbr": "CHI",
-   "w": 13,
+   "team": "Toronto Raptors",
+   "abbr": "TOR",
+   "w": 14,
    "l": 19,
    "me": false
   },
   {
-   "team": "Toronto Raptors",
-   "abbr": "TOR",
+   "team": "Chicago Bulls",
+   "abbr": "CHI",
    "w": 13,
-   "l": 19,
+   "l": 20,
    "me": false
   },
   {
@@ -208,7 +208,7 @@
    "team": "Washington Wizards",
    "abbr": "WAS",
    "w": 12,
-   "l": 21,
+   "l": 22,
    "me": false
   },
   {
@@ -547,9 +547,8 @@
    "label": "Gm 33",
    "labelSpoken": "Game 33",
    "date": "Wed, Dec 30",
-   "time": "9:00 PM ET",
-   "startISO": "2026-12-31T02:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "115-111"
   },
   {
    "wk": "34",
@@ -559,7 +558,8 @@
    "labelSpoken": "Game 34",
    "date": "Thu, Dec 31",
    "time": "9:00 PM ET",
-   "startISO": "2027-01-01T02:00:00Z"
+   "startISO": "2027-01-01T02:00:00Z",
+   "next": true
   },
   {
    "wk": "35",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "Utah Jazz",
+  "title": "Phoenix Suns",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 9:00 PM ET"
+    "Thu, Dec 31 · 9:00 PM ET"
    ],
    [
     "Record",
-    "9-24 · 12th in the Western Conference"
+    "17-16 · 10th in the Western Conference"
    ],
    [
     "Last game",
-    "W 122-117 at Kings"
+    "W 123-117 vs. 76ers"
    ],
    [
     "Streak",
-    "W1"
+    "W2"
    ],
    [
     "Offense",
-    "111.8 points per game (18th of 30)"
+    "112.2 points per game (17th of 30)"
    ],
    [
     "Defense",
-    "117.3 points allowed per game (25th of 30)"
+    "113.6 points allowed per game (19th of 30)"
    ]
   ],
   "keys": [],
@@ -1080,25 +1080,25 @@
  },
  "teamStats": [
   {
-   "v": "108.8",
+   "v": "109.0",
    "k": "Points per game",
-   "rank": 25,
+   "rank": 24,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3482 points in 32 games"
+   "d": "3597 points in 33 games"
   },
   {
-   "v": "106.8",
+   "v": "106.9",
    "k": "Points allowed per game",
    "rank": 3,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3417 allowed"
+   "d": "3528 allowed"
   },
   {
-   "v": "+65",
+   "v": "+69",
    "k": "Point differential",
    "rank": 11,
    "of": 30,

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T03:02:12Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
+ "updated": "2026-12-31T10:38:08Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 5:38 AM ET",
  "team": {
   "abbr": "HOU",
   "name": "Houston Rockets",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "22-10",
+ "record": "22-11",
  "divisionPlace": "3rd in the Western Conference",
- "streak": "L2",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 33",
-  "opponent": "Warriors",
-  "opponentRecord": "16-17",
-  "home": false,
-  "kickoffISO": "2026-12-31T03:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "10:00 PM ET",
+  "week": "Game 34",
+  "opponent": "Mavericks",
+  "opponentRecord": "20-11",
+  "home": true,
+  "kickoffISO": "2027-01-02T01:30:00Z",
+  "dateLabel": "Fri, Jan 1",
+  "timeLabel": "8:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 131-113 at Lakers",
-     "body": "The Rockets lost to the Lakers 131-113 on the road (Tue, Dec 29). They are 22-10, 3rd in the Western Conference.",
+     "title": "Lost 106-105 at Warriors",
+     "body": "The Rockets lost to the Warriors 106-105 on the road (Wed, Dec 30). They are 22-11, 3rd in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Warriors",
-     "body": "Game 33: at the Warriors (16-17), Wed, Dec 30 at 10:00 PM ET.",
+     "title": "Up next: vs. Mavericks",
+     "body": "Game 34: vs. the Mavericks (20-11), Fri, Jan 1 at 8:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Rockets lose steam in 106-105 loss to Warriors",
+     "body": "From The Dream Shake, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "The Dream Shake",
+       "url": "https://www.thedreamshake.com/rockets-scores-results/43359/rockets-lose-steam-in-106-105-loss-to-warriors"
+      }
+     ],
+     "published": "2026-12-31T05:38:51Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-30T14:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Lakers lash Rockets 131-113",
-     "body": "From The Dream Shake, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "The Dream Shake",
-       "url": "https://www.thedreamshake.com/rockets-analysis/43334/lakers-lash-rockets-131-113"
-      }
-     ],
-     "published": "2026-12-30T07:37:28Z"
     }
    ]
   }
@@ -131,7 +131,7 @@
    "team": "Houston Rockets",
    "abbr": "HOU",
    "w": 22,
-   "l": 10,
+   "l": 11,
    "me": true
   },
   {
@@ -179,14 +179,14 @@
   {
    "team": "Phoenix Suns",
    "abbr": "PHX",
-   "w": 16,
+   "w": 17,
    "l": 16,
    "me": false
   },
   {
    "team": "Golden State Warriors",
    "abbr": "GSW",
-   "w": 16,
+   "w": 17,
    "l": 17,
    "me": false
   },
@@ -194,7 +194,7 @@
    "team": "Utah Jazz",
    "abbr": "UTA",
    "w": 9,
-   "l": 24,
+   "l": 25,
    "me": false
   },
   {
@@ -547,9 +547,8 @@
    "label": "Gm 33",
    "labelSpoken": "Game 33",
    "date": "Wed, Dec 30",
-   "time": "10:00 PM ET",
-   "startISO": "2026-12-31T03:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "105-106"
   },
   {
    "wk": "34",
@@ -559,7 +558,8 @@
    "labelSpoken": "Game 34",
    "date": "Fri, Jan 1",
    "time": "8:30 PM ET",
-   "startISO": "2027-01-02T01:30:00Z"
+   "startISO": "2027-01-02T01:30:00Z",
+   "next": true
   },
   {
    "wk": "35",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "Golden State Warriors",
+  "title": "Dallas Mavericks",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 10:00 PM ET"
+    "Fri, Jan 1 · 8:30 PM ET"
    ],
    [
     "Record",
-    "16-17 · 11th in the Western Conference"
+    "20-11 · 5th in the Western Conference"
    ],
    [
     "Last game",
-    "L 107-110 at Suns"
+    "W 115-99 vs. Heat"
    ],
    [
     "Streak",
-    "L1"
+    "W5"
    ],
    [
     "Offense",
-    "112.6 points per game (16th of 30)"
+    "114.5 points per game (10th of 30)"
    ],
    [
     "Defense",
-    "113.4 points allowed per game (18th of 30)"
+    "111.4 points allowed per game (13th of 30)"
    ]
   ],
   "keys": [],
@@ -1080,25 +1080,25 @@
  },
  "teamStats": [
   {
-   "v": "117.6",
+   "v": "117.2",
    "k": "Points per game",
    "rank": 1,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3762 points in 32 games"
+   "d": "3867 points in 33 games"
   },
   {
-   "v": "110.0",
+   "v": "109.9",
    "k": "Points allowed per game",
    "rank": 9,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3521 allowed"
+   "d": "3627 allowed"
   },
   {
-   "v": "+241",
+   "v": "+240",
    "k": "Point differential",
    "rank": 3,
    "of": 30,

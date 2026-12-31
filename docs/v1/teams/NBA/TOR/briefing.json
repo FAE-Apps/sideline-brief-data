@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T03:02:12Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
+ "updated": "2026-12-31T10:38:08Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 5:38 AM ET",
  "team": {
   "abbr": "TOR",
   "name": "Toronto Raptors",
@@ -10,16 +10,16 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "13-19",
- "divisionPlace": "T-11th in the Eastern Conference",
- "streak": "W1",
+ "record": "14-19",
+ "divisionPlace": "11th in the Eastern Conference",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 33",
-  "opponent": "Wizards",
-  "opponentRecord": "12-21",
+  "week": "Game 34",
+  "opponent": "Clippers",
+  "opponentRecord": "6-26",
   "home": true,
-  "kickoffISO": "2026-12-31T00:30:00Z",
-  "dateLabel": "Wed, Dec 30",
+  "kickoffISO": "2027-01-02T00:30:00Z",
+  "dateLabel": "Fri, Jan 1",
   "timeLabel": "7:30 PM ET",
   "venue": null,
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 108-95 vs. Pelicans",
-     "body": "The Raptors beat the Pelicans 108-95 at home (Mon, Dec 28). They are 13-19, T-11th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Won 113-100 vs. Wizards",
+     "body": "The Raptors beat the Wizards 113-100 at home (Wed, Dec 30). They are 14-19, 11th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Wizards",
-     "body": "Game 33: vs. the Wizards (12-21), Wed, Dec 30 at 7:30 PM ET.",
+     "title": "Up next: vs. Clippers",
+     "body": "Game 34: vs. the Clippers (6-26), Fri, Jan 1 at 7:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "RJ Barrett erupts for season-high 35 points as Raptors defeat Wizards",
+     "body": "From Raptors HQ, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Raptors HQ",
+       "url": "https://www.raptorshq.com/raptors-scores-results/53952/rj-barrett-erupts-for-season-high-35-points-as-raptors-defeat-wizards"
+      }
+     ],
+     "published": "2026-12-31T04:55:54Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-29T03:38:34Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Scottie Barnes resumes on-court activities, out at least one more week",
-     "body": "From Raptors HQ, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Raptors HQ",
-       "url": "https://www.raptorshq.com/raptors-news/53898/scottie-barnes-resumes-on-court-activities-out-at-least-one-more-week"
-      }
-     ],
-     "published": "2026-12-28T19:13:03Z"
     }
    ]
   }
@@ -116,7 +116,7 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 25,
+   "w": 26,
    "l": 8,
    "me": false
   },
@@ -124,7 +124,7 @@
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
    "w": 22,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
@@ -158,7 +158,7 @@
   {
    "team": "New York Knicks",
    "abbr": "NYK",
-   "w": 16,
+   "w": 17,
    "l": 16,
    "me": false
   },
@@ -184,18 +184,18 @@
    "me": false
   },
   {
+   "team": "Toronto Raptors",
+   "abbr": "TOR",
+   "w": 14,
+   "l": 19,
+   "me": true
+  },
+  {
    "team": "Chicago Bulls",
    "abbr": "CHI",
    "w": 13,
-   "l": 19,
+   "l": 20,
    "me": false
-  },
-  {
-   "team": "Toronto Raptors",
-   "abbr": "TOR",
-   "w": 13,
-   "l": 19,
-   "me": true
   },
   {
    "team": "Brooklyn Nets",
@@ -208,7 +208,7 @@
    "team": "Washington Wizards",
    "abbr": "WAS",
    "w": 12,
-   "l": 21,
+   "l": 22,
    "me": false
   },
   {
@@ -547,9 +547,8 @@
    "label": "Gm 33",
    "labelSpoken": "Game 33",
    "date": "Wed, Dec 30",
-   "time": "7:30 PM ET",
-   "startISO": "2026-12-31T00:30:00Z",
-   "next": true
+   "result": "W",
+   "score": "113-100"
   },
   {
    "wk": "34",
@@ -559,7 +558,8 @@
    "labelSpoken": "Game 34",
    "date": "Fri, Jan 1",
    "time": "7:30 PM ET",
-   "startISO": "2027-01-02T00:30:00Z"
+   "startISO": "2027-01-02T00:30:00Z",
+   "next": true
   },
   {
    "wk": "35",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "Washington Wizards",
+  "title": "LA Clippers",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 7:30 PM ET"
+    "Fri, Jan 1 · 7:30 PM ET"
    ],
    [
     "Record",
-    "12-21 · T-13th in the Eastern Conference"
+    "6-26 · 14th in the Western Conference"
    ],
    [
     "Last game",
-    "L 104-123 at Cavaliers"
+    "L 118-120 at Pacers"
    ],
    [
     "Streak",
-    "L1"
+    "L3"
    ],
    [
     "Offense",
-    "109.2 points per game (24th of 30)"
+    "108.7 points per game (26th of 30)"
    ],
    [
     "Defense",
-    "115.2 points allowed per game (22nd of 30)"
+    "116.2 points allowed per game (23rd of 30)"
    ]
   ],
   "keys": [],
@@ -1080,27 +1080,27 @@
  },
  "teamStats": [
   {
-   "v": "110.3",
+   "v": "110.4",
    "k": "Points per game",
    "rank": 22,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3531 points in 32 games"
+   "d": "3644 points in 33 games"
   },
   {
-   "v": "111.3",
+   "v": "110.9",
    "k": "Points allowed per game",
    "rank": 12,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3561 allowed"
+   "d": "3661 allowed"
   },
   {
-   "v": "-30",
+   "v": "-17",
    "k": "Point differential",
-   "rank": 19,
+   "rank": 18,
    "of": 30,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T03:02:12Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
+ "updated": "2026-12-31T10:38:08Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 5:38 AM ET",
  "team": {
   "abbr": "PHX",
   "name": "Phoenix Suns",
@@ -10,16 +10,16 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "16-16",
+ "record": "17-16",
  "divisionPlace": "10th in the Western Conference",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 33",
-  "opponent": "76ers",
-  "opponentRecord": "22-11",
+  "week": "Game 34",
+  "opponent": "Knicks",
+  "opponentRecord": "17-16",
   "home": true,
-  "kickoffISO": "2026-12-31T02:00:00Z",
-  "dateLabel": "Wed, Dec 30",
+  "kickoffISO": "2027-01-01T02:00:00Z",
+  "dateLabel": "Thu, Dec 31",
   "timeLabel": "9:00 PM ET",
   "venue": null,
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 110-107 vs. Warriors",
-     "body": "The Suns beat the Warriors 110-107 at home (Mon, Dec 28). They are 16-16, 10th in the Western Conference.",
+     "tag": "new",
+     "title": "Won 123-117 vs. 76ers",
+     "body": "The Suns beat the 76ers 123-117 at home (Wed, Dec 30). They are 17-16, 10th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. 76ers",
-     "body": "Game 33: vs. the 76ers (22-11), Wed, Dec 30 at 9:00 PM ET.",
+     "title": "Up next: vs. Knicks",
+     "body": "Game 34: vs. the Knicks (17-16), Thu, Dec 31 at 9:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Game Recap: Booker, Bridges combine for 69 as Suns outlast Sixers, 123-117",
+     "body": "From Bright Side Of The Sun, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Bright Side Of The Sun",
+       "url": "https://www.brightsideofthesun.com/suns-scores-results/116970/game-recap-booker-bridges-combine-for-69-as-suns-outlast-sixers-123-117"
+      }
+     ],
+     "published": "2026-12-31T04:46:22Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-30T17:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Do the Suns have an Oso Ighodaro problem or a lineup problem?",
-     "body": "From Bright Side Of The Sun, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Bright Side Of The Sun",
-       "url": "https://www.brightsideofthesun.com/suns-analysis/116915/oso-ighodaro-regression-jordan-ott-lineup-construction-four-guard-lineups-contract-extension"
-      }
-     ],
-     "published": "2026-12-30T12:00:00Z"
     }
    ]
   }
@@ -131,7 +131,7 @@
    "team": "Houston Rockets",
    "abbr": "HOU",
    "w": 22,
-   "l": 10,
+   "l": 11,
    "me": false
   },
   {
@@ -179,14 +179,14 @@
   {
    "team": "Phoenix Suns",
    "abbr": "PHX",
-   "w": 16,
+   "w": 17,
    "l": 16,
    "me": true
   },
   {
    "team": "Golden State Warriors",
    "abbr": "GSW",
-   "w": 16,
+   "w": 17,
    "l": 17,
    "me": false
   },
@@ -194,7 +194,7 @@
    "team": "Utah Jazz",
    "abbr": "UTA",
    "w": 9,
-   "l": 24,
+   "l": 25,
    "me": false
   },
   {
@@ -547,9 +547,8 @@
    "label": "Gm 33",
    "labelSpoken": "Game 33",
    "date": "Wed, Dec 30",
-   "time": "9:00 PM ET",
-   "startISO": "2026-12-31T02:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "123-117"
   },
   {
    "wk": "34",
@@ -559,7 +558,8 @@
    "labelSpoken": "Game 34",
    "date": "Thu, Dec 31",
    "time": "9:00 PM ET",
-   "startISO": "2027-01-01T02:00:00Z"
+   "startISO": "2027-01-01T02:00:00Z",
+   "next": true
   },
   {
    "wk": "35",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "Philadelphia 76ers",
+  "title": "New York Knicks",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 9:00 PM ET"
+    "Thu, Dec 31 · 9:00 PM ET"
    ],
    [
     "Record",
-    "22-11 · 2nd in the Eastern Conference"
+    "17-16 · 7th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 128-85 at Kings"
+    "W 115-111 at Jazz"
    ],
    [
     "Streak",
-    "W3"
+    "W2"
    ],
    [
     "Offense",
-    "111.5 points per game (19th of 30)"
+    "109.0 points per game (24th of 30)"
    ],
    [
     "Defense",
-    "111.4 points allowed per game (14th of 30)"
+    "106.9 points allowed per game (3rd of 30)"
    ]
   ],
   "keys": [],
@@ -1080,25 +1080,25 @@
  },
  "teamStats": [
   {
-   "v": "111.9",
+   "v": "112.2",
    "k": "Points per game",
    "rank": 17,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3580 points in 32 games"
+   "d": "3703 points in 33 games"
   },
   {
-   "v": "113.5",
+   "v": "113.6",
    "k": "Points allowed per game",
    "rank": 19,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3632 allowed"
+   "d": "3749 allowed"
   },
   {
-   "v": "-52",
+   "v": "-46",
    "k": "Point differential",
    "rank": 21,
    "of": 30,

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T03:02:12Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
+ "updated": "2026-12-31T10:38:08Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 5:38 AM ET",
  "team": {
   "abbr": "WAS",
   "name": "Washington Wizards",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "12-21",
- "divisionPlace": "T-13th in the Eastern Conference",
- "streak": "L1",
+ "record": "12-22",
+ "divisionPlace": "14th in the Eastern Conference",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 34",
-  "opponent": "Raptors",
-  "opponentRecord": "13-19",
-  "home": false,
-  "kickoffISO": "2026-12-31T00:30:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "7:30 PM ET",
+  "week": "Game 35",
+  "opponent": "Spurs",
+  "opponentRecord": "29-7",
+  "home": true,
+  "kickoffISO": "2027-01-01T22:00:00Z",
+  "dateLabel": "Fri, Jan 1",
+  "timeLabel": "5:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 123-104 at Cavaliers",
-     "body": "The Wizards lost to the Cavaliers 123-104 on the road (Sun, Dec 27). They are 12-21, T-13th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Lost 113-100 at Raptors",
+     "body": "The Wizards lost to the Raptors 113-100 on the road (Wed, Dec 30). They are 12-22, 14th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Raptors",
-     "body": "Game 34: at the Raptors (13-19), Wed, Dec 30 at 7:30 PM ET.",
+     "title": "Up next: vs. Spurs",
+     "body": "Game 35: vs. the Spurs (29-7), Fri, Jan 1 at 5:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,19 +55,6 @@
   {
    "category": "Around the team",
    "items": [
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Wizards at Raptors Discussion",
-     "body": "From Bullets Forever, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Bullets Forever",
-       "url": "https://www.bulletsforever.com/washington-wizards-gamethreads/75113/wizards-at-raptors-discussion"
-      }
-     ],
-     "published": "2026-12-30T23:30:00Z"
-    },
     {
      "tag": "",
      "kind": "link",
@@ -106,6 +93,19 @@
       }
      ],
      "published": "2026-12-30T20:26:43Z"
+    },
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "AJ Dybantsa and Trae Young react to the Anthony Davis trade",
+     "body": "From Bullets Forever, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Bullets Forever",
+       "url": "https://www.bulletsforever.com/quality-shots/75249/aj-dybantsa-and-trae-young-react-to-the-anthony-davis-trade"
+      }
+     ],
+     "published": "2026-12-30T19:35:40Z"
     }
    ]
   }
@@ -116,7 +116,7 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 25,
+   "w": 26,
    "l": 8,
    "me": false
   },
@@ -124,7 +124,7 @@
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
    "w": 22,
-   "l": 11,
+   "l": 12,
    "me": false
   },
   {
@@ -158,7 +158,7 @@
   {
    "team": "New York Knicks",
    "abbr": "NYK",
-   "w": 16,
+   "w": 17,
    "l": 16,
    "me": false
   },
@@ -184,17 +184,17 @@
    "me": false
   },
   {
-   "team": "Chicago Bulls",
-   "abbr": "CHI",
-   "w": 13,
+   "team": "Toronto Raptors",
+   "abbr": "TOR",
+   "w": 14,
    "l": 19,
    "me": false
   },
   {
-   "team": "Toronto Raptors",
-   "abbr": "TOR",
+   "team": "Chicago Bulls",
+   "abbr": "CHI",
    "w": 13,
-   "l": 19,
+   "l": 20,
    "me": false
   },
   {
@@ -208,7 +208,7 @@
    "team": "Washington Wizards",
    "abbr": "WAS",
    "w": 12,
-   "l": 21,
+   "l": 22,
    "me": true
   },
   {
@@ -557,9 +557,8 @@
    "label": "Gm 34",
    "labelSpoken": "Game 34",
    "date": "Wed, Dec 30",
-   "time": "7:30 PM ET",
-   "startISO": "2026-12-31T00:30:00Z",
-   "next": true
+   "result": "L",
+   "score": "100-113"
   },
   {
    "wk": "35",
@@ -569,7 +568,8 @@
    "labelSpoken": "Game 35",
    "date": "Fri, Jan 1",
    "time": "5:00 PM ET",
-   "startISO": "2027-01-01T22:00:00Z"
+   "startISO": "2027-01-01T22:00:00Z",
+   "next": true
   },
   {
    "wk": "36",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "Toronto Raptors",
+  "title": "San Antonio Spurs",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 7:30 PM ET"
+    "Fri, Jan 1 · 5:00 PM ET"
    ],
    [
     "Record",
-    "13-19 · T-11th in the Eastern Conference"
+    "29-7 · 1st in the Western Conference"
    ],
    [
     "Last game",
-    "W 108-95 vs. Pelicans"
+    "W 123-104 at Grizzlies"
    ],
    [
     "Streak",
-    "W1"
+    "W6"
    ],
    [
     "Offense",
-    "110.3 points per game (22nd of 30)"
+    "114.7 points per game (9th of 30)"
    ],
    [
     "Defense",
-    "111.3 points allowed per game (12th of 30)"
+    "104.6 points allowed per game (2nd of 30)"
    ]
   ],
   "keys": [],
@@ -1080,13 +1080,13 @@
  },
  "teamStats": [
   {
-   "v": "109.2",
+   "v": "108.9",
    "k": "Points per game",
-   "rank": 24,
+   "rank": 25,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3603 points in 33 games"
+   "d": "3703 points in 34 games"
   },
   {
    "v": "115.2",
@@ -1095,10 +1095,10 @@
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3803 allowed"
+   "d": "3916 allowed"
   },
   {
-   "v": "-200",
+   "v": "-213",
    "k": "Point differential",
    "rank": 26,
    "of": 30,
