@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T22:26:57Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
+ "updated": "2026-12-31T03:02:12Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
  "team": {
   "abbr": "PROV",
   "name": "Providence Friars",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-6",
- "divisionPlace": "T-4th in Big East (1-1 conference)",
- "streak": "L2",
+ "record": "9-6",
+ "divisionPlace": "T-3rd in Big East (2-1 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "No. 14 St. John's",
-  "opponentRecord": "12-2",
-  "home": true,
-  "kickoffISO": "2026-12-30T23:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Amica Mutual Pavilion",
+  "week": "Game 16",
+  "opponent": "DePaul",
+  "opponentRecord": "10-4",
+  "home": false,
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Wintrust Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 73-64 at Villanova",
-     "body": "Providence lost to Villanova 73-64 on the road (Tue, Dec 22). That puts them at 8-6, T-4th in Big East (1-1 conference).",
+     "tag": "new",
+     "title": "Won 79-58 vs. St. John's",
+     "body": "Providence beat No. 14 St. John's 79-58 at home (Wed, Dec 30). That puts them at 9-6, T-3rd in Big East (2-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. St. John's",
-     "body": "Game 15: vs. No. 14 St. John's (12-2), Wed, Dec 30 at 6:00 PM ET, Amica Mutual Pavilion.",
+     "title": "Up next: at DePaul",
+     "body": "Game 16: at DePaul (10-4), Sat, Jan 2 at 2:00 PM ET, Wintrust Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Men’s Basketball Defeats No. 14/14 St. John’s, 79-58",
+     "body": "PROVIDENCE, R.I. – The Providence College men's basketball team defeated No. 14/14 St. John's, 79-58, on Wednesday, Dec. 30, at Amica Mutual Pavilion in Providence, R.I.",
+     "sources": [
+      {
+       "name": "Providence athletics",
+       "url": "https://friars.com/news/2026/12/30/mens-basketball-mens-basketball-defeats-no-14-14-st-johns-79-58"
+      }
+     ],
+     "image": "https://friars.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/371A2256.JPG",
+     "published": "2026-12-31T02:40:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://friars.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/PRI05978.JPG",
      "published": "2026-12-12T22:37:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men's Basketball Game Notes Versus Butler",
-     "body": "From the Providence athletics site · Thu, Dec 10.",
-     "sources": [
-      {
-       "name": "Providence athletics",
-       "url": "https://friars.com/news/2026/12/10/mens-basketball-game-notes-versus-butler"
-      }
-     ],
-     "image": "https://friars.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/17/16_x_9_-_1.jpg",
-     "published": "2026-12-10T16:57:00Z"
     }
    ]
   }
@@ -173,13 +173,6 @@
  "injuries": [],
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
-  {
-   "team": "St. John's Red Storm",
-   "abbr": "SJU",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
   {
    "team": "Marquette Golden Eagles",
    "abbr": "MARQ",
@@ -195,11 +188,18 @@
    "me": false
   },
   {
-   "team": "Seton Hall Pirates",
-   "abbr": "HALL",
-   "w": 1,
+   "team": "St. John's Red Storm",
+   "abbr": "SJU",
+   "w": 2,
    "l": 1,
    "me": false
+  },
+  {
+   "team": "Providence Friars",
+   "abbr": "PROV",
+   "w": 2,
+   "l": 1,
+   "me": true
   },
   {
    "team": "Villanova Wildcats",
@@ -223,17 +223,17 @@
    "me": false
   },
   {
-   "team": "Providence Friars",
-   "abbr": "PROV",
-   "w": 1,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "DePaul Blue Demons",
    "abbr": "DEP",
-   "w": 0,
+   "w": 1,
    "l": 1,
+   "me": false
+  },
+  {
+   "team": "Seton Hall Pirates",
+   "abbr": "HALL",
+   "w": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -399,9 +399,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "6:00 PM ET",
-   "startISO": "2026-12-30T23:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "79-58"
   },
   {
    "wk": "16",
@@ -411,7 +410,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -573,23 +573,19 @@
   }
  ],
  "scouting": {
-  "title": "St. John's Red Storm",
+  "title": "DePaul Blue Demons",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 6:00 PM ET · Amica Mutual Pavilion"
+    "Sat, Jan 2 · 2:00 PM ET · Wintrust Arena"
    ],
    [
     "Record",
-    "12-2 · T-1st in Big East (2-0 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 14 in the AP Top 25"
+    "10-4 · T-5th in Big East (1-1 conference)"
    ],
    [
     "Last game",
-    "W 75-68 at Seton Hall"
+    "W 73-64 vs. Seton Hall"
    ],
    [
     "Streak",
@@ -597,11 +593,11 @@
    ],
    [
     "Offense",
-    "85.8 points per game (43rd of 365)"
+    "75.1 points per game (225th of 365)"
    ],
    [
     "Defense",
-    "68.6 points allowed per game (98th of 365)"
+    "60.9 points allowed per game (8th of 365)"
    ]
   ],
   "keys": [],
@@ -614,29 +610,29 @@
  },
  "teamStats": [
   {
-   "v": "74.1",
+   "v": "74.5",
    "k": "Points per game",
-   "rank": 246,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "1038 points in 14 games"
-  },
-  {
-   "v": "66.9",
-   "k": "Points allowed per game",
-   "rank": 71,
+   "rank": 239,
    "of": 365,
    "tie": true,
-   "lowIsGood": true,
-   "d": "936 allowed"
+   "lowIsGood": false,
+   "d": "1117 points in 15 games"
   },
   {
-   "v": "+102",
-   "k": "Point differential",
-   "rank": 158,
+   "v": "66.3",
+   "k": "Points allowed per game",
+   "rank": 57,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "994 allowed"
+  },
+  {
+   "v": "+123",
+   "k": "Point differential",
+   "rank": 134,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

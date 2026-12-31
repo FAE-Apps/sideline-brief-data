@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T22:26:57Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
+ "updated": "2026-12-31T03:02:12Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
  "team": {
   "abbr": "FUR",
   "name": "Furman Paladins",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "12-3",
- "divisionPlace": "T-4th in SoCon (2-1 conference)",
- "streak": "L1",
+ "record": "13-3",
+ "divisionPlace": "T-3rd in SoCon (3-1 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "VMI",
-  "opponentRecord": "8-6",
-  "home": false,
-  "kickoffISO": "2026-12-30T23:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Cameron Hall",
+  "week": "Game 17",
+  "opponent": "Tennessee Tech",
+  "opponentRecord": "13-3",
+  "home": true,
+  "kickoffISO": "2027-01-02T21:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Timmons Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 86-84 at East Tennessee State",
-     "body": "Furman lost to East Tennessee State 86-84 on the road (Tue, Dec 22). That puts them at 12-3, T-4th in SoCon (2-1 conference).",
+     "tag": "new",
+     "title": "Won 83-78 at VMI",
+     "body": "Furman beat VMI 83-78 on the road (Wed, Dec 30). That puts them at 13-3, T-3rd in SoCon (3-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at VMI",
-     "body": "Game 16: at VMI (8-6), Wed, Dec 30 at 6:00 PM ET, Cameron Hall.",
+     "title": "Up next: vs. Tennessee Tech",
+     "body": "Game 17: vs. Tennessee Tech (13-3), Sat, Jan 2 at 4:00 PM ET, Timmons Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Furman Holds Off VMI To Earn SoCon Road Win, 83-78",
+     "body": "Lexington, Va. – Furman shot a season-best 57.1% from the floor, including 61.5% in the second half, en route to an 83-78 victory over VMI in Southern Conference play Wednesday night at Cameron Hall.",
+     "sources": [
+      {
+       "name": "Furman athletics",
+       "url": "https://furmanpaladins.com/news/2026/12/30/mens-basketball-furman-holds-off-vmi-to-earn-socon-road-win-83-78.aspx"
+      }
+     ],
+     "image": "https://furmanpaladins.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/BowserCole_27WCU5.jpg",
+     "published": "2026-12-31T01:54:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://furmanpaladins.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/1I7A4592.JPG",
      "published": "2026-12-15T18:49:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Kell Named Southern Conference Player Of The Week",
-     "body": "Greenville, S.C. – Furman forward Marcus Kell has been named Southern Conference Men's Basketball Player of the Week, it was announced Monday afternoon by the league office.",
-     "sources": [
-      {
-       "name": "Furman athletics",
-       "url": "https://furmanpaladins.com/news/2026/12/14/mens-basketball-kell-named-southern-conference-player-of-the-week.aspx"
-      }
-     ],
-     "image": "https://furmanpaladins.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/MBB_POTW_WEB_MK.jpg",
-     "published": "2026-12-14T20:01:00Z"
     }
    ]
   }
@@ -176,16 +176,23 @@
   {
    "team": "Tennessee Tech Golden Eagles",
    "abbr": "TNTC",
-   "w": 3,
+   "w": 4,
    "l": 0,
    "me": false
   },
   {
    "team": "East Tennessee State Buccaneers",
    "abbr": "ETSU",
-   "w": 3,
+   "w": 4,
    "l": 0,
    "me": false
+  },
+  {
+   "team": "Furman Paladins",
+   "abbr": "FUR",
+   "w": 3,
+   "l": 1,
+   "me": true
   },
   {
    "team": "Western Carolina Catamounts",
@@ -195,24 +202,10 @@
    "me": false
   },
   {
-   "team": "Furman Paladins",
-   "abbr": "FUR",
-   "w": 2,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Mercer Bears",
    "abbr": "MER",
    "w": 2,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "VMI Keydets",
-   "abbr": "VMI",
-   "w": 1,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -223,10 +216,24 @@
    "me": false
   },
   {
+   "team": "VMI Keydets",
+   "abbr": "VMI",
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Wofford Terriers",
    "abbr": "WOF",
    "w": 1,
-   "l": 2,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "UNC Greensboro Spartans",
+   "abbr": "UNCG",
+   "w": 1,
+   "l": 3,
    "me": false
   },
   {
@@ -239,13 +246,6 @@
   {
    "team": "The Citadel Bulldogs",
    "abbr": "CIT",
-   "w": 0,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "UNC Greensboro Spartans",
-   "abbr": "UNCG",
    "w": 0,
    "l": 3,
    "me": false
@@ -409,9 +409,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Wed, Dec 30",
-   "time": "6:00 PM ET",
-   "startISO": "2026-12-30T23:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "83-78"
   },
   {
    "wk": "17",
@@ -421,7 +420,8 @@
    "labelSpoken": "Game 17",
    "date": "Sat, Jan 2",
    "time": "4:00 PM ET",
-   "startISO": "2027-01-02T21:00:00Z"
+   "startISO": "2027-01-02T21:00:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -553,31 +553,31 @@
   }
  ],
  "scouting": {
-  "title": "VMI Keydets",
+  "title": "Tennessee Tech Golden Eagles",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 6:00 PM ET · Cameron Hall"
+    "Sat, Jan 2 · 4:00 PM ET · Timmons Arena"
    ],
    [
     "Record",
-    "8-6 · 6th in SoCon (1-1 conference)"
+    "13-3 · T-1st in SoCon (4-0 conference)"
    ],
    [
     "Last game",
-    "L 54-77 at Virginia Tech"
+    "W 81-79 at Wofford"
    ],
    [
     "Streak",
-    "L1"
+    "W3"
    ],
    [
     "Offense",
-    "78.1 points per game (167th of 365)"
+    "98.6 points per game (2nd of 365)"
    ],
    [
     "Defense",
-    "70.6 points allowed per game (143rd of 365)"
+    "80.5 points allowed per game (332nd of 365)"
    ]
   ],
   "keys": [],
@@ -590,27 +590,27 @@
  },
  "teamStats": [
   {
-   "v": "87.0",
+   "v": "86.8",
    "k": "Points per game",
-   "rank": 35,
+   "rank": 38,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1305 points in 15 games"
+   "d": "1388 points in 16 games"
   },
   {
-   "v": "71.2",
+   "v": "71.6",
    "k": "Points allowed per game",
-   "rank": 162,
+   "rank": 171,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "1068 allowed"
+   "d": "1146 allowed"
   },
   {
-   "v": "+237",
+   "v": "+242",
    "k": "Point differential",
-   "rank": 42,
+   "rank": 37,
    "of": 365,
    "tie": true,
    "lowIsGood": false

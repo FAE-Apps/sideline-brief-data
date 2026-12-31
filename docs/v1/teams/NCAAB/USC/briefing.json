@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T22:26:57Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
+ "updated": "2026-12-31T03:02:12Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
  "team": {
   "abbr": "USC",
   "name": "USC Trojans",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "13-1",
- "divisionPlace": "T-1st in Big Ten (2-0 conference)",
- "streak": "W6",
+ "record": "13-2",
+ "divisionPlace": "T-5th in Big Ten (2-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Purdue",
-  "opponentRecord": "8-6",
+  "week": "Game 16",
+  "opponent": "No. 13 Indiana",
+  "opponentRecord": "14-0",
   "home": false,
-  "kickoffISO": "2026-12-30T23:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Mackey Arena",
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Simon Skjodt Assembly Hall",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 82-62 vs. Western Michigan",
-     "body": "USC beat Western Michigan 82-62 at home (Tue, Dec 22). That puts them at 13-1, T-1st in Big Ten (2-0 conference).",
+     "tag": "new",
+     "title": "Lost 81-76 at Purdue",
+     "body": "USC lost to Purdue 81-76 on the road (Wed, Dec 30). That puts them at 13-2, T-5th in Big Ten (2-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Purdue",
-     "body": "Game 15: at Purdue (8-6), Wed, Dec 30 at 6:00 PM ET, Mackey Arena.",
+     "title": "Up next: at Indiana",
+     "body": "Game 16: at No. 13 Indiana (14-0), Sat, Jan 2 at 2:00 PM ET, Simon Skjodt Assembly Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 15 in the AP Top 25",
-     "body": "USC is ranked No. 15 in the latest AP Top 25, at 13-1.",
+     "body": "USC is ranked No. 15 in the latest AP Top 25, at 13-2.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -71,6 +71,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Rodney Rice Scores Career-High 42 Points, But No. 15 USC Men's Basketball Falls At Purdue 81-76",
+     "body": "Rodney Rice scored 42 points, hitting 16 of 30 shots, including six 3-pointers, to lead the Trojans.",
+     "sources": [
+      {
+       "name": "USC athletics",
+       "url": "https://usctrojans.com/news/2026/12/30/usc-trojans-mens-basketball-game-recap-associated-press-ap-purdue-boilermakers-rodney-rice"
+      }
+     ],
+     "image": "https://usctrojans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/usc-trojans-mens-basketball-rodney-rice-purdue-boilermakers.jpg",
+     "published": "2026-12-31T01:52:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -168,20 +182,6 @@
      ],
      "image": "https://usctrojans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/_KK_9741.JPG",
      "published": "2026-12-19T23:49:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "No. 15 USC Men’s Basketball Returns to the Galen Center to Face Jacksonville This Saturday",
-     "body": "LOS ANGELES — Returning to the Galen Center after playing its last three games away from home, the No. 15 USC Men's Basketball team begins a two-game homestand, starting with a game against the Jacksonville Dolphins on Saturday.",
-     "sources": [
-      {
-       "name": "USC athletics",
-       "url": "https://usctrojans.com/news/2026/12/17/mens-basketball-no-15-usc-mens-basketball-returns-to-the-galen-center-to-face-jacksonville-this-saturday"
-      }
-     ],
-     "image": "https://usctrojans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/17/jjcj.jpg",
-     "published": "2026-12-18T02:27:00Z"
     }
    ]
   }
@@ -204,13 +204,6 @@
    "me": false
   },
   {
-   "team": "USC Trojans",
-   "abbr": "USC",
-   "w": 2,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "Michigan State Spartans",
    "abbr": "MSU",
    "w": 2,
@@ -222,6 +215,27 @@
    "abbr": "ILL",
    "w": 2,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "USC Trojans",
+   "abbr": "USC",
+   "w": 2,
+   "l": 1,
+   "me": true
+  },
+  {
+   "team": "Purdue Boilermakers",
+   "abbr": "PUR",
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Ohio State Buckeyes",
+   "abbr": "OSU",
+   "w": 2,
+   "l": 1,
    "me": false
   },
   {
@@ -260,20 +274,6 @@
    "me": false
   },
   {
-   "team": "Purdue Boilermakers",
-   "abbr": "PUR",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Ohio State Buckeyes",
-   "abbr": "OSU",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Maryland Terrapins",
    "abbr": "MD",
    "w": 1,
@@ -295,17 +295,17 @@
    "me": false
   },
   {
-   "team": "Oregon Ducks",
-   "abbr": "ORE",
+   "team": "Washington Huskies",
+   "abbr": "WASH",
    "w": 0,
    "l": 2,
    "me": false
   },
   {
-   "team": "Washington Huskies",
-   "abbr": "WASH",
+   "team": "Oregon Ducks",
+   "abbr": "ORE",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
@@ -464,9 +464,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "6:00 PM ET",
-   "startISO": "2026-12-30T23:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "76-81"
   },
   {
    "wk": "16",
@@ -476,7 +475,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -640,31 +640,35 @@
   }
  ],
  "scouting": {
-  "title": "Purdue Boilermakers",
+  "title": "Indiana Hoosiers",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 6:00 PM ET · Mackey Arena"
+    "Sat, Jan 2 · 2:00 PM ET · Simon Skjodt Assembly Hall"
    ],
    [
     "Record",
-    "8-6 · T-6th in Big Ten (1-1 conference)"
+    "14-0 · T-1st in Big Ten (2-0 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 13 in the AP Top 25"
    ],
    [
     "Last game",
-    "W 108-70 vs. California Baptist"
+    "W 92-61 vs. Fairleigh Dickinson"
    ],
    [
     "Streak",
-    "W4"
+    "W14"
    ],
    [
     "Offense",
-    "76.1 points per game (202nd of 365)"
+    "87.4 points per game (31st of 365)"
    ],
    [
     "Defense",
-    "67.5 points allowed per game (79th of 365)"
+    "66.6 points allowed per game (63rd of 365)"
    ]
   ],
   "keys": [],
@@ -677,29 +681,29 @@
  },
  "teamStats": [
   {
-   "v": "84.4",
+   "v": "83.9",
    "k": "Points per game",
-   "rank": 56,
+   "rank": 63,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1182 points in 14 games"
+   "d": "1258 points in 15 games"
   },
   {
-   "v": "64.1",
+   "v": "65.2",
    "k": "Points allowed per game",
-   "rank": 31,
+   "rank": 41,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "897 allowed"
+   "d": "978 allowed"
   },
   {
-   "v": "+285",
+   "v": "+280",
    "k": "Point differential",
    "rank": 18,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

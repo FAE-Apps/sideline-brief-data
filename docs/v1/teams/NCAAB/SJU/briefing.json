@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T22:26:57Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
+ "updated": "2026-12-31T03:02:12Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
  "team": {
   "abbr": "SJU",
   "name": "St. John's Red Storm",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "12-2",
- "divisionPlace": "T-1st in Big East (2-0 conference)",
- "streak": "W2",
+ "record": "12-3",
+ "divisionPlace": "T-3rd in Big East (2-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Providence",
+  "week": "Game 16",
+  "opponent": "Butler",
   "opponentRecord": "8-6",
   "home": false,
-  "kickoffISO": "2026-12-30T23:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Amica Mutual Pavilion",
+  "kickoffISO": "2027-01-03T22:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Hinkle Fieldhouse",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 75-68 at Seton Hall",
-     "body": "St. John's beat Seton Hall 75-68 on the road (Wed, Dec 23). That puts them at 12-2, T-1st in Big East (2-0 conference).",
+     "tag": "new",
+     "title": "Lost 79-58 at Providence",
+     "body": "St. John's lost to Providence 79-58 on the road (Wed, Dec 30). That puts them at 12-3, T-3rd in Big East (2-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Providence",
-     "body": "Game 15: at Providence (8-6), Wed, Dec 30 at 6:00 PM ET, Amica Mutual Pavilion.",
+     "title": "Up next: at Butler",
+     "body": "Game 16: at Butler (8-6), Sun, Jan 3 at 5:00 PM ET, Hinkle Fieldhouse.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 14 in the AP Top 25",
-     "body": "St. John's is ranked No. 14 in the latest AP Top 25, at 12-2.",
+     "body": "St. John's is ranked No. 14 in the latest AP Top 25, at 12-3.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -71,6 +71,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "No. 14/14 St. John’s Falls at Providence, 79-58",
+     "body": "The No. 14/14 St. John's men's basketball dropped its first decision in BIG EAST play on Wednesday night, falling to Providence, 79-58, at Amica Mutual Pavilion.",
+     "sources": [
+      {
+       "name": "St. John's athletics",
+       "url": "https://redstormsports.com/news/2026/12/30/mens-basketball-no-14-14-st-johns-falls-at-providence-79-58"
+      }
+     ],
+     "image": "https://redstormsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/MP_C7074.jpg",
+     "published": "2026-12-31T01:40:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -134,13 +148,6 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "St. John's Red Storm",
-   "abbr": "SJU",
-   "w": 2,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "Marquette Golden Eagles",
    "abbr": "MARQ",
    "w": 2,
@@ -155,9 +162,16 @@
    "me": false
   },
   {
-   "team": "Seton Hall Pirates",
-   "abbr": "HALL",
-   "w": 1,
+   "team": "St. John's Red Storm",
+   "abbr": "SJU",
+   "w": 2,
+   "l": 1,
+   "me": true
+  },
+  {
+   "team": "Providence Friars",
+   "abbr": "PROV",
+   "w": 2,
    "l": 1,
    "me": false
   },
@@ -183,17 +197,17 @@
    "me": false
   },
   {
-   "team": "Providence Friars",
-   "abbr": "PROV",
+   "team": "DePaul Blue Demons",
+   "abbr": "DEP",
    "w": 1,
    "l": 1,
    "me": false
   },
   {
-   "team": "DePaul Blue Demons",
-   "abbr": "DEP",
-   "w": 0,
-   "l": 1,
+   "team": "Seton Hall Pirates",
+   "abbr": "HALL",
+   "w": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -359,9 +373,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "6:00 PM ET",
-   "startISO": "2026-12-30T23:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "58-79"
   },
   {
    "wk": "16",
@@ -371,7 +384,8 @@
    "labelSpoken": "Game 16",
    "date": "Sun, Jan 3",
    "time": "5:00 PM ET",
-   "startISO": "2027-01-03T22:00:00Z"
+   "startISO": "2027-01-03T22:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -533,31 +547,31 @@
   }
  ],
  "scouting": {
-  "title": "Providence Friars",
+  "title": "Butler Bulldogs",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 6:00 PM ET · Amica Mutual Pavilion"
+    "Sun, Jan 3 · 5:00 PM ET · Hinkle Fieldhouse"
    ],
    [
     "Record",
-    "8-6 · T-4th in Big East (1-1 conference)"
+    "8-6 · T-10th in Big East (0-2 conference)"
    ],
    [
     "Last game",
-    "L 64-73 at Villanova"
+    "L 77-80 vs. Marquette"
    ],
    [
     "Streak",
-    "L2"
+    "L1"
    ],
    [
     "Offense",
-    "74.1 points per game (246th of 365)"
+    "81.5 points per game (110th of 365)"
    ],
    [
     "Defense",
-    "66.9 points allowed per game (71st of 365)"
+    "72.9 points allowed per game (204th of 365)"
    ]
   ],
   "keys": [],
@@ -570,27 +584,27 @@
  },
  "teamStats": [
   {
-   "v": "85.8",
+   "v": "83.9",
    "k": "Points per game",
-   "rank": 43,
+   "rank": 61,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1201 points in 14 games"
+   "d": "1259 points in 15 games"
   },
   {
-   "v": "68.6",
+   "v": "69.3",
    "k": "Points allowed per game",
-   "rank": 98,
+   "rank": 112,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "961 allowed"
+   "d": "1040 allowed"
   },
   {
-   "v": "+240",
+   "v": "+219",
    "k": "Point differential",
-   "rank": 39,
+   "rank": 49,
    "of": 365,
    "tie": true,
    "lowIsGood": false

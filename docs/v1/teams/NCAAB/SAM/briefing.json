@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T22:26:57Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
+ "updated": "2026-12-31T03:02:12Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
  "team": {
   "abbr": "SAM",
   "name": "Samford Bulldogs",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-6",
- "divisionPlace": "T-7th in SoCon (1-2 conference)",
- "streak": "L1",
+ "record": "9-6",
+ "divisionPlace": "T-6th in SoCon (1-2 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Covenant",
-  "opponentRecord": null,
+  "week": "Game 16",
+  "opponent": "East Tennessee State",
+  "opponentRecord": "11-5",
   "home": true,
-  "kickoffISO": "2026-12-31T00:30:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "7:30 PM ET",
+  "kickoffISO": "2027-01-02T22:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "5:00 PM ET",
   "venue": "Pete Hanna Center",
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 82-64 at Alabama",
-     "body": "Samford lost to Alabama 82-64 on the road (Tue, Dec 29). That puts them at 8-6, T-7th in SoCon (1-2 conference).",
+     "title": "Won 108-79 vs. Covenant",
+     "body": "Samford beat Covenant 108-79 at home (Wed, Dec 30). That puts them at 9-6, T-6th in SoCon (1-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Covenant",
-     "body": "Game 15: vs. Covenant, Wed, Dec 30 at 7:30 PM ET, Pete Hanna Center.",
+     "title": "Up next: vs. East Tennessee State",
+     "body": "Game 16: vs. East Tennessee State (11-5), Sat, Jan 2 at 5:00 PM ET, Pete Hanna Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -176,15 +176,22 @@
   {
    "team": "Tennessee Tech Golden Eagles",
    "abbr": "TNTC",
-   "w": 3,
+   "w": 4,
    "l": 0,
    "me": false
   },
   {
    "team": "East Tennessee State Buccaneers",
    "abbr": "ETSU",
-   "w": 3,
+   "w": 4,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Furman Paladins",
+   "abbr": "FUR",
+   "w": 3,
+   "l": 1,
    "me": false
   },
   {
@@ -195,24 +202,10 @@
    "me": false
   },
   {
-   "team": "Furman Paladins",
-   "abbr": "FUR",
-   "w": 2,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Mercer Bears",
    "abbr": "MER",
    "w": 2,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "VMI Keydets",
-   "abbr": "VMI",
-   "w": 1,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -223,10 +216,24 @@
    "me": true
   },
   {
+   "team": "VMI Keydets",
+   "abbr": "VMI",
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Wofford Terriers",
    "abbr": "WOF",
    "w": 1,
-   "l": 2,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "UNC Greensboro Spartans",
+   "abbr": "UNCG",
+   "w": 1,
+   "l": 3,
    "me": false
   },
   {
@@ -239,13 +246,6 @@
   {
    "team": "The Citadel Bulldogs",
    "abbr": "CIT",
-   "w": 0,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "UNC Greensboro Spartans",
-   "abbr": "UNCG",
    "w": 0,
    "l": 3,
    "me": false
@@ -399,9 +399,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "7:30 PM ET",
-   "startISO": "2026-12-31T00:30:00Z",
-   "next": true
+   "result": "W",
+   "score": "108-79"
   },
   {
    "wk": "16",
@@ -411,7 +410,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "5:00 PM ET",
-   "startISO": "2027-01-02T22:00:00Z"
+   "startISO": "2027-01-02T22:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -554,30 +554,65 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "East Tennessee State Buccaneers",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 5:00 PM ET · Pete Hanna Center"
+   ],
+   [
+    "Record",
+    "11-5 · T-1st in SoCon (4-0 conference)"
+   ],
+   [
+    "Last game",
+    "W 82-80 at Mercer"
+   ],
+   [
+    "Streak",
+    "W4"
+   ],
+   [
+    "Offense",
+    "77.8 points per game (171st of 365)"
+   ],
+   [
+    "Defense",
+    "71.1 points allowed per game (155th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "80.6",
+   "v": "82.5",
    "k": "Points per game",
-   "rank": 123,
+   "rank": 85,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1129 points in 14 games"
+   "d": "1237 points in 15 games"
   },
   {
-   "v": "76.1",
+   "v": "76.3",
    "k": "Points allowed per game",
-   "rank": 266,
+   "rank": 268,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "1066 allowed"
+   "d": "1145 allowed"
   },
   {
-   "v": "+63",
+   "v": "+92",
    "k": "Point differential",
-   "rank": 190,
+   "rank": 165,
    "of": 365,
    "tie": false,
    "lowIsGood": false

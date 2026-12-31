@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T22:26:57Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
+ "updated": "2026-12-31T03:02:12Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
  "team": {
   "abbr": "WRST",
   "name": "Wright State Raiders",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-5",
- "divisionPlace": "T-5th in Horizon (1-1 conference)",
- "streak": "L2",
+ "record": "10-5",
+ "divisionPlace": "T-3rd in Horizon (2-1 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Cleveland State",
-  "opponentRecord": "6-7",
-  "home": false,
-  "kickoffISO": "2026-12-31T00:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Wolstein Center",
+  "week": "Game 16",
+  "opponent": "Purdue Fort Wayne",
+  "opponentRecord": "7-8",
+  "home": true,
+  "kickoffISO": "2027-01-03T19:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Nutter Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 70-61 at Miami (OH)",
-     "body": "Wright State lost to Miami (OH) 70-61 on the road (Tue, Dec 22). That puts them at 9-5, T-5th in Horizon (1-1 conference).",
+     "tag": "new",
+     "title": "Won 100-66 at Cleveland State",
+     "body": "Wright State beat Cleveland State 100-66 on the road (Wed, Dec 30). That puts them at 10-5, T-3rd in Horizon (2-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Cleveland State",
-     "body": "Game 15: at Cleveland State (6-7), Wed, Dec 30 at 7:00 PM ET, Wolstein Center.",
+     "title": "Up next: vs. Purdue Fort Wayne",
+     "body": "Game 16: vs. Purdue Fort Wayne (7-8), Sun, Jan 3 at 2:00 PM ET, Nutter Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Raiders Finish 2026 Scoring 100",
+     "body": "CLEVELAND, OH. — The Wright State men's basketball team put together a dominant performance Tuesday night, shooting above 58 percent from the field and rolling past Cleveland State 100-66 at Henry J. Goodman Arena. The Raiders improved to 10-5 overall and 2-1 in Horizon League play with the victory.",
+     "sources": [
+      {
+       "name": "Wright State athletics",
+       "url": "https://wsuraiders.com/news/2026/12/30/mens-basketball-raiders-finish-2026-with-win-over-cleveland-state"
+      }
+     ],
+     "image": "https://wsuraiders.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/2026-12-16_MBB_vs_Stetson-172.jpg",
+     "published": "2026-12-31T02:15:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://wsuraiders.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/DCM_1172.jpg",
      "published": "2026-12-14T15:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Wright State Men's Basketball Scores Most Points Since 1993",
-     "body": "DAYTON, OH. — The Wright State men's basketball team delivered a dominant performance Wednesday night, rolling past Cornerstone 121-53 at the Nutter Center. The Raiders scored 66 points in the first half and continued to build their advantage after the break, improving to 8-3 on the season.",
-     "sources": [
-      {
-       "name": "Wright State athletics",
-       "url": "https://wsuraiders.com/news/2026/12/9/wright-state-mens-basketball-earns-68-point-win-over-cornerstone"
-      }
-     ],
-     "image": "https://wsuraiders.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/HZI5hmLX0AA8hEZ.jpeg",
-     "published": "2026-12-10T02:45:00Z"
     }
    ]
   }
@@ -176,85 +176,85 @@
   {
    "team": "Northern Illinois Huskies",
    "abbr": "NIU",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Northern Kentucky Norse",
-   "abbr": "NKU",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Youngstown State Penguins",
-   "abbr": "YSU",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
   {
    "team": "IU Indianapolis Jaguars",
    "abbr": "IUIN",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
   {
    "team": "Wright State Raiders",
    "abbr": "WRST",
-   "w": 1,
+   "w": 2,
    "l": 1,
    "me": true
+  },
+  {
+   "team": "Northern Kentucky Norse",
+   "abbr": "NKU",
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Youngstown State Penguins",
+   "abbr": "YSU",
+   "w": 2,
+   "l": 1,
+   "me": false
   },
   {
    "team": "Cleveland State Vikings",
    "abbr": "CLE",
    "w": 1,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Green Bay Phoenix",
    "abbr": "GB",
    "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Detroit Mercy Titans",
-   "abbr": "DETM",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Purdue Fort Wayne Mastodons",
-   "abbr": "PFW",
-   "w": 0,
    "l": 2,
    "me": false
   },
   {
    "team": "Robert Morris Colonials",
    "abbr": "RMU",
-   "w": 0,
+   "w": 1,
    "l": 2,
    "me": false
   },
   {
    "team": "Milwaukee Panthers",
    "abbr": "MILW",
-   "w": 0,
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Detroit Mercy Titans",
+   "abbr": "DETM",
+   "w": 1,
    "l": 2,
    "me": false
   },
   {
    "team": "Oakland Golden Grizzlies",
    "abbr": "OAK",
-   "w": 0,
+   "w": 1,
    "l": 2,
+   "me": false
+  },
+  {
+   "team": "Purdue Fort Wayne Mastodons",
+   "abbr": "PFW",
+   "w": 0,
+   "l": 3,
    "me": false
   }
  ],
@@ -406,9 +406,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-31T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "100-66"
   },
   {
    "wk": "16",
@@ -418,7 +417,8 @@
    "labelSpoken": "Game 16",
    "date": "Sun, Jan 3",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-03T19:00:00Z"
+   "startISO": "2027-01-03T19:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -568,19 +568,19 @@
   }
  ],
  "scouting": {
-  "title": "Cleveland State Vikings",
+  "title": "Purdue Fort Wayne Mastodons",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 7:00 PM ET · Wolstein Center"
+    "Sun, Jan 3 · 2:00 PM ET · Nutter Center"
    ],
    [
     "Record",
-    "6-7 · T-5th in Horizon (1-1 conference)"
+    "7-8 · 12th in Horizon (0-3 conference)"
    ],
    [
     "Last game",
-    "L 49-92 at Pittsburgh"
+    "L 59-65 vs. Robert Morris"
    ],
    [
     "Streak",
@@ -588,11 +588,11 @@
    ],
    [
     "Offense",
-    "72.2 points per game (281st of 365)"
+    "72.5 points per game (275th of 365)"
    ],
    [
     "Defense",
-    "78.8 points allowed per game (311th of 365)"
+    "71.1 points allowed per game (159th of 365)"
    ]
   ],
   "keys": [],
@@ -605,29 +605,29 @@
  },
  "teamStats": [
   {
-   "v": "83.1",
+   "v": "84.2",
    "k": "Points per game",
-   "rank": 78,
+   "rank": 58,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1163 points in 14 games"
+   "d": "1263 points in 15 games"
   },
   {
-   "v": "70.1",
+   "v": "69.8",
    "k": "Points allowed per game",
-   "rank": 134,
+   "rank": 126,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "981 allowed"
+   "d": "1047 allowed"
   },
   {
-   "v": "+182",
+   "v": "+216",
    "k": "Point differential",
-   "rank": 75,
+   "rank": 52,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

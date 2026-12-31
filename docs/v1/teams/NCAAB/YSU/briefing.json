@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T22:26:57Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
+ "updated": "2026-12-31T03:02:12Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
  "team": {
   "abbr": "YSU",
   "name": "Youngstown State Penguins",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-6",
- "divisionPlace": "T-1st in Horizon (2-0 conference)",
- "streak": "W2",
+ "record": "8-7",
+ "divisionPlace": "T-3rd in Horizon (2-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Northern Illinois",
-  "opponentRecord": "9-5",
-  "home": true,
-  "kickoffISO": "2026-12-30T23:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Beeghly Center",
+  "week": "Game 16",
+  "opponent": "IU Indianapolis",
+  "opponentRecord": "9-6",
+  "home": false,
+  "kickoffISO": "2027-01-03T20:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "3:00 PM ET",
+  "venue": "James T. Morris Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 104-71 vs. Bethany (WV)",
-     "body": "Youngstown State beat Bethany (WV) 104-71 at home (Sun, Dec 20). That puts them at 8-6, T-1st in Horizon (2-0 conference).",
+     "tag": "new",
+     "title": "Lost 77-74 vs. Northern Illinois",
+     "body": "Youngstown State lost to Northern Illinois 77-74 at home (Wed, Dec 30). That puts them at 8-7, T-3rd in Horizon (2-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Northern Illinois",
-     "body": "Game 15: vs. Northern Illinois (9-5), Wed, Dec 30 at 6:00 PM ET, Beeghly Center.",
+     "title": "Up next: at IU Indianapolis",
+     "body": "Game 16: at IU Indianapolis (9-6), Sun, Jan 3 at 3:00 PM ET, James T. Morris Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Penguins Come Up Short to Huskies 77-74 in HL Battle on Wednesday",
+     "body": "The Youngstown State men's basketball team suffered a 77-74 setback to Northern Illinois in Horizon League action on Wednesday evening inside Zidian Family Arena at Beeghly Center.",
+     "sources": [
+      {
+       "name": "Youngstown State athletics",
+       "url": "https://ysusports.com/news/2026/12/30/mens-basketball-penguins-come-up-short-to-huskies-77-74-in-hl-battle-on-wednesday"
+      }
+     ],
+     "image": "https://ysusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/aekins-mbb-niu-recap-123026.jpg",
+     "published": "2026-12-31T01:25:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://ysusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/niu-espn2-release.jpg",
      "published": "2026-12-16T15:02:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men’s Basketball Falls to Ole Miss",
-     "body": "The Youngstown State men's basketball team made 11 3-pointers and four players scored in double figures but suffered a 94-64 set back to No. 20 Ole Miss on Tuesday evening at the Sandra and John Black Pavilion at Ole Miss.",
-     "sources": [
-      {
-       "name": "Youngstown State athletics",
-       "url": "https://ysusports.com/news/2026/12/15/mens-basketball-mens-basketball-falls-to-ole-miss"
-      }
-     ],
-     "image": "https://ysusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/aekins-OM-recap_Nnh0U.jpg",
-     "published": "2026-12-16T03:24:00Z"
     }
    ]
   }
@@ -176,85 +176,85 @@
   {
    "team": "Northern Illinois Huskies",
    "abbr": "NIU",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
-  },
-  {
-   "team": "Northern Kentucky Norse",
-   "abbr": "NKU",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Youngstown State Penguins",
-   "abbr": "YSU",
-   "w": 2,
-   "l": 0,
-   "me": true
   },
   {
    "team": "IU Indianapolis Jaguars",
    "abbr": "IUIN",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
   {
    "team": "Wright State Raiders",
    "abbr": "WRST",
-   "w": 1,
+   "w": 2,
    "l": 1,
    "me": false
+  },
+  {
+   "team": "Northern Kentucky Norse",
+   "abbr": "NKU",
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Youngstown State Penguins",
+   "abbr": "YSU",
+   "w": 2,
+   "l": 1,
+   "me": true
   },
   {
    "team": "Cleveland State Vikings",
    "abbr": "CLE",
    "w": 1,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Green Bay Phoenix",
    "abbr": "GB",
    "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Detroit Mercy Titans",
-   "abbr": "DETM",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Purdue Fort Wayne Mastodons",
-   "abbr": "PFW",
-   "w": 0,
    "l": 2,
    "me": false
   },
   {
    "team": "Robert Morris Colonials",
    "abbr": "RMU",
-   "w": 0,
+   "w": 1,
    "l": 2,
    "me": false
   },
   {
    "team": "Milwaukee Panthers",
    "abbr": "MILW",
-   "w": 0,
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Detroit Mercy Titans",
+   "abbr": "DETM",
+   "w": 1,
    "l": 2,
    "me": false
   },
   {
    "team": "Oakland Golden Grizzlies",
    "abbr": "OAK",
-   "w": 0,
+   "w": 1,
    "l": 2,
+   "me": false
+  },
+  {
+   "team": "Purdue Fort Wayne Mastodons",
+   "abbr": "PFW",
+   "w": 0,
+   "l": 3,
    "me": false
   }
  ],
@@ -406,9 +406,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "6:00 PM ET",
-   "startISO": "2026-12-30T23:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "74-77"
   },
   {
    "wk": "16",
@@ -418,7 +417,8 @@
    "labelSpoken": "Game 16",
    "date": "Sun, Jan 3",
    "time": "3:00 PM ET",
-   "startISO": "2027-01-03T20:00:00Z"
+   "startISO": "2027-01-03T20:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -580,31 +580,31 @@
   }
  ],
  "scouting": {
-  "title": "Northern Illinois Huskies",
+  "title": "IU Indianapolis Jaguars",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 6:00 PM ET · Beeghly Center"
+    "Sun, Jan 3 · 3:00 PM ET · James T. Morris Arena"
    ],
    [
     "Record",
-    "9-5 · T-1st in Horizon (2-0 conference)"
+    "9-6 · T-1st in Horizon (3-0 conference)"
    ],
    [
     "Last game",
-    "L 60-91 at Arizona"
+    "W 79-78 at Northern Kentucky"
    ],
    [
     "Streak",
-    "L1"
+    "W3"
    ],
    [
     "Offense",
-    "74.3 points per game (242nd of 365)"
+    "82.7 points per game (81st of 365)"
    ],
    [
     "Defense",
-    "71.1 points allowed per game (159th of 365)"
+    "77.1 points allowed per game (284th of 365)"
    ]
   ],
   "keys": [],
@@ -617,29 +617,29 @@
  },
  "teamStats": [
   {
-   "v": "78.3",
+   "v": "78.0",
    "k": "Points per game",
-   "rank": 161,
+   "rank": 168,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "1096 points in 14 games"
+   "d": "1170 points in 15 games"
   },
   {
-   "v": "75.1",
+   "v": "75.3",
    "k": "Points allowed per game",
-   "rank": 253,
+   "rank": 251,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "1052 allowed"
+   "d": "1129 allowed"
   },
   {
-   "v": "+44",
+   "v": "+41",
    "k": "Point differential",
-   "rank": 216,
+   "rank": 217,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

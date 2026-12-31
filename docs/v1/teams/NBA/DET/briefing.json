@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T22:26:57Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
+ "updated": "2026-12-31T03:02:12Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
  "team": {
   "abbr": "DET",
   "name": "Detroit Pistons",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "19-13",
- "divisionPlace": "T-4th in the Eastern Conference",
- "streak": "W2",
+ "record": "20-13",
+ "divisionPlace": "T-3rd in the Eastern Conference",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 33",
-  "opponent": "Pelicans",
-  "opponentRecord": "8-26",
+  "week": "Game 34",
+  "opponent": "Magic",
+  "opponentRecord": "17-15",
   "home": true,
-  "kickoffISO": "2026-12-31T00:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2027-01-02T00:30:00Z",
+  "dateLabel": "Fri, Jan 1",
+  "timeLabel": "7:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 104-97 vs. Trail Blazers",
-     "body": "The Pistons beat the Trail Blazers 104-97 at home (Sun, Dec 27). They are 19-13, T-4th in the Eastern Conference.",
+     "tag": "new",
+     "title": "Won 115-97 vs. Pelicans",
+     "body": "The Pistons beat the Pelicans 115-97 at home (Wed, Dec 30). They are 20-13, T-3rd in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Pelicans",
-     "body": "Game 33: vs. the Pelicans (8-26), Wed, Dec 30 at 7:00 PM ET.",
+     "title": "Up next: vs. Magic",
+     "body": "Game 34: vs. the Magic (17-15), Fri, Jan 1 at 7:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -128,6 +128,13 @@
    "me": false
   },
   {
+   "team": "Detroit Pistons",
+   "abbr": "DET",
+   "w": 20,
+   "l": 13,
+   "me": true
+  },
+  {
    "team": "Miami Heat",
    "abbr": "MIA",
    "w": 20,
@@ -140,13 +147,6 @@
    "w": 19,
    "l": 13,
    "me": false
-  },
-  {
-   "team": "Detroit Pistons",
-   "abbr": "DET",
-   "w": 19,
-   "l": 13,
-   "me": true
   },
   {
    "team": "Orlando Magic",
@@ -547,9 +547,8 @@
    "label": "Gm 33",
    "labelSpoken": "Game 33",
    "date": "Wed, Dec 30",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-31T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "115-97"
   },
   {
    "wk": "34",
@@ -559,7 +558,8 @@
    "labelSpoken": "Game 34",
    "date": "Fri, Jan 1",
    "time": "7:30 PM ET",
-   "startISO": "2027-01-02T00:30:00Z"
+   "startISO": "2027-01-02T00:30:00Z",
+   "next": true
   },
   {
    "wk": "35",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "New Orleans Pelicans",
+  "title": "Orlando Magic",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 7:00 PM ET"
+    "Fri, Jan 1 · 7:30 PM ET"
    ],
    [
     "Record",
-    "8-26 · 13th in the Western Conference"
+    "17-15 · 6th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 95-108 at Raptors"
+    "L 79-102 at Hornets"
    ],
    [
     "Streak",
-    "L8"
+    "L1"
    ],
    [
     "Offense",
-    "111.8 points per game (18th of 30)"
+    "108.2 points per game (28th of 30)"
    ],
    [
     "Defense",
-    "118.1 points allowed per game (27th of 30)"
+    "107.7 points allowed per game (5th of 30)"
    ]
   ],
   "keys": [],
@@ -1080,27 +1080,27 @@
  },
  "teamStats": [
   {
-   "v": "111.2",
+   "v": "111.3",
    "k": "Points per game",
    "rank": 21,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3557 points in 32 games"
+   "d": "3672 points in 33 games"
   },
   {
-   "v": "107.9",
+   "v": "107.6",
    "k": "Points allowed per game",
-   "rank": 5,
+   "rank": 4,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3453 allowed"
+   "d": "3550 allowed"
   },
   {
-   "v": "+104",
+   "v": "+122",
    "k": "Point differential",
-   "rank": 8,
+   "rank": 7,
    "of": 30,
    "tie": false,
    "lowIsGood": false

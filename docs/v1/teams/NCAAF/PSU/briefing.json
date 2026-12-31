@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T22:26:57Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
+ "updated": "2026-12-31T03:02:12Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
  "team": {
   "abbr": "PSU",
   "name": "Penn State Nittany Lions",
@@ -10,39 +10,18 @@
   "league": "NCAAF"
  },
  "season": "2026",
- "record": "7-5",
+ "record": "8-5",
  "divisionPlace": "T-9th in Big Ten (4-5 conference)",
- "streak": "W1",
- "nextGame": {
-  "week": "Liberty Mutual Music City Bowl",
-  "opponent": "No. 24 Kentucky",
-  "opponentRecord": "8-4",
-  "home": false,
-  "kickoffISO": "2026-12-30T20:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "3:00 PM ET",
-  "venue": "Nissan Stadium",
-  "note": "Neutral site"
- },
+ "streak": "W2",
+ "nextGame": null,
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 27-26 at Maryland",
-     "body": "Penn State beat Maryland 27-26 on the road (Sat, Nov 28). That puts them at 7-5, T-9th in Big Ten (4-5 conference).",
-     "sources": [
-      {
-       "name": "CollegeFootballData.com",
-       "url": "https://collegefootballdata.com"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "Up next: vs. Kentucky",
-     "body": "Liberty Mutual Music City Bowl: vs. No. 24 Kentucky (8-4), Wed, Dec 30 at 3:00 PM ET, Nissan Stadium.",
+     "tag": "new",
+     "title": "Won 27-20 vs. Kentucky",
+     "body": "Penn State beat No. 24 Kentucky 27-20 on a neutral site (Wed, Dec 30). That puts them at 8-5, T-9th in Big Ten (4-5 conference).",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -120,18 +99,18 @@
    "me": false
   },
   {
-   "team": "Nebraska Cornhuskers",
-   "abbr": "NEB",
-   "w": 4,
-   "l": 5,
-   "me": false
-  },
-  {
    "team": "Penn State Nittany Lions",
    "abbr": "PSU",
    "w": 4,
    "l": 5,
    "me": true
+  },
+  {
+   "team": "Nebraska Cornhuskers",
+   "abbr": "NEB",
+   "w": 4,
+   "l": 5,
+   "me": false
   },
   {
    "team": "Illinois Fighting Illini",
@@ -311,60 +290,20 @@
    "label": "Bowl",
    "labelSpoken": "Liberty Mutual Music City Bowl",
    "date": "Wed, Dec 30",
-   "time": "3:00 PM ET",
-   "startISO": "2026-12-30T20:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "27-20"
   }
  ],
- "scouting": {
-  "title": "Kentucky Wildcats",
-  "facts": [
-   [
-    "Game",
-    "Wed, Dec 30 · 3:00 PM ET · Nissan Stadium"
-   ],
-   [
-    "Record",
-    "8-4 · T-6th in SEC (5-4 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 24 in the Playoff Committee Rankings"
-   ],
-   [
-    "Last game",
-    "W 24-21 vs. Louisville"
-   ],
-   [
-    "Streak",
-    "W1"
-   ],
-   [
-    "Offense",
-    "26.8 points per game (79th of 138)"
-   ],
-   [
-    "Defense",
-    "25.2 points allowed per game (74th of 138)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeFootballData.com",
-    "url": "https://collegefootballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "29.4",
+   "v": "29.2",
    "k": "Points per game",
-   "rank": 49,
+   "rank": 53,
    "of": 138,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "353 points in 12 games"
+   "d": "380 points in 13 games"
   },
   {
    "v": "19.9",
@@ -373,14 +312,14 @@
    "of": 138,
    "tie": false,
    "lowIsGood": true,
-   "d": "239 allowed"
+   "d": "259 allowed"
   },
   {
-   "v": "+114",
+   "v": "+121",
    "k": "Point differential",
-   "rank": 40,
+   "rank": 36,
    "of": 138,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

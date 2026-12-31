@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T22:26:57Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
+ "updated": "2026-12-31T03:02:12Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
  "team": {
   "abbr": "UAB",
   "name": "UAB Blazers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-7",
- "divisionPlace": "T-2nd in American (0-0 conference)",
- "streak": "W1",
+ "record": "7-8",
+ "divisionPlace": "T-3rd in American (0-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Tulane",
-  "opponentRecord": "7-7",
+  "week": "Game 16",
+  "opponent": "East Carolina",
+  "opponentRecord": "5-8",
   "home": true,
-  "kickoffISO": "2026-12-31T00:30:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "7:30 PM ET",
+  "kickoffISO": "2027-01-02T21:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "4:00 PM ET",
   "venue": "Bartow Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 65-55 vs. UNC Asheville",
-     "body": "UAB beat UNC Asheville 65-55 at home (Mon, Dec 21). That puts them at 7-7, T-2nd in American (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 81-80 vs. Tulane",
+     "body": "UAB lost to Tulane 81-80 at home (Wed, Dec 30). That puts them at 7-8, T-3rd in American (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Tulane",
-     "body": "Game 15: vs. Tulane (7-7), Wed, Dec 30 at 7:30 PM ET, Bartow Arena.",
+     "title": "Up next: vs. East Carolina",
+     "body": "Game 16: vs. East Carolina (5-8), Sat, Jan 2 at 4:00 PM ET, Bartow Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -181,6 +181,13 @@
    "me": false
   },
   {
+   "team": "Tulane Green Wave",
+   "abbr": "TULN",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Charlotte 49ers",
    "abbr": "CLT",
    "w": 0,
@@ -237,17 +244,10 @@
    "me": false
   },
   {
-   "team": "Tulane Green Wave",
-   "abbr": "TULN",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "UAB Blazers",
    "abbr": "UAB",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": true
   },
   {
@@ -413,9 +413,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "7:30 PM ET",
-   "startISO": "2026-12-31T00:30:00Z",
-   "next": true
+   "result": "L",
+   "score": "80-81"
   },
   {
    "wk": "16",
@@ -425,7 +424,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "4:00 PM ET",
-   "startISO": "2027-01-02T21:00:00Z"
+   "startISO": "2027-01-02T21:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -565,31 +565,31 @@
   }
  ],
  "scouting": {
-  "title": "Tulane Green Wave",
+  "title": "East Carolina Pirates",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 7:30 PM ET · Bartow Arena"
+    "Sat, Jan 2 · 4:00 PM ET · Bartow Arena"
    ],
    [
     "Record",
-    "7-7 · T-2nd in American (0-0 conference)"
+    "5-8 · T-3rd in American (0-0 conference)"
    ],
    [
     "Last game",
-    "L 88-93 vs. Western Kentucky"
+    "L 80-89 vs. Campbell"
    ],
    [
     "Streak",
-    "L1"
+    "L3"
    ],
    [
     "Offense",
-    "76.5 points per game (196th of 365)"
+    "75.2 points per game (224th of 365)"
    ],
    [
     "Defense",
-    "73.4 points allowed per game (213th of 365)"
+    "73.9 points allowed per game (227th of 365)"
    ]
   ],
   "keys": [],
@@ -602,29 +602,29 @@
  },
  "teamStats": [
   {
-   "v": "77.2",
+   "v": "77.4",
    "k": "Points per game",
-   "rank": 184,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "1081 points in 14 games"
-  },
-  {
-   "v": "75.1",
-   "k": "Points allowed per game",
-   "rank": 251,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "1051 allowed"
-  },
-  {
-   "v": "+30",
-   "k": "Point differential",
-   "rank": 230,
+   "rank": 179,
    "of": 365,
    "tie": false,
+   "lowIsGood": false,
+   "d": "1161 points in 15 games"
+  },
+  {
+   "v": "75.5",
+   "k": "Points allowed per game",
+   "rank": 255,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "1132 allowed"
+  },
+  {
+   "v": "+29",
+   "k": "Point differential",
+   "rank": 228,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

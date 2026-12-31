@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T22:26:57Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
+ "updated": "2026-12-31T03:02:12Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
  "team": {
   "abbr": "PUR",
   "name": "Purdue Boilermakers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-6",
- "divisionPlace": "T-6th in Big Ten (1-1 conference)",
- "streak": "W4",
+ "record": "9-6",
+ "divisionPlace": "T-5th in Big Ten (2-1 conference)",
+ "streak": "W5",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "No. 15 USC",
-  "opponentRecord": "13-1",
+  "week": "Game 16",
+  "opponent": "Rutgers",
+  "opponentRecord": "9-4",
   "home": true,
-  "kickoffISO": "2026-12-30T23:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "6:00 PM ET",
+  "kickoffISO": "2027-01-02T17:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "12:00 PM ET",
   "venue": "Mackey Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 108-70 vs. California Baptist",
-     "body": "Purdue beat California Baptist 108-70 at home (Mon, Dec 21). That puts them at 8-6, T-6th in Big Ten (1-1 conference).",
+     "tag": "new",
+     "title": "Won 81-76 vs. USC",
+     "body": "Purdue beat No. 15 USC 81-76 at home (Wed, Dec 30). That puts them at 9-6, T-5th in Big Ten (2-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. USC",
-     "body": "Game 15: vs. No. 15 USC (13-1), Wed, Dec 30 at 6:00 PM ET, Mackey Arena.",
+     "title": "Up next: vs. Rutgers",
+     "body": "Game 16: vs. Rutgers (9-4), Sat, Jan 2 at 12:00 PM ET, Mackey Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -132,13 +132,6 @@
    "me": false
   },
   {
-   "team": "USC Trojans",
-   "abbr": "USC",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Michigan State Spartans",
    "abbr": "MSU",
    "w": 2,
@@ -150,6 +143,27 @@
    "abbr": "ILL",
    "w": 2,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "USC Trojans",
+   "abbr": "USC",
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Purdue Boilermakers",
+   "abbr": "PUR",
+   "w": 2,
+   "l": 1,
+   "me": true
+  },
+  {
+   "team": "Ohio State Buckeyes",
+   "abbr": "OSU",
+   "w": 2,
+   "l": 1,
    "me": false
   },
   {
@@ -188,20 +202,6 @@
    "me": false
   },
   {
-   "team": "Purdue Boilermakers",
-   "abbr": "PUR",
-   "w": 1,
-   "l": 1,
-   "me": true
-  },
-  {
-   "team": "Ohio State Buckeyes",
-   "abbr": "OSU",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Maryland Terrapins",
    "abbr": "MD",
    "w": 1,
@@ -223,17 +223,17 @@
    "me": false
   },
   {
-   "team": "Oregon Ducks",
-   "abbr": "ORE",
+   "team": "Washington Huskies",
+   "abbr": "WASH",
    "w": 0,
    "l": 2,
    "me": false
   },
   {
-   "team": "Washington Huskies",
-   "abbr": "WASH",
+   "team": "Oregon Ducks",
+   "abbr": "ORE",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
@@ -392,9 +392,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "6:00 PM ET",
-   "startISO": "2026-12-30T23:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "81-76"
   },
   {
    "wk": "16",
@@ -404,7 +403,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "12:00 PM ET",
-   "startISO": "2027-01-02T17:00:00Z"
+   "startISO": "2027-01-02T17:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -566,35 +566,31 @@
   }
  ],
  "scouting": {
-  "title": "USC Trojans",
+  "title": "Rutgers Scarlet Knights",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 6:00 PM ET · Mackey Arena"
+    "Sat, Jan 2 · 12:00 PM ET · Mackey Arena"
    ],
    [
     "Record",
-    "13-1 · T-1st in Big Ten (2-0 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 15 in the AP Top 25"
+    "9-4 · T-8th in Big Ten (1-1 conference)"
    ],
    [
     "Last game",
-    "W 82-62 vs. Western Michigan"
+    "W 104-51 vs. Delaware State"
    ],
    [
     "Streak",
-    "W6"
+    "W3"
    ],
    [
     "Offense",
-    "84.4 points per game (56th of 365)"
+    "84.9 points per game (53rd of 365)"
    ],
    [
     "Defense",
-    "64.1 points allowed per game (31st of 365)"
+    "68.9 points allowed per game (103rd of 365)"
    ]
   ],
   "keys": [],
@@ -607,29 +603,29 @@
  },
  "teamStats": [
   {
-   "v": "76.1",
+   "v": "76.5",
    "k": "Points per game",
-   "rank": 202,
+   "rank": 200,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1066 points in 14 games"
+   "d": "1147 points in 15 games"
   },
   {
-   "v": "67.5",
+   "v": "68.1",
    "k": "Points allowed per game",
-   "rank": 79,
+   "rank": 87,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "945 allowed"
+   "d": "1021 allowed"
   },
   {
-   "v": "+121",
+   "v": "+126",
    "k": "Point differential",
-   "rank": 133,
+   "rank": 131,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

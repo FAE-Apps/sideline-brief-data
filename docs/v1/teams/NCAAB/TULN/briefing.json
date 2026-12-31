@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T22:26:57Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
+ "updated": "2026-12-31T03:02:12Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
  "team": {
   "abbr": "TULN",
   "name": "Tulane Green Wave",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-7",
- "divisionPlace": "T-2nd in American (0-0 conference)",
- "streak": "L1",
+ "record": "8-7",
+ "divisionPlace": "T-1st in American (1-0 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "UAB",
-  "opponentRecord": "7-7",
-  "home": false,
-  "kickoffISO": "2026-12-31T00:30:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "7:30 PM ET",
-  "venue": "Bartow Arena",
+  "week": "Game 16",
+  "opponent": "Rice",
+  "opponentRecord": "10-5",
+  "home": true,
+  "kickoffISO": "2027-01-03T22:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Devlin Fieldhouse",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 93-88 vs. Western Kentucky",
-     "body": "Tulane lost to Western Kentucky 93-88 on a neutral site (Tue, Dec 22). That puts them at 7-7, T-2nd in American (0-0 conference).",
+     "tag": "new",
+     "title": "Won 81-80 at UAB",
+     "body": "Tulane beat UAB 81-80 on the road (Wed, Dec 30). That puts them at 8-7, T-1st in American (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at UAB",
-     "body": "Game 15: at UAB (7-7), Wed, Dec 30 at 7:30 PM ET, Bartow Arena.",
+     "title": "Up next: vs. Rice",
+     "body": "Game 16: vs. Rice (10-5), Sun, Jan 3 at 5:00 PM ET, Devlin Fieldhouse.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -181,6 +181,13 @@
    "me": false
   },
   {
+   "team": "Tulane Green Wave",
+   "abbr": "TULN",
+   "w": 1,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "Charlotte 49ers",
    "abbr": "CLT",
    "w": 0,
@@ -237,17 +244,10 @@
    "me": false
   },
   {
-   "team": "Tulane Green Wave",
-   "abbr": "TULN",
-   "w": 0,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "UAB Blazers",
    "abbr": "UAB",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -413,9 +413,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "7:30 PM ET",
-   "startISO": "2026-12-31T00:30:00Z",
-   "next": true
+   "result": "W",
+   "score": "81-80"
   },
   {
    "wk": "16",
@@ -425,7 +424,8 @@
    "labelSpoken": "Game 16",
    "date": "Sun, Jan 3",
    "time": "5:00 PM ET",
-   "startISO": "2027-01-03T22:00:00Z"
+   "startISO": "2027-01-03T22:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -565,19 +565,19 @@
   }
  ],
  "scouting": {
-  "title": "UAB Blazers",
+  "title": "Rice Owls",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 7:30 PM ET · Bartow Arena"
+    "Sun, Jan 3 · 5:00 PM ET · Devlin Fieldhouse"
    ],
    [
     "Record",
-    "7-7 · T-2nd in American (0-0 conference)"
+    "10-5 · T-1st in American (1-0 conference)"
    ],
    [
     "Last game",
-    "W 65-55 vs. UNC Asheville"
+    "W 60-59 vs. Temple"
    ],
    [
     "Streak",
@@ -585,11 +585,11 @@
    ],
    [
     "Offense",
-    "77.2 points per game (184th of 365)"
+    "81.1 points per game (116th of 365)"
    ],
    [
     "Defense",
-    "75.1 points allowed per game (251st of 365)"
+    "75.3 points allowed per game (251st of 365)"
    ]
   ],
   "keys": [],
@@ -602,27 +602,27 @@
  },
  "teamStats": [
   {
-   "v": "76.5",
+   "v": "76.8",
    "k": "Points per game",
-   "rank": 196,
+   "rank": 193,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1071 points in 14 games"
+   "d": "1152 points in 15 games"
   },
   {
-   "v": "73.4",
+   "v": "73.9",
    "k": "Points allowed per game",
-   "rank": 213,
+   "rank": 224,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "1028 allowed"
+   "d": "1108 allowed"
   },
   {
-   "v": "+43",
+   "v": "+44",
    "k": "Point differential",
-   "rank": 217,
+   "rank": 216,
    "of": 365,
    "tie": false,
    "lowIsGood": false

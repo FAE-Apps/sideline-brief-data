@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T22:26:57Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
+ "updated": "2026-12-31T03:02:12Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
  "team": {
   "abbr": "MILW",
   "name": "Milwaukee Panthers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "2-12",
- "divisionPlace": "T-9th in Horizon (0-2 conference)",
- "streak": "L10",
+ "record": "3-12",
+ "divisionPlace": "T-6th in Horizon (1-2 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Detroit Mercy",
-  "opponentRecord": "2-9",
+  "week": "Game 16",
+  "opponent": "Oakland",
+  "opponentRecord": "2-13",
   "home": false,
-  "kickoffISO": "2026-12-31T00:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Calihan Hall",
+  "kickoffISO": "2027-01-03T20:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "3:00 PM ET",
+  "venue": "OU Credit Union O'rena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 93-62 at Vanderbilt",
-     "body": "Milwaukee lost to No. 8 Vanderbilt 93-62 on the road (Mon, Dec 21). That puts them at 2-12, T-9th in Horizon (0-2 conference).",
+     "tag": "new",
+     "title": "Won 86-80 at Detroit Mercy",
+     "body": "Milwaukee beat Detroit Mercy 86-80 on the road (Wed, Dec 30). That puts them at 3-12, T-6th in Horizon (1-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Detroit Mercy",
-     "body": "Game 15: at Detroit Mercy (2-9), Wed, Dec 30 at 7:00 PM ET, Calihan Hall.",
+     "title": "Up next: at Oakland",
+     "body": "Game 16: at Oakland (2-13), Sun, Jan 3 at 3:00 PM ET, OU Credit Union O'rena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -176,35 +176,35 @@
   {
    "team": "Northern Illinois Huskies",
    "abbr": "NIU",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Northern Kentucky Norse",
-   "abbr": "NKU",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Youngstown State Penguins",
-   "abbr": "YSU",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
   {
    "team": "IU Indianapolis Jaguars",
    "abbr": "IUIN",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
   {
    "team": "Wright State Raiders",
    "abbr": "WRST",
-   "w": 1,
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Northern Kentucky Norse",
+   "abbr": "NKU",
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Youngstown State Penguins",
+   "abbr": "YSU",
+   "w": 2,
    "l": 1,
    "me": false
   },
@@ -212,49 +212,49 @@
    "team": "Cleveland State Vikings",
    "abbr": "CLE",
    "w": 1,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Green Bay Phoenix",
    "abbr": "GB",
    "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Detroit Mercy Titans",
-   "abbr": "DETM",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Purdue Fort Wayne Mastodons",
-   "abbr": "PFW",
-   "w": 0,
    "l": 2,
    "me": false
   },
   {
    "team": "Robert Morris Colonials",
    "abbr": "RMU",
-   "w": 0,
+   "w": 1,
    "l": 2,
    "me": false
   },
   {
    "team": "Milwaukee Panthers",
    "abbr": "MILW",
-   "w": 0,
+   "w": 1,
    "l": 2,
    "me": true
   },
   {
+   "team": "Detroit Mercy Titans",
+   "abbr": "DETM",
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Oakland Golden Grizzlies",
    "abbr": "OAK",
-   "w": 0,
+   "w": 1,
    "l": 2,
+   "me": false
+  },
+  {
+   "team": "Purdue Fort Wayne Mastodons",
+   "abbr": "PFW",
+   "w": 0,
+   "l": 3,
    "me": false
   }
  ],
@@ -406,9 +406,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-31T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "86-80"
   },
   {
    "wk": "16",
@@ -418,7 +417,8 @@
    "labelSpoken": "Game 16",
    "date": "Sun, Jan 3",
    "time": "3:00 PM ET",
-   "startISO": "2027-01-03T20:00:00Z"
+   "startISO": "2027-01-03T20:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -576,31 +576,31 @@
   }
  ],
  "scouting": {
-  "title": "Detroit Mercy Titans",
+  "title": "Oakland Golden Grizzlies",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 7:00 PM ET · Calihan Hall"
+    "Sun, Jan 3 · 3:00 PM ET · OU Credit Union O'rena"
    ],
    [
     "Record",
-    "2-9 · T-5th in Horizon (1-1 conference)"
+    "2-13 · T-6th in Horizon (1-2 conference)"
    ],
    [
     "Last game",
-    "L 74-106 at Michigan"
+    "W 72-57 vs. Green Bay"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "66.6 points per game (333rd of 365)"
+    "69.1 points per game (317th of 365)"
    ],
    [
     "Defense",
-    "85.2 points allowed per game (354th of 365)"
+    "87.4 points allowed per game (359th of 365)"
    ]
   ],
   "keys": [],
@@ -613,29 +613,29 @@
  },
  "teamStats": [
   {
-   "v": "71.5",
+   "v": "72.5",
    "k": "Points per game",
-   "rank": 294,
+   "rank": 276,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1001 points in 14 games"
+   "d": "1087 points in 15 games"
   },
   {
-   "v": "82.2",
+   "v": "82.1",
    "k": "Points allowed per game",
    "rank": 344,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1151 allowed"
+   "d": "1231 allowed"
   },
   {
-   "v": "-150",
+   "v": "-144",
    "k": "Point differential",
-   "rank": 340,
+   "rank": 337,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

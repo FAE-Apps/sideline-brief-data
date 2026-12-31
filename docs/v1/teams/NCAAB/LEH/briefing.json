@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T22:26:57Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
+ "updated": "2026-12-31T03:02:12Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
  "team": {
   "abbr": "LEH",
   "name": "Lehigh Mountain Hawks",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-7",
- "divisionPlace": "T-3rd in Patriot (0-0 conference)",
- "streak": "L2",
+ "record": "6-8",
+ "divisionPlace": "T-6th in Patriot (0-1 conference)",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "American University",
-  "opponentRecord": "7-7",
+  "week": "Game 15",
+  "opponent": "Boston University",
+  "opponentRecord": "10-4",
   "home": true,
-  "kickoffISO": "2026-12-30T21:30:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "4:30 PM ET",
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "2:00 PM ET",
   "venue": "Stabler Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 90-59 at Auburn",
-     "body": "Lehigh lost to Auburn 90-59 on the road (Tue, Dec 22). That puts them at 6-7, T-3rd in Patriot (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 78-68 vs. American University",
+     "body": "Lehigh lost to American University 78-68 at home (Wed, Dec 30). That puts them at 6-8, T-6th in Patriot (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. American University",
-     "body": "Game 14: vs. American University (7-7), Wed, Dec 30 at 4:30 PM ET, Stabler Arena.",
+     "title": "Up next: vs. Boston University",
+     "body": "Game 15: vs. Boston University (10-4), Sat, Jan 2 at 2:00 PM ET, Stabler Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Lehigh Drops Patriot League Opener to American 78-68",
+     "body": "Lehigh men's basketball kicked off the Patriot League portion of its schedule on Wednesday afternoon from Stabler Arena against the American University Eagles. A big second half run from the Eagles helped push American past Lehigh 78-68.",
+     "sources": [
+      {
+       "name": "Lehigh athletics",
+       "url": "https://lehighsports.com/news/2026/12/30/mens-basketball-lehigh-drops-patriot-league-opener-to-american-78-68"
+      }
+     ],
+     "image": "https://lehighsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/12.30_632.jpg",
+     "published": "2026-12-31T00:33:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://lehighsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/6-12.jpg",
      "published": "2026-12-04T19:43:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Lehigh Sets Stabler Arena Record, Rolls Past Penn State-Scranton 128-51",
-     "body": "Lehigh men's basketball returned to Stabler Arena on Wednesday evening after its Thanksgiving trip to California to host the Penn State-Scranton Nittany Lions. The Mountain Hawks broke the all-time Stabler Arena scoring record, defeating the Lions by a score of 128-51.",
-     "sources": [
-      {
-       "name": "Lehigh athletics",
-       "url": "https://lehighsports.com/news/2026/12/2/mens-basketball-lehigh-sets-stabler-arena-record-rolls-past-penn-state-scranton-128-51"
-      }
-     ],
-     "image": "https://lehighsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/12.2_229.jpg",
-     "published": "2026-12-03T03:02:00Z"
     }
    ]
   }
@@ -181,6 +181,27 @@
    "me": false
   },
   {
+   "team": "American University Eagles",
+   "abbr": "AMER",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Navy Midshipmen",
+   "abbr": "NAVY",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Colgate Raiders",
+   "abbr": "COLG",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Army Black Knights",
    "abbr": "ARMY",
    "w": 1,
@@ -188,45 +209,24 @@
    "me": false
   },
   {
-   "team": "American University Eagles",
-   "abbr": "AMER",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Navy Midshipmen",
-   "abbr": "NAVY",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Colgate Raiders",
-   "abbr": "COLG",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Lehigh Mountain Hawks",
    "abbr": "LEH",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": true
   },
   {
    "team": "Lafayette Leopards",
    "abbr": "LAF",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Bucknell Bison",
    "abbr": "BUCK",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -382,9 +382,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 30",
-   "time": "4:30 PM ET",
-   "startISO": "2026-12-30T21:30:00Z",
-   "next": true
+   "result": "L",
+   "score": "68-78"
   },
   {
    "wk": "15",
@@ -394,7 +393,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -550,31 +550,31 @@
   }
  ],
  "scouting": {
-  "title": "American University Eagles",
+  "title": "Boston University Terriers",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 4:30 PM ET · Stabler Arena"
+    "Sat, Jan 2 · 2:00 PM ET · Stabler Arena"
    ],
    [
     "Record",
-    "7-7 · T-3rd in Patriot (0-0 conference)"
+    "10-4 · T-1st in Patriot (1-0 conference)"
    ],
    [
     "Last game",
-    "L 57-73 at Pennsylvania"
+    "W 77-70 at Loyola Maryland"
    ],
    [
     "Streak",
-    "L1"
+    "W3"
    ],
    [
     "Offense",
-    "69.3 points per game (315th of 365)"
+    "75.8 points per game (212th of 365)"
    ],
    [
     "Defense",
-    "69.9 points allowed per game (131st of 365)"
+    "70.1 points allowed per game (135th of 365)"
    ]
   ],
   "keys": [],
@@ -587,27 +587,27 @@
  },
  "teamStats": [
   {
-   "v": "75.1",
+   "v": "74.6",
    "k": "Points per game",
-   "rank": 226,
+   "rank": 235,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "976 points in 13 games"
+   "d": "1044 points in 14 games"
   },
   {
-   "v": "72.5",
+   "v": "72.9",
    "k": "Points allowed per game",
-   "rank": 194,
+   "rank": 202,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "942 allowed"
+   "d": "1020 allowed"
   },
   {
-   "v": "+34",
+   "v": "+24",
    "k": "Point differential",
-   "rank": 225,
+   "rank": 234,
    "of": 365,
    "tie": true,
    "lowIsGood": false

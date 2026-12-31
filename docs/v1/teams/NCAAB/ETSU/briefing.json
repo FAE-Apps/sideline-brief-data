@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T22:26:57Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
+ "updated": "2026-12-31T03:02:12Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
  "team": {
   "abbr": "ETSU",
   "name": "East Tennessee State Buccaneers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-5",
- "divisionPlace": "T-1st in SoCon (3-0 conference)",
- "streak": "W3",
+ "record": "11-5",
+ "divisionPlace": "T-1st in SoCon (4-0 conference)",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Mercer",
-  "opponentRecord": "7-8",
+  "week": "Game 17",
+  "opponent": "Samford",
+  "opponentRecord": "9-6",
   "home": false,
-  "kickoffISO": "2026-12-30T23:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Hawkins Arena",
+  "kickoffISO": "2027-01-02T22:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "5:00 PM ET",
+  "venue": "Pete Hanna Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 86-84 vs. Furman",
-     "body": "East Tennessee State beat Furman 86-84 at home (Tue, Dec 22). That puts them at 10-5, T-1st in SoCon (3-0 conference).",
+     "tag": "new",
+     "title": "Won 82-80 at Mercer",
+     "body": "East Tennessee State beat Mercer 82-80 on the road (Wed, Dec 30). That puts them at 11-5, T-1st in SoCon (4-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Mercer",
-     "body": "Game 16: at Mercer (7-8), Wed, Dec 30 at 6:00 PM ET, Hawkins Arena.",
+     "title": "Up next: at Samford",
+     "body": "Game 17: at Samford (9-6), Sat, Jan 2 at 5:00 PM ET, Pete Hanna Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Bucs Rally Past Mercer, 82-80, to Remain Unbeaten in SoCon Play",
+     "body": "MACON, Ga. (Dec. 30, 2026) – Trailing by as many as 13 points, the ETSU men's basketball team rallied to defeat Mercer, 82-80, on Wednesday night, as Tyran Mason buried the game-winning basket with 0.4 seconds remaining to keep the Bucs unbeaten in Southern Conference (SoCon) play.",
+     "sources": [
+      {
+       "name": "East Tennessee State athletics",
+       "url": "https://etsubucs.com/news/2026/12/30/mens-basketball-bucs-rally-past-mercer-82-80-to-remain-unbeaten-in-socon-play.aspx"
+      }
+     ],
+     "image": "https://etsubucs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/Tyran_Mason_NCState.png",
+     "published": "2026-12-31T02:37:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://etsubucs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/Mason_Tyran_2627MBB_Game_121526_0866-2.jpg",
      "published": "2026-12-16T02:56:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men’s Basketball Closes Out Non-Conference Slate Against Northern Kentucky",
-     "body": "JOHNSON CITY, Tenn. (Dec. 14, 2026) – The ETSU men's basketball team closes out the non-conference portion of its schedule Tuesday night, hosting Northern Kentucky. Tip-off between the Buccaneers and Norse is set for 7 p.m. from Freedom Hall.",
-     "sources": [
-      {
-       "name": "East Tennessee State athletics",
-       "url": "https://etsubucs.com/news/2026/12/14/mens-basketball-closes-out-non-conference-slate-against-northern-kentucky.aspx"
-      }
-     ],
-     "image": "https://etsubucs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/5P5A6780.JPG",
-     "published": "2026-12-14T18:15:00Z"
     }
    ]
   }
@@ -176,16 +176,23 @@
   {
    "team": "Tennessee Tech Golden Eagles",
    "abbr": "TNTC",
-   "w": 3,
+   "w": 4,
    "l": 0,
    "me": false
   },
   {
    "team": "East Tennessee State Buccaneers",
    "abbr": "ETSU",
-   "w": 3,
+   "w": 4,
    "l": 0,
    "me": true
+  },
+  {
+   "team": "Furman Paladins",
+   "abbr": "FUR",
+   "w": 3,
+   "l": 1,
+   "me": false
   },
   {
    "team": "Western Carolina Catamounts",
@@ -195,24 +202,10 @@
    "me": false
   },
   {
-   "team": "Furman Paladins",
-   "abbr": "FUR",
-   "w": 2,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Mercer Bears",
    "abbr": "MER",
    "w": 2,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "VMI Keydets",
-   "abbr": "VMI",
-   "w": 1,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -223,10 +216,24 @@
    "me": false
   },
   {
+   "team": "VMI Keydets",
+   "abbr": "VMI",
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Wofford Terriers",
    "abbr": "WOF",
    "w": 1,
-   "l": 2,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "UNC Greensboro Spartans",
+   "abbr": "UNCG",
+   "w": 1,
+   "l": 3,
    "me": false
   },
   {
@@ -239,13 +246,6 @@
   {
    "team": "The Citadel Bulldogs",
    "abbr": "CIT",
-   "w": 0,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "UNC Greensboro Spartans",
-   "abbr": "UNCG",
    "w": 0,
    "l": 3,
    "me": false
@@ -409,9 +409,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Wed, Dec 30",
-   "time": "6:00 PM ET",
-   "startISO": "2026-12-30T23:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "82-80"
   },
   {
    "wk": "17",
@@ -421,7 +420,8 @@
    "labelSpoken": "Game 17",
    "date": "Sat, Jan 2",
    "time": "5:00 PM ET",
-   "startISO": "2027-01-02T22:00:00Z"
+   "startISO": "2027-01-02T22:00:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -555,31 +555,31 @@
   }
  ],
  "scouting": {
-  "title": "Mercer Bears",
+  "title": "Samford Bulldogs",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 6:00 PM ET · Hawkins Arena"
+    "Sat, Jan 2 · 5:00 PM ET · Pete Hanna Center"
    ],
    [
     "Record",
-    "7-8 · T-4th in SoCon (2-1 conference)"
+    "9-6 · T-6th in SoCon (1-2 conference)"
    ],
    [
     "Last game",
-    "L 86-95 at Tennessee Tech"
+    "W 108-79 vs. Covenant"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "79.3 points per game (146th of 365)"
+    "82.5 points per game (85th of 365)"
    ],
    [
     "Defense",
-    "80.7 points allowed per game (334th of 365)"
+    "76.3 points allowed per game (268th of 365)"
    ]
   ],
   "keys": [],
@@ -592,27 +592,27 @@
  },
  "teamStats": [
   {
-   "v": "77.5",
+   "v": "77.8",
    "k": "Points per game",
-   "rank": 175,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "1162 points in 15 games"
-  },
-  {
-   "v": "70.5",
-   "k": "Points allowed per game",
-   "rank": 142,
+   "rank": 171,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "1057 allowed"
+   "lowIsGood": false,
+   "d": "1244 points in 16 games"
   },
   {
-   "v": "+105",
-   "k": "Point differential",
+   "v": "71.1",
+   "k": "Points allowed per game",
    "rank": 155,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "1137 allowed"
+  },
+  {
+   "v": "+107",
+   "k": "Point differential",
+   "rank": 150,
    "of": 365,
    "tie": true,
    "lowIsGood": false

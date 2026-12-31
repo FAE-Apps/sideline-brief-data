@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T22:26:57Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
+ "updated": "2026-12-31T03:02:12Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
  "team": {
   "abbr": "DUKE",
   "name": "Duke Blue Devils",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "11-2",
- "divisionPlace": "T-6th in ACC (0-0 conference)",
- "streak": "W8",
+ "record": "12-2",
+ "divisionPlace": "T-1st in ACC (1-0 conference)",
+ "streak": "W9",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Georgia Tech",
-  "opponentRecord": "8-6",
-  "home": false,
-  "kickoffISO": "2026-12-31T00:30:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "7:30 PM ET",
-  "venue": "McCamish Pavilion",
+  "week": "Game 15",
+  "opponent": "California",
+  "opponentRecord": "11-4",
+  "home": true,
+  "kickoffISO": "2027-01-02T19:15:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "2:15 PM ET",
+  "venue": "Cameron Indoor Stadium",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 68-48 vs. Texas Tech",
-     "body": "Duke beat No. 16 Texas Tech 68-48 on a neutral site (Mon, Dec 21). That puts them at 11-2, T-6th in ACC (0-0 conference).",
+     "tag": "new",
+     "title": "Won 80-60 at Georgia Tech",
+     "body": "Duke beat Georgia Tech 80-60 on the road (Wed, Dec 30). That puts them at 12-2, T-1st in ACC (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Georgia Tech",
-     "body": "Game 14: at Georgia Tech (8-6), Wed, Dec 30 at 7:30 PM ET, McCamish Pavilion.",
+     "title": "Up next: vs. California",
+     "body": "Game 15: vs. California (11-4), Sat, Jan 2 at 2:15 PM ET, Cameron Indoor Stadium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 6 in the AP Top 25",
-     "body": "Duke is ranked No. 6 in the latest AP Top 25, at 11-2.",
+     "body": "Duke is ranked No. 6 in the latest AP Top 25, at 12-2.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -197,6 +197,13 @@
    "me": false
   },
   {
+   "team": "Duke Blue Devils",
+   "abbr": "DUKE",
+   "w": 1,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "Miami Hurricanes",
    "abbr": "MIA",
    "w": 1,
@@ -220,7 +227,7 @@
   {
    "team": "North Carolina Tar Heels",
    "abbr": "UNC",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": false
   },
@@ -234,20 +241,6 @@
   {
    "team": "SMU Mustangs",
    "abbr": "SMU",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Duke Blue Devils",
-   "abbr": "DUKE",
-   "w": 0,
-   "l": 0,
-   "me": true
-  },
-  {
-   "team": "California Golden Bears",
-   "abbr": "CAL",
    "w": 0,
    "l": 0,
    "me": false
@@ -271,6 +264,13 @@
    "abbr": "BC",
    "w": 0,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "California Golden Bears",
+   "abbr": "CAL",
+   "w": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -305,7 +305,7 @@
    "team": "Georgia Tech Yellow Jackets",
    "abbr": "GT",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -454,9 +454,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 30",
-   "time": "7:30 PM ET",
-   "startISO": "2026-12-31T00:30:00Z",
-   "next": true
+   "result": "W",
+   "score": "80-60"
   },
   {
    "wk": "15",
@@ -466,7 +465,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "2:15 PM ET",
-   "startISO": "2027-01-02T19:15:00Z"
+   "startISO": "2027-01-02T19:15:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -634,31 +634,31 @@
   }
  ],
  "scouting": {
-  "title": "Georgia Tech Yellow Jackets",
+  "title": "California Golden Bears",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 7:30 PM ET · McCamish Pavilion"
+    "Sat, Jan 2 · 2:15 PM ET · Cameron Indoor Stadium"
    ],
    [
     "Record",
-    "8-6 · T-6th in ACC (0-0 conference)"
+    "11-4 · T-7th in ACC (0-1 conference)"
    ],
    [
     "Last game",
-    "W 84-74 vs. Longwood"
+    "L 62-79 at North Carolina"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "81.4 points per game (113th of 365)"
+    "80.7 points per game (122nd of 365)"
    ],
    [
     "Defense",
-    "78.6 points allowed per game (309th of 365)"
+    "69.5 points allowed per game (117th of 365)"
    ]
   ],
   "keys": [],
@@ -671,29 +671,29 @@
  },
  "teamStats": [
   {
-   "v": "82.0",
+   "v": "81.9",
    "k": "Points per game",
-   "rank": 92,
+   "rank": 96,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "1066 points in 13 games"
+   "d": "1146 points in 14 games"
   },
   {
-   "v": "62.8",
+   "v": "62.6",
    "k": "Points allowed per game",
-   "rank": 18,
+   "rank": 17,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "817 allowed"
+   "d": "877 allowed"
   },
   {
-   "v": "+249",
+   "v": "+269",
    "k": "Point differential",
-   "rank": 34,
+   "rank": 23,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

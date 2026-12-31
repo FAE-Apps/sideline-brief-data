@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T22:26:57Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
+ "updated": "2026-12-31T03:02:12Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
  "team": {
   "abbr": "NKU",
   "name": "Northern Kentucky Norse",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-6",
- "divisionPlace": "T-1st in Horizon (2-0 conference)",
- "streak": "W1",
+ "record": "8-7",
+ "divisionPlace": "T-3rd in Horizon (2-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "IU Indianapolis",
-  "opponentRecord": "8-6",
+  "week": "Game 16",
+  "opponent": "Cleveland State",
+  "opponentRecord": "6-8",
   "home": true,
-  "kickoffISO": "2026-12-31T00:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2027-01-03T19:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "2:00 PM ET",
   "venue": "Truist Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 66-58 at Harvard",
-     "body": "Northern Kentucky beat Harvard 66-58 on the road (Sun, Dec 20). That puts them at 8-6, T-1st in Horizon (2-0 conference).",
+     "tag": "new",
+     "title": "Lost 79-78 vs. IU Indianapolis",
+     "body": "Northern Kentucky lost to IU Indianapolis 79-78 at home (Wed, Dec 30). That puts them at 8-7, T-3rd in Horizon (2-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. IU Indianapolis",
-     "body": "Game 15: vs. IU Indianapolis (8-6), Wed, Dec 30 at 7:00 PM ET, Truist Arena.",
+     "title": "Up next: vs. Cleveland State",
+     "body": "Game 16: vs. Cleveland State (6-8), Sun, Jan 3 at 2:00 PM ET, Truist Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -176,35 +176,35 @@
   {
    "team": "Northern Illinois Huskies",
    "abbr": "NIU",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Northern Kentucky Norse",
-   "abbr": "NKU",
-   "w": 2,
-   "l": 0,
-   "me": true
-  },
-  {
-   "team": "Youngstown State Penguins",
-   "abbr": "YSU",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
   {
    "team": "IU Indianapolis Jaguars",
    "abbr": "IUIN",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
   {
    "team": "Wright State Raiders",
    "abbr": "WRST",
-   "w": 1,
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Northern Kentucky Norse",
+   "abbr": "NKU",
+   "w": 2,
+   "l": 1,
+   "me": true
+  },
+  {
+   "team": "Youngstown State Penguins",
+   "abbr": "YSU",
+   "w": 2,
    "l": 1,
    "me": false
   },
@@ -212,49 +212,49 @@
    "team": "Cleveland State Vikings",
    "abbr": "CLE",
    "w": 1,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Green Bay Phoenix",
    "abbr": "GB",
    "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Detroit Mercy Titans",
-   "abbr": "DETM",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Purdue Fort Wayne Mastodons",
-   "abbr": "PFW",
-   "w": 0,
    "l": 2,
    "me": false
   },
   {
    "team": "Robert Morris Colonials",
    "abbr": "RMU",
-   "w": 0,
+   "w": 1,
    "l": 2,
    "me": false
   },
   {
    "team": "Milwaukee Panthers",
    "abbr": "MILW",
-   "w": 0,
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Detroit Mercy Titans",
+   "abbr": "DETM",
+   "w": 1,
    "l": 2,
    "me": false
   },
   {
    "team": "Oakland Golden Grizzlies",
    "abbr": "OAK",
-   "w": 0,
+   "w": 1,
    "l": 2,
+   "me": false
+  },
+  {
+   "team": "Purdue Fort Wayne Mastodons",
+   "abbr": "PFW",
+   "w": 0,
+   "l": 3,
    "me": false
   }
  ],
@@ -406,9 +406,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-31T00:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "78-79"
   },
   {
    "wk": "16",
@@ -418,7 +417,8 @@
    "labelSpoken": "Game 16",
    "date": "Sun, Jan 3",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-03T19:00:00Z"
+   "startISO": "2027-01-03T19:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -576,31 +576,31 @@
   }
  ],
  "scouting": {
-  "title": "IU Indianapolis Jaguars",
+  "title": "Cleveland State Vikings",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 7:00 PM ET · Truist Arena"
+    "Sun, Jan 3 · 2:00 PM ET · Truist Arena"
    ],
    [
     "Record",
-    "8-6 · T-1st in Horizon (2-0 conference)"
+    "6-8 · T-6th in Horizon (1-2 conference)"
    ],
    [
     "Last game",
-    "W 98-78 vs. Charleston Southern"
+    "L 66-100 vs. Wright State"
    ],
    [
     "Streak",
-    "W2"
+    "L3"
    ],
    [
     "Offense",
-    "83.0 points per game (79th of 365)"
+    "71.8 points per game (290th of 365)"
    ],
    [
     "Defense",
-    "77.0 points allowed per game (282nd of 365)"
+    "80.3 points allowed per game (330th of 365)"
    ]
   ],
   "keys": [],
@@ -613,29 +613,29 @@
  },
  "teamStats": [
   {
-   "v": "75.8",
+   "v": "75.9",
    "k": "Points per game",
-   "rank": 210,
+   "rank": 207,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1061 points in 14 games"
+   "d": "1139 points in 15 games"
   },
   {
-   "v": "76.3",
+   "v": "76.5",
    "k": "Points allowed per game",
    "rank": 270,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1068 allowed"
+   "d": "1147 allowed"
   },
   {
-   "v": "-7",
+   "v": "-8",
    "k": "Point differential",
-   "rank": 268,
+   "rank": 269,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

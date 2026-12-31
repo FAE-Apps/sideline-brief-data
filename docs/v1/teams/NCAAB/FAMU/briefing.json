@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T12:14:09Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 7:14 AM ET",
+ "updated": "2026-12-31T03:02:12Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
  "team": {
   "abbr": "FAMU",
   "name": "Florida A&M Rattlers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "0-13",
+ "record": "0-14",
  "divisionPlace": "T-10th in SWAC by overall record",
- "streak": "L13",
+ "streak": "L14",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Thomas (GA)",
-  "opponentRecord": null,
+  "week": "Game 15",
+  "opponent": "Bethune-Cookman",
+  "opponentRecord": "2-12",
   "home": true,
-  "kickoffISO": "2026-12-31T00:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "7:00 PM ET",
+  "kickoffISO": "2027-01-02T20:30:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "3:30 PM ET",
   "venue": "Al Lawson Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 109-48 at Florida",
-     "body": "Florida A&M lost to No. 8 Florida 109-48 on the road (Mon, Dec 21). That puts them at 0-13, T-10th in SWAC by overall record.",
+     "tag": "new",
+     "title": "Lost 84-74 vs. Thomas (GA)",
+     "body": "Florida A&M lost to Thomas (GA) 84-74 at home (Wed, Dec 30). That puts them at 0-14, T-10th in SWAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Thomas (GA)",
-     "body": "Game 14: vs. Thomas (GA), Wed, Dec 30 at 7:00 PM ET, Al Lawson Center.",
+     "title": "Up next: vs. Bethune-Cookman",
+     "body": "Game 15: vs. Bethune-Cookman (2-12), Sat, Jan 2 at 3:30 PM ET, Al Lawson Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -188,15 +188,15 @@
    "me": false
   },
   {
-   "team": "Prairie View A&M Panthers",
-   "abbr": "PV",
-   "w": 4,
+   "team": "Alabama State Hornets",
+   "abbr": "ALST",
+   "w": 5,
    "l": 10,
    "me": false
   },
   {
-   "team": "Alabama State Hornets",
-   "abbr": "ALST",
+   "team": "Prairie View A&M Panthers",
+   "abbr": "PV",
    "w": 4,
    "l": 10,
    "me": false
@@ -254,7 +254,7 @@
    "team": "Florida A&M Rattlers",
    "abbr": "FAMU",
    "w": 0,
-   "l": 13,
+   "l": 14,
    "me": true
   }
  ],
@@ -396,9 +396,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 30",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-31T00:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "74-84"
   },
   {
    "wk": "15",
@@ -408,7 +407,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "3:30 PM ET",
-   "startISO": "2027-01-02T20:30:00Z"
+   "startISO": "2027-01-02T20:30:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -559,28 +559,63 @@
    "date": "Thu, Mar 4"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Bethune-Cookman Wildcats",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 3:30 PM ET · Al Lawson Center"
+   ],
+   [
+    "Record",
+    "2-12 · T-7th in SWAC by overall record"
+   ],
+   [
+    "Last game",
+    "L 59-94 at Cincinnati"
+   ],
+   [
+    "Streak",
+    "L2"
+   ],
+   [
+    "Offense",
+    "68.7 points per game (320th of 365)"
+   ],
+   [
+    "Defense",
+    "79.2 points allowed per game (315th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "59.5",
+   "v": "60.5",
    "k": "Points per game",
-   "rank": 363,
+   "rank": 360,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "773 points in 13 games"
+   "d": "847 points in 14 games"
   },
   {
-   "v": "87.5",
+   "v": "87.3",
    "k": "Points allowed per game",
    "rank": 358,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1138 allowed"
+   "d": "1222 allowed"
   },
   {
-   "v": "-365",
+   "v": "-375",
    "k": "Point differential",
    "rank": 362,
    "of": 365,

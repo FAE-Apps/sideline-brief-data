@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T22:26:57Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 5:26 PM ET",
+ "updated": "2026-12-31T03:02:12Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
  "team": {
   "abbr": "MER",
   "name": "Mercer Bears",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-8",
- "divisionPlace": "T-4th in SoCon (2-1 conference)",
- "streak": "L1",
+ "record": "7-9",
+ "divisionPlace": "5th in SoCon (2-2 conference)",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "East Tennessee State",
-  "opponentRecord": "10-5",
+  "week": "Game 17",
+  "opponent": "Western Carolina",
+  "opponentRecord": "8-7",
   "home": true,
-  "kickoffISO": "2026-12-30T23:00:00Z",
-  "dateLabel": "Wed, Dec 30",
+  "kickoffISO": "2027-01-06T23:00:00Z",
+  "dateLabel": "Wed, Jan 6",
   "timeLabel": "6:00 PM ET",
   "venue": "Hawkins Arena",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 95-86 at Tennessee Tech",
-     "body": "Mercer lost to Tennessee Tech 95-86 on the road (Tue, Dec 22). That puts them at 7-8, T-4th in SoCon (2-1 conference).",
+     "tag": "new",
+     "title": "Lost 82-80 vs. East Tennessee State",
+     "body": "Mercer lost to East Tennessee State 82-80 at home (Wed, Dec 30). That puts them at 7-9, 5th in SoCon (2-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. East Tennessee State",
-     "body": "Game 16: vs. East Tennessee State (10-5), Wed, Dec 30 at 6:00 PM ET, Hawkins Arena.",
+     "title": "Up next: vs. Western Carolina",
+     "body": "Game 17: vs. Western Carolina (8-7), Wed, Jan 6 at 6:00 PM ET, Hawkins Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Bears Fall On Last-Second Shot To ETSU, 82-80",
+     "body": "MACON, Ga. – Karon Boyd recorded his second double-double of the season, but ETSU's Tyran Mason made the game-winning jump shot with 0.4 seconds remaining giving the Buccaneers an 82-80 win over the Mercer Bears Wednesday night from Hawkins Arena.",
+     "sources": [
+      {
+       "name": "Mercer athletics",
+       "url": "https://mercerbears.com/news/2026/12/30/mens-basketball-bears-fall-on-last-second-shot-to-etsu-82-80"
+      }
+     ],
+     "image": "https://mercerbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/kb-slam.jpg",
+     "published": "2026-12-31T01:51:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://mercerbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/kb-nm.jpg",
      "published": "2026-12-16T05:12:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Mercer Off To Albuquerque To Take On New Mexico Tuesday",
-     "body": "MACON, Ga. - The Mercer men's basketball team is headed back out west to take on the New Mexico Lobos Tuesday night in Albuquerque. Tip-off is set for 9 p.m. ET/ 7 p.m. MT inside The Pit.",
-     "sources": [
-      {
-       "name": "Mercer athletics",
-       "url": "https://mercerbears.com/news/2026/12/14/mens-basketball-mercer-off-to-albuquerque-to-take-on-new-mexico-tuesday"
-      }
-     ],
-     "image": "https://mercerbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/SHANE-ASU.jpg",
-     "published": "2026-12-14T19:47:00Z"
     }
    ]
   }
@@ -176,15 +176,22 @@
   {
    "team": "Tennessee Tech Golden Eagles",
    "abbr": "TNTC",
-   "w": 3,
+   "w": 4,
    "l": 0,
    "me": false
   },
   {
    "team": "East Tennessee State Buccaneers",
    "abbr": "ETSU",
-   "w": 3,
+   "w": 4,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Furman Paladins",
+   "abbr": "FUR",
+   "w": 3,
+   "l": 1,
    "me": false
   },
   {
@@ -195,25 +202,11 @@
    "me": false
   },
   {
-   "team": "Furman Paladins",
-   "abbr": "FUR",
-   "w": 2,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Mercer Bears",
    "abbr": "MER",
    "w": 2,
-   "l": 1,
+   "l": 2,
    "me": true
-  },
-  {
-   "team": "VMI Keydets",
-   "abbr": "VMI",
-   "w": 1,
-   "l": 1,
-   "me": false
   },
   {
    "team": "Samford Bulldogs",
@@ -223,10 +216,24 @@
    "me": false
   },
   {
+   "team": "VMI Keydets",
+   "abbr": "VMI",
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Wofford Terriers",
    "abbr": "WOF",
    "w": 1,
-   "l": 2,
+   "l": 3,
+   "me": false
+  },
+  {
+   "team": "UNC Greensboro Spartans",
+   "abbr": "UNCG",
+   "w": 1,
+   "l": 3,
    "me": false
   },
   {
@@ -239,13 +246,6 @@
   {
    "team": "The Citadel Bulldogs",
    "abbr": "CIT",
-   "w": 0,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "UNC Greensboro Spartans",
-   "abbr": "UNCG",
    "w": 0,
    "l": 3,
    "me": false
@@ -409,9 +409,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Wed, Dec 30",
-   "time": "6:00 PM ET",
-   "startISO": "2026-12-30T23:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "80-82"
   },
   {
    "wk": "17",
@@ -421,7 +420,8 @@
    "labelSpoken": "Game 17",
    "date": "Wed, Jan 6",
    "time": "6:00 PM ET",
-   "startISO": "2027-01-06T23:00:00Z"
+   "startISO": "2027-01-06T23:00:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -563,31 +563,31 @@
   }
  ],
  "scouting": {
-  "title": "East Tennessee State Buccaneers",
+  "title": "Western Carolina Catamounts",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 6:00 PM ET · Hawkins Arena"
+    "Wed, Jan 6 · 6:00 PM ET · Hawkins Arena"
    ],
    [
     "Record",
-    "10-5 · T-1st in SoCon (3-0 conference)"
+    "8-7 · T-3rd in SoCon (3-1 conference)"
    ],
    [
     "Last game",
-    "W 86-84 vs. Furman"
+    "W 73-72 vs. Chattanooga"
    ],
    [
     "Streak",
-    "W3"
+    "W2"
    ],
    [
     "Offense",
-    "77.5 points per game (175th of 365)"
+    "80.5 points per game (125th of 365)"
    ],
    [
     "Defense",
-    "70.5 points allowed per game (142nd of 365)"
+    "70.6 points allowed per game (142nd of 365)"
    ]
   ],
   "keys": [],
@@ -602,23 +602,23 @@
   {
    "v": "79.3",
    "k": "Points per game",
-   "rank": 146,
+   "rank": 145,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1189 points in 15 games"
+   "d": "1269 points in 16 games"
   },
   {
-   "v": "80.7",
+   "v": "80.8",
    "k": "Points allowed per game",
-   "rank": 334,
+   "rank": 336,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1210 allowed"
+   "d": "1292 allowed"
   },
   {
-   "v": "-21",
+   "v": "-23",
    "k": "Point differential",
    "rank": 275,
    "of": 365,

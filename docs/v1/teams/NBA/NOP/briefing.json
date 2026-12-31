@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-30T10:35:20Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 5:35 AM ET",
+ "updated": "2026-12-31T03:02:12Z",
+ "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
  "team": {
   "abbr": "NOP",
   "name": "New Orleans Pelicans",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "8-26",
+ "record": "8-27",
  "divisionPlace": "13th in the Western Conference",
- "streak": "L8",
+ "streak": "L9",
  "nextGame": {
-  "week": "Game 35",
-  "opponent": "Pistons",
-  "opponentRecord": "19-13",
-  "home": false,
-  "kickoffISO": "2026-12-31T00:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "7:00 PM ET",
+  "week": "Game 36",
+  "opponent": "Lakers",
+  "opponentRecord": "25-8",
+  "home": true,
+  "kickoffISO": "2027-01-01T01:00:00Z",
+  "dateLabel": "Thu, Dec 31",
+  "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 108-95 at Raptors",
-     "body": "The Pelicans lost to the Raptors 108-95 on the road (Mon, Dec 28). They are 8-26, 13th in the Western Conference.",
+     "title": "Lost 115-97 at Pistons",
+     "body": "The Pelicans lost to the Pistons 115-97 on the road (Wed, Dec 30). They are 8-27, 13th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Pistons",
-     "body": "Game 35: at the Pistons (19-13), Wed, Dec 30 at 7:00 PM ET.",
+     "title": "Up next: vs. Lakers",
+     "body": "Game 36: vs. the Lakers (25-8), Thu, Dec 31 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -144,7 +144,7 @@
    "team": "New Orleans Pelicans",
    "abbr": "NOP",
    "w": 8,
-   "l": 26,
+   "l": 27,
    "me": true
   },
   {
@@ -510,9 +510,8 @@
    "label": "Gm 35",
    "labelSpoken": "Game 35",
    "date": "Wed, Dec 30",
-   "time": "7:00 PM ET",
-   "startISO": "2026-12-31T00:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "97-115"
   },
   {
    "wk": "36",
@@ -522,7 +521,8 @@
    "labelSpoken": "Game 36",
    "date": "Thu, Dec 31",
    "time": "8:00 PM ET",
-   "startISO": "2027-01-01T01:00:00Z"
+   "startISO": "2027-01-01T01:00:00Z",
+   "next": true
   },
   {
    "wk": "37",
@@ -986,19 +986,19 @@
   }
  ],
  "scouting": {
-  "title": "Detroit Pistons",
+  "title": "Los Angeles Lakers",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 7:00 PM ET"
+    "Thu, Dec 31 · 8:00 PM ET"
    ],
    [
     "Record",
-    "19-13 · T-4th in the Eastern Conference"
+    "25-8 · 2nd in the Western Conference"
    ],
    [
     "Last game",
-    "W 104-97 vs. Trail Blazers"
+    "W 131-113 vs. Rockets"
    ],
    [
     "Streak",
@@ -1006,11 +1006,11 @@
    ],
    [
     "Offense",
-    "111.2 points per game (21st of 30)"
+    "116.9 points per game (3rd of 30)"
    ],
    [
     "Defense",
-    "107.9 points allowed per game (5th of 30)"
+    "112.4 points allowed per game (16th of 30)"
    ]
   ],
   "keys": [],
@@ -1023,13 +1023,13 @@
  },
  "teamStats": [
   {
-   "v": "111.8",
+   "v": "111.3",
    "k": "Points per game",
-   "rank": 18,
+   "rank": 20,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3800 points in 34 games"
+   "d": "3897 points in 35 games"
   },
   {
    "v": "118.1",
@@ -1038,10 +1038,10 @@
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "4017 allowed"
+   "d": "4132 allowed"
   },
   {
-   "v": "-217",
+   "v": "-235",
    "k": "Point differential",
    "rank": 27,
    "of": 30,
