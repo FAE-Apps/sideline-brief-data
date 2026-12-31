@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T12:41:58Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 7:41 AM ET",
+ "updated": "2026-12-31T22:10:32Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
  "team": {
   "abbr": "QUC",
   "name": "Queens University Royals",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-8",
- "divisionPlace": "3rd in ASUN by overall record",
- "streak": "L1",
+ "record": "9-8",
+ "divisionPlace": "T-2nd in ASUN by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 17",
-  "opponent": "Austin Peay",
+  "week": "Game 18",
+  "opponent": "Eastern Kentucky",
   "opponentRecord": "6-8",
   "home": true,
-  "kickoffISO": "2026-12-31T19:00:00Z",
-  "dateLabel": "Thu, Dec 31",
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
   "timeLabel": "2:00 PM ET",
   "venue": "Curry Arena",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 98-92 at West Georgia",
-     "body": "Queens University lost to West Georgia 98-92 on the road (Mon, Dec 21). That puts them at 8-8, 3rd in ASUN by overall record.",
+     "tag": "new",
+     "title": "Won 86-70 vs. Austin Peay",
+     "body": "Queens University beat Austin Peay 86-70 at home (Thu, Dec 31). That puts them at 9-8, T-2nd in ASUN by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Austin Peay",
-     "body": "Game 17: vs. Austin Peay (6-8), Thu, Dec 31 at 2:00 PM ET, Curry Arena.",
+     "title": "Up next: vs. Eastern Kentucky",
+     "body": "Game 18: vs. Eastern Kentucky (6-8), Sat, Jan 2 at 2:00 PM ET, Curry Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -184,27 +184,27 @@
    "team": "Bellarmine Knights",
    "abbr": "BELL",
    "w": 9,
-   "l": 7,
+   "l": 8,
    "me": false
   },
   {
    "team": "Queens University Royals",
    "abbr": "QUC",
-   "w": 8,
+   "w": 9,
    "l": 8,
    "me": true
   },
   {
    "team": "Florida Gulf Coast Eagles",
    "abbr": "FGCU",
-   "w": 7,
+   "w": 8,
    "l": 8,
    "me": false
   },
   {
    "team": "Jacksonville Dolphins",
    "abbr": "JAX",
-   "w": 5,
+   "w": 6,
    "l": 10,
    "me": false
   },
@@ -398,9 +398,8 @@
    "label": "Gm 17",
    "labelSpoken": "Game 17",
    "date": "Thu, Dec 31",
-   "time": "2:00 PM ET",
-   "startISO": "2026-12-31T19:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "86-70"
   },
   {
    "wk": "18",
@@ -410,7 +409,8 @@
    "labelSpoken": "Game 18",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "19",
@@ -532,11 +532,11 @@
   }
  ],
  "scouting": {
-  "title": "Austin Peay Governors",
+  "title": "Eastern Kentucky Colonels",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 2:00 PM ET · Curry Arena"
+    "Sat, Jan 2 · 2:00 PM ET · Curry Arena"
    ],
    [
     "Record",
@@ -544,19 +544,19 @@
    ],
    [
     "Last game",
-    "W 92-59 vs. Tennessee Southern"
+    "L 95-111 at Air Force"
    ],
    [
     "Streak",
-    "W2"
+    "L2"
    ],
    [
     "Offense",
-    "75.9 points per game (212th of 365)"
+    "83.9 points per game (65th of 365)"
    ],
    [
     "Defense",
-    "73.9 points allowed per game (223rd of 365)"
+    "79.2 points allowed per game (315th of 365)"
    ]
   ],
   "keys": [],
@@ -569,29 +569,29 @@
  },
  "teamStats": [
   {
-   "v": "82.2",
+   "v": "82.5",
    "k": "Points per game",
-   "rank": 89,
+   "rank": 86,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1316 points in 16 games"
+   "d": "1402 points in 17 games"
   },
   {
-   "v": "87.9",
+   "v": "86.9",
    "k": "Points allowed per game",
-   "rank": 360,
+   "rank": 358,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "1407 allowed"
+   "d": "1477 allowed"
   },
   {
-   "v": "-91",
+   "v": "-75",
    "k": "Point differential",
-   "rank": 315,
+   "rank": 308,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

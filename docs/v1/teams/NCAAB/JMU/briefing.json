@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T12:41:58Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 7:41 AM ET",
+ "updated": "2026-12-31T22:10:32Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
  "team": {
   "abbr": "JMU",
   "name": "James Madison Dukes",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "11-4",
- "divisionPlace": "T-1st in Sun Belt (2-0 conference)",
- "streak": "W5",
+ "record": "12-4",
+ "divisionPlace": "T-1st in Sun Belt (3-0 conference)",
+ "streak": "W6",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Arkansas State",
-  "opponentRecord": "12-3",
+  "week": "Game 17",
+  "opponent": "Troy",
+  "opponentRecord": "7-8",
   "home": true,
-  "kickoffISO": "2026-12-31T19:00:00Z",
-  "dateLabel": "Thu, Dec 31",
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
   "timeLabel": "2:00 PM ET",
   "venue": "Atlantic Union Bank Center",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 111-47 vs. Notre Dame (Md)",
-     "body": "James Madison beat Notre Dame (Md) 111-47 at home (Mon, Dec 28). That puts them at 11-4, T-1st in Sun Belt (2-0 conference).",
+     "tag": "new",
+     "title": "Won 96-93 vs. Arkansas State",
+     "body": "James Madison beat Arkansas State 96-93 at home (Thu, Dec 31). That puts them at 12-4, T-1st in Sun Belt (3-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Arkansas State",
-     "body": "Game 16: vs. Arkansas State (12-3), Thu, Dec 31 at 2:00 PM ET, Atlantic Union Bank Center.",
+     "title": "Up next: vs. Troy",
+     "body": "Game 17: vs. Troy (7-8), Sat, Jan 2 at 2:00 PM ET, Atlantic Union Bank Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -104,16 +104,9 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Arkansas State Red Wolves",
-   "abbr": "ARST",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "James Madison Dukes",
    "abbr": "JMU",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": true
   },
@@ -127,7 +120,21 @@
   {
    "team": "Old Dominion Monarchs",
    "abbr": "ODU",
-   "w": 1,
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Arkansas State Red Wolves",
+   "abbr": "ARST",
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Georgia State Panthers",
+   "abbr": "GAST",
+   "w": 2,
    "l": 1,
    "me": false
   },
@@ -139,8 +146,8 @@
    "me": false
   },
   {
-   "team": "Georgia State Panthers",
-   "abbr": "GAST",
+   "team": "Troy Trojans",
+   "abbr": "TROY",
    "w": 1,
    "l": 1,
    "me": false
@@ -156,7 +163,7 @@
    "team": "UL Monroe Warhawks",
    "abbr": "ULM",
    "w": 1,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -170,7 +177,7 @@
    "team": "App State Mountaineers",
    "abbr": "APP",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -181,17 +188,10 @@
    "me": false
   },
   {
-   "team": "Troy Trojans",
-   "abbr": "TROY",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Southern Miss Golden Eagles",
    "abbr": "USM",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -360,9 +360,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Thu, Dec 31",
-   "time": "2:00 PM ET",
-   "startISO": "2026-12-31T19:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "96-93"
   },
   {
    "wk": "17",
@@ -372,7 +371,8 @@
    "labelSpoken": "Game 17",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -514,31 +514,31 @@
   }
  ],
  "scouting": {
-  "title": "Arkansas State Red Wolves",
+  "title": "Troy Trojans",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 2:00 PM ET · Atlantic Union Bank Center"
+    "Sat, Jan 2 · 2:00 PM ET · Atlantic Union Bank Center"
    ],
    [
     "Record",
-    "12-3 · T-1st in Sun Belt (2-0 conference)"
+    "7-8 · T-6th in Sun Belt (1-1 conference)"
    ],
    [
     "Last game",
-    "W 101-50 vs. Crowley's Ridge"
+    "W 85-75 at App State"
    ],
    [
     "Streak",
-    "W3"
+    "W2"
    ],
    [
     "Offense",
-    "91.9 points per game (7th of 365)"
+    "73.5 points per game (255th of 365)"
    ],
    [
     "Defense",
-    "79.1 points allowed per game (315th of 365)"
+    "76.6 points allowed per game (272nd of 365)"
    ]
   ],
   "keys": [],
@@ -551,29 +551,29 @@
  },
  "teamStats": [
   {
-   "v": "83.2",
+   "v": "84.0",
    "k": "Points per game",
-   "rank": 77,
+   "rank": 59,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1248 points in 15 games"
+   "d": "1344 points in 16 games"
   },
   {
-   "v": "66.5",
+   "v": "68.1",
    "k": "Points allowed per game",
-   "rank": 60,
+   "rank": 89,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "997 allowed"
+   "d": "1090 allowed"
   },
   {
-   "v": "+251",
+   "v": "+254",
    "k": "Point differential",
    "rank": 35,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

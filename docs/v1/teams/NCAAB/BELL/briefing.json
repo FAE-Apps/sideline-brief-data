@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T12:41:58Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 7:41 AM ET",
+ "updated": "2026-12-31T22:10:32Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
  "team": {
   "abbr": "BELL",
   "name": "Bellarmine Knights",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-7",
- "divisionPlace": "T-1st in ASUN by overall record",
- "streak": "W2",
+ "record": "9-8",
+ "divisionPlace": "T-2nd in ASUN by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 17",
-  "opponent": "North Alabama",
-  "opponentRecord": "7-7",
+  "week": "Game 18",
+  "opponent": "West Georgia",
+  "opponentRecord": "6-8",
   "home": true,
-  "kickoffISO": "2026-12-31T19:00:00Z",
-  "dateLabel": "Thu, Dec 31",
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
   "timeLabel": "2:00 PM ET",
   "venue": "Knights Hall",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 100-49 vs. IU Columbus",
-     "body": "Bellarmine beat IU Columbus 100-49 at home (Mon, Dec 21). That puts them at 9-7, T-1st in ASUN by overall record.",
+     "tag": "new",
+     "title": "Lost 73-63 vs. North Alabama",
+     "body": "Bellarmine lost to North Alabama 73-63 at home (Thu, Dec 31). That puts them at 9-8, T-2nd in ASUN by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. North Alabama",
-     "body": "Game 17: vs. North Alabama (7-7), Thu, Dec 31 at 2:00 PM ET, Knights Hall.",
+     "title": "Up next: vs. West Georgia",
+     "body": "Game 18: vs. West Georgia (6-8), Sat, Jan 2 at 2:00 PM ET, Knights Hall.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -184,27 +184,27 @@
    "team": "Bellarmine Knights",
    "abbr": "BELL",
    "w": 9,
-   "l": 7,
+   "l": 8,
    "me": true
   },
   {
    "team": "Queens University Royals",
    "abbr": "QUC",
-   "w": 8,
+   "w": 9,
    "l": 8,
    "me": false
   },
   {
    "team": "Florida Gulf Coast Eagles",
    "abbr": "FGCU",
-   "w": 7,
+   "w": 8,
    "l": 8,
    "me": false
   },
   {
    "team": "Jacksonville Dolphins",
    "abbr": "JAX",
-   "w": 5,
+   "w": 6,
    "l": 10,
    "me": false
   },
@@ -398,9 +398,8 @@
    "label": "Gm 17",
    "labelSpoken": "Game 17",
    "date": "Thu, Dec 31",
-   "time": "2:00 PM ET",
-   "startISO": "2026-12-31T19:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "63-73"
   },
   {
    "wk": "18",
@@ -410,7 +409,8 @@
    "labelSpoken": "Game 18",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "19",
@@ -534,31 +534,31 @@
   }
  ],
  "scouting": {
-  "title": "North Alabama Lions",
+  "title": "West Georgia Wolves",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 2:00 PM ET · Knights Hall"
+    "Sat, Jan 2 · 2:00 PM ET · Knights Hall"
    ],
    [
     "Record",
-    "7-7 · 5th in UAC by overall record"
+    "6-8 · T-6th in UAC by overall record"
    ],
    [
     "Last game",
-    "W 87-77 vs. West Florida"
+    "W 98-92 vs. Queens University"
    ],
    [
     "Streak",
-    "W1"
+    "W2"
    ],
    [
     "Offense",
-    "77.1 points per game (186th of 365)"
+    "76.7 points per game (195th of 365)"
    ],
    [
     "Defense",
-    "78.0 points allowed per game (299th of 365)"
+    "79.2 points allowed per game (315th of 365)"
    ]
   ],
   "keys": [],
@@ -571,27 +571,27 @@
  },
  "teamStats": [
   {
-   "v": "71.9",
+   "v": "71.4",
    "k": "Points per game",
-   "rank": 286,
+   "rank": 296,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1150 points in 16 games"
+   "d": "1213 points in 17 games"
   },
   {
-   "v": "71.0",
+   "v": "71.1",
    "k": "Points allowed per game",
-   "rank": 152,
+   "rank": 157,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "1136 allowed"
+   "d": "1209 allowed"
   },
   {
-   "v": "+14",
+   "v": "+4",
    "k": "Point differential",
-   "rank": 245,
+   "rank": 253,
    "of": 365,
    "tie": true,
    "lowIsGood": false

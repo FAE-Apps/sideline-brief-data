@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T12:41:58Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 7:41 AM ET",
+ "updated": "2026-12-31T22:10:32Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
  "team": {
   "abbr": "OMA",
   "name": "Omaha Mavericks",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-10",
+ "record": "7-10",
  "divisionPlace": "7th in Summit by overall record",
- "streak": "L5",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 17",
-  "opponent": "Park University Gilbert",
-  "opponentRecord": null,
+  "week": "Game 18",
+  "opponent": "North Dakota",
+  "opponentRecord": "9-8",
   "home": true,
-  "kickoffISO": "2026-12-31T19:00:00Z",
-  "dateLabel": "Thu, Dec 31",
-  "timeLabel": "2:00 PM ET",
+  "kickoffISO": "2027-01-08T01:00:00Z",
+  "dateLabel": "Thu, Jan 7",
+  "timeLabel": "8:00 PM ET",
   "venue": "Baxter Arena",
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 76-59 at Kansas State",
-     "body": "Omaha lost to Kansas State 76-59 on the road (Tue, Dec 29). That puts them at 6-10, 7th in Summit by overall record.",
+     "title": "Won 93-73 vs. Park University Gilbert",
+     "body": "Omaha beat Park University Gilbert 93-73 at home (Thu, Dec 31). That puts them at 7-10, 7th in Summit by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Park University Gilbert",
-     "body": "Game 17: vs. Park University Gilbert, Thu, Dec 31 at 2:00 PM ET, Baxter Arena.",
+     "title": "Up next: vs. North Dakota",
+     "body": "Game 18: vs. North Dakota (9-8), Thu, Jan 7 at 8:00 PM ET, Baxter Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -101,14 +101,14 @@
   {
    "team": "Omaha Mavericks",
    "abbr": "OMA",
-   "w": 6,
+   "w": 7,
    "l": 10,
    "me": true
   },
   {
    "team": "North Dakota State Bison",
    "abbr": "NDSU",
-   "w": 5,
+   "w": 6,
    "l": 12,
    "me": false
   }
@@ -281,9 +281,8 @@
    "label": "Gm 17",
    "labelSpoken": "Game 17",
    "date": "Thu, Dec 31",
-   "time": "2:00 PM ET",
-   "startISO": "2026-12-31T19:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "93-73"
   },
   {
    "wk": "18",
@@ -293,7 +292,8 @@
    "labelSpoken": "Game 18",
    "date": "Thu, Jan 7",
    "time": "8:00 PM ET",
-   "startISO": "2027-01-08T01:00:00Z"
+   "startISO": "2027-01-08T01:00:00Z",
+   "next": true
   },
   {
    "wk": "19",
@@ -422,32 +422,67 @@
    "date": "Sat, Feb 27"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "North Dakota Fighting Hawks",
+  "facts": [
+   [
+    "Game",
+    "Thu, Jan 7 · 8:00 PM ET · Baxter Arena"
+   ],
+   [
+    "Record",
+    "9-8 · T-3rd in Summit by overall record"
+   ],
+   [
+    "Last game",
+    "W 129-68 vs. Minnesota Morris"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "78.6 points per game (157th of 365)"
+   ],
+   [
+    "Defense",
+    "78.6 points allowed per game (308th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "67.9",
+   "v": "69.4",
    "k": "Points per game",
-   "rank": 325,
+   "rank": 314,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1087 points in 16 games"
+   "d": "1180 points in 17 games"
   },
   {
-   "v": "74.2",
+   "v": "74.1",
    "k": "Points allowed per game",
-   "rank": 230,
+   "rank": 229,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1187 allowed"
+   "d": "1260 allowed"
   },
   {
-   "v": "-100",
+   "v": "-80",
    "k": "Point differential",
-   "rank": 321,
+   "rank": 310,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T12:41:58Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 7:41 AM ET",
+ "updated": "2026-12-31T22:10:32Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
  "team": {
   "abbr": "UTA",
   "name": "UT Arlington Mavericks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-6",
- "divisionPlace": "T-3rd in UAC by overall record",
- "streak": "W1",
+ "record": "8-7",
+ "divisionPlace": "T-4th in UAC by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Jacksonville",
-  "opponentRecord": "5-10",
-  "home": true,
-  "kickoffISO": "2026-12-31T20:00:00Z",
-  "dateLabel": "Thu, Dec 31",
-  "timeLabel": "3:00 PM ET",
-  "venue": "College Park Center",
+  "week": "Game 16",
+  "opponent": "Stetson",
+  "opponentRecord": "4-12",
+  "home": false,
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Edmunds Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 91-63 vs. Arlington Baptist",
-     "body": "UT Arlington beat Arlington Baptist 91-63 at home (Mon, Dec 21). That puts them at 8-6, T-3rd in UAC by overall record.",
+     "tag": "new",
+     "title": "Lost 76-65 vs. Jacksonville",
+     "body": "UT Arlington lost to Jacksonville 76-65 at home (Thu, Dec 31). That puts them at 8-7, T-4th in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Jacksonville",
-     "body": "Game 15: vs. Jacksonville (5-10), Thu, Dec 31 at 3:00 PM ET, College Park Center.",
+     "title": "Up next: at Stetson",
+     "body": "Game 16: at Stetson (4-12), Sat, Jan 2 at 2:00 PM ET, Edmunds Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -177,7 +177,7 @@
    "team": "Central Arkansas Bears",
    "abbr": "CARK",
    "w": 11,
-   "l": 4,
+   "l": 5,
    "me": false
   },
   {
@@ -188,13 +188,6 @@
    "me": false
   },
   {
-   "team": "UT Arlington Mavericks",
-   "abbr": "UTA",
-   "w": 8,
-   "l": 6,
-   "me": true
-  },
-  {
    "team": "Abilene Christian Wildcats",
    "abbr": "ACU",
    "w": 8,
@@ -202,22 +195,22 @@
    "me": false
   },
   {
+   "team": "UT Arlington Mavericks",
+   "abbr": "UTA",
+   "w": 8,
+   "l": 7,
+   "me": true
+  },
+  {
    "team": "North Alabama Lions",
    "abbr": "UNA",
-   "w": 7,
+   "w": 8,
    "l": 7,
    "me": false
   },
   {
    "team": "Eastern Kentucky Colonels",
    "abbr": "EKU",
-   "w": 6,
-   "l": 8,
-   "me": false
-  },
-  {
-   "team": "Austin Peay Governors",
-   "abbr": "APSU",
    "w": 6,
    "l": 8,
    "me": false
@@ -232,6 +225,13 @@
   {
    "team": "Little Rock Trojans",
    "abbr": "LR",
+   "w": 6,
+   "l": 9,
+   "me": false
+  },
+  {
+   "team": "Austin Peay Governors",
+   "abbr": "APSU",
    "w": 6,
    "l": 9,
    "me": false
@@ -385,9 +385,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
-   "time": "3:00 PM ET",
-   "startISO": "2026-12-31T20:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "65-76"
   },
   {
    "wk": "16",
@@ -397,7 +396,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -571,31 +571,31 @@
   }
  ],
  "scouting": {
-  "title": "Jacksonville Dolphins",
+  "title": "Stetson Hatters",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 3:00 PM ET · College Park Center"
+    "Sat, Jan 2 · 2:00 PM ET · Edmunds Center"
    ],
    [
     "Record",
-    "5-10 · 5th in ASUN by overall record"
+    "4-12 · T-7th in ASUN by overall record"
    ],
    [
     "Last game",
-    "W 102-60 vs. Fort Lauderdale"
+    "L 88-90 at Little Rock"
    ],
    [
     "Streak",
-    "W1"
+    "L3"
    ],
    [
     "Offense",
-    "77.5 points per game (175th of 365)"
+    "75.0 points per game (226th of 365)"
    ],
    [
     "Defense",
-    "77.6 points allowed per game (293rd of 365)"
+    "80.8 points allowed per game (336th of 365)"
    ]
   ],
   "keys": [],
@@ -608,27 +608,27 @@
  },
  "teamStats": [
   {
-   "v": "83.5",
+   "v": "82.3",
    "k": "Points per game",
-   "rank": 72,
+   "rank": 89,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1169 points in 14 games"
+   "d": "1234 points in 15 games"
   },
   {
-   "v": "77.2",
+   "v": "77.1",
    "k": "Points allowed per game",
    "rank": 290,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1081 allowed"
+   "d": "1157 allowed"
   },
   {
-   "v": "+88",
+   "v": "+77",
    "k": "Point differential",
-   "rank": 169,
+   "rank": 181,
    "of": 365,
    "tie": true,
    "lowIsGood": false

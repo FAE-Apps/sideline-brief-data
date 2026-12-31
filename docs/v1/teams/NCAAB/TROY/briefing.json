@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T12:41:58Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 7:41 AM ET",
+ "updated": "2026-12-31T22:10:32Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
  "team": {
   "abbr": "TROY",
   "name": "Troy Trojans",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-8",
- "divisionPlace": "T-9th in Sun Belt (0-1 conference)",
- "streak": "W1",
+ "record": "7-8",
+ "divisionPlace": "T-6th in Sun Belt (1-1 conference)",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "App State",
-  "opponentRecord": "9-5",
+  "week": "Game 16",
+  "opponent": "James Madison",
+  "opponentRecord": "12-4",
   "home": false,
-  "kickoffISO": "2026-12-31T18:00:00Z",
-  "dateLabel": "Thu, Dec 31",
-  "timeLabel": "1:00 PM ET",
-  "venue": "Holmes Convocation Center",
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Atlantic Union Bank Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 81-67 vs. William Carey",
-     "body": "Troy beat William Carey 81-67 at home (Mon, Dec 21). That puts them at 6-8, T-9th in Sun Belt (0-1 conference).",
+     "tag": "new",
+     "title": "Won 85-75 at App State",
+     "body": "Troy beat App State 85-75 on the road (Thu, Dec 31). That puts them at 7-8, T-6th in Sun Belt (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at App State",
-     "body": "Game 15: at App State (9-5), Thu, Dec 31 at 1:00 PM ET, Holmes Convocation Center.",
+     "title": "Up next: at James Madison",
+     "body": "Game 16: at James Madison (12-4), Sat, Jan 2 at 2:00 PM ET, Atlantic Union Bank Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -174,16 +174,9 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Arkansas State Red Wolves",
-   "abbr": "ARST",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "James Madison Dukes",
    "abbr": "JMU",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
@@ -197,7 +190,21 @@
   {
    "team": "Old Dominion Monarchs",
    "abbr": "ODU",
-   "w": 1,
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Arkansas State Red Wolves",
+   "abbr": "ARST",
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Georgia State Panthers",
+   "abbr": "GAST",
+   "w": 2,
    "l": 1,
    "me": false
   },
@@ -209,11 +216,11 @@
    "me": false
   },
   {
-   "team": "Georgia State Panthers",
-   "abbr": "GAST",
+   "team": "Troy Trojans",
+   "abbr": "TROY",
    "w": 1,
    "l": 1,
-   "me": false
+   "me": true
   },
   {
    "team": "Louisiana Ragin' Cajuns",
@@ -226,7 +233,7 @@
    "team": "UL Monroe Warhawks",
    "abbr": "ULM",
    "w": 1,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -240,7 +247,7 @@
    "team": "App State Mountaineers",
    "abbr": "APP",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -251,17 +258,10 @@
    "me": false
   },
   {
-   "team": "Troy Trojans",
-   "abbr": "TROY",
-   "w": 0,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Southern Miss Golden Eagles",
    "abbr": "USM",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -420,9 +420,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
-   "time": "1:00 PM ET",
-   "startISO": "2026-12-31T18:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "85-75"
   },
   {
    "wk": "16",
@@ -432,7 +431,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -568,31 +568,31 @@
   }
  ],
  "scouting": {
-  "title": "App State Mountaineers",
+  "title": "James Madison Dukes",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 1:00 PM ET · Holmes Convocation Center"
+    "Sat, Jan 2 · 2:00 PM ET · Atlantic Union Bank Center"
    ],
    [
     "Record",
-    "9-5 · T-9th in Sun Belt (0-0 conference)"
+    "12-4 · T-1st in Sun Belt (3-0 conference)"
    ],
    [
     "Last game",
-    "L 62-68 at Grambling"
+    "W 96-93 vs. Arkansas State"
    ],
    [
     "Streak",
-    "L1"
+    "W6"
    ],
    [
     "Offense",
-    "72.3 points per game (279th of 365)"
+    "84.0 points per game (59th of 365)"
    ],
    [
     "Defense",
-    "62.9 points allowed per game (20th of 365)"
+    "68.1 points allowed per game (89th of 365)"
    ]
   ],
   "keys": [],
@@ -605,29 +605,29 @@
  },
  "teamStats": [
   {
-   "v": "72.6",
+   "v": "73.5",
    "k": "Points per game",
-   "rank": 269,
+   "rank": 255,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1017 points in 14 games"
+   "d": "1102 points in 15 games"
   },
   {
-   "v": "76.7",
+   "v": "76.6",
    "k": "Points allowed per game",
-   "rank": 274,
+   "rank": 272,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "1074 allowed"
+   "d": "1149 allowed"
   },
   {
-   "v": "-57",
+   "v": "-47",
    "k": "Point differential",
-   "rank": 299,
+   "rank": 297,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

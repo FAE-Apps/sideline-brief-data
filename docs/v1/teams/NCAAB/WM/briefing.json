@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T12:41:58Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 7:41 AM ET",
+ "updated": "2026-12-31T22:10:32Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
  "team": {
   "abbr": "WM",
   "name": "William & Mary Tribe",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-5",
- "divisionPlace": "3rd in CAA by overall record",
- "streak": "W2",
+ "record": "10-5",
+ "divisionPlace": "T-1st in CAA (1-0 conference)",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Drexel",
-  "opponentRecord": "8-6",
+  "week": "Game 16",
+  "opponent": "Elon",
+  "opponentRecord": "7-8",
   "home": true,
-  "kickoffISO": "2026-12-31T19:00:00Z",
-  "dateLabel": "Thu, Dec 31",
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
   "timeLabel": "2:00 PM ET",
   "venue": "Kaplan Arena",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 88-80 vs. Coastal Carolina",
-     "body": "William & Mary beat Coastal Carolina 88-80 at home (Tue, Dec 22). That puts them at 9-5, 3rd in CAA by overall record.",
+     "tag": "new",
+     "title": "Won 90-76 vs. Drexel",
+     "body": "William & Mary beat Drexel 90-76 at home (Thu, Dec 31). That puts them at 10-5, T-1st in CAA (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Drexel",
-     "body": "Game 15: vs. Drexel (8-6), Thu, Dec 31 at 2:00 PM ET, Kaplan Arena.",
+     "title": "Up next: vs. Elon",
+     "body": "Game 16: vs. Elon (7-8), Sat, Jan 2 at 2:00 PM ET, Kaplan Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -176,92 +176,92 @@
   {
    "team": "UNC Wilmington Seahawks",
    "abbr": "UNCW",
-   "w": 13,
-   "l": 1,
+   "w": 1,
+   "l": 0,
    "me": false
   },
   {
    "team": "Stony Brook Seawolves",
    "abbr": "STBK",
-   "w": 10,
-   "l": 4,
+   "w": 1,
+   "l": 0,
    "me": false
   },
   {
    "team": "William & Mary Tribe",
    "abbr": "WM",
-   "w": 9,
-   "l": 5,
+   "w": 1,
+   "l": 0,
    "me": true
   },
   {
-   "team": "Drexel Dragons",
-   "abbr": "DREX",
-   "w": 8,
-   "l": 6,
+   "team": "North Carolina A&T Aggies",
+   "abbr": "NCAT",
+   "w": 1,
+   "l": 0,
    "me": false
   },
   {
    "team": "Charleston Cougars",
    "abbr": "COFC",
-   "w": 8,
-   "l": 6,
+   "w": 0,
+   "l": 0,
    "me": false
   },
   {
    "team": "Towson Tigers",
    "abbr": "TOW",
-   "w": 8,
-   "l": 6,
+   "w": 0,
+   "l": 0,
    "me": false
   },
   {
-   "team": "North Carolina A&T Aggies",
-   "abbr": "NCAT",
-   "w": 7,
-   "l": 6,
+   "team": "Drexel Dragons",
+   "abbr": "DREX",
+   "w": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Elon Phoenix",
    "abbr": "ELON",
-   "w": 7,
-   "l": 7,
+   "w": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Campbell Fighting Camels",
    "abbr": "CAM",
-   "w": 6,
-   "l": 8,
+   "w": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Northeastern Huskies",
    "abbr": "NE",
-   "w": 5,
-   "l": 9,
-   "me": false
-  },
-  {
-   "team": "Hofstra Pride",
-   "abbr": "HOF",
-   "w": 5,
-   "l": 9,
+   "w": 0,
+   "l": 0,
    "me": false
   },
   {
    "team": "Hampton Pirates",
    "abbr": "HAMP",
-   "w": 4,
-   "l": 9,
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Hofstra Pride",
+   "abbr": "HOF",
+   "w": 0,
+   "l": 0,
    "me": false
   },
   {
    "team": "Monmouth Hawks",
    "abbr": "MONM",
-   "w": 2,
-   "l": 12,
+   "w": 0,
+   "l": 1,
    "me": false
   }
  ],
@@ -413,9 +413,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
-   "time": "2:00 PM ET",
-   "startISO": "2026-12-31T19:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "90-76"
   },
   {
    "wk": "16",
@@ -425,7 +424,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -567,31 +567,31 @@
   }
  ],
  "scouting": {
-  "title": "Drexel Dragons",
+  "title": "Elon Phoenix",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 2:00 PM ET · Kaplan Arena"
+    "Sat, Jan 2 · 2:00 PM ET · Kaplan Arena"
    ],
    [
     "Record",
-    "8-6 · T-4th in CAA by overall record"
+    "7-8 · T-5th in CAA (0-1 conference)"
    ],
    [
     "Last game",
-    "W 121-48 vs. Philadelphia Biblical University"
+    "L 65-74 vs. North Carolina A&T"
    ],
    [
     "Streak",
-    "W3"
+    "L2"
    ],
    [
     "Offense",
-    "71.9 points per game (287th of 365)"
+    "75.7 points per game (212th of 365)"
    ],
    [
     "Defense",
-    "69.9 points allowed per game (126th of 365)"
+    "74.5 points allowed per game (235th of 365)"
    ]
   ],
   "keys": [],
@@ -604,29 +604,29 @@
  },
  "teamStats": [
   {
-   "v": "84.2",
+   "v": "84.6",
    "k": "Points per game",
-   "rank": 57,
+   "rank": 54,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1179 points in 14 games"
+   "d": "1269 points in 15 games"
   },
   {
-   "v": "79.8",
+   "v": "79.5",
    "k": "Points allowed per game",
-   "rank": 323,
+   "rank": 320,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1117 allowed"
+   "d": "1193 allowed"
   },
   {
-   "v": "+62",
+   "v": "+76",
    "k": "Point differential",
-   "rank": 193,
+   "rank": 183,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T12:41:58Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 7:41 AM ET",
+ "updated": "2026-12-31T22:10:32Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
  "team": {
   "abbr": "CCU",
   "name": "Coastal Carolina Chanticleers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-7",
+ "record": "8-8",
  "divisionPlace": "T-1st in Sun Belt (2-0 conference)",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Louisiana Tech",
-  "opponentRecord": "9-5",
+  "week": "Game 17",
+  "opponent": "UL Monroe",
+  "opponentRecord": "3-13",
   "home": true,
-  "kickoffISO": "2026-12-31T20:00:00Z",
-  "dateLabel": "Thu, Dec 31",
-  "timeLabel": "3:00 PM ET",
+  "kickoffISO": "2027-01-02T18:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "1:00 PM ET",
   "venue": "The HTC Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 88-80 at William & Mary",
-     "body": "Coastal Carolina lost to William & Mary 88-80 on the road (Tue, Dec 22). That puts them at 8-7, T-1st in Sun Belt (2-0 conference).",
+     "tag": "new",
+     "title": "Lost 86-68 vs. Louisiana Tech",
+     "body": "Coastal Carolina lost to Louisiana Tech 86-68 at home (Thu, Dec 31). That puts them at 8-8, T-1st in Sun Belt (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Louisiana Tech",
-     "body": "Game 16: vs. Louisiana Tech (9-5), Thu, Dec 31 at 3:00 PM ET, The HTC Center.",
+     "title": "Up next: vs. UL Monroe",
+     "body": "Game 17: vs. UL Monroe (3-13), Sat, Jan 2 at 1:00 PM ET, The HTC Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -174,16 +174,9 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Arkansas State Red Wolves",
-   "abbr": "ARST",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "James Madison Dukes",
    "abbr": "JMU",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
@@ -197,7 +190,21 @@
   {
    "team": "Old Dominion Monarchs",
    "abbr": "ODU",
-   "w": 1,
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Arkansas State Red Wolves",
+   "abbr": "ARST",
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Georgia State Panthers",
+   "abbr": "GAST",
+   "w": 2,
    "l": 1,
    "me": false
   },
@@ -209,8 +216,8 @@
    "me": false
   },
   {
-   "team": "Georgia State Panthers",
-   "abbr": "GAST",
+   "team": "Troy Trojans",
+   "abbr": "TROY",
    "w": 1,
    "l": 1,
    "me": false
@@ -226,7 +233,7 @@
    "team": "UL Monroe Warhawks",
    "abbr": "ULM",
    "w": 1,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -240,7 +247,7 @@
    "team": "App State Mountaineers",
    "abbr": "APP",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -251,17 +258,10 @@
    "me": false
   },
   {
-   "team": "Troy Trojans",
-   "abbr": "TROY",
-   "w": 0,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Southern Miss Golden Eagles",
    "abbr": "USM",
    "w": 0,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -430,9 +430,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Thu, Dec 31",
-   "time": "3:00 PM ET",
-   "startISO": "2026-12-31T20:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "68-86"
   },
   {
    "wk": "17",
@@ -442,7 +441,8 @@
    "labelSpoken": "Game 17",
    "date": "Sat, Jan 2",
    "time": "1:00 PM ET",
-   "startISO": "2027-01-02T18:00:00Z"
+   "startISO": "2027-01-02T18:00:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -584,31 +584,31 @@
   }
  ],
  "scouting": {
-  "title": "Louisiana Tech Bulldogs",
+  "title": "UL Monroe Warhawks",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 3:00 PM ET · The HTC Center"
+    "Sat, Jan 2 · 1:00 PM ET · The HTC Center"
    ],
    [
     "Record",
-    "9-5 · T-9th in Sun Belt (0-0 conference)"
+    "3-13 · 9th in Sun Belt (1-2 conference)"
    ],
    [
     "Last game",
-    "W 65-52 vs. Jackson State"
+    "L 61-68 at Old Dominion"
    ],
    [
     "Streak",
-    "W1"
+    "L2"
    ],
    [
     "Offense",
-    "67.9 points per game (326th of 365)"
+    "71.9 points per game (285th of 365)"
    ],
    [
     "Defense",
-    "62.4 points allowed per game (11th of 365)"
+    "81.9 points allowed per game (344th of 365)"
    ]
   ],
   "keys": [],
@@ -621,29 +621,29 @@
  },
  "teamStats": [
   {
-   "v": "73.6",
+   "v": "73.2",
    "k": "Points per game",
-   "rank": 252,
+   "rank": 257,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "1104 points in 15 games"
+   "d": "1172 points in 16 games"
   },
   {
-   "v": "72.8",
+   "v": "73.6",
    "k": "Points allowed per game",
-   "rank": 201,
+   "rank": 219,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1092 allowed"
+   "d": "1178 allowed"
   },
   {
-   "v": "+12",
+   "v": "-6",
    "k": "Point differential",
-   "rank": 248,
+   "rank": 267,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

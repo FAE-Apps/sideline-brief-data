@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T12:41:58Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 7:41 AM ET",
+ "updated": "2026-12-31T22:10:32Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
  "team": {
   "abbr": "HOW",
   "name": "Howard Bison",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-7",
+ "record": "9-7",
  "divisionPlace": "1st in MEAC by overall record",
- "streak": "W1",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Bowie State",
-  "opponentRecord": null,
+  "week": "Game 17",
+  "opponent": "South Carolina State",
+  "opponentRecord": "4-11",
   "home": true,
-  "kickoffISO": "2026-12-31T18:00:00Z",
-  "dateLabel": "Thu, Dec 31",
-  "timeLabel": "1:00 PM ET",
+  "kickoffISO": "2027-01-02T21:30:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "4:30 PM ET",
   "venue": "Burr Gymnasium",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 68-63 vs. Omaha",
-     "body": "Howard beat Omaha 68-63 on a neutral site (Mon, Dec 21). That puts them at 8-7, 1st in MEAC by overall record.",
+     "tag": "new",
+     "title": "Won 100-69 vs. Bowie State",
+     "body": "Howard beat Bowie State 100-69 at home (Thu, Dec 31). That puts them at 9-7, 1st in MEAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bowie State",
-     "body": "Game 16: vs. Bowie State, Thu, Dec 31 at 1:00 PM ET, Burr Gymnasium.",
+     "title": "Up next: vs. South Carolina State",
+     "body": "Game 17: vs. South Carolina State (4-11), Sat, Jan 2 at 4:30 PM ET, Burr Gymnasium.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -176,7 +176,7 @@
   {
    "team": "Howard Bison",
    "abbr": "HOW",
-   "w": 8,
+   "w": 9,
    "l": 7,
    "me": true
   },
@@ -388,9 +388,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Thu, Dec 31",
-   "time": "1:00 PM ET",
-   "startISO": "2026-12-31T18:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "100-69"
   },
   {
    "wk": "17",
@@ -400,7 +399,8 @@
    "labelSpoken": "Game 17",
    "date": "Sat, Jan 2",
    "time": "4:30 PM ET",
-   "startISO": "2027-01-02T21:30:00Z"
+   "startISO": "2027-01-02T21:30:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -531,32 +531,67 @@
    "startISO": "2027-03-05T01:00:00Z"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "South Carolina State Bulldogs",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 4:30 PM ET · Burr Gymnasium"
+   ],
+   [
+    "Record",
+    "4-11 · T-4th in MEAC by overall record"
+   ],
+   [
+    "Last game",
+    "L 63-99 at South Carolina"
+   ],
+   [
+    "Streak",
+    "L5"
+   ],
+   [
+    "Offense",
+    "68.3 points per game (324th of 365)"
+   ],
+   [
+    "Defense",
+    "78.1 points allowed per game (299th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "71.9",
+   "v": "73.7",
    "k": "Points per game",
-   "rank": 284,
+   "rank": 251,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1079 points in 15 games"
+   "d": "1179 points in 16 games"
   },
   {
-   "v": "71.0",
+   "v": "70.9",
    "k": "Points allowed per game",
-   "rank": 152,
+   "rank": 150,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "1065 allowed"
+   "d": "1134 allowed"
   },
   {
-   "v": "+14",
+   "v": "+45",
    "k": "Point differential",
-   "rank": 245,
+   "rank": 216,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

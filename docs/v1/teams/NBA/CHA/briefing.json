@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T10:38:08Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 5:38 AM ET",
+ "updated": "2026-12-31T22:10:32Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
  "team": {
   "abbr": "CHA",
   "name": "Charlotte Hornets",
@@ -10,16 +10,16 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "14-18",
- "divisionPlace": "10th in the Eastern Conference",
- "streak": "W5",
+ "record": "14-19",
+ "divisionPlace": "T-10th in the Eastern Conference",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 33",
-  "opponent": "Spurs",
-  "opponentRecord": "29-7",
+  "week": "Game 34",
+  "opponent": "Cavaliers",
+  "opponentRecord": "15-18",
   "home": true,
-  "kickoffISO": "2026-12-31T18:00:00Z",
-  "dateLabel": "Thu, Dec 31",
+  "kickoffISO": "2027-01-02T18:00:00Z",
+  "dateLabel": "Sat, Jan 2",
   "timeLabel": "1:00 PM ET",
   "venue": null,
   "note": null
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 102-79 vs. Magic",
-     "body": "The Hornets beat the Magic 102-79 at home (Tue, Dec 29). They are 14-18, 10th in the Eastern Conference.",
+     "title": "Lost 115-93 vs. Spurs",
+     "body": "The Hornets lost to the Spurs 115-93 at home (Thu, Dec 31). They are 14-19, T-10th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Spurs",
-     "body": "Game 33: vs. the Spurs (29-7), Thu, Dec 31 at 1:00 PM ET.",
+     "title": "Up next: vs. Cavaliers",
+     "body": "Game 34: vs. the Cavaliers (15-18), Sat, Jan 2 at 1:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -123,7 +123,7 @@
    "team": "Charlotte Hornets",
    "abbr": "CHA",
    "w": 14,
-   "l": 18,
+   "l": 19,
    "me": true
   },
   {
@@ -490,9 +490,8 @@
    "label": "Gm 33",
    "labelSpoken": "Game 33",
    "date": "Thu, Dec 31",
-   "time": "1:00 PM ET",
-   "startISO": "2026-12-31T18:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "93-115"
   },
   {
    "wk": "34",
@@ -502,7 +501,8 @@
    "labelSpoken": "Game 34",
    "date": "Sat, Jan 2",
    "time": "1:00 PM ET",
-   "startISO": "2027-01-02T18:00:00Z"
+   "startISO": "2027-01-02T18:00:00Z",
+   "next": true
   },
   {
    "wk": "35",
@@ -986,31 +986,31 @@
   }
  ],
  "scouting": {
-  "title": "San Antonio Spurs",
+  "title": "Cleveland Cavaliers",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 1:00 PM ET"
+    "Sat, Jan 2 · 1:00 PM ET"
    ],
    [
     "Record",
-    "29-7 · 1st in the Western Conference"
+    "15-18 · T-8th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 123-104 at Grizzlies"
+    "L 120-134 at Celtics"
    ],
    [
     "Streak",
-    "W6"
+    "L1"
    ],
    [
     "Offense",
-    "114.7 points per game (9th of 30)"
+    "115.7 points per game (5th of 30)"
    ],
    [
     "Defense",
-    "104.6 points allowed per game (2nd of 30)"
+    "117.0 points allowed per game (24th of 30)"
    ]
   ],
   "keys": [],
@@ -1023,25 +1023,25 @@
  },
  "teamStats": [
   {
-   "v": "105.7",
+   "v": "105.3",
    "k": "Points per game",
    "rank": 30,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3381 points in 32 games"
+   "d": "3474 points in 33 games"
   },
   {
-   "v": "108.1",
+   "v": "108.3",
    "k": "Points allowed per game",
-   "rank": 6,
+   "rank": 7,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3460 allowed"
+   "d": "3575 allowed"
   },
   {
-   "v": "-79",
+   "v": "-101",
    "k": "Point differential",
    "rank": 22,
    "of": 30,
