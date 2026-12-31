@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T03:02:12Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
+ "updated": "2026-12-31T12:41:58Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 7:41 AM ET",
  "team": {
   "abbr": "SBU",
   "name": "St. Bonaventure Bonnies",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-4",
- "divisionPlace": "T-6th in A-10 (0-0 conference)",
- "streak": "W1",
+ "record": "11-4",
+ "divisionPlace": "T-1st in A-10 (1-0 conference)",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "VCU",
-  "opponentRecord": "10-3",
-  "home": true,
-  "kickoffISO": "2026-12-31T01:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Reilly Center",
+  "week": "Game 16",
+  "opponent": "Saint Louis",
+  "opponentRecord": "10-5",
+  "home": false,
+  "kickoffISO": "2027-01-02T21:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "4:00 PM ET",
+  "venue": "Chaifetz Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 88-41 vs. Roberts Wesleyan",
-     "body": "St. Bonaventure beat Roberts Wesleyan 88-41 at home (Mon, Dec 28). That puts them at 10-4, T-6th in A-10 (0-0 conference).",
+     "tag": "new",
+     "title": "Won 78-64 vs. VCU",
+     "body": "St. Bonaventure beat VCU 78-64 at home (Wed, Dec 30). That puts them at 11-4, T-1st in A-10 (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. VCU",
-     "body": "Game 15: vs. VCU (10-3), Wed, Dec 30 at 8:00 PM ET, Reilly Center.",
+     "title": "Up next: at Saint Louis",
+     "body": "Game 16: at Saint Louis (10-5), Sat, Jan 2 at 4:00 PM ET, Chaifetz Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Bonnies Score 78-64 Victory Over VCU in A10 Opener",
+     "body": "The St. Bonaventure University men's basketball team scored a 78-64 win over Atlantic 10 preseason favorite Wednesday night at the Reilly Center.",
+     "sources": [
+      {
+       "name": "St. Bonaventure athletics",
+       "url": "https://gobonnies.com/news/2026/12/30/mens-basketball-bonnies-score-78-64-victory-over-vcu-in-a10-opener.aspx"
+      }
+     ],
+     "image": "https://gobonnies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/2026-27_MBB_VCU_Recap_FP.jpg",
+     "published": "2026-12-31T04:45:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -111,6 +125,13 @@
    "me": false
   },
   {
+   "team": "George Washington Revolutionaries",
+   "abbr": "GW",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "George Mason Patriots",
    "abbr": "GMU",
    "w": 1,
@@ -132,16 +153,16 @@
    "me": false
   },
   {
+   "team": "St. Bonaventure Bonnies",
+   "abbr": "SBU",
+   "w": 1,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "Dayton Flyers",
    "abbr": "DAY",
    "w": 1,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "George Washington Revolutionaries",
-   "abbr": "GW",
-   "w": 0,
    "l": 0,
    "me": false
   },
@@ -156,28 +177,14 @@
    "team": "VCU Rams",
    "abbr": "VCU",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
-  },
-  {
-   "team": "St. Bonaventure Bonnies",
-   "abbr": "SBU",
-   "w": 0,
-   "l": 0,
-   "me": true
   },
   {
    "team": "Saint Louis Billikens",
    "abbr": "SLU",
    "w": 0,
    "l": 1,
-   "me": false
-  },
-  {
-   "team": "Loyola Chicago Ramblers",
-   "abbr": "LUC",
-   "w": 0,
-   "l": 0,
    "me": false
   },
   {
@@ -190,6 +197,13 @@
   {
    "team": "Richmond Spiders",
    "abbr": "RICH",
+   "w": 0,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Loyola Chicago Ramblers",
+   "abbr": "LUC",
    "w": 0,
    "l": 1,
    "me": false
@@ -350,9 +364,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-31T01:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "78-64"
   },
   {
    "wk": "16",
@@ -362,7 +375,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "4:00 PM ET",
-   "startISO": "2027-01-02T21:00:00Z"
+   "startISO": "2027-01-02T21:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -502,31 +516,31 @@
   }
  ],
  "scouting": {
-  "title": "VCU Rams",
+  "title": "Saint Louis Billikens",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 8:00 PM ET · Reilly Center"
+    "Sat, Jan 2 · 4:00 PM ET · Chaifetz Arena"
    ],
    [
     "Record",
-    "10-3 · T-6th in A-10 (0-0 conference)"
+    "10-5 · T-8th in A-10 (0-1 conference)"
    ],
    [
     "Last game",
-    "W 100-71 vs. Morgan State"
+    "L 82-91 at Fordham"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "83.9 points per game (62nd of 365)"
+    "88.9 points per game (18th of 365)"
    ],
    [
     "Defense",
-    "69.7 points allowed per game (122nd of 365)"
+    "73.9 points allowed per game (224th of 365)"
    ]
   ],
   "keys": [],
@@ -539,27 +553,27 @@
  },
  "teamStats": [
   {
-   "v": "77.4",
+   "v": "77.5",
    "k": "Points per game",
-   "rank": 176,
+   "rank": 175,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "1084 points in 14 games"
+   "d": "1162 points in 15 games"
   },
   {
-   "v": "66.1",
+   "v": "66.0",
    "k": "Points allowed per game",
-   "rank": 56,
+   "rank": 55,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "926 allowed"
+   "d": "990 allowed"
   },
   {
-   "v": "+158",
+   "v": "+172",
    "k": "Point differential",
-   "rank": 96,
+   "rank": 86,
    "of": 365,
    "tie": true,
    "lowIsGood": false

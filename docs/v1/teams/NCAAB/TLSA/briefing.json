@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T03:02:12Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
+ "updated": "2026-12-31T12:41:58Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 7:41 AM ET",
  "team": {
   "abbr": "TLSA",
   "name": "Tulsa Golden Hurricane",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-4",
- "divisionPlace": "T-3rd in American (0-0 conference)",
- "streak": "W1",
+ "record": "10-5",
+ "divisionPlace": "T-5th in American (0-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "South Florida",
-  "opponentRecord": "9-5",
+  "week": "Game 16",
+  "opponent": "Florida Atlantic",
+  "opponentRecord": "8-6",
   "home": true,
-  "kickoffISO": "2026-12-31T01:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2027-01-03T19:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "2:00 PM ET",
   "venue": "Reynolds Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 77-48 vs. San Francisco",
-     "body": "Tulsa beat San Francisco 77-48 on a neutral site (Mon, Dec 21). That puts them at 10-4, T-3rd in American (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 88-87 vs. South Florida",
+     "body": "Tulsa lost to South Florida 88-87 at home (Wed, Dec 30). That puts them at 10-5, T-5th in American (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. South Florida",
-     "body": "Game 15: vs. South Florida (9-5), Wed, Dec 30 at 8:00 PM ET, Reynolds Center.",
+     "title": "Up next: vs. Florida Atlantic",
+     "body": "Game 16: vs. Florida Atlantic (8-6), Sun, Jan 3 at 2:00 PM ET, Reynolds Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Late Three Stuns Tulsa in Conference Opener",
+     "body": "TULSA, Okla. — Tulsa fell to South Florida, 88-87, on Wednesday night after Chris Davis Jr. hit a 3-pointer at the buzzer. Tulsa led 48-39 at halftime before South Florida outscored it 49-39 in the second half.",
+     "sources": [
+      {
+       "name": "Tulsa athletics",
+       "url": "https://tulsahurricane.com/news/2026/12/30/mens-basketball-late-three-stuns-tulsa-in-conference-opener"
+      }
+     ],
+     "image": "https://tulsahurricane.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/vsUSF_AT_6_large.jpg",
+     "published": "2026-12-31T04:04:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://tulsahurricane.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/vsFAMU_AT_5_large.jpg",
      "published": "2026-12-12T22:29:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Golden Hurricane Back in Reynolds Ready to Entertain the Rattlers",
-     "body": "Date/Time: December 12, 2026 / 2 PM",
-     "sources": [
-      {
-       "name": "Tulsa athletics",
-       "url": "https://tulsahurricane.com/news/2026/12/11/mens-basketball-golden-hurricane-back-in-reynolds-ready-to-entertain-the-rattlers"
-      }
-     ],
-     "image": "https://tulsahurricane.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/MBB_Haskell_AM_03032.jpg",
-     "published": "2026-12-11T16:03:00Z"
     }
    ]
   }
@@ -176,6 +176,20 @@
   {
    "team": "Rice Owls",
    "abbr": "RICE",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "South Florida Bulls",
+   "abbr": "USF",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Memphis Tigers",
+   "abbr": "MEM",
    "w": 1,
    "l": 0,
    "me": false
@@ -205,26 +219,12 @@
    "team": "Tulsa Golden Hurricane",
    "abbr": "TLSA",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": true
   },
   {
    "team": "North Texas Mean Green",
    "abbr": "UNT",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "South Florida Bulls",
-   "abbr": "USF",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Memphis Tigers",
-   "abbr": "MEM",
    "w": 0,
    "l": 0,
    "me": false
@@ -261,7 +261,7 @@
    "team": "East Carolina Pirates",
    "abbr": "ECU",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   }
  ],
@@ -413,9 +413,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-31T01:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "87-88"
   },
   {
    "wk": "16",
@@ -425,7 +424,8 @@
    "labelSpoken": "Game 16",
    "date": "Sun, Jan 3",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-03T19:00:00Z"
+   "startISO": "2027-01-03T19:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -565,19 +565,19 @@
   }
  ],
  "scouting": {
-  "title": "South Florida Bulls",
+  "title": "Florida Atlantic Owls",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 8:00 PM ET · Reynolds Center"
+    "Sun, Jan 3 · 2:00 PM ET · Reynolds Center"
    ],
    [
     "Record",
-    "9-5 · T-3rd in American (0-0 conference)"
+    "8-6 · T-5th in American (0-0 conference)"
    ],
    [
     "Last game",
-    "W 86-81 at Charleston"
+    "W 109-61 vs. St. Thomas (FL)"
    ],
    [
     "Streak",
@@ -585,11 +585,11 @@
    ],
    [
     "Offense",
-    "85.5 points per game (45th of 365)"
+    "80.9 points per game (121st of 365)"
    ],
    [
     "Defense",
-    "77.6 points allowed per game (292nd of 365)"
+    "77.1 points allowed per game (288th of 365)"
    ]
   ],
   "keys": [],
@@ -602,29 +602,29 @@
  },
  "teamStats": [
   {
-   "v": "82.3",
+   "v": "82.6",
    "k": "Points per game",
-   "rank": 87,
+   "rank": 85,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1152 points in 14 games"
+   "d": "1239 points in 15 games"
   },
   {
-   "v": "63.6",
+   "v": "65.2",
    "k": "Points allowed per game",
-   "rank": 26,
+   "rank": 40,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "890 allowed"
+   "d": "978 allowed"
   },
   {
-   "v": "+262",
+   "v": "+261",
    "k": "Point differential",
-   "rank": 31,
+   "rank": 32,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

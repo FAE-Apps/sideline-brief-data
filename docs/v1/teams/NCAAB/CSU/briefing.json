@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T03:02:12Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
+ "updated": "2026-12-31T12:41:58Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 7:41 AM ET",
  "team": {
   "abbr": "CSU",
   "name": "Colorado State Rams",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-5",
- "divisionPlace": "6th in Pac-12 by overall record",
- "streak": "W1",
+ "record": "9-6",
+ "divisionPlace": "T-6th in Pac-12 by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Wisconsin",
-  "opponentRecord": "8-5",
-  "home": false,
-  "kickoffISO": "2026-12-31T01:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Kohl Center",
+  "week": "Game 16",
+  "opponent": "CSU Pueblo",
+  "opponentRecord": null,
+  "home": true,
+  "kickoffISO": "2027-01-02T23:30:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "6:30 PM ET",
+  "venue": "Moby Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 96-74 vs. Florida Atlantic",
-     "body": "Colorado State beat Florida Atlantic 96-74 on a neutral site (Sun, Dec 20). That puts them at 9-5, 6th in Pac-12 by overall record.",
+     "tag": "new",
+     "title": "Lost 69-61 at Wisconsin",
+     "body": "Colorado State lost to Wisconsin 69-61 on the road (Wed, Dec 30). That puts them at 9-6, T-6th in Pac-12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Wisconsin",
-     "body": "Game 15: at Wisconsin (8-5), Wed, Dec 30 at 8:00 PM ET, Kohl Center.",
+     "title": "Up next: vs. CSU Pueblo",
+     "body": "Game 16: vs. CSU Pueblo, Sat, Jan 2 at 6:30 PM ET, Moby Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Rams Resilient in Loss",
+     "body": "Colorado State unable to overcome rebounding deficit",
+     "sources": [
+      {
+       "name": "Colorado State athletics",
+       "url": "https://csurams.com/news/2026/12/30/mens-basketball-rams-resilient-in-loss"
+      }
+     ],
+     "image": "https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/DSC01741.jpg",
+     "published": "2026-12-31T04:00:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/lanaefoxMBBvsboise-37.jpg",
      "published": "2026-12-16T00:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Extra Work Makes Win Extra Sweet",
-     "body": "Rams outlast Cowboys in double overtime",
-     "sources": [
-      {
-       "name": "Colorado State athletics",
-       "url": "https://csurams.com/news/2026/12/11/mens-basketball-extra-work-makes-win-extra-sweet"
-      }
-     ],
-     "image": "https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/DSC00846.jpg",
-     "published": "2026-12-12T05:06:00Z"
     }
    ]
   }
@@ -174,16 +174,16 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Texas State Bobcats",
-   "abbr": "TXST",
+   "team": "Oregon State Beavers",
+   "abbr": "ORST",
    "w": 14,
    "l": 2,
    "me": false
   },
   {
-   "team": "Oregon State Beavers",
-   "abbr": "ORST",
-   "w": 13,
+   "team": "Texas State Bobcats",
+   "abbr": "TXST",
+   "w": 14,
    "l": 2,
    "me": false
   },
@@ -212,7 +212,7 @@
    "team": "Colorado State Rams",
    "abbr": "CSU",
    "w": 9,
-   "l": 5,
+   "l": 6,
    "me": true
   },
   {
@@ -385,9 +385,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-31T01:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "61-69"
   },
   {
    "wk": "16",
@@ -397,7 +396,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "6:30 PM ET",
-   "startISO": "2027-01-02T23:30:00Z"
+   "startISO": "2027-01-02T23:30:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -536,67 +536,32 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": {
-  "title": "Wisconsin Badgers",
-  "facts": [
-   [
-    "Game",
-    "Wed, Dec 30 · 8:00 PM ET · Kohl Center"
-   ],
-   [
-    "Record",
-    "8-5 · T-8th in Big Ten (1-1 conference)"
-   ],
-   [
-    "Last game",
-    "W 71-40 vs. Purdue Fort Wayne"
-   ],
-   [
-    "Streak",
-    "W2"
-   ],
-   [
-    "Offense",
-    "71.7 points per game (293rd of 365)"
-   ],
-   [
-    "Defense",
-    "64.3 points allowed per game (31st of 365)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeBasketballData.com",
-    "url": "https://collegebasketballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "80.6",
+   "v": "79.3",
    "k": "Points per game",
-   "rank": 123,
+   "rank": 144,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1129 points in 14 games"
+   "d": "1190 points in 15 games"
   },
   {
-   "v": "78.0",
+   "v": "77.4",
    "k": "Points allowed per game",
-   "rank": 299,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "1092 allowed"
-  },
-  {
-   "v": "+37",
-   "k": "Point differential",
-   "rank": 222,
+   "rank": 292,
    "of": 365,
    "tie": false,
+   "lowIsGood": true,
+   "d": "1161 allowed"
+  },
+  {
+   "v": "+29",
+   "k": "Point differential",
+   "rank": 226,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

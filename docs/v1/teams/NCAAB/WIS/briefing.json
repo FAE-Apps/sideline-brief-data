@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T03:02:12Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
+ "updated": "2026-12-31T12:41:58Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 7:41 AM ET",
  "team": {
   "abbr": "WIS",
   "name": "Wisconsin Badgers",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-5",
+ "record": "9-5",
  "divisionPlace": "T-8th in Big Ten (1-1 conference)",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Colorado State",
-  "opponentRecord": "9-5",
+  "week": "Game 15",
+  "opponent": "No. 1 Illinois",
+  "opponentRecord": "12-1",
   "home": true,
-  "kickoffISO": "2026-12-31T01:00:00Z",
-  "dateLabel": "Wed, Dec 30",
+  "kickoffISO": "2027-01-03T01:00:00Z",
+  "dateLabel": "Sat, Jan 2",
   "timeLabel": "8:00 PM ET",
   "venue": "Kohl Center",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 71-40 vs. Purdue Fort Wayne",
-     "body": "Wisconsin beat Purdue Fort Wayne 71-40 at home (Tue, Dec 22). That puts them at 8-5, T-8th in Big Ten (1-1 conference).",
+     "tag": "new",
+     "title": "Won 69-61 vs. Colorado State",
+     "body": "Wisconsin beat Colorado State 69-61 at home (Wed, Dec 30). That puts them at 9-5, T-8th in Big Ten (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Colorado State",
-     "body": "Game 14: vs. Colorado State (9-5), Wed, Dec 30 at 8:00 PM ET, Kohl Center.",
+     "title": "Up next: vs. Illinois",
+     "body": "Game 15: vs. No. 1 Illinois (12-1), Sat, Jan 2 at 8:00 PM ET, Kohl Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Wisconsin wraps 2026 with a 69-61 win over Colorado State",
+     "body": "MADISON, Wis. – The Wisconsin men's basketball team (9-5, 1-1 Big Ten) surged past Colorado State (9-6, 0-0 PAC-12), 69-61, on Wednesday, Dec. 30, at the Kohl Center.",
+     "sources": [
+      {
+       "name": "Wisconsin athletics",
+       "url": "https://uwbadgers.com/news/2026/12/30/mens-basketball-wisconsin-wraps-2026-with-a-win-over-colorado-state"
+      }
+     ],
+     "image": "https://uwbadgers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/MBB-20261230-CSU-OAMEK-091.jpg",
+     "published": "2026-12-31T04:07:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://uwbadgers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/MBB-20261212-VILL-121759-03916__1_.jpg",
      "published": "2026-12-12T19:14:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Badgers to host three Greg Gard Shows live at Buck and Honey’s",
-     "body": "MADISON, Wis. – Wisconsin men's basketball fans are invited to join the Badgers at Buck and Honey's as UW hosts three live editions of The Greg Gard Show at local area restaurants this season.",
-     "sources": [
-      {
-       "name": "Wisconsin athletics",
-       "url": "https://uwbadgers.com/news/2026/12/11/mens-basketball-badgers-to-host-three-greg-gard-shows-live-at-buck-and-honey-s"
-      }
-     ],
-     "image": "https://uwbadgers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/MBB-20261211-Greg_Gard_Radio_Show-Web.jpg",
-     "published": "2026-12-11T18:06:00Z"
     }
    ]
   }
@@ -244,18 +244,18 @@
    "me": false
   },
   {
-   "team": "Michigan Wolverines",
-   "abbr": "MICH",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Wisconsin Badgers",
    "abbr": "WIS",
    "w": 1,
    "l": 1,
    "me": true
+  },
+  {
+   "team": "Michigan Wolverines",
+   "abbr": "MICH",
+   "w": 1,
+   "l": 1,
+   "me": false
   },
   {
    "team": "Maryland Terrapins",
@@ -438,9 +438,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 30",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-31T01:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "69-61"
   },
   {
    "wk": "15",
@@ -450,7 +449,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "8:00 PM ET",
-   "startISO": "2027-01-03T01:00:00Z"
+   "startISO": "2027-01-03T01:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -622,31 +622,35 @@
   }
  ],
  "scouting": {
-  "title": "Colorado State Rams",
+  "title": "Illinois Fighting Illini",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 8:00 PM ET · Kohl Center"
+    "Sat, Jan 2 · 8:00 PM ET · Kohl Center"
    ],
    [
     "Record",
-    "9-5 · 6th in Pac-12 by overall record"
+    "12-1 · T-1st in Big Ten (2-0 conference)"
+   ],
+   [
+    "Ranking",
+    "No. 1 in the AP Top 25"
    ],
    [
     "Last game",
-    "W 96-74 vs. Florida Atlantic"
+    "W 99-76 vs. Seattle U"
    ],
    [
     "Streak",
-    "W1"
+    "W10"
    ],
    [
     "Offense",
-    "80.6 points per game (123rd of 365)"
+    "106.0 points per game (1st of 365)"
    ],
    [
     "Defense",
-    "78.0 points allowed per game (299th of 365)"
+    "73.0 points allowed per game (205th of 365)"
    ]
   ],
   "keys": [],
@@ -659,29 +663,29 @@
  },
  "teamStats": [
   {
-   "v": "71.7",
+   "v": "71.5",
    "k": "Points per game",
-   "rank": 293,
+   "rank": 294,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "932 points in 13 games"
+   "d": "1001 points in 14 games"
   },
   {
-   "v": "64.3",
+   "v": "64.1",
    "k": "Points allowed per game",
-   "rank": 31,
+   "rank": 29,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "836 allowed"
+   "d": "897 allowed"
   },
   {
-   "v": "+96",
+   "v": "+104",
    "k": "Point differential",
-   "rank": 163,
+   "rank": 154,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

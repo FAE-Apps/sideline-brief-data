@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T03:02:12Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
+ "updated": "2026-12-31T12:41:58Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 7:41 AM ET",
  "team": {
   "abbr": "GTWN",
   "name": "Georgetown Hoyas",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-5",
- "divisionPlace": "T-10th in Big East (0-2 conference)",
- "streak": "L2",
+ "record": "10-5",
+ "divisionPlace": "T-8th in Big East (1-2 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Xavier",
+  "week": "Game 16",
+  "opponent": "Villanova",
   "opponentRecord": "10-4",
   "home": true,
-  "kickoffISO": "2026-12-31T01:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2027-01-03T17:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "12:00 PM ET",
   "venue": "Capital One Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 87-63 at UConn",
-     "body": "Georgetown lost to No. 21 UConn 87-63 on the road (Wed, Dec 23). That puts them at 9-5, T-10th in Big East (0-2 conference).",
+     "tag": "new",
+     "title": "Won 85-83 vs. Xavier",
+     "body": "Georgetown beat Xavier 85-83 at home (Wed, Dec 30). That puts them at 10-5, T-8th in Big East (1-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Xavier",
-     "body": "Game 15: vs. Xavier (10-4), Wed, Dec 30 at 8:00 PM ET, Capital One Arena.",
+     "title": "Up next: vs. Villanova",
+     "body": "Game 16: vs. Villanova (10-4), Sun, Jan 3 at 12:00 PM ET, Capital One Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Lowe’s 3-Pointer Pushes Hoyas Past Xavier 85-83",
+     "body": "WASHINGTON – Despite a second-half surge, Jaland Lowe poured in 28 points, including the game-winning 3-pointer with seven seconds left in regulation, to push the Hoyas past the visiting Xavier University Musketeers 85-83 on Wednesday evening at Capital One Arena.",
+     "sources": [
+      {
+       "name": "Georgetown athletics",
+       "url": "https://guhoyas.com/news/2026/12/30/mens-basketball-lowes-3-pointer-pushes-hoyas-past-xavier-85-83.aspx"
+      }
+     ],
+     "image": "https://guhoyas.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/20261230MBB023.jpg",
+     "published": "2026-12-31T04:55:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://guhoyas.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/20261212MBB003.jpg",
      "published": "2026-12-15T23:30:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Hoyas Fall 79-71 to North Carolina",
-     "body": "WASHINGTON – Despite Jaland Lowe (22) and Elmarko Jackson (20) combining for 42 points, the Georgetown University men's basketball team couldn't contain the University of North Carolina Tar Heels, falling 79-71 on Saturday afternoon at Capital One Arena. With the loss in Washington, D.C.",
-     "sources": [
-      {
-       "name": "Georgetown athletics",
-       "url": "https://guhoyas.com/news/2026/12/12/mens-basketball-hoyas-fall-79-71-to-north-carolina.aspx"
-      }
-     ],
-     "image": "https://guhoyas.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/20261212MBB022.jpg",
-     "published": "2026-12-12T20:28:00Z"
     }
    ]
   }
@@ -209,13 +209,6 @@
    "me": false
   },
   {
-   "team": "Xavier Musketeers",
-   "abbr": "XAV",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Creighton Bluejays",
    "abbr": "CREI",
    "w": 1,
@@ -239,9 +232,16 @@
   {
    "team": "Georgetown Hoyas",
    "abbr": "GTWN",
-   "w": 0,
+   "w": 1,
    "l": 2,
    "me": true
+  },
+  {
+   "team": "Xavier Musketeers",
+   "abbr": "XAV",
+   "w": 1,
+   "l": 2,
+   "me": false
   },
   {
    "team": "Butler Bulldogs",
@@ -399,9 +399,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-31T01:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "85-83"
   },
   {
    "wk": "16",
@@ -411,7 +410,8 @@
    "labelSpoken": "Game 16",
    "date": "Sun, Jan 3",
    "time": "12:00 PM ET",
-   "startISO": "2027-01-03T17:00:00Z"
+   "startISO": "2027-01-03T17:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -575,11 +575,11 @@
   }
  ],
  "scouting": {
-  "title": "Xavier Musketeers",
+  "title": "Villanova Wildcats",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 8:00 PM ET · Capital One Arena"
+    "Sun, Jan 3 · 12:00 PM ET · Capital One Arena"
    ],
    [
     "Record",
@@ -587,19 +587,19 @@
    ],
    [
     "Last game",
-    "W 71-65 vs. Creighton"
+    "W 78-59 vs. Fairleigh Dickinson"
    ],
    [
     "Streak",
-    "W1"
+    "W2"
    ],
    [
     "Offense",
-    "81.5 points per game (110th of 365)"
+    "75.0 points per game (227th of 365)"
    ],
    [
     "Defense",
-    "69.3 points allowed per game (110th of 365)"
+    "66.9 points allowed per game (71st of 365)"
    ]
   ],
   "keys": [],
@@ -612,27 +612,27 @@
  },
  "teamStats": [
   {
-   "v": "82.6",
+   "v": "82.8",
    "k": "Points per game",
-   "rank": 82,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "1157 points in 14 games"
-  },
-  {
-   "v": "75.1",
-   "k": "Points allowed per game",
-   "rank": 249,
+   "rank": 80,
    "of": 365,
    "tie": false,
-   "lowIsGood": true,
-   "d": "1051 allowed"
+   "lowIsGood": false,
+   "d": "1242 points in 15 games"
   },
   {
-   "v": "+106",
+   "v": "75.6",
+   "k": "Points allowed per game",
+   "rank": 256,
+   "of": 365,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "1134 allowed"
+  },
+  {
+   "v": "+108",
    "k": "Point differential",
-   "rank": 152,
+   "rank": 149,
    "of": 365,
    "tie": true,
    "lowIsGood": false

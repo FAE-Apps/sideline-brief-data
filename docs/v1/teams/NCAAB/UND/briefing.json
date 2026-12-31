@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T03:02:12Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
+ "updated": "2026-12-31T12:41:58Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 7:41 AM ET",
  "team": {
   "abbr": "UND",
   "name": "North Dakota Fighting Hawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-8",
- "divisionPlace": "T-4th in Summit by overall record",
- "streak": "L2",
+ "record": "9-8",
+ "divisionPlace": "T-3rd in Summit by overall record",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 17",
-  "opponent": "Minnesota Morris",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-31T02:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "9:00 PM ET",
-  "venue": "Betty Engelstad Sioux Center",
+  "week": "Game 18",
+  "opponent": "UNLV",
+  "opponentRecord": "8-6",
+  "home": false,
+  "kickoffISO": "2027-01-03T01:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "8:00 PM ET",
+  "venue": "Thomas & Mack Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 106-58 at Colorado",
-     "body": "North Dakota lost to Colorado 106-58 on the road (Tue, Dec 22). That puts them at 8-8, T-4th in Summit by overall record.",
+     "tag": "new",
+     "title": "Won 129-68 vs. Minnesota Morris",
+     "body": "North Dakota beat Minnesota Morris 129-68 at home (Wed, Dec 30). That puts them at 9-8, T-3rd in Summit by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Minnesota Morris",
-     "body": "Game 17: vs. Minnesota Morris, Wed, Dec 30 at 9:00 PM ET, Betty Engelstad Sioux Center.",
+     "title": "Up next: at UNLV",
+     "body": "Game 18: at UNLV (8-6), Sat, Jan 2 at 8:00 PM ET, Thomas & Mack Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Hawks Shatter Multiple Programs Records in Win Over Minnesota Morris",
+     "body": "GRAND FORKS, N.D. – The University of North Dakota men's basketball team set several new program records in a 129-68 victory over Minnesota Morris on Wednesday night.",
+     "sources": [
+      {
+       "name": "North Dakota athletics",
+       "url": "https://fightinghawks.com/news/2026/12/30/mens-basketball-hawks-shatter-multiple-programs-records-in-win-over-minnesota-morris.aspx"
+      }
+     ],
+     "image": "https://fightinghawks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/A49V1600__1_.jpg",
+     "published": "2026-12-31T05:14:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://fightinghawks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/A49V1110.jpg",
      "published": "2026-12-16T19:21:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "North Dakota's Comeback Bid Falls Short at CSUN",
-     "body": "NORTHRIDGE, Calif. – The University of North Dakota men's basketball team fell in a hard-fought battle at Cal State Northridge to close out a three-game road swing. The Fighting Hawks move to 7-6 on the season after dropping their last two contests.",
-     "sources": [
-      {
-       "name": "North Dakota athletics",
-       "url": "https://fightinghawks.com/news/2026/12/12/mens-basketball-north-dakotas-comeback-bid-falls-short-at-csun.aspx"
-      }
-     ],
-     "image": "https://fightinghawks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/zMBB_vs._ND-64.jpg",
-     "published": "2026-12-13T05:50:00Z"
     }
    ]
   }
@@ -183,9 +183,16 @@
   {
    "team": "Kansas City Roos",
    "abbr": "KC",
-   "w": 9,
+   "w": 10,
    "l": 7,
    "me": false
+  },
+  {
+   "team": "North Dakota Fighting Hawks",
+   "abbr": "UND",
+   "w": 9,
+   "l": 8,
+   "me": true
   },
   {
    "team": "St. Thomas-Minnesota Tommies",
@@ -193,13 +200,6 @@
    "w": 9,
    "l": 8,
    "me": false
-  },
-  {
-   "team": "North Dakota Fighting Hawks",
-   "abbr": "UND",
-   "w": 8,
-   "l": 8,
-   "me": true
   },
   {
    "team": "Oral Roberts Golden Eagles",
@@ -398,9 +398,8 @@
    "label": "Gm 17",
    "labelSpoken": "Game 17",
    "date": "Wed, Dec 30",
-   "time": "9:00 PM ET",
-   "startISO": "2026-12-31T02:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "129-68"
   },
   {
    "wk": "18",
@@ -410,7 +409,8 @@
    "labelSpoken": "Game 18",
    "date": "Sat, Jan 2",
    "time": "8:00 PM ET",
-   "startISO": "2027-01-03T01:00:00Z"
+   "startISO": "2027-01-03T01:00:00Z",
+   "next": true
   },
   {
    "wk": "19",
@@ -547,32 +547,67 @@
    "startISO": "2027-02-28T01:00:00Z"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "UNLV Rebels",
+  "facts": [
+   [
+    "Game",
+    "Sat, Jan 2 · 8:00 PM ET · Thomas & Mack Center"
+   ],
+   [
+    "Record",
+    "8-6 · 10th in Mountain West by overall record"
+   ],
+   [
+    "Last game",
+    "W 88-62 vs. Westminster (UT)"
+   ],
+   [
+    "Streak",
+    "W2"
+   ],
+   [
+    "Offense",
+    "78.8 points per game (154th of 365)"
+   ],
+   [
+    "Defense",
+    "77.1 points allowed per game (285th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "75.5",
+   "v": "78.6",
    "k": "Points per game",
-   "rank": 218,
+   "rank": 157,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1208 points in 16 games"
+   "d": "1337 points in 17 games"
   },
   {
-   "v": "79.2",
+   "v": "78.6",
    "k": "Points allowed per game",
-   "rank": 319,
+   "rank": 308,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1268 allowed"
+   "d": "1336 allowed"
   },
   {
-   "v": "-60",
+   "v": "+1",
    "k": "Point differential",
-   "rank": 300,
+   "rank": 257,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

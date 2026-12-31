@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T03:02:12Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
+ "updated": "2026-12-31T12:41:58Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 7:41 AM ET",
  "team": {
   "abbr": "LR",
   "name": "Little Rock Trojans",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-9",
+ "record": "6-9",
  "divisionPlace": "9th in UAC by overall record",
- "streak": "L2",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Stetson",
-  "opponentRecord": "4-11",
+  "week": "Game 16",
+  "opponent": "Florida Gulf Coast",
+  "opponentRecord": "7-8",
   "home": true,
-  "kickoffISO": "2026-12-31T01:00:00Z",
-  "dateLabel": "Wed, Dec 30",
+  "kickoffISO": "2027-01-03T01:00:00Z",
+  "dateLabel": "Sat, Jan 2",
   "timeLabel": "8:00 PM ET",
   "venue": "Jack Stephens Center",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 102-67 at Memphis",
-     "body": "Little Rock lost to Memphis 102-67 on the road (Tue, Dec 22). That puts them at 5-9, 9th in UAC by overall record.",
+     "tag": "new",
+     "title": "Won 90-88 vs. Stetson",
+     "body": "Little Rock beat Stetson 90-88 at home (Wed, Dec 30). That puts them at 6-9, 9th in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Stetson",
-     "body": "Game 15: vs. Stetson (4-11), Wed, Dec 30 at 8:00 PM ET, Jack Stephens Center.",
+     "title": "Up next: vs. Florida Gulf Coast",
+     "body": "Game 16: vs. Florida Gulf Coast (7-8), Sat, Jan 2 at 8:00 PM ET, Jack Stephens Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -115,7 +115,7 @@
   {
    "team": "Little Rock Trojans",
    "abbr": "LR",
-   "w": 5,
+   "w": 6,
    "l": 9,
    "me": true
   }
@@ -268,9 +268,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Wed, Dec 30",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-31T01:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "90-88"
   },
   {
    "wk": "16",
@@ -280,7 +279,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "8:00 PM ET",
-   "startISO": "2027-01-03T01:00:00Z"
+   "startISO": "2027-01-03T01:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -444,31 +444,31 @@
   }
  ],
  "scouting": {
-  "title": "Stetson Hatters",
+  "title": "Florida Gulf Coast Eagles",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 8:00 PM ET · Jack Stephens Center"
+    "Sat, Jan 2 · 8:00 PM ET · Jack Stephens Center"
    ],
    [
     "Record",
-    "4-11 · 7th in ASUN by overall record"
+    "7-8 · 4th in ASUN by overall record"
    ],
    [
     "Last game",
-    "L 77-79 at Central Arkansas"
+    "W 78-55 vs. Florida Tech"
    ],
    [
     "Streak",
-    "L2"
+    "W1"
    ],
    [
     "Offense",
-    "74.1 points per game (244th of 365)"
+    "80.5 points per game (124th of 365)"
    ],
    [
     "Defense",
-    "80.2 points allowed per game (328th of 365)"
+    "73.3 points allowed per game (209th of 365)"
    ]
   ],
   "keys": [],
@@ -481,29 +481,29 @@
  },
  "teamStats": [
   {
-   "v": "78.2",
+   "v": "79.0",
    "k": "Points per game",
-   "rank": 164,
+   "rank": 150,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1095 points in 14 games"
+   "d": "1185 points in 15 games"
   },
   {
-   "v": "81.2",
+   "v": "81.7",
    "k": "Points allowed per game",
-   "rank": 339,
+   "rank": 341,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1137 allowed"
+   "d": "1225 allowed"
   },
   {
-   "v": "-42",
+   "v": "-40",
    "k": "Point differential",
-   "rank": 288,
+   "rank": 289,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

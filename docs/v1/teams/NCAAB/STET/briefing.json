@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T03:02:12Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
+ "updated": "2026-12-31T12:41:58Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 7:41 AM ET",
  "team": {
   "abbr": "STET",
   "name": "Stetson Hatters",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-11",
- "divisionPlace": "7th in ASUN by overall record",
- "streak": "L2",
+ "record": "4-12",
+ "divisionPlace": "T-7th in ASUN by overall record",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Little Rock",
-  "opponentRecord": "5-9",
-  "home": false,
-  "kickoffISO": "2026-12-31T01:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Jack Stephens Center",
+  "week": "Game 17",
+  "opponent": "UT Arlington",
+  "opponentRecord": "8-6",
+  "home": true,
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Edmunds Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 79-77 at Central Arkansas",
-     "body": "Stetson lost to Central Arkansas 79-77 on the road (Mon, Dec 28). That puts them at 4-11, 7th in ASUN by overall record.",
+     "tag": "new",
+     "title": "Lost 90-88 at Little Rock",
+     "body": "Stetson lost to Little Rock 90-88 on the road (Wed, Dec 30). That puts them at 4-12, T-7th in ASUN by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Little Rock",
-     "body": "Game 16: at Little Rock (5-9), Wed, Dec 30 at 8:00 PM ET, Jack Stephens Center.",
+     "title": "Up next: vs. UT Arlington",
+     "body": "Game 17: vs. UT Arlington (8-6), Sat, Jan 2 at 2:00 PM ET, Edmunds Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Hatters Erase 17-Point Deficit, Fall in Overtime at Little Rock, 90-88",
+     "body": "LITTLE ROCK, Ark. – The Stetson University men's basketball team erased a 17-point second-half deficit to force overtime but fell just short in a 90-88 decision against Little Rock at the Jack Stephens Center on Wednesday night.",
+     "sources": [
+      {
+       "name": "Stetson athletics",
+       "url": "https://gohatters.com/news/2026/12/30/mens-basketball-hatters-erase-17-point-deficit-fall-in-overtime-at-little-rock-90-88.aspx"
+      }
+     ],
+     "image": "https://gohatters.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/55642969924_35cff8b2c8_o.jpg",
+     "published": "2026-12-31T04:05:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -149,7 +163,7 @@
    "team": "Stetson Hatters",
    "abbr": "STET",
    "w": 4,
-   "l": 11,
+   "l": 12,
    "me": true
   },
   {
@@ -318,9 +332,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Wed, Dec 30",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-31T01:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "88-90"
   },
   {
    "wk": "17",
@@ -330,7 +343,8 @@
    "labelSpoken": "Game 17",
    "date": "Sat, Jan 2",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-02T19:00:00Z"
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -462,31 +476,31 @@
   }
  ],
  "scouting": {
-  "title": "Little Rock Trojans",
+  "title": "UT Arlington Mavericks",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 8:00 PM ET · Jack Stephens Center"
+    "Sat, Jan 2 · 2:00 PM ET · Edmunds Center"
    ],
    [
     "Record",
-    "5-9 · 9th in UAC by overall record"
+    "8-6 · T-3rd in UAC by overall record"
    ],
    [
     "Last game",
-    "L 67-102 at Memphis"
+    "W 91-63 vs. Arlington Baptist"
    ],
    [
     "Streak",
-    "L2"
+    "W1"
    ],
    [
     "Offense",
-    "78.2 points per game (164th of 365)"
+    "83.5 points per game (72nd of 365)"
    ],
    [
     "Defense",
-    "81.2 points allowed per game (339th of 365)"
+    "77.2 points allowed per game (290th of 365)"
    ]
   ],
   "keys": [],
@@ -499,29 +513,29 @@
  },
  "teamStats": [
   {
-   "v": "74.1",
+   "v": "75.0",
    "k": "Points per game",
-   "rank": 244,
+   "rank": 227,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "1112 points in 15 games"
+   "d": "1200 points in 16 games"
   },
   {
-   "v": "80.2",
+   "v": "80.8",
    "k": "Points allowed per game",
-   "rank": 328,
+   "rank": 336,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1203 allowed"
+   "d": "1293 allowed"
   },
   {
-   "v": "-91",
+   "v": "-93",
    "k": "Point differential",
-   "rank": 315,
+   "rank": 317,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

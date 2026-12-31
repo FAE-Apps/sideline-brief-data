@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T03:02:12Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
+ "updated": "2026-12-31T12:41:58Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 7:41 AM ET",
  "team": {
   "abbr": "LOU",
   "name": "Louisville Cardinals",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-4",
- "divisionPlace": "T-7th in ACC (0-0 conference)",
- "streak": "W2",
+ "record": "10-4",
+ "divisionPlace": "T-1st in ACC (1-0 conference)",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Virginia Tech",
-  "opponentRecord": "11-3",
-  "home": false,
-  "kickoffISO": "2026-12-31T01:00:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "8:00 PM ET",
-  "venue": "Cassell Coliseum",
+  "week": "Game 15",
+  "opponent": "Stanford",
+  "opponentRecord": "10-5",
+  "home": true,
+  "kickoffISO": "2027-01-02T23:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "6:00 PM ET",
+  "venue": "KFC Yum! Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 61-55 vs. Eastern Michigan",
-     "body": "Louisville beat Eastern Michigan 61-55 at home (Sat, Dec 19). That puts them at 9-4, T-7th in ACC (0-0 conference).",
+     "tag": "new",
+     "title": "Won 84-80 at Virginia Tech",
+     "body": "Louisville beat Virginia Tech 84-80 on the road (Wed, Dec 30). That puts them at 10-4, T-1st in ACC (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Virginia Tech",
-     "body": "Game 14: at Virginia Tech (11-3), Wed, Dec 30 at 8:00 PM ET, Cassell Coliseum.",
+     "title": "Up next: vs. Stanford",
+     "body": "Game 15: vs. Stanford (10-5), Sat, Jan 2 at 6:00 PM ET, KFC Yum! Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Louisville Outlasts Virginia Tech 84-80",
+     "body": "BLACKSBURG, Va. – University of Louisville men's basketball outlasted Virginia Tech 84-80 on Wednesday night to open Atlantic Coast Conference play 1-0 on the road.",
+     "sources": [
+      {
+       "name": "Louisville athletics",
+       "url": "https://gocards.com/news/2026/12/31/mens-basketball-louisville-outlasts-virginia-tech-84-80"
+      }
+     ],
+     "image": "https://gocards.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/MP_18156.png",
+     "published": "2026-12-31T05:19:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://gocards.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/TSM_0392__1_.png",
      "published": "2026-12-13T02:05:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Battle of the Bluegrass Queued Up for Cards",
-     "body": "LOUISVILLE, Ky. - Louisville men's basketball is set to head to Lexington for the 59th edition of the Battle of the Bluegrass on Saturday afternoon. The Cardinals and Wildcats will tip at 4 p.m.",
-     "sources": [
-      {
-       "name": "Louisville athletics",
-       "url": "https://gocards.com/news/2026/12/11/mens-basketball-battle-of-the-bluegrass-queued-up-for-cards"
-      }
-     ],
-     "image": "https://gocards.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/26/MP_BKCM2026-27vST_JOHNS_134.JPG",
-     "published": "2026-12-11T13:01:00Z"
     }
    ]
   }
@@ -209,6 +209,13 @@
    "me": false
   },
   {
+   "team": "Louisville Cardinals",
+   "abbr": "LOU",
+   "w": 1,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "North Carolina Tar Heels",
    "abbr": "UNC",
    "w": 2,
@@ -237,13 +244,6 @@
    "me": false
   },
   {
-   "team": "Virginia Tech Hokies",
-   "abbr": "VT",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Boston College Eagles",
    "abbr": "BC",
    "w": 0,
@@ -258,18 +258,18 @@
    "me": false
   },
   {
+   "team": "Virginia Tech Hokies",
+   "abbr": "VT",
+   "w": 0,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Wake Forest Demon Deacons",
    "abbr": "WAKE",
    "w": 0,
    "l": 0,
    "me": false
-  },
-  {
-   "team": "Louisville Cardinals",
-   "abbr": "LOU",
-   "w": 0,
-   "l": 0,
-   "me": true
   },
   {
    "team": "Stanford Cardinal",
@@ -438,9 +438,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 30",
-   "time": "8:00 PM ET",
-   "startISO": "2026-12-31T01:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "84-80"
   },
   {
    "wk": "15",
@@ -450,7 +449,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "6:00 PM ET",
-   "startISO": "2027-01-02T23:00:00Z"
+   "startISO": "2027-01-02T23:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -622,31 +622,31 @@
   }
  ],
  "scouting": {
-  "title": "Virginia Tech Hokies",
+  "title": "Stanford Cardinal",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 8:00 PM ET · Cassell Coliseum"
+    "Sat, Jan 2 · 6:00 PM ET · KFC Yum! Center"
    ],
    [
     "Record",
-    "11-3 · T-7th in ACC (0-0 conference)"
+    "10-5 · T-8th in ACC (0-1 conference)"
    ],
    [
     "Last game",
-    "W 77-54 vs. VMI"
+    "L 49-60 at Notre Dame"
    ],
    [
     "Streak",
-    "W4"
+    "L1"
    ],
    [
     "Offense",
-    "80.1 points per game (130th of 365)"
+    "71.7 points per game (293rd of 365)"
    ],
    [
     "Defense",
-    "66.6 points allowed per game (67th of 365)"
+    "65.1 points allowed per game (38th of 365)"
    ]
   ],
   "keys": [],
@@ -659,29 +659,29 @@
  },
  "teamStats": [
   {
-   "v": "79.6",
+   "v": "79.9",
    "k": "Points per game",
-   "rank": 139,
+   "rank": 134,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1035 points in 13 games"
+   "d": "1119 points in 14 games"
   },
   {
-   "v": "71.5",
+   "v": "72.1",
    "k": "Points allowed per game",
-   "rank": 168,
+   "rank": 183,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "929 allowed"
+   "d": "1009 allowed"
   },
   {
-   "v": "+106",
+   "v": "+110",
    "k": "Point differential",
-   "rank": 152,
+   "rank": 145,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

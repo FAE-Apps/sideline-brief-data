@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T03:02:12Z",
- "updatedLabel": "Wed, Dec 30, 2026 · 10:02 PM ET",
+ "updated": "2026-12-31T12:41:58Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 7:41 AM ET",
  "team": {
   "abbr": "ECU",
   "name": "East Carolina Pirates",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-8",
- "divisionPlace": "T-3rd in American (0-0 conference)",
- "streak": "L3",
+ "record": "5-9",
+ "divisionPlace": "T-5th in American (0-1 conference)",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Memphis",
-  "opponentRecord": "8-5",
+  "week": "Game 15",
+  "opponent": "UAB",
+  "opponentRecord": "7-8",
   "home": false,
-  "kickoffISO": "2026-12-31T02:30:00Z",
-  "dateLabel": "Wed, Dec 30",
-  "timeLabel": "9:30 PM ET",
-  "venue": "FedExForum",
+  "kickoffISO": "2027-01-02T19:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Bartow Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 89-80 vs. Campbell",
-     "body": "East Carolina lost to Campbell 89-80 at home (Fri, Dec 18). That puts them at 5-8, T-3rd in American (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 89-73 at Memphis",
+     "body": "East Carolina lost to Memphis 89-73 on the road (Wed, Dec 30). That puts them at 5-9, T-5th in American (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Memphis",
-     "body": "Game 14: at Memphis (8-5), Wed, Dec 30 at 9:30 PM ET, FedExForum.",
+     "title": "Up next: at UAB",
+     "body": "Game 15: at UAB (7-8), Sat, Jan 2 at 2:00 PM ET, Bartow Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Pirates Drop American Conference Opener At Memphis, 89-73",
+     "body": "Memphis, Tenn. – Brycen Blaine scored a team-high 17 points but East Carolina fell in its American Conference opener to Memphis, 89-73, on Wednesday night at FedEx Forum.",
+     "sources": [
+      {
+       "name": "East Carolina athletics",
+       "url": "https://ecupirates.com/news/2026/12/31/mens-basketball-pirates-drop-american-conference-opener-at-memphis-89-73"
+      }
+     ],
+     "image": "https://ecupirates.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/Kaseem_Memphis_Recap.jpg",
+     "published": "2026-12-31T06:18:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://ecupirates.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/Trevor_Best_Coastal_Recap.jpg",
      "published": "2026-12-10T03:11:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Pirates Conclude Homestand On Wednesday Night Against Coastal Carolina",
-     "body": "From the East Carolina athletics site · Tue, Dec 8.",
-     "sources": [
-      {
-       "name": "East Carolina athletics",
-       "url": "https://ecupirates.com/news/2026/12/8/mens-basketball-pirates-conclude-homestand-on-wednesday-night-against-coastal-carolina"
-      }
-     ],
-     "image": "https://ecupirates.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/Kaseem_Watson_Coastal_Carolina_Preview.jpg",
-     "published": "2026-12-08T20:57:00Z"
     }
    ]
   }
@@ -176,6 +176,20 @@
   {
    "team": "Rice Owls",
    "abbr": "RICE",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "South Florida Bulls",
+   "abbr": "USF",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Memphis Tigers",
+   "abbr": "MEM",
    "w": 1,
    "l": 0,
    "me": false
@@ -205,26 +219,12 @@
    "team": "Tulsa Golden Hurricane",
    "abbr": "TLSA",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "North Texas Mean Green",
    "abbr": "UNT",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "South Florida Bulls",
-   "abbr": "USF",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Memphis Tigers",
-   "abbr": "MEM",
    "w": 0,
    "l": 0,
    "me": false
@@ -261,7 +261,7 @@
    "team": "East Carolina Pirates",
    "abbr": "ECU",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": true
   }
  ],
@@ -403,9 +403,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Wed, Dec 30",
-   "time": "9:30 PM ET",
-   "startISO": "2026-12-31T02:30:00Z",
-   "next": true
+   "result": "L",
+   "score": "73-89"
   },
   {
    "wk": "15",
@@ -414,8 +413,9 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
-   "time": "4:00 PM ET",
-   "startISO": "2027-01-02T21:00:00Z"
+   "time": "2:00 PM ET",
+   "startISO": "2027-01-02T19:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -555,31 +555,31 @@
   }
  ],
  "scouting": {
-  "title": "Memphis Tigers",
+  "title": "UAB Blazers",
   "facts": [
    [
     "Game",
-    "Wed, Dec 30 · 9:30 PM ET · FedExForum"
+    "Sat, Jan 2 · 2:00 PM ET · Bartow Arena"
    ],
    [
     "Record",
-    "8-5 · T-3rd in American (0-0 conference)"
+    "7-8 · T-5th in American (0-1 conference)"
    ],
    [
     "Last game",
-    "W 102-67 vs. Little Rock"
+    "L 80-81 vs. Tulane"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "83.5 points per game (70th of 365)"
+    "77.4 points per game (179th of 365)"
    ],
    [
     "Defense",
-    "79.1 points allowed per game (313th of 365)"
+    "75.5 points allowed per game (254th of 365)"
    ]
   ],
   "keys": [],
@@ -592,29 +592,29 @@
  },
  "teamStats": [
   {
-   "v": "75.2",
+   "v": "75.0",
    "k": "Points per game",
-   "rank": 224,
-   "of": 365,
-   "tie": false,
-   "lowIsGood": false,
-   "d": "977 points in 13 games"
-  },
-  {
-   "v": "73.9",
-   "k": "Points allowed per game",
    "rank": 227,
    "of": 365,
-   "tie": false,
-   "lowIsGood": true,
-   "d": "961 allowed"
+   "tie": true,
+   "lowIsGood": false,
+   "d": "1050 points in 14 games"
   },
   {
-   "v": "+16",
-   "k": "Point differential",
-   "rank": 245,
+   "v": "75.0",
+   "k": "Points allowed per game",
+   "rank": 246,
    "of": 365,
-   "tie": false,
+   "tie": true,
+   "lowIsGood": true,
+   "d": "1050 allowed"
+  },
+  {
+   "v": "+0",
+   "k": "Point differential",
+   "rank": 259,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],
