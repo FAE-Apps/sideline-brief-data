@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T22:10:32Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
+ "updated": "2027-01-01T03:12:02Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
  "team": {
   "abbr": "SEMO",
   "name": "Southeast Missouri State Redhawks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-8",
- "divisionPlace": "T-4th in OVC (0-0 conference)",
- "streak": "W3",
+ "record": "8-8",
+ "divisionPlace": "T-1st in OVC (1-0 conference)",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Eastern Illinois",
-  "opponentRecord": "4-11",
-  "home": false,
-  "kickoffISO": "2026-12-31T21:30:00Z",
-  "dateLabel": "Thu, Dec 31",
+  "week": "Game 17",
+  "opponent": "Southern Indiana",
+  "opponentRecord": "6-9",
+  "home": true,
+  "kickoffISO": "2027-01-02T21:30:00Z",
+  "dateLabel": "Sat, Jan 2",
   "timeLabel": "4:30 PM ET",
-  "venue": "Groniger Arena",
+  "venue": "Show Me Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 87-65 vs. Saint Mary of the Woods College",
-     "body": "Southeast Missouri State beat Saint Mary of the Woods College 87-65 at home (Tue, Dec 22). That puts them at 7-8, T-4th in OVC (0-0 conference).",
+     "tag": "new",
+     "title": "Won 88-64 at Eastern Illinois",
+     "body": "Southeast Missouri State beat Eastern Illinois 88-64 on the road (Thu, Dec 31). That puts them at 8-8, T-1st in OVC (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Eastern Illinois",
-     "body": "Game 16: at Eastern Illinois (4-11), Thu, Dec 31 at 4:30 PM ET, Groniger Arena.",
+     "title": "Up next: vs. Southern Indiana",
+     "body": "Game 17: vs. Southern Indiana (6-9), Sat, Jan 2 at 4:30 PM ET, Show Me Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Redhawks Blow Out Eastern Illinois, 88-64, in Dominating OVC Opening Win",
+     "body": "CHARLESTON, Ill. – Southeast Missouri (8-8, 1-0) shot a season-high 59.3 percent from the field and made 12 three-pointers en route to an 88-64 win over Eastern Illinois (4-12, 0-1) Thursday at Groniger Arena.",
+     "sources": [
+      {
+       "name": "Southeast Missouri State athletics",
+       "url": "https://semoredhawks.com/news/2026/12/31/mens-basketball-redhawks-blow-out-eastern-illinois-88-64-in-dominating-ovc-opening-win"
+      }
+     ],
+     "image": "https://semoredhawks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/BellEIUGame.jpg",
+     "published": "2026-12-31T23:43:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://semoredhawks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/17/LIPSCOMB2PREVIEW.jpeg",
      "published": "2026-12-17T13:48:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Cooper's 3-Pointer Sends Redhawks to 67-66 Comeback Win Over Kansas City",
-     "body": "CAPE GIRARDEAU, Mo. – Drew Cooper scored 15 points and made the game-winning 3-pointer with 11 seconds left to send Southeast Missouri (5-8) to a thrilling 67-66 come-from-behind win over Kansas City (7-7) Saturday at the Show Me Center.",
-     "sources": [
-      {
-       "name": "Southeast Missouri State athletics",
-       "url": "https://semoredhawks.com/news/2026/12/12/mens-basketball-coopers-3-pointer-sends-redhawks-to-67-66-comeback-win-over-kansas-city"
-      }
-     ],
-     "image": "https://semoredhawks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/CooperKC.jpg",
-     "published": "2026-12-13T00:15:00Z"
     }
    ]
   }
@@ -188,18 +188,18 @@
    "me": false
   },
   {
+   "team": "Southeast Missouri State Redhawks",
+   "abbr": "SEMO",
+   "w": 1,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "SIU Edwardsville Cougars",
    "abbr": "SIUE",
    "w": 1,
    "l": 0,
    "me": false
-  },
-  {
-   "team": "Southeast Missouri State Redhawks",
-   "abbr": "SEMO",
-   "w": 0,
-   "l": 0,
-   "me": true
   },
   {
    "team": "Morehead State Eagles",
@@ -233,7 +233,7 @@
    "team": "Eastern Illinois Panthers",
    "abbr": "EIU",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   }
  ],
@@ -395,9 +395,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Thu, Dec 31",
-   "time": "4:30 PM ET",
-   "startISO": "2026-12-31T21:30:00Z",
-   "next": true
+   "result": "W",
+   "score": "88-64"
   },
   {
    "wk": "17",
@@ -407,7 +406,8 @@
    "labelSpoken": "Game 17",
    "date": "Sat, Jan 2",
    "time": "4:30 PM ET",
-   "startISO": "2027-01-02T21:30:00Z"
+   "startISO": "2027-01-02T21:30:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -541,31 +541,31 @@
   }
  ],
  "scouting": {
-  "title": "Eastern Illinois Panthers",
+  "title": "Southern Indiana Screaming Eagles",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 4:30 PM ET · Groniger Arena"
+    "Sat, Jan 2 · 4:30 PM ET · Show Me Center"
    ],
    [
     "Record",
-    "4-11 · T-4th in OVC (0-0 conference)"
+    "6-9 · T-5th in OVC (0-0 conference)"
    ],
    [
     "Last game",
-    "W 112-42 vs. East-West University"
+    "W 95-62 vs. Brescia"
    ],
    [
     "Streak",
-    "W1"
+    "W2"
    ],
    [
     "Offense",
-    "68.9 points per game (321st of 365)"
+    "75.8 points per game (209th of 365)"
    ],
    [
     "Defense",
-    "76.7 points allowed per game (277th of 365)"
+    "73.7 points allowed per game (220th of 365)"
    ]
   ],
   "keys": [],
@@ -578,27 +578,27 @@
  },
  "teamStats": [
   {
-   "v": "79.1",
+   "v": "79.6",
    "k": "Points per game",
-   "rank": 149,
+   "rank": 138,
    "of": 365,
    "tie": true,
    "lowIsGood": false,
-   "d": "1186 points in 15 games"
+   "d": "1274 points in 16 games"
   },
   {
-   "v": "78.2",
+   "v": "77.3",
    "k": "Points allowed per game",
-   "rank": 301,
+   "rank": 293,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "1173 allowed"
+   "d": "1237 allowed"
   },
   {
-   "v": "+13",
+   "v": "+37",
    "k": "Point differential",
-   "rank": 245,
+   "rank": 223,
    "of": 365,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T22:10:32Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
+ "updated": "2027-01-01T03:12:02Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
  "team": {
   "abbr": "MRSH",
   "name": "Marshall Thundering Herd",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-6",
- "divisionPlace": "T-6th in Sun Belt (1-1 conference)",
- "streak": "W1",
+ "record": "8-7",
+ "divisionPlace": "T-7th in Sun Belt (1-2 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "South Alabama",
-  "opponentRecord": "8-7",
+  "week": "Game 16",
+  "opponent": "Arkansas State",
+  "opponentRecord": "12-4",
   "home": true,
-  "kickoffISO": "2026-12-31T21:00:00Z",
-  "dateLabel": "Thu, Dec 31",
+  "kickoffISO": "2027-01-02T21:00:00Z",
+  "dateLabel": "Sat, Jan 2",
   "timeLabel": "4:00 PM ET",
   "venue": "Cam Henderson Center",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 105-60 vs. WVU Tech",
-     "body": "Marshall beat WVU Tech 105-60 at home (Wed, Dec 23). That puts them at 8-6, T-6th in Sun Belt (1-1 conference).",
+     "tag": "new",
+     "title": "Lost 73-70 vs. South Alabama",
+     "body": "Marshall lost to South Alabama 73-70 at home (Thu, Dec 31). That puts them at 8-7, T-7th in Sun Belt (1-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. South Alabama",
-     "body": "Game 15: vs. South Alabama (8-7), Thu, Dec 31 at 4:00 PM ET, Cam Henderson Center.",
+     "title": "Up next: vs. Arkansas State",
+     "body": "Game 16: vs. Arkansas State (12-4), Sat, Jan 2 at 4:00 PM ET, Cam Henderson Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Herd Men’s Basketball Drops Game Late to South Alabama",
+     "body": "HUNTINGTON, W.Va. - A Noah Otshudi three rimmed in and out at the buzzer as Marshall Men's Basketball (8-7, 1-2 SBC) dropped its game late to South Alabama (9-7, 1-2 SBC) Thursday at the Cam Henderson Center, 73-70.",
+     "sources": [
+      {
+       "name": "Marshall athletics",
+       "url": "https://herdzone.com/news/2026/12/31/mens-basketball-herd-mens-basketball-drops-game-late-to-south-alabama"
+      }
+     ],
+     "image": "https://herdzone.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/DSC00874__1_.JPG",
+     "published": "2027-01-01T00:01:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://herdzone.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/DSC01115.JPG",
      "published": "2026-12-14T14:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Herd Men's Basketball Rolls to 115-70 Victory in Final Showing Before SBC Play",
-     "body": "HUNTINGTON, W.Va. - Marshall Men's Basketball (6-5) handled business Saturday night in front of 3,436 fans at the Cam Henderson Center, topping Kentucky Christian, 115-70.",
-     "sources": [
-      {
-       "name": "Marshall athletics",
-       "url": "https://herdzone.com/news/2026/12/12/herd-mens-basketball-rolls-to-115-70-victory-in-final-showing-before-sbc-play"
-      }
-     ],
-     "image": "https://herdzone.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/DSC01095__1_.JPG",
-     "published": "2026-12-13T02:53:00Z"
     }
    ]
   }
@@ -209,13 +209,6 @@
    "me": false
   },
   {
-   "team": "Marshall Thundering Herd",
-   "abbr": "MRSH",
-   "w": 1,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Troy Trojans",
    "abbr": "TROY",
    "w": 1,
@@ -223,10 +216,31 @@
    "me": false
   },
   {
+   "team": "South Alabama Jaguars",
+   "abbr": "USA",
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Marshall Thundering Herd",
+   "abbr": "MRSH",
+   "w": 1,
+   "l": 2,
+   "me": true
+  },
+  {
+   "team": "Georgia Southern Eagles",
+   "abbr": "GASO",
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Louisiana Ragin' Cajuns",
    "abbr": "UL",
    "w": 1,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
@@ -251,22 +265,8 @@
    "me": false
   },
   {
-   "team": "South Alabama Jaguars",
-   "abbr": "USA",
-   "w": 0,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "Southern Miss Golden Eagles",
    "abbr": "USM",
-   "w": 0,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Georgia Southern Eagles",
-   "abbr": "GASO",
    "w": 0,
    "l": 2,
    "me": false
@@ -420,9 +420,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
-   "time": "4:00 PM ET",
-   "startISO": "2026-12-31T21:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "70-73"
   },
   {
    "wk": "16",
@@ -432,7 +431,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "4:00 PM ET",
-   "startISO": "2027-01-02T21:00:00Z"
+   "startISO": "2027-01-02T21:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -574,31 +574,31 @@
   }
  ],
  "scouting": {
-  "title": "South Alabama Jaguars",
+  "title": "Arkansas State Red Wolves",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 4:00 PM ET · Cam Henderson Center"
+    "Sat, Jan 2 · 4:00 PM ET · Cam Henderson Center"
    ],
    [
     "Record",
-    "8-7 · T-10th in Sun Belt (0-2 conference)"
+    "12-4 · T-3rd in Sun Belt (2-1 conference)"
    ],
    [
     "Last game",
-    "W 100-51 vs. Mobile"
+    "L 93-96 at James Madison"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "75.3 points per game (220th of 365)"
+    "92.0 points per game (7th of 365)"
    ],
    [
     "Defense",
-    "73.4 points allowed per game (211th of 365)"
+    "80.2 points allowed per game (326th of 365)"
    ]
   ],
   "keys": [],
@@ -611,27 +611,27 @@
  },
  "teamStats": [
   {
-   "v": "81.6",
+   "v": "80.8",
    "k": "Points per game",
-   "rank": 106,
+   "rank": 118,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1142 points in 14 games"
+   "d": "1212 points in 15 games"
   },
   {
-   "v": "71.7",
+   "v": "71.8",
    "k": "Points allowed per game",
-   "rank": 174,
+   "rank": 175,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1004 allowed"
+   "d": "1077 allowed"
   },
   {
-   "v": "+138",
+   "v": "+135",
    "k": "Point differential",
-   "rank": 117,
+   "rank": 121,
    "of": 365,
    "tie": true,
    "lowIsGood": false

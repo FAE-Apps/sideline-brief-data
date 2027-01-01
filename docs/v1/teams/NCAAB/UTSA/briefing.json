@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T22:10:32Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
+ "updated": "2027-01-01T03:12:02Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
  "team": {
   "abbr": "UTSA",
   "name": "UTSA Roadrunners",
@@ -11,7 +11,7 @@
  },
  "season": "2026-27",
  "record": "6-8",
- "divisionPlace": "T-5th in American (0-0 conference)",
+ "divisionPlace": "T-6th in American (0-0 conference)",
  "streak": "L1",
  "nextGame": {
   "week": "Game 15",
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "title": "Lost 91-56 at Minnesota",
-     "body": "UTSA lost to Minnesota 91-56 on the road (Tue, Dec 29). That puts them at 6-8, T-5th in American (0-0 conference).",
+     "body": "UTSA lost to Minnesota 91-56 on the road (Tue, Dec 29). That puts them at 6-8, T-6th in American (0-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -153,6 +153,13 @@
    "me": false
   },
   {
+   "team": "Florida Atlantic Owls",
+   "abbr": "FAU",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Tulane Green Wave",
    "abbr": "TULN",
    "w": 1,
@@ -163,7 +170,7 @@
    "team": "Charlotte 49ers",
    "abbr": "CLT",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -183,13 +190,6 @@
   {
    "team": "North Texas Mean Green",
    "abbr": "UNT",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Florida Atlantic Owls",
-   "abbr": "FAU",
    "w": 0,
    "l": 0,
    "me": false
@@ -421,7 +421,9 @@
    "home": false,
    "label": "Gm 20",
    "labelSpoken": "Game 20",
-   "date": "Wed, Jan 20"
+   "date": "Wed, Jan 20",
+   "time": "8:00 PM ET",
+   "startISO": "2027-01-21T01:00:00Z"
   },
   {
    "wk": "21",
@@ -529,7 +531,7 @@
    ],
    [
     "Record",
-    "8-7 · T-5th in American (0-1 conference)"
+    "8-7 · T-6th in American (0-1 conference)"
    ],
    [
     "Last game",
@@ -541,7 +543,7 @@
    ],
    [
     "Offense",
-    "80.2 points per game (128th of 365)"
+    "80.2 points per game (126th of 365)"
    ],
    [
     "Defense",
@@ -560,7 +562,7 @@
   {
    "v": "74.5",
    "k": "Points per game",
-   "rank": 238,
+   "rank": 237,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
@@ -569,7 +571,7 @@
   {
    "v": "77.3",
    "k": "Points allowed per game",
-   "rank": 293,
+   "rank": 292,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
@@ -578,9 +580,9 @@
   {
    "v": "-39",
    "k": "Point differential",
-   "rank": 289,
+   "rank": 290,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

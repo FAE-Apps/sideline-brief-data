@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T22:10:32Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
+ "updated": "2027-01-01T03:12:02Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
  "team": {
   "abbr": "IND",
   "name": "Indiana Pacers",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "15-18",
- "divisionPlace": "T-8th in the Eastern Conference",
- "streak": "W1",
+ "record": "15-19",
+ "divisionPlace": "9th in the Eastern Conference",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 34",
-  "opponent": "Magic",
-  "opponentRecord": "17-15",
+  "week": "Game 35",
+  "opponent": "Timberwolves",
+  "opponentRecord": "22-13",
   "home": true,
-  "kickoffISO": "2026-12-31T20:00:00Z",
-  "dateLabel": "Thu, Dec 31",
-  "timeLabel": "3:00 PM ET",
+  "kickoffISO": "2027-01-03T00:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 120-118 vs. Clippers",
-     "body": "The Pacers beat the Clippers 120-118 at home (Tue, Dec 29). They are 15-18, T-8th in the Eastern Conference.",
+     "title": "Lost 135-110 vs. Magic",
+     "body": "The Pacers lost to the Magic 135-110 at home (Thu, Dec 31). They are 15-19, 9th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Magic",
-     "body": "Game 34: vs. the Magic (17-15), Thu, Dec 31 at 3:00 PM ET.",
+     "title": "Up next: vs. Timberwolves",
+     "body": "Game 35: vs. the Timberwolves (22-13), Sat, Jan 2 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -71,6 +71,13 @@
    "me": false
   },
   {
+   "team": "Atlanta Hawks",
+   "abbr": "ATL",
+   "w": 20,
+   "l": 13,
+   "me": false
+  },
+  {
    "team": "Detroit Pistons",
    "abbr": "DET",
    "w": 20,
@@ -85,16 +92,9 @@
    "me": false
   },
   {
-   "team": "Atlanta Hawks",
-   "abbr": "ATL",
-   "w": 19,
-   "l": 13,
-   "me": false
-  },
-  {
    "team": "Orlando Magic",
    "abbr": "ORL",
-   "w": 17,
+   "w": 18,
    "l": 15,
    "me": false
   },
@@ -108,7 +108,7 @@
   {
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
-   "w": 15,
+   "w": 16,
    "l": 18,
    "me": false
   },
@@ -116,7 +116,7 @@
    "team": "Indiana Pacers",
    "abbr": "IND",
    "w": 15,
-   "l": 18,
+   "l": 19,
    "me": true
   },
   {
@@ -143,7 +143,7 @@
   {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
-   "w": 12,
+   "w": 13,
    "l": 21,
    "me": false
   },
@@ -158,7 +158,7 @@
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 29,
+   "l": 30,
    "me": false
   }
  ],
@@ -500,9 +500,8 @@
    "label": "Gm 34",
    "labelSpoken": "Game 34",
    "date": "Thu, Dec 31",
-   "time": "3:00 PM ET",
-   "startISO": "2026-12-31T20:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "110-135"
   },
   {
    "wk": "35",
@@ -512,7 +511,8 @@
    "labelSpoken": "Game 35",
    "date": "Sat, Jan 2",
    "time": "7:00 PM ET",
-   "startISO": "2027-01-03T00:00:00Z"
+   "startISO": "2027-01-03T00:00:00Z",
+   "next": true
   },
   {
    "wk": "36",
@@ -986,19 +986,19 @@
   }
  ],
  "scouting": {
-  "title": "Orlando Magic",
+  "title": "Minnesota Timberwolves",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 3:00 PM ET"
+    "Sat, Jan 2 · 7:00 PM ET"
    ],
    [
     "Record",
-    "17-15 · 6th in the Eastern Conference"
+    "22-13 · T-5th in the Western Conference"
    ],
    [
     "Last game",
-    "L 79-102 at Hornets"
+    "L 114-123 vs. Nuggets"
    ],
    [
     "Streak",
@@ -1006,11 +1006,11 @@
    ],
    [
     "Offense",
-    "108.2 points per game (28th of 30)"
+    "114.9 points per game (7th of 30)"
    ],
    [
     "Defense",
-    "107.7 points allowed per game (5th of 30)"
+    "108.7 points allowed per game (7th of 30)"
    ]
   ],
   "keys": [],
@@ -1023,27 +1023,27 @@
  },
  "teamStats": [
   {
-   "v": "113.7",
+   "v": "113.6",
    "k": "Points per game",
-   "rank": 12,
+   "rank": 13,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3753 points in 33 games"
+   "d": "3863 points in 34 games"
   },
   {
-   "v": "113.3",
+   "v": "113.9",
    "k": "Points allowed per game",
-   "rank": 18,
+   "rank": 19,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3738 allowed"
+   "d": "3873 allowed"
   },
   {
-   "v": "+15",
+   "v": "-10",
    "k": "Point differential",
-   "rank": 15,
+   "rank": 16,
    "of": 30,
    "tie": false,
    "lowIsGood": false

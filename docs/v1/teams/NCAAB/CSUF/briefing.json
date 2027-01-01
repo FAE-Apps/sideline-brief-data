@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T22:10:32Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
+ "updated": "2027-01-01T03:12:02Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
  "team": {
   "abbr": "CSUF",
   "name": "Cal State Fullerton Titans",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-4",
- "divisionPlace": "T-5th in Big West (1-1 conference)",
- "streak": "W2",
+ "record": "8-5",
+ "divisionPlace": "T-7th in Big West (1-2 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "UC San Diego",
-  "opponentRecord": "5-7",
+  "week": "Game 14",
+  "opponent": "UC Irvine",
+  "opponentRecord": "11-3",
   "home": true,
-  "kickoffISO": "2026-12-31T22:00:00Z",
-  "dateLabel": "Thu, Dec 31",
-  "timeLabel": "5:00 PM ET",
+  "kickoffISO": "2027-01-03T00:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "7:00 PM ET",
   "venue": "Titan Gym",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 108-44 vs. Grace University",
-     "body": "Cal State Fullerton beat Grace University 108-44 at home (Tue, Dec 22). That puts them at 8-4, T-5th in Big West (1-1 conference).",
+     "tag": "new",
+     "title": "Lost 101-92 vs. UC San Diego",
+     "body": "Cal State Fullerton lost to UC San Diego 101-92 at home (Thu, Dec 31). That puts them at 8-5, T-7th in Big West (1-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. UC San Diego",
-     "body": "Game 13: vs. UC San Diego (5-7), Thu, Dec 31 at 5:00 PM ET, Titan Gym.",
+     "title": "Up next: vs. UC Irvine",
+     "body": "Game 14: vs. UC Irvine (11-3), Sat, Jan 2 at 7:00 PM ET, Titan Gym.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Titans Come Up Short to UC San Diego in Overtime",
+     "body": "The Fullerton Titans fell 101-92 to UC San Diego after forcing overtime on New Year's Eve.",
+     "sources": [
+      {
+       "name": "Cal State Fullerton athletics",
+       "url": "https://fullertontitans.com/news/2026/12/31/mens-basketball-titans-come-up-short-to-uc-san-diego-in-overtime.aspx"
+      }
+     ],
+     "image": "https://fullertontitans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/20261231_MBBALL_KA_-16.JPEG",
+     "published": "2027-01-01T01:46:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -162,14 +176,14 @@
   {
    "team": "UC Irvine Anteaters",
    "abbr": "UCI",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
   {
    "team": "Cal State Northridge Matadors",
    "abbr": "CSUN",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
@@ -181,10 +195,17 @@
    "me": false
   },
   {
+   "team": "Utah Valley Wolverines",
+   "abbr": "UVU",
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Long Beach State Beach",
    "abbr": "LBSU",
    "w": 2,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -198,27 +219,27 @@
    "team": "Cal State Fullerton Titans",
    "abbr": "CSUF",
    "w": 1,
-   "l": 1,
+   "l": 2,
    "me": true
-  },
-  {
-   "team": "Utah Valley Wolverines",
-   "abbr": "UVU",
-   "w": 1,
-   "l": 1,
-   "me": false
   },
   {
    "team": "Cal State Bakersfield Roadrunners",
    "abbr": "CSUB",
    "w": 1,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "UC San Diego Tritons",
    "abbr": "UCSD",
-   "w": 0,
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Cal Poly Mustangs",
+   "abbr": "CP",
+   "w": 1,
    "l": 2,
    "me": false
   },
@@ -226,21 +247,14 @@
    "team": "UC Riverside Highlanders",
    "abbr": "UCR",
    "w": 0,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Cal Poly Mustangs",
-   "abbr": "CP",
-   "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
    "team": "Sacramento State Hornets",
    "abbr": "SAC",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   }
  ],
@@ -372,9 +386,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Thu, Dec 31",
-   "time": "5:00 PM ET",
-   "startISO": "2026-12-31T22:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "92-101"
   },
   {
    "wk": "14",
@@ -384,7 +397,8 @@
    "labelSpoken": "Game 14",
    "date": "Sat, Jan 2",
    "time": "7:00 PM ET",
-   "startISO": "2027-01-03T00:00:00Z"
+   "startISO": "2027-01-03T00:00:00Z",
+   "next": true
   },
   {
    "wk": "15",
@@ -566,31 +580,31 @@
   }
  ],
  "scouting": {
-  "title": "UC San Diego Tritons",
+  "title": "UC Irvine Anteaters",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 5:00 PM ET · Titan Gym"
+    "Sat, Jan 2 · 7:00 PM ET · Titan Gym"
    ],
    [
     "Record",
-    "5-7 · T-9th in Big West (0-2 conference)"
+    "11-3 · T-1st in Big West (3-0 conference)"
    ],
    [
     "Last game",
-    "L 67-83 at San José State"
+    "W 59-51 at Long Beach State"
    ],
    [
     "Streak",
-    "L2"
+    "W8"
    ],
    [
     "Offense",
-    "78.5 points per game (160th of 365)"
+    "79.6 points per game (137th of 365)"
    ],
    [
     "Defense",
-    "82.3 points allowed per game (346th of 365)"
+    "66.5 points allowed per game (60th of 365)"
    ]
   ],
   "keys": [],
@@ -603,29 +617,29 @@
  },
  "teamStats": [
   {
-   "v": "87.6",
+   "v": "87.9",
    "k": "Points per game",
-   "rank": 29,
+   "rank": 28,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1051 points in 12 games"
+   "d": "1143 points in 13 games"
   },
   {
-   "v": "78.5",
+   "v": "80.2",
    "k": "Points allowed per game",
-   "rank": 306,
+   "rank": 327,
    "of": 365,
    "tie": true,
    "lowIsGood": true,
-   "d": "942 allowed"
+   "d": "1043 allowed"
   },
   {
-   "v": "+109",
+   "v": "+100",
    "k": "Point differential",
-   "rank": 147,
+   "rank": 161,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

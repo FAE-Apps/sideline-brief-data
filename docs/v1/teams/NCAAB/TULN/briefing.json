@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T22:10:32Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
+ "updated": "2027-01-01T03:12:02Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
  "team": {
   "abbr": "TULN",
   "name": "Tulane Green Wave",
@@ -195,6 +195,13 @@
    "me": false
   },
   {
+   "team": "Florida Atlantic Owls",
+   "abbr": "FAU",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Tulane Green Wave",
    "abbr": "TULN",
    "w": 1,
@@ -205,7 +212,7 @@
    "team": "Charlotte 49ers",
    "abbr": "CLT",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -225,13 +232,6 @@
   {
    "team": "North Texas Mean Green",
    "abbr": "UNT",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Florida Atlantic Owls",
-   "abbr": "FAU",
    "w": 0,
    "l": 0,
    "me": false
@@ -473,7 +473,9 @@
    "home": true,
    "label": "Gm 21",
    "labelSpoken": "Game 21",
-   "date": "Wed, Jan 20"
+   "date": "Wed, Jan 20",
+   "time": "7:30 PM ET",
+   "startISO": "2027-01-21T00:30:00Z"
   },
   {
    "wk": "22",
@@ -585,11 +587,11 @@
    ],
    [
     "Offense",
-    "81.1 points per game (116th of 365)"
+    "81.1 points per game (111th of 365)"
    ],
    [
     "Defense",
-    "75.3 points allowed per game (251st of 365)"
+    "75.3 points allowed per game (250th of 365)"
    ]
   ],
   "keys": [],
@@ -624,7 +626,7 @@
    "k": "Point differential",
    "rank": 217,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

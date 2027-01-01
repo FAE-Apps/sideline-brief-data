@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T22:10:32Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
+ "updated": "2027-01-01T03:12:02Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
  "team": {
   "abbr": "ATL",
   "name": "Atlanta Hawks",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "19-13",
- "divisionPlace": "5th in the Eastern Conference",
- "streak": "W1",
+ "record": "20-13",
+ "divisionPlace": "T-3rd in the Eastern Conference",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 33",
-  "opponent": "Bucks",
-  "opponentRecord": "5-29",
+  "week": "Game 34",
+  "opponent": "Mavericks",
+  "opponentRecord": "20-11",
   "home": true,
-  "kickoffISO": "2026-12-31T20:00:00Z",
-  "dateLabel": "Thu, Dec 31",
-  "timeLabel": "3:00 PM ET",
+  "kickoffISO": "2027-01-03T00:30:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "7:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 112-111 vs. Bulls",
-     "body": "The Hawks beat the Bulls 112-111 at home (Tue, Dec 29). They are 19-13, 5th in the Eastern Conference.",
+     "title": "Won 128-111 vs. Bucks",
+     "body": "The Hawks beat the Bucks 128-111 at home (Thu, Dec 31). They are 20-13, T-3rd in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Bucks",
-     "body": "Game 33: vs. the Bucks (5-29), Thu, Dec 31 at 3:00 PM ET.",
+     "title": "Up next: vs. Mavericks",
+     "body": "Game 34: vs. the Mavericks (20-11), Sat, Jan 2 at 7:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Hawks end 2026 with dominant 128-111 win against the Bucks",
+     "body": "From Peachtree Hoops, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Peachtree Hoops",
+       "url": "https://www.peachtreehoops.com/recaps/74489/hawks-end-2026-with-dominant-128-111-win-against-the-bucks"
+      }
+     ],
+     "published": "2026-12-31T22:28:42Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-30T03:31:17Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Bulls at Hawks: start time, TV, streaming, radio, game thread",
-     "body": "From Peachtree Hoops, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Peachtree Hoops",
-       "url": "https://www.peachtreehoops.com/atlanta-hawks-game-threads/74453/chicago-bulls-atlanta-hawks-start-time-tv-streaming-radio-game-thread"
-      }
-     ],
-     "published": "2026-12-29T23:00:00Z"
     }
    ]
   }
@@ -128,6 +128,13 @@
    "me": false
   },
   {
+   "team": "Atlanta Hawks",
+   "abbr": "ATL",
+   "w": 20,
+   "l": 13,
+   "me": true
+  },
+  {
    "team": "Detroit Pistons",
    "abbr": "DET",
    "w": 20,
@@ -142,16 +149,9 @@
    "me": false
   },
   {
-   "team": "Atlanta Hawks",
-   "abbr": "ATL",
-   "w": 19,
-   "l": 13,
-   "me": true
-  },
-  {
    "team": "Orlando Magic",
    "abbr": "ORL",
-   "w": 17,
+   "w": 18,
    "l": 15,
    "me": false
   },
@@ -165,7 +165,7 @@
   {
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
-   "w": 15,
+   "w": 16,
    "l": 18,
    "me": false
   },
@@ -173,7 +173,7 @@
    "team": "Indiana Pacers",
    "abbr": "IND",
    "w": 15,
-   "l": 18,
+   "l": 19,
    "me": false
   },
   {
@@ -200,7 +200,7 @@
   {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
-   "w": 12,
+   "w": 13,
    "l": 21,
    "me": false
   },
@@ -215,7 +215,7 @@
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 29,
+   "l": 30,
    "me": false
   }
  ],
@@ -547,9 +547,8 @@
    "label": "Gm 33",
    "labelSpoken": "Game 33",
    "date": "Thu, Dec 31",
-   "time": "3:00 PM ET",
-   "startISO": "2026-12-31T20:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "128-111"
   },
   {
    "wk": "34",
@@ -559,7 +558,8 @@
    "labelSpoken": "Game 34",
    "date": "Sat, Jan 2",
    "time": "7:30 PM ET",
-   "startISO": "2027-01-03T00:30:00Z"
+   "startISO": "2027-01-03T00:30:00Z",
+   "next": true
   },
   {
    "wk": "35",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "Milwaukee Bucks",
+  "title": "Dallas Mavericks",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 3:00 PM ET"
+    "Sat, Jan 2 · 7:30 PM ET"
    ],
    [
     "Record",
-    "5-29 · 15th in the Eastern Conference"
+    "20-11 · 4th in the Western Conference"
    ],
    [
     "Last game",
-    "L 104-116 at Thunder"
+    "W 115-99 vs. Heat"
    ],
    [
     "Streak",
-    "L11"
+    "W5"
    ],
    [
     "Offense",
-    "108.5 points per game (27th of 30)"
+    "114.5 points per game (10th of 30)"
    ],
    [
     "Defense",
-    "119.6 points allowed per game (30th of 30)"
+    "111.4 points allowed per game (13th of 30)"
    ]
   ],
   "keys": [],
@@ -1080,25 +1080,25 @@
  },
  "teamStats": [
   {
-   "v": "113.4",
+   "v": "113.8",
    "k": "Points per game",
-   "rank": 14,
+   "rank": 12,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3628 points in 32 games"
+   "d": "3756 points in 33 games"
   },
   {
-   "v": "112.1",
+   "v": "112.0",
    "k": "Points allowed per game",
    "rank": 15,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3586 allowed"
+   "d": "3697 allowed"
   },
   {
-   "v": "+42",
+   "v": "+59",
    "k": "Point differential",
    "rank": 13,
    "of": 30,

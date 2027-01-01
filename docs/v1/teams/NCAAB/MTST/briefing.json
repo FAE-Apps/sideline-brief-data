@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T22:10:32Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
+ "updated": "2027-01-01T03:12:02Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
  "team": {
   "abbr": "MTST",
   "name": "Montana State Bobcats",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-6",
- "divisionPlace": "T-8th in Big Sky (0-1 conference)",
- "streak": "W2",
+ "record": "8-6",
+ "divisionPlace": "T-6th in Big Sky (1-1 conference)",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Portland State",
-  "opponentRecord": "9-5",
+  "week": "Game 15",
+  "opponent": "Northern Colorado",
+  "opponentRecord": "7-8",
   "home": true,
-  "kickoffISO": "2026-12-31T21:00:00Z",
-  "dateLabel": "Thu, Dec 31",
-  "timeLabel": "4:00 PM ET",
+  "kickoffISO": "2027-01-03T01:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "8:00 PM ET",
   "venue": "Worthington Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 115-50 vs. Northwest University",
-     "body": "Montana State beat Northwest University 115-50 at home (Tue, Dec 22). That puts them at 7-6, T-8th in Big Sky (0-1 conference).",
+     "tag": "new",
+     "title": "Won 79-74 vs. Portland State",
+     "body": "Montana State beat Portland State 79-74 at home (Thu, Dec 31). That puts them at 8-6, T-6th in Big Sky (1-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Portland State",
-     "body": "Game 14: vs. Portland State (9-5), Thu, Dec 31 at 4:00 PM ET, Worthington Arena.",
+     "title": "Up next: vs. Northern Colorado",
+     "body": "Game 15: vs. Northern Colorado (7-8), Sat, Jan 2 at 8:00 PM ET, Worthington Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Bobcats Emerge Victorious in New Year’s Eve Battle with Portland State, 79-74",
+     "body": "The Montana State men's basketball team concluded 2026 with its third-straight victory, defeating Portland State, 79-74, in a game full of runs in Bozeman.",
+     "sources": [
+      {
+       "name": "Montana State athletics",
+       "url": "https://msubobcats.com/news/2026/12/31/mens-basketball-bobcats-emerge-victorious-in-new-years-eve-battle-with-portland-state-79-74"
+      }
+     ],
+     "image": "https://msubobcats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/Christian_King_vs_Portland_State.jpg",
+     "published": "2027-01-01T01:16:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://msubobcats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/261205_MBB_1Half_MT-15.jpg",
      "published": "2026-12-11T04:16:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Bobcats Post Dominant 121-49 Victory Over West Coast Baptist Behind Six Double-Digit Scoring Performances",
-     "body": "The Montana State men's basketball team earned a decisive victory over West Coast Baptist, 121-49, on Monday night as 11 different players contributed in the scoring column, including six double-digit performers.",
-     "sources": [
-      {
-       "name": "Montana State athletics",
-       "url": "https://msubobcats.com/news/2026/12/7/mens-basketball-bobcats-post-dominant-121-49-victory-over-west-coast-baptist-behind-six-double-digit-scoring-performances"
-      }
-     ],
-     "image": "https://msubobcats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/London_Praytor_vs_West_Coast_Baptist.jpg",
-     "published": "2026-12-08T05:12:00Z"
     }
    ]
   }
@@ -174,15 +174,8 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Portland State Vikings",
-   "abbr": "PRST",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Northern Colorado Bears",
-   "abbr": "UNCO",
+   "team": "Montana Grizzlies",
+   "abbr": "MONT",
    "w": 2,
    "l": 0,
    "me": false
@@ -195,18 +188,32 @@
    "me": false
   },
   {
-   "team": "Montana Grizzlies",
-   "abbr": "MONT",
-   "w": 1,
-   "l": 0,
+   "team": "Portland State Vikings",
+   "abbr": "PRST",
+   "w": 2,
+   "l": 1,
    "me": false
   },
   {
    "team": "Northern Arizona Lumberjacks",
    "abbr": "NAU",
-   "w": 1,
+   "w": 2,
    "l": 1,
    "me": false
+  },
+  {
+   "team": "Northern Colorado Bears",
+   "abbr": "UNCO",
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Montana State Bobcats",
+   "abbr": "MTST",
+   "w": 1,
+   "l": 1,
+   "me": true
   },
   {
    "team": "Idaho State Bengals",
@@ -216,18 +223,18 @@
    "me": false
   },
   {
-   "team": "Weber State Wildcats",
-   "abbr": "WEB",
+   "team": "Eastern Washington Eagles",
+   "abbr": "EWU",
    "w": 1,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
-   "team": "Montana State Bobcats",
-   "abbr": "MTST",
-   "w": 0,
-   "l": 1,
-   "me": true
+   "team": "Weber State Wildcats",
+   "abbr": "WEB",
+   "w": 1,
+   "l": 2,
+   "me": false
   },
   {
    "team": "Idaho Vandals",
@@ -237,17 +244,10 @@
    "me": false
   },
   {
-   "team": "Eastern Washington Eagles",
-   "abbr": "EWU",
-   "w": 0,
-   "l": 2,
-   "me": false
-  },
-  {
    "team": "Southern Utah Thunderbirds",
    "abbr": "SUU",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   }
  ],
@@ -389,9 +389,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Thu, Dec 31",
-   "time": "4:00 PM ET",
-   "startISO": "2026-12-31T21:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "79-74"
   },
   {
    "wk": "15",
@@ -401,7 +400,8 @@
    "labelSpoken": "Game 15",
    "date": "Sat, Jan 2",
    "time": "8:00 PM ET",
-   "startISO": "2027-01-03T01:00:00Z"
+   "startISO": "2027-01-03T01:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -569,19 +569,19 @@
   }
  ],
  "scouting": {
-  "title": "Portland State Vikings",
+  "title": "Northern Colorado Bears",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 4:00 PM ET · Worthington Arena"
+    "Sat, Jan 2 · 8:00 PM ET · Worthington Arena"
    ],
    [
     "Record",
-    "9-5 · T-1st in Big Sky (2-0 conference)"
+    "7-8 · T-3rd in Big Sky (2-1 conference)"
    ],
    [
     "Last game",
-    "L 76-86 at Oregon"
+    "L 71-80 at Montana"
    ],
    [
     "Streak",
@@ -589,11 +589,11 @@
    ],
    [
     "Offense",
-    "86.7 points per game (38th of 365)"
+    "78.1 points per game (165th of 365)"
    ],
    [
     "Defense",
-    "71.0 points allowed per game (152nd of 365)"
+    "74.8 points allowed per game (242nd of 365)"
    ]
   ],
   "keys": [],
@@ -606,29 +606,29 @@
  },
  "teamStats": [
   {
-   "v": "82.6",
+   "v": "82.4",
    "k": "Points per game",
-   "rank": 83,
+   "rank": 88,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1074 points in 13 games"
+   "d": "1153 points in 14 games"
   },
   {
-   "v": "67.8",
+   "v": "68.2",
    "k": "Points allowed per game",
-   "rank": 82,
+   "rank": 91,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "881 allowed"
+   "d": "955 allowed"
   },
   {
-   "v": "+193",
+   "v": "+198",
    "k": "Point differential",
-   "rank": 69,
+   "rank": 68,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

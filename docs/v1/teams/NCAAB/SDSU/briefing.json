@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T22:10:32Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
+ "updated": "2027-01-01T03:12:02Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
  "team": {
   "abbr": "SDSU",
   "name": "San Diego State Aztecs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-3",
+ "record": "11-3",
  "divisionPlace": "4th in Pac-12 by overall record",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Life Pacific",
-  "opponentRecord": null,
-  "home": true,
-  "kickoffISO": "2026-12-31T22:00:00Z",
-  "dateLabel": "Thu, Dec 31",
-  "timeLabel": "5:00 PM ET",
-  "venue": "Viejas Arena",
+  "week": "Game 15",
+  "opponent": "Oregon State",
+  "opponentRecord": "14-2",
+  "home": false,
+  "kickoffISO": "2027-01-07T03:00:00Z",
+  "dateLabel": "Wed, Jan 6",
+  "timeLabel": "10:00 PM ET",
+  "venue": "Gill Coliseum",
   "note": null
  },
  "briefing": [
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 85-84 at UCLA",
-     "body": "San Diego State lost to No. 10 UCLA 85-84 on the road (Tue, Dec 29). That puts them at 10-3, 4th in Pac-12 by overall record.",
+     "title": "Won 99-67 vs. Life Pacific",
+     "body": "San Diego State beat Life Pacific 99-67 at home (Thu, Dec 31). That puts them at 11-3, 4th in Pac-12 by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Life Pacific",
-     "body": "Game 14: vs. Life Pacific, Thu, Dec 31 at 5:00 PM ET, Viejas Arena.",
+     "title": "Up next: at Oregon State",
+     "body": "Game 15: at Oregon State (14-2), Wed, Jan 6 at 10:00 PM ET, Gill Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -197,7 +197,7 @@
   {
    "team": "San Diego State Aztecs",
    "abbr": "SDSU",
-   "w": 10,
+   "w": 11,
    "l": 3,
    "me": true
   },
@@ -205,6 +205,13 @@
    "team": "Boise State Broncos",
    "abbr": "BOIS",
    "w": 10,
+   "l": 5,
+   "me": false
+  },
+  {
+   "team": "Gonzaga Bulldogs",
+   "abbr": "GONZ",
+   "w": 8,
    "l": 5,
    "me": false
   },
@@ -220,13 +227,6 @@
    "abbr": "FRES",
    "w": 9,
    "l": 6,
-   "me": false
-  },
-  {
-   "team": "Gonzaga Bulldogs",
-   "abbr": "GONZ",
-   "w": 7,
-   "l": 5,
    "me": false
   },
   {
@@ -375,9 +375,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Thu, Dec 31",
-   "time": "5:00 PM ET",
-   "startISO": "2026-12-31T22:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "99-67"
   },
   {
    "wk": "15",
@@ -387,7 +386,8 @@
    "labelSpoken": "Game 15",
    "date": "Wed, Jan 6",
    "time": "10:00 PM ET",
-   "startISO": "2027-01-07T03:00:00Z"
+   "startISO": "2027-01-07T03:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -425,7 +425,9 @@
    "home": true,
    "label": "Gm 19",
    "labelSpoken": "Game 19",
-   "date": "Wed, Jan 20"
+   "date": "Wed, Jan 20",
+   "time": "10:00 PM ET",
+   "startISO": "2027-01-21T03:00:00Z"
   },
   {
    "wk": "20",
@@ -516,32 +518,67 @@
    "date": "Sat, Mar 6"
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Oregon State Beavers",
+  "facts": [
+   [
+    "Game",
+    "Wed, Jan 6 · 10:00 PM ET · Gill Coliseum"
+   ],
+   [
+    "Record",
+    "14-2 · T-1st in Pac-12 by overall record"
+   ],
+   [
+    "Last game",
+    "W 109-50 vs. Western Oregon"
+   ],
+   [
+    "Streak",
+    "W1"
+   ],
+   [
+    "Offense",
+    "92.8 points per game (5th of 365)"
+   ],
+   [
+    "Defense",
+    "75.0 points allowed per game (246th of 365)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeBasketballData.com",
+    "url": "https://collegebasketballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
-   "v": "81.8",
+   "v": "83.0",
    "k": "Points per game",
-   "rank": 100,
+   "rank": 77,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1063 points in 13 games"
+   "d": "1162 points in 14 games"
   },
   {
-   "v": "68.2",
+   "v": "68.1",
    "k": "Points allowed per game",
-   "rank": 92,
+   "rank": 86,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "886 allowed"
+   "d": "953 allowed"
   },
   {
-   "v": "+177",
+   "v": "+209",
    "k": "Point differential",
-   "rank": 83,
+   "rank": 56,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

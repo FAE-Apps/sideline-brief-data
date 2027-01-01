@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T22:10:32Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
+ "updated": "2027-01-01T03:12:02Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
  "team": {
   "abbr": "UCR",
   "name": "UC Riverside Highlanders",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-8",
- "divisionPlace": "T-9th in Big West (0-2 conference)",
- "streak": "L5",
+ "record": "4-9",
+ "divisionPlace": "T-11th in Big West (0-3 conference)",
+ "streak": "L6",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Cal Poly",
-  "opponentRecord": "3-8",
+  "week": "Game 14",
+  "opponent": "UC Santa Barbara",
+  "opponentRecord": "10-2",
   "home": true,
-  "kickoffISO": "2026-12-31T22:00:00Z",
-  "dateLabel": "Thu, Dec 31",
-  "timeLabel": "5:00 PM ET",
+  "kickoffISO": "2027-01-02T21:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "4:00 PM ET",
   "venue": "SRC Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 82-50 at UCLA",
-     "body": "UC Riverside lost to No. 10 UCLA 82-50 on the road (Tue, Dec 22). That puts them at 4-8, T-9th in Big West (0-2 conference).",
+     "tag": "new",
+     "title": "Lost 73-70 vs. Cal Poly",
+     "body": "UC Riverside lost to Cal Poly 73-70 at home (Thu, Dec 31). That puts them at 4-9, T-11th in Big West (0-3 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Cal Poly",
-     "body": "Game 13: vs. Cal Poly (3-8), Thu, Dec 31 at 5:00 PM ET, SRC Arena.",
+     "title": "Up next: vs. UC Santa Barbara",
+     "body": "Game 14: vs. UC Santa Barbara (10-2), Sat, Jan 2 at 4:00 PM ET, SRC Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "UC Riverside battles Cal Poly in 73-70 overtime loss",
+     "body": "RIVERSIDE, Calif. – UC Riverside men's basketball closed out 2026 with a hard-fought Big West contest against Cal Poly, falling 73-70 in overtime Thursday afternoon at SRC Arena.",
+     "sources": [
+      {
+       "name": "UC Riverside athletics",
+       "url": "https://gohighlanders.com/news/2026/12/31/mens-basketball-uc-riverside-battles-cal-poly-in-73-70-overtime-loss"
+      }
+     ],
+     "image": "https://gohighlanders.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/PIC01508__1_.png",
+     "published": "2027-01-01T02:34:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -162,14 +176,14 @@
   {
    "team": "UC Irvine Anteaters",
    "abbr": "UCI",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
   {
    "team": "Cal State Northridge Matadors",
    "abbr": "CSUN",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "me": false
   },
@@ -181,10 +195,17 @@
    "me": false
   },
   {
+   "team": "Utah Valley Wolverines",
+   "abbr": "UVU",
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
    "team": "Long Beach State Beach",
    "abbr": "LBSU",
    "w": 2,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -198,27 +219,27 @@
    "team": "Cal State Fullerton Titans",
    "abbr": "CSUF",
    "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Utah Valley Wolverines",
-   "abbr": "UVU",
-   "w": 1,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "Cal State Bakersfield Roadrunners",
    "abbr": "CSUB",
    "w": 1,
-   "l": 1,
+   "l": 2,
    "me": false
   },
   {
    "team": "UC San Diego Tritons",
    "abbr": "UCSD",
-   "w": 0,
+   "w": 1,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Cal Poly Mustangs",
+   "abbr": "CP",
+   "w": 1,
    "l": 2,
    "me": false
   },
@@ -226,21 +247,14 @@
    "team": "UC Riverside Highlanders",
    "abbr": "UCR",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": true
-  },
-  {
-   "team": "Cal Poly Mustangs",
-   "abbr": "CP",
-   "w": 0,
-   "l": 2,
-   "me": false
   },
   {
    "team": "Sacramento State Hornets",
    "abbr": "SAC",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   }
  ],
@@ -372,9 +386,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Thu, Dec 31",
-   "time": "5:00 PM ET",
-   "startISO": "2026-12-31T22:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "70-73"
   },
   {
    "wk": "14",
@@ -384,7 +397,8 @@
    "labelSpoken": "Game 14",
    "date": "Sat, Jan 2",
    "time": "4:00 PM ET",
-   "startISO": "2027-01-02T21:00:00Z"
+   "startISO": "2027-01-02T21:00:00Z",
+   "next": true
   },
   {
    "wk": "15",
@@ -568,31 +582,31 @@
   }
  ],
  "scouting": {
-  "title": "Cal Poly Mustangs",
+  "title": "UC Santa Barbara Gauchos",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 5:00 PM ET · SRC Arena"
+    "Sat, Jan 2 · 4:00 PM ET · SRC Arena"
    ],
    [
     "Record",
-    "3-8 · T-9th in Big West (0-2 conference)"
+    "10-2 · 6th in Big West (1-1 conference)"
    ],
    [
     "Last game",
-    "L 89-92 at UNLV"
+    "L 56-68 at Fresno State"
    ],
    [
     "Streak",
-    "L5"
+    "L1"
    ],
    [
     "Offense",
-    "75.7 points per game (213th of 365)"
+    "79.5 points per game (142nd of 365)"
    ],
    [
     "Defense",
-    "84.0 points allowed per game (351st of 365)"
+    "62.2 points allowed per game (10th of 365)"
    ]
   ],
   "keys": [],
@@ -605,27 +619,27 @@
  },
  "teamStats": [
   {
-   "v": "75.9",
+   "v": "75.5",
    "k": "Points per game",
-   "rank": 209,
+   "rank": 217,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "911 points in 12 games"
+   "d": "981 points in 13 games"
   },
   {
-   "v": "74.0",
+   "v": "73.9",
    "k": "Points allowed per game",
-   "rank": 228,
+   "rank": 227,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "888 allowed"
+   "d": "961 allowed"
   },
   {
-   "v": "+23",
+   "v": "+20",
    "k": "Point differential",
-   "rank": 235,
+   "rank": 239,
    "of": 365,
    "tie": true,
    "lowIsGood": false

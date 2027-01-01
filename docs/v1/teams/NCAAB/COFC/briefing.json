@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T22:10:32Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
+ "updated": "2027-01-01T03:12:02Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
  "team": {
   "abbr": "COFC",
   "name": "Charleston Cougars",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-6",
- "divisionPlace": "T-5th in CAA (0-0 conference)",
- "streak": "L1",
+ "record": "9-6",
+ "divisionPlace": "T-1st in CAA (1-0 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Northeastern",
-  "opponentRecord": "5-9",
+  "week": "Game 16",
+  "opponent": "North Carolina A&T",
+  "opponentRecord": "8-6",
   "home": true,
-  "kickoffISO": "2026-12-31T21:00:00Z",
-  "dateLabel": "Thu, Dec 31",
+  "kickoffISO": "2027-01-02T21:00:00Z",
+  "dateLabel": "Sat, Jan 2",
   "timeLabel": "4:00 PM ET",
   "venue": "TD Arena",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 86-81 vs. South Florida",
-     "body": "Charleston lost to South Florida 86-81 at home (Tue, Dec 22). That puts them at 8-6, T-5th in CAA (0-0 conference).",
+     "tag": "new",
+     "title": "Won 102-79 vs. Northeastern",
+     "body": "Charleston beat Northeastern 102-79 at home (Thu, Dec 31). That puts them at 9-6, T-1st in CAA (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Northeastern",
-     "body": "Game 15: vs. Northeastern (5-9), Thu, Dec 31 at 4:00 PM ET, TD Arena.",
+     "title": "Up next: vs. North Carolina A&T",
+     "body": "Game 16: vs. North Carolina A&T (8-6), Sat, Jan 2 at 4:00 PM ET, TD Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Cougars Hit Century Mark in CAA Opener",
+     "body": "College of Charleston men's basketball defeated Northeastern 102-79 Thursday afternoon at TD Arena.",
+     "sources": [
+      {
+       "name": "Charleston athletics",
+       "url": "https://cofcsports.com/news/2026/12/31/mens-basketball-cougars-hit-century-mark-in-caa-opener"
+      }
+     ],
+     "image": "https://cofcsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/Abreu.png",
+     "published": "2027-01-01T02:26:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://cofcsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/bradenpierce.png",
      "published": "2026-12-13T19:16:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Charleston’s Balanced Attack Leads to Victory",
-     "body": "College of Charleston men's basketball earned a 126-65 victory over Voorhees Wednesday evening at TD Arena.",
-     "sources": [
-      {
-       "name": "Charleston athletics",
-       "url": "https://cofcsports.com/news/2026/12/9/mens-basketball-charlestons-balanced-attack-leads-to-victory"
-      }
-     ],
-     "image": "https://cofcsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/Web.png",
-     "published": "2026-12-10T03:31:00Z"
     }
    ]
   }
@@ -195,18 +195,18 @@
    "me": false
   },
   {
+   "team": "Charleston Cougars",
+   "abbr": "COFC",
+   "w": 1,
+   "l": 0,
+   "me": true
+  },
+  {
    "team": "North Carolina A&T Aggies",
    "abbr": "NCAT",
    "w": 1,
    "l": 0,
    "me": false
-  },
-  {
-   "team": "Charleston Cougars",
-   "abbr": "COFC",
-   "w": 0,
-   "l": 0,
-   "me": true
   },
   {
    "team": "Towson Tigers",
@@ -237,13 +237,6 @@
    "me": false
   },
   {
-   "team": "Northeastern Huskies",
-   "abbr": "NE",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Hampton Pirates",
    "abbr": "HAMP",
    "w": 0,
@@ -255,6 +248,13 @@
    "abbr": "HOF",
    "w": 0,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Northeastern Huskies",
+   "abbr": "NE",
+   "w": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -413,9 +413,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
-   "time": "4:00 PM ET",
-   "startISO": "2026-12-31T21:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "102-79"
   },
   {
    "wk": "16",
@@ -425,7 +424,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "4:00 PM ET",
-   "startISO": "2027-01-02T21:00:00Z"
+   "startISO": "2027-01-02T21:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -567,31 +567,31 @@
   }
  ],
  "scouting": {
-  "title": "Northeastern Huskies",
+  "title": "North Carolina A&T Aggies",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 4:00 PM ET · TD Arena"
+    "Sat, Jan 2 · 4:00 PM ET · TD Arena"
    ],
    [
     "Record",
-    "5-9 · T-5th in CAA (0-0 conference)"
+    "8-6 · T-1st in CAA (1-0 conference)"
    ],
    [
     "Last game",
-    "L 57-73 at California"
+    "W 74-65 at Elon"
    ],
    [
     "Streak",
-    "L2"
+    "W1"
    ],
    [
     "Offense",
-    "73.0 points per game (261st of 365)"
+    "75.1 points per game (221st of 365)"
    ],
    [
     "Defense",
-    "78.8 points allowed per game (312th of 365)"
+    "70.4 points allowed per game (140th of 365)"
    ]
   ],
   "keys": [],
@@ -604,29 +604,29 @@
  },
  "teamStats": [
   {
-   "v": "88.0",
+   "v": "88.9",
    "k": "Points per game",
-   "rank": 24,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": false,
-   "d": "1232 points in 14 games"
-  },
-  {
-   "v": "76.7",
-   "k": "Points allowed per game",
-   "rank": 275,
-   "of": 365,
-   "tie": true,
-   "lowIsGood": true,
-   "d": "1074 allowed"
-  },
-  {
-   "v": "+158",
-   "k": "Point differential",
-   "rank": 98,
+   "rank": 18,
    "of": 365,
    "tie": false,
+   "lowIsGood": false,
+   "d": "1334 points in 15 games"
+  },
+  {
+   "v": "76.9",
+   "k": "Points allowed per game",
+   "rank": 279,
+   "of": 365,
+   "tie": false,
+   "lowIsGood": true,
+   "d": "1153 allowed"
+  },
+  {
+   "v": "+181",
+   "k": "Point differential",
+   "rank": 84,
+   "of": 365,
+   "tie": true,
    "lowIsGood": false
   }
  ],

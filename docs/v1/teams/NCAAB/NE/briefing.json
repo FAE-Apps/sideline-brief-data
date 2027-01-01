@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T22:10:32Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
+ "updated": "2027-01-01T03:12:02Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
  "team": {
   "abbr": "NE",
   "name": "Northeastern Huskies",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-9",
- "divisionPlace": "T-5th in CAA (0-0 conference)",
- "streak": "L2",
+ "record": "5-10",
+ "divisionPlace": "T-6th in CAA (0-1 conference)",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Charleston",
-  "opponentRecord": "8-6",
+  "week": "Game 16",
+  "opponent": "UNC Wilmington",
+  "opponentRecord": "14-1",
   "home": false,
-  "kickoffISO": "2026-12-31T21:00:00Z",
-  "dateLabel": "Thu, Dec 31",
-  "timeLabel": "4:00 PM ET",
-  "venue": "TD Arena",
+  "kickoffISO": "2027-01-03T00:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Trask Coliseum",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 73-57 at California",
-     "body": "Northeastern lost to California 73-57 on the road (Tue, Dec 22). That puts them at 5-9, T-5th in CAA (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 102-79 at Charleston",
+     "body": "Northeastern lost to Charleston 102-79 on the road (Thu, Dec 31). That puts them at 5-10, T-6th in CAA (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Charleston",
-     "body": "Game 15: at Charleston (8-6), Thu, Dec 31 at 4:00 PM ET, TD Arena.",
+     "title": "Up next: at UNC Wilmington",
+     "body": "Game 16: at UNC Wilmington (14-1), Sat, Jan 2 at 7:00 PM ET, Trask Coliseum.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -78,16 +78,16 @@
    "me": false
   },
   {
-   "team": "North Carolina A&T Aggies",
-   "abbr": "NCAT",
+   "team": "Charleston Cougars",
+   "abbr": "COFC",
    "w": 1,
    "l": 0,
    "me": false
   },
   {
-   "team": "Charleston Cougars",
-   "abbr": "COFC",
-   "w": 0,
+   "team": "North Carolina A&T Aggies",
+   "abbr": "NCAT",
+   "w": 1,
    "l": 0,
    "me": false
   },
@@ -120,13 +120,6 @@
    "me": false
   },
   {
-   "team": "Northeastern Huskies",
-   "abbr": "NE",
-   "w": 0,
-   "l": 0,
-   "me": true
-  },
-  {
    "team": "Hampton Pirates",
    "abbr": "HAMP",
    "w": 0,
@@ -139,6 +132,13 @@
    "w": 0,
    "l": 0,
    "me": false
+  },
+  {
+   "team": "Northeastern Huskies",
+   "abbr": "NE",
+   "w": 0,
+   "l": 1,
+   "me": true
   },
   {
    "team": "Monmouth Hawks",
@@ -296,9 +296,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
-   "time": "4:00 PM ET",
-   "startISO": "2026-12-31T21:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "79-102"
   },
   {
    "wk": "16",
@@ -308,7 +307,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "7:00 PM ET",
-   "startISO": "2027-01-03T00:00:00Z"
+   "startISO": "2027-01-03T00:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -356,7 +356,9 @@
    "home": false,
    "label": "Gm 21",
    "labelSpoken": "Game 21",
-   "date": "Thu, Jan 21"
+   "date": "Thu, Jan 21",
+   "time": "7:00 PM ET",
+   "startISO": "2027-01-22T00:00:00Z"
   },
   {
    "wk": "22",
@@ -448,31 +450,31 @@
   }
  ],
  "scouting": {
-  "title": "Charleston Cougars",
+  "title": "UNC Wilmington Seahawks",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 4:00 PM ET · TD Arena"
+    "Sat, Jan 2 · 7:00 PM ET · Trask Coliseum"
    ],
    [
     "Record",
-    "8-6 · T-5th in CAA (0-0 conference)"
+    "14-1 · T-1st in CAA (1-0 conference)"
    ],
    [
     "Last game",
-    "L 81-86 vs. South Florida"
+    "W 85-78 vs. Campbell"
    ],
    [
     "Streak",
-    "L1"
+    "W10"
    ],
    [
     "Offense",
-    "88.0 points per game (24th of 365)"
+    "89.3 points per game (17th of 365)"
    ],
    [
     "Defense",
-    "76.7 points allowed per game (275th of 365)"
+    "72.5 points allowed per game (196th of 365)"
    ]
   ],
   "keys": [],
@@ -485,27 +487,27 @@
  },
  "teamStats": [
   {
-   "v": "73.0",
+   "v": "73.4",
    "k": "Points per game",
-   "rank": 261,
+   "rank": 256,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1022 points in 14 games"
+   "d": "1101 points in 15 games"
   },
   {
-   "v": "78.8",
+   "v": "80.3",
    "k": "Points allowed per game",
-   "rank": 312,
+   "rank": 331,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1103 allowed"
+   "d": "1205 allowed"
   },
   {
-   "v": "-81",
+   "v": "-104",
    "k": "Point differential",
-   "rank": 312,
+   "rank": 322,
    "of": 365,
    "tie": false,
    "lowIsGood": false

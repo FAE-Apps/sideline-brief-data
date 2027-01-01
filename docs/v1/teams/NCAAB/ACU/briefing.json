@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T22:10:32Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
+ "updated": "2027-01-01T03:12:02Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
  "team": {
   "abbr": "ACU",
   "name": "Abilene Christian Wildcats",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "8-6",
- "divisionPlace": "3rd in UAC by overall record",
- "streak": "W1",
+ "record": "8-7",
+ "divisionPlace": "T-3rd in UAC by overall record",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "North Florida",
-  "opponentRecord": "9-7",
+  "week": "Game 16",
+  "opponent": "Jacksonville",
+  "opponentRecord": "6-10",
   "home": true,
-  "kickoffISO": "2026-12-31T21:00:00Z",
-  "dateLabel": "Thu, Dec 31",
-  "timeLabel": "4:00 PM ET",
+  "kickoffISO": "2027-01-03T00:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "7:00 PM ET",
   "venue": "Moody Coliseum (Abilene)",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 74-66 at Florida Gulf Coast",
-     "body": "Abilene Christian beat Florida Gulf Coast 74-66 on the road (Mon, Dec 21). That puts them at 8-6, 3rd in UAC by overall record.",
+     "tag": "new",
+     "title": "Lost 76-69 vs. North Florida",
+     "body": "Abilene Christian lost to North Florida 76-69 at home (Thu, Dec 31). That puts them at 8-7, T-3rd in UAC by overall record.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. North Florida",
-     "body": "Game 15: vs. North Florida (9-7), Thu, Dec 31 at 4:00 PM ET, Moody Coliseum (Abilene).",
+     "title": "Up next: vs. Jacksonville",
+     "body": "Game 16: vs. Jacksonville (6-10), Sat, Jan 2 at 7:00 PM ET, Moody Coliseum (Abilene).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -188,18 +188,18 @@
    "me": false
   },
   {
-   "team": "Abilene Christian Wildcats",
-   "abbr": "ACU",
-   "w": 8,
-   "l": 6,
-   "me": true
-  },
-  {
    "team": "UT Arlington Mavericks",
    "abbr": "UTA",
    "w": 8,
    "l": 7,
    "me": false
+  },
+  {
+   "team": "Abilene Christian Wildcats",
+   "abbr": "ACU",
+   "w": 8,
+   "l": 7,
+   "me": true
   },
   {
    "team": "North Alabama Lions",
@@ -211,14 +211,7 @@
   {
    "team": "Eastern Kentucky Colonels",
    "abbr": "EKU",
-   "w": 6,
-   "l": 8,
-   "me": false
-  },
-  {
-   "team": "West Georgia Wolves",
-   "abbr": "WGA",
-   "w": 6,
+   "w": 7,
    "l": 8,
    "me": false
   },
@@ -232,6 +225,13 @@
   {
    "team": "Austin Peay Governors",
    "abbr": "APSU",
+   "w": 6,
+   "l": 9,
+   "me": false
+  },
+  {
+   "team": "West Georgia Wolves",
+   "abbr": "WGA",
    "w": 6,
    "l": 9,
    "me": false
@@ -385,9 +385,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
-   "time": "4:00 PM ET",
-   "startISO": "2026-12-31T21:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "69-76"
   },
   {
    "wk": "16",
@@ -397,7 +396,8 @@
    "labelSpoken": "Game 16",
    "date": "Sat, Jan 2",
    "time": "7:00 PM ET",
-   "startISO": "2027-01-03T00:00:00Z"
+   "startISO": "2027-01-03T00:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -549,31 +549,31 @@
   }
  ],
  "scouting": {
-  "title": "North Florida Ospreys",
+  "title": "Jacksonville Dolphins",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 4:00 PM ET · Moody Coliseum (Abilene)"
+    "Sat, Jan 2 · 7:00 PM ET · Moody Coliseum (Abilene)"
    ],
    [
     "Record",
-    "9-7 · 1st in ASUN by overall record"
+    "6-10 · 5th in ASUN by overall record"
    ],
    [
     "Last game",
-    "L 61-106 at Georgia"
+    "W 76-65 at UT Arlington"
    ],
    [
     "Streak",
-    "L2"
+    "W2"
    ],
    [
     "Offense",
-    "80.1 points per game (130th of 365)"
+    "77.4 points per game (181st of 365)"
    ],
    [
     "Defense",
-    "82.9 points allowed per game (347th of 365)"
+    "76.8 points allowed per game (278th of 365)"
    ]
   ],
   "keys": [],
@@ -586,27 +586,27 @@
  },
  "teamStats": [
   {
-   "v": "81.6",
+   "v": "80.7",
    "k": "Points per game",
-   "rank": 106,
+   "rank": 119,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false,
-   "d": "1142 points in 14 games"
+   "d": "1211 points in 15 games"
   },
   {
-   "v": "74.4",
+   "v": "74.5",
    "k": "Points allowed per game",
-   "rank": 232,
+   "rank": 235,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1041 allowed"
+   "d": "1117 allowed"
   },
   {
-   "v": "+101",
+   "v": "+94",
    "k": "Point differential",
-   "rank": 160,
+   "rank": 165,
    "of": 365,
    "tie": true,
    "lowIsGood": false

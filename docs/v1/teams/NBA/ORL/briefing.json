@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T22:10:32Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
+ "updated": "2027-01-01T03:12:02Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
  "team": {
   "abbr": "ORL",
   "name": "Orlando Magic",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "17-15",
+ "record": "18-15",
  "divisionPlace": "6th in the Eastern Conference",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 33",
-  "opponent": "Pacers",
-  "opponentRecord": "15-18",
+  "week": "Game 34",
+  "opponent": "Pistons",
+  "opponentRecord": "20-13",
   "home": false,
-  "kickoffISO": "2026-12-31T20:00:00Z",
-  "dateLabel": "Thu, Dec 31",
-  "timeLabel": "3:00 PM ET",
+  "kickoffISO": "2027-01-02T00:30:00Z",
+  "dateLabel": "Fri, Jan 1",
+  "timeLabel": "7:30 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 102-79 at Hornets",
-     "body": "The Magic lost to the Hornets 102-79 on the road (Tue, Dec 29). They are 17-15, 6th in the Eastern Conference.",
+     "title": "Won 135-110 at Pacers",
+     "body": "The Magic beat the Pacers 135-110 on the road (Thu, Dec 31). They are 18-15, 6th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Pacers",
-     "body": "Game 33: at the Pacers (15-18), Thu, Dec 31 at 3:00 PM ET.",
+     "title": "Up next: at Pistons",
+     "body": "Game 34: at the Pistons (20-13), Fri, Jan 1 at 7:30 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -71,6 +71,13 @@
    "me": false
   },
   {
+   "team": "Atlanta Hawks",
+   "abbr": "ATL",
+   "w": 20,
+   "l": 13,
+   "me": false
+  },
+  {
    "team": "Detroit Pistons",
    "abbr": "DET",
    "w": 20,
@@ -85,16 +92,9 @@
    "me": false
   },
   {
-   "team": "Atlanta Hawks",
-   "abbr": "ATL",
-   "w": 19,
-   "l": 13,
-   "me": false
-  },
-  {
    "team": "Orlando Magic",
    "abbr": "ORL",
-   "w": 17,
+   "w": 18,
    "l": 15,
    "me": true
   },
@@ -108,7 +108,7 @@
   {
    "team": "Cleveland Cavaliers",
    "abbr": "CLE",
-   "w": 15,
+   "w": 16,
    "l": 18,
    "me": false
   },
@@ -116,7 +116,7 @@
    "team": "Indiana Pacers",
    "abbr": "IND",
    "w": 15,
-   "l": 18,
+   "l": 19,
    "me": false
   },
   {
@@ -143,7 +143,7 @@
   {
    "team": "Brooklyn Nets",
    "abbr": "BKN",
-   "w": 12,
+   "w": 13,
    "l": 21,
    "me": false
   },
@@ -158,7 +158,7 @@
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 29,
+   "l": 30,
    "me": false
   }
  ],
@@ -490,9 +490,8 @@
    "label": "Gm 33",
    "labelSpoken": "Game 33",
    "date": "Thu, Dec 31",
-   "time": "3:00 PM ET",
-   "startISO": "2026-12-31T20:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "135-110"
   },
   {
    "wk": "34",
@@ -502,7 +501,8 @@
    "labelSpoken": "Game 34",
    "date": "Fri, Jan 1",
    "time": "7:30 PM ET",
-   "startISO": "2027-01-02T00:30:00Z"
+   "startISO": "2027-01-02T00:30:00Z",
+   "next": true
   },
   {
    "wk": "35",
@@ -986,31 +986,31 @@
   }
  ],
  "scouting": {
-  "title": "Indiana Pacers",
+  "title": "Detroit Pistons",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 3:00 PM ET"
+    "Fri, Jan 1 · 7:30 PM ET"
    ],
    [
     "Record",
-    "15-18 · T-8th in the Eastern Conference"
+    "20-13 · T-3rd in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 120-118 vs. Clippers"
+    "W 115-97 vs. Pelicans"
    ],
    [
     "Streak",
-    "W1"
+    "W3"
    ],
    [
     "Offense",
-    "113.7 points per game (12th of 30)"
+    "111.3 points per game (21st of 30)"
    ],
    [
     "Defense",
-    "113.3 points allowed per game (18th of 30)"
+    "107.6 points allowed per game (4th of 30)"
    ]
   ],
   "keys": [],
@@ -1023,25 +1023,25 @@
  },
  "teamStats": [
   {
-   "v": "108.2",
+   "v": "109.1",
    "k": "Points per game",
-   "rank": 28,
+   "rank": 25,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3464 points in 32 games"
+   "d": "3599 points in 33 games"
   },
   {
-   "v": "107.7",
+   "v": "107.8",
    "k": "Points allowed per game",
    "rank": 5,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3446 allowed"
+   "d": "3556 allowed"
   },
   {
-   "v": "+18",
+   "v": "+43",
    "k": "Point differential",
    "rank": 14,
    "of": 30,

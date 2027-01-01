@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T12:41:58Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 7:41 AM ET",
+ "updated": "2027-01-01T03:12:02Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
  "team": {
   "abbr": "CONN",
   "name": "UConn Huskies",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-4",
- "divisionPlace": "T-1st in Big East (1-0 conference)",
- "streak": "W1",
+ "record": "10-4",
+ "divisionPlace": "1st in Big East (2-0 conference)",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Butler",
-  "opponentRecord": "8-6",
+  "week": "Game 15",
+  "opponent": "Creighton",
+  "opponentRecord": "11-4",
   "home": false,
-  "kickoffISO": "2027-01-01T00:00:00Z",
-  "dateLabel": "Thu, Dec 31",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Hinkle Fieldhouse",
+  "kickoffISO": "2027-01-03T19:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "2:00 PM ET",
+  "venue": "CHI Health Center Omaha",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 87-63 vs. Georgetown",
-     "body": "UConn beat Georgetown 87-63 at home (Wed, Dec 23). That puts them at 9-4, T-1st in Big East (1-0 conference).",
+     "tag": "new",
+     "title": "Won 72-60 at Butler",
+     "body": "UConn beat Butler 72-60 on the road (Thu, Dec 31). That puts them at 10-4, 1st in Big East (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Butler",
-     "body": "Game 14: at Butler (8-6), Thu, Dec 31 at 7:00 PM ET, Hinkle Fieldhouse.",
+     "title": "Up next: at Creighton",
+     "body": "Game 15: at Creighton (11-4), Sun, Jan 3 at 2:00 PM ET, CHI Health Center Omaha.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -58,7 +58,7 @@
     {
      "tag": "",
      "title": "No. 21 in the AP Top 25",
-     "body": "UConn is ranked No. 21 in the latest AP Top 25, at 9-4.",
+     "body": "UConn is ranked No. 21 in the latest AP Top 25, at 10-4.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -120,22 +120,29 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "Marquette Golden Eagles",
-   "abbr": "MARQ",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "UConn Huskies",
    "abbr": "CONN",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": true
   },
   {
    "team": "St. John's Red Storm",
    "abbr": "SJU",
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Creighton Bluejays",
+   "abbr": "CREI",
+   "w": 2,
+   "l": 1,
+   "me": false
+  },
+  {
+   "team": "Marquette Golden Eagles",
+   "abbr": "MARQ",
    "w": 2,
    "l": 1,
    "me": false
@@ -150,13 +157,6 @@
   {
    "team": "Villanova Wildcats",
    "abbr": "VILL",
-   "w": 1,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Creighton Bluejays",
-   "abbr": "CREI",
    "w": 1,
    "l": 1,
    "me": false
@@ -193,7 +193,7 @@
    "team": "Butler Bulldogs",
    "abbr": "BUT",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   }
  ],
@@ -335,9 +335,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Thu, Dec 31",
-   "time": "7:00 PM ET",
-   "startISO": "2027-01-01T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "72-60"
   },
   {
    "wk": "15",
@@ -347,7 +346,8 @@
    "labelSpoken": "Game 15",
    "date": "Sun, Jan 3",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-03T19:00:00Z"
+   "startISO": "2027-01-03T19:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -507,31 +507,31 @@
   }
  ],
  "scouting": {
-  "title": "Butler Bulldogs",
+  "title": "Creighton Bluejays",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 7:00 PM ET · Hinkle Fieldhouse"
+    "Sun, Jan 3 · 2:00 PM ET · CHI Health Center Omaha"
    ],
    [
     "Record",
-    "8-6 · 11th in Big East (0-2 conference)"
+    "11-4 · T-2nd in Big East (2-1 conference)"
    ],
    [
     "Last game",
-    "L 77-80 vs. Marquette"
+    "W 91-81 vs. Marquette"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "81.5 points per game (111th of 365)"
+    "82.1 points per game (91st of 365)"
    ],
    [
     "Defense",
-    "72.9 points allowed per game (204th of 365)"
+    "74.2 points allowed per game (230th of 365)"
    ]
   ],
   "keys": [],
@@ -544,27 +544,27 @@
  },
  "teamStats": [
   {
-   "v": "81.8",
+   "v": "81.1",
    "k": "Points per game",
-   "rank": 98,
+   "rank": 109,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1064 points in 13 games"
+   "d": "1136 points in 14 games"
   },
   {
-   "v": "65.2",
+   "v": "64.8",
    "k": "Points allowed per game",
-   "rank": 39,
+   "rank": 31,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "847 allowed"
+   "d": "907 allowed"
   },
   {
-   "v": "+217",
+   "v": "+229",
    "k": "Point differential",
-   "rank": 51,
+   "rank": 46,
    "of": 365,
    "tie": false,
    "lowIsGood": false

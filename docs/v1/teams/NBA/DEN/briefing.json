@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T22:10:32Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
+ "updated": "2027-01-01T03:12:02Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
  "team": {
   "abbr": "DEN",
   "name": "Denver Nuggets",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "18-13",
+ "record": "19-13",
  "divisionPlace": "7th in the Western Conference",
- "streak": "L1",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 32",
-  "opponent": "Timberwolves",
-  "opponentRecord": "22-12",
-  "home": false,
-  "kickoffISO": "2026-12-31T21:00:00Z",
-  "dateLabel": "Thu, Dec 31",
-  "timeLabel": "4:00 PM ET",
+  "week": "Game 33",
+  "opponent": "Knicks",
+  "opponentRecord": "17-16",
+  "home": true,
+  "kickoffISO": "2027-01-02T22:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "5:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 113-101 vs. Timberwolves",
-     "body": "The Nuggets lost to the Timberwolves 113-101 at home (Mon, Dec 28). They are 18-13, 7th in the Western Conference.",
+     "tag": "new",
+     "title": "Won 123-114 at Timberwolves",
+     "body": "The Nuggets beat the Timberwolves 123-114 on the road (Thu, Dec 31). They are 19-13, 7th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Timberwolves",
-     "body": "Game 32: at the Timberwolves (22-12), Thu, Dec 31 at 4:00 PM ET.",
+     "title": "Up next: vs. Knicks",
+     "body": "Game 33: vs. the Knicks (17-16), Sat, Jan 2 at 5:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -78,13 +78,6 @@
    "me": false
   },
   {
-   "team": "Minnesota Timberwolves",
-   "abbr": "MIN",
-   "w": 22,
-   "l": 12,
-   "me": false
-  },
-  {
    "team": "Dallas Mavericks",
    "abbr": "DAL",
    "w": 20,
@@ -99,9 +92,16 @@
    "me": false
   },
   {
+   "team": "Minnesota Timberwolves",
+   "abbr": "MIN",
+   "w": 22,
+   "l": 13,
+   "me": false
+  },
+  {
    "team": "Denver Nuggets",
    "abbr": "DEN",
-   "w": 18,
+   "w": 19,
    "l": 13,
    "me": true
   },
@@ -151,14 +151,14 @@
    "team": "LA Clippers",
    "abbr": "LAC",
    "w": 6,
-   "l": 26,
+   "l": 27,
    "me": false
   },
   {
    "team": "Sacramento Kings",
    "abbr": "SAC",
    "w": 4,
-   "l": 27,
+   "l": 28,
    "me": false
   }
  ],
@@ -480,9 +480,8 @@
    "label": "Gm 32",
    "labelSpoken": "Game 32",
    "date": "Thu, Dec 31",
-   "time": "4:00 PM ET",
-   "startISO": "2026-12-31T21:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "123-114"
   },
   {
    "wk": "33",
@@ -492,7 +491,8 @@
    "labelSpoken": "Game 33",
    "date": "Sat, Jan 2",
    "time": "5:00 PM ET",
-   "startISO": "2027-01-02T22:00:00Z"
+   "startISO": "2027-01-02T22:00:00Z",
+   "next": true
   },
   {
    "wk": "34",
@@ -986,31 +986,31 @@
   }
  ],
  "scouting": {
-  "title": "Minnesota Timberwolves",
+  "title": "New York Knicks",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 4:00 PM ET"
+    "Sat, Jan 2 · 5:00 PM ET"
    ],
    [
     "Record",
-    "22-12 · 4th in the Western Conference"
+    "17-16 · 7th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 113-101 at Nuggets"
+    "W 115-111 at Jazz"
    ],
    [
     "Streak",
-    "W1"
+    "W2"
    ],
    [
     "Offense",
-    "114.9 points per game (7th of 30)"
+    "109.0 points per game (26th of 30)"
    ],
    [
     "Defense",
-    "108.3 points allowed per game (6th of 30)"
+    "106.9 points allowed per game (3rd of 30)"
    ]
   ],
   "keys": [],
@@ -1023,13 +1023,13 @@
  },
  "teamStats": [
   {
-   "v": "115.9",
+   "v": "116.1",
    "k": "Points per game",
-   "rank": 4,
+   "rank": 5,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3593 points in 31 games"
+   "d": "3716 points in 32 games"
   },
   {
    "v": "114.2",
@@ -1038,10 +1038,10 @@
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3539 allowed"
+   "d": "3653 allowed"
   },
   {
-   "v": "+54",
+   "v": "+63",
    "k": "Point differential",
    "rank": 12,
    "of": 30,

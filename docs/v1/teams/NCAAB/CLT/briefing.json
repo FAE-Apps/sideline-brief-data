@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T22:10:32Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
+ "updated": "2027-01-01T03:12:02Z",
+ "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
  "team": {
   "abbr": "CLT",
   "name": "Charlotte 49ers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "12-2",
- "divisionPlace": "T-5th in American (0-0 conference)",
- "streak": "W10",
+ "record": "12-3",
+ "divisionPlace": "T-6th in American (0-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Florida Atlantic",
-  "opponentRecord": "8-6",
-  "home": false,
-  "kickoffISO": "2026-12-31T23:00:00Z",
-  "dateLabel": "Thu, Dec 31",
-  "timeLabel": "6:00 PM ET",
-  "venue": "Eleanor R. Baldwin Arena",
+  "week": "Game 16",
+  "opponent": "Wichita State",
+  "opponentRecord": "11-3",
+  "home": true,
+  "kickoffISO": "2027-01-03T20:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "3:00 PM ET",
+  "venue": "Halton Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 89-70 vs. North Carolina A&T",
-     "body": "Charlotte beat North Carolina A&T 89-70 at home (Tue, Dec 22). That puts them at 12-2, T-5th in American (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 82-77 at Florida Atlantic",
+     "body": "Charlotte lost to Florida Atlantic 82-77 on the road (Thu, Dec 31). That puts them at 12-3, T-6th in American (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Florida Atlantic",
-     "body": "Game 15: at Florida Atlantic (8-6), Thu, Dec 31 at 6:00 PM ET, Eleanor R. Baldwin Arena.",
+     "title": "Up next: vs. Wichita State",
+     "body": "Game 16: vs. Wichita State (11-3), Sun, Jan 3 at 3:00 PM ET, Halton Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Charlotte Drops Conference Opener Thursday Evening",
+     "body": "BOCA RATON, Fla. – Charlotte men's basketball couldn't hold off a second-half surge from Florida Atlantic Thursday evening as the 49ers dropped their American opener, 82-77.",
+     "sources": [
+      {
+       "name": "Charlotte athletics",
+       "url": "https://charlotte49ers.com/news/2026/12/31/mens-basketball-charlotte-drops-conference-opener-thursday-evening"
+      }
+     ],
+     "image": "https://charlotte49ers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/DSC09970.JPG.png",
+     "published": "2027-01-01T02:03:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://charlotte49ers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/12-13-26_CLT_MB_v_JCSU_MALLORY_PORCHER6820.jpg",
      "published": "2026-12-14T21:40:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Charlotte Handles Johnson C. Smith for Seventh-Straight Win",
-     "body": "CHARLOTTE, N.C. – Charlotte men's basketball secured its largest margin of victory in over two decades Sunday afternoon, with a 102-51 victory over Johnson C. Smith at Halton Arena. The Niners' 51-point victory is the largest since Nov.",
-     "sources": [
-      {
-       "name": "Charlotte athletics",
-       "url": "https://charlotte49ers.com/news/2026/12/13/mens-basketball-charlotte-handles-johnson-c-smith-for-seventh-straight-win"
-      }
-     ],
-     "image": "https://charlotte49ers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/DSC09948.jpg",
-     "published": "2026-12-13T23:52:00Z"
     }
    ]
   }
@@ -195,6 +195,13 @@
    "me": false
   },
   {
+   "team": "Florida Atlantic Owls",
+   "abbr": "FAU",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "Tulane Green Wave",
    "abbr": "TULN",
    "w": 1,
@@ -205,7 +212,7 @@
    "team": "Charlotte 49ers",
    "abbr": "CLT",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": true
   },
   {
@@ -225,13 +232,6 @@
   {
    "team": "North Texas Mean Green",
    "abbr": "UNT",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Florida Atlantic Owls",
-   "abbr": "FAU",
    "w": 0,
    "l": 0,
    "me": false
@@ -413,9 +413,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
-   "time": "6:00 PM ET",
-   "startISO": "2026-12-31T23:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "77-82"
   },
   {
    "wk": "16",
@@ -425,7 +424,8 @@
    "labelSpoken": "Game 16",
    "date": "Sun, Jan 3",
    "time": "3:00 PM ET",
-   "startISO": "2027-01-03T20:00:00Z"
+   "startISO": "2027-01-03T20:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -473,7 +473,9 @@
    "home": true,
    "label": "Gm 21",
    "labelSpoken": "Game 21",
-   "date": "Wed, Jan 20"
+   "date": "Wed, Jan 20",
+   "time": "9:00 PM ET",
+   "startISO": "2027-01-21T02:00:00Z"
   },
   {
    "wk": "22",
@@ -565,31 +567,31 @@
   }
  ],
  "scouting": {
-  "title": "Florida Atlantic Owls",
+  "title": "Wichita State Shockers",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 6:00 PM ET · Eleanor R. Baldwin Arena"
+    "Sun, Jan 3 · 3:00 PM ET · Halton Arena"
    ],
    [
     "Record",
-    "8-6 · T-5th in American (0-0 conference)"
+    "11-3 · T-6th in American (0-0 conference)"
    ],
    [
     "Last game",
-    "W 109-61 vs. St. Thomas (FL)"
+    "L 79-80 vs. Jacksonville State"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "80.9 points per game (122nd of 365)"
+    "86.6 points per game (39th of 365)"
    ],
    [
     "Defense",
-    "77.1 points allowed per game (291st of 365)"
+    "70.6 points allowed per game (143rd of 365)"
    ]
   ],
   "keys": [],
@@ -602,27 +604,27 @@
  },
  "teamStats": [
   {
-   "v": "78.3",
+   "v": "78.2",
    "k": "Points per game",
-   "rank": 162,
+   "rank": 161,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1096 points in 14 games"
+   "d": "1173 points in 15 games"
   },
   {
-   "v": "67.3",
+   "v": "68.3",
    "k": "Points allowed per game",
-   "rank": 74,
+   "rank": 92,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "942 allowed"
+   "d": "1024 allowed"
   },
   {
-   "v": "+154",
+   "v": "+149",
    "k": "Point differential",
-   "rank": 103,
+   "rank": 107,
    "of": 365,
    "tie": true,
    "lowIsGood": false
