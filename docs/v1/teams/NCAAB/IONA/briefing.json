@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-01T13:09:54Z",
- "updatedLabel": "Fri, Jan 1, 2027 · 8:09 AM ET",
+ "updated": "2027-01-01T22:26:37Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 5:26 PM ET",
  "team": {
   "abbr": "IONA",
   "name": "Iona Gaels",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "6-9",
- "divisionPlace": "T-4th in Metro (2-1 conference)",
- "streak": "L3",
+ "record": "6-10",
+ "divisionPlace": "T-7th in Metro (2-2 conference)",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Siena",
-  "opponentRecord": "11-4",
-  "home": false,
-  "kickoffISO": "2027-01-01T20:00:00Z",
-  "dateLabel": "Fri, Jan 1",
-  "timeLabel": "3:00 PM ET",
-  "venue": "MVP Arena",
+  "week": "Game 17",
+  "opponent": "Fairfield",
+  "opponentRecord": "9-5",
+  "home": true,
+  "kickoffISO": "2027-01-03T18:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Hynes Athletics Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 64-61 at Merrimack",
-     "body": "Iona lost to Merrimack 64-61 on the road (Tue, Dec 29). That puts them at 6-9, T-4th in Metro (2-1 conference).",
+     "tag": "new",
+     "title": "Lost 84-71 at Siena",
+     "body": "Iona lost to Siena 84-71 on the road (Fri, Jan 1). That puts them at 6-10, T-7th in Metro (2-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Siena",
-     "body": "Game 16: at Siena (11-4), Fri, Jan 1 at 3:00 PM ET, MVP Arena.",
+     "title": "Up next: vs. Fairfield",
+     "body": "Game 17: vs. Fairfield (9-5), Sun, Jan 3 at 1:00 PM ET, Hynes Athletics Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -120,37 +120,23 @@
   {
    "team": "Siena Saints",
    "abbr": "SIE",
-   "w": 3,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Niagara Purple Eagles",
-   "abbr": "NIA",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Saint Peter's Peacocks",
-   "abbr": "SPU",
-   "w": 2,
+   "w": 4,
    "l": 0,
    "me": false
   },
   {
    "team": "Merrimack Warriors",
    "abbr": "MRMK",
-   "w": 2,
+   "w": 3,
    "l": 1,
    "me": false
   },
   {
-   "team": "Iona Gaels",
-   "abbr": "IONA",
+   "team": "Niagara Purple Eagles",
+   "abbr": "NIA",
    "w": 2,
    "l": 1,
-   "me": true
+   "me": false
   },
   {
    "team": "Mount St. Mary's Mountaineers",
@@ -162,20 +148,34 @@
   {
    "team": "Sacred Heart Pioneers",
    "abbr": "SHU",
-   "w": 1,
+   "w": 2,
    "l": 1,
    "me": false
   },
   {
-   "team": "Fairfield Stags",
-   "abbr": "FAIR",
-   "w": 1,
-   "l": 2,
+   "team": "Saint Peter's Peacocks",
+   "abbr": "SPU",
+   "w": 2,
+   "l": 1,
    "me": false
   },
   {
    "team": "Quinnipiac Bobcats",
    "abbr": "QUIN",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Iona Gaels",
+   "abbr": "IONA",
+   "w": 2,
+   "l": 2,
+   "me": true
+  },
+  {
+   "team": "Fairfield Stags",
+   "abbr": "FAIR",
    "w": 1,
    "l": 2,
    "me": false
@@ -188,15 +188,15 @@
    "me": false
   },
   {
-   "team": "Manhattan Jaspers",
-   "abbr": "MAN",
-   "w": 0,
-   "l": 2,
+   "team": "Marist Red Foxes",
+   "abbr": "MRST",
+   "w": 1,
+   "l": 3,
    "me": false
   },
   {
-   "team": "Marist Red Foxes",
-   "abbr": "MRST",
+   "team": "Manhattan Jaspers",
+   "abbr": "MAN",
    "w": 0,
    "l": 3,
    "me": false
@@ -205,7 +205,7 @@
    "team": "Canisius Golden Griffins",
    "abbr": "CAN",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   }
  ],
@@ -367,9 +367,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Fri, Jan 1",
-   "time": "3:00 PM ET",
-   "startISO": "2027-01-01T20:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "71-84"
   },
   {
    "wk": "17",
@@ -379,7 +378,8 @@
    "labelSpoken": "Game 17",
    "date": "Sun, Jan 3",
    "time": "1:00 PM ET",
-   "startISO": "2027-01-03T18:00:00Z"
+   "startISO": "2027-01-03T18:00:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -531,31 +531,31 @@
   }
  ],
  "scouting": {
-  "title": "Siena Saints",
+  "title": "Fairfield Stags",
   "facts": [
    [
     "Game",
-    "Fri, Jan 1 · 3:00 PM ET · MVP Arena"
+    "Sun, Jan 3 · 1:00 PM ET · Hynes Athletics Center"
    ],
    [
     "Record",
-    "11-4 · T-1st in Metro (3-0 conference)"
+    "9-5 · T-9th in Metro (1-2 conference)"
    ],
    [
     "Last game",
-    "W 79-72 at Fairfield"
+    "L 72-79 vs. Siena"
    ],
    [
     "Streak",
-    "W1"
+    "L1"
    ],
    [
     "Offense",
-    "86.6 points per game (38th of 365)"
+    "69.1 points per game (319th of 365)"
    ],
    [
     "Defense",
-    "84.2 points allowed per game (353rd of 365)"
+    "68.8 points allowed per game (100th of 365)"
    ]
   ],
   "keys": [],
@@ -568,27 +568,27 @@
  },
  "teamStats": [
   {
-   "v": "66.0",
+   "v": "66.3",
    "k": "Points per game",
    "rank": 337,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "990 points in 15 games"
+   "d": "1061 points in 16 games"
   },
   {
-   "v": "68.8",
+   "v": "69.8",
    "k": "Points allowed per game",
-   "rank": 101,
+   "rank": 122,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1032 allowed"
+   "d": "1116 allowed"
   },
   {
-   "v": "-42",
+   "v": "-55",
    "k": "Point differential",
-   "rank": 293,
+   "rank": 299,
    "of": 365,
    "tie": true,
    "lowIsGood": false

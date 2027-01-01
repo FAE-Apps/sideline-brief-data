@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-01T03:12:02Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
+ "updated": "2027-01-01T22:26:37Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 5:26 PM ET",
  "team": {
   "abbr": "MRST",
   "name": "Marist Red Foxes",
@@ -10,16 +10,16 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-9",
- "divisionPlace": "T-11th in Metro (0-3 conference)",
- "streak": "L3",
+ "record": "5-9",
+ "divisionPlace": "11th in Metro (1-3 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 14",
-  "opponent": "Canisius",
-  "opponentRecord": "4-10",
+  "week": "Game 15",
+  "opponent": "Niagara",
+  "opponentRecord": "6-8",
   "home": true,
-  "kickoffISO": "2027-01-01T19:00:00Z",
-  "dateLabel": "Fri, Jan 1",
+  "kickoffISO": "2027-01-03T19:00:00Z",
+  "dateLabel": "Sun, Jan 3",
   "timeLabel": "2:00 PM ET",
   "venue": "McCann Arena",
   "note": null
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 71-66 at Mount St. Mary's",
-     "body": "Marist lost to Mount St. Mary's 71-66 on the road (Tue, Dec 29). That puts them at 4-9, T-11th in Metro (0-3 conference).",
+     "tag": "new",
+     "title": "Won 82-54 vs. Canisius",
+     "body": "Marist beat Canisius 82-54 at home (Fri, Jan 1). That puts them at 5-9, 11th in Metro (1-3 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Canisius",
-     "body": "Game 14: vs. Canisius (4-10), Fri, Jan 1 at 2:00 PM ET, McCann Arena.",
+     "title": "Up next: vs. Niagara",
+     "body": "Game 15: vs. Niagara (6-8), Sun, Jan 3 at 2:00 PM ET, McCann Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -106,34 +106,20 @@
   {
    "team": "Siena Saints",
    "abbr": "SIE",
-   "w": 3,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Niagara Purple Eagles",
-   "abbr": "NIA",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Saint Peter's Peacocks",
-   "abbr": "SPU",
-   "w": 2,
+   "w": 4,
    "l": 0,
    "me": false
   },
   {
    "team": "Merrimack Warriors",
    "abbr": "MRMK",
-   "w": 2,
+   "w": 3,
    "l": 1,
    "me": false
   },
   {
-   "team": "Iona Gaels",
-   "abbr": "IONA",
+   "team": "Niagara Purple Eagles",
+   "abbr": "NIA",
    "w": 2,
    "l": 1,
    "me": false
@@ -148,20 +134,34 @@
   {
    "team": "Sacred Heart Pioneers",
    "abbr": "SHU",
-   "w": 1,
+   "w": 2,
    "l": 1,
    "me": false
   },
   {
-   "team": "Fairfield Stags",
-   "abbr": "FAIR",
-   "w": 1,
-   "l": 2,
+   "team": "Saint Peter's Peacocks",
+   "abbr": "SPU",
+   "w": 2,
+   "l": 1,
    "me": false
   },
   {
    "team": "Quinnipiac Bobcats",
    "abbr": "QUIN",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Iona Gaels",
+   "abbr": "IONA",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Fairfield Stags",
+   "abbr": "FAIR",
    "w": 1,
    "l": 2,
    "me": false
@@ -174,24 +174,24 @@
    "me": false
   },
   {
+   "team": "Marist Red Foxes",
+   "abbr": "MRST",
+   "w": 1,
+   "l": 3,
+   "me": true
+  },
+  {
    "team": "Manhattan Jaspers",
    "abbr": "MAN",
    "w": 0,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Marist Red Foxes",
-   "abbr": "MRST",
-   "w": 0,
    "l": 3,
-   "me": true
+   "me": false
   },
   {
    "team": "Canisius Golden Griffins",
    "abbr": "CAN",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   }
  ],
@@ -333,9 +333,8 @@
    "label": "Gm 14",
    "labelSpoken": "Game 14",
    "date": "Fri, Jan 1",
-   "time": "2:00 PM ET",
-   "startISO": "2027-01-01T19:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "82-54"
   },
   {
    "wk": "15",
@@ -345,7 +344,8 @@
    "labelSpoken": "Game 15",
    "date": "Sun, Jan 3",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-03T19:00:00Z"
+   "startISO": "2027-01-03T19:00:00Z",
+   "next": true
   },
   {
    "wk": "16",
@@ -499,31 +499,31 @@
   }
  ],
  "scouting": {
-  "title": "Canisius Golden Griffins",
+  "title": "Niagara Purple Eagles",
   "facts": [
    [
     "Game",
-    "Fri, Jan 1 · 2:00 PM ET · McCann Arena"
+    "Sun, Jan 3 · 2:00 PM ET · McCann Arena"
    ],
    [
     "Record",
-    "4-10 · T-11th in Metro (0-2 conference)"
+    "6-8 · T-3rd in Metro (2-1 conference)"
    ],
    [
     "Last game",
-    "L 44-81 at DePaul"
+    "L 72-89 at Sacred Heart"
    ],
    [
     "Streak",
-    "L7"
+    "L1"
    ],
    [
     "Offense",
-    "65.1 points per game (339th of 365)"
+    "73.9 points per game (246th of 365)"
    ],
    [
     "Defense",
-    "78.5 points allowed per game (306th of 365)"
+    "80.6 points allowed per game (334th of 365)"
    ]
   ],
   "keys": [],
@@ -536,29 +536,29 @@
  },
  "teamStats": [
   {
-   "v": "60.3",
+   "v": "61.9",
    "k": "Points per game",
-   "rank": 361,
+   "rank": 358,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "784 points in 13 games"
+   "d": "866 points in 14 games"
   },
   {
-   "v": "65.5",
+   "v": "64.7",
    "k": "Points allowed per game",
-   "rank": 46,
+   "rank": 31,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "852 allowed"
+   "d": "906 allowed"
   },
   {
-   "v": "-68",
+   "v": "-40",
    "k": "Point differential",
-   "rank": 305,
+   "rank": 292,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

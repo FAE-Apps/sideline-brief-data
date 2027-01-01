@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-01T03:12:02Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
+ "updated": "2027-01-01T22:26:37Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 5:26 PM ET",
  "team": {
   "abbr": "CAN",
   "name": "Canisius Golden Griffins",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "4-10",
- "divisionPlace": "T-11th in Metro (0-2 conference)",
- "streak": "L7",
+ "record": "4-11",
+ "divisionPlace": "T-12th in Metro (0-3 conference)",
+ "streak": "L8",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Marist",
-  "opponentRecord": "4-9",
+  "week": "Game 16",
+  "opponent": "Sacred Heart",
+  "opponentRecord": "5-10",
   "home": false,
-  "kickoffISO": "2027-01-01T19:00:00Z",
-  "dateLabel": "Fri, Jan 1",
+  "kickoffISO": "2027-01-03T19:00:00Z",
+  "dateLabel": "Sun, Jan 3",
   "timeLabel": "2:00 PM ET",
-  "venue": "McCann Arena",
+  "venue": "William H. Pitt Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 81-44 at DePaul",
-     "body": "Canisius lost to DePaul 81-44 on the road (Tue, Dec 22). That puts them at 4-10, T-11th in Metro (0-2 conference).",
+     "tag": "new",
+     "title": "Lost 82-54 at Marist",
+     "body": "Canisius lost to Marist 82-54 on the road (Fri, Jan 1). That puts them at 4-11, T-12th in Metro (0-3 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Marist",
-     "body": "Game 15: at Marist (4-9), Fri, Jan 1 at 2:00 PM ET, McCann Arena.",
+     "title": "Up next: at Sacred Heart",
+     "body": "Game 16: at Sacred Heart (5-10), Sun, Jan 3 at 2:00 PM ET, William H. Pitt Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -176,34 +176,20 @@
   {
    "team": "Siena Saints",
    "abbr": "SIE",
-   "w": 3,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Niagara Purple Eagles",
-   "abbr": "NIA",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Saint Peter's Peacocks",
-   "abbr": "SPU",
-   "w": 2,
+   "w": 4,
    "l": 0,
    "me": false
   },
   {
    "team": "Merrimack Warriors",
    "abbr": "MRMK",
-   "w": 2,
+   "w": 3,
    "l": 1,
    "me": false
   },
   {
-   "team": "Iona Gaels",
-   "abbr": "IONA",
+   "team": "Niagara Purple Eagles",
+   "abbr": "NIA",
    "w": 2,
    "l": 1,
    "me": false
@@ -218,20 +204,34 @@
   {
    "team": "Sacred Heart Pioneers",
    "abbr": "SHU",
-   "w": 1,
+   "w": 2,
    "l": 1,
    "me": false
   },
   {
-   "team": "Fairfield Stags",
-   "abbr": "FAIR",
-   "w": 1,
-   "l": 2,
+   "team": "Saint Peter's Peacocks",
+   "abbr": "SPU",
+   "w": 2,
+   "l": 1,
    "me": false
   },
   {
    "team": "Quinnipiac Bobcats",
    "abbr": "QUIN",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Iona Gaels",
+   "abbr": "IONA",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Fairfield Stags",
+   "abbr": "FAIR",
    "w": 1,
    "l": 2,
    "me": false
@@ -244,15 +244,15 @@
    "me": false
   },
   {
-   "team": "Manhattan Jaspers",
-   "abbr": "MAN",
-   "w": 0,
-   "l": 2,
+   "team": "Marist Red Foxes",
+   "abbr": "MRST",
+   "w": 1,
+   "l": 3,
    "me": false
   },
   {
-   "team": "Marist Red Foxes",
-   "abbr": "MRST",
+   "team": "Manhattan Jaspers",
+   "abbr": "MAN",
    "w": 0,
    "l": 3,
    "me": false
@@ -261,7 +261,7 @@
    "team": "Canisius Golden Griffins",
    "abbr": "CAN",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": true
   }
  ],
@@ -413,9 +413,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Fri, Jan 1",
-   "time": "2:00 PM ET",
-   "startISO": "2027-01-01T19:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "54-82"
   },
   {
    "wk": "16",
@@ -425,7 +424,8 @@
    "labelSpoken": "Game 16",
    "date": "Sun, Jan 3",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-03T19:00:00Z"
+   "startISO": "2027-01-03T19:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -583,31 +583,31 @@
   }
  ],
  "scouting": {
-  "title": "Marist Red Foxes",
+  "title": "Sacred Heart Pioneers",
   "facts": [
    [
     "Game",
-    "Fri, Jan 1 · 2:00 PM ET · McCann Arena"
+    "Sun, Jan 3 · 2:00 PM ET · William H. Pitt Center"
    ],
    [
     "Record",
-    "4-9 · T-11th in Metro (0-3 conference)"
+    "5-10 · T-3rd in Metro (2-1 conference)"
    ],
    [
     "Last game",
-    "L 66-71 at Mount St. Mary's"
+    "W 89-72 vs. Niagara"
    ],
    [
     "Streak",
-    "L3"
+    "W1"
    ],
    [
     "Offense",
-    "60.3 points per game (361st of 365)"
+    "77.2 points per game (186th of 365)"
    ],
    [
     "Defense",
-    "65.5 points allowed per game (46th of 365)"
+    "80.1 points allowed per game (324th of 365)"
    ]
   ],
   "keys": [],
@@ -620,27 +620,27 @@
  },
  "teamStats": [
   {
-   "v": "65.1",
+   "v": "64.4",
    "k": "Points per game",
-   "rank": 339,
+   "rank": 345,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "912 points in 14 games"
+   "d": "966 points in 15 games"
   },
   {
-   "v": "78.5",
+   "v": "78.7",
    "k": "Points allowed per game",
-   "rank": 306,
+   "rank": 309,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "1099 allowed"
+   "d": "1181 allowed"
   },
   {
-   "v": "-187",
+   "v": "-215",
    "k": "Point differential",
-   "rank": 348,
+   "rank": 353,
    "of": 365,
    "tie": false,
    "lowIsGood": false

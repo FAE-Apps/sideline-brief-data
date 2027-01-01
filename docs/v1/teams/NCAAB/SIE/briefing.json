@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-01T13:09:54Z",
- "updatedLabel": "Fri, Jan 1, 2027 · 8:09 AM ET",
+ "updated": "2027-01-01T22:26:37Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 5:26 PM ET",
  "team": {
   "abbr": "SIE",
   "name": "Siena Saints",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "11-4",
- "divisionPlace": "T-1st in Metro (3-0 conference)",
- "streak": "W1",
+ "record": "12-4",
+ "divisionPlace": "1st in Metro (4-0 conference)",
+ "streak": "W2",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Iona",
-  "opponentRecord": "6-9",
+  "week": "Game 17",
+  "opponent": "Sacred Heart",
+  "opponentRecord": "5-10",
   "home": true,
-  "kickoffISO": "2027-01-01T20:00:00Z",
-  "dateLabel": "Fri, Jan 1",
-  "timeLabel": "3:00 PM ET",
+  "kickoffISO": "2027-01-09T00:00:00Z",
+  "dateLabel": "Fri, Jan 8",
+  "timeLabel": "7:00 PM ET",
   "venue": "MVP Arena",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 79-72 at Fairfield",
-     "body": "Siena beat Fairfield 79-72 on the road (Tue, Dec 29). That puts them at 11-4, T-1st in Metro (3-0 conference).",
+     "tag": "new",
+     "title": "Won 84-71 vs. Iona",
+     "body": "Siena beat Iona 84-71 at home (Fri, Jan 1). That puts them at 12-4, 1st in Metro (4-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Iona",
-     "body": "Game 16: vs. Iona (6-9), Fri, Jan 1 at 3:00 PM ET, MVP Arena.",
+     "title": "Up next: vs. Sacred Heart",
+     "body": "Game 17: vs. Sacred Heart (5-10), Fri, Jan 8 at 7:00 PM ET, MVP Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -120,34 +120,20 @@
   {
    "team": "Siena Saints",
    "abbr": "SIE",
-   "w": 3,
+   "w": 4,
    "l": 0,
    "me": true
   },
   {
-   "team": "Niagara Purple Eagles",
-   "abbr": "NIA",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Saint Peter's Peacocks",
-   "abbr": "SPU",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Merrimack Warriors",
    "abbr": "MRMK",
-   "w": 2,
+   "w": 3,
    "l": 1,
    "me": false
   },
   {
-   "team": "Iona Gaels",
-   "abbr": "IONA",
+   "team": "Niagara Purple Eagles",
+   "abbr": "NIA",
    "w": 2,
    "l": 1,
    "me": false
@@ -162,20 +148,34 @@
   {
    "team": "Sacred Heart Pioneers",
    "abbr": "SHU",
-   "w": 1,
+   "w": 2,
    "l": 1,
    "me": false
   },
   {
-   "team": "Fairfield Stags",
-   "abbr": "FAIR",
-   "w": 1,
-   "l": 2,
+   "team": "Saint Peter's Peacocks",
+   "abbr": "SPU",
+   "w": 2,
+   "l": 1,
    "me": false
   },
   {
    "team": "Quinnipiac Bobcats",
    "abbr": "QUIN",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Iona Gaels",
+   "abbr": "IONA",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Fairfield Stags",
+   "abbr": "FAIR",
    "w": 1,
    "l": 2,
    "me": false
@@ -188,15 +188,15 @@
    "me": false
   },
   {
-   "team": "Manhattan Jaspers",
-   "abbr": "MAN",
-   "w": 0,
-   "l": 2,
+   "team": "Marist Red Foxes",
+   "abbr": "MRST",
+   "w": 1,
+   "l": 3,
    "me": false
   },
   {
-   "team": "Marist Red Foxes",
-   "abbr": "MRST",
+   "team": "Manhattan Jaspers",
+   "abbr": "MAN",
    "w": 0,
    "l": 3,
    "me": false
@@ -205,7 +205,7 @@
    "team": "Canisius Golden Griffins",
    "abbr": "CAN",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   }
  ],
@@ -367,9 +367,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Fri, Jan 1",
-   "time": "3:00 PM ET",
-   "startISO": "2027-01-01T20:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "84-71"
   },
   {
    "wk": "17",
@@ -379,7 +378,8 @@
    "labelSpoken": "Game 17",
    "date": "Fri, Jan 8",
    "time": "7:00 PM ET",
-   "startISO": "2027-01-09T00:00:00Z"
+   "startISO": "2027-01-09T00:00:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -533,31 +533,31 @@
   }
  ],
  "scouting": {
-  "title": "Iona Gaels",
+  "title": "Sacred Heart Pioneers",
   "facts": [
    [
     "Game",
-    "Fri, Jan 1 · 3:00 PM ET · MVP Arena"
+    "Fri, Jan 8 · 7:00 PM ET · MVP Arena"
    ],
    [
     "Record",
-    "6-9 · T-4th in Metro (2-1 conference)"
+    "5-10 · T-3rd in Metro (2-1 conference)"
    ],
    [
     "Last game",
-    "L 61-64 at Merrimack"
+    "W 89-72 vs. Niagara"
    ],
    [
     "Streak",
-    "L3"
+    "W1"
    ],
    [
     "Offense",
-    "66.0 points per game (337th of 365)"
+    "77.2 points per game (186th of 365)"
    ],
    [
     "Defense",
-    "68.8 points allowed per game (101st of 365)"
+    "80.1 points allowed per game (324th of 365)"
    ]
   ],
   "keys": [],
@@ -570,29 +570,29 @@
  },
  "teamStats": [
   {
-   "v": "86.6",
+   "v": "86.4",
    "k": "Points per game",
    "rank": 38,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1299 points in 15 games"
+   "d": "1383 points in 16 games"
   },
   {
-   "v": "84.2",
+   "v": "83.4",
    "k": "Points allowed per game",
-   "rank": 353,
+   "rank": 351,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1263 allowed"
+   "d": "1334 allowed"
   },
   {
-   "v": "+36",
+   "v": "+49",
    "k": "Point differential",
-   "rank": 223,
+   "rank": 205,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

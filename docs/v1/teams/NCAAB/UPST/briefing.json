@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-01T13:09:54Z",
- "updatedLabel": "Fri, Jan 1, 2027 · 8:09 AM ET",
+ "updated": "2027-01-01T22:26:37Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 5:26 PM ET",
  "team": {
   "abbr": "UPST",
   "name": "South Carolina Upstate Spartans",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "5-10",
- "divisionPlace": "7th in Big South by overall record",
- "streak": "L3",
+ "record": "6-10",
+ "divisionPlace": "T-1st in Big South (1-0 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 17",
-  "opponent": "UNC Asheville",
-  "opponentRecord": "6-10",
-  "home": true,
-  "kickoffISO": "2027-01-01T19:00:00Z",
-  "dateLabel": "Fri, Jan 1",
+  "week": "Game 18",
+  "opponent": "High Point",
+  "opponentRecord": "15-1",
+  "home": false,
+  "kickoffISO": "2027-01-03T19:00:00Z",
+  "dateLabel": "Sun, Jan 3",
   "timeLabel": "2:00 PM ET",
-  "venue": "G.B. Hodge Center",
+  "venue": "Qubein Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 97-69 at Miami",
-     "body": "South Carolina Upstate lost to No. 18 Miami 97-69 on the road (Mon, Dec 21). That puts them at 5-10, 7th in Big South by overall record.",
+     "tag": "new",
+     "title": "Won 76-68 vs. UNC Asheville",
+     "body": "South Carolina Upstate beat UNC Asheville 76-68 at home (Fri, Jan 1). That puts them at 6-10, T-1st in Big South (1-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. UNC Asheville",
-     "body": "Game 17: vs. UNC Asheville (6-10), Fri, Jan 1 at 2:00 PM ET, G.B. Hodge Center.",
+     "title": "Up next: at High Point",
+     "body": "Game 18: at High Point (15-1), Sun, Jan 3 at 2:00 PM ET, Qubein Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -174,66 +174,66 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
-   "team": "High Point Panthers",
-   "abbr": "HPU",
-   "w": 15,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Longwood Lancers",
-   "abbr": "LONG",
-   "w": 9,
-   "l": 7,
-   "me": false
-  },
-  {
-   "team": "Presbyterian Blue Hose",
-   "abbr": "PRES",
-   "w": 7,
-   "l": 8,
-   "me": false
-  },
-  {
-   "team": "Radford Highlanders",
-   "abbr": "RAD",
-   "w": 7,
-   "l": 9,
-   "me": false
-  },
-  {
-   "team": "Charleston Southern Buccaneers",
-   "abbr": "CHSO",
-   "w": 7,
-   "l": 9,
-   "me": false
-  },
-  {
-   "team": "UNC Asheville Bulldogs",
-   "abbr": "UNCA",
-   "w": 6,
-   "l": 10,
-   "me": false
-  },
-  {
    "team": "South Carolina Upstate Spartans",
    "abbr": "UPST",
-   "w": 5,
-   "l": 10,
+   "w": 1,
+   "l": 0,
    "me": true
   },
   {
    "team": "Winthrop Eagles",
    "abbr": "WIN",
-   "w": 5,
-   "l": 11,
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "High Point Panthers",
+   "abbr": "HPU",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Longwood Lancers",
+   "abbr": "LONG",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Presbyterian Blue Hose",
+   "abbr": "PRES",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Radford Highlanders",
+   "abbr": "RAD",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Charleston Southern Buccaneers",
+   "abbr": "CHSO",
+   "w": 0,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "UNC Asheville Bulldogs",
+   "abbr": "UNCA",
+   "w": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Gardner-Webb Runnin' Bulldogs",
    "abbr": "GWEB",
-   "w": 4,
-   "l": 11,
+   "w": 0,
+   "l": 1,
    "me": false
   }
  ],
@@ -405,9 +405,8 @@
    "label": "Gm 17",
    "labelSpoken": "Game 17",
    "date": "Fri, Jan 1",
-   "time": "2:00 PM ET",
-   "startISO": "2027-01-01T19:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "76-68"
   },
   {
    "wk": "18",
@@ -417,7 +416,8 @@
    "labelSpoken": "Game 18",
    "date": "Sun, Jan 3",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-03T19:00:00Z"
+   "startISO": "2027-01-03T19:00:00Z",
+   "next": true
   },
   {
    "wk": "19",
@@ -557,31 +557,31 @@
   }
  ],
  "scouting": {
-  "title": "UNC Asheville Bulldogs",
+  "title": "High Point Panthers",
   "facts": [
    [
     "Game",
-    "Fri, Jan 1 · 2:00 PM ET · G.B. Hodge Center"
+    "Sun, Jan 3 · 2:00 PM ET · Qubein Center"
    ],
    [
     "Record",
-    "6-10 · 6th in Big South by overall record"
+    "15-1 · T-3rd in Big South (0-0 conference)"
    ],
    [
     "Last game",
-    "W 111-48 vs. Spartanburg Methodist"
+    "W 121-58 vs. Pfeiffer"
    ],
    [
     "Streak",
-    "W1"
+    "W2"
    ],
    [
     "Offense",
-    "78.2 points per game (159th of 365)"
+    "85.5 points per game (45th of 365)"
    ],
    [
     "Defense",
-    "77.8 points allowed per game (298th of 365)"
+    "65.4 points allowed per game (45th of 365)"
    ]
   ],
   "keys": [],
@@ -594,27 +594,27 @@
  },
  "teamStats": [
   {
-   "v": "70.2",
+   "v": "70.6",
    "k": "Points per game",
-   "rank": 306,
+   "rank": 303,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1053 points in 15 games"
+   "d": "1129 points in 16 games"
   },
   {
-   "v": "75.8",
+   "v": "75.3",
    "k": "Points allowed per game",
-   "rank": 263,
+   "rank": 252,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "1137 allowed"
+   "d": "1205 allowed"
   },
   {
-   "v": "-84",
+   "v": "-76",
    "k": "Point differential",
-   "rank": 314,
+   "rank": 309,
    "of": 365,
    "tie": false,
    "lowIsGood": false

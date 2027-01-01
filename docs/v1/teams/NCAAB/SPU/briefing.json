@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2026-12-31T22:10:32Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 5:10 PM ET",
+ "updated": "2027-01-01T22:26:37Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 5:26 PM ET",
  "team": {
   "abbr": "SPU",
   "name": "Saint Peter's Peacocks",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-9",
- "divisionPlace": "T-1st in Metro (2-0 conference)",
- "streak": "W1",
+ "record": "3-10",
+ "divisionPlace": "T-3rd in Metro (2-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 13",
-  "opponent": "Quinnipiac",
-  "opponentRecord": "5-9",
-  "home": false,
-  "kickoffISO": "2027-01-01T19:00:00Z",
-  "dateLabel": "Fri, Jan 1",
+  "week": "Game 14",
+  "opponent": "Rider",
+  "opponentRecord": "3-11",
+  "home": true,
+  "kickoffISO": "2027-01-03T19:00:00Z",
+  "dateLabel": "Sun, Jan 3",
   "timeLabel": "2:00 PM ET",
-  "venue": "M&T Bank Arena",
+  "venue": "Yanitelli Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 94-59 vs. Kean",
-     "body": "Saint Peter's beat Kean 94-59 at home (Tue, Dec 22). That puts them at 3-9, T-1st in Metro (2-0 conference).",
+     "tag": "new",
+     "title": "Lost 61-60 at Quinnipiac",
+     "body": "Saint Peter's lost to Quinnipiac 61-60 on the road (Fri, Jan 1). That puts them at 3-10, T-3rd in Metro (2-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Quinnipiac",
-     "body": "Game 13: at Quinnipiac (5-9), Fri, Jan 1 at 2:00 PM ET, M&T Bank Arena.",
+     "title": "Up next: vs. Rider",
+     "body": "Game 14: vs. Rider (3-11), Sun, Jan 3 at 2:00 PM ET, Yanitelli Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -134,34 +134,20 @@
   {
    "team": "Siena Saints",
    "abbr": "SIE",
-   "w": 3,
+   "w": 4,
    "l": 0,
+   "me": false
+  },
+  {
+   "team": "Merrimack Warriors",
+   "abbr": "MRMK",
+   "w": 3,
+   "l": 1,
    "me": false
   },
   {
    "team": "Niagara Purple Eagles",
    "abbr": "NIA",
-   "w": 2,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Saint Peter's Peacocks",
-   "abbr": "SPU",
-   "w": 2,
-   "l": 0,
-   "me": true
-  },
-  {
-   "team": "Merrimack Warriors",
-   "abbr": "MRMK",
-   "w": 2,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Iona Gaels",
-   "abbr": "IONA",
    "w": 2,
    "l": 1,
    "me": false
@@ -176,20 +162,34 @@
   {
    "team": "Sacred Heart Pioneers",
    "abbr": "SHU",
-   "w": 1,
+   "w": 2,
    "l": 1,
+   "me": false
+  },
+  {
+   "team": "Saint Peter's Peacocks",
+   "abbr": "SPU",
+   "w": 2,
+   "l": 1,
+   "me": true
+  },
+  {
+   "team": "Quinnipiac Bobcats",
+   "abbr": "QUIN",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Iona Gaels",
+   "abbr": "IONA",
+   "w": 2,
+   "l": 2,
    "me": false
   },
   {
    "team": "Fairfield Stags",
    "abbr": "FAIR",
-   "w": 1,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Quinnipiac Bobcats",
-   "abbr": "QUIN",
    "w": 1,
    "l": 2,
    "me": false
@@ -202,15 +202,15 @@
    "me": false
   },
   {
-   "team": "Manhattan Jaspers",
-   "abbr": "MAN",
-   "w": 0,
-   "l": 2,
+   "team": "Marist Red Foxes",
+   "abbr": "MRST",
+   "w": 1,
+   "l": 3,
    "me": false
   },
   {
-   "team": "Marist Red Foxes",
-   "abbr": "MRST",
+   "team": "Manhattan Jaspers",
+   "abbr": "MAN",
    "w": 0,
    "l": 3,
    "me": false
@@ -219,7 +219,7 @@
    "team": "Canisius Golden Griffins",
    "abbr": "CAN",
    "w": 0,
-   "l": 2,
+   "l": 3,
    "me": false
   }
  ],
@@ -351,9 +351,8 @@
    "label": "Gm 13",
    "labelSpoken": "Game 13",
    "date": "Fri, Jan 1",
-   "time": "2:00 PM ET",
-   "startISO": "2027-01-01T19:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "60-61"
   },
   {
    "wk": "14",
@@ -363,7 +362,8 @@
    "labelSpoken": "Game 14",
    "date": "Sun, Jan 3",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-03T19:00:00Z"
+   "startISO": "2027-01-03T19:00:00Z",
+   "next": true
   },
   {
    "wk": "15",
@@ -527,31 +527,31 @@
   }
  ],
  "scouting": {
-  "title": "Quinnipiac Bobcats",
+  "title": "Rider Broncs",
   "facts": [
    [
     "Game",
-    "Fri, Jan 1 · 2:00 PM ET · M&T Bank Arena"
+    "Sun, Jan 3 · 2:00 PM ET · Yanitelli Center"
    ],
    [
     "Record",
-    "5-9 · T-8th in Metro (1-2 conference)"
+    "3-11 · T-9th in Metro (1-2 conference)"
    ],
    [
     "Last game",
-    "W 70-61 at Rider"
+    "L 61-70 vs. Quinnipiac"
    ],
    [
     "Streak",
-    "W1"
+    "L3"
    ],
    [
     "Offense",
-    "68.1 points per game (326th of 365)"
+    "64.1 points per game (351st of 365)"
    ],
    [
     "Defense",
-    "76.7 points allowed per game (275th of 365)"
+    "79.7 points allowed per game (321st of 365)"
    ]
   ],
   "keys": [],
@@ -570,23 +570,23 @@
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "723 points in 12 games"
+   "d": "783 points in 13 games"
   },
   {
-   "v": "67.5",
+   "v": "67.0",
    "k": "Points allowed per game",
-   "rank": 77,
+   "rank": 72,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "810 allowed"
+   "d": "871 allowed"
   },
   {
-   "v": "-87",
+   "v": "-88",
    "k": "Point differential",
-   "rank": 316,
+   "rank": 315,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],
