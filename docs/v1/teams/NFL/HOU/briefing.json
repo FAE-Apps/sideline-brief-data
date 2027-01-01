@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-01T05:32:01Z",
- "updatedLabel": "Fri, Jan 1, 2027 · 12:32 AM ET",
+ "updated": "2027-01-01T12:50:44Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 7:50 AM ET",
  "team": {
   "abbr": "HOU",
   "name": "Houston Texans",
@@ -23,7 +23,7 @@
   "timeLabel": "8:15 PM ET",
   "venue": "Lambeau Field",
   "line": "GB -3.5 · O/U 40.5",
-  "moneyline": "HOU +148 · GB -175"
+  "moneyline": "HOU +148 · GB -176"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "out",
-     "tagText": "4 OUT",
-     "title": "Week 16 injury report",
-     "body": "4 out and 1 questionable or doubtful on the Week 16 report. 15 on injured reserve.",
+     "tag": "",
+     "tagText": "Practice",
+     "title": "Week 17 practice report",
+     "body": "In practice, 6 didn't take part and 2 were limited. Game statuses aren't out yet. 15 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -146,20 +146,6 @@
      ],
      "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/texans/yw0gdmac43ipbibyz3sn.jpg",
      "published": "2026-12-29T17:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Yuletide Fun in Philly | VanderBlog",
-     "body": "The Texans are the first team in NFL history with six wide receivers to eclipse the 300-yard mark.",
-     "sources": [
-      {
-       "name": "Houston Texans official site",
-       "url": "https://www.houstontexans.com/news/yuletide-fun-in-philly-vanderblog"
-      }
-     ],
-     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/texans/atrxr8uebt9zjj9itlhe.jpg",
-     "published": "2026-12-25T05:47:02Z"
     }
    ]
   },
@@ -222,46 +208,6 @@
   }
  ],
  "injuries": [
-  {
-   "player": "Ed Ingram",
-   "pos": "G",
-   "injury": "Ankle",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 16 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Henry To'oTo'o",
-   "pos": "LB",
-   "injury": "Hand",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 16 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Marlin Klein",
-   "pos": "TE",
-   "injury": "Concussion",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 16 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Tommy Togiai",
-   "pos": "DT",
-   "injury": "Hip",
-   "status": "Out",
-   "cls": "out",
-   "note": "Week 16 report · practice: Did Not Participate In Practice"
-  },
-  {
-   "player": "Tank Dell",
-   "pos": "WR",
-   "injury": "Abdomen",
-   "status": "Questionable",
-   "cls": "q",
-   "note": "Week 16 report · practice: Limited Participation in Practice"
-  },
   {
    "player": "Ali Gaye",
    "pos": "DL",
@@ -383,8 +329,69 @@
    "note": "Injured reserve"
   }
  ],
- "injuryNote": "Out, doubtful and questionable are from the official Week 16 injury report and injured reserve from team rosters (via nflverse). The Week 17 report isn't in yet.",
- "practiceReport": [],
+ "injuryNote": "Out, doubtful and questionable are from the official Week 17 injury report and injured reserve from team rosters (via nflverse). Game statuses aren't out yet, so practice participation is listed separately.",
+ "practiceReport": [
+  {
+   "player": "Ed Ingram",
+   "pos": "G",
+   "injury": "Ankle",
+   "status": "DNP"
+  },
+  {
+   "player": "Henry To'oTo'o",
+   "pos": "LB",
+   "injury": "Hand",
+   "status": "DNP"
+  },
+  {
+   "player": "Nikko Remigio",
+   "pos": "WR",
+   "injury": "Concussion",
+   "status": "DNP"
+  },
+  {
+   "player": "Tank Dell",
+   "pos": "WR",
+   "injury": "Abdomen",
+   "status": "DNP"
+  },
+  {
+   "player": "Tommy Togiai",
+   "pos": "DT",
+   "injury": "Hip",
+   "status": "DNP"
+  },
+  {
+   "player": "Woody Marks",
+   "pos": "RB",
+   "injury": "Ankle",
+   "status": "DNP"
+  },
+  {
+   "player": "Christian Barmore",
+   "pos": "DT",
+   "injury": "Knee",
+   "status": "Limited"
+  },
+  {
+   "player": "Logan Hall",
+   "pos": "DE",
+   "injury": "Knee",
+   "status": "Limited"
+  },
+  {
+   "player": "Braden Smith",
+   "pos": "T",
+   "injury": "Shoulder",
+   "status": "Full"
+  },
+  {
+   "player": "Marlin Klein",
+   "pos": "TE",
+   "injury": "Concussion",
+   "status": "Full"
+  }
+ ],
  "standings": [
   {
    "team": "Jacksonville Jaguars",
@@ -585,7 +592,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Thu, Dec 31",
+  "updatedLabel": "As of Fri, Jan 1",
   "rows": [
    {
     "group": "Offense",
@@ -1012,7 +1019,7 @@
    ],
    [
     "Line",
-    "GB -3.5 · O/U 40.5 · HOU +148 · GB -175"
+    "GB -3.5 · O/U 40.5 · HOU +148 · GB -176"
    ],
    [
     "Last game",
@@ -1032,7 +1039,7 @@
    ],
    [
     "Injuries",
-    "Week 17 report isn't in yet"
+    "Week 17: game statuses pending"
    ]
   ],
   "keys": [],
