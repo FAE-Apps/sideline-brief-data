@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-01T03:12:02Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
+ "updated": "2027-01-01T13:09:54Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 8:09 AM ET",
  "team": {
   "abbr": "MIZ",
   "name": "Missouri Tigers",
@@ -10,39 +10,18 @@
   "league": "NCAAF"
  },
  "season": "2026",
- "record": "7-5",
+ "record": "8-5",
  "divisionPlace": "T-10th in SEC (4-5 conference)",
- "streak": "L1",
- "nextGame": {
-  "week": "Kinder's Texas Bowl",
-  "opponent": "Baylor",
-  "opponentRecord": "6-6",
-  "home": true,
-  "kickoffISO": "2027-01-01T00:30:00Z",
-  "dateLabel": "Thu, Dec 31",
-  "timeLabel": "7:30 PM ET",
-  "venue": "NRG Stadium",
-  "note": "Neutral site"
- },
+ "streak": "W1",
+ "nextGame": null,
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 34-31 vs. Oklahoma",
-     "body": "Missouri lost to No. 14 Oklahoma 34-31 at home (Sat, Nov 28). That puts them at 7-5, T-10th in SEC (4-5 conference).",
-     "sources": [
-      {
-       "name": "CollegeFootballData.com",
-       "url": "https://collegefootballdata.com"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "Up next: vs. Baylor",
-     "body": "Kinder's Texas Bowl: vs. Baylor (6-6), Thu, Dec 31 at 7:30 PM ET, NRG Stadium.",
+     "tag": "new",
+     "title": "Won 31-28 vs. Baylor",
+     "body": "Missouri beat Baylor 31-28 on a neutral site (Thu, Dec 31). That puts them at 8-5, T-10th in SEC (4-5 conference).",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -120,18 +99,18 @@
    "me": false
   },
   {
-   "team": "LSU Tigers",
-   "abbr": "LSU",
-   "w": 4,
-   "l": 5,
-   "me": false
-  },
-  {
    "team": "Missouri Tigers",
    "abbr": "MIZ",
    "w": 4,
    "l": 5,
    "me": true
+  },
+  {
+   "team": "LSU Tigers",
+   "abbr": "LSU",
+   "w": 4,
+   "l": 5,
+   "me": false
   },
   {
    "team": "South Carolina Gamecocks",
@@ -297,72 +276,36 @@
    "label": "Bowl",
    "labelSpoken": "Kinder's Texas Bowl",
    "date": "Thu, Dec 31",
-   "time": "7:30 PM ET",
-   "startISO": "2027-01-01T00:30:00Z",
-   "next": true
+   "result": "W",
+   "score": "31-28"
   }
  ],
- "scouting": {
-  "title": "Baylor Bears",
-  "facts": [
-   [
-    "Game",
-    "Thu, Dec 31 · 7:30 PM ET · NRG Stadium"
-   ],
-   [
-    "Record",
-    "6-6 · T-7th in Big 12 (4-5 conference)"
-   ],
-   [
-    "Last game",
-    "L 27-30 at Houston"
-   ],
-   [
-    "Streak",
-    "L3"
-   ],
-   [
-    "Offense",
-    "27.6 points per game (67th of 138)"
-   ],
-   [
-    "Defense",
-    "19.2 points allowed per game (22nd of 138)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeFootballData.com",
-    "url": "https://collegefootballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "29.3",
+   "v": "29.5",
    "k": "Points per game",
-   "rank": 50,
+   "rank": 48,
    "of": 138,
    "tie": false,
    "lowIsGood": false,
-   "d": "352 points in 12 games"
+   "d": "383 points in 13 games"
   },
   {
-   "v": "23.1",
+   "v": "23.5",
    "k": "Points allowed per game",
-   "rank": 50,
+   "rank": 54,
    "of": 138,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "277 allowed"
+   "d": "305 allowed"
   },
   {
-   "v": "+75",
+   "v": "+78",
    "k": "Point differential",
    "rank": 49,
    "of": 138,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

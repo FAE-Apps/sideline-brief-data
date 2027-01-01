@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-01T03:12:02Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
+ "updated": "2027-01-01T13:09:54Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 8:09 AM ET",
  "team": {
   "abbr": "UNT",
   "name": "North Texas Mean Green",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-5",
- "divisionPlace": "T-6th in American (0-0 conference)",
- "streak": "W1",
+ "record": "9-6",
+ "divisionPlace": "T-7th in American (0-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Wichita State",
-  "opponentRecord": "11-3",
-  "home": false,
-  "kickoffISO": "2027-01-01T01:00:00Z",
-  "dateLabel": "Thu, Dec 31",
+  "week": "Game 16",
+  "opponent": "Florida Atlantic",
+  "opponentRecord": "9-6",
+  "home": true,
+  "kickoffISO": "2027-01-07T01:00:00Z",
+  "dateLabel": "Wed, Jan 6",
   "timeLabel": "8:00 PM ET",
-  "venue": "Charles Koch Arena",
+  "venue": "The Super Pit",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 116-54 vs. University of The Southwest",
-     "body": "North Texas beat University of The Southwest 116-54 at home (Tue, Dec 22). That puts them at 9-5, T-6th in American (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 80-78 at Wichita State",
+     "body": "North Texas lost to Wichita State 80-78 on the road (Thu, Dec 31). That puts them at 9-6, T-7th in American (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Wichita State",
-     "body": "Game 15: at Wichita State (11-3), Thu, Dec 31 at 8:00 PM ET, Charles Koch Arena.",
+     "title": "Up next: vs. Florida Atlantic",
+     "body": "Game 16: vs. Florida Atlantic (9-6), Wed, Jan 6 at 8:00 PM ET, The Super Pit.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Men’s Basketball Drops Heartbreaker in Conference Opener at Wichita State",
+     "body": "WICHITA, Kan. – The UNT men's basketball team narrowly fell to Wichita State, 80-78, in its American Conference opener Thursday night at Charles Koch Arena.",
+     "sources": [
+      {
+       "name": "North Texas athletics",
+       "url": "https://meangreensports.com/news/2026/12/31/mens-basketball-mens-basketball-drops-heartbreaker-in-conference-opener-at-wichita-state"
+      }
+     ],
+     "image": "https://meangreensports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/DSC09242_2.jpg",
+     "published": "2027-01-01T05:43:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://meangreensports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/025A1951-2.jpg",
      "published": "2026-12-14T00:21:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Surging Mean Green Defense Heads to Fort Worth to Face Texas State on Sunday",
-     "body": "Riding a three-game streak allowing 60 points or fewer, the North Texas men's basketball program rolls in to Ariat Arena to face Texas State for the first time since 2022 on Sunday at 3:30, looking to extend a seven-game series winning streak.",
-     "sources": [
-      {
-       "name": "North Texas athletics",
-       "url": "https://meangreensports.com/news/2026/12/10/mens-basketball-surging-mean-green-defense-heads-to-fort-worth-to-face-texas-state-on-sunday"
-      }
-     ],
-     "image": "https://meangreensports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/261204_MBB_vs_Bradley_SAS27.jpg",
-     "published": "2026-12-10T17:17:00Z"
     }
    ]
   }
@@ -173,6 +173,13 @@
  "injuries": [],
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
+  {
+   "team": "Wichita State Shockers",
+   "abbr": "WICH",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
   {
    "team": "Rice Owls",
    "abbr": "RICE",
@@ -216,13 +223,6 @@
    "me": false
   },
   {
-   "team": "Wichita State Shockers",
-   "abbr": "WICH",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
    "team": "Tulsa Golden Hurricane",
    "abbr": "TLSA",
    "w": 0,
@@ -233,7 +233,7 @@
    "team": "North Texas Mean Green",
    "abbr": "UNT",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": true
   },
   {
@@ -413,9 +413,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Thu, Dec 31",
-   "time": "8:00 PM ET",
-   "startISO": "2027-01-01T01:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "78-80"
   },
   {
    "wk": "16",
@@ -425,7 +424,8 @@
    "labelSpoken": "Game 16",
    "date": "Wed, Jan 6",
    "time": "8:00 PM ET",
-   "startISO": "2027-01-07T01:00:00Z"
+   "startISO": "2027-01-07T01:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -565,31 +565,31 @@
   }
  ],
  "scouting": {
-  "title": "Wichita State Shockers",
+  "title": "Florida Atlantic Owls",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 8:00 PM ET · Charles Koch Arena"
+    "Wed, Jan 6 · 8:00 PM ET · The Super Pit"
    ],
    [
     "Record",
-    "11-3 · T-6th in American (0-0 conference)"
+    "9-6 · T-1st in American (1-0 conference)"
    ],
    [
     "Last game",
-    "L 79-80 vs. Jacksonville State"
+    "W 82-77 vs. Charlotte"
    ],
    [
     "Streak",
-    "L1"
+    "W2"
    ],
    [
     "Offense",
-    "86.6 points per game (39th of 365)"
+    "80.9 points per game (116th of 365)"
    ],
    [
     "Defense",
-    "70.6 points allowed per game (143rd of 365)"
+    "77.1 points allowed per game (288th of 365)"
    ]
   ],
   "keys": [],
@@ -602,27 +602,27 @@
  },
  "teamStats": [
   {
-   "v": "77.6",
+   "v": "77.7",
    "k": "Points per game",
    "rank": 172,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1087 points in 14 games"
+   "d": "1165 points in 15 games"
   },
   {
-   "v": "65.9",
+   "v": "66.8",
    "k": "Points allowed per game",
-   "rank": 52,
+   "rank": 68,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "922 allowed"
+   "d": "1002 allowed"
   },
   {
-   "v": "+165",
+   "v": "+163",
    "k": "Point differential",
-   "rank": 96,
+   "rank": 98,
    "of": 365,
    "tie": false,
    "lowIsGood": false

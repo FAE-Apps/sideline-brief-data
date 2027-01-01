@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-01T03:12:02Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
+ "updated": "2027-01-01T13:09:54Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 8:09 AM ET",
  "team": {
   "abbr": "TNST",
   "name": "Tennessee State Tigers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-4",
- "divisionPlace": "T-1st in OVC (1-0 conference)",
- "streak": "W5",
+ "record": "8-4",
+ "divisionPlace": "T-1st in OVC (2-0 conference)",
+ "streak": "W6",
  "nextGame": {
-  "week": "Game 12",
-  "opponent": "Southern Indiana",
-  "opponentRecord": "6-9",
+  "week": "Game 13",
+  "opponent": "Eastern Illinois",
+  "opponentRecord": "4-12",
   "home": false,
-  "kickoffISO": "2027-01-01T01:30:00Z",
-  "dateLabel": "Thu, Dec 31",
-  "timeLabel": "8:30 PM ET",
-  "venue": "Screaming Eagles Arena",
+  "kickoffISO": "2027-01-02T21:30:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "4:30 PM ET",
+  "venue": "Groniger Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 81-63 vs. Alabama A&M",
-     "body": "Tennessee State beat Alabama A&M 81-63 at home (Sat, Dec 19). That puts them at 7-4, T-1st in OVC (1-0 conference).",
+     "tag": "new",
+     "title": "Won 80-67 at Southern Indiana",
+     "body": "Tennessee State beat Southern Indiana 80-67 on the road (Thu, Dec 31). That puts them at 8-4, T-1st in OVC (2-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Southern Indiana",
-     "body": "Game 12: at Southern Indiana (6-9), Thu, Dec 31 at 8:30 PM ET, Screaming Eagles Arena.",
+     "title": "Up next: at Eastern Illinois",
+     "body": "Game 13: at Eastern Illinois (4-12), Sat, Jan 2 at 4:30 PM ET, Groniger Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Johnson Scores 24 as Men’s Basketball Defeats Southern Indiana, 80-67",
+     "body": "From the Tennessee State athletics site · Thu, Dec 31.",
+     "sources": [
+      {
+       "name": "Tennessee State athletics",
+       "url": "https://tsutigers.com/news/2026/12/31/mens-basketball-johnson-scores-24-points-in-tennessee-states-80-67-win-against-southern-indiana"
+      }
+     ],
+     "image": "https://tsutigers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/_KEV8333.jpg",
+     "published": "2027-01-01T03:56:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -152,20 +166,6 @@
      ],
      "image": "https://tsutigers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/_KEV8491.jpg",
      "published": "2026-12-10T03:23:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "Men's Basketball Game Information: The Oakwood Game",
-     "body": "From the Tennessee State athletics site · Tue, Dec 8.",
-     "sources": [
-      {
-       "name": "Tennessee State athletics",
-       "url": "https://tsutigers.com/news/2026/12/8/mens-basketball-mens-basketball-game-information-the-oakwood-game"
-      }
-     ],
-     "image": "https://tsutigers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/Oakwood.png",
-     "published": "2026-12-08T14:00:00Z"
     }
    ]
   }
@@ -176,7 +176,7 @@
   {
    "team": "Tennessee State Tigers",
    "abbr": "TNST",
-   "w": 1,
+   "w": 2,
    "l": 0,
    "me": true
   },
@@ -209,15 +209,15 @@
    "me": false
   },
   {
-   "team": "Southern Indiana Screaming Eagles",
-   "abbr": "USI",
+   "team": "Lindenwood Lions",
+   "abbr": "LIN",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
-   "team": "Lindenwood Lions",
-   "abbr": "LIN",
+   "team": "Southern Indiana Screaming Eagles",
+   "abbr": "USI",
    "w": 0,
    "l": 1,
    "me": false
@@ -355,9 +355,8 @@
    "label": "Gm 12",
    "labelSpoken": "Game 12",
    "date": "Thu, Dec 31",
-   "time": "8:30 PM ET",
-   "startISO": "2027-01-01T01:30:00Z",
-   "next": true
+   "result": "W",
+   "score": "80-67"
   },
   {
    "wk": "13",
@@ -367,7 +366,8 @@
    "labelSpoken": "Game 13",
    "date": "Sat, Jan 2",
    "time": "4:30 PM ET",
-   "startISO": "2027-01-02T21:30:00Z"
+   "startISO": "2027-01-02T21:30:00Z",
+   "next": true
   },
   {
    "wk": "14",
@@ -501,31 +501,31 @@
   }
  ],
  "scouting": {
-  "title": "Southern Indiana Screaming Eagles",
+  "title": "Eastern Illinois Panthers",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 8:30 PM ET · Screaming Eagles Arena"
+    "Sat, Jan 2 · 4:30 PM ET · Groniger Arena"
    ],
    [
     "Record",
-    "6-9 · T-5th in OVC (0-0 conference)"
+    "4-12 · T-5th in OVC (0-1 conference)"
    ],
    [
     "Last game",
-    "W 95-62 vs. Brescia"
+    "L 64-88 vs. Southeast Missouri State"
    ],
    [
     "Streak",
-    "W2"
+    "L1"
    ],
    [
     "Offense",
-    "75.8 points per game (209th of 365)"
+    "68.6 points per game (321st of 365)"
    ],
    [
     "Defense",
-    "73.7 points allowed per game (220th of 365)"
+    "77.4 points allowed per game (296th of 365)"
    ]
   ],
   "keys": [],
@@ -538,27 +538,27 @@
  },
  "teamStats": [
   {
-   "v": "86.9",
+   "v": "86.3",
    "k": "Points per game",
-   "rank": 37,
+   "rank": 39,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "956 points in 11 games"
+   "d": "1036 points in 12 games"
   },
   {
-   "v": "71.4",
+   "v": "71.0",
    "k": "Points allowed per game",
-   "rank": 166,
+   "rank": 153,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "785 allowed"
+   "d": "852 allowed"
   },
   {
-   "v": "+171",
+   "v": "+184",
    "k": "Point differential",
-   "rank": 91,
+   "rank": 78,
    "of": 365,
    "tie": true,
    "lowIsGood": false
