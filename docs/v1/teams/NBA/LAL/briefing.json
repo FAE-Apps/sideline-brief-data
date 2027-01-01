@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-01T03:12:02Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
+ "updated": "2027-01-01T10:55:50Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 5:55 AM ET",
  "team": {
   "abbr": "LAL",
   "name": "Los Angeles Lakers",
@@ -10,16 +10,16 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "25-8",
+ "record": "26-8",
  "divisionPlace": "2nd in the Western Conference",
- "streak": "W2",
+ "streak": "W3",
  "nextGame": {
-  "week": "Game 34",
-  "opponent": "Pelicans",
-  "opponentRecord": "8-27",
+  "week": "Game 35",
+  "opponent": "Bulls",
+  "opponentRecord": "13-20",
   "home": false,
-  "kickoffISO": "2027-01-01T01:00:00Z",
-  "dateLabel": "Thu, Dec 31",
+  "kickoffISO": "2027-01-03T01:00:00Z",
+  "dateLabel": "Sat, Jan 2",
   "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 131-113 vs. Rockets",
-     "body": "The Lakers beat the Rockets 131-113 at home (Tue, Dec 29). They are 25-8, 2nd in the Western Conference.",
+     "title": "Won 116-111 at Pelicans",
+     "body": "The Lakers beat the Pelicans 116-111 on the road (Thu, Dec 31). They are 26-8, 2nd in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Pelicans",
-     "body": "Game 34: at the Pelicans (8-27), Thu, Dec 31 at 8:00 PM ET.",
+     "title": "Up next: at Bulls",
+     "body": "Game 35: at the Bulls (13-20), Sat, Jan 2 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Austin Reaves, Luka Dončić carry Lakers into new year with win",
+     "body": "From Silver Screen and Roll, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Silver Screen and Roll",
+       "url": "https://www.silverscreenandroll.com/lakers-scores-results/130920/lakers-vs-pelicans-recap-box-score-stats-final-austin-reaves-luka-doncic-austin-reaves"
+      }
+     ],
+     "published": "2027-01-01T03:38:55Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-31T07:44:18Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Austin Reaves was as shocked as everyone else at Jake LaRavia’s poster dunk",
-     "body": "From Silver Screen and Roll, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Silver Screen and Roll",
-       "url": "https://www.silverscreenandroll.com/lakers-news/130870/lakers-news-austin-reaves-jake-laravia"
-      }
-     ],
-     "published": "2026-12-30T19:59:00Z"
     }
    ]
   }
@@ -123,7 +123,7 @@
   {
    "team": "Los Angeles Lakers",
    "abbr": "LAL",
-   "w": 25,
+   "w": 26,
    "l": 8,
    "me": true
   },
@@ -165,7 +165,7 @@
   {
    "team": "Oklahoma City Thunder",
    "abbr": "OKC",
-   "w": 19,
+   "w": 20,
    "l": 14,
    "me": false
   },
@@ -179,7 +179,7 @@
   {
    "team": "Phoenix Suns",
    "abbr": "PHX",
-   "w": 17,
+   "w": 18,
    "l": 16,
    "me": false
   },
@@ -201,7 +201,7 @@
    "team": "New Orleans Pelicans",
    "abbr": "NOP",
    "w": 8,
-   "l": 27,
+   "l": 28,
    "me": false
   },
   {
@@ -557,9 +557,8 @@
    "label": "Gm 34",
    "labelSpoken": "Game 34",
    "date": "Thu, Dec 31",
-   "time": "8:00 PM ET",
-   "startISO": "2027-01-01T01:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "116-111"
   },
   {
    "wk": "35",
@@ -569,7 +568,8 @@
    "labelSpoken": "Game 35",
    "date": "Sat, Jan 2",
    "time": "8:00 PM ET",
-   "startISO": "2027-01-03T01:00:00Z"
+   "startISO": "2027-01-03T01:00:00Z",
+   "next": true
   },
   {
    "wk": "36",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "New Orleans Pelicans",
+  "title": "Chicago Bulls",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 8:00 PM ET"
+    "Sat, Jan 2 · 8:00 PM ET"
    ],
    [
     "Record",
-    "8-27 · 13th in the Western Conference"
+    "13-20 · 12th in the Eastern Conference"
    ],
    [
     "Last game",
-    "L 97-115 at Pistons"
+    "L 100-115 vs. Celtics"
    ],
    [
     "Streak",
-    "L9"
+    "L3"
    ],
    [
     "Offense",
-    "111.3 points per game (20th of 30)"
+    "114.9 points per game (6th of 30)"
    ],
    [
     "Defense",
-    "118.1 points allowed per game (27th of 30)"
+    "118.4 points allowed per game (28th of 30)"
    ]
   ],
   "keys": [],
@@ -1082,11 +1082,11 @@
   {
    "v": "116.9",
    "k": "Points per game",
-   "rank": 3,
+   "rank": 2,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3859 points in 33 games"
+   "d": "3975 points in 34 games"
   },
   {
    "v": "112.4",
@@ -1095,10 +1095,10 @@
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3709 allowed"
+   "d": "3820 allowed"
   },
   {
-   "v": "+150",
+   "v": "+155",
    "k": "Point differential",
    "rank": 6,
    "of": 30,

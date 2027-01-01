@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-01T03:12:02Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
+ "updated": "2027-01-01T10:55:50Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 5:55 AM ET",
  "team": {
   "abbr": "NYK",
   "name": "New York Knicks",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "17-16",
+ "record": "17-17",
  "divisionPlace": "7th in the Eastern Conference",
- "streak": "W2",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 34",
-  "opponent": "Suns",
-  "opponentRecord": "17-16",
+  "week": "Game 35",
+  "opponent": "Nuggets",
+  "opponentRecord": "19-13",
   "home": false,
-  "kickoffISO": "2027-01-01T02:00:00Z",
-  "dateLabel": "Thu, Dec 31",
-  "timeLabel": "9:00 PM ET",
+  "kickoffISO": "2027-01-02T22:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "5:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Won 115-111 at Jazz",
-     "body": "The Knicks beat the Jazz 115-111 on the road (Wed, Dec 30). They are 17-16, 7th in the Eastern Conference.",
+     "title": "Lost 121-102 at Suns",
+     "body": "The Knicks lost to the Suns 121-102 on the road (Thu, Dec 31). They are 17-17, 7th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Suns",
-     "body": "Game 34: at the Suns (17-16), Thu, Dec 31 at 9:00 PM ET.",
+     "title": "Up next: at Nuggets",
+     "body": "Game 35: at the Nuggets (19-13), Sat, Jan 2 at 5:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -145,7 +145,7 @@
    "team": "Miami Heat",
    "abbr": "MIA",
    "w": 20,
-   "l": 13,
+   "l": 14,
    "me": false
   },
   {
@@ -159,7 +159,7 @@
    "team": "New York Knicks",
    "abbr": "NYK",
    "w": 17,
-   "l": 16,
+   "l": 17,
    "me": true
   },
   {
@@ -557,9 +557,8 @@
    "label": "Gm 34",
    "labelSpoken": "Game 34",
    "date": "Thu, Dec 31",
-   "time": "9:00 PM ET",
-   "startISO": "2027-01-01T02:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "102-121"
   },
   {
    "wk": "35",
@@ -569,7 +568,8 @@
    "labelSpoken": "Game 35",
    "date": "Sat, Jan 2",
    "time": "5:00 PM ET",
-   "startISO": "2027-01-02T22:00:00Z"
+   "startISO": "2027-01-02T22:00:00Z",
+   "next": true
   },
   {
    "wk": "36",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "Phoenix Suns",
+  "title": "Denver Nuggets",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 9:00 PM ET"
+    "Sat, Jan 2 · 5:00 PM ET"
    ],
    [
     "Record",
-    "17-16 · 10th in the Western Conference"
+    "19-13 · 7th in the Western Conference"
    ],
    [
     "Last game",
-    "W 123-117 vs. 76ers"
+    "W 123-114 at Timberwolves"
    ],
    [
     "Streak",
-    "W2"
+    "W1"
    ],
    [
     "Offense",
-    "112.2 points per game (17th of 30)"
+    "116.1 points per game (5th of 30)"
    ],
    [
     "Defense",
-    "113.6 points allowed per game (18th of 30)"
+    "114.2 points allowed per game (20th of 30)"
    ]
   ],
   "keys": [],
@@ -1080,27 +1080,27 @@
  },
  "teamStats": [
   {
-   "v": "109.0",
+   "v": "108.8",
    "k": "Points per game",
-   "rank": 26,
+   "rank": 27,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3597 points in 33 games"
+   "d": "3699 points in 34 games"
   },
   {
-   "v": "106.9",
+   "v": "107.3",
    "k": "Points allowed per game",
    "rank": 3,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3528 allowed"
+   "d": "3649 allowed"
   },
   {
-   "v": "+69",
+   "v": "+50",
    "k": "Point differential",
-   "rank": 11,
+   "rank": 13,
    "of": 30,
    "tie": false,
    "lowIsGood": false

@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-01T03:12:02Z",
- "updatedLabel": "Thu, Dec 31, 2026 · 10:12 PM ET",
+ "updated": "2027-01-01T10:55:50Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 5:55 AM ET",
  "team": {
   "abbr": "MIA",
   "name": "Miami Heat",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "20-13",
- "divisionPlace": "T-3rd in the Eastern Conference",
- "streak": "L4",
+ "record": "20-14",
+ "divisionPlace": "5th in the Eastern Conference",
+ "streak": "L5",
  "nextGame": {
-  "week": "Game 34",
-  "opponent": "Thunder",
-  "opponentRecord": "19-14",
+  "week": "Game 35",
+  "opponent": "Pelicans",
+  "opponentRecord": "8-28",
   "home": false,
-  "kickoffISO": "2027-01-01T01:00:00Z",
-  "dateLabel": "Thu, Dec 31",
-  "timeLabel": "8:00 PM ET",
+  "kickoffISO": "2027-01-03T00:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 115-99 at Mavericks",
-     "body": "The Heat lost to the Mavericks 115-99 on the road (Tue, Dec 29). They are 20-13, T-3rd in the Eastern Conference.",
+     "tag": "new",
+     "title": "Lost 114-109 at Thunder",
+     "body": "The Heat lost to the Thunder 114-109 on the road (Thu, Dec 31). They are 20-14, 5th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Thunder",
-     "body": "Game 34: at the Thunder (19-14), Thu, Dec 31 at 8:00 PM ET.",
+     "title": "Up next: at Pelicans",
+     "body": "Game 35: at the Pelicans (8-28), Sat, Jan 2 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -88,7 +88,7 @@
    "team": "Miami Heat",
    "abbr": "MIA",
    "w": 20,
-   "l": 13,
+   "l": 14,
    "me": true
   },
   {
@@ -102,7 +102,7 @@
    "team": "New York Knicks",
    "abbr": "NYK",
    "w": 17,
-   "l": 16,
+   "l": 17,
    "me": false
   },
   {
@@ -500,9 +500,8 @@
    "label": "Gm 34",
    "labelSpoken": "Game 34",
    "date": "Thu, Dec 31",
-   "time": "8:00 PM ET",
-   "startISO": "2027-01-01T01:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "109-114"
   },
   {
    "wk": "35",
@@ -512,7 +511,8 @@
    "labelSpoken": "Game 35",
    "date": "Sat, Jan 2",
    "time": "7:00 PM ET",
-   "startISO": "2027-01-03T00:00:00Z"
+   "startISO": "2027-01-03T00:00:00Z",
+   "next": true
   },
   {
    "wk": "36",
@@ -986,31 +986,31 @@
   }
  ],
  "scouting": {
-  "title": "Oklahoma City Thunder",
+  "title": "New Orleans Pelicans",
   "facts": [
    [
     "Game",
-    "Thu, Dec 31 · 8:00 PM ET"
+    "Sat, Jan 2 · 7:00 PM ET"
    ],
    [
     "Record",
-    "19-14 · 8th in the Western Conference"
+    "8-28 · 13th in the Western Conference"
    ],
    [
     "Last game",
-    "W 116-104 vs. Bucks"
+    "L 111-116 vs. Lakers"
    ],
    [
     "Streak",
-    "W4"
+    "L10"
    ],
    [
     "Offense",
-    "113.5 points per game (14th of 30)"
+    "111.3 points per game (20th of 30)"
    ],
    [
     "Defense",
-    "110.2 points allowed per game (10th of 30)"
+    "118.0 points allowed per game (27th of 30)"
    ]
   ],
   "keys": [],
@@ -1023,27 +1023,27 @@
  },
  "teamStats": [
   {
-   "v": "117.0",
+   "v": "116.8",
    "k": "Points per game",
-   "rank": 2,
+   "rank": 3,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3862 points in 33 games"
+   "d": "3971 points in 34 games"
   },
   {
-   "v": "117.5",
+   "v": "117.4",
    "k": "Points allowed per game",
    "rank": 26,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3878 allowed"
+   "d": "3992 allowed"
   },
   {
-   "v": "-16",
+   "v": "-21",
    "k": "Point differential",
-   "rank": 17,
+   "rank": 18,
    "of": 30,
    "tie": false,
    "lowIsGood": false
