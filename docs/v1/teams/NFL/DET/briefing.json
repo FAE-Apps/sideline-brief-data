@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-02T05:02:00Z",
- "updatedLabel": "Sat, Jan 2, 2027 · 12:02 AM ET",
+ "updated": "2027-01-02T11:30:17Z",
+ "updatedLabel": "Sat, Jan 2, 2027 · 6:30 AM ET",
  "team": {
   "abbr": "DET",
   "name": "Detroit Lions",
@@ -23,7 +23,7 @@
   "timeLabel": "4:25 PM ET",
   "venue": "Soldier Field",
   "line": "CHI -6 · O/U 49.5",
-  "moneyline": "DET +193 · CHI -233"
+  "moneyline": "DET +194 · CHI -233"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "",
-     "tagText": "Practice",
-     "title": "Week 17 practice report",
-     "body": "In practice, 4 didn't take part and 3 were limited. Game statuses aren't out yet. 14 on injured reserve.",
+     "tag": "out",
+     "tagText": "4 OUT",
+     "title": "Week 17 injury report",
+     "body": "4 out and 4 questionable or doubtful for Week 17. 14 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -197,6 +197,19 @@
     {
      "tag": "",
      "kind": "link",
+     "title": "Discussion: Are the Chicago Bears the Detroit Lions’ biggest rival now?",
+     "body": "From Pride of Detroit, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Pride of Detroit",
+       "url": "https://www.prideofdetroit.com/detroit-lions-discussion/187666/are-chicago-bears-detroit-lions-biggest-rival-now"
+      }
+     ],
+     "published": "2027-01-02T11:00:00Z"
+    },
+    {
+     "tag": "",
+     "kind": "link",
      "title": "Jack Campbell shares important update about his health, recovery",
      "body": "From Pride of Detroit, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
      "sources": [
@@ -232,24 +245,75 @@
       }
      ],
      "published": "2027-01-01T18:34:47Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "NFL predictions: 4 keys to a Detroit Lions victory over the Bears in Week 17",
-     "body": "From Pride of Detroit, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Pride of Detroit",
-       "url": "https://www.prideofdetroit.com/detroit-lions-analysis/187196/detroit-lions-chicago-bears-predictions-week-17-picks"
-      }
-     ],
-     "published": "2027-01-01T17:43:44Z"
     }
    ]
   }
  ],
  "injuries": [
+  {
+   "player": "Brian Branch",
+   "pos": "S",
+   "injury": "Concussion",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 17 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Chris Hubbard",
+   "pos": "T",
+   "injury": "Knee",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 17 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Giovanni Manu",
+   "pos": "T",
+   "injury": "Achilles",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 17 report · practice: Full Participation in Practice"
+  },
+  {
+   "player": "Kelvin Beachum",
+   "pos": "T",
+   "injury": "Triceps",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 17 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "DJ Wonnum",
+   "pos": "DE",
+   "injury": "Back",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 17 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Jahmyr Gibbs",
+   "pos": "RB",
+   "injury": "Ankle",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 17 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Larry Borom",
+   "pos": "T",
+   "injury": "Ankle",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 17 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Sione Vaki",
+   "pos": "RB",
+   "injury": "Ribs",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 17 report · practice: Full Participation in Practice"
+  },
   {
    "player": "Aidan Hutchinson",
    "pos": "DL",
@@ -363,87 +427,8 @@
    "note": "Injured reserve"
   }
  ],
- "injuryNote": "Out, doubtful and questionable are from the official Week 17 injury report and injured reserve from team rosters (via nflverse). Game statuses aren't out yet, so practice participation is listed separately.",
- "practiceReport": [
-  {
-   "player": "Brian Branch",
-   "pos": "S",
-   "injury": "Concussion",
-   "status": "DNP"
-  },
-  {
-   "player": "Chris Hubbard",
-   "pos": "T",
-   "injury": "Knee",
-   "status": "DNP"
-  },
-  {
-   "player": "Jahmyr Gibbs",
-   "pos": "RB",
-   "injury": "Ankle",
-   "status": "DNP"
-  },
-  {
-   "player": "Kelvin Beachum",
-   "pos": "T",
-   "injury": "Triceps",
-   "status": "DNP"
-  },
-  {
-   "player": "DJ Wonnum",
-   "pos": "DE",
-   "injury": "Back",
-   "status": "Limited"
-  },
-  {
-   "player": "Larry Borom",
-   "pos": "T",
-   "injury": "Ankle",
-   "status": "Limited"
-  },
-  {
-   "player": "Sione Vaki",
-   "pos": "RB",
-   "injury": "Ribs",
-   "status": "Limited"
-  },
-  {
-   "player": "Amon-Ra St. Brown",
-   "pos": "WR",
-   "injury": "Ribs",
-   "status": "Full"
-  },
-  {
-   "player": "Blake Miller",
-   "pos": "T",
-   "injury": "Knee",
-   "status": "Full"
-  },
-  {
-   "player": "Devin Cochran",
-   "pos": "T",
-   "injury": "Knee",
-   "status": "Full"
-  },
-  {
-   "player": "Ennis Rakestraw Jr.",
-   "pos": "CB",
-   "injury": "Shoulder",
-   "status": "Full"
-  },
-  {
-   "player": "Giovanni Manu",
-   "pos": "T",
-   "injury": "Achilles",
-   "status": "Full"
-  },
-  {
-   "player": "Isiah Pacheco",
-   "pos": "RB",
-   "injury": "Ankle",
-   "status": "Full"
-  }
- ],
+ "injuryNote": "Out, doubtful and questionable are from the official Week 17 injury report and injured reserve from team rosters (via nflverse).",
+ "practiceReport": [],
  "standings": [
   {
    "team": "Chicago Bears",
@@ -644,7 +629,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Fri, Jan 1",
+  "updatedLabel": "As of Sat, Jan 2",
   "rows": [
    {
     "group": "Offense",
@@ -1073,7 +1058,7 @@
    ],
    [
     "Line",
-    "CHI -6 · O/U 49.5 · DET +193 · CHI -233"
+    "CHI -6 · O/U 49.5 · DET +194 · CHI -233"
    ],
    [
     "Last game",
@@ -1093,7 +1078,7 @@
    ],
    [
     "Injuries",
-    "Week 17: game statuses pending"
+    "Week 17: 4 ruled out (Buddy Johnson, Kyler Gordon, Kyle Monangai…)"
    ]
   ],
   "keys": [],

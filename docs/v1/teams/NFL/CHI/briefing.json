@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-02T05:02:00Z",
- "updatedLabel": "Sat, Jan 2, 2027 · 12:02 AM ET",
+ "updated": "2027-01-02T11:30:17Z",
+ "updatedLabel": "Sat, Jan 2, 2027 · 6:30 AM ET",
  "team": {
   "abbr": "CHI",
   "name": "Chicago Bears",
@@ -23,7 +23,7 @@
   "timeLabel": "4:25 PM ET",
   "venue": "Soldier Field",
   "line": "CHI -6 · O/U 49.5",
-  "moneyline": "DET +193 · CHI -233"
+  "moneyline": "DET +194 · CHI -233"
  },
  "briefing": [
   {
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "",
-     "tagText": "Practice",
-     "title": "Week 17 practice report",
-     "body": "In practice, 7 didn't take part and 3 were limited. Game statuses aren't out yet. 20 on injured reserve.",
+     "tag": "out",
+     "tagText": "4 OUT",
+     "title": "Week 17 injury report",
+     "body": "4 out and 1 questionable or doubtful for Week 17. 20 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -104,6 +104,20 @@
      ],
      "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/z3tqcjalfiir2z2pogdh.jpg",
      "published": "2027-01-01T17:27:00Z"
+    },
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Chicago Bears up-to-date playoff scenarios",
+     "body": "The Bears will host the Lions Sunday at Soldier Field in a winner-take-all showdown for the NFC North championship.",
+     "sources": [
+      {
+       "name": "Chicago Bears official site",
+       "url": "https://www.chicagobears.com/news/chicago-bears-playoff-scenarios-standings-2026-wild-card-nfc-north-division"
+      }
+     ],
+     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/gbkd1vtd5c0gb68qyu1q.jpg",
+     "published": "2027-01-01T16:23:00Z"
     },
     {
      "tag": "",
@@ -174,20 +188,6 @@
      ],
      "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/ih2k95zbewgmrn8gkfsg.jpg",
      "published": "2026-12-30T14:27:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "article",
-     "title": "5 things that stood out to Bears coach Ben Johnson in Week 16 win",
-     "body": "After watching tape of the Bears’ 21-19 win over the Packers Christmas Day at Soldier Field, coach Ben Johnson spoke their ground-and-pound approach on offense, rookie safety Dillon Thieneman and more.",
-     "sources": [
-      {
-       "name": "Chicago Bears official site",
-       "url": "https://www.chicagobears.com/news/5-things-that-stood-out-to-bears-coach-ben-johnson-in-week-16-win-2026"
-      }
-     ],
-     "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/bqari5k4ni3a99ztpong.jpg",
-     "published": "2026-12-29T23:40:58Z"
     }
    ]
   },
@@ -250,6 +250,46 @@
   }
  ],
  "injuries": [
+  {
+   "player": "Buddy Johnson",
+   "pos": "LB",
+   "injury": "Hamstring",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 17 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Kyle Monangai",
+   "pos": "RB",
+   "injury": "Knee",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 17 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Kyler Gordon",
+   "pos": "CB",
+   "injury": "Hamstring",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 17 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Sam Roush",
+   "pos": "TE",
+   "injury": "kidney",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 17 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Darnell Wright",
+   "pos": "T",
+   "injury": "Back",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 17 report · practice: Did Not Participate In Practice"
+  },
   {
    "player": "Braxton Jones",
    "pos": "OL",
@@ -411,75 +451,8 @@
    "note": "Injured reserve"
   }
  ],
- "injuryNote": "Out, doubtful and questionable are from the official Week 17 injury report and injured reserve from team rosters (via nflverse). Game statuses aren't out yet, so practice participation is listed separately.",
- "practiceReport": [
-  {
-   "player": "Buddy Johnson",
-   "pos": "LB",
-   "injury": "Hamstring",
-   "status": "DNP"
-  },
-  {
-   "player": "Cam Lewis",
-   "pos": "S",
-   "injury": "Illness",
-   "status": "DNP"
-  },
-  {
-   "player": "Darnell Wright",
-   "pos": "T",
-   "injury": "Back",
-   "status": "DNP"
-  },
-  {
-   "player": "Jonah Jackson",
-   "pos": "G",
-   "injury": "Back",
-   "status": "DNP"
-  },
-  {
-   "player": "Kyle Monangai",
-   "pos": "RB",
-   "injury": "Knee",
-   "status": "DNP"
-  },
-  {
-   "player": "Kyler Gordon",
-   "pos": "CB",
-   "injury": "Hamstring",
-   "status": "DNP"
-  },
-  {
-   "player": "Sam Roush",
-   "pos": "TE",
-   "injury": "kidney",
-   "status": "DNP"
-  },
-  {
-   "player": "Clark Phillips III",
-   "pos": "CB",
-   "injury": "Knee",
-   "status": "Limited"
-  },
-  {
-   "player": "Dillon Thieneman",
-   "pos": "S",
-   "injury": "Hamstring",
-   "status": "Limited"
-  },
-  {
-   "player": "Garrett Bradbury",
-   "pos": "C",
-   "injury": "Elbow",
-   "status": "Limited"
-  },
-  {
-   "player": "Jaylon Johnson",
-   "pos": "CB",
-   "injury": "Illness",
-   "status": "Full"
-  }
- ],
+ "injuryNote": "Out, doubtful and questionable are from the official Week 17 injury report and injured reserve from team rosters (via nflverse).",
+ "practiceReport": [],
  "standings": [
   {
    "team": "Chicago Bears",
@@ -680,7 +653,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Fri, Jan 1",
+  "updatedLabel": "As of Sat, Jan 2",
   "rows": [
    {
     "group": "Offense",
@@ -1109,7 +1082,7 @@
    ],
    [
     "Line",
-    "CHI -6 · O/U 49.5 · DET +193 · CHI -233"
+    "CHI -6 · O/U 49.5 · DET +194 · CHI -233"
    ],
    [
     "Last game",
@@ -1129,7 +1102,7 @@
    ],
    [
     "Injuries",
-    "Week 17: game statuses pending"
+    "Week 17: 5 ruled out (Kelvin Beachum, Chris Hubbard, Brian Branch…)"
    ]
   ],
   "keys": [],

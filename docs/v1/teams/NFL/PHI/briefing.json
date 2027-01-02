@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-02T05:02:00Z",
- "updatedLabel": "Sat, Jan 2, 2027 · 12:02 AM ET",
+ "updated": "2027-01-02T11:30:17Z",
+ "updatedLabel": "Sat, Jan 2, 2027 · 6:30 AM ET",
  "team": {
   "abbr": "PHI",
   "name": "Philadelphia Eagles",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "",
-     "tagText": "Practice",
-     "title": "Week 17 practice report",
-     "body": "In practice, 4 didn't take part and 7 were limited. Game statuses aren't out yet. 12 on injured reserve.",
+     "tag": "out",
+     "tagText": "5 OUT",
+     "title": "Week 17 injury report",
+     "body": "5 out and 3 questionable or doubtful for Week 17. 12 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -251,6 +251,70 @@
  ],
  "injuries": [
   {
+   "player": "DeVonta Smith",
+   "pos": "WR",
+   "injury": "Calf",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 17 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Jordan Mailata",
+   "pos": "T",
+   "injury": "Knee",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 17 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Kenny Moore II",
+   "pos": "CB",
+   "injury": "Foot",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 17 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Quinyon Mitchell",
+   "pos": "CB",
+   "injury": "Shoulder",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 17 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Will Shipley",
+   "pos": "RB",
+   "injury": "Abdomen",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 17 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Darius Cooper",
+   "pos": "WR",
+   "injury": "Knee",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 17 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Jalen Carter",
+   "pos": "DT",
+   "injury": "Hand",
+   "status": "Doubtful",
+   "cls": "q",
+   "note": "Week 17 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Jonathan Jones",
+   "pos": "CB",
+   "injury": "Ankle",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 17 report · practice: Limited Participation in Practice"
+  },
+  {
    "player": "Andre' Sam",
    "pos": "DB",
    "injury": "Injury not listed",
@@ -347,123 +411,8 @@
    "note": "Injured reserve"
   }
  ],
- "injuryNote": "Out, doubtful and questionable are from the official Week 17 injury report and injured reserve from team rosters (via nflverse). Game statuses aren't out yet, so practice participation is listed separately.",
- "practiceReport": [
-  {
-   "player": "DeVonta Smith",
-   "pos": "WR",
-   "injury": "Calf",
-   "status": "DNP"
-  },
-  {
-   "player": "Jordan Mailata",
-   "pos": "T",
-   "injury": "Knee",
-   "status": "DNP"
-  },
-  {
-   "player": "Quinyon Mitchell",
-   "pos": "CB",
-   "injury": "Shoulder",
-   "status": "DNP"
-  },
-  {
-   "player": "Will Shipley",
-   "pos": "RB",
-   "injury": "Abdomen",
-   "status": "DNP"
-  },
-  {
-   "player": "Darius Cooper",
-   "pos": "WR",
-   "injury": "Knee",
-   "status": "Limited"
-  },
-  {
-   "player": "Jalen Carter",
-   "pos": "DT",
-   "injury": "Hand",
-   "status": "Limited"
-  },
-  {
-   "player": "Jonathan Jones",
-   "pos": "CB",
-   "injury": "Ankle",
-   "status": "Limited"
-  },
-  {
-   "player": "Kenny Moore II",
-   "pos": "CB",
-   "injury": "Foot",
-   "status": "Limited"
-  },
-  {
-   "player": "Landon Dickerson",
-   "pos": "G",
-   "injury": "Ankle",
-   "status": "Limited"
-  },
-  {
-   "player": "Moro Ojomo",
-   "pos": "DT",
-   "injury": "Groin",
-   "status": "Limited"
-  },
-  {
-   "player": "Nolan Smith",
-   "pos": "LB",
-   "injury": "Elbow",
-   "status": "Limited"
-  },
-  {
-   "player": "AJ Dillon",
-   "pos": "RB",
-   "injury": "Ankle",
-   "status": "Full"
-  },
-  {
-   "player": "Chance Campbell",
-   "pos": "LB",
-   "injury": "Ankle",
-   "status": "Full"
-  },
-  {
-   "player": "Drew Kendall",
-   "pos": "C",
-   "injury": "Hand",
-   "status": "Full"
-  },
-  {
-   "player": "Jake Elliott",
-   "pos": "K",
-   "injury": "Abdomen",
-   "status": "Full"
-  },
-  {
-   "player": "Jihaad Campbell",
-   "pos": "LB",
-   "injury": "Neck",
-   "status": "Full"
-  },
-  {
-   "player": "Keyshawn James-Newby",
-   "pos": "LB",
-   "injury": "Ankle",
-   "status": "Full"
-  },
-  {
-   "player": "Riq Woolen",
-   "pos": "CB",
-   "injury": "Quadricep",
-   "status": "Full"
-  },
-  {
-   "player": "Tyler Steen",
-   "pos": "G",
-   "injury": "Neck",
-   "status": "Full"
-  }
- ],
+ "injuryNote": "Out, doubtful and questionable are from the official Week 17 injury report and injured reserve from team rosters (via nflverse).",
+ "practiceReport": [],
  "standings": [
   {
    "team": "New York Giants",
@@ -666,7 +615,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Fri, Jan 1",
+  "updatedLabel": "As of Sat, Jan 2",
   "rows": [
    {
     "group": "Offense",
@@ -1113,7 +1062,7 @@
    ],
    [
     "Injuries",
-    "Week 17: game statuses pending"
+    "Week 17: 5 ruled out (Mike Evans, Christian McCaffrey, Deebo Samuel Sr.…)"
    ]
   ],
   "keys": [],

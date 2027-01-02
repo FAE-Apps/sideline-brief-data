@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-02T02:32:00Z",
- "updatedLabel": "Fri, Jan 1, 2027 · 9:32 PM ET",
+ "updated": "2027-01-02T11:30:17Z",
+ "updatedLabel": "Sat, Jan 2, 2027 · 6:30 AM ET",
  "team": {
   "abbr": "NE",
   "name": "New England Patriots",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "",
-     "tagText": "Practice",
-     "title": "Week 17 practice report",
-     "body": "In practice, 5 didn't take part and 6 were limited. Game statuses aren't out yet. 9 on injured reserve.",
+     "tag": "out",
+     "tagText": "3 OUT",
+     "title": "Week 17 injury report",
+     "body": "3 out and 7 questionable or doubtful for Week 17. 9 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -195,6 +195,86 @@
  ],
  "injuries": [
   {
+   "player": "Darius Muasau",
+   "pos": "LB",
+   "injury": "Shoulder",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 17 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Drake Maye",
+   "pos": "QB",
+   "injury": "Fibula",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 17 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Eric Gregory",
+   "pos": "DT",
+   "injury": "Ankle",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 17 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Charles Woods",
+   "pos": "CB",
+   "injury": "Ankle",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 17 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Christian Elliss",
+   "pos": "LB",
+   "injury": "Concussion",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 17 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Cory Durden",
+   "pos": "DT",
+   "injury": "Illness",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 17 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Erick Hunter",
+   "pos": "LB",
+   "injury": "Shoulder",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 17 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Namdi Obiazor",
+   "pos": "LB",
+   "injury": "Ankle",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 17 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Rhamondre Stevenson",
+   "pos": "RB",
+   "injury": "Knee",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 17 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Tommy DeVito",
+   "pos": "QB",
+   "injury": "Chest",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 17 report · practice: Limited Participation in Practice"
+  },
+  {
    "player": "A.J. Brown",
    "pos": "WR",
    "injury": "Hamstring",
@@ -267,81 +347,8 @@
    "note": "Injured reserve"
   }
  ],
- "injuryNote": "Out, doubtful and questionable are from the official Week 17 injury report and injured reserve from team rosters (via nflverse). Game statuses aren't out yet, so practice participation is listed separately.",
- "practiceReport": [
-  {
-   "player": "Christian Elliss",
-   "pos": "LB",
-   "injury": "Concussion",
-   "status": "DNP"
-  },
-  {
-   "player": "Darius Muasau",
-   "pos": "LB",
-   "injury": "Shoulder",
-   "status": "DNP"
-  },
-  {
-   "player": "Drake Maye",
-   "pos": "QB",
-   "injury": "Fibula",
-   "status": "DNP"
-  },
-  {
-   "player": "Namdi Obiazor",
-   "pos": "LB",
-   "injury": "Ankle",
-   "status": "DNP"
-  },
-  {
-   "player": "Rhamondre Stevenson",
-   "pos": "RB",
-   "injury": "Knee",
-   "status": "DNP"
-  },
-  {
-   "player": "Cory Durden",
-   "pos": "DT",
-   "injury": "Illness",
-   "status": "Limited"
-  },
-  {
-   "player": "Eric Gregory",
-   "pos": "DT",
-   "injury": "Ankle",
-   "status": "Limited"
-  },
-  {
-   "player": "Erick Hunter",
-   "pos": "LB",
-   "injury": "Shoulder",
-   "status": "Limited"
-  },
-  {
-   "player": "Kyle Williams",
-   "pos": "WR",
-   "injury": "Knee",
-   "status": "Limited"
-  },
-  {
-   "player": "Morgan Moses",
-   "pos": "T",
-   "injury": "Knee",
-   "status": "Limited"
-  },
-  {
-   "player": "Tommy DeVito",
-   "pos": "QB",
-   "injury": "Chest",
-   "status": "Limited"
-  },
-  {
-   "player": "Charles Woods",
-   "pos": "CB",
-   "injury": "Ankle",
-   "status": "Full"
-  }
- ],
+ "injuryNote": "Out, doubtful and questionable are from the official Week 17 injury report and injured reserve from team rosters (via nflverse).",
+ "practiceReport": [],
  "standings": [
   {
    "team": "Buffalo Bills",
@@ -542,7 +549,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Fri, Jan 1",
+  "updatedLabel": "As of Sat, Jan 2",
   "rows": [
    {
     "group": "Offense",
@@ -1001,7 +1008,7 @@
    ],
    [
     "Injuries",
-    "Week 17: game statuses pending"
+    "Week 17: 3 ruled out (Alex Singleton, Nick Gargiulo, Frank Crum)"
    ]
   ],
   "keys": [],

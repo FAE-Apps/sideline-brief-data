@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-02T04:18:55Z",
- "updatedLabel": "Fri, Jan 1, 2027 · 11:18 PM ET",
+ "updated": "2027-01-02T11:30:17Z",
+ "updatedLabel": "Sat, Jan 2, 2027 · 6:30 AM ET",
  "team": {
   "abbr": "DEN",
   "name": "Denver Broncos",
@@ -61,10 +61,10 @@
    "category": "Injuries",
    "items": [
     {
-     "tag": "",
-     "tagText": "Practice",
-     "title": "Week 17 practice report",
-     "body": "In practice, 1 didn't take part and 2 were limited. Game statuses aren't out yet. 7 on injured reserve.",
+     "tag": "out",
+     "tagText": "2 OUT",
+     "title": "Week 17 injury report",
+     "body": "2 out and 1 questionable or doubtful for Week 17. 7 on injured reserve.",
      "sources": [
       {
        "name": "nflverse (CC BY 4.0)",
@@ -197,6 +197,19 @@
     {
      "tag": "",
      "kind": "link",
+     "title": "Devon Key seeing his defensive snaps ‘ticking up’",
+     "body": "From Mile High Report, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Mile High Report",
+       "url": "https://www.milehighreport.com/denver-broncos-news/197946/devon-key-seeing-his-defensive-snaps-ticking-up"
+      }
+     ],
+     "published": "2027-01-02T11:00:00Z"
+    },
+    {
+     "tag": "",
+     "kind": "link",
      "title": "Patriots QB Tommy DeVito seems to guarantee win over Broncos",
      "body": "From Mile High Report, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
      "sources": [
@@ -232,24 +245,35 @@
       }
      ],
      "published": "2027-01-01T13:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Broncos know how to respond when adversity strikes",
-     "body": "From Mile High Report, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Mile High Report",
-       "url": "https://www.milehighreport.com/denver-broncos-news/197899/broncos-know-how-to-respond-when-adversity-strikes"
-      }
-     ],
-     "published": "2027-01-01T11:00:00Z"
     }
    ]
   }
  ],
  "injuries": [
+  {
+   "player": "Alex Singleton",
+   "pos": "LB",
+   "injury": "Ankle",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 17 report · practice: Did Not Participate In Practice"
+  },
+  {
+   "player": "Nick Gargiulo",
+   "pos": "G",
+   "injury": "Knee",
+   "status": "Out",
+   "cls": "out",
+   "note": "Week 17 report · practice: Limited Participation in Practice"
+  },
+  {
+   "player": "Jonathon Cooper",
+   "pos": "LB",
+   "injury": "Ankle",
+   "status": "Questionable",
+   "cls": "q",
+   "note": "Week 17 report · practice: Limited Participation in Practice"
+  },
   {
    "player": "Caleb Lohner",
    "pos": "TE",
@@ -307,33 +331,8 @@
    "note": "Injured reserve"
   }
  ],
- "injuryNote": "Out, doubtful and questionable are from the official Week 17 injury report and injured reserve from team rosters (via nflverse). Game statuses aren't out yet, so practice participation is listed separately.",
- "practiceReport": [
-  {
-   "player": "Alex Singleton",
-   "pos": "LB",
-   "injury": "Ankle",
-   "status": "DNP"
-  },
-  {
-   "player": "Jonathon Cooper",
-   "pos": "LB",
-   "injury": "Ankle",
-   "status": "Limited"
-  },
-  {
-   "player": "Nick Gargiulo",
-   "pos": "G",
-   "injury": "Knee",
-   "status": "Limited"
-  },
-  {
-   "player": "Mike McGlinchey",
-   "pos": "T",
-   "injury": "Ankle",
-   "status": "Full"
-  }
- ],
+ "injuryNote": "Out, doubtful and questionable are from the official Week 17 injury report and injured reserve from team rosters (via nflverse).",
+ "practiceReport": [],
  "standings": [
   {
    "team": "Denver Broncos",
@@ -534,7 +533,7 @@
   "note": "If the season ended today. Division leaders take seeds 1-4 and the next 3 teams by record take the wild cards. NFL tiebreakers aren't applied here, so teams marked T could swap places."
  },
  "depthChart": {
-  "updatedLabel": "As of Fri, Jan 1",
+  "updatedLabel": "As of Sat, Jan 2",
   "rows": [
    {
     "group": "Offense",
@@ -991,7 +990,7 @@
    ],
    [
     "Injuries",
-    "Week 17: game statuses pending"
+    "Week 17: 4 ruled out (Darius Muasau, Drake Maye, Eric Gregory…)"
    ]
   ],
   "keys": [],
