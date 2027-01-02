@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-02T02:54:33Z",
- "updatedLabel": "Fri, Jan 1, 2027 · 9:54 PM ET",
+ "updated": "2027-01-02T10:12:00Z",
+ "updatedLabel": "Sat, Jan 2, 2027 · 5:12 AM ET",
  "team": {
   "abbr": "HOU",
   "name": "Houston Rockets",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "22-11",
- "divisionPlace": "3rd in the Western Conference",
- "streak": "L3",
+ "record": "22-12",
+ "divisionPlace": "4th in the Western Conference",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 34",
-  "opponent": "Mavericks",
-  "opponentRecord": "20-11",
+  "week": "Game 35",
+  "opponent": "Cavaliers",
+  "opponentRecord": "16-18",
   "home": true,
-  "kickoffISO": "2027-01-02T01:30:00Z",
-  "dateLabel": "Fri, Jan 1",
-  "timeLabel": "8:30 PM ET",
+  "kickoffISO": "2027-01-04T00:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 106-105 at Warriors",
-     "body": "The Rockets lost to the Warriors 106-105 on the road (Wed, Dec 30). They are 22-11, 3rd in the Western Conference.",
+     "title": "Lost 114-104 vs. Mavericks",
+     "body": "The Rockets lost to the Mavericks 114-104 at home (Fri, Jan 1). They are 22-12, 4th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Mavericks",
-     "body": "Game 34: vs. the Mavericks (20-11), Fri, Jan 1 at 8:30 PM ET.",
+     "title": "Up next: vs. Cavaliers",
+     "body": "Game 35: vs. the Cavaliers (16-18), Sun, Jan 3 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Rockets Dumped By Depleted Dallas 114-104",
+     "body": "From The Dream Shake, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "The Dream Shake",
+       "url": "https://www.thedreamshake.com/rockets-analysis/43389/rockets-dumped-by-depleted-dallas-114-104"
+      }
+     ],
+     "published": "2027-01-02T06:24:26Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2027-01-01T01:23:18Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Bill Simmons’ Kevin Durant trade idea is so, so bad",
-     "body": "From The Dream Shake, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "The Dream Shake",
-       "url": "https://www.thedreamshake.com/rockets-rumors/43356/bill-simmons-kevin-durant-houston-rockets-trade-idea-is-so-so-bad"
-      }
-     ],
-     "published": "2026-12-31T14:53:06Z"
     }
    ]
   }
@@ -128,18 +128,18 @@
    "me": false
   },
   {
+   "team": "Dallas Mavericks",
+   "abbr": "DAL",
+   "w": 21,
+   "l": 11,
+   "me": false
+  },
+  {
    "team": "Houston Rockets",
    "abbr": "HOU",
    "w": 22,
-   "l": 11,
+   "l": 12,
    "me": true
-  },
-  {
-   "team": "Dallas Mavericks",
-   "abbr": "DAL",
-   "w": 20,
-   "l": 11,
-   "me": false
   },
   {
    "team": "Memphis Grizzlies",
@@ -194,7 +194,7 @@
    "team": "Utah Jazz",
    "abbr": "UTA",
    "w": 9,
-   "l": 25,
+   "l": 26,
    "me": false
   },
   {
@@ -208,7 +208,7 @@
    "team": "LA Clippers",
    "abbr": "LAC",
    "w": 6,
-   "l": 27,
+   "l": 28,
    "me": false
   },
   {
@@ -557,9 +557,8 @@
    "label": "Gm 34",
    "labelSpoken": "Game 34",
    "date": "Fri, Jan 1",
-   "time": "8:30 PM ET",
-   "startISO": "2027-01-02T01:30:00Z",
-   "next": true
+   "result": "L",
+   "score": "104-114"
   },
   {
    "wk": "35",
@@ -569,7 +568,8 @@
    "labelSpoken": "Game 35",
    "date": "Sun, Jan 3",
    "time": "7:00 PM ET",
-   "startISO": "2027-01-04T00:00:00Z"
+   "startISO": "2027-01-04T00:00:00Z",
+   "next": true
   },
   {
    "wk": "36",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "Dallas Mavericks",
+  "title": "Cleveland Cavaliers",
   "facts": [
    [
     "Game",
-    "Fri, Jan 1 · 8:30 PM ET"
+    "Sun, Jan 3 · 7:00 PM ET"
    ],
    [
     "Record",
-    "20-11 · 4th in the Western Conference"
+    "16-18 · 8th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 115-99 vs. Heat"
+    "W 135-123 vs. Clippers"
    ],
    [
     "Streak",
-    "W5"
+    "W1"
    ],
    [
     "Offense",
-    "114.5 points per game (10th of 30)"
+    "116.3 points per game (4th of 30)"
    ],
    [
     "Defense",
-    "111.4 points allowed per game (13th of 30)"
+    "117.1 points allowed per game (23rd of 30)"
    ]
   ],
   "keys": [],
@@ -1080,25 +1080,25 @@
  },
  "teamStats": [
   {
-   "v": "117.2",
+   "v": "116.8",
    "k": "Points per game",
-   "rank": 1,
+   "rank": 2,
    "of": 30,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "3867 points in 33 games"
+   "d": "3971 points in 34 games"
   },
   {
-   "v": "109.9",
+   "v": "110.0",
    "k": "Points allowed per game",
    "rank": 9,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3627 allowed"
+   "d": "3741 allowed"
   },
   {
-   "v": "+240",
+   "v": "+230",
    "k": "Point differential",
    "rank": 3,
    "of": 30,

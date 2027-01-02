@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-02T02:54:33Z",
- "updatedLabel": "Fri, Jan 1, 2027 · 9:54 PM ET",
+ "updated": "2027-01-02T10:12:00Z",
+ "updatedLabel": "Sat, Jan 2, 2027 · 5:12 AM ET",
  "team": {
   "abbr": "LAC",
   "name": "LA Clippers",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "6-27",
+ "record": "6-28",
  "divisionPlace": "14th in the Western Conference",
- "streak": "L4",
+ "streak": "L5",
  "nextGame": {
-  "week": "Game 34",
-  "opponent": "Raptors",
-  "opponentRecord": "14-19",
+  "week": "Game 35",
+  "opponent": "Wizards",
+  "opponentRecord": "12-23",
   "home": false,
-  "kickoffISO": "2027-01-02T00:30:00Z",
-  "dateLabel": "Fri, Jan 1",
-  "timeLabel": "7:30 PM ET",
+  "kickoffISO": "2027-01-04T00:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 135-123 at Cavaliers",
-     "body": "The Clippers lost to the Cavaliers 135-123 on the road (Thu, Dec 31). They are 6-27, 14th in the Western Conference.",
+     "title": "Lost 130-95 at Raptors",
+     "body": "The Clippers lost to the Raptors 130-95 on the road (Fri, Jan 1). They are 6-28, 14th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Raptors",
-     "body": "Game 34: at the Raptors (14-19), Fri, Jan 1 at 7:30 PM ET.",
+     "title": "Up next: at Wizards",
+     "body": "Game 35: at the Wizards (12-23), Sun, Jan 3 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -71,17 +71,17 @@
    "me": false
   },
   {
-   "team": "Houston Rockets",
-   "abbr": "HOU",
-   "w": 22,
+   "team": "Dallas Mavericks",
+   "abbr": "DAL",
+   "w": 21,
    "l": 11,
    "me": false
   },
   {
-   "team": "Dallas Mavericks",
-   "abbr": "DAL",
-   "w": 20,
-   "l": 11,
+   "team": "Houston Rockets",
+   "abbr": "HOU",
+   "w": 22,
+   "l": 12,
    "me": false
   },
   {
@@ -137,7 +137,7 @@
    "team": "Utah Jazz",
    "abbr": "UTA",
    "w": 9,
-   "l": 25,
+   "l": 26,
    "me": false
   },
   {
@@ -151,7 +151,7 @@
    "team": "LA Clippers",
    "abbr": "LAC",
    "w": 6,
-   "l": 27,
+   "l": 28,
    "me": true
   },
   {
@@ -500,9 +500,8 @@
    "label": "Gm 34",
    "labelSpoken": "Game 34",
    "date": "Fri, Jan 1",
-   "time": "7:30 PM ET",
-   "startISO": "2027-01-02T00:30:00Z",
-   "next": true
+   "result": "L",
+   "score": "95-130"
   },
   {
    "wk": "35",
@@ -512,7 +511,8 @@
    "labelSpoken": "Game 35",
    "date": "Sun, Jan 3",
    "time": "7:00 PM ET",
-   "startISO": "2027-01-04T00:00:00Z"
+   "startISO": "2027-01-04T00:00:00Z",
+   "next": true
   },
   {
    "wk": "36",
@@ -986,31 +986,31 @@
   }
  ],
  "scouting": {
-  "title": "Toronto Raptors",
+  "title": "Washington Wizards",
   "facts": [
    [
     "Game",
-    "Fri, Jan 1 · 7:30 PM ET"
+    "Sun, Jan 3 · 7:00 PM ET"
    ],
    [
     "Record",
-    "14-19 · T-10th in the Eastern Conference"
+    "12-23 · 14th in the Eastern Conference"
    ],
    [
     "Last game",
-    "W 113-100 vs. Wizards"
+    "L 101-120 vs. Spurs"
    ],
    [
     "Streak",
-    "W2"
+    "L3"
    ],
    [
     "Offense",
-    "110.4 points per game (23rd of 30)"
+    "108.7 points per game (26th of 30)"
    ],
    [
     "Defense",
-    "110.9 points allowed per game (12th of 30)"
+    "115.3 points allowed per game (22nd of 30)"
    ]
   ],
   "keys": [],
@@ -1023,25 +1023,25 @@
  },
  "teamStats": [
   {
-   "v": "109.1",
+   "v": "108.7",
    "k": "Points per game",
-   "rank": 24,
+   "rank": 27,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3600 points in 33 games"
+   "d": "3695 points in 34 games"
   },
   {
-   "v": "116.8",
+   "v": "117.2",
    "k": "Points allowed per game",
-   "rank": 23,
+   "rank": 24,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3855 allowed"
+   "d": "3985 allowed"
   },
   {
-   "v": "-255",
+   "v": "-290",
    "k": "Point differential",
    "rank": 28,
    "of": 30,

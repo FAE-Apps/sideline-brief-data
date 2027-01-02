@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-02T02:54:33Z",
- "updatedLabel": "Fri, Jan 1, 2027 · 9:54 PM ET",
+ "updated": "2027-01-02T10:12:00Z",
+ "updatedLabel": "Sat, Jan 2, 2027 · 5:12 AM ET",
  "team": {
   "abbr": "UTA",
   "name": "Utah Jazz",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "9-25",
+ "record": "9-26",
  "divisionPlace": "12th in the Western Conference",
- "streak": "L1",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 35",
-  "opponent": "Celtics",
-  "opponentRecord": "26-8",
-  "home": true,
-  "kickoffISO": "2027-01-02T02:30:00Z",
-  "dateLabel": "Fri, Jan 1",
-  "timeLabel": "9:30 PM ET",
+  "week": "Game 36",
+  "opponent": "Thunder",
+  "opponentRecord": "20-14",
+  "home": false,
+  "kickoffISO": "2027-01-03T01:00:00Z",
+  "dateLabel": "Sat, Jan 2",
+  "timeLabel": "8:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 115-111 vs. Knicks",
-     "body": "The Jazz lost to the Knicks 115-111 at home (Wed, Dec 30). They are 9-25, 12th in the Western Conference.",
+     "tag": "new",
+     "title": "Lost 121-107 vs. Celtics",
+     "body": "The Jazz lost to the Celtics 121-107 at home (Fri, Jan 1). They are 9-26, 12th in the Western Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Celtics",
-     "body": "Game 35: vs. the Celtics (26-8), Fri, Jan 1 at 9:30 PM ET.",
+     "title": "Up next: at Thunder",
+     "body": "Game 36: at the Thunder (20-14), Sat, Jan 2 at 8:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Jazz Outgunned And Outworked In Loss to Celtics",
+     "body": "From SLC Dunk, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "SLC Dunk",
+       "url": "https://www.slcdunk.com/utah-jazz-game-coverage/71363/jazz-outgunned-and-outworked-in-loss-to-celtics"
+      }
+     ],
+     "published": "2027-01-02T05:28:39Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-31T07:47:57Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Are the Jazz interested in Draymond Green?",
-     "body": "From SLC Dunk, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "SLC Dunk",
-       "url": "https://www.slcdunk.com/jazz-rumors/71301/are-the-jazz-interested-in-draymond-green-utah-trade-rumors"
-      }
-     ],
-     "published": "2026-12-30T21:38:27Z"
     }
    ]
   }
@@ -128,17 +128,17 @@
    "me": false
   },
   {
-   "team": "Houston Rockets",
-   "abbr": "HOU",
-   "w": 22,
+   "team": "Dallas Mavericks",
+   "abbr": "DAL",
+   "w": 21,
    "l": 11,
    "me": false
   },
   {
-   "team": "Dallas Mavericks",
-   "abbr": "DAL",
-   "w": 20,
-   "l": 11,
+   "team": "Houston Rockets",
+   "abbr": "HOU",
+   "w": 22,
+   "l": 12,
    "me": false
   },
   {
@@ -194,7 +194,7 @@
    "team": "Utah Jazz",
    "abbr": "UTA",
    "w": 9,
-   "l": 25,
+   "l": 26,
    "me": true
   },
   {
@@ -208,7 +208,7 @@
    "team": "LA Clippers",
    "abbr": "LAC",
    "w": 6,
-   "l": 27,
+   "l": 28,
    "me": false
   },
   {
@@ -567,9 +567,8 @@
    "label": "Gm 35",
    "labelSpoken": "Game 35",
    "date": "Fri, Jan 1",
-   "time": "9:30 PM ET",
-   "startISO": "2027-01-02T02:30:00Z",
-   "next": true
+   "result": "L",
+   "score": "107-121"
   },
   {
    "wk": "36",
@@ -579,7 +578,8 @@
    "labelSpoken": "Game 36",
    "date": "Sat, Jan 2",
    "time": "8:00 PM ET",
-   "startISO": "2027-01-03T01:00:00Z"
+   "startISO": "2027-01-03T01:00:00Z",
+   "next": true
   },
   {
    "wk": "37",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "Boston Celtics",
+  "title": "Oklahoma City Thunder",
   "facts": [
    [
     "Game",
-    "Fri, Jan 1 · 9:30 PM ET"
+    "Sat, Jan 2 · 8:00 PM ET"
    ],
    [
     "Record",
-    "26-8 · 1st in the Eastern Conference"
+    "20-14 · 8th in the Western Conference"
    ],
    [
     "Last game",
-    "W 115-100 at Bulls"
+    "W 114-109 vs. Heat"
    ],
    [
     "Streak",
-    "W14"
+    "W5"
    ],
    [
     "Offense",
-    "114.2 points per game (11th of 30)"
+    "113.5 points per game (14th of 30)"
    ],
    [
     "Defense",
-    "103.6 points allowed per game (1st of 30)"
+    "110.2 points allowed per game (10th of 30)"
    ]
   ],
   "keys": [],
@@ -1080,25 +1080,25 @@
  },
  "teamStats": [
   {
-   "v": "111.7",
+   "v": "111.6",
    "k": "Points per game",
-   "rank": 18,
+   "rank": 19,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3799 points in 34 games"
+   "d": "3906 points in 35 games"
   },
   {
-   "v": "117.3",
+   "v": "117.4",
    "k": "Points allowed per game",
    "rank": 25,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3987 allowed"
+   "d": "4108 allowed"
   },
   {
-   "v": "-188",
+   "v": "-202",
    "k": "Point differential",
    "rank": 25,
    "of": 30,

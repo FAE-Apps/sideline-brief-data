@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-02T02:54:33Z",
- "updatedLabel": "Fri, Jan 1, 2027 · 9:54 PM ET",
+ "updated": "2027-01-02T10:12:00Z",
+ "updatedLabel": "Sat, Jan 2, 2027 · 5:12 AM ET",
  "team": {
   "abbr": "DET",
   "name": "Detroit Pistons",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "20-13",
- "divisionPlace": "T-3rd in the Eastern Conference",
- "streak": "W3",
+ "record": "21-13",
+ "divisionPlace": "3rd in the Eastern Conference",
+ "streak": "W4",
  "nextGame": {
-  "week": "Game 34",
-  "opponent": "Magic",
-  "opponentRecord": "18-15",
-  "home": true,
-  "kickoffISO": "2027-01-02T00:30:00Z",
-  "dateLabel": "Fri, Jan 1",
-  "timeLabel": "7:30 PM ET",
+  "week": "Game 35",
+  "opponent": "Nuggets",
+  "opponentRecord": "19-13",
+  "home": false,
+  "kickoffISO": "2027-01-03T22:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "5:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 115-97 vs. Pelicans",
-     "body": "The Pistons beat the Pelicans 115-97 at home (Wed, Dec 30). They are 20-13, T-3rd in the Eastern Conference.",
+     "tag": "new",
+     "title": "Won 119-104 vs. Magic",
+     "body": "The Pistons beat the Magic 119-104 at home (Fri, Jan 1). They are 21-13, 3rd in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Magic",
-     "body": "Game 34: vs. the Magic (18-15), Fri, Jan 1 at 7:30 PM ET.",
+     "title": "Up next: at Nuggets",
+     "body": "Game 35: at the Nuggets (19-13), Sun, Jan 3 at 5:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Pistons vs. Magic final score: Detroit executes at all levels in win",
+     "body": "From Detroit Bad Boys, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Detroit Bad Boys",
+       "url": "https://www.detroitbadboys.com/detroit-pistons-game-day/51876/pistons-vs-magic-final-score-detroit-executes-at-all-levels-in-win"
+      }
+     ],
+     "published": "2027-01-02T03:29:46Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2026-12-29T21:05:27Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Submit Your Questions for the Pindown!",
-     "body": "From Detroit Bad Boys, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Detroit Bad Boys",
-       "url": "https://www.detroitbadboys.com/detroit-pistons-podcasts/51847/submit-your-questions-for-the-pindown"
-      }
-     ],
-     "published": "2026-12-28T20:14:02Z"
     }
    ]
   }
@@ -116,16 +116,23 @@
   {
    "team": "Boston Celtics",
    "abbr": "BOS",
-   "w": 26,
+   "w": 27,
    "l": 8,
    "me": false
   },
   {
    "team": "Philadelphia 76ers",
    "abbr": "PHI",
-   "w": 22,
+   "w": 23,
    "l": 12,
    "me": false
+  },
+  {
+   "team": "Detroit Pistons",
+   "abbr": "DET",
+   "w": 21,
+   "l": 13,
+   "me": true
   },
   {
    "team": "Atlanta Hawks",
@@ -133,13 +140,6 @@
    "w": 20,
    "l": 13,
    "me": false
-  },
-  {
-   "team": "Detroit Pistons",
-   "abbr": "DET",
-   "w": 20,
-   "l": 13,
-   "me": true
   },
   {
    "team": "Miami Heat",
@@ -152,7 +152,7 @@
    "team": "Orlando Magic",
    "abbr": "ORL",
    "w": 18,
-   "l": 15,
+   "l": 16,
    "me": false
   },
   {
@@ -177,15 +177,15 @@
    "me": false
   },
   {
-   "team": "Charlotte Hornets",
-   "abbr": "CHA",
-   "w": 14,
+   "team": "Toronto Raptors",
+   "abbr": "TOR",
+   "w": 15,
    "l": 19,
    "me": false
   },
   {
-   "team": "Toronto Raptors",
-   "abbr": "TOR",
+   "team": "Charlotte Hornets",
+   "abbr": "CHA",
    "w": 14,
    "l": 19,
    "me": false
@@ -215,7 +215,7 @@
    "team": "Milwaukee Bucks",
    "abbr": "MIL",
    "w": 5,
-   "l": 30,
+   "l": 31,
    "me": false
   }
  ],
@@ -557,9 +557,8 @@
    "label": "Gm 34",
    "labelSpoken": "Game 34",
    "date": "Fri, Jan 1",
-   "time": "7:30 PM ET",
-   "startISO": "2027-01-02T00:30:00Z",
-   "next": true
+   "result": "W",
+   "score": "119-104"
   },
   {
    "wk": "35",
@@ -569,7 +568,8 @@
    "labelSpoken": "Game 35",
    "date": "Sun, Jan 3",
    "time": "5:00 PM ET",
-   "startISO": "2027-01-03T22:00:00Z"
+   "startISO": "2027-01-03T22:00:00Z",
+   "next": true
   },
   {
    "wk": "36",
@@ -1043,19 +1043,19 @@
   }
  ],
  "scouting": {
-  "title": "Orlando Magic",
+  "title": "Denver Nuggets",
   "facts": [
    [
     "Game",
-    "Fri, Jan 1 · 7:30 PM ET"
+    "Sun, Jan 3 · 5:00 PM ET"
    ],
    [
     "Record",
-    "18-15 · 6th in the Eastern Conference"
+    "19-13 · 7th in the Western Conference"
    ],
    [
     "Last game",
-    "W 135-110 at Pacers"
+    "W 123-114 at Timberwolves"
    ],
    [
     "Streak",
@@ -1063,11 +1063,11 @@
    ],
    [
     "Offense",
-    "109.1 points per game (25th of 30)"
+    "116.1 points per game (5th of 30)"
    ],
    [
     "Defense",
-    "107.8 points allowed per game (5th of 30)"
+    "114.2 points allowed per game (20th of 30)"
    ]
   ],
   "keys": [],
@@ -1080,25 +1080,25 @@
  },
  "teamStats": [
   {
-   "v": "111.3",
+   "v": "111.5",
    "k": "Points per game",
-   "rank": 21,
+   "rank": 20,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3672 points in 33 games"
+   "d": "3791 points in 34 games"
   },
   {
-   "v": "107.6",
+   "v": "107.5",
    "k": "Points allowed per game",
    "rank": 4,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3550 allowed"
+   "d": "3654 allowed"
   },
   {
-   "v": "+122",
+   "v": "+137",
    "k": "Point differential",
    "rank": 7,
    "of": 30,
