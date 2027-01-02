@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-01T22:26:37Z",
- "updatedLabel": "Fri, Jan 1, 2027 · 5:26 PM ET",
+ "updated": "2027-01-02T02:54:33Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 9:54 PM ET",
  "team": {
   "abbr": "BEL",
   "name": "Belmont Bruins",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-6",
- "divisionPlace": "T-7th in MVC (1-2 conference)",
- "streak": "L2",
+ "record": "10-6",
+ "divisionPlace": "T-4th in MVC (2-2 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "UIC",
-  "opponentRecord": "10-5",
-  "home": true,
-  "kickoffISO": "2027-01-01T22:00:00Z",
-  "dateLabel": "Fri, Jan 1",
-  "timeLabel": "5:00 PM ET",
-  "venue": "Curb Event Center Arena",
+  "week": "Game 17",
+  "opponent": "Drake",
+  "opponentRecord": "8-8",
+  "home": false,
+  "kickoffISO": "2027-01-06T00:30:00Z",
+  "dateLabel": "Tue, Jan 5",
+  "timeLabel": "7:30 PM ET",
+  "venue": "Knapp Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 69-58 vs. Northern Iowa",
-     "body": "Belmont lost to Northern Iowa 69-58 at home (Tue, Dec 29). That puts them at 9-6, T-7th in MVC (1-2 conference).",
+     "tag": "new",
+     "title": "Won 78-66 vs. UIC",
+     "body": "Belmont beat UIC 78-66 at home (Fri, Jan 1). That puts them at 10-6, T-4th in MVC (2-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. UIC",
-     "body": "Game 16: vs. UIC (10-5), Fri, Jan 1 at 5:00 PM ET, Curb Event Center Arena.",
+     "title": "Up next: at Drake",
+     "body": "Game 17: at Drake (8-8), Tue, Jan 5 at 7:30 PM ET, Knapp Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Strong Second Half Powers Men's Basketball Past UIC",
+     "body": "Defense & Bench Production Lead the Way",
+     "sources": [
+      {
+       "name": "Belmont athletics",
+       "url": "https://belmontbruins.com/news/2027/1/1/strong-second-half-powers-mens-basketball-past-uic.aspx"
+      }
+     ],
+     "image": "https://belmontbruins.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2027/1/1/EAW_1265__1_-2.jpeg",
+     "published": "2027-01-02T01:05:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -106,15 +120,8 @@
   {
    "team": "Murray State Racers",
    "abbr": "MUR",
-   "w": 3,
+   "w": 4,
    "l": 0,
-   "me": false
-  },
-  {
-   "team": "UIC Flames",
-   "abbr": "UIC",
-   "w": 2,
-   "l": 1,
    "me": false
   },
   {
@@ -125,17 +132,31 @@
    "me": false
   },
   {
-   "team": "Drake Bulldogs",
-   "abbr": "DRKE",
+   "team": "Northern Iowa Panthers",
+   "abbr": "UNI",
    "w": 2,
    "l": 1,
    "me": false
   },
   {
-   "team": "Northern Iowa Panthers",
-   "abbr": "UNI",
+   "team": "UIC Flames",
+   "abbr": "UIC",
    "w": 2,
-   "l": 1,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Belmont Bruins",
+   "abbr": "BEL",
+   "w": 2,
+   "l": 2,
+   "me": true
+  },
+  {
+   "team": "Drake Bulldogs",
+   "abbr": "DRKE",
+   "w": 2,
+   "l": 2,
    "me": false
   },
   {
@@ -151,13 +172,6 @@
    "w": 1,
    "l": 2,
    "me": false
-  },
-  {
-   "team": "Belmont Bruins",
-   "abbr": "BEL",
-   "w": 1,
-   "l": 2,
-   "me": true
   },
   {
    "team": "Indiana State Sycamores",
@@ -339,9 +353,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Fri, Jan 1",
-   "time": "5:00 PM ET",
-   "startISO": "2027-01-01T22:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "78-66"
   },
   {
    "wk": "17",
@@ -351,7 +364,8 @@
    "labelSpoken": "Game 17",
    "date": "Tue, Jan 5",
    "time": "7:30 PM ET",
-   "startISO": "2027-01-06T00:30:00Z"
+   "startISO": "2027-01-06T00:30:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -399,7 +413,9 @@
    "home": false,
    "label": "Gm 22",
    "labelSpoken": "Game 22",
-   "date": "Thu, Jan 21"
+   "date": "Thu, Jan 21",
+   "time": "8:00 PM ET",
+   "startISO": "2027-01-22T01:00:00Z"
   },
   {
    "wk": "23",
@@ -483,31 +499,31 @@
   }
  ],
  "scouting": {
-  "title": "UIC Flames",
+  "title": "Drake Bulldogs",
   "facts": [
    [
     "Game",
-    "Fri, Jan 1 · 5:00 PM ET · Curb Event Center Arena"
+    "Tue, Jan 5 · 7:30 PM ET · Knapp Center"
    ],
    [
     "Record",
-    "10-5 · T-2nd in MVC (2-1 conference)"
+    "8-8 · T-4th in MVC (2-2 conference)"
    ],
    [
     "Last game",
-    "L 64-102 at Murray State"
+    "L 67-88 at Murray State"
    ],
    [
     "Streak",
-    "L1"
+    "L2"
    ],
    [
     "Offense",
-    "76.6 points per game (198th of 365)"
+    "73.4 points per game (255th of 365)"
    ],
    [
     "Defense",
-    "65.5 points allowed per game (46th of 365)"
+    "70.9 points allowed per game (148th of 365)"
    ]
   ],
   "keys": [],
@@ -520,27 +536,27 @@
  },
  "teamStats": [
   {
-   "v": "70.8",
+   "v": "71.2",
    "k": "Points per game",
-   "rank": 301,
+   "rank": 297,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1062 points in 15 games"
+   "d": "1140 points in 16 games"
   },
   {
    "v": "66.5",
    "k": "Points allowed per game",
-   "rank": 60,
+   "rank": 59,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": true,
-   "d": "998 allowed"
+   "d": "1064 allowed"
   },
   {
-   "v": "+64",
+   "v": "+76",
    "k": "Point differential",
-   "rank": 192,
+   "rank": 182,
    "of": 365,
    "tie": true,
    "lowIsGood": false

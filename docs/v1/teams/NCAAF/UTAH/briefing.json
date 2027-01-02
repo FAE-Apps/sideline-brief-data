@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-01T22:26:37Z",
- "updatedLabel": "Fri, Jan 1, 2027 · 5:26 PM ET",
+ "updated": "2027-01-02T02:54:33Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 9:54 PM ET",
  "team": {
   "abbr": "UTAH",
   "name": "Utah Utes",
@@ -13,15 +13,36 @@
  "record": "14-0",
  "divisionPlace": "1st in Big 12 (9-0 conference)",
  "streak": "W14",
- "nextGame": null,
+ "nextGame": {
+  "week": "College Football Playoff Semifinal at the Allstate Sugar Bowl",
+  "opponent": "No. 3 Notre Dame",
+  "opponentRecord": "12-1",
+  "home": true,
+  "kickoffISO": "2027-01-16T00:30:00Z",
+  "dateLabel": "Fri, Jan 15",
+  "timeLabel": "7:30 PM ET",
+  "venue": "Caesars Superdome",
+  "note": "Neutral site"
+ },
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "new",
+     "tag": "",
      "title": "Won 35-18 vs. Miami",
      "body": "Utah beat No. 7 Miami 35-18 on a neutral site (Wed, Dec 30). That puts them at 14-0, 1st in Big 12 (9-0 conference).",
+     "sources": [
+      {
+       "name": "CollegeFootballData.com",
+       "url": "https://collegefootballdata.com"
+      }
+     ]
+    },
+    {
+     "tag": "",
+     "title": "Up next: vs. Notre Dame",
+     "body": "College Football Playoff Semifinal at the Allstate Sugar Bowl: vs. No. 3 Notre Dame (12-1), Fri, Jan 15 at 7:30 PM ET, Caesars Superdome.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -50,6 +71,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Utes in the Pros: Week 17",
+     "body": "SALT LAKE CITY – It's the penultimate weekend of the NFL regular season and both Saturday and Sunday feature a jam-packed slate of Utah Football alumni on the slate.",
+     "sources": [
+      {
+       "name": "Utah athletics",
+       "url": "https://utahutes.com/news/2027/1/1/football-utes-in-the-pros-week-17"
+      }
+     ],
+     "image": "https://utahutes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2027/1/1/img_tag_reuters.com_2026_newsml_MT1USATODAY30675168_1564029839_82vg4.jpg",
+     "published": "2027-01-01T23:39:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -351,9 +386,59 @@
    "date": "Wed, Dec 30",
    "result": "W",
    "score": "35-18"
+  },
+  {
+   "wk": "15",
+   "opp": "Notre Dame",
+   "home": true,
+   "label": "Bowl",
+   "labelSpoken": "College Football Playoff Semifinal at the Allstate Sugar Bowl",
+   "date": "Fri, Jan 15",
+   "time": "7:30 PM ET",
+   "startISO": "2027-01-16T00:30:00Z",
+   "next": true
   }
  ],
- "scouting": null,
+ "scouting": {
+  "title": "Notre Dame Fighting Irish",
+  "facts": [
+   [
+    "Game",
+    "Fri, Jan 15 · 7:30 PM ET · Caesars Superdome"
+   ],
+   [
+    "Record",
+    "12-1 · 1st in FBS Independents"
+   ],
+   [
+    "Ranking",
+    "No. 3 in the Playoff Committee Rankings"
+   ],
+   [
+    "Last game",
+    "W 34-21 vs. Iowa"
+   ],
+   [
+    "Streak",
+    "W6"
+   ],
+   [
+    "Offense",
+    "38.8 points per game (8th of 138)"
+   ],
+   [
+    "Defense",
+    "13.8 points allowed per game (2nd of 138)"
+   ]
+  ],
+  "keys": [],
+  "sources": [
+   {
+    "name": "CollegeFootballData.com",
+    "url": "https://collegefootballdata.com"
+   }
+  ]
+ },
  "teamStats": [
   {
    "v": "38.4",

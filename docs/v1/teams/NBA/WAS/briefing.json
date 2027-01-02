@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-01T22:26:37Z",
- "updatedLabel": "Fri, Jan 1, 2027 · 5:26 PM ET",
+ "updated": "2027-01-02T02:54:33Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 9:54 PM ET",
  "team": {
   "abbr": "WAS",
   "name": "Washington Wizards",
@@ -10,17 +10,17 @@
   "league": "NBA"
  },
  "season": "2026-27",
- "record": "12-22",
+ "record": "12-23",
  "divisionPlace": "14th in the Eastern Conference",
- "streak": "L2",
+ "streak": "L3",
  "nextGame": {
-  "week": "Game 35",
-  "opponent": "Spurs",
-  "opponentRecord": "30-7",
+  "week": "Game 36",
+  "opponent": "Clippers",
+  "opponentRecord": "6-27",
   "home": true,
-  "kickoffISO": "2027-01-01T22:00:00Z",
-  "dateLabel": "Fri, Jan 1",
-  "timeLabel": "5:00 PM ET",
+  "kickoffISO": "2027-01-04T00:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "7:00 PM ET",
   "venue": null,
   "note": null
  },
@@ -30,8 +30,8 @@
    "items": [
     {
      "tag": "new",
-     "title": "Lost 113-100 at Raptors",
-     "body": "The Wizards lost to the Raptors 113-100 on the road (Wed, Dec 30). They are 12-22, 14th in the Eastern Conference.",
+     "title": "Lost 120-101 vs. Spurs",
+     "body": "The Wizards lost to the Spurs 120-101 at home (Fri, Jan 1). They are 12-23, 14th in the Eastern Conference.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Spurs",
-     "body": "Game 35: vs. the Spurs (30-7), Fri, Jan 1 at 5:00 PM ET.",
+     "title": "Up next: vs. Clippers",
+     "body": "Game 36: vs. the Clippers (6-27), Sun, Jan 3 at 7:00 PM ET.",
      "sources": [
       {
        "name": "BALLDONTLIE",
@@ -55,6 +55,19 @@
   {
    "category": "Around the team",
    "items": [
+    {
+     "tag": "",
+     "kind": "link",
+     "title": "Recap: Wizards routed by Spurs on New Year’s Day, 120-101",
+     "body": "From Bullets Forever, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
+     "sources": [
+      {
+       "name": "Bullets Forever",
+       "url": "https://www.bulletsforever.com/washington-wizards-recaps/75420/recap-wizards-routed-by-spurs-on-new-years-day-120-101"
+      }
+     ],
+     "published": "2027-01-02T00:21:40Z"
+    },
     {
      "tag": "",
      "kind": "link",
@@ -93,19 +106,6 @@
       }
      ],
      "published": "2027-01-01T05:00:00Z"
-    },
-    {
-     "tag": "",
-     "kind": "link",
-     "title": "Preview: Wizards host Spurs on New Year’s Day",
-     "body": "From Bullets Forever, a fan site in the SB Nation network (not affiliated with the team). Open it to read the story there.",
-     "sources": [
-      {
-       "name": "Bullets Forever",
-       "url": "https://www.bulletsforever.com/washington-wizards-preview/75384/preview-wizards-host-spurs-on-new-years-day"
-      }
-     ],
-     "published": "2026-12-31T23:19:50Z"
     }
    ]
   }
@@ -208,7 +208,7 @@
    "team": "Washington Wizards",
    "abbr": "WAS",
    "w": 12,
-   "l": 22,
+   "l": 23,
    "me": true
   },
   {
@@ -567,9 +567,8 @@
    "label": "Gm 35",
    "labelSpoken": "Game 35",
    "date": "Fri, Jan 1",
-   "time": "5:00 PM ET",
-   "startISO": "2027-01-01T22:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "101-120"
   },
   {
    "wk": "36",
@@ -579,7 +578,8 @@
    "labelSpoken": "Game 36",
    "date": "Sun, Jan 3",
    "time": "7:00 PM ET",
-   "startISO": "2027-01-04T00:00:00Z"
+   "startISO": "2027-01-04T00:00:00Z",
+   "next": true
   },
   {
    "wk": "37",
@@ -1043,31 +1043,31 @@
   }
  ],
  "scouting": {
-  "title": "San Antonio Spurs",
+  "title": "LA Clippers",
   "facts": [
    [
     "Game",
-    "Fri, Jan 1 · 5:00 PM ET"
+    "Sun, Jan 3 · 7:00 PM ET"
    ],
    [
     "Record",
-    "30-7 · 1st in the Western Conference"
+    "6-27 · 14th in the Western Conference"
    ],
    [
     "Last game",
-    "W 115-93 at Hornets"
+    "L 123-135 at Cavaliers"
    ],
    [
     "Streak",
-    "W7"
+    "L4"
    ],
    [
     "Offense",
-    "114.7 points per game (9th of 30)"
+    "109.1 points per game (24th of 30)"
    ],
    [
     "Defense",
-    "104.3 points allowed per game (2nd of 30)"
+    "116.8 points allowed per game (23rd of 30)"
    ]
   ],
   "keys": [],
@@ -1080,25 +1080,25 @@
  },
  "teamStats": [
   {
-   "v": "108.9",
+   "v": "108.7",
    "k": "Points per game",
-   "rank": 26,
+   "rank": 27,
    "of": 30,
    "tie": false,
    "lowIsGood": false,
-   "d": "3703 points in 34 games"
+   "d": "3804 points in 35 games"
   },
   {
-   "v": "115.2",
+   "v": "115.3",
    "k": "Points allowed per game",
    "rank": 22,
    "of": 30,
    "tie": false,
    "lowIsGood": true,
-   "d": "3916 allowed"
+   "d": "4036 allowed"
   },
   {
-   "v": "-213",
+   "v": "-232",
    "k": "Point differential",
    "rank": 26,
    "of": 30,

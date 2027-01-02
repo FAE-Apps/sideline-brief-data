@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-01T22:26:37Z",
- "updatedLabel": "Fri, Jan 1, 2027 · 5:26 PM ET",
+ "updated": "2027-01-02T02:54:33Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 9:54 PM ET",
  "team": {
   "abbr": "UIC",
   "name": "UIC Flames",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "10-5",
- "divisionPlace": "T-2nd in MVC (2-1 conference)",
- "streak": "L1",
+ "record": "10-6",
+ "divisionPlace": "T-4th in MVC (2-2 conference)",
+ "streak": "L2",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Belmont",
-  "opponentRecord": "9-6",
-  "home": false,
-  "kickoffISO": "2027-01-01T22:00:00Z",
-  "dateLabel": "Fri, Jan 1",
-  "timeLabel": "5:00 PM ET",
-  "venue": "Curb Event Center Arena",
+  "week": "Game 17",
+  "opponent": "Southern Illinois",
+  "opponentRecord": "7-7",
+  "home": true,
+  "kickoffISO": "2027-01-06T00:00:00Z",
+  "dateLabel": "Tue, Jan 5",
+  "timeLabel": "7:00 PM ET",
+  "venue": "Credit Union 1 Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 102-64 at Murray State",
-     "body": "UIC lost to Murray State 102-64 on the road (Tue, Dec 29). That puts them at 10-5, T-2nd in MVC (2-1 conference).",
+     "tag": "new",
+     "title": "Lost 78-66 at Belmont",
+     "body": "UIC lost to Belmont 78-66 on the road (Fri, Jan 1). That puts them at 10-6, T-4th in MVC (2-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Belmont",
-     "body": "Game 16: at Belmont (9-6), Fri, Jan 1 at 5:00 PM ET, Curb Event Center Arena.",
+     "title": "Up next: vs. Southern Illinois",
+     "body": "Game 17: vs. Southern Illinois (7-7), Tue, Jan 5 at 7:00 PM ET, Credit Union 1 Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Men’s Basketball Falls at Belmont, 78-66",
+     "body": "Flames return home Tuesday for 6 p.m. (CT) matchup with Southern Illinois.",
+     "sources": [
+      {
+       "name": "UIC athletics",
+       "url": "https://uicflames.com/news/2027/1/1/mens-basketball-mens-basketball-falls-at-belmont-78-66.aspx"
+      }
+     ],
+     "image": "https://uicflames.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2027/1/1/DSC01613-2.jpg",
+     "published": "2027-01-02T02:00:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -106,27 +120,13 @@
   {
    "team": "Murray State Racers",
    "abbr": "MUR",
-   "w": 3,
+   "w": 4,
    "l": 0,
    "me": false
   },
   {
-   "team": "UIC Flames",
-   "abbr": "UIC",
-   "w": 2,
-   "l": 1,
-   "me": true
-  },
-  {
    "team": "Illinois State Redbirds",
    "abbr": "ILST",
-   "w": 2,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Drake Bulldogs",
-   "abbr": "DRKE",
    "w": 2,
    "l": 1,
    "me": false
@@ -139,6 +139,27 @@
    "me": false
   },
   {
+   "team": "UIC Flames",
+   "abbr": "UIC",
+   "w": 2,
+   "l": 2,
+   "me": true
+  },
+  {
+   "team": "Belmont Bruins",
+   "abbr": "BEL",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Drake Bulldogs",
+   "abbr": "DRKE",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Southern Illinois Salukis",
    "abbr": "SIU",
    "w": 1,
@@ -148,13 +169,6 @@
   {
    "team": "Valparaiso Beacons",
    "abbr": "VAL",
-   "w": 1,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Belmont Bruins",
-   "abbr": "BEL",
    "w": 1,
    "l": 2,
    "me": false
@@ -339,9 +353,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Fri, Jan 1",
-   "time": "5:00 PM ET",
-   "startISO": "2027-01-01T22:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "66-78"
   },
   {
    "wk": "17",
@@ -351,7 +364,8 @@
    "labelSpoken": "Game 17",
    "date": "Tue, Jan 5",
    "time": "7:00 PM ET",
-   "startISO": "2027-01-06T00:00:00Z"
+   "startISO": "2027-01-06T00:00:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -389,7 +403,9 @@
    "home": false,
    "label": "Gm 21",
    "labelSpoken": "Game 21",
-   "date": "Thu, Jan 21"
+   "date": "Thu, Jan 21",
+   "time": "7:30 PM ET",
+   "startISO": "2027-01-22T00:30:00Z"
   },
   {
    "wk": "22",
@@ -481,19 +497,19 @@
   }
  ],
  "scouting": {
-  "title": "Belmont Bruins",
+  "title": "Southern Illinois Salukis",
   "facts": [
    [
     "Game",
-    "Fri, Jan 1 · 5:00 PM ET · Curb Event Center Arena"
+    "Tue, Jan 5 · 7:00 PM ET · Credit Union 1 Arena"
    ],
    [
     "Record",
-    "9-6 · T-7th in MVC (1-2 conference)"
+    "7-7 · T-4th in MVC (1-1 conference)"
    ],
    [
     "Last game",
-    "L 58-69 vs. Northern Iowa"
+    "L 71-92 at Arizona State"
    ],
    [
     "Streak",
@@ -501,11 +517,11 @@
    ],
    [
     "Offense",
-    "70.8 points per game (301st of 365)"
+    "79.6 points per game (140th of 365)"
    ],
    [
     "Defense",
-    "66.5 points allowed per game (60th of 365)"
+    "75.4 points allowed per game (253rd of 365)"
    ]
   ],
   "keys": [],
@@ -518,29 +534,29 @@
  },
  "teamStats": [
   {
-   "v": "76.6",
+   "v": "75.9",
    "k": "Points per game",
-   "rank": 198,
+   "rank": 206,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1149 points in 15 games"
+   "d": "1215 points in 16 games"
   },
   {
-   "v": "65.5",
+   "v": "66.3",
    "k": "Points allowed per game",
-   "rank": 46,
+   "rank": 57,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "983 allowed"
+   "d": "1061 allowed"
   },
   {
-   "v": "+166",
+   "v": "+154",
    "k": "Point differential",
-   "rank": 95,
+   "rank": 102,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

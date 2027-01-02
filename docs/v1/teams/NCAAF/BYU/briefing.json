@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-01T22:26:37Z",
- "updatedLabel": "Fri, Jan 1, 2027 · 5:26 PM ET",
+ "updated": "2027-01-02T02:54:33Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 9:54 PM ET",
  "team": {
   "abbr": "BYU",
   "name": "BYU Cougars",
@@ -10,39 +10,18 @@
   "league": "NCAAF"
  },
  "season": "2026",
- "record": "11-2",
+ "record": "11-3",
  "divisionPlace": "3rd in Big 12 (7-2 conference)",
- "streak": "W4",
- "nextGame": {
-  "week": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
-  "opponent": "No. 1 Georgia",
-  "opponentRecord": "12-1",
-  "home": false,
-  "kickoffISO": "2027-01-01T21:00:00Z",
-  "dateLabel": "Fri, Jan 1",
-  "timeLabel": "4:00 PM ET",
-  "venue": "Mercedes-Benz Stadium",
-  "note": "Neutral site"
- },
+ "streak": "L1",
+ "nextGame": null,
  "briefing": [
   {
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 31-21 vs. Indiana",
-     "body": "BYU beat No. 9 Indiana 31-21 at home (Fri, Dec 18). That puts them at 11-2, 3rd in Big 12 (7-2 conference).",
-     "sources": [
-      {
-       "name": "CollegeFootballData.com",
-       "url": "https://collegefootballdata.com"
-      }
-     ]
-    },
-    {
-     "tag": "",
-     "title": "Up next: vs. Georgia",
-     "body": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl: vs. No. 1 Georgia (12-1), Fri, Jan 1 at 4:00 PM ET, Mercedes-Benz Stadium.",
+     "tag": "new",
+     "title": "Lost 31-15 vs. Georgia",
+     "body": "BYU lost to No. 1 Georgia 31-15 on a neutral site (Fri, Jan 1). That puts them at 11-3, 3rd in Big 12 (7-2 conference).",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -58,7 +37,7 @@
     {
      "tag": "",
      "title": "No. 8 in the Playoff Committee Rankings",
-     "body": "BYU is ranked No. 8 in the latest Playoff Committee Rankings, at 11-2.",
+     "body": "BYU is ranked No. 8 in the latest Playoff Committee Rankings, at 11-3.",
      "sources": [
       {
        "name": "CollegeFootballData.com",
@@ -380,76 +359,36 @@
    "label": "Bowl",
    "labelSpoken": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
    "date": "Fri, Jan 1",
-   "time": "4:00 PM ET",
-   "startISO": "2027-01-01T21:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "15-31"
   }
  ],
- "scouting": {
-  "title": "Georgia Bulldogs",
-  "facts": [
-   [
-    "Game",
-    "Fri, Jan 1 · 4:00 PM ET · Mercedes-Benz Stadium"
-   ],
-   [
-    "Record",
-    "12-1 · 1st in SEC (8-1 conference)"
-   ],
-   [
-    "Ranking",
-    "No. 1 in the Playoff Committee Rankings"
-   ],
-   [
-    "Last game",
-    "W 34-17 vs. Texas"
-   ],
-   [
-    "Streak",
-    "W6"
-   ],
-   [
-    "Offense",
-    "42.2 points per game (2nd of 138)"
-   ],
-   [
-    "Defense",
-    "13.1 points allowed per game (1st of 138)"
-   ]
-  ],
-  "keys": [],
-  "sources": [
-   {
-    "name": "CollegeFootballData.com",
-    "url": "https://collegefootballdata.com"
-   }
-  ]
- },
+ "scouting": null,
  "teamStats": [
   {
-   "v": "31.6",
+   "v": "30.4",
    "k": "Points per game",
-   "rank": 32,
+   "rank": 36,
    "of": 138,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "411 points in 13 games"
+   "d": "426 points in 14 games"
   },
   {
-   "v": "18.8",
+   "v": "19.7",
    "k": "Points allowed per game",
-   "rank": 18,
+   "rank": 23,
    "of": 138,
    "tie": false,
    "lowIsGood": true,
-   "d": "245 allowed"
+   "d": "276 allowed"
   },
   {
-   "v": "+166",
+   "v": "+150",
    "k": "Point differential",
-   "rank": 19,
+   "rank": 23,
    "of": 138,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

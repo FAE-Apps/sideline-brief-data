@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-01T22:26:37Z",
- "updatedLabel": "Fri, Jan 1, 2027 · 5:26 PM ET",
+ "updated": "2027-01-02T02:54:33Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 9:54 PM ET",
  "team": {
   "abbr": "LONG",
   "name": "Longwood Lancers",
@@ -10,17 +10,17 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-7",
- "divisionPlace": "T-3rd in Big South (0-0 conference)",
- "streak": "W1",
+ "record": "9-8",
+ "divisionPlace": "T-5th in Big South (0-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 17",
-  "opponent": "Charleston Southern",
+  "week": "Game 18",
+  "opponent": "Presbyterian",
   "opponentRecord": "7-9",
   "home": true,
-  "kickoffISO": "2027-01-01T22:00:00Z",
-  "dateLabel": "Fri, Jan 1",
-  "timeLabel": "5:00 PM ET",
+  "kickoffISO": "2027-01-03T20:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "3:00 PM ET",
   "venue": "Joan Perry Brock Center",
   "note": null
  },
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 109-49 vs. Lynchburg",
-     "body": "Longwood beat Lynchburg 109-49 at home (Mon, Dec 28). That puts them at 9-7, T-3rd in Big South (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 75-71 vs. Charleston Southern",
+     "body": "Longwood lost to Charleston Southern 75-71 at home (Fri, Jan 1). That puts them at 9-8, T-5th in Big South (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Charleston Southern",
-     "body": "Game 17: vs. Charleston Southern (7-9), Fri, Jan 1 at 5:00 PM ET, Joan Perry Brock Center.",
+     "title": "Up next: vs. Presbyterian",
+     "body": "Game 18: vs. Presbyterian (7-9), Sun, Jan 3 at 3:00 PM ET, Joan Perry Brock Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -146,6 +146,20 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Radford Highlanders",
+   "abbr": "RAD",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Charleston Southern Buccaneers",
+   "abbr": "CHSO",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "South Carolina Upstate Spartans",
    "abbr": "UPST",
    "w": 1,
@@ -170,28 +184,14 @@
    "team": "Longwood Lancers",
    "abbr": "LONG",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": true
   },
   {
    "team": "Presbyterian Blue Hose",
    "abbr": "PRES",
    "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Radford Highlanders",
-   "abbr": "RAD",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Charleston Southern Buccaneers",
-   "abbr": "CHSO",
-   "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
@@ -377,9 +377,8 @@
    "label": "Gm 17",
    "labelSpoken": "Game 17",
    "date": "Fri, Jan 1",
-   "time": "5:00 PM ET",
-   "startISO": "2027-01-01T22:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "71-75"
   },
   {
    "wk": "18",
@@ -389,7 +388,8 @@
    "labelSpoken": "Game 18",
    "date": "Sun, Jan 3",
    "time": "3:00 PM ET",
-   "startISO": "2027-01-03T20:00:00Z"
+   "startISO": "2027-01-03T20:00:00Z",
+   "next": true
   },
   {
    "wk": "19",
@@ -527,31 +527,31 @@
   }
  ],
  "scouting": {
-  "title": "Charleston Southern Buccaneers",
+  "title": "Presbyterian Blue Hose",
   "facts": [
    [
     "Game",
-    "Fri, Jan 1 · 5:00 PM ET · Joan Perry Brock Center"
+    "Sun, Jan 3 · 3:00 PM ET · Joan Perry Brock Center"
    ],
    [
     "Record",
-    "7-9 · T-3rd in Big South (0-0 conference)"
+    "7-9 · T-5th in Big South (0-1 conference)"
    ],
    [
     "Last game",
-    "L 83-84 at Old Dominion"
+    "L 69-77 at Radford"
    ],
    [
     "Streak",
-    "L2"
+    "L1"
    ],
    [
     "Offense",
-    "79.6 points per game (138th of 365)"
+    "78.8 points per game (151st of 365)"
    ],
    [
     "Defense",
-    "76.8 points allowed per game (276th of 365)"
+    "75.5 points allowed per game (255th of 365)"
    ]
   ],
   "keys": [],
@@ -564,13 +564,13 @@
  },
  "teamStats": [
   {
-   "v": "83.9",
+   "v": "83.2",
    "k": "Points per game",
-   "rank": 59,
+   "rank": 75,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1343 points in 16 games"
+   "d": "1414 points in 17 games"
   },
   {
    "v": "74.8",
@@ -579,14 +579,14 @@
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1197 allowed"
+   "d": "1272 allowed"
   },
   {
-   "v": "+146",
+   "v": "+142",
    "k": "Point differential",
-   "rank": 113,
+   "rank": 114,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": false
   }
  ],

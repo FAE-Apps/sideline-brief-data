@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-01T22:26:37Z",
- "updatedLabel": "Fri, Jan 1, 2027 · 5:26 PM ET",
+ "updated": "2027-01-02T02:54:33Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 9:54 PM ET",
  "team": {
   "abbr": "MUR",
   "name": "Murray State Racers",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "14-1",
- "divisionPlace": "1st in MVC (3-0 conference)",
- "streak": "W9",
+ "record": "15-1",
+ "divisionPlace": "1st in MVC (4-0 conference)",
+ "streak": "W10",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Drake",
-  "opponentRecord": "8-7",
-  "home": true,
-  "kickoffISO": "2027-01-01T21:00:00Z",
-  "dateLabel": "Fri, Jan 1",
-  "timeLabel": "4:00 PM ET",
-  "venue": "CFSB Center",
+  "week": "Game 17",
+  "opponent": "Bradley",
+  "opponentRecord": "5-9",
+  "home": false,
+  "kickoffISO": "2027-01-05T00:30:00Z",
+  "dateLabel": "Mon, Jan 4",
+  "timeLabel": "7:30 PM ET",
+  "venue": "Carver Arena",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 102-64 vs. UIC",
-     "body": "Murray State beat UIC 102-64 at home (Tue, Dec 29). That puts them at 14-1, 1st in MVC (3-0 conference).",
+     "tag": "new",
+     "title": "Won 88-67 vs. Drake",
+     "body": "Murray State beat Drake 88-67 at home (Fri, Jan 1). That puts them at 15-1, 1st in MVC (4-0 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Drake",
-     "body": "Game 16: vs. Drake (8-7), Fri, Jan 1 at 4:00 PM ET, CFSB Center.",
+     "title": "Up next: at Bradley",
+     "body": "Game 17: at Bradley (5-9), Mon, Jan 4 at 7:30 PM ET, Carver Arena.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Domon’s Career-High 41 Points Lead to New Year’s Day Victory",
+     "body": "MURRAY – Roman Domon further etched his name into the Murray State record books on Friday night, as the sophomore tallied a career-high 41 points to lead the Racers to an 88-67 victory over Drake inside the CFSB Center.",
+     "sources": [
+      {
+       "name": "Murray State athletics",
+       "url": "https://goracers.com/news/2027/1/1/mens-basketball-domons-career-high-41-points-lead-to-new-years-day-victory"
+      }
+     ],
+     "image": "https://goracers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2027/1/1/Roman_Domon__Drake_.jpg",
+     "published": "2027-01-02T02:15:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -148,27 +162,13 @@
   {
    "team": "Murray State Racers",
    "abbr": "MUR",
-   "w": 3,
+   "w": 4,
    "l": 0,
    "me": true
   },
   {
-   "team": "UIC Flames",
-   "abbr": "UIC",
-   "w": 2,
-   "l": 1,
-   "me": false
-  },
-  {
    "team": "Illinois State Redbirds",
    "abbr": "ILST",
-   "w": 2,
-   "l": 1,
-   "me": false
-  },
-  {
-   "team": "Drake Bulldogs",
-   "abbr": "DRKE",
    "w": 2,
    "l": 1,
    "me": false
@@ -181,6 +181,27 @@
    "me": false
   },
   {
+   "team": "UIC Flames",
+   "abbr": "UIC",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Belmont Bruins",
+   "abbr": "BEL",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
+   "team": "Drake Bulldogs",
+   "abbr": "DRKE",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Southern Illinois Salukis",
    "abbr": "SIU",
    "w": 1,
@@ -190,13 +211,6 @@
   {
    "team": "Valparaiso Beacons",
    "abbr": "VAL",
-   "w": 1,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Belmont Bruins",
-   "abbr": "BEL",
    "w": 1,
    "l": 2,
    "me": false
@@ -381,9 +395,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Fri, Jan 1",
-   "time": "4:00 PM ET",
-   "startISO": "2027-01-01T21:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "88-67"
   },
   {
    "wk": "17",
@@ -393,7 +406,8 @@
    "labelSpoken": "Game 17",
    "date": "Mon, Jan 4",
    "time": "7:30 PM ET",
-   "startISO": "2027-01-05T00:30:00Z"
+   "startISO": "2027-01-05T00:30:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -523,31 +537,31 @@
   }
  ],
  "scouting": {
-  "title": "Drake Bulldogs",
+  "title": "Bradley Braves",
   "facts": [
    [
     "Game",
-    "Fri, Jan 1 · 4:00 PM ET · CFSB Center"
+    "Mon, Jan 4 · 7:30 PM ET · Carver Arena"
    ],
    [
     "Record",
-    "8-7 · T-2nd in MVC (2-1 conference)"
+    "5-9 · T-8th in MVC (1-2 conference)"
    ],
    [
     "Last game",
-    "L 66-74 at Indiana State"
+    "W 82-78 vs. Valparaiso"
    ],
    [
     "Streak",
-    "L1"
+    "W1"
    ],
    [
     "Offense",
-    "73.9 points per game (247th of 365)"
+    "64.2 points per game (351st of 365)"
    ],
    [
     "Defense",
-    "69.7 points allowed per game (121st of 365)"
+    "63.4 points allowed per game (23rd of 365)"
    ]
   ],
   "keys": [],
@@ -560,27 +574,27 @@
  },
  "teamStats": [
   {
-   "v": "90.0",
+   "v": "89.9",
    "k": "Points per game",
    "rank": 14,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "1350 points in 15 games"
+   "d": "1438 points in 16 games"
   },
   {
-   "v": "68.1",
+   "v": "68.0",
    "k": "Points allowed per game",
    "rank": 83,
    "of": 365,
-   "tie": true,
+   "tie": false,
    "lowIsGood": true,
-   "d": "1021 allowed"
+   "d": "1088 allowed"
   },
   {
-   "v": "+329",
+   "v": "+350",
    "k": "Point differential",
-   "rank": 10,
+   "rank": 6,
    "of": 365,
    "tie": false,
    "lowIsGood": false

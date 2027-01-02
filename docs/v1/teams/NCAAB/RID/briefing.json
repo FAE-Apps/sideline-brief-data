@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-01T22:26:37Z",
- "updatedLabel": "Fri, Jan 1, 2027 · 5:26 PM ET",
+ "updated": "2027-01-02T02:54:33Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 9:54 PM ET",
  "team": {
   "abbr": "RID",
   "name": "Rider Broncs",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "3-11",
- "divisionPlace": "T-9th in Metro (1-2 conference)",
- "streak": "L3",
+ "record": "3-12",
+ "divisionPlace": "T-10th in Metro (1-3 conference)",
+ "streak": "L4",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Fairfield",
-  "opponentRecord": "9-5",
-  "home": true,
-  "kickoffISO": "2027-01-02T00:00:00Z",
-  "dateLabel": "Fri, Jan 1",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Alumni Gymnasium (Rider)",
+  "week": "Game 16",
+  "opponent": "Saint Peter's",
+  "opponentRecord": "3-10",
+  "home": false,
+  "kickoffISO": "2027-01-03T19:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "2:00 PM ET",
+  "venue": "Yanitelli Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 70-61 vs. Quinnipiac",
-     "body": "Rider lost to Quinnipiac 70-61 at home (Tue, Dec 29). That puts them at 3-11, T-9th in Metro (1-2 conference).",
+     "tag": "new",
+     "title": "Lost 87-67 vs. Fairfield",
+     "body": "Rider lost to Fairfield 87-67 at home (Fri, Jan 1). That puts them at 3-12, T-10th in Metro (1-3 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: vs. Fairfield",
-     "body": "Game 15: vs. Fairfield (9-5), Fri, Jan 1 at 7:00 PM ET, Alumni Gymnasium (Rider).",
+     "title": "Up next: at Saint Peter's",
+     "body": "Game 16: at Saint Peter's (3-10), Sun, Jan 3 at 2:00 PM ET, Yanitelli Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -146,6 +146,13 @@
    "me": false
   },
   {
+   "team": "Fairfield Stags",
+   "abbr": "FAIR",
+   "w": 2,
+   "l": 2,
+   "me": false
+  },
+  {
    "team": "Quinnipiac Bobcats",
    "abbr": "QUIN",
    "w": 2,
@@ -160,25 +167,18 @@
    "me": false
   },
   {
-   "team": "Fairfield Stags",
-   "abbr": "FAIR",
+   "team": "Marist Red Foxes",
+   "abbr": "MRST",
    "w": 1,
-   "l": 2,
+   "l": 3,
    "me": false
   },
   {
    "team": "Rider Broncs",
    "abbr": "RID",
    "w": 1,
-   "l": 2,
-   "me": true
-  },
-  {
-   "team": "Marist Red Foxes",
-   "abbr": "MRST",
-   "w": 1,
    "l": 3,
-   "me": false
+   "me": true
   },
   {
    "team": "Manhattan Jaspers",
@@ -343,9 +343,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Fri, Jan 1",
-   "time": "7:00 PM ET",
-   "startISO": "2027-01-02T00:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "67-87"
   },
   {
    "wk": "16",
@@ -355,7 +354,8 @@
    "labelSpoken": "Game 16",
    "date": "Sun, Jan 3",
    "time": "2:00 PM ET",
-   "startISO": "2027-01-03T19:00:00Z"
+   "startISO": "2027-01-03T19:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -505,19 +505,19 @@
   }
  ],
  "scouting": {
-  "title": "Fairfield Stags",
+  "title": "Saint Peter's Peacocks",
   "facts": [
    [
     "Game",
-    "Fri, Jan 1 · 7:00 PM ET · Alumni Gymnasium (Rider)"
+    "Sun, Jan 3 · 2:00 PM ET · Yanitelli Center"
    ],
    [
     "Record",
-    "9-5 · T-9th in Metro (1-2 conference)"
+    "3-10 · T-3rd in Metro (2-1 conference)"
    ],
    [
     "Last game",
-    "L 72-79 vs. Siena"
+    "L 60-61 at Quinnipiac"
    ],
    [
     "Streak",
@@ -525,11 +525,11 @@
    ],
    [
     "Offense",
-    "69.1 points per game (319th of 365)"
+    "60.2 points per game (362nd of 365)"
    ],
    [
     "Defense",
-    "68.8 points allowed per game (100th of 365)"
+    "67.0 points allowed per game (72nd of 365)"
    ]
   ],
   "keys": [],
@@ -542,29 +542,29 @@
  },
  "teamStats": [
   {
-   "v": "64.1",
+   "v": "64.3",
    "k": "Points per game",
-   "rank": 351,
+   "rank": 349,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "897 points in 14 games"
+   "d": "964 points in 15 games"
   },
   {
-   "v": "79.7",
+   "v": "80.2",
    "k": "Points allowed per game",
-   "rank": 321,
+   "rank": 326,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1116 allowed"
+   "d": "1203 allowed"
   },
   {
-   "v": "-219",
+   "v": "-239",
    "k": "Point differential",
-   "rank": 354,
+   "rank": 356,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

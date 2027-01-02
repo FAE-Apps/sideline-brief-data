@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-01T22:26:37Z",
- "updatedLabel": "Fri, Jan 1, 2027 · 5:26 PM ET",
+ "updated": "2027-01-02T02:54:33Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 9:54 PM ET",
  "team": {
   "abbr": "PRES",
   "name": "Presbyterian Blue Hose",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "7-8",
- "divisionPlace": "T-3rd in Big South (0-0 conference)",
- "streak": "W1",
+ "record": "7-9",
+ "divisionPlace": "T-5th in Big South (0-1 conference)",
+ "streak": "L1",
  "nextGame": {
-  "week": "Game 16",
-  "opponent": "Radford",
-  "opponentRecord": "7-9",
+  "week": "Game 17",
+  "opponent": "Longwood",
+  "opponentRecord": "9-8",
   "home": false,
-  "kickoffISO": "2027-01-01T21:00:00Z",
-  "dateLabel": "Fri, Jan 1",
-  "timeLabel": "4:00 PM ET",
-  "venue": "The Dedmon Center",
+  "kickoffISO": "2027-01-03T20:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "3:00 PM ET",
+  "venue": "Joan Perry Brock Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Won 84-53 vs. Columbia International",
-     "body": "Presbyterian beat Columbia International 84-53 at home (Mon, Dec 28). That puts them at 7-8, T-3rd in Big South (0-0 conference).",
+     "tag": "new",
+     "title": "Lost 77-69 at Radford",
+     "body": "Presbyterian lost to Radford 77-69 on the road (Fri, Jan 1). That puts them at 7-9, T-5th in Big South (0-1 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Radford",
-     "body": "Game 16: at Radford (7-9), Fri, Jan 1 at 4:00 PM ET, The Dedmon Center.",
+     "title": "Up next: at Longwood",
+     "body": "Game 17: at Longwood (9-8), Sun, Jan 3 at 3:00 PM ET, Joan Perry Brock Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -55,6 +55,20 @@
   {
    "category": "Team News",
    "items": [
+    {
+     "tag": "",
+     "kind": "article",
+     "title": "Peterson Posts a Double-Double, PC Falls to Radford in Big South Opener",
+     "body": "Jaylen Peterson recorded a double-double, but the Presbyterian Blue Hose (7-9, Big South: 0-1) lost to the Radford Highlanders (8-9, Big South: 1-0), 77-69, in their Big South Conference opener on the road on Friday afternoon.",
+     "sources": [
+      {
+       "name": "Presbyterian athletics",
+       "url": "https://gobluehose.com/news/2027/1/1/mens-basketball-peterson-posts-a-double-double-pc-falls-to-radford-in-big-south-opener.aspx"
+      }
+     ],
+     "image": "https://gobluehose.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2027/1/1/Jaylen_Peterson.jpg",
+     "published": "2027-01-02T00:32:00Z"
+    },
     {
      "tag": "",
      "kind": "article",
@@ -160,6 +174,20 @@
  "injuryNote": "Injury reports aren't available for college basketball teams yet.",
  "standings": [
   {
+   "team": "Radford Highlanders",
+   "abbr": "RAD",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
+   "team": "Charleston Southern Buccaneers",
+   "abbr": "CHSO",
+   "w": 1,
+   "l": 0,
+   "me": false
+  },
+  {
    "team": "South Carolina Upstate Spartans",
    "abbr": "UPST",
    "w": 1,
@@ -184,29 +212,15 @@
    "team": "Longwood Lancers",
    "abbr": "LONG",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": false
   },
   {
    "team": "Presbyterian Blue Hose",
    "abbr": "PRES",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "me": true
-  },
-  {
-   "team": "Radford Highlanders",
-   "abbr": "RAD",
-   "w": 0,
-   "l": 0,
-   "me": false
-  },
-  {
-   "team": "Charleston Southern Buccaneers",
-   "abbr": "CHSO",
-   "w": 0,
-   "l": 0,
-   "me": false
   },
   {
    "team": "UNC Asheville Bulldogs",
@@ -381,9 +395,8 @@
    "label": "Gm 16",
    "labelSpoken": "Game 16",
    "date": "Fri, Jan 1",
-   "time": "4:00 PM ET",
-   "startISO": "2027-01-01T21:00:00Z",
-   "next": true
+   "result": "L",
+   "score": "69-77"
   },
   {
    "wk": "17",
@@ -393,7 +406,8 @@
    "labelSpoken": "Game 17",
    "date": "Sun, Jan 3",
    "time": "3:00 PM ET",
-   "startISO": "2027-01-03T20:00:00Z"
+   "startISO": "2027-01-03T20:00:00Z",
+   "next": true
   },
   {
    "wk": "18",
@@ -535,19 +549,19 @@
   }
  ],
  "scouting": {
-  "title": "Radford Highlanders",
+  "title": "Longwood Lancers",
   "facts": [
    [
     "Game",
-    "Fri, Jan 1 · 4:00 PM ET · The Dedmon Center"
+    "Sun, Jan 3 · 3:00 PM ET · Joan Perry Brock Center"
    ],
    [
     "Record",
-    "7-9 · T-3rd in Big South (0-0 conference)"
+    "9-8 · T-5th in Big South (0-1 conference)"
    ],
    [
     "Last game",
-    "L 53-70 at Maryland"
+    "L 71-75 vs. Charleston Southern"
    ],
    [
     "Streak",
@@ -555,11 +569,11 @@
    ],
    [
     "Offense",
-    "74.9 points per game (229th of 365)"
+    "83.2 points per game (75th of 365)"
    ],
    [
     "Defense",
-    "70.7 points allowed per game (143rd of 365)"
+    "74.8 points allowed per game (243rd of 365)"
    ]
   ],
   "keys": [],
@@ -572,29 +586,29 @@
  },
  "teamStats": [
   {
-   "v": "79.5",
+   "v": "78.8",
    "k": "Points per game",
-   "rank": 142,
+   "rank": 151,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false,
-   "d": "1192 points in 15 games"
+   "d": "1261 points in 16 games"
   },
   {
-   "v": "75.4",
+   "v": "75.5",
    "k": "Points allowed per game",
-   "rank": 254,
+   "rank": 255,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "1131 allowed"
+   "d": "1208 allowed"
   },
   {
-   "v": "+61",
+   "v": "+53",
    "k": "Point differential",
-   "rank": 195,
+   "rank": 201,
    "of": 365,
-   "tie": false,
+   "tie": true,
    "lowIsGood": false
   }
  ],

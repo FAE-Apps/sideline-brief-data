@@ -1,7 +1,7 @@
 {
  "state": "ready",
- "updated": "2027-01-01T22:26:37Z",
- "updatedLabel": "Fri, Jan 1, 2027 · 5:26 PM ET",
+ "updated": "2027-01-02T02:54:33Z",
+ "updatedLabel": "Fri, Jan 1, 2027 · 9:54 PM ET",
  "team": {
   "abbr": "FAIR",
   "name": "Fairfield Stags",
@@ -10,18 +10,18 @@
   "league": "NCAAB"
  },
  "season": "2026-27",
- "record": "9-5",
- "divisionPlace": "T-9th in Metro (1-2 conference)",
- "streak": "L1",
+ "record": "10-5",
+ "divisionPlace": "T-7th in Metro (2-2 conference)",
+ "streak": "W1",
  "nextGame": {
-  "week": "Game 15",
-  "opponent": "Rider",
-  "opponentRecord": "3-11",
+  "week": "Game 16",
+  "opponent": "Iona",
+  "opponentRecord": "6-10",
   "home": false,
-  "kickoffISO": "2027-01-02T00:00:00Z",
-  "dateLabel": "Fri, Jan 1",
-  "timeLabel": "7:00 PM ET",
-  "venue": "Alumni Gymnasium (Rider)",
+  "kickoffISO": "2027-01-03T18:00:00Z",
+  "dateLabel": "Sun, Jan 3",
+  "timeLabel": "1:00 PM ET",
+  "venue": "Hynes Athletics Center",
   "note": null
  },
  "briefing": [
@@ -29,9 +29,9 @@
    "category": "Games",
    "items": [
     {
-     "tag": "",
-     "title": "Lost 79-72 vs. Siena",
-     "body": "Fairfield lost to Siena 79-72 at home (Tue, Dec 29). That puts them at 9-5, T-9th in Metro (1-2 conference).",
+     "tag": "new",
+     "title": "Won 87-67 at Rider",
+     "body": "Fairfield beat Rider 87-67 on the road (Fri, Jan 1). That puts them at 10-5, T-7th in Metro (2-2 conference).",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -41,8 +41,8 @@
     },
     {
      "tag": "",
-     "title": "Up next: at Rider",
-     "body": "Game 15: at Rider (3-11), Fri, Jan 1 at 7:00 PM ET, Alumni Gymnasium (Rider).",
+     "title": "Up next: at Iona",
+     "body": "Game 16: at Iona (6-10), Sun, Jan 3 at 1:00 PM ET, Hynes Athletics Center.",
      "sources": [
       {
        "name": "CollegeBasketballData.com",
@@ -146,6 +146,13 @@
    "me": false
   },
   {
+   "team": "Fairfield Stags",
+   "abbr": "FAIR",
+   "w": 2,
+   "l": 2,
+   "me": true
+  },
+  {
    "team": "Quinnipiac Bobcats",
    "abbr": "QUIN",
    "w": 2,
@@ -160,22 +167,15 @@
    "me": false
   },
   {
-   "team": "Fairfield Stags",
-   "abbr": "FAIR",
+   "team": "Marist Red Foxes",
+   "abbr": "MRST",
    "w": 1,
-   "l": 2,
-   "me": true
+   "l": 3,
+   "me": false
   },
   {
    "team": "Rider Broncs",
    "abbr": "RID",
-   "w": 1,
-   "l": 2,
-   "me": false
-  },
-  {
-   "team": "Marist Red Foxes",
-   "abbr": "MRST",
    "w": 1,
    "l": 3,
    "me": false
@@ -343,9 +343,8 @@
    "label": "Gm 15",
    "labelSpoken": "Game 15",
    "date": "Fri, Jan 1",
-   "time": "7:00 PM ET",
-   "startISO": "2027-01-02T00:00:00Z",
-   "next": true
+   "result": "W",
+   "score": "87-67"
   },
   {
    "wk": "16",
@@ -355,7 +354,8 @@
    "labelSpoken": "Game 16",
    "date": "Sun, Jan 3",
    "time": "1:00 PM ET",
-   "startISO": "2027-01-03T18:00:00Z"
+   "startISO": "2027-01-03T18:00:00Z",
+   "next": true
   },
   {
    "wk": "17",
@@ -509,31 +509,31 @@
   }
  ],
  "scouting": {
-  "title": "Rider Broncs",
+  "title": "Iona Gaels",
   "facts": [
    [
     "Game",
-    "Fri, Jan 1 · 7:00 PM ET · Alumni Gymnasium (Rider)"
+    "Sun, Jan 3 · 1:00 PM ET · Hynes Athletics Center"
    ],
    [
     "Record",
-    "3-11 · T-9th in Metro (1-2 conference)"
+    "6-10 · T-7th in Metro (2-2 conference)"
    ],
    [
     "Last game",
-    "L 61-70 vs. Quinnipiac"
+    "L 71-84 at Siena"
    ],
    [
     "Streak",
-    "L3"
+    "L4"
    ],
    [
     "Offense",
-    "64.1 points per game (351st of 365)"
+    "66.3 points per game (337th of 365)"
    ],
    [
     "Defense",
-    "79.7 points allowed per game (321st of 365)"
+    "69.8 points allowed per game (121st of 365)"
    ]
   ],
   "keys": [],
@@ -546,27 +546,27 @@
  },
  "teamStats": [
   {
-   "v": "69.1",
+   "v": "70.3",
    "k": "Points per game",
-   "rank": 319,
+   "rank": 305,
    "of": 365,
    "tie": false,
    "lowIsGood": false,
-   "d": "967 points in 14 games"
+   "d": "1054 points in 15 games"
   },
   {
-   "v": "68.8",
+   "v": "68.7",
    "k": "Points allowed per game",
    "rank": 100,
    "of": 365,
    "tie": false,
    "lowIsGood": true,
-   "d": "963 allowed"
+   "d": "1030 allowed"
   },
   {
-   "v": "+4",
+   "v": "+24",
    "k": "Point differential",
-   "rank": 253,
+   "rank": 230,
    "of": 365,
    "tie": true,
    "lowIsGood": false
